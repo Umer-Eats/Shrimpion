@@ -38,7 +38,9 @@ console.log(`Wrote public/favicon.svg and public/icon.svg (${size}x${size}).`);
 // Google shows a site's favicon in results; it wants a square that's a multiple of 48px, and it
 // also reads apple-touch-icon and falls back to /favicon.ico, so every icon is the same shrimp.
 function pngBuffer(px) {
-  const scale = Math.floor(px / size);
+  // Whole-pixel scaling when the icon is at least sprite-sized; nearest-neighbour downscale below
+  // that (otherwise a 16px icon would get scale 0 and come out blank).
+  const scale = px >= size ? Math.floor(px / size) : px / size;
   const pad = Math.floor((px - size * scale) / 2);
   const hex = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
   const grid = rows.map((row) => [...row].map((ch) => (ch === '.' || !pal[ch] ? null : hex(pal[ch]))));
@@ -106,8 +108,9 @@ function icoBuffer(sizes) {
 
 const out = (name) => join(root, 'public', name);
 writeFileSync(out('favicon-48.png'), pngBuffer(48));
+writeFileSync(out('favicon.png'), pngBuffer(96));
 writeFileSync(out('favicon-192.png'), pngBuffer(192));
 writeFileSync(out('apple-touch-icon.png'), pngBuffer(180));
 writeFileSync(out('logo-512.png'), pngBuffer(512));
 writeFileSync(out('favicon.ico'), icoBuffer([16, 32, 48]));
-console.log('Wrote favicon.ico, favicon-48.png, favicon-192.png, apple-touch-icon.png and logo-512.png.');
+console.log('Wrote favicon.ico, favicon-48.png, favicon.png, favicon-192.png, apple-touch-icon.png and logo-512.png.');
