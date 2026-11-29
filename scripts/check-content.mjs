@@ -11,7 +11,10 @@ const warn = (msg) => {
 };
 
 const normalize = (text) => text.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-const topics = [...ALL_TOPICS, ...Object.values(DAILY_TOPICS_BY_DATE).flat()];
+// Rotating categories (Tea) reuse topics across dates, so count each topic once.
+const ROTATING = new Set(['tea']);
+const MIN_TEA_GAP_DAYS = 7;
+const topics = [...new Map([...ALL_TOPICS, ...Object.values(DAILY_TOPICS_BY_DATE).flat()].map((t) => [t.key, t])).values()];
 const topicIds = new Set();
 const facts = new Map();
 const questions = new Map();
@@ -71,12 +74,40 @@ for (let date = EPOCH; date <= end; date = addDays(date, 1)) {
       continue;
     }
     for (const key of plan.blocks[0].topics) {
+      if (ROTATING.has(key.split('.')[0])) continue; // checked below
       const previousDate = topicDates.get(key);
       if (previousDate && previousDate !== date) warn(`${date}: ${key} already appeared on ${previousDate}`);
       topicDates.set(key, date);
     }
   }
 }
+
+// Tea: topics may return, but never within a week, and the Laura edition only appears on its own day.
+const teaDays = new Map();
+const DAY_MS = 86400000;
+for (let date = EPOCH; date <= end; date = addDays(date, 1)) {
+  const plan = dailyPlan(date, 'tea');
+  if (!plan) {
+    warn(`${date}: missing tea daily plan`);
+    continue;
+  }
+  for (const key of plan.blocks[0].topics) teaDays.set(key, [...(teaDays.get(key) || []), date]);
+  for (const { id } of CATEGORIES) {
+    if (id === 'tea') continue;
+    const leaked = dailyPlan(date, id).blocks[0].topics.filter((key) => key.startsWith('tea.lauraism') || key.startsWith('tea.jaderites'));
+    if (leaked.length) warn(`${date}: Laura edition leaked into ${id}`);
+  }
+}
+let teaMinGap = Infinity;
+for (const [key, days] of teaDays) {
+  if ((key === 'tea.lauraism' || key === 'tea.jaderites') && days.join() !== '2026-11-28') warn(`${key} appears on ${days.join(', ')}`);
+  for (let i = 1; i < days.length; i++) {
+    const gap = Math.round((Date.parse(days[i]) - Date.parse(days[i - 1])) / DAY_MS);
+    teaMinGap = Math.min(teaMinGap, gap);
+    if (gap < MIN_TEA_GAP_DAYS) warn(`${key} repeats after only ${gap} days (${days[i - 1]} → ${days[i]})`);
+  }
+}
+console.log(`Tea: ${teaDays.size} topics across the schedule, closest repeat ${teaMinGap} days apart.`);
 
 console.log(`${topics.length} topics, ${facts.size} distinct facts, ${questions.size} distinct questions, ${dates.length} non-repeating daily ascents, ${problems} problem(s).`);
 process.exit(problems ? 1 : 0);

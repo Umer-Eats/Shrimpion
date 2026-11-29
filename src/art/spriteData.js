@@ -483,6 +483,20 @@ export const SPRITES = {
     ],
     pal: { b: '#3d8bff', g: '#4ff0c8' },
   },
+  'icon-tea': {
+    rows: [
+      '..s..s...',
+      '...s..s..',
+      '..s..s...',
+      'ccccccc..',
+      'cgggggccc',
+      'cgggggc.c',
+      'cgggggccc',
+      '.ccccc...',
+      'ttttttt..',
+    ],
+    pal: { s: '#cfe9ff', c: '#fff0f7', g: '#7bd389', t: '#4ff0c8' },
+  },
   'icon-note': {
     rows: [
       '...kkkkk',

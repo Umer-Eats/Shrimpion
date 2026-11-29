@@ -4,10 +4,14 @@ import movies from './movies.js';
 import sports from './sports.js';
 import geography from './geography.js';
 import music from './music.js';
+import tea from './daily-content/tea/index.js';
 import { DAILY_CONTENT } from './daily-content/index.js';
 
-/** The same categories Krillion has today. More are coming. */
-export const CATEGORY_PACKS = [classic, words, movies, sports, geography, music];
+// The launch categories. Their pool and order decide every ascent drawn before per-date packs
+// existed, so categories added later (like Tea) stay out of it.
+export const LEGACY_PACKS = [classic, words, movies, sports, geography, music];
+export const CATEGORY_PACKS = [...LEGACY_PACKS, tea];
+export const LEGACY_CATEGORY_IDS = new Set(LEGACY_PACKS.map((c) => c.id));
 
 export const RANDOM_CATEGORY = {
   id: 'random',
@@ -36,7 +40,8 @@ function identifyTopics(cat, topics) {
 }
 
 // Keep the original pool and its ordering for legacy daily ascents.
-export const ALL_TOPICS = CATEGORY_PACKS.flatMap((cat) => identifyTopics(cat, cat.topics));
+export const ALL_TOPICS = LEGACY_PACKS.flatMap((cat) => identifyTopics(cat, cat.topics));
+const NEWER_TOPICS = CATEGORY_PACKS.filter((cat) => !LEGACY_CATEGORY_IDS.has(cat.id)).flatMap((cat) => identifyTopics(cat, cat.topics));
 export const DAILY_TOPICS_BY_DATE = Object.fromEntries(
   Object.entries(DAILY_CONTENT).map(([date, packs]) => [
     date,
@@ -44,13 +49,13 @@ export const DAILY_TOPICS_BY_DATE = Object.fromEntries(
   ]),
 );
 
-const knownTopics = [...ALL_TOPICS, ...Object.values(DAILY_TOPICS_BY_DATE).flat()];
+const knownTopics = [...ALL_TOPICS, ...NEWER_TOPICS, ...Object.values(DAILY_TOPICS_BY_DATE).flat()];
 export const TOPIC_BY_KEY = Object.fromEntries(knownTopics.map((t) => [t.key, t]));
 export const FACT_BY_ID = Object.fromEntries(knownTopics.flatMap((t) => t.facts.map((f) => [f.id, f])));
 
 export function topicsFor(catId) {
   if (!catId || catId === 'random') return ALL_TOPICS;
-  return ALL_TOPICS.filter((t) => t.cat === catId);
+  return [...ALL_TOPICS, ...NEWER_TOPICS].filter((t) => t.cat === catId);
 }
 
 export function categoryName(id) {

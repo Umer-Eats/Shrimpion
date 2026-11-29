@@ -1,5 +1,5 @@
 import { rngFor, shuffle } from './rng.js';
-import { DAILY_TOPICS_BY_DATE, topicsFor, TOPIC_BY_KEY } from './content/index.js';
+import { DAILY_TOPICS_BY_DATE, topicsFor, TOPIC_BY_KEY, LEGACY_CATEGORY_IDS } from './content/index.js';
 import { EPOCH, todayKey } from './daily.js';
 import { ORIGINAL_DRAW_DATE } from './content/daily-content/archive/index.js';
 
@@ -10,12 +10,18 @@ export const FINAL_BASE_QUESTIONS = 14;
 // Released ascents keep their original topics and test order in the Archive.
 export const LAST_LEGACY_DATE = ORIGINAL_DRAW_DATE;
 
+// Daily Random picks up newer categories (like Tea) from the first day nobody has played yet,
+// so released Random ascents and their leaderboards keep the same topics.
+export const NEW_CATEGORIES_IN_RANDOM_FROM = '2026-11-29';
+
 export function hasDailyPlan(date) {
   return date === ORIGINAL_DRAW_DATE || Object.hasOwn(DAILY_TOPICS_BY_DATE, date);
 }
 
 export function originalDailyPlan(date, cat = 'random') {
   if (date < EPOCH || date > ORIGINAL_DRAW_DATE) return null;
+  // categories added later never had an original draw before their own scheduled packs
+  if (cat !== 'random' && !LEGACY_CATEGORY_IDS.has(cat) && date !== ORIGINAL_DRAW_DATE) return null;
   return planFromPool(date, cat, topicsFor(cat));
 }
 
@@ -25,7 +31,8 @@ export function dailyPlan(date, cat = 'random') {
   const scheduled = DAILY_TOPICS_BY_DATE[date];
   // Daily Random draws from the same date's packs, so changing categories can't
   // expose material reserved for a different day.
-  const pool = scheduled ? scheduled.filter((t) => cat === 'random' || t.cat === cat) : topicsFor(cat);
+  const inRandom = (t) => LEGACY_CATEGORY_IDS.has(t.cat) || (date >= NEW_CATEGORIES_IN_RANDOM_FROM && !t.exclusive);
+  const pool = scheduled ? scheduled.filter((t) => (cat === 'random' ? inRandom(t) : t.cat === cat)) : topicsFor(cat);
   return planFromPool(date, cat, pool);
 }
 
@@ -43,7 +50,8 @@ export function unlimitedBlock(runSeed, cat, previousBlocks = [], today = todayK
   const released = Object.entries(DAILY_TOPICS_BY_DATE)
     .filter(([date]) => date <= today)
     .flatMap(([, topics]) => topics.filter((topic) => cat === 'random' || topic.cat === cat));
-  const pool = [...topicsFor(cat), ...released];
+  // topics can repeat across dates (Tea rotates), and date-exclusive editions stay in their own day
+  const pool = [...new Map([...topicsFor(cat), ...released].filter((t) => !t.exclusive).map((t) => [t.key, t])).values()];
   const lastSeen = new Map();
   previousBlocks.forEach((block, index) => {
     block.topics.forEach((key) => lastSeen.set(key, index));
