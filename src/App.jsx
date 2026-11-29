@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect } from 'react';
 import { Link, Routes, Route, useLocation } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import OceanScene from './scene/OceanScene.jsx';
 import { scene } from './scene/sceneStore.js';
 import TopBar from './components/TopBar.jsx';
@@ -92,6 +93,7 @@ export default function App() {
       </Routes>
       </ErrorBoundary>
       <AuthModal />
+      <Analytics />
     </>
   );
 }
