@@ -126,19 +126,13 @@ export default function LearnPhase({ facts, ascentIdx, testName, onReady, draft,
         </div>
       )}
 
-      <div className="stage-actions">
+      <div className="stage-actions learn-actions">
         {!list && (
-          <>
-            <button className="btn" disabled={i === 0} onClick={() => setI(i - 1)}>
-              ◄ Prev
-            </button>
-            {i < facts.length - 1 ? (
-              <button className="btn btn-primary" onClick={() => setI(i + 1)}>
-                Next ►
-              </button>
-            ) : null}
-          </>
+          <button className="btn learn-prev" aria-label="Previous fact" disabled={i === 0} onClick={() => setI(i - 1)}>
+            ◄<span className="learn-label"> Prev</span>
+          </button>
         )}
+        <div className="learn-mid">
         <button
           className="btn btn-ghost"
           onClick={() => {
@@ -146,7 +140,7 @@ export default function LearnPhase({ facts, ascentIdx, testName, onReady, draft,
             setList((l) => !l);
           }}
         >
-          {list ? 'Card view' : 'See all 7'}
+          {list ? 'Card view' : <>See all<span className="learn-label"> 7</span></>}
         </button>
         {(allSeen || list) && (
           <button
@@ -156,7 +150,13 @@ export default function LearnPhase({ facts, ascentIdx, testName, onReady, draft,
               onReady();
             }}
           >
-            I’m ready, test me ▲
+            <span className="learn-label">I’m ready, test</span><span className="learn-label-short">Test</span> me ▲
+          </button>
+        )}
+        </div>
+        {!list && (
+          <button className="btn btn-primary learn-next" aria-label="Next fact" disabled={i === facts.length - 1} onClick={() => setI(i + 1)}>
+            <span className="learn-label">Next </span>►
           </button>
         )}
       </div>
