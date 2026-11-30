@@ -46,6 +46,7 @@ function renderIntro(path, page) {
         ['/unlimited', 'Unlimited trivia practice'],
         ['/archive', 'Past trivia games'],
         ['/seas', 'Trivia leaderboards'],
+        ['/urchin-party', 'Multiplayer trivia (coming soon)'],
       ]
     : [['/', 'Play Shrimpion']];
   const guide = path === '/faq'

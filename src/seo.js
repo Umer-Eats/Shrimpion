@@ -49,9 +49,10 @@ export const PAGES = {
     index: true,
   },
   '/dive': {
-    title: 'Ascending | Shrimpion',
-    heading: 'Shrimpion Ascent',
-    description: 'Learn facts and test your recall on a Shrimpion ascent.',
+    title: 'Play Today’s Daily Trivia Game | Shrimpion',
+    heading: 'Today’s Shrimpion Ascent',
+    description: 'Play today’s Shrimpion daily trivia game for free. Learn seven facts per ascent with no timer, take a quiz after each one, and finish with the 14-question Surface Exam.',
+    index: true,
   },
   '/me': {
     title: 'My Shrimpion',
@@ -64,9 +65,10 @@ export const PAGES = {
     description: 'Find and manage your friends on Shrimpion.',
   },
   '/urchin-party': {
-    title: 'Urchin Party | Shrimpion',
+    title: 'Urchin Party: Multiplayer Trivia Mode | Shrimpion',
     heading: 'Urchin Party',
-    description: 'See what’s planned for Shrimpion’s cooperative multiplayer mode.',
+    description: 'Urchin Party is Shrimpion’s upcoming multiplayer trivia mode, where friends learn facts together instead of competing. See what’s planned.',
+    index: true,
   },
 };
 
