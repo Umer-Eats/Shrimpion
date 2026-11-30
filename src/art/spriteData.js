@@ -497,6 +497,48 @@ export const SPRITES = {
     ],
     pal: { s: '#cfe9ff', c: '#fff0f7', g: '#7bd389', t: '#4ff0c8' },
   },
+  'icon-math': {
+    rows: [
+      '.ooooooo.',
+      'owpwwwwwo',
+      'opppwlllo',
+      'owpwwwwwo',
+      'owwwwwwwo',
+      'oxwxwbbbo',
+      'owxwwwwwo',
+      'oxwxwbbbo',
+      '.ooooooo.',
+    ],
+    pal: { o: '#1d3a6b', w: '#fff0f7', p: '#ff4fa0', l: '#4ff0c8', x: '#ffd166', b: '#7bb8ff' },
+  },
+  'icon-flask': {
+    rows: [
+      '..ooooo..',
+      '...owo...',
+      '...owo...',
+      '..owwwo..',
+      '.owwwwwo.',
+      'oggbggggo',
+      'oggggggbo',
+      'ogbgggggo',
+      '.ooooooo.',
+    ],
+    pal: { o: '#2a2a5a', w: '#fff0f7', g: '#7bd389', b: '#cfe9ff' },
+  },
+  'icon-quill': {
+    rows: [
+      '.......ff',
+      '......fff',
+      '.....fwf.',
+      '....fwf..',
+      '...fwf...',
+      '..fwf....',
+      '..ff.....',
+      '.k.......',
+      'kkk......',
+    ],
+    pal: { f: '#c9a3c4', w: '#fff0f7', k: '#5a1840' },
+  },
   'icon-note': {
     rows: [
       '...kkkkk',

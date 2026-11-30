@@ -7,6 +7,9 @@ import music from './2026-11-28-music.js';
 import { WINTER_CONTENT } from './january/index.js';
 import { ARCHIVE_CONTENT, ORIGINAL_DRAW_DATE } from './archive/index.js';
 import { teaSchedule, TEA_STATIC_IDS } from './tea/index.js';
+import { mathSchedule, MATH_STATIC_IDS } from './math/index.js';
+import { scienceSchedule, SCIENCE_STATIC_IDS } from './science/index.js';
+import { literatureSchedule, LITERATURE_STATIC_IDS } from './literature/index.js';
 
 // Append new dates with fresh topics. Published packs are used to rebuild Archive reviews.
 const LEGACY_CONTENT = {
@@ -17,8 +20,16 @@ const LEGACY_CONTENT = {
 
 // Tea joined on November 28, 2026 with its own topics for every date, Archive included.
 // The original-draw day uses Tea's own pool, so those topics are kept clear of its neighbours.
-const TEA = teaSchedule(Object.keys(LEGACY_CONTENT), { [ORIGINAL_DRAW_DATE]: TEA_STATIC_IDS });
+const DATES = Object.keys(LEGACY_CONTENT);
+const TEA = teaSchedule(DATES, { [ORIGINAL_DRAW_DATE]: TEA_STATIC_IDS });
+// Math, Science and Literature joined on November 29, 2026 the same way.
+const MATH = mathSchedule(DATES, { [ORIGINAL_DRAW_DATE]: MATH_STATIC_IDS });
+const SCIENCE = scienceSchedule(DATES, { [ORIGINAL_DRAW_DATE]: SCIENCE_STATIC_IDS });
+const LITERATURE = literatureSchedule(DATES, { [ORIGINAL_DRAW_DATE]: LITERATURE_STATIC_IDS });
 
 export const DAILY_CONTENT = Object.fromEntries(
-  Object.entries(LEGACY_CONTENT).map(([date, packs]) => [date, { ...packs, tea: TEA[date] }]),
+  Object.entries(LEGACY_CONTENT).map(([date, packs]) => [
+    date,
+    { ...packs, tea: TEA[date], math: MATH[date], science: SCIENCE[date], literature: LITERATURE[date] },
+  ]),
 );

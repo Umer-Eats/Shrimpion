@@ -5,12 +5,15 @@ import sports from './sports.js';
 import geography from './geography.js';
 import music from './music.js';
 import tea from './daily-content/tea/index.js';
+import math from './daily-content/math/index.js';
+import science from './daily-content/science/index.js';
+import literature from './daily-content/literature/index.js';
 import { DAILY_CONTENT } from './daily-content/index.js';
 
 // The launch categories. Their pool and order decide every ascent drawn before per-date packs
 // existed, so categories added later (like Tea) stay out of it.
 export const LEGACY_PACKS = [classic, words, movies, sports, geography, music];
-export const CATEGORY_PACKS = [...LEGACY_PACKS, tea];
+export const CATEGORY_PACKS = [...LEGACY_PACKS, tea, math, science, literature];
 export const LEGACY_CATEGORY_IDS = new Set(LEGACY_PACKS.map((c) => c.id));
 
 export const RANDOM_CATEGORY = {

@@ -1,5 +1,5 @@
 import { rngFor, shuffle } from './rng.js';
-import { DAILY_TOPICS_BY_DATE, topicsFor, TOPIC_BY_KEY, LEGACY_CATEGORY_IDS } from './content/index.js';
+import { DAILY_TOPICS_BY_DATE, topicsFor, TOPIC_BY_KEY, LEGACY_CATEGORY_IDS, CATEGORY_BY_ID } from './content/index.js';
 import { EPOCH, todayKey } from './daily.js';
 import { ORIGINAL_DRAW_DATE } from './content/daily-content/archive/index.js';
 
@@ -31,7 +31,9 @@ export function dailyPlan(date, cat = 'random') {
   const scheduled = DAILY_TOPICS_BY_DATE[date];
   // Daily Random draws from the same date's packs, so changing categories can't
   // expose material reserved for a different day.
-  const inRandom = (t) => LEGACY_CATEGORY_IDS.has(t.cat) || (date >= NEW_CATEGORIES_IN_RANDOM_FROM && !t.exclusive);
+  const inRandom = (t) =>
+    LEGACY_CATEGORY_IDS.has(t.cat) ||
+    (date >= (CATEGORY_BY_ID[t.cat]?.randomFrom ?? NEW_CATEGORIES_IN_RANDOM_FROM) && !t.exclusive);
   const pool = scheduled ? scheduled.filter((t) => (cat === 'random' ? inRandom(t) : t.cat === cat)) : topicsFor(cat);
   return planFromPool(date, cat, pool);
 }
