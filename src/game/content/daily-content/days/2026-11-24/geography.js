@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('pantanal', 'The Pantanal', [
+    F("What is the Pantanal?", "a huge wetland", ["a desert", "a mountain range", "a city"], "The Pantanal is a huge wetland."),
+    F("Which country holds most of the Pantanal?", "Brazil", ["Peru", "Chile", "Colombia"], "Most of it lies in Brazil."),
+    F("Which big cat is easiest to spot in the Pantanal?", "jaguar", ["puma", "ocelot", "lion"], "It is the best place to spot a jaguar."),
+    F("Which giant rodent lives in the Pantanal?", "capybara", ["beaver", "porcupine", "agouti"], "The capybara lives there."),
+    F("Which big blue parrot lives in the Pantanal?", "hyacinth macaw", ["scarlet macaw", "kea", "cockatoo"], "The hyacinth macaw lives there."),
+    F("What floods the Pantanal each year?", "the rainy season", ["the ocean", "glacier melt", "dam releases"], "Each year, the rainy season floods it."),
+  ]),
+  T('po', 'The Po', [
+    F("Which country does the Po flow through?", "Italy", ["France", "Spain", "Austria"], "The Po flows through Italy."),
+    F("What is the Po's rank among Italian rivers by length?", "longest", ["second", "third", "shortest"], "It is Italy's longest river."),
+    F("Which sea does the Po empty into?", "Adriatic", ["Tyrrhenian", "Ionian", "Ligurian"], "It empties into the Adriatic."),
+    F("Which grain is grown widely in the Po Valley?", "rice", ["wheat only", "barley", "rye"], "The valley grows rice for risotto."),
+    F("Which mountains does the Po rise in?", "Alps", ["Apennines", "Dolomites", "Pyrenees"], "It rises in the Alps."),
+    F("Which famous cheese comes from the Po Valley?", "Parmigiano Reggiano", ["Mozzarella", "Pecorino", "Feta"], "Parmigiano Reggiano comes from there."),
+  ]),
+  T('havana', 'Havana', [
+    F("Which country's capital is Havana?", "Cuba", ["Puerto Rico", "Jamaica", "Dominican Republic"], "Havana is the capital of Cuba."),
+    F("What are Havana's old American cars nicknamed?", "almendrones", ["cubanitos", "classics", "yank tanks only"], "Old cars are called almendrones."),
+    F("What is Havana's famous seaside walkway?", "Malecón", ["Rambla", "Promenade", "Corniche"], "The Malecón runs along the sea."),
+    F("Which American writer lived near Havana?", "Ernest Hemingway", ["Mark Twain", "Jack Kerouac", "John Steinbeck"], "Ernest Hemingway lived nearby."),
+    F("Which cocktail was popular at El Floridita?", "daiquiri", ["mojito", "piña colada", "margarita"], "El Floridita served the daiquiri."),
+    F("Which fortress guards Havana's harbor?", "El Morro", ["Alcatraz", "La Fortaleza", "San Juan"], "El Morro guards the harbor."),
+  ]),
+  T('carpathians', 'The Carpathians', [
+    F("Which country holds the largest share of the Carpathians?", "Romania", ["Poland", "Ukraine", "Slovakia"], "Romania holds the largest share."),
+    F("What shape do the Carpathians form?", "an arc", ["a straight line", "a circle", "a square"], "They form an arc."),
+    F("Which region inside the arc is famous for Dracula?", "Transylvania", ["Moldova", "Wallachia", "Bukovina"], "Transylvania lies inside it."),
+    F("Which big predators are common in the Carpathians?", "brown bears", ["polar bears", "tigers", "lions"], "Many brown bears roam there."),
+    F("Which castle is marketed as Dracula's Castle?", "Bran Castle", ["Peleș Castle", "Corvin Castle", "Poenari"], "Bran Castle is marketed that way."),
+    F("Which famous road crosses the Romanian Carpathians?", "Transfăgărășan", ["Stelvio", "Route 66", "Atlantic Road"], "The Transfăgărășan crosses them."),
+  ]),
+  T('hokkaido', 'Hokkaido', [
+    F("Which country is Hokkaido part of?", "Japan", ["Russia", "Korea", "China"], "Hokkaido is part of Japan."),
+    F("What is Hokkaido's rank among Japan's main islands by size?", "second", ["largest", "smallest", "third"], "It is Japan's second largest."),
+    F("Which city hosts the Snow Festival?", "Sapporo", ["Tokyo", "Osaka", "Kyoto"], "Sapporo hosts it."),
+    F("Which Indigenous people live in Hokkaido?", "Ainu", ["Maori", "Inuit", "Sami"], "The Ainu live there."),
+    F("Which purple flower fills Furano's fields?", "lavender", ["violet", "lilac", "iris"], "Furano is famous for lavender."),
+    F("Which tunnel links Hokkaido to Honshu?", "Seikan Tunnel", ["Channel Tunnel", "Gotthard Tunnel", "Kanmon Tunnel"], "The Seikan Tunnel links them."),
+  ]),
+  T('gulf-of-aden', 'The Gulf of Aden', [
+    F("Which sea does the Gulf of Aden link to the Arabian Sea?", "Red Sea", ["Black Sea", "Dead Sea", "Caspian"], "It links to the Red Sea."),
+    F("Which two countries face across the gulf?", "Yemen and Somalia", ["Oman and Iran", "Egypt and Sudan", "Kenya and Ethiopia"], "It lies between Yemen and Somalia."),
+    F("Which narrow strait connects it to the Red Sea?", "Bab-el-Mandeb", ["Hormuz", "Gibraltar", "Malacca"], "It connects via Bab-el-Mandeb."),
+    F("What does Bab-el-Mandeb mean?", "Gate of Grief", ["Gate of Gold", "Gate of Sand", "Gate of Kings"], "It means Gate of Grief."),
+    F("Which small country sits at the gulf's western end?", "Djibouti", ["Eritrea", "Oman", "Qatar"], "Djibouti sits there."),
+    F("Which canal makes the gulf a key shipping lane?", "Suez Canal", ["Panama Canal", "Kiel Canal", "Corinth Canal"], "Ships use it to reach the Suez Canal."),
+  ]),
+  T('borders', 'Borders', [
+    F("Which two countries share the longest border?", "Canada and USA", ["Russia and China", "Chile and Argentina", "India and China"], "The longest is Canada and USA."),
+    F("Which country borders the most countries, tied with Russia?", "China", ["Brazil", "Germany", "India"], "China and Russia each have 14 neighbors."),
+    F("Which border crossing has a ceremony of high kicks?", "Wagah", ["Panmunjom", "Checkpoint Charlie", "Tijuana"], "Soldiers high-kick at Wagah."),
+    F("Which town has a border running through a library?", "Derby Line", ["Baarle", "Basel", "Gorizia"], "Derby Line's library straddles it."),
+    F("Which Belgian-Dutch town has borders through houses?", "Baarle", ["Bruges", "Maastricht", "Ghent"], "Baarle has borders through houses."),
+    F("Which country is a doubly landlocked nation in Europe?", "Liechtenstein", ["Andorra", "Austria", "Luxembourg"], "Liechtenstein is doubly landlocked."),
+  ]),
+];

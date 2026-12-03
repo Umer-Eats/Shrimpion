@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('native-american-words', 'Words from Native American Languages', [
+    F("Which masked animal's name comes from an Algonquian word?", "raccoon", ["badger", "beaver", "otter"], "The name raccoon comes from an Algonquian word."),
+    F("Which lightweight boat's name comes from a Carib word?", "canoe", ["kayak", "raft", "dinghy"], "The word canoe comes from a Carib word."),
+    F("Which squash name comes from Narragansett askutasquash?", "squash", ["pumpkin", "gourd", "melon"], "The vegetable name squash comes from Narragansett."),
+    F("Which smelly animal's name comes from an Algonquian word?", "skunk", ["weasel", "ferret", "polecat"], "The skunk got its name from an Algonquian word."),
+    F("Which hanging bed's name came from the Taíno people?", "hammock", ["cot", "sling", "bunk"], "The Taíno word hamaca gave us hammock."),
+    F("Which word for a big leader or meeting came from Algonquian?", "caucus", ["council", "summit", "assembly"], "The political word caucus may come from Algonquian."),
+  ]),
+  T('upper-lower-case', 'Uppercase and Lowercase', [
+    F("What are capital letters also called?", "uppercase", ["lowercase", "italics", "serifs"], "Capital letters are also called uppercase."),
+    F("Why are capitals called uppercase?", "kept in the upper case", ["they are bigger", "used first", "for kings"], "Printers' capitals were kept in the upper case of type."),
+    F("What is writing in all capitals online seen as?", "shouting", ["whispering", "joking", "spelling"], "Writing in all caps online is seen as shouting."),
+    F("What are small capital letters, used in some books, called?", "small caps", ["mini caps", "half caps", "low caps"], "Some books use small caps for style."),
+    F("What is writing with capitals in the middle of words, like iPhone, called?", "camel case", ["snake case", "title case", "kebab case"], "Capitals inside words, like iPhone, are camel case."),
+    F("Which emperor's court standardized the small letters we use, around 800?", "Charlemagne", ["Augustus", "Justinian", "Alfred"], "Under Charlemagne, Carolingian minuscule shaped our small letters."),
+  ]),
+  T('esperanto', 'Esperanto', [
+    F("What kind of language is Esperanto?", "invented language", ["dead language", "dialect", "sign language"], "Esperanto is an invented language."),
+    F("Who created Esperanto?", "L. L. Zamenhof", ["J. R. R. Tolkien", "Noah Webster", "Ludwig Wittgenstein"], "L. L. Zamenhof created Esperanto."),
+    F("In which year was Esperanto first published?", "1887", ["1787", "1937", "1967"], "Esperanto was first published in 1887."),
+    F("What does Esperanto mean?", "one who hopes", ["world speech", "new tongue", "peace"], "Esperanto means one who hopes."),
+    F("What was Zamenhof's goal for Esperanto?", "a shared second language", ["replace English", "secret code", "a religion"], "He wanted a shared second language for all."),
+    F("What color is the Esperanto flag's star?", "green", ["red", "blue", "gold"], "The Esperanto flag has a green star."),
+  ]),
+  T('phoenician-alphabet', 'The Phoenician Alphabet', [
+    F("Which ancient people created the Phoenician alphabet?", "Phoenicians", ["Egyptians", "Greeks", "Romans"], "The Phoenicians created their alphabet."),
+    F("What did the Phoenician alphabet lack?", "vowels", ["consonants", "numbers", "punctuation"], "The Phoenician alphabet had no vowels."),
+    F("Which later alphabet added vowels to the Phoenician one?", "Greek", ["Latin", "Arabic", "Hebrew"], "The Greek alphabet added vowels."),
+    F("What did the first Phoenician letter, aleph, mean?", "ox", ["house", "water", "camel"], "Aleph meant ox, and its shape was a bull's head."),
+    F("What did the letter beth mean?", "house", ["ox", "door", "fish"], "Beth meant house."),
+    F("For which skill were the Phoenicians famous?", "sea trading", ["farming", "pyramid building", "horse riding"], "The Phoenicians were famous for sea trading."),
+  ]),
+  T('calques', 'Calques', [
+    F("What is a word translated piece by piece from another language called?", "calque", ["loanword", "pun", "anagram"], "A piece-by-piece translation is a calque."),
+    F("Which English word is a calque of German Wolkenkratzer?", "skyscraper", ["cloudbuster", "tower", "highrise"], "German Wolkenkratzer, cloud-scraper, mirrors skyscraper."),
+    F("Which English phrase is a calque of French marché aux puces?", "flea market", ["bug bazaar", "thrift shop", "jumble sale"], "Marché aux puces became flea market."),
+    F("Which English word is a calque of German Übermensch?", "superman", ["overlord", "hero", "giant"], "German Übermensch was calqued as superman."),
+    F("Which English phrase is a calque of Latin dies Solis?", "Sunday", ["Monday", "holiday", "weekday"], "Latin dies Solis, day of the Sun, became Sunday."),
+    F("Which English phrase is a calque of French ça va sans dire?", "it goes without saying", ["easy does it", "say no more", "it is what it is"], "French ça va sans dire became it goes without saying."),
+  ]),
+  T('emoji', 'Emoji', [
+    F("In which country were emoji invented?", "Japan", ["USA", "China", "Korea"], "Emoji were invented in Japan."),
+    F("What does emoji mean in Japanese?", "picture character", ["happy face", "small icon", "feeling word"], "Emoji means picture character."),
+    F("Who designed the first popular emoji set in 1999?", "Shigetaka Kurita", ["Steve Jobs", "Hideo Kojima", "Satoshi Tajiri"], "Shigetaka Kurita designed the first popular set."),
+    F("Which emoji did Oxford Dictionaries name Word of the Year in 2015?", "Face with Tears of Joy", ["Red Heart", "Thumbs Up", "Smiling Face"], "Face with Tears of Joy was the 2015 Word of the Year."),
+    F("Which museum added the first emoji to its collection?", "MoMA", ["the Louvre", "the Tate", "the Met"], "MoMA added the first emoji set in 2016."),
+    F("Which group approves new emoji?", "Unicode Consortium", ["Apple", "Google", "the UN"], "The Unicode Consortium approves new emoji."),
+  ]),
+  T('legal-latin', 'Legal Latin', [
+    F("What does habeas corpus require?", "you have the body", ["guilty until proven", "trial by jury", "pay a fine"], "Habeas corpus means you have the body, so a prisoner must be brought to court."),
+    F("What does pro bono mean?", "for the public good", ["for a fee", "for the king", "for later"], "Pro bono work is done for the public good, for free."),
+    F("What does alibi mean in Latin?", "elsewhere", ["innocent", "witness", "proof"], "Alibi is Latin for elsewhere."),
+    F("What does subpoena mean?", "under penalty", ["by order", "in court", "under oath"], "Subpoena means under penalty."),
+    F("What does affidavit mean?", "he has sworn", ["he has signed", "he has paid", "he has seen"], "Affidavit means he has sworn."),
+    F("What does the phrase in loco parentis mean?", "in place of a parent", ["in the courtroom", "in good faith", "in the act"], "In loco parentis means in place of a parent."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('contradiction', 'Proof by Contradiction', [
+    F("What is the Latin name for proof by contradiction?", "reductio ad absurdum", ["quod erat", "ad infinitum", "a priori"], "It is reductio ad absurdum."),
+    F("Which number did the Greeks prove irrational by contradiction?", "square root of 2", ["pi", "e", "phi"], "They proved the square root of 2 irrational."),
+    F("Which Greek proved there are infinitely many primes?", "Euclid", ["Pythagoras", "Archimedes", "Thales"], "Euclid proved it."),
+    F("What does a contradiction proof assume first?", "the opposite", ["the answer", "nothing", "zero"], "It first assumes the opposite."),
+    F("Which mathematician called it one of math's finest weapons?", "G. H. Hardy", ["Paul Erdős", "Euler", "Gauss"], "G. H. Hardy called it that."),
+    F("Which chess move did Hardy compare it to?", "a gambit", ["castling", "checkmate", "en passant"], "He compared it to a gambit."),
+  ]),
+  T('bernoullis', 'The Bernoulli Family', [
+    F("Which Swiss city was home to the Bernoulli family?", "Basel", ["Zurich", "Geneva", "Bern"], "The Bernoullis lived in Basel."),
+    F("Which Bernoulli explained how wings get lift?", "Daniel Bernoulli", ["Jakob Bernoulli", "Johann Bernoulli", "Nicolaus Bernoulli"], "Daniel Bernoulli's principle explains lift."),
+    F("Which Bernoulli wrote the probability classic Ars Conjectandi?", "Jakob", ["Johann", "Daniel", "Nicolaus"], "It was written by Jakob."),
+    F("Which famous student did Johann Bernoulli teach?", "Leonhard Euler", ["Isaac Newton", "Carl Gauss", "Joseph Lagrange"], "He taught Leonhard Euler."),
+    F("Which spiral did Jakob want on his tomb?", "logarithmic spiral", ["Archimedean spiral", "golden spiral", "Fermat spiral"], "He wanted a logarithmic spiral."),
+    F("Which law of large samples did Jakob prove?", "law of large numbers", ["law of averages only", "bell curve law", "law of chance"], "He proved the law of large numbers."),
+  ]),
+  T('somerville', 'Mary Somerville', [
+    F("Which country was Mary Somerville from?", "Scotland", ["England", "Ireland", "Wales"], "Somerville was from Scotland."),
+    F("Which banknote shows Somerville?", "Scottish £10", ["English £5", "Irish £20", "Welsh £1"], "She is on a Scottish £10."),
+    F("Which word was coined to describe Somerville?", "scientist", ["genius", "mathematician", "physicist"], "The word scientist was coined for her."),
+    F("Which planet did Somerville's work help predict?", "Neptune", ["Uranus", "Pluto", "Mars"], "Her work helped predict Neptune."),
+    F("Whose daughter did Somerville tutor?", "Lord Byron's", ["Lord Nelson's", "King George's", "Charles Darwin's"], "She tutored Lord Byron's daughter, Ada."),
+    F("Which Oxford college is named after her?", "Somerville College", ["Balliol", "Magdalen", "Merton"], "Somerville College is named after her."),
+  ]),
+  T('unexpected-hanging', 'The Unexpected Hanging Paradox', [
+    F("What does the judge say about the hanging day?", "it will be a surprise", ["it is Friday", "it is Monday", "it is cancelled"], "The judge says it will be a surprise."),
+    F("Which day does the prisoner first rule out?", "Friday", ["Monday", "Wednesday", "Sunday"], "He first rules out Friday."),
+    F("What does the prisoner conclude?", "it can't happen", ["it's Monday", "it's Friday", "he is free"], "He concludes it can't happen."),
+    F("What happens in the end?", "it is a surprise anyway", ["he escapes", "the judge resigns", "it's cancelled"], "In the end, it is a surprise anyway."),
+    F("What is the paradox also called?", "surprise test paradox", ["liar paradox", "barber paradox", "Zeno paradox"], "It is also the surprise test paradox."),
+    F("Which kind of reasoning does the prisoner use?", "backward induction", ["guessing", "voting", "statistics"], "He uses backward induction."),
+  ]),
+  T('plimpton-322', 'Plimpton 322', [
+    F("What is Plimpton 322 made of?", "clay", ["papyrus", "stone", "bronze"], "It is a clay tablet."),
+    F("Which civilization made Plimpton 322?", "Babylonian", ["Egyptian", "Greek", "Chinese"], "It is Babylonian."),
+    F("What does Plimpton 322 list?", "Pythagorean triples", ["prime numbers", "star positions", "tax records"], "It lists Pythagorean triples."),
+    F("About how old is Plimpton 322?", "3,800 years", ["800 years", "2,000 years", "10,000 years"], "It is about 3,800 years old."),
+    F("Which university library holds it?", "Columbia", ["Yale", "Oxford", "Harvard"], "It is held at Columbia."),
+    F("Which number base did Babylonians use?", "base 60", ["base 10", "base 2", "base 12"], "They used base 60."),
+  ]),
+  T('hexagons-nature', 'The Hexagon in Nature', [
+    F("Which insects build hexagonal cells?", "bees", ["ants", "wasps only", "termites"], "Hexagonal cells are built by bees."),
+    F("Why are hexagons efficient for honeycombs?", "least wax for most space", ["they look nice", "bees like six", "they're strong only"], "They use the least wax for most space."),
+    F("Which planet has a hexagon storm at its pole?", "Saturn", ["Jupiter", "Neptune", "Uranus"], "Saturn has a polar hexagon."),
+    F("Which rock forms hexagonal columns when cooling?", "basalt", ["granite", "chalk", "marble"], "Cooling basalt forms them."),
+    F("How many sides do snowflakes usually have?", "six", ["four", "five", "eight"], "Snowflakes usually have six sides."),
+    F("Which carbon sheet has a hexagon lattice?", "graphene", ["diamond", "coal", "soot"], "Sheets of graphene have a hexagon lattice."),
+  ]),
+  T('kaprekar', "Kaprekar's Constant", [
+    F("What is Kaprekar's constant?", "6174", ["1729", "4321", "9999"], "Kaprekar's constant is 6174."),
+    F("Which country was D. R. Kaprekar from?", "India", ["Pakistan", "Sri Lanka", "Nepal"], "Kaprekar was from India."),
+    F("What do you subtract to reach 6174?", "digits big minus small", ["digits added", "squares", "primes"], "You subtract digits big minus small."),
+    F("At most how many steps reach 6174?", "seven", ["three", "ten", "twelve"], "It takes at most seven steps."),
+    F("Which kind of numbers don't work for the trick?", "all same digits", ["even numbers", "primes", "odd numbers"], "Numbers with all same digits fail."),
+    F("What was Kaprekar's job?", "schoolteacher", ["professor", "banker", "engineer"], "He was a schoolteacher."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('edvard-munch', 'Edvard Munch', [
+    F("Which country was Edvard Munch from?", "Norway", ["Sweden", "Denmark", "Finland"], "Edvard Munch came from Norway."),
+    F("Which Munch painting shows a figure screaming on a bridge?", "The Scream", ["The Kiss", "Madonna", "Vampire"], "His painting The Scream shows a figure on a bridge."),
+    F("What color is the sky in The Scream?", "blood red", ["pale blue", "pure white", "deep green"], "Munch painted a blood red sky in The Scream."),
+    F("Which art movement is Munch seen as a pioneer of?", "Expressionism", ["Cubism", "Pop Art", "Rococo"], "Munch is seen as a pioneer of Expressionism."),
+    F("How many versions of The Scream did Munch make?", "four", ["one", "two", "ten"], "Munch made four versions of The Scream in paint and pastel."),
+    F("In which Oslo museum are many Munch works kept?", "MUNCH", ["Nasjonalmuseet", "Astrup Fearnley", "Vigeland"], "Many of his works are kept at the MUNCH museum in Oslo."),
+  ]),
+  T('notre-dame', 'Notre-Dame de Paris', [
+    F("In which city is Notre-Dame cathedral?", "Paris", ["Lyon", "Rome", "Brussels"], "Notre-Dame cathedral stands in Paris."),
+    F("What does Notre-Dame mean?", "Our Lady", ["Holy Church", "Great Bell", "High Tower"], "Notre-Dame means Our Lady."),
+    F("On which island does Notre-Dame stand?", "Île de la Cité", ["Île Saint-Louis", "Corsica", "Île aux Cygnes"], "Notre-Dame stands on the Île de la Cité."),
+    F("Which Victor Hugo hero rings Notre-Dame's bells?", "Quasimodo", ["Jean Valjean", "Javert", "Frollo"], "In Hugo's novel, Quasimodo rings the bells."),
+    F("What badly damaged Notre-Dame in 2019?", "a fire", ["an earthquake", "a flood", "a bomb"], "In 2019 a fire destroyed its spire and roof."),
+    F("What are the stone creatures that drain water from the roof called?", "gargoyles", ["chimeras", "griffins", "cherubs"], "Its gargoyles drain rainwater from the roof."),
+  ]),
+  T('channel-tunnel', 'The Channel Tunnel', [
+    F("Which two countries does the Channel Tunnel link?", "England and France", ["France and Spain", "England and Ireland", "France and Belgium"], "The tunnel links England and France."),
+    F("In which year did the Channel Tunnel open?", "1994", ["1974", "1984", "2004"], "The Channel Tunnel opened in 1994."),
+    F("What is the Channel Tunnel's nickname?", "Chunnel", ["Tubey", "Big Dig", "Underway"], "People nicknamed it the Chunnel."),
+    F("Which high-speed train runs through the tunnel to Paris?", "Eurostar", ["TGV only", "Thalys", "ICE"], "The Eurostar runs through it to Paris and Brussels."),
+    F("Which English town is near the tunnel's entrance?", "Folkestone", ["Dover", "Brighton", "Hastings"], "The English portal is near Folkestone."),
+    F("What record does the tunnel hold?", "longest undersea section", ["deepest tunnel", "oldest tunnel", "widest tunnel"], "It has the world's longest undersea section of any tunnel."),
+  ]),
+  T('ottoman-empire', 'The Ottoman Empire', [
+    F("Which modern country was the heart of the Ottoman Empire?", "Turkey", ["Greece", "Iran", "Egypt"], "Modern Turkey was its heart."),
+    F("Which city did the Ottomans capture in 1453?", "Constantinople", ["Vienna", "Rome", "Athens"], "The Ottomans captured Constantinople in 1453."),
+    F("What was the Ottoman ruler called?", "Sultan", ["Pharaoh", "Tsar", "Shogun"], "The Ottoman ruler was called the Sultan."),
+    F("Which sultan was called the Magnificent?", "Suleiman", ["Mehmed", "Selim", "Osman"], "Suleiman was known as the Magnificent."),
+    F("Which Istanbul palace was the sultans' home?", "Topkapı Palace", ["Versailles", "Alhambra", "Hofburg"], "The sultans lived in Topkapı Palace."),
+    F("Which elite Ottoman soldiers were recruited as boys?", "Janissaries", ["Mamluks", "Cossacks", "Hussars"], "The Janissaries were recruited as boys."),
+  ]),
+  T('gorillas', 'Gorillas', [
+    F("Which continent do wild gorillas live on?", "Africa", ["Asia", "South America", "Australia"], "Wild gorillas live in Africa."),
+    F("What is an adult male gorilla called?", "silverback", ["alpha", "bull", "greyback"], "An adult male is called a silverback."),
+    F("What do gorillas mostly eat?", "plants", ["meat", "fish", "insects only"], "Gorillas mostly eat plants."),
+    F("Which scientist studied mountain gorillas in Rwanda?", "Dian Fossey", ["Jane Goodall", "Biruté Galdikas", "Rachel Carson"], "Dian Fossey studied mountain gorillas."),
+    F("Which famous gorilla learned sign language?", "Koko", ["Harambe", "Bokito", "Kong"], "Koko learned sign language."),
+    F("What is a gorilla family group called?", "a troop", ["a pack", "a pride", "a herd"], "A gorilla family lives in a troop."),
+  ]),
+  T('bread', 'Bread', [
+    F("What makes bread dough rise?", "yeast", ["salt", "sugar", "milk"], "Dough rises thanks to yeast."),
+    F("Which long French bread is famous?", "baguette", ["focaccia", "naan", "bagel"], "The baguette is a famous French bread."),
+    F("Which flat Indian bread is baked in a tandoor?", "naan", ["roti", "pita", "tortilla"], "Flat naan is baked in a tandoor oven."),
+    F("Which Italian bread is flat and topped with olive oil?", "focaccia", ["ciabatta", "grissini", "panettone"], "Italian focaccia is flat and topped with olive oil."),
+    F("What is bread made from fermented flour and water starter called?", "sourdough", ["soda bread", "rye", "brioche"], "Bread called sourdough uses a starter of flour and water."),
+    F("Which ancient people are credited with the first raised bread?", "Egyptians", ["Romans", "Greeks", "Vikings"], "Ancient Egyptians are credited with the first raised bread."),
+  ]),
+  T('postage-stamps', 'Postage Stamps', [
+    F("What was the world's first postage stamp called?", "Penny Black", ["Blue Mauritius", "Red Penny", "Inverted Jenny"], "The first stamp was the Penny Black."),
+    F("In which country was the first stamp issued?", "Britain", ["France", "USA", "Germany"], "The first stamp was issued in Britain."),
+    F("Whose head was on the first stamp?", "Queen Victoria", ["King George III", "Queen Elizabeth I", "Prince Albert"], "The Penny Black showed Queen Victoria."),
+    F("What is stamp collecting called?", "philately", ["numismatics", "vexillology", "cartography"], "Stamp collecting is called philately."),
+    F("Who proposed the first postage stamp?", "Rowland Hill", ["Isaac Pitman", "Charles Babbage", "Robert Peel"], "Rowland Hill proposed the first stamp."),
+    F("Which US stamp shows an upside-down plane?", "Inverted Jenny", ["Penny Black", "Blue Mauritius", "Z Grill"], "The Inverted Jenny shows an upside-down plane."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('saint-saens', 'Camille Saint-Saëns', [
+    F("Which country was Camille Saint-Saëns from?", "France", ["Belgium", "Germany", "Italy"], "Saint-Saëns was from France."),
+    F("Which Saint-Saëns suite features many animals?", "Carnival of the Animals", ["Peter and the Wolf", "The Firebird", "Pictures at an Exhibition"], "His Carnival of the Animals features them."),
+    F("Which graceful bird is the cello solo in that suite?", "The Swan", ["The Cuckoo", "The Hen", "The Peacock"], "The cello plays The Swan."),
+    F("Which giant instrument stars in his Symphony No. 3?", "organ", ["harp", "piano", "tuba"], "It is nicknamed for the organ."),
+    F("Which pig film used his Symphony No. 3 theme?", "Babe", ["Shrek", "Up", "Bambi"], "The film Babe used it."),
+    F("What did Saint-Saëns forbid during his lifetime?", "publishing Carnival", ["playing organ", "recording", "travel"], "He forbade publishing Carnival while alive."),
+  ]),
+  T('oasis-britpop', 'Oasis and Britpop', [
+    F("Which brothers led Oasis?", "Liam and Noel Gallagher", ["Ray and Dave Davies", "Tom and Ed", "Jim and William Reid"], "Liam and Noel Gallagher led Oasis."),
+    F("Which English city are Oasis from?", "Manchester", ["London", "Liverpool", "Leeds"], "Oasis are from Manchester."),
+    F("Which Oasis song says maybe you're gonna be the one that saves me?", "Wonderwall", ["Don't Look Back in Anger", "Champagne Supernova", "Live Forever"], "Wonderwall has that line."),
+    F("Which band was Oasis's Britpop rival?", "Blur", ["Pulp", "Suede", "Radiohead"], "Their rivals were Blur."),
+    F("Which 1996 venue hosted Oasis for 250,000 fans?", "Knebworth", ["Wembley", "Glastonbury", "Hyde Park"], "They played Knebworth."),
+    F("In which year did Oasis reunite for a world tour?", "2025", ["2015", "2020", "2010"], "Oasis reunited in 2025."),
+  ]),
+  T('balalaika', 'The Balalaika', [
+    F("Which country is the balalaika from?", "Russia", ["Ukraine", "Poland", "Hungary"], "The balalaika is from Russia."),
+    F("What shape is the balalaika's body?", "triangular", ["round", "square", "oval"], "Its body is triangular."),
+    F("How many strings does a balalaika have?", "three", ["four", "six", "two"], "It has three strings."),
+    F("Who founded the first balalaika orchestra?", "Vasily Andreyev", ["Pyotr Tchaikovsky", "Igor Stravinsky", "Sergei Rachmaninoff"], "Vasily Andreyev founded it."),
+    F("Which rounder cousin of the balalaika has a bowl back?", "domra", ["sitar", "oud", "lute"], "The domra is its rounder cousin."),
+    F("Which giant size of balalaika rests on the floor?", "contrabass", ["prima", "sekunda", "alto"], "The huge contrabass rests on a spike."),
+  ]),
+  T('cumbia', 'Cumbia', [
+    F("Which country is cumbia from?", "Colombia", ["Mexico", "Peru", "Cuba"], "Cumbia began in Colombia."),
+    F("Which coast of Colombia gave birth to cumbia?", "Caribbean", ["Pacific", "Andes", "Amazon"], "It began on the Caribbean coast."),
+    F("Which three cultures blended to make cumbia?", "African, Native, Spanish", ["French and German", "Italian and Irish", "Chinese and Arab"], "It blended African, Native, Spanish roots."),
+    F("Which flute is used in traditional cumbia?", "gaita", ["pan flute", "recorder", "piccolo"], "The gaita flute plays in cumbia."),
+    F("Which Mexican-American singer popularized cumbia in the USA?", "Selena", ["Shakira", "Gloria Estefan", "Thalía"], "Selena popularized it."),
+    F("Which country's chicha music grew from cumbia?", "Peru", ["Chile", "Spain", "Brazil"], "Chicha grew from cumbia in Peru."),
+  ]),
+  T('hot-100', "The Billboard Hot 100's History", [
+    F("In which year did the Billboard Hot 100 start?", "1958", ["1938", "1968", "1978"], "The Hot 100 began in 1958."),
+    F("Which song was the first Hot 100 number one?", "Poor Little Fool", ["Hound Dog", "Johnny B. Goode", "Peggy Sue"], "Poor Little Fool by Ricky Nelson was first."),
+    F("Which band has the most Hot 100 number ones?", "the Beatles", ["the Rolling Stones", "the Supremes", "Queen"], "The record belongs to the Beatles."),
+    F("Which song spent 19 weeks at number one in 2019?", "Old Town Road", ["Despacito", "Shape of You", "Uptown Funk"], "Old Town Road spent 19 weeks there."),
+    F("Which streams started counting toward the Hot 100 in 2012?", "on-demand streams", ["radio only", "vinyl", "cassettes"], "Plays from on-demand streams began counting."),
+    F("Which singer has had the most Hot 100 entries for a woman?", "Taylor Swift", ["Dolly Parton", "Madonna", "Aretha Franklin"], "Among women, Taylor Swift leads."),
+  ]),
+  T('beyonce', 'Beyoncé', [
+    F("Which girl group did Beyoncé start in?", "Destiny's Child", ["TLC", "En Vogue", "Spice Girls"], "She started in Destiny's Child."),
+    F("Which US city is Beyoncé from?", "Houston", ["Atlanta", "New York", "Chicago"], "Beyoncé is from Houston."),
+    F("What is Beyoncé's fan base called?", "the Beyhive", ["the Bey Army", "Little Monsters", "Swifties"], "Fans are called the Beyhive."),
+    F("Which song says if you liked it you should have put a ring on it?", "Single Ladies", ["Halo", "Crazy in Love", "Irreplaceable"], "Single Ladies says it."),
+    F("Which country album did Beyoncé release in 2024?", "Cowboy Carter", ["Renaissance", "Lemonade", "4"], "She released Cowboy Carter."),
+    F("Who holds the record for most Grammy wins?", "Beyoncé", ["Taylor Swift", "Quincy Jones", "Georg Solti"], "The record holder is Beyoncé."),
+  ]),
+  T('a-cappella', 'A Cappella', [
+    F("What does a cappella singing leave out?", "instruments", ["words", "melody", "harmony"], "It is sung without instruments."),
+    F("What does a cappella mean in Italian?", "in the chapel style", ["with voices", "without music", "in the street"], "It means in the chapel style."),
+    F("Which film franchise made college a cappella famous?", "Pitch Perfect", ["Glee", "Sister Act", "High School Musical"], "Pitch Perfect made it famous."),
+    F("Which group had a hit with The Lion Sleeps Tonight?", "The Tokens", ["Pentatonix", "The Beach Boys", "The Platters"], "The Tokens had the hit."),
+    F("What is vocal percussion called?", "beatboxing", ["scatting", "humming", "yodeling"], "Vocal drumming is beatboxing."),
+    F("Which group won The Sing-Off and became YouTube stars?", "Pentatonix", ["Straight No Chaser", "Home Free", "Take 6"], "Pentatonix won The Sing-Off."),
+  ]),
+];

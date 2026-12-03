@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('dvorak', 'Antonín Dvořák', [
+    F("Which country was Antonín Dvořák from?", "Bohemia", ["Poland", "Hungary", "Austria"], "Dvořák came from Bohemia, now Czechia."),
+    F("Which Dvořák symphony was written in America?", "New World Symphony", ["Pastoral Symphony", "Eroica", "Jupiter"], "He wrote the New World Symphony in America."),
+    F("Which Dvořák dances were a huge hit?", "Slavonic Dances", ["Hungarian Dances", "Polish Dances", "Russian Dances"], "His Slavonic Dances were a hit."),
+    F("Which Iowa town did Dvořák spend a summer in?", "Spillville", ["Des Moines", "Ames", "Dubuque"], "He spent a summer in Spillville."),
+    F("Which hobby was Dvořák obsessed with?", "trains", ["chess", "fishing", "painting"], "He loved trains."),
+    F("Which German composer championed young Dvořák?", "Johannes Brahms", ["Richard Wagner", "Franz Liszt", "Gustav Mahler"], "Johannes Brahms helped launch him."),
+  ]),
+  T('coldplay', 'Coldplay', [
+    F("Who is Coldplay's lead singer?", "Chris Martin", ["Thom Yorke", "Bono", "Brandon Flowers"], "Chris Martin is Coldplay's singer."),
+    F("Which Coldplay song says look at the stars?", "Yellow", ["Clocks", "Fix You", "Paradise"], "Yellow says look at the stars."),
+    F("Which Coldplay song has a famous piano riff and mentions clocks?", "Clocks", ["Yellow", "Trouble", "Speed of Sound"], "Clocks has that piano riff."),
+    F("Which London university did Coldplay meet at?", "UCL", ["Oxford", "Cambridge", "LSE"], "They met at UCL."),
+    F("Which song about a fallen king begins I used to rule the world?", "Viva la Vida", ["Paradise", "Fix You", "Magic"], "Viva la Vida opens that way."),
+    F("What do fans wear that light up at Coldplay concerts?", "wristbands", ["hats", "glasses", "rings"], "Glowing wristbands light the crowd."),
+  ]),
+  T('mandolin', 'The Mandolin', [
+    F("Which country did the mandolin come from?", "Italy", ["Spain", "Greece", "Ireland"], "The mandolin came from Italy."),
+    F("How many strings does a typical mandolin have?", "eight", ["four", "six", "twelve"], "A mandolin has eight strings in pairs."),
+    F("What fruit is the mandolin's bowl-back shape compared to?", "a pear", ["a lemon", "a grape", "an apple"], "Its body is shaped like a pear."),
+    F("Which American genre made the mandolin famous?", "bluegrass", ["jazz", "blues", "disco"], "It shines in bluegrass bands."),
+    F("Who is called the father of bluegrass mandolin?", "Bill Monroe", ["Earl Scruggs", "Chet Atkins", "Doc Watson"], "Bill Monroe is the father of bluegrass."),
+    F("Which R.E.M. hit has a mandolin riff?", "Losing My Religion", ["Everybody Hurts", "Man on the Moon", "Imitation of Life"], "Losing My Religion uses a mandolin."),
+  ]),
+  T('fela-kuti', 'Afrobeat and Fela Kuti', [
+    F("Which country was Fela Kuti from?", "Nigeria", ["Ghana", "Kenya", "Senegal"], "Fela Kuti was from Nigeria."),
+    F("Which genre did Fela pioneer?", "Afrobeat", ["reggae", "highlife", "juju"], "Fela pioneered Afrobeat."),
+    F("Which instrument did Fela mainly play?", "saxophone", ["guitar", "drums", "violin"], "Fela played saxophone."),
+    F("What did Fela call his independent commune?", "Kalakuta Republic", ["Afrika Shrine", "Lagos Free", "Fela Land"], "He declared the Kalakuta Republic."),
+    F("Which drummer co-created Afrobeat with Fela?", "Tony Allen", ["Ginger Baker", "Max Roach", "Babatunde Olatunji"], "Tony Allen co-created it."),
+    F("Which Fela song mocks soldiers as zombies?", "Zombie", ["Lady", "Shakara", "Water No Get Enemy"], "Zombie mocks soldiers."),
+  ]),
+  T('montreux-jazz', 'Montreux Jazz Festival', [
+    F("Which country holds the Montreux Jazz Festival?", "Switzerland", ["France", "Austria", "Italy"], "Montreux is in Switzerland."),
+    F("Which lake is Montreux on?", "Lake Geneva", ["Lake Como", "Lake Lucerne", "Lake Zurich"], "Montreux sits on Lake Geneva."),
+    F("Which song is about a casino fire at Montreux?", "Smoke on the Water", ["Highway Star", "Child in Time", "Hush"], "Smoke on the Water tells of the fire."),
+    F("Which band wrote Smoke on the Water?", "Deep Purple", ["Led Zeppelin", "Black Sabbath", "Queen"], "Deep Purple wrote it."),
+    F("Who founded the Montreux Jazz Festival?", "Claude Nobs", ["Quincy Jones", "Miles Davis", "George Wein"], "Claude Nobs founded it."),
+    F("Which Queen singer's statue stands in Montreux?", "Freddie Mercury", ["Brian May", "Roger Taylor", "John Deacon"], "A Freddie Mercury statue stands there."),
+  ]),
+  T('celine-dion', 'Celine Dion', [
+    F("Which Canadian province is Celine Dion from?", "Quebec", ["Ontario", "Alberta", "Manitoba"], "Celine Dion is from Quebec."),
+    F("Which Titanic song did Dion sing?", "My Heart Will Go On", ["Because You Loved Me", "The Power of Love", "Beauty and the Beast"], "She sang My Heart Will Go On."),
+    F("Which contest did Dion win for Switzerland in 1988?", "Eurovision", ["Star Search", "American Idol", "The Voice"], "She won Eurovision for Switzerland."),
+    F("Which language did Dion first record in?", "French", ["English", "Spanish", "Italian"], "She first recorded in French."),
+    F("In which city did Dion hold a long residency?", "Las Vegas", ["Paris", "Montreal", "London"], "She held a residency in Las Vegas."),
+    F("At which 2024 Olympic opening did Dion sing from the Eiffel Tower?", "Paris 2024", ["Tokyo 2020", "London 2012", "Rio 2016"], "She sang at Paris 2024."),
+  ]),
+  T('barbershop', 'Barbershop Quartets', [
+    F("How many singers are in a barbershop quartet?", "four", ["three", "five", "six"], "A quartet has four singers."),
+    F("Is barbershop sung with instruments?", "no, a cappella", ["yes, piano", "yes, banjo", "yes, drums"], "Barbershop is no, a cappella."),
+    F("Which part sings the melody in barbershop?", "the lead", ["the tenor", "the bass", "the baritone"], "The melody belongs to the lead."),
+    F("Which hat do barbershop singers often wear?", "straw boater", ["top hat", "fedora", "beret"], "They often wear a straw boater."),
+    F("What is the ringing extra tone from perfect chords called?", "overtone", ["undertone", "echo", "harmonic minor"], "A ringing overtone seems to appear."),
+    F("Which country did barbershop singing develop in?", "USA", ["UK", "Italy", "Germany"], "It developed in the USA."),
+  ]),
+];

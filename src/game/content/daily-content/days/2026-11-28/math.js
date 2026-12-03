@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('induction', 'Mathematical Induction', [
+    F("Which toy is the classic picture of induction?", "falling dominoes", ["a spinning top", "a yo-yo", "building blocks"], "It is like falling dominoes."),
+    F("What is the first step of an induction proof called?", "base case", ["final case", "top case", "end step"], "The first step is the base case."),
+    F("What is the second step called?", "inductive step", ["closing step", "proof step", "loop step"], "Next comes the inductive step."),
+    F("Which French mathematician used induction for his triangle?", "Blaise Pascal", ["René Descartes", "Pierre de Fermat", "Joseph Fourier"], "Blaise Pascal used it."),
+    F("Which numbers does induction usually prove things about?", "natural numbers", ["fractions", "negatives", "irrationals"], "It is used on natural numbers."),
+    F("Who named the method mathematical induction?", "Augustus De Morgan", ["George Boole", "Charles Babbage", "Bertrand Russell"], "Augustus De Morgan named it."),
+  ]),
+  T('viete', 'François Viète', [
+    F("Which country was François Viète from?", "France", ["Italy", "Spain", "Netherlands"], "Viète was from France."),
+    F("What did Viète use letters for in algebra?", "unknowns and constants", ["page numbers", "angles only", "decoration"], "He used letters for unknowns and constants."),
+    F("Which king did Viète serve as a codebreaker?", "Henry IV", ["Louis XIV", "Francis I", "Charles IX"], "He served Henry IV."),
+    F("Whose secret code did Viète break?", "Spain's", ["England's", "Venice's", "Rome's"], "He broke Spain's code."),
+    F("What did Spain claim Viète used to break the code?", "sorcery", ["bribery", "spies", "luck"], "Spain claimed sorcery."),
+    F("What was Viète's day job?", "lawyer", ["priest", "doctor", "soldier"], "He was a lawyer."),
+  ]),
+  T('nash', 'John Nash', [
+    F("Which concept in game theory is named after John Nash?", "Nash equilibrium", ["Nash paradox", "Nash ratio", "Nash limit"], "It is the Nash equilibrium."),
+    F("Which film told Nash's life story?", "A Beautiful Mind", ["Good Will Hunting", "The Imitation Game", "Pi"], "A Beautiful Mind told it."),
+    F("Who played Nash in the film?", "Russell Crowe", ["Matt Damon", "Tom Hanks", "Sean Penn"], "Russell Crowe played Nash."),
+    F("Which Nobel did Nash win in 1994?", "Economics", ["Physics", "Peace", "Chemistry"], "He shared the 1994 Nobel in Economics."),
+    F("Which other top math prize did Nash win in 2015?", "Abel Prize", ["Fields Medal", "Wolf Prize", "Turing Award"], "He won the Abel Prize."),
+    F("Which university was Nash linked to most?", "Princeton", ["Harvard", "MIT", "Yale"], "He was linked to Princeton."),
+  ]),
+  T('grahams-number', "Graham's Number", [
+    F("What is Graham's number famous for?", "being enormous", ["being prime", "being negative", "being zero"], "It is famous for being enormous."),
+    F("Who is Graham's number named after?", "Ronald Graham", ["Graham Bell", "Graham Greene", "Graham Hill"], "It honors Ronald Graham."),
+    F("Which notation is used to write Graham's number?", "up-arrow notation", ["Roman numerals", "binary", "decimals"], "It uses up-arrow notation."),
+    F("Who invented the up-arrow notation?", "Donald Knuth", ["Alan Turing", "John Conway", "Paul Erdős"], "Donald Knuth invented it."),
+    F("What is the last digit of Graham's number?", "7", ["0", "1", "unknown"], "Its last digit is known: 7."),
+    F("Which record book once listed it as the largest number used in a proof?", "Guinness", ["Ripley's", "Wisden", "Britannica"], "Guinness listed it."),
+  ]),
+  T('leap-years', 'Leap Years', [
+    F("How many days are in a leap year?", "366", ["364", "365", "367"], "A leap year has 366 days."),
+    F("Which date is added in a leap year?", "February 29", ["December 32", "January 0", "June 31"], "February 29 is added."),
+    F("Was 1900 a leap year?", "no", ["yes", "sometimes", "only in Britain"], "By the century rule, 1900 was not."),
+    F("Which rule makes 2000 a leap year despite being a century?", "divisible by 400", ["divisible by 3", "an even year", "a royal decree"], "It is divisible by 400."),
+    F("What is someone born on February 29 called?", "a leapling", ["a jumper", "a skipper", "a hopper"], "They are called a leapling."),
+    F("Why do we need leap years?", "a year is ~365.25 days", ["for holidays", "for the Moon", "tradition"], "They exist because a year is ~365.25 days."),
+  ]),
+  T('brachistochrone', 'The Brachistochrone', [
+    F("What does brachistochrone mean in Greek?", "shortest time", ["longest path", "fast slide", "curved line"], "It means shortest time."),
+    F("Which curve gives the fastest slide between two points?", "cycloid", ["straight line", "circle", "parabola"], "The fastest is a cycloid."),
+    F("Who posed the brachistochrone challenge in 1696?", "Johann Bernoulli", ["Isaac Newton", "Leibniz", "Euler"], "Johann Bernoulli posed it."),
+    F("Who solved it anonymously in one night?", "Isaac Newton", ["Leibniz", "Huygens", "Jakob Bernoulli"], "Isaac Newton solved it overnight."),
+    F("What did Bernoulli say about the anonymous answer?", "the lion by its claw", ["the bird by its song", "the man by his hat", "the fox by its tail"], "He knew the lion by its claw."),
+    F("Why is a straight line not fastest?", "too little early speed", ["too long", "too steep", "friction"], "It gives too little early speed."),
+  ]),
+  T('happy-numbers', 'Happy Numbers', [
+    F("What happens when you sum the squares of a happy number's digits repeatedly?", "you reach 1", ["you reach 0", "you reach 9", "it doubles"], "Eventually you reach 1."),
+    F("Is 10 a happy number?", "yes", ["no", "half", "unknown"], "Since 1 squared plus 0 is 1, yes."),
+    F("What is the smallest happy number above 1?", "7", ["2", "3", "5"], "The smallest is 7."),
+    F("What are numbers that are not happy called?", "unhappy", ["sad", "grumpy", "lonely"], "The rest are called unhappy."),
+    F("Which number do unhappy numbers always loop through?", "4", ["1", "0", "9"], "Unhappy numbers loop through 4."),
+    F("Which Doctor Who episode mentions happy primes?", "42", ["Blink", "Midnight", "Heaven Sent"], "The episode 42 mentions them."),
+  ]),
+];

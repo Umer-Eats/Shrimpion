@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('russian-words', 'Words from Russian', [
+    F("Which Russian word for a satellite entered English in 1957?", "sputnik", ["cosmos", "mir", "soyuz"], "The first satellite, Sputnik, gave us sputnik as a word."),
+    F("Which Russian word means a ruler, later used for any boss?", "tsar", ["khan", "emir", "shah"], "Any powerful boss can be a tsar."),
+    F("Which Russian word for openness was a 1980s policy?", "glasnost", ["perestroika", "dacha", "pogrom"], "Gorbachev's openness was glasnost."),
+    F("Which Russian country cottage word is used in English?", "dacha", ["izba", "kremlin", "steppe"], "A Russian summer house is a dacha."),
+    F("Which grassy plain word came from Russian?", "steppe", ["prairie", "savanna", "pampas"], "Grassy plains are called steppe."),
+    F("Which Russian word for restructuring went with glasnost?", "perestroika", ["sputnik", "troika", "babushka"], "Restructuring was perestroika."),
+  ]),
+  T('number-words', 'Number Words', [
+    F("Which word means a group of twenty?", "score", ["gross", "dozen", "ream"], "Lincoln's Gettysburg phrase used score to mean 20."),
+    F("Which word for a million millions is used in the US?", "trillion", ["billion", "zillion", "milliard"], "A million millions is a trillion."),
+    F("Which number is named googol?", "10 to the 100", ["a million", "a billion", "infinity"], "A googol is 10 to the 100."),
+    F("Which company name came from a misspelling of googol?", "Google", ["Yahoo", "Amazon", "Bing"], "The founders misspelled it as Google."),
+    F("What does the prefix kilo mean?", "thousand", ["hundred", "million", "ten"], "Kilo means a thousand."),
+    F("Which language gives English its word eleven, meaning one left?", "Old English", ["Latin", "Greek", "French"], "In Old English, eleven meant one left over."),
+  ]),
+  T('indo-european', 'The Indo-European Family', [
+    F("Which huge language family includes English and Hindi?", "Indo-European", ["Afro-Asiatic", "Uralic", "Sino-Tibetan"], "English and Hindi are Indo-European."),
+    F("Which British judge noticed Sanskrit's link to Greek and Latin in 1786?", "William Jones", ["Samuel Johnson", "Max Müller", "Jacob Grimm"], "William Jones noticed the link."),
+    F("What is the reconstructed ancestor language called?", "Proto-Indo-European", ["Old Sanskrit", "Ur-Latin", "Babylonian"], "The ancestor is Proto-Indo-European."),
+    F("Which ancient Indian language is a key member?", "Sanskrit", ["Tamil", "Telugu", "Pali only"], "Sanskrit is a key member."),
+    F("Which European language is NOT Indo-European?", "Basque", ["Greek", "Welsh", "Polish"], "Basque is unrelated to its neighbors."),
+    F("Latin pater is a cousin of which English family word?", "father", ["mother", "brother", "son"], "Latin pater and English father are cousins."),
+  ]),
+  T('grimms-law', "Grimm's Law", [
+    F("Which famous fairy-tale brother described Grimm's Law?", "Jacob Grimm", ["Wilhelm Grimm", "Hans Andersen", "Charles Perrault"], "Jacob Grimm described it."),
+    F("Which language family's sound shifts does Grimm's Law explain?", "Germanic", ["Romance", "Slavic", "Celtic"], "It explains Germanic sound shifts."),
+    F("Latin p often became which sound in English?", "f", ["b", "t", "k"], "So p became an f sound."),
+    F("Latin pisces matches which English word?", "fish", ["pig", "peace", "pie"], "Pisces and fish show the shift."),
+    F("Latin tres matches which English word?", "three", ["two", "thirst", "trust"], "Tres and three show t to th."),
+    F("Which Danish linguist noticed the pattern before Grimm?", "Rasmus Rask", ["Karl Verner", "Otto Jespersen", "Hans Ørsted"], "Rasmus Rask spotted it earlier."),
+  ]),
+  T('colour-words', 'Colour Words', [
+    F("Which color word comes from an Arabic word for a fruit?", "orange", ["lemon", "lime", "peach"], "The fruit gave its name to orange."),
+    F("Before orange was a word, what did English call that color?", "yellow-red", ["gold", "amber", "rust"], "People said yellow-red."),
+    F("Which color is named after a flower of the pink family?", "pink", ["rose", "lilac", "violet"], "The flower pink gave the color its name."),
+    F("Which color is named after a Tyrian sea snail dye?", "purple", ["crimson", "indigo", "teal"], "Snails gave purple dye."),
+    F("Which researchers studied color word order across languages?", "Berlin and Kay", ["Grimm and Rask", "Watson and Crick", "Lewis and Clark"], "Berlin and Kay mapped color words."),
+    F("Which language has two words for light and dark blue?", "Russian", ["English", "French", "Spanish"], "Russian splits blue into goluboy and siniy."),
+  ]),
+  T('hebrew-revival', 'Hebrew Revival', [
+    F("Which language was revived as an everyday tongue in modern times?", "Hebrew", ["Latin", "Sanskrit", "Coptic"], "Hebrew was revived for daily life."),
+    F("Who is called the father of modern Hebrew?", "Eliezer Ben-Yehuda", ["Theodor Herzl", "David Ben-Gurion", "Chaim Weizmann"], "Eliezer Ben-Yehuda revived it."),
+    F("What did Ben-Yehuda do at home to revive Hebrew?", "spoke only Hebrew", ["banned books", "sang daily", "wrote poems"], "His family spoke only Hebrew."),
+    F("What did Ben-Yehuda compile for new words?", "a dictionary", ["a bible", "a map", "a song"], "He compiled a dictionary."),
+    F("Which direction is Hebrew written?", "right to left", ["left to right", "top to bottom", "in circles"], "Hebrew is written right to left."),
+    F("Which country uses modern Hebrew as an official language?", "Israel", ["Jordan", "Egypt", "Lebanon"], "It is an official language of Israel."),
+  ]),
+  T('sports-words', 'Sports Word Origins', [
+    F("Which tennis score may come from French for egg?", "love", ["deuce", "ace", "let"], "Zero is love, perhaps from l'oeuf."),
+    F("Which golf word comes from a Scottish word for a sand dune?", "links", ["bunker", "fairway", "green"], "Seaside courses are links."),
+    F("Which word for a tied tennis score comes from French for two?", "deuce", ["love", "advantage", "set"], "A tie at 40 is deuce."),
+    F("Which sport's name came from a slang shortening of association?", "soccer", ["rugby", "cricket", "hockey"], "Association football became soccer."),
+    F("Which word for a sports fan came from a word for wild zealots?", "fanatic", ["supporter", "rooter", "ultra"], "Fans were once each a fanatic."),
+    F("Which golf score means one under par, from American slang for excellent?", "birdie", ["eagle", "bogey", "albatross"], "A bird meant excellent, giving birdie."),
+  ]),
+];

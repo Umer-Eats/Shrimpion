@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('seven-continents', 'The Seven Continents', [
+    F("What is the largest continent by area?", "Asia", ["Africa", "North America", "Europe"], "Asia is the largest continent by both area and population."),
+    F("Which landmass is usually counted as the smallest continent?", "Australia", ["Europe", "Antarctica", "South America"], "Australia is usually counted as the smallest continent."),
+    F("Which continent has no permanent human residents?", "Antarctica", ["Australia", "Europe", "South America"], "Antarctica is the only continent with no permanent human residents."),
+    F("Which continent has the most countries?", "Africa", ["Asia", "Europe", "South America"], "Africa has more countries than any other continent, with 54."),
+    F("Which supercontinent began breaking apart about 200 million years ago?", "Pangaea", ["Gondwana", "Laurasia", "Rodinia"], "The supercontinent Pangaea began breaking apart about 200 million years ago."),
+    F("What is the mostly submerged continent around New Zealand called?", "Zealandia", ["Lemuria", "Sundaland", "Mu"], "Zealandia is a mostly submerged continent, and New Zealand is one of its few parts above water."),
+  ]),
+  T('mississippi', 'The Mississippi River', [
+    F("Which jazz-famous city sits near the mouth of the Mississippi?", "New Orleans", ["Memphis", "St. Louis", "Baton Rouge"], "New Orleans, home of the French Quarter, sits near the mouth of the Mississippi."),
+    F("Which long river joins the Mississippi just north of St. Louis?", "Missouri", ["Ohio", "Arkansas", "Tennessee"], "The Missouri River joins the Mississippi just north of St. Louis."),
+    F("Which Minnesota lake is the Mississippi's traditional source?", "Lake Itasca", ["Lake Superior", "Red Lake", "Leech Lake"], "The Mississippi starts as a small stream flowing out of Lake Itasca in Minnesota."),
+    F("Which tributary adds more water to the Mississippi than the longer Missouri?", "Ohio River", ["Arkansas River", "Red River", "Illinois River"], "The Ohio River delivers more water to the Mississippi than the longer Missouri does."),
+    F("Which Missouri river town was Mark Twain's boyhood home?", "Hannibal", ["Cairo", "Natchez", "Vicksburg"], "Mark Twain grew up in Hannibal, Missouri, a river town on the Mississippi."),
+    F("In which year did the Great Mississippi Flood displace hundreds of thousands of people?", "1927", ["1889", "1937", "1965"], "The Great Mississippi Flood of 1927 displaced hundreds of thousands of people along the lower river."),
+  ]),
+  T('venice', 'Venice', [
+    F("What are the long, black rowing boats of Venice called?", "gondolas", ["punts", "sampans", "feluccas"], "Gondoliers steer black gondolas through the canals of Venice."),
+    F("What is the main S-shaped waterway through Venice called?", "Grand Canal", ["Canal Royal", "Great Lagoon", "Canale Maggiore"], "The Grand Canal snakes through the center of Venice in a reversed S shape."),
+    F("Which stone bridge is the oldest crossing of the Grand Canal?", "Rialto Bridge", ["Bridge of Sighs", "Accademia Bridge", "Ponte degli Scalzi"], "The Rialto Bridge, finished in 1591, is the oldest crossing of the Grand Canal."),
+    F("Which Venetian island is famous for glassmaking?", "Murano", ["Burano", "Torcello", "Giudecca"], "Murano has been the center of Venetian glassmaking since 1291."),
+    F("What do Venetians call the seasonal high tides that flood the city?", "acqua alta", ["bora", "sirocco", "maremoto"], "Seasonal high tides called acqua alta regularly flood the lowest squares of Venice."),
+    F("What is the system of mobile gates that shuts out high tides from the Venetian lagoon?", "MOSE", ["DIGA", "ARGO", "ATLAS"], "The MOSE system of mobile gates rises from the seabed to shut out high tides."),
+  ]),
+  T('himalayas', 'The Himalayas', [
+    F("Which people of Nepal are famed as Himalayan mountain guides?", "Sherpa", ["Gurkha", "Tamang", "Bhotia"], "The Sherpa people of Nepal are famed as Himalayan mountain guides."),
+    F("What does the name Himalaya mean in Sanskrit?", "abode of snow", ["roof of the world", "land of gods", "home of clouds"], "Himalaya comes from Sanskrit words meaning abode of snow."),
+    F("Which tectonic plate's collision with Asia is pushing up the Himalayas?", "Indian Plate", ["Arabian Plate", "Pacific Plate", "African Plate"], "The Indian Plate's collision with Asia is still pushing the Himalayas higher."),
+    F("Which peak on the Nepal–India border is the highest in the Himalayas after Everest?", "Kangchenjunga", ["Lhotse", "Makalu", "Annapurna"], "Kangchenjunga, on the border of Nepal and India, is the highest Himalayan peak after Everest."),
+    F("Which became the first 8,000-meter peak to be climbed, in 1950?", "Annapurna", ["Nanga Parbat", "Cho Oyu", "Dhaulagiri"], "A French team made Annapurna the first 8,000-meter peak to be climbed, in 1950."),
+    F("Which mountain in Tibet, sacred to several religions, has never been climbed?", "Mount Kailash", ["Nanda Devi", "Shishapangma", "Mount Meru"], "Mount Kailash in Tibet, sacred to several religions, has never been climbed."),
+  ]),
+  T('madagascar', 'Madagascar', [
+    F("Which primates live naturally only on Madagascar?", "lemurs", ["tarsiers", "lorises", "marmosets"], "Madagascar's lemurs are primates found naturally nowhere else."),
+    F("In which ocean does Madagascar lie?", "Indian Ocean", ["Atlantic Ocean", "Pacific Ocean", "Southern Ocean"], "Madagascar lies in the Indian Ocean off the southeast coast of Africa."),
+    F("What is the capital of Madagascar?", "Antananarivo", ["Toamasina", "Mahajanga", "Antsirabe"], "Antananarivo, in the central highlands, is the capital of Madagascar."),
+    F("Which giant trees line a famous avenue near Morondava?", "baobab", ["acacia", "dragon blood", "kapok"], "A famous avenue near Morondava is lined with giant baobab trees."),
+    F("Which channel separates Madagascar from mainland Africa?", "Mozambique Channel", ["Comoros Channel", "Zanzibar Channel", "Mascarene Strait"], "The Mozambique Channel separates Madagascar from mainland Africa."),
+    F("Which cat-like predator is Madagascar's largest native carnivore?", "fossa", ["civet", "genet", "serval"], "The fossa, a cat-like relative of the mongoose, is Madagascar's largest native predator."),
+  ]),
+  T('strait-of-gibraltar', 'The Strait of Gibraltar', [
+    F("Which two continents does the Strait of Gibraltar divide?", "Europe and Africa", ["Europe and Asia", "Africa and Asia", "Asia and America"], "The Strait of Gibraltar divides Europe and Africa."),
+    F("Which sea does the Strait of Gibraltar connect to the Atlantic?", "Mediterranean Sea", ["Red Sea", "Black Sea", "North Sea"], "The strait links the Mediterranean Sea with the Atlantic Ocean."),
+    F("What did the ancient Greeks call the two headlands at the strait?", "Pillars of Hercules", ["Gates of Hades", "Horns of Atlas", "Teeth of Poseidon"], "The two headlands at the strait were known as the Pillars of Hercules."),
+    F("About how wide is the strait at its narrowest?", "14 kilometers", ["4 kilometers", "40 kilometers", "90 kilometers"], "At its narrowest the strait is about 14 kilometers wide."),
+    F("Gibraltar is named after which commander who landed there in 711?", "Tariq ibn Ziyad", ["Musa ibn Nusayr", "Abd al-Rahman", "Saladin"], "Gibraltar comes from Jabal Tariq, the mountain of Tariq ibn Ziyad, who landed there in 711."),
+    F("Which Spanish city lies on the African shore of the strait?", "Ceuta", ["Tangier", "Tetouan", "Tarifa"], "Ceuta is a Spanish city on the African shore of the strait, facing Gibraltar."),
+  ]),
+  T('landlocked-countries', 'Landlocked Countries', [
+    F("Which is the world's largest landlocked country?", "Kazakhstan", ["Mongolia", "Bolivia", "Chad"], "Kazakhstan is the world's largest landlocked country."),
+    F("Which South American country lost its coast to Chile in the War of the Pacific?", "Bolivia", ["Paraguay", "Peru", "Ecuador"], "Bolivia lost its Pacific coast to Chile in the War of the Pacific."),
+    F("Which landlocked country has Ulaanbaatar, the coldest national capital?", "Mongolia", ["Kazakhstan", "Kyrgyzstan", "Tajikistan"], "Mongolia, wedged between Russia and China, has the coldest national capital, Ulaanbaatar."),
+    F("Which landlocked country is completely surrounded by South Africa?", "Lesotho", ["Eswatini", "Botswana", "Malawi"], "Lesotho is completely surrounded by South Africa."),
+    F("Which is the most populous landlocked country?", "Ethiopia", ["Uganda", "Afghanistan", "Nepal"], "Ethiopia is the world's most populous landlocked country."),
+    F("How many landlocked countries are there in Africa?", "16", ["6", "11", "22"], "Africa has 16 landlocked countries, more than any other continent."),
+  ]),
+];

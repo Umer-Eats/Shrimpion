@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('stanley-cup', 'The Stanley Cup', [
+    F("Which sport's championship trophy is the Stanley Cup?", "ice hockey", ["basketball", "baseball", "lacrosse"], "The Stanley Cup is awarded to the champion of professional ice hockey."),
+    F("Lord Stanley, the Cup's donor, was governor general of which country?", "Canada", ["Australia", "India", "New Zealand"], "Lord Stanley was governor general of Canada when he donated the Cup in 1892."),
+    F("Which team has won the Stanley Cup the most times?", "Montreal Canadiens", ["Toronto Maple Leafs", "Detroit Red Wings", "Boston Bruins"], "The Montreal Canadiens have won the Cup more than any other team."),
+    F("What is engraved on the Stanley Cup?", "players' names", ["city names", "scores", "dates only"], "Unlike most trophies, the Cup has players' names engraved on it."),
+    F("What tradition lets each player spend time with the Cup?", "a day with the Cup", ["a week in a museum", "a parade float", "a photo only"], "Each member of the winning team gets a day with the Cup."),
+    F("Which original bowl did Lord Stanley buy in London?", "a silver punch bowl", ["a gold goblet", "a crystal vase", "a pewter mug"], "The Cup began as a silver punch bowl bought in London for about 10 guineas."),
+  ]),
+  T('wayne-gretzky', 'Wayne Gretzky', [
+    F("Which sport did Wayne Gretzky play?", "ice hockey", ["basketball", "soccer", "baseball"], "Wayne Gretzky is often called the greatest player in ice hockey history."),
+    F("What is Gretzky's nickname?", "The Great One", ["The Rocket", "Mr. Hockey", "Super Mario"], "Gretzky is nicknamed The Great One."),
+    F("Which number did Gretzky wear, now retired across the whole NHL?", "99", ["9", "66", "87"], "Gretzky's number 99 is retired across the entire NHL."),
+    F("For which team did Gretzky win four Stanley Cups?", "Edmonton Oilers", ["Los Angeles Kings", "New York Rangers", "St. Louis Blues"], "Gretzky won four Stanley Cups with the Edmonton Oilers."),
+    F("What was Gretzky's 1988 trade to Los Angeles nicknamed?", "The Trade", ["The Deal", "The Betrayal", "The Swap"], "His 1988 move to Los Angeles is simply called The Trade."),
+    F("How many goals did Gretzky score in one season, a record, in 1981–82?", "92", ["76", "87", "99"], "Gretzky scored 92 goals in the 1981–82 season."),
+  ]),
+  T('kentucky-derby', 'The Kentucky Derby', [
+    F("What sport is the Kentucky Derby?", "horse racing", ["car racing", "rowing", "golf"], "The Kentucky Derby is America's most famous event in horse racing."),
+    F("In which city is the Kentucky Derby run?", "Louisville", ["Lexington", "Frankfort", "Bowling Green"], "The Derby is run at Churchill Downs in Louisville."),
+    F("The Derby is nicknamed the Most Exciting Two what in Sports?", "Minutes", ["Hours", "Miles", "Laps"], "The Derby is nicknamed the Most Exciting Two Minutes in Sports."),
+    F("What flowers are draped over the Derby winner?", "roses", ["lilies", "tulips", "daisies"], "The winner is draped with a blanket of roses."),
+    F("What is the mint drink of the Derby?", "mint julep", ["mojito", "Tom Collins", "sidecar"], "The mint julep is the traditional drink of the Derby."),
+    F("Which horse set the Derby record time in 1973?", "Secretariat", ["Seattle Slew", "Affirmed", "Citation"], "Secretariat set the Derby record in 1973 on his way to the Triple Crown."),
+  ]),
+  T('skiing', 'Skiing', [
+    F("In which country did modern skiing begin as a sport?", "Norway", ["Switzerland", "Austria", "Canada"], "Modern skiing began as a sport in Norway."),
+    F("Which skiing event weaves through closely spaced gates?", "slalom", ["downhill", "biathlon", "ski jumping"], "In the slalom, skiers weave through closely spaced gates."),
+    F("Which winter sport combines skiing and shooting?", "biathlon", ["skeleton", "Nordic combined", "luge"], "The biathlon combines cross-country skiing and rifle shooting."),
+    F("Which mountain lift towed skiers uphill on a bar under the bottom?", "T-bar", ["gondola", "chairlift", "funicular"], "A T-bar lift tows two skiers uphill with a bar behind them."),
+    F("Which Norwegian region gave its name to Telemark skiing?", "Telemark", ["Lapland", "Trondelag", "Svalbard"], "The free-heel turning style is named after Telemark, a region in southern Norway."),
+    F("What is the oldest known ski, found in Russia, thought to be about?", "8,000 years old", ["800 years old", "2,000 years old", "40,000 years old"], "Ski fragments found in Russia are thought to be about 8,000 years old."),
+  ]),
+  T('simone-biles', 'Simone Biles', [
+    F("Which sport does Simone Biles compete in?", "gymnastics", ["diving", "figure skating", "track"], "Simone Biles is a star of gymnastics."),
+    F("Which country does Biles represent?", "United States", ["Canada", "Russia", "China"], "Biles represents the United States."),
+    F("What do gymnasts call skills named after Biles?", "the Biles", ["the Simone", "the Twister", "the American"], "Several skills are named the Biles after her."),
+    F("At which 2016 Olympics did Biles win four golds?", "Rio de Janeiro", ["London", "Tokyo", "Beijing"], "Biles won four golds at the 2016 Rio de Janeiro Olympics."),
+    F("What term did Biles use for losing her sense of position in the air in 2021?", "the twisties", ["the spins", "the jitters", "the drops"], "Biles withdrew from events in Tokyo with the twisties, losing her air sense."),
+    F("How tall is Biles?", "about 142 cm", ["about 160 cm", "about 175 cm", "about 130 cm"], "Biles stands about 142 cm tall, or 4 feet 8 inches."),
+  ]),
+  T('fencing', 'Fencing', [
+    F("What do fencers use?", "swords", ["sticks", "bows", "spears"], "Fencers duel with swords."),
+    F("Which three weapons are used in modern fencing?", "foil, épée and sabre", ["foil, cutlass and rapier", "épée, katana and sabre", "rapier, foil and dagger"], "Modern fencing uses the foil, épée and sabre."),
+    F("Which weapon lets fencers hit the whole body?", "épée", ["foil", "sabre", "rapier"], "With the épée, the whole body is a valid target."),
+    F("What do fencers say to acknowledge a hit?", "touché", ["en garde", "allez", "prêt"], "Fencers say touché, French for touched, to admit a hit."),
+    F("What is the forward-lunging attack in fencing called?", "lunge", ["parry", "riposte", "feint"], "A fencer attacks with a lunge, pushing off the back leg."),
+    F("Which Hungarian sabre fencer won six Olympic golds from 1932 to 1960?", "Aladár Gerevich", ["Rudolf Kárpáti", "Pál Kovács", "Edoardo Mangiarotti"], "Aladár Gerevich won six Olympic golds across 28 years."),
+  ]),
+  T('polo', 'Polo', [
+    F("What do polo players ride?", "horses", ["camels", "bikes", "elephants"], "Polo is played on horses."),
+    F("What are the periods of a polo match called?", "chukkas", ["innings", "quarters", "sets"], "A polo match is divided into periods called chukkas."),
+    F("In which ancient country did polo begin?", "Persia", ["Rome", "Greece", "Egypt"], "Polo began in ancient Persia over 2,000 years ago."),
+    F("What are polo horses called, despite their size?", "ponies", ["mares", "colts", "stallions"], "Polo horses are traditionally called ponies."),
+    F("Which country is the powerhouse of modern polo?", "Argentina", ["England", "India", "USA"], "Argentina is the powerhouse of modern polo."),
+    F("Which Indian city has the world's oldest surviving polo club, from 1862?", "Kolkata", ["Delhi", "Jaipur", "Mumbai"], "The Calcutta Polo Club, founded in 1862 in Kolkata, is the oldest surviving."),
+  ]),
+];

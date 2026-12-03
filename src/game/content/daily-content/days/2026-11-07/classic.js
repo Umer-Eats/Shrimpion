@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('rembrandt', 'Rembrandt', [
+    F("Which country was Rembrandt from?", "Netherlands", ["Belgium", "Spain", "Italy"], "Rembrandt was a painter from the Netherlands."),
+    F("Which huge group portrait of a militia company did Rembrandt paint in 1642?", "The Night Watch", ["The Anatomy Lesson", "The Syndics", "The Jewish Bride"], "Rembrandt painted The Night Watch in 1642."),
+    F("What kind of picture did Rembrandt paint of himself almost 100 times?", "self-portraits", ["landscapes", "still lifes", "seascapes"], "Rembrandt made almost 100 self-portraits across his life."),
+    F("What is Rembrandt's dramatic use of light and dark called?", "chiaroscuro", ["sfumato", "impasto", "pointillism"], "Rembrandt was a master of chiaroscuro, strong light against deep shadow."),
+    F("In which city did Rembrandt live and work for most of his career?", "Amsterdam", ["Leiden", "Haarlem", "Delft"], "Rembrandt lived and worked in Amsterdam for most of his career."),
+    F("Which painting shows Dr. Tulp dissecting a body?", "The Anatomy Lesson", ["The Night Watch", "The Syndics", "Bathsheba"], "The Anatomy Lesson of Dr. Nicolaes Tulp made Rembrandt's name in 1632."),
+  ]),
+  T('stonehenge', 'Stonehenge', [
+    F("In which country is Stonehenge?", "England", ["Scotland", "Ireland", "France"], "Stonehenge stands on Salisbury Plain in England."),
+    F("What is Stonehenge made of?", "standing stones", ["wooden posts", "bricks", "earth mounds"], "Stonehenge is a ring of huge standing stones."),
+    F("At which solstice does the sun rise over the Heel Stone?", "summer solstice", ["winter solstice", "spring equinox", "autumn equinox"], "At the summer solstice the sun rises over the Heel Stone."),
+    F("From which country did the smaller bluestones come?", "Wales", ["Scotland", "Cornwall", "Ireland"], "The bluestones were hauled about 150 miles from Wales."),
+    F("What are the horizontal stones on top of the uprights called?", "lintels", ["capstones", "sarsens", "plinths"], "The lintels sit on top of the uprights, joined with woodworking-style joints."),
+    F("What are the big local sandstone blocks at Stonehenge called?", "sarsens", ["bluestones", "menhirs", "dolmens"], "The giant sarsens came from about 15 miles away."),
+  ]),
+  T('thomas-edison', 'Thomas Edison', [
+    F("Which everyday invention is Thomas Edison most famous for improving?", "light bulb", ["telephone", "radio", "airplane"], "Edison is most famous for a long-lasting light bulb."),
+    F("Which machine for recording sound did Edison invent in 1877?", "phonograph", ["gramophone", "radio", "telegraph"], "Edison invented the phonograph in 1877."),
+    F("Where was Edison's New Jersey lab, which gave him his nickname?", "Menlo Park", ["Silicon Valley", "Edison Hall", "Newark"], "His lab gave him the nickname the Wizard of Menlo Park."),
+    F("Which kind of current did Edison champion against Tesla's AC?", "direct current", ["alternating current", "static", "pulse current"], "Edison championed direct current in the War of the Currents."),
+    F("About how many US patents did Edison hold?", "over 1,000", ["about 50", "about 200", "over 5,000"], "Edison held over 1,000 US patents."),
+    F("Which nursery rhyme did Edison first record on the phonograph?", "Mary Had a Little Lamb", ["Humpty Dumpty", "Jack and Jill", "Baa, Baa, Black Sheep"], "On his first phonograph recording, Edison recited Mary Had a Little Lamb."),
+  ]),
+  T('french-revolution', 'The French Revolution', [
+    F("In which year did the French Revolution begin?", "1789", ["1776", "1815", "1848"], "The French Revolution began in 1789."),
+    F("Which Paris prison was stormed on July 14, 1789?", "the Bastille", ["the Conciergerie", "the Louvre", "the Temple"], "Crowds stormed the Bastille on July 14, 1789."),
+    F("Which king was executed in 1793?", "Louis XVI", ["Louis XIV", "Louis XV", "Charles X"], "King Louis XVI was executed in 1793."),
+    F("Which device was used for executions during the Revolution?", "guillotine", ["gallows", "firing squad", "axe"], "Thousands died by the guillotine during the Revolution."),
+    F("What was the bloody period of 1793–94 called?", "the Reign of Terror", ["the Great Fear", "the Directory", "the Consulate"], "Thousands were executed during the Reign of Terror."),
+    F("Which revolutionary leader of the Terror was himself guillotined in 1794?", "Robespierre", ["Danton", "Marat", "Lafayette"], "Maximilien Robespierre led the Terror and was guillotined in 1794."),
+  ]),
+  T('butterflies', 'Butterflies', [
+    F("What is a young butterfly called?", "caterpillar", ["tadpole", "grub", "nymph"], "A young butterfly is a caterpillar."),
+    F("What is the hard case a butterfly caterpillar changes inside?", "chrysalis", ["cocoon", "shell", "pod"], "A butterfly caterpillar changes inside a chrysalis."),
+    F("Which orange butterfly migrates thousands of miles to Mexico?", "monarch", ["swallowtail", "peacock", "red admiral"], "Each autumn the monarch flies thousands of miles to Mexico."),
+    F("What are butterfly wings covered in?", "tiny scales", ["feathers", "hairs only", "skin"], "Butterfly wings are covered in tiny scales."),
+    F("Where are a butterfly's taste receptors?", "on its feet", ["on its wings", "in its eyes", "on its antennae only"], "A butterfly tastes with receptors on its feet."),
+    F("What is the long tube a butterfly drinks nectar through?", "proboscis", ["stinger", "mandible", "antenna"], "A butterfly sips nectar through its coiled proboscis."),
+  ]),
+  T('egyptian-gods', 'Egyptian Gods', [
+    F("Which god of the dead had a jackal head?", "Anubis", ["Horus", "Sobek", "Bastet"], "The jackal-headed Anubis watched over the dead."),
+    F("Which god had the head of a falcon?", "Horus", ["Anubis", "Thoth", "Ptah"], "The falcon-headed god was Horus."),
+    F("Which goddess had the form of a cat?", "Bastet", ["Isis", "Hathor", "Sekhmet"], "The cat goddess was Bastet."),
+    F("Which god of the underworld was killed by his brother Set?", "Osiris", ["Horus", "Ra", "Amun"], "Set killed his brother Osiris, who became god of the underworld."),
+    F("Which ibis-headed god invented writing?", "Thoth", ["Ptah", "Khnum", "Sobek"], "The ibis-headed Thoth was god of writing and wisdom."),
+    F("Which crocodile-headed god ruled the Nile's waters?", "Sobek", ["Khnum", "Apep", "Hapi"], "The crocodile-headed Sobek was linked to the Nile."),
+  ]),
+  T('coins-money', 'Coins and Money', [
+    F("Which kingdom in modern Turkey made some of the first coins?", "Lydia", ["Troy", "Persia", "Phrygia"], "The kingdom of Lydia made some of the first coins."),
+    F("Which country first used paper money?", "China", ["Italy", "England", "India"], "Paper money was first used in China over a thousand years ago."),
+    F("What is the study and collecting of coins called?", "numismatics", ["philately", "heraldry", "cartography"], "Collecting and studying coins is numismatics."),
+    F("Why do many coins have ridged edges?", "to stop clipping", ["for grip", "for the blind", "for decoration"], "Ridged edges were made to stop clipping silver off coins."),
+    F("Which scientist ran England's Royal Mint and chased forgers?", "Isaac Newton", ["Robert Hooke", "Edmond Halley", "Robert Boyle"], "Isaac Newton ran the Royal Mint and chased forgers."),
+    F("What huge stone money was used on the Pacific island of Yap?", "rai stones", ["cowrie shells", "jade discs", "copper rings"], "Yap islanders used giant rai stones as money."),
+  ]),
+];

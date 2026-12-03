@@ -1,0 +1,40 @@
+import { F, T } from '../../../helpers.js';
+import { lib } from '../lib.js';
+
+export default [
+  ...lib('science', 'wegener'),
+  ...lib('science', 'hodgkin'),
+  ...lib('science', 'heisenberg'),
+  T('geodes', 'Geodes and Crystals', [
+    F("What is a hollow rock lined with crystals called?", "geode", ["nodule", "fossil", "pebble"], "Crack one open and a geode shows crystals."),
+    F("Which purple quartz often lines geodes?", "amethyst", ["topaz", "garnet", "ruby"], "Many geodes hold amethyst."),
+    F("Which Mexican cave holds giant selenite crystals?", "Naica", ["Lechuguilla", "Altamira", "Carlsbad"], "The Naica cave crystals are up to 12 meters."),
+    F("Which mineral makes up most geode crystals?", "quartz", ["mica", "feldspar", "salt"], "Most are lined with quartz."),
+    F("Which US state's official rock is the geode?", "Iowa", ["Utah", "Texas", "Ohio"], "Iowa named the geode its state rock."),
+    F("What is a solid geode with no hollow called?", "nodule", ["crystal", "boulder", "core"], "A filled-in geode is a nodule."),
+  ]),
+  T('payne-gaposchkin', 'Cecilia Payne-Gaposchkin', [
+    F("What did Payne-Gaposchkin show stars are mostly made of?", "hydrogen", ["iron", "carbon", "oxygen"], "She showed stars are mostly hydrogen."),
+    F("In which year was her famous thesis?", "1925", ["1895", "1955", "1975"], "Her thesis came out in 1925."),
+    F("Which university did she complete her thesis at?", "Radcliffe", ["Oxford", "Yale", "MIT"], "She earned her PhD from Radcliffe."),
+    F("Who wrongly persuaded her to doubt her result?", "Henry Norris Russell", ["Edwin Hubble", "Albert Einstein", "Harlow Shapley"], "Henry Norris Russell persuaded her."),
+    F("Which country was Payne-Gaposchkin born in?", "England", ["USA", "Russia", "Canada"], "She was born in England."),
+    F("What was she the first woman to lead at Harvard?", "a department", ["the orchestra", "a sports team", "the library"], "She was the first woman to chair a department there."),
+  ]),
+  T('venus', 'Venus', [
+    F("Which is the hottest planet?", "Venus", ["Mercury", "Mars", "Jupiter"], "Thanks to its thick air, Venus is the hottest."),
+    F("Which gas makes up most of Venus's air?", "carbon dioxide", ["nitrogen", "oxygen", "methane"], "Its air is mostly carbon dioxide."),
+    F("Which way does Venus spin?", "backward", ["forward", "sideways", "not at all"], "Venus spins backward compared to most planets."),
+    F("Which is longer on Venus, a day or a year?", "a day", ["a year", "equal", "neither"], "On Venus, a day lasts longer than a year."),
+    F("What are Venus's clouds made of?", "sulfuric acid", ["water", "ammonia", "salt"], "Its clouds contain sulfuric acid."),
+    F("Which Soviet probes landed on Venus?", "Venera", ["Luna", "Mars", "Vostok"], "The Venera probes sent back photos."),
+  ]),
+  T('peter-higgs', 'Peter Higgs', [
+    F("Which particle is named after Peter Higgs?", "Higgs boson", ["Higgs quark", "Higgs muon", "Higgs neutrino"], "The Higgs boson bears his name."),
+    F("In which year did Higgs propose his particle?", "1964", ["1924", "1984", "2012"], "Higgs proposed it in 1964, nearly 50 years before its discovery."),
+    F("Which lab found the Higgs boson in 2012?", "CERN", ["Fermilab", "NASA", "SLAC"], "CERN announced it in 2012."),
+    F("Which 27-km ring confirmed Higgs's idea?", "Large Hadron Collider", ["Tevatron", "Hubble", "LIGO"], "It was found at the Large Hadron Collider."),
+    F("Which nickname did Higgs dislike for the boson?", "God particle", ["Holy particle", "Magic bit", "Star dust"], "He disliked the nickname God particle."),
+    F("Which Belgian shared the 2013 Nobel with Higgs?", "François Englert", ["Robert Brout", "Georges Lemaître", "Paul Dirac"], "Higgs shared it with François Englert."),
+  ]),
+];

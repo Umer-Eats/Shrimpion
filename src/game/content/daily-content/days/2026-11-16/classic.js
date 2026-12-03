@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('bayeux-tapestry', 'The Bayeux Tapestry', [
+    F("Which 1066 event does the Bayeux Tapestry show?", "Norman Conquest", ["Black Death", "Magna Carta", "the Crusades"], "It shows the Norman Conquest of England."),
+    F("Which battle is the climax of the tapestry?", "Battle of Hastings", ["Battle of Agincourt", "Battle of Bosworth", "Battle of Waterloo"], "The climax is the Battle of Hastings."),
+    F("Is the Bayeux Tapestry woven or embroidered?", "embroidered", ["woven", "painted", "printed"], "Despite its name, it is embroidered."),
+    F("About how long is the Bayeux Tapestry?", "70 meters", ["7 meters", "20 meters", "200 meters"], "It is about 70 meters long."),
+    F("Which English king is said to be shot in the eye?", "Harold", ["Edward", "Alfred", "Canute"], "King Harold is said to be shot in the eye."),
+    F("Which comet appears in the tapestry?", "Halley's Comet", ["Hale-Bopp", "Encke's Comet", "Comet Kohoutek"], "Halley's Comet appears as an omen."),
+  ]),
+  T('sagrada-familia', 'Sagrada Família', [
+    F("In which city is the Sagrada Família?", "Barcelona", ["Madrid", "Seville", "Valencia"], "The Sagrada Família is in Barcelona."),
+    F("Which architect designed the Sagrada Família?", "Antoni Gaudí", ["Le Corbusier", "Frank Gehry", "Santiago Calatrava"], "Antoni Gaudí designed it."),
+    F("In which year did construction begin?", "1882", ["1782", "1922", "1962"], "Construction began in 1882."),
+    F("What did Gaudí joke his client, God, was?", "not in a hurry", ["very patient", "always late", "rich"], "He said his client, God, was not in a hurry."),
+    F("What inspired many of Gaudí's shapes?", "nature", ["machines", "cars", "math tables"], "Many of his shapes were inspired by nature."),
+    F("Which tower, finished in 2021, is topped by a glowing star?", "Tower of the Virgin Mary", ["Tower of Jesus", "Tower of Luke", "Tower of John"], "The Tower of the Virgin Mary was finished in 2021."),
+  ]),
+  T('hindenburg', 'The Hindenburg', [
+    F("What kind of aircraft was the Hindenburg?", "airship", ["jet", "helicopter", "glider"], "The Hindenburg was an airship."),
+    F("Which country built the Hindenburg?", "Germany", ["USA", "Britain", "Italy"], "Germany built the Hindenburg."),
+    F("In which year did the Hindenburg catch fire?", "1937", ["1917", "1927", "1947"], "The Hindenburg caught fire in 1937."),
+    F("Which flammable gas filled the Hindenburg?", "hydrogen", ["helium", "oxygen", "methane"], "The Hindenburg was filled with hydrogen."),
+    F("In which US state did the Hindenburg burn?", "New Jersey", ["New York", "Ohio", "Texas"], "It burned in New Jersey."),
+    F("What famous phrase did reporter Herbert Morrison cry?", "Oh, the humanity!", ["Houston, we have a problem", "Mayday!", "It's on fire!"], "He cried Oh, the humanity!"),
+  ]),
+  T('elizabeth-i', 'Elizabeth I', [
+    F("Who was Elizabeth I's father?", "Henry VIII", ["Henry VII", "Edward VI", "James I"], "Her father was Henry VIII."),
+    F("What was Elizabeth I's nickname?", "the Virgin Queen", ["the Iron Lady", "Bloody Mary", "the Lion Queen"], "She was called the Virgin Queen."),
+    F("Which Spanish fleet was defeated in her reign?", "Spanish Armada", ["Spanish Fleet", "Spanish Navy", "Grand Fleet"], "The Spanish Armada was defeated in 1588."),
+    F("Who was Elizabeth I's mother?", "Anne Boleyn", ["Catherine of Aragon", "Jane Seymour", "Catherine Parr"], "Her mother was Anne Boleyn."),
+    F("Which famous playwright worked in her reign?", "William Shakespeare", ["Charles Dickens", "Oscar Wilde", "John Milton"], "William Shakespeare worked in her reign."),
+    F("Which royal house ended with Elizabeth I?", "Tudor", ["Stuart", "Plantagenet", "Windsor"], "The Tudor line ended with her."),
+  ]),
+  T('kangaroos', 'Kangaroos', [
+    F("Which country do wild kangaroos live in?", "Australia", ["New Zealand", "South Africa", "Brazil"], "Wild kangaroos live in Australia."),
+    F("What is a young kangaroo still in the pouch called?", "joey", ["kit", "cub", "calf"], "A pouch-dwelling young kangaroo is a joey."),
+    F("Where does a joey live?", "in a pouch", ["in a nest", "in a burrow", "in a tree"], "A joey lives in a pouch."),
+    F("What kind of mammal is a kangaroo?", "marsupial", ["primate", "rodent", "placental"], "Each kangaroo is a marsupial."),
+    F("How do kangaroos move fast?", "hopping", ["running", "crawling", "swimming"], "Kangaroos move fast by hopping."),
+    F("What do kangaroos use their tail for?", "balance", ["swimming", "hanging", "digging"], "They use their tail for balance."),
+  ]),
+  T('sugar', 'Sugar', [
+    F("Which tall grass is a main source of sugar?", "sugarcane", ["bamboo", "wheat", "corn"], "Much sugar comes from sugarcane."),
+    F("Which root crop is the other main sugar source?", "sugar beet", ["carrot", "turnip", "potato"], "Sugar also comes from sugar beet."),
+    F("In which country was sugar first refined into crystals?", "India", ["China", "Egypt", "Brazil"], "Sugar crystals were first made in India."),
+    F("What is the sugar in fruit called?", "fructose", ["lactose", "sucrose", "maltose"], "The sugar in fruit is fructose."),
+    F("What is the sugar in milk called?", "lactose", ["glucose", "fructose", "sucrose"], "The sugar in milk is lactose."),
+    F("Which sweet treat's name comes from Arabic qandi?", "candy", ["toffee", "fudge", "caramel"], "Our word candy comes from Arabic qandi."),
+  ]),
+  T('board-games', 'Board Games', [
+    F("Which board game has properties like Boardwalk?", "Monopoly", ["Clue", "Risk", "Sorry!"], "Monopoly has properties like Boardwalk."),
+    F("How much do you collect for passing GO in US Monopoly?", "$200", ["$100", "$500", "$50"], "Passing GO pays you $200."),
+    F("Which ancient game is played on a board of 19 by 19 lines?", "Go", ["chess", "checkers", "backgammon"], "Go is played on a 19 by 19 board."),
+    F("Which murder mystery game asks who, where and with what?", "Clue", ["Risk", "Monopoly", "Trivial Pursuit"], "Clue asks who, where and with what."),
+    F("Which ancient Egyptian board game was played by pharaohs?", "Senet", ["Mancala", "Ludo", "Go"], "Pharaohs played Senet."),
+    F("Which word game uses tiles worth points on a grid?", "Scrabble", ["Boggle", "Bananagrams", "Wordle"], "Scrabble uses tiles worth points."),
+  ]),
+];

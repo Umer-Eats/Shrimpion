@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('apocalypse-now', 'Apocalypse Now', [
+    F("Who directed Apocalypse Now?", "Francis Ford Coppola", ["Oliver Stone", "Stanley Kubrick", "Martin Scorsese"], "Francis Ford Coppola directed it."),
+    F("Which war is Apocalypse Now set in?", "Vietnam War", ["World War II", "Korean War", "Gulf War"], "It is set in the Vietnam War."),
+    F("Which novel inspired Apocalypse Now?", "Heart of Darkness", ["Moby-Dick", "The Naked and the Dead", "Catch-22"], "Joseph Conrad's Heart of Darkness inspired it."),
+    F("Which actor played Colonel Kurtz?", "Marlon Brando", ["Martin Sheen", "Robert Duvall", "Dennis Hopper"], "Marlon Brando played Kurtz."),
+    F("What does Colonel Kilgore love the smell of in the morning?", "napalm", ["coffee", "rain", "victory"], "Kilgore loves the smell of napalm."),
+    F("Which Wagner piece plays during the helicopter attack?", "Ride of the Valkyries", ["Bridal Chorus", "Tristan Prelude", "Siegfried's March"], "Ride of the Valkyries plays during the attack."),
+  ]),
+  T('kathryn-bigelow', 'Kathryn Bigelow', [
+    F("What did Kathryn Bigelow become the first woman to win?", "Best Director Oscar", ["Palme d'Or", "Golden Bear", "BAFTA"], "She was the first woman to win the Best Director Oscar."),
+    F("For which film did Bigelow win her Oscar?", "The Hurt Locker", ["Zero Dark Thirty", "Point Break", "Detroit"], "She won for The Hurt Locker."),
+    F("What job do the soldiers do in The Hurt Locker?", "bomb disposal", ["sniping", "flying", "medics"], "They do bomb disposal in Iraq."),
+    F("Which surfing bank-robber film did Bigelow make?", "Point Break", ["Blue Crush", "Speed", "Heat"], "She made Point Break."),
+    F("Which hunt for bin Laden did Bigelow film?", "Zero Dark Thirty", ["Black Hawk Down", "Lone Survivor", "Argo"], "Zero Dark Thirty follows that hunt."),
+    F("Which director, her ex-husband, did she beat at the Oscars?", "James Cameron", ["Steven Spielberg", "Quentin Tarantino", "Ridley Scott"], "She beat James Cameron, her ex-husband."),
+  ]),
+  T('cary-grant', 'Cary Grant', [
+    F("In which country was Cary Grant born?", "England", ["USA", "Canada", "Australia"], "Cary Grant was born in England."),
+    F("In which Hitchcock film is Grant chased by a crop-duster plane?", "North by Northwest", ["Vertigo", "Psycho", "Rear Window"], "He is chased in North by Northwest."),
+    F("What was Cary Grant's real name?", "Archibald Leach", ["Bernard Schwartz", "Marion Morrison", "Issur Danielovitch"], "His real name was Archibald Leach."),
+    F("Which comedy features Grant, Katharine Hepburn and a leopard?", "Bringing Up Baby", ["The Philadelphia Story", "His Girl Friday", "Charade"], "Bringing Up Baby features a leopard."),
+    F("What did Grant work as before films?", "acrobat", ["miner", "sailor", "banker"], "Grant worked as an acrobat."),
+    F("On which monument does North by Northwest end?", "Mount Rushmore", ["Statue of Liberty", "Golden Gate Bridge", "Hoover Dam"], "The chase ends on Mount Rushmore."),
+  ]),
+  T('die-hard', 'Die Hard', [
+    F("Which actor played John McClane?", "Bruce Willis", ["Arnold Schwarzenegger", "Sylvester Stallone", "Mel Gibson"], "Bruce Willis played John McClane."),
+    F("In which building does Die Hard take place?", "Nakatomi Plaza", ["Empire State", "Trump Tower", "Sears Tower"], "It takes place in Nakatomi Plaza."),
+    F("Which actor played the villain Hans Gruber?", "Alan Rickman", ["Jeremy Irons", "Gary Oldman", "Christopher Walken"], "Alan Rickman played Hans Gruber."),
+    F("On which holiday is Die Hard set?", "Christmas Eve", ["Halloween", "New Year's", "Fourth of July"], "Die Hard is set on Christmas Eve."),
+    F("What is McClane missing during the film?", "shoes", ["his gun", "his badge", "his hat"], "He spends the film without shoes."),
+    F("In which city is Die Hard set?", "Los Angeles", ["New York", "Chicago", "Miami"], "The film is set in Los Angeles."),
+  ]),
+  T('pinocchio', 'Pinocchio', [
+    F("What is Pinocchio made of?", "wood", ["stone", "clay", "cloth"], "Pinocchio is made of wood."),
+    F("What happens to Pinocchio's nose when he lies?", "it grows", ["it glows", "it shrinks", "it sneezes"], "When he lies, it grows."),
+    F("Who carved Pinocchio?", "Geppetto", ["Stromboli", "Jiminy", "Figaro"], "Geppetto carved him."),
+    F("Who wrote the original Pinocchio?", "Carlo Collodi", ["Italo Calvino", "Hans Andersen", "Gianni Rodari"], "Carlo Collodi wrote the original."),
+    F("Which insect is Pinocchio's conscience in Disney's film?", "Jiminy Cricket", ["Bugsy Bee", "Freddy Fly", "Larry Ladybug"], "Jiminy Cricket is his conscience."),
+    F("What swallows Geppetto at sea?", "a giant whale", ["a shark", "a squid", "a storm"], "At sea, a giant whale swallows him."),
+  ]),
+  T('caligari', 'The Cabinet of Dr. Caligari', [
+    F("Which country made The Cabinet of Dr. Caligari?", "Germany", ["France", "Russia", "USA"], "It was made in Germany."),
+    F("In which year was Caligari released?", "1920", ["1900", "1940", "1960"], "Caligari was released in 1920."),
+    F("Which art style does Caligari famously use?", "Expressionism", ["Realism", "Cubism", "Art Deco"], "It famously uses Expressionism."),
+    F("What makes Caligari's sets unusual?", "painted twisted shapes", ["real streets", "underwater", "all white"], "Its sets use painted twisted shapes."),
+    F("What is the sleepwalker in Caligari called?", "Cesare", ["Nosferatu", "Golem", "Mabuse"], "The sleepwalker is Cesare."),
+    F("What kind of film was Caligari?", "silent", ["musical", "color", "3D"], "Caligari was a silent film."),
+  ]),
+  T('golden-globes', 'The Golden Globes', [
+    F("What do the Golden Globes honor?", "film and TV", ["books", "music only", "sport"], "The Golden Globes honor film and TV."),
+    F("In which city are the Golden Globes held?", "Beverly Hills", ["New York", "London", "Cannes"], "They are held in Beverly Hills."),
+    F("What shape is the Golden Globe trophy?", "a globe", ["a star", "a statue", "a cup"], "The trophy is a globe on a stand."),
+    F("How are Globe film awards split, unlike the Oscars?", "drama and comedy", ["old and new", "short and long", "color and black"], "Films are split into drama and comedy."),
+    F("In which year were the first Golden Globes held?", "1944", ["1924", "1964", "1984"], "The first Globes were held in 1944."),
+    F("Which hotel hosts the Golden Globes?", "Beverly Hilton", ["Ritz", "Plaza", "Savoy"], "The Beverly Hilton hosts them."),
+  ]),
+];

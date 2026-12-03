@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('korean-words', 'Words from Korean', [
+    F("Which spicy fermented dish word comes from Korean?", "kimchi", ["bibimbap", "bulgogi", "tteok"], "The word kimchi is Korean."),
+    F("Which martial art's name is Korean?", "taekwondo", ["karate", "judo", "kung fu"], "The art taekwondo is Korean."),
+    F("Which word for Korean pop culture spread is Korean?", "hallyu", ["kpop", "manhwa", "aegyo"], "The Korean wave is hallyu."),
+    F("Which word for a Korean drama fan favorite is used worldwide?", "K-drama", ["telenovela", "anime", "soap"], "Fans love the K-drama."),
+    F("Which Korean word means older brother to a girl?", "oppa", ["unni", "hyung", "noona"], "A girl calls him oppa."),
+    F("Which Korean word means cute behavior?", "aegyo", ["daebak", "jjang", "hwaiting"], "Cute behavior is aegyo."),
+  ]),
+  T('dad-jokes', 'Dad Jokes and Puns', [
+    F("What is a joke based on a word's double meaning?", "pun", ["riddle", "limerick", "satire"], "Such a joke is a pun."),
+    F("What is a pun so bad it makes people moan called?", "a groaner", ["a zinger", "a quip", "a roast"], "A bad pun is a groaner."),
+    F("What is a pun using similar sounds called?", "homophonic pun", ["visual pun", "running gag", "spoonerism"], "That is a homophonic pun."),
+    F("Who called the pun the lowest form of wit?", "Samuel Johnson", ["Oscar Wilde", "Mark Twain", "Shakespeare"], "Samuel Johnson is often credited."),
+    F("Which reply completes I'm hungry with a classic dad joke?", "Hi Hungry, I'm Dad", ["Eat something", "Me too", "Go to bed"], "The dad says Hi Hungry, I'm Dad."),
+    F("What is swapping first sounds of words called?", "spoonerism", ["pun", "malapropism", "anagram"], "Swapping sounds is a spoonerism."),
+  ]),
+  T('writing-materials', 'Writing Materials', [
+    F("Which writing material comes from a reed?", "papyrus", ["parchment", "vellum", "paper"], "Egyptian papyrus comes from a reed."),
+    F("Which material is made from animal skin?", "parchment", ["papyrus", "paper", "bamboo"], "Animal skin makes parchment."),
+    F("Which bark did early Chinese paper use?", "mulberry", ["oak", "birch", "pine"], "Early paper used mulberry bark."),
+    F("What is a fine calfskin parchment called?", "vellum", ["papyrus", "rag paper", "leather"], "Fine calfskin is vellum."),
+    F("Which bird feathers made the best quills?", "goose", ["eagle", "crow", "pigeon"], "The best quills came from goose feathers."),
+    F("Which Asian writing surface came before paper in China?", "bamboo slips", ["clay tablets", "wax tablets", "silk only"], "Before paper, the Chinese wrote on bamboo slips."),
+  ]),
+  T('signs-symbols', 'Signs and Symbols', [
+    F("Which symbol marks sections in legal texts?", "section sign", ["pilcrow", "dagger", "caret"], "The § is the section sign."),
+    F("What do typesetters call the ¶ paragraph mark?", "pilcrow", ["section sign", "dagger", "caret"], "The paragraph mark is a pilcrow."),
+    F("Which symbol marks a footnote after the asterisk?", "dagger", ["caret", "bullet", "tilde"], "After the asterisk comes the dagger."),
+    F("What is the @ sign called in Italian?", "snail", ["monkey", "elephant", "worm"], "Italians call @ the snail."),
+    F("What is the @ sign called in Dutch?", "monkey tail", ["elephant ear", "snail", "cat"], "The Dutch call it monkey tail."),
+    F("What does ampersand come from?", "and per se and", ["and percent", "ampere sign", "and-pass"], "It comes from and per se and."),
+  ]),
+  T('holiday-words', 'Holiday Words', [
+    F("What does holiday originally come from?", "holy day", ["happy day", "half day", "high day"], "Holiday comes from holy day."),
+    F("Which word for the Christmas season is old Norse?", "Yule", ["Noel", "Advent", "Nativity"], "The word Yule is Norse."),
+    F("Which French word for Christmas is used in carols?", "Noel", ["Yule", "Fête", "Navidad"], "Carols use Noel."),
+    F("What does Hanukkah mean in Hebrew?", "dedication", ["light", "miracle", "oil"], "Hanukkah means dedication."),
+    F("What does Diwali mean in Sanskrit?", "row of lamps", ["festival of joy", "new year", "sweet day"], "Diwali means row of lamps."),
+    F("Which word for the day after Christmas is British?", "Boxing Day", ["Gift Day", "Second Day", "Box Day"], "The day after is Boxing Day."),
+  ]),
+  T('star-names', 'Star Names', [
+    F("Which language gave most bright star names?", "Arabic", ["Latin", "Greek", "Chinese"], "Most bright star names come from Arabic."),
+    F("Which star's name means armpit of the giant?", "Betelgeuse", ["Rigel", "Sirius", "Vega"], "Betelgeuse means armpit of the giant."),
+    F("Which star's name means scorching in Greek?", "Sirius", ["Vega", "Altair", "Deneb"], "Sirius means scorching."),
+    F("Which star's name means the foot?", "Rigel", ["Betelgeuse", "Altair", "Spica"], "Rigel means the foot."),
+    F("Which star's name means tail of the hen?", "Deneb", ["Vega", "Altair", "Polaris"], "Deneb means tail."),
+    F("Which star's name comes from Latin for pole?", "Polaris", ["Vega", "Capella", "Sirius"], "Polaris comes from pole."),
+  ]),
+  T('insect-names', 'Insect Names', [
+    F("Which insect's name comes from Old English for cutter?", "wasp", ["bee", "hornet", "ant"], "Old English wæps gave us wasp."),
+    F("Which insect is named after the Virgin Mary?", "ladybird", ["dragonfly", "mantis", "moth"], "The ladybird honors Our Lady."),
+    F("Which insect's name means prophet in Greek?", "mantis", ["cricket", "locust", "wasp"], "In Greek, mantis means prophet."),
+    F("Which insect's name may come from butter-colored wings?", "butterfly", ["moth", "bee", "beetle"], "The butterfly may be named for butter."),
+    F("Which insect's name comes from Spanish for little lizard?", "cockroach", ["termite", "earwig", "flea"], "Spanish cucaracha gave cockroach."),
+    F("Which insect is named for creeping into ears in folklore?", "earwig", ["flea", "louse", "tick"], "Folklore named the earwig."),
+  ]),
+];

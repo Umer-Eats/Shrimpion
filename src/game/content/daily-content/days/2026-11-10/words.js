@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('words-from-italian', 'Words from Italian', [
+    F("Which Italian word for a festive public celebration is used in English?", "carnival", ["fiesta", "gala", "parade"], "Venice's carnival gave English the word."),
+    F("Which fiery mountain word came into English from Italian?", "volcano", ["tornado", "crater", "geyser"], "From the island of Vulcano, Italian gave us volcano."),
+    F("Which Italian word means a person who loves art?", "dilettante", ["virtuoso", "maestro", "aficionado"], "A dilettante first meant a lover of the arts."),
+    F("Which word for a total failure comes from Italian for a flask?", "fiasco", ["debacle", "farce", "flop"], "A humiliating failure is a fiasco, Italian for flask."),
+    F("Which money word comes from Italian banca, a moneylender's bench?", "bank", ["loan", "credit", "fund"], "Moneylenders sat at a banca, giving us bank."),
+    F("Which word for a sudden ruin comes from Italian banca rotta, broken bench?", "bankrupt", ["broke", "insolvent", "bust"], "A broken bench, banca rotta, gave us bankrupt."),
+  ]),
+  T('typography', 'Typography and Fonts', [
+    F("What are the little feet on letters like Times New Roman called?", "serifs", ["tails", "spurs", "hooks"], "Times New Roman has small serifs."),
+    F("What does sans-serif mean?", "without serifs", ["with serifs", "all capitals", "italic"], "Sans-serif means without serifs."),
+    F("Which goldsmith brought movable-type printing to Europe?", "Johannes Gutenberg", ["William Caxton", "Aldus Manutius", "Claude Garamond"], "Johannes Gutenberg brought movable type to Europe."),
+    F("Which slanted style of type was first cut in Venice?", "italic", ["bold", "gothic", "roman"], "The slanted italic style was first cut in Venice."),
+    F("Which much-mocked comic font was designed in 1994?", "Comic Sans", ["Papyrus", "Arial", "Helvetica"], "Comic Sans was designed in 1994."),
+    F("Which Swiss typeface from 1957 is used on many signs?", "Helvetica", ["Futura", "Gill Sans", "Garamond"], "Helvetica, from 1957, is used on many signs."),
+  ]),
+  T('sign-languages', 'Sign Languages', [
+    F("What is the sign language used in the USA called?", "ASL", ["BSL", "LSF", "Auslan"], "The USA uses ASL, American Sign Language."),
+    F("Which sign language is used in the United Kingdom?", "BSL", ["ASL", "LSF", "Auslan"], "Britain uses BSL, quite unlike American signing."),
+    F("Which sign language is ASL closely related to?", "French Sign Language", ["British Sign Language", "Spanish Sign Language", "Auslan"], "ASL is closely related to French Sign Language."),
+    F("What is spelling words letter by letter with the hands called?", "fingerspelling", ["lip reading", "signing out", "handwriting"], "Spelling with hand letters is fingerspelling."),
+    F("Which American university is mainly for deaf students?", "Gallaudet", ["Harvard", "Howard", "Rutgers"], "Gallaudet University serves deaf students."),
+    F("On which island did many people use a local sign language?", "Martha's Vineyard", ["Nantucket", "Long Island", "Staten Island"], "Martha's Vineyard once had its own sign language."),
+  ]),
+  T('devanagari', 'Devanagari', [
+    F("Which language is mainly written in Devanagari?", "Hindi", ["Urdu", "Tamil", "Bengali"], "Hindi is written in Devanagari."),
+    F("Which ancient language also uses Devanagari?", "Sanskrit", ["Latin", "Greek", "Aramaic"], "Sanskrit also uses Devanagari."),
+    F("What runs along the top of Devanagari letters?", "a horizontal line", ["dots", "accents", "a wave"], "Letters hang from a horizontal line along the top."),
+    F("In which direction is Devanagari written?", "left to right", ["right to left", "top to bottom", "in columns"], "Devanagari is written left to right."),
+    F("What is the top line in Devanagari called?", "shirorekha", ["matra", "halant", "bindu"], "The top line is called the shirorekha."),
+    F("Which language of Nepal is written in Devanagari?", "Nepali", ["Tibetan", "Dzongkha", "Sinhala"], "Nepali is written in Devanagari."),
+  ]),
+  T('words-changed-meaning', 'Words That Changed Meaning', [
+    F("What did nice once mean?", "foolish", ["kind", "pretty", "warm"], "Centuries ago, nice meant foolish."),
+    F("What did silly once mean?", "blessed", ["clumsy", "funny", "dull"], "In Old English, silly meant blessed."),
+    F("What did awful once mean?", "full of awe", ["very bad", "ugly", "boring"], "At first, awful meant full of awe."),
+    F("What did girl once mean in Middle English?", "any child", ["a queen", "a servant", "a bride"], "In Middle English, girl meant any child."),
+    F("What did meat once mean?", "any food", ["beef only", "bread", "fruit"], "Long ago, meat meant any food."),
+    F("What is the shift of a word's meaning over time called?", "semantic change", ["grammar drift", "spelling reform", "phonics"], "Linguists call it semantic change."),
+  ]),
+  T('kennings', 'Kennings', [
+    F("What is a kenning?", "a poetic compound phrase", ["a rhyme", "a song", "a riddle"], "A kenning is a poetic compound phrase."),
+    F("In Old English poetry, what is the whale-road?", "the sea", ["the sky", "a river", "a beach"], "The whale-road is the sea."),
+    F("Which famous Old English poem uses many kennings?", "Beowulf", ["The Canterbury Tales", "Paradise Lost", "The Odyssey"], "Beowulf uses many kennings."),
+    F("What is a bone-house in a kenning?", "a body", ["a grave", "a castle", "a cave"], "A bone-house is a body."),
+    F("What is a sky-candle?", "the sun", ["a star", "a comet", "lightning"], "A sky-candle is the sun."),
+    F("Which language's poetry is most famous for kennings?", "Old Norse", ["Latin", "Greek", "French"], "Old Norse poetry is famous for kennings."),
+  ]),
+  T('latin-mottos', 'Latin Mottos', [
+    F("What does carpe diem mean?", "seize the day", ["love conquers all", "I came, I saw", "know thyself"], "Carpe diem means seize the day."),
+    F("Who said veni, vidi, vici?", "Julius Caesar", ["Augustus", "Nero", "Cicero"], "Julius Caesar said veni, vidi, vici."),
+    F("What does E pluribus unum mean?", "out of many, one", ["in God we trust", "liberty forever", "united we stand"], "E pluribus unum means out of many, one."),
+    F("Which country's motto is E pluribus unum?", "United States", ["Canada", "France", "Italy"], "It is a motto of the United States."),
+    F("What does semper fidelis mean?", "always faithful", ["always ready", "always first", "always brave"], "Semper fidelis means always faithful."),
+    F("Which group uses the motto semper fidelis?", "US Marine Corps", ["US Army", "Royal Navy", "French Foreign Legion"], "The US Marine Corps uses semper fidelis."),
+  ]),
+];

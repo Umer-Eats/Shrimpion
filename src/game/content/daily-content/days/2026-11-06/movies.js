@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('lawrence-of-arabia', 'Lawrence of Arabia', [
+    F("In which kind of landscape is Lawrence of Arabia mostly set?", "desert", ["jungle", "mountains", "ocean"], "Lawrence of Arabia is set mostly in the desert."),
+    F("Which actor played T. E. Lawrence?", "Peter O'Toole", ["Richard Burton", "Alec Guinness", "Omar Sharif"], "Peter O'Toole played T. E. Lawrence."),
+    F("Who directed Lawrence of Arabia?", "David Lean", ["John Ford", "Carol Reed", "Stanley Kubrick"], "David Lean directed Lawrence of Arabia."),
+    F("During which war is the film set?", "First World War", ["Second World War", "Crimean War", "Boer War"], "The film is set during the First World War."),
+    F("Which actor made his name with a long entrance through a mirage?", "Omar Sharif", ["Anthony Quinn", "Alec Guinness", "José Ferrer"], "Omar Sharif emerges slowly from a mirage in a famous scene."),
+    F("Which famous match cut jumps from a lit match to a desert sunrise?", "the match cut", ["the dolly zoom", "the jump cut", "the iris"], "Lean's famous edit, the match cut, jumps from a burning match to a desert sunrise."),
+  ]),
+  T('tim-burton', 'Tim Burton', [
+    F("Which Tim Burton film features a man with scissors for hands?", "Edward Scissorhands", ["Beetlejuice", "Ed Wood", "Big Fish"], "Edward Scissorhands features a man with scissors for hands."),
+    F("Which actor has starred in many Burton films?", "Johnny Depp", ["Tom Hanks", "Brad Pitt", "Jim Carrey"], "Johnny Depp has starred in many Burton films."),
+    F("Which ghost, whose name is said three times, starred in a 1988 Burton film?", "Beetlejuice", ["Casper", "Slimer", "Freddy"], "Say Beetlejuice three times and he appears."),
+    F("Which studio did Burton work at as a young animator?", "Disney", ["Pixar", "DreamWorks", "Warner Bros."], "Burton started as an animator at Disney."),
+    F("Which 2024 sequel brought back Michael Keaton's ghost?", "Beetlejuice Beetlejuice", ["Beetlejuice 2", "Beetlejuice Returns", "Beetlejuice Forever"], "Beetlejuice Beetlejuice brought Keaton's ghost back in 2024."),
+    F("Which film is a biopic of the 'worst director ever'?", "Ed Wood", ["Big Eyes", "Dark Shadows", "Mars Attacks!"], "Burton's Ed Wood is a fond biopic of the 'worst director ever'."),
+  ]),
+  T('bruce-lee', 'Bruce Lee', [
+    F("Which martial arts film star died in 1973 at age 32?", "Bruce Lee", ["Jackie Chan", "Jet Li", "Chuck Norris"], "Bruce Lee died in 1973 at just 32."),
+    F("Which 1973 film made Bruce Lee a global star?", "Enter the Dragon", ["Fist of Fury", "The Big Boss", "Game of Death"], "Enter the Dragon made Lee a global star."),
+    F("Which martial art did Bruce Lee create?", "Jeet Kune Do", ["Wing Chun", "Taekwondo", "Kung Fu Panda"], "Lee created the martial art Jeet Kune Do."),
+    F("In which US city was Bruce Lee born?", "San Francisco", ["Los Angeles", "Seattle", "New York"], "Bruce Lee was born in San Francisco in 1940."),
+    F("Which style did Bruce Lee study under Ip Man?", "Wing Chun", ["Shaolin", "Tai Chi", "Karate"], "Lee studied Wing Chun under Ip Man."),
+    F("Which yellow jumpsuit did Lee wear in Game of Death?", "yellow tracksuit", ["red gi", "black robe", "white suit"], "Lee's yellow tracksuit in Game of Death was later echoed in Kill Bill."),
+  ]),
+  T('rocky', 'Rocky', [
+    F("Who wrote and starred in Rocky?", "Sylvester Stallone", ["Arnold Schwarzenegger", "Robert De Niro", "Al Pacino"], "Sylvester Stallone wrote and starred in Rocky."),
+    F("In which city is Rocky set?", "Philadelphia", ["New York", "Boston", "Chicago"], "Rocky is set in Philadelphia."),
+    F("Which champion does Rocky fight in the first film?", "Apollo Creed", ["Clubber Lang", "Ivan Drago", "Mason Dixon"], "Rocky fights the champion Apollo Creed."),
+    F("What are the museum steps Rocky runs up now nicknamed?", "the Rocky Steps", ["the Stallone Stairs", "the Champion Climb", "the Balboa Stairs"], "The Philadelphia Museum of Art's steps are now called the Rocky Steps."),
+    F("Which Soviet boxer does Rocky fight in Rocky IV?", "Ivan Drago", ["Apollo Creed", "Tommy Gunn", "Clubber Lang"], "In Rocky IV, Rocky fights the Soviet boxer Ivan Drago."),
+    F("What does Rocky punch while training in a meat locker?", "sides of beef", ["sandbags", "ice blocks", "tires"], "Rocky trains by punching sides of beef in a meat locker."),
+  ]),
+  T('superman-film', 'Superman on Film', [
+    F("What is Superman's secret identity?", "Clark Kent", ["Bruce Wayne", "Peter Parker", "Barry Allen"], "Superman's secret identity is Clark Kent."),
+    F("What is Superman's home planet?", "Krypton", ["Mars", "Vulcan", "Oa"], "Superman comes from the planet Krypton."),
+    F("Which actor starred as Superman in 1978?", "Christopher Reeve", ["Henry Cavill", "Brandon Routh", "Dean Cain"], "Christopher Reeve starred as Superman in 1978."),
+    F("What substance weakens Superman?", "kryptonite", ["vibranium", "adamantium", "unobtanium"], "Green kryptonite, from his home planet, weakens Superman."),
+    F("The 1978 film's tagline said you'll believe what?", "a man can fly", ["a hero is real", "in miracles", "in heroes"], "The tagline promised You'll believe a man can fly."),
+    F("For which newspaper does Clark Kent work?", "Daily Planet", ["Daily Bugle", "Gotham Gazette", "Metropolis Times"], "Clark Kent works at the Daily Planet."),
+  ]),
+  T('metropolis', 'Metropolis', [
+    F("Who directed the 1927 film Metropolis?", "Fritz Lang", ["F. W. Murnau", "Robert Wiene", "G. W. Pabst"], "Fritz Lang directed Metropolis in 1927."),
+    F("In which country was Metropolis made?", "Germany", ["USA", "France", "Austria"], "Metropolis was made in Germany."),
+    F("What kind of film is Metropolis?", "science fiction", ["western", "musical", "romantic comedy"], "Metropolis is one of the first great science fiction films."),
+    F("What is the robot in Metropolis made to look like?", "Maria", ["a soldier", "a child", "a king"], "A robot is made to look like Maria, the workers' hero."),
+    F("Where was a nearly complete lost print found in 2008?", "Buenos Aires", ["Moscow", "Tokyo", "Sydney"], "A nearly complete print was found in Buenos Aires in 2008."),
+    F("Which effects trick used mirrors to put actors into model sets?", "Schüfftan process", ["Dykstraflex", "bluescreen", "Vistavision"], "The Schüfftan process used mirrors to blend actors and models."),
+  ]),
+  T('cannes', 'The Cannes Film Festival', [
+    F("In which country is the Cannes Film Festival held?", "France", ["Italy", "Spain", "Monaco"], "The Cannes Film Festival is held in France."),
+    F("What is the festival's top prize?", "Palme d'Or", ["Golden Lion", "Golden Bear", "Golden Globe"], "The top prize at Cannes is the Palme d'Or."),
+    F("What does Palme d'Or mean?", "Golden Palm", ["Golden Hand", "Golden Star", "Golden Lion"], "Palme d'Or means Golden Palm."),
+    F("On which sea coast is Cannes?", "Mediterranean", ["Atlantic", "North Sea", "Adriatic"], "Cannes lies on the Mediterranean coast."),
+    F("What color is the famous carpet on the festival steps?", "red", ["blue", "gold", "green"], "Stars climb the red carpet up the festival steps."),
+    F("Which film won the first Palme d'Or for a South Korean director in 2019?", "Parasite", ["Oldboy", "Burning", "The Handmaiden"], "Bong Joon Ho's Parasite won the Palme d'Or in 2019."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('angel-falls', 'Angel Falls', [
+    F("Which country is Angel Falls in?", "Venezuela", ["Brazil", "Colombia", "Guyana"], "Angel Falls is in Venezuela."),
+    F("What record does Angel Falls hold?", "tallest waterfall", ["widest waterfall", "loudest waterfall", "oldest waterfall"], "It is the world's tallest waterfall."),
+    F("Which American pilot gave Angel Falls its name?", "Jimmie Angel", ["Amelia Earhart", "Charles Lindbergh", "Howard Hughes"], "Pilot Jimmie Angel gave it his name."),
+    F("What are the flat-topped mountains there called?", "tepuis", ["mesas", "buttes", "plateaus"], "The falls drop from flat tepuis."),
+    F("Which Pixar film's Paradise Falls was inspired by it?", "Up", ["Brave", "Coco", "Luca"], "Paradise Falls in Up was inspired by it."),
+    F("Which national park protects Angel Falls?", "Canaima", ["Iguazú", "Torres del Paine", "Manú"], "It lies in Canaima National Park."),
+  ]),
+  T('murray', 'The Murray', [
+    F("Which country does the Murray River flow through?", "Australia", ["New Zealand", "South Africa", "Argentina"], "The Murray flows through Australia."),
+    F("Which river joins the Murray to form Australia's largest system?", "Darling", ["Snowy", "Yarra", "Swan"], "The Darling joins it."),
+    F("Which two states does the Murray mainly divide?", "NSW and Victoria", ["Queensland and NSW", "Victoria and Tasmania", "WA and SA"], "It divides NSW and Victoria."),
+    F("Which boats famously carried wool on the Murray?", "paddle steamers", ["junks", "rowboats", "gondolas"], "Wool rode on paddle steamers."),
+    F("In which state does the Murray reach the sea?", "South Australia", ["Victoria", "NSW", "Queensland"], "It reaches the sea in South Australia."),
+    F("Which big fish lives in the Murray?", "Murray cod", ["barramundi", "salmon", "trout"], "The Murray cod lives there."),
+  ]),
+  T('dubai', 'Dubai', [
+    F("Which country is Dubai part of?", "United Arab Emirates", ["Saudi Arabia", "Qatar", "Oman"], "Dubai is in the United Arab Emirates."),
+    F("What shape are Dubai's famous artificial islands?", "palm trees", ["stars", "fish", "circles"], "The islands are shaped like palm trees."),
+    F("What was Dubai's economy based on before oil?", "pearl diving", ["fishing only", "gold mining", "cotton"], "Before oil, Dubai relied on pearl diving."),
+    F("Which indoor resort has ski slopes in Dubai?", "Ski Dubai", ["Snow World", "Ice Land", "Winter Park"], "You can ski at Ski Dubai."),
+    F("Which creek divides old Dubai?", "Dubai Creek", ["Khor Fakkan", "Abu Dhabi Creek", "Gulf Creek"], "Dubai Creek divides the old city."),
+    F("Which famous hotel is shaped like a sail?", "Burj Al Arab", ["Atlantis", "Burj Khalifa", "Jumeirah Tower"], "The Burj Al Arab looks like a sail."),
+  ]),
+  T('matterhorn', 'The Matterhorn', [
+    F("Which two countries share the Matterhorn?", "Switzerland and Italy", ["France and Italy", "Austria and Italy", "Switzerland and France"], "It straddles Switzerland and Italy."),
+    F("Which climber led the first ascent in 1865?", "Edward Whymper", ["George Mallory", "Edmund Hillary", "Reinhold Messner"], "Edward Whymper led it."),
+    F("What happened on the descent of the first ascent?", "four climbers died", ["a storm", "they got lost", "nothing"], "On the way down, four climbers died."),
+    F("Which Swiss village sits at the Matterhorn's foot?", "Zermatt", ["Grindelwald", "Davos", "St. Moritz"], "Zermatt sits at its foot."),
+    F("Which chocolate's logo shows the Matterhorn?", "Toblerone", ["Lindt", "Milka", "Cadbury"], "Toblerone shows it."),
+    F("Which Disneyland ride is named after it?", "Matterhorn Bobsleds", ["Space Mountain", "Thunder Mountain", "Splash Mountain"], "Disneyland has the Matterhorn Bobsleds."),
+  ]),
+  T('hebrides', 'The Hebrides', [
+    F("Which country do the Hebrides belong to?", "Scotland", ["Ireland", "Norway", "Wales"], "The Hebrides belong to Scotland."),
+    F("Which famous cloth comes from the Outer Hebrides?", "Harris Tweed", ["Shetland wool", "Fair Isle", "Paisley"], "Harris Tweed comes from there."),
+    F("Which Inner Hebrides island is famous for whisky?", "Islay", ["Mull", "Rum", "Eigg"], "Islay is famous for smoky whisky."),
+    F("Which cave inspired Mendelssohn's Hebrides Overture?", "Fingal's Cave", ["Smoo Cave", "Blue Grotto", "Marble Arch"], "Fingal's Cave inspired it."),
+    F("Which language is widely spoken in the Outer Hebrides?", "Scottish Gaelic", ["Norse", "Welsh", "Scots only"], "Many speak Scottish Gaelic."),
+    F("Which island is the largest in the Hebrides?", "Lewis and Harris", ["Skye", "Mull", "Islay"], "The largest is Lewis and Harris."),
+  ]),
+  T('gulf-of-mexico', 'The Gulf of Mexico', [
+    F("Which three countries border the Gulf of Mexico?", "USA, Mexico and Cuba", ["USA, Canada and Mexico", "Mexico, Belize and Cuba", "USA, Cuba and Haiti"], "It is bordered by the USA, Mexico and Cuba."),
+    F("Which great US river empties into the Gulf?", "Mississippi", ["Colorado", "Hudson", "Columbia"], "The Mississippi empties into it."),
+    F("What kind of storms often hit Gulf coasts?", "hurricanes", ["blizzards", "monsoons", "sandstorms"], "Gulf coasts face hurricanes."),
+    F("Which 2010 oil spill polluted the Gulf?", "Deepwater Horizon", ["Exxon Valdez", "Torrey Canyon", "Amoco Cadiz"], "The Deepwater Horizon spill polluted it."),
+    F("Which Mexican peninsula was hit by a dinosaur-killing asteroid?", "Yucatán", ["Baja California", "Florida", "Gaspé"], "The impact struck the Yucatán."),
+    F("What is the asteroid crater called?", "Chicxulub", ["Barringer", "Vredefort", "Sudbury"], "The crater is Chicxulub."),
+  ]),
+  T('two-capitals', 'Countries With Two Capitals', [
+    F("Which African country has three capital cities?", "South Africa", ["Nigeria", "Kenya", "Egypt"], "South Africa has three capitals."),
+    F("Which city is Bolivia's seat of government?", "La Paz", ["Sucre", "Santa Cruz", "Cochabamba"], "Bolivia's government sits in La Paz."),
+    F("Which city is Bolivia's constitutional capital?", "Sucre", ["La Paz", "Potosí", "Oruro"], "The constitutional capital is Sucre."),
+    F("Which city is the Netherlands' capital, though government sits elsewhere?", "Amsterdam", ["The Hague", "Rotterdam", "Utrecht"], "The capital is Amsterdam."),
+    F("Where does the Dutch government sit?", "The Hague", ["Amsterdam", "Utrecht", "Leiden"], "Government sits in The Hague."),
+    F("Which South African city is the legislative capital?", "Cape Town", ["Pretoria", "Bloemfontein", "Durban"], "Parliament sits in Cape Town."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('berlioz', 'Hector Berlioz', [
+    F("Which country was Hector Berlioz from?", "France", ["Germany", "Italy", "Austria"], "Berlioz was from France."),
+    F("Which symphony did Berlioz write about an opium dream?", "Symphonie fantastique", ["Eroica", "New World", "Pathétique"], "He wrote the Symphonie fantastique."),
+    F("Which actress inspired the Symphonie fantastique?", "Harriet Smithson", ["Sarah Bernhardt", "Jenny Lind", "Ellen Terry"], "Harriet Smithson inspired it."),
+    F("Which repeated melody represents the beloved in it?", "idée fixe", ["leitmotif", "ostinato", "refrain"], "The beloved is the idée fixe."),
+    F("What was Berlioz's famous treatise about?", "orchestration", ["counterpoint", "piano technique", "singing"], "He wrote a famous treatise on orchestration."),
+    F("Which epic opera did Berlioz write about Troy?", "Les Troyens", ["Aida", "Nabucco", "Norma"], "He wrote Les Troyens."),
+  ]),
+  T('bee-gees', 'Bee Gees', [
+    F("How many Gibb brothers were in the Bee Gees?", "three", ["two", "four", "five"], "The group was formed by three Gibb brothers."),
+    F("Which film soundtrack made the Bee Gees disco kings?", "Saturday Night Fever", ["Grease", "Footloose", "Fame"], "Saturday Night Fever did it."),
+    F("Which Bee Gees song plays during CPR training?", "Stayin' Alive", ["Night Fever", "Jive Talkin'", "Tragedy"], "Stayin' Alive has the right beat for CPR."),
+    F("Which singing style made Barry Gibb famous?", "falsetto", ["growl", "yodel", "baritone"], "Barry Gibb's falsetto was famous."),
+    F("Which country did the Gibbs grow up in after England?", "Australia", ["Canada", "USA", "Ireland"], "They grew up in Australia."),
+    F("Which youngest Gibb brother was a solo star?", "Andy Gibb", ["Robin Gibb", "Maurice Gibb", "Barry Gibb"], "Andy Gibb was a solo star."),
+  ]),
+  T('glass-armonica', 'The Glass Armonica', [
+    F("Who invented the glass armonica?", "Benjamin Franklin", ["Thomas Edison", "Thomas Jefferson", "Alexander Bell"], "Benjamin Franklin invented it."),
+    F("How is the glass armonica played?", "with wet fingers", ["with a bow", "with mallets", "by blowing"], "It is played with wet fingers."),
+    F("Which composer wrote a piece for glass armonica in 1791?", "Mozart", ["Bach", "Handel", "Haydn"], "Mozart wrote for it."),
+    F("What rumor hurt the armonica's popularity?", "it caused madness", ["it was cursed", "it exploded", "it was illegal"], "People said it caused madness."),
+    F("What shape are the glass parts?", "bowls", ["tubes", "plates", "bottles"], "It uses nested glass bowls."),
+    F("Which hypnotist used the armonica in sessions?", "Franz Mesmer", ["Sigmund Freud", "Carl Jung", "Harry Houdini"], "Franz Mesmer used it."),
+  ]),
+  T('qawwali', 'Qawwali', [
+    F("Which religious tradition is qawwali from?", "Sufi", ["Hindu", "Sikh", "Jain"], "Qawwali is Sufi devotional music."),
+    F("Who is the most famous qawwali singer?", "Nusrat Fateh Ali Khan", ["A. R. Rahman", "Ravi Shankar", "Lata Mangeshkar"], "Nusrat Fateh Ali Khan is the most famous."),
+    F("Which country was Nusrat Fateh Ali Khan from?", "Pakistan", ["India", "Iran", "Afghanistan"], "He was from Pakistan."),
+    F("Which keyboard instrument accompanies qawwali?", "harmonium", ["piano", "organ", "sitar"], "The harmonium accompanies it."),
+    F("What do qawwali groups do along with singing?", "clap", ["dance", "whistle", "stomp"], "They clap rhythmically."),
+    F("Which 13th-century poet is called the father of qawwali?", "Amir Khusrau", ["Rumi", "Kabir", "Hafez"], "Amir Khusrau is its father."),
+  ]),
+  T('la-scala', 'La Scala', [
+    F("Which city is La Scala in?", "Milan", ["Rome", "Venice", "Naples"], "La Scala is in Milan."),
+    F("What is La Scala?", "an opera house", ["a cathedral", "a stadium", "a museum"], "La Scala is an opera house."),
+    F("In which year did La Scala open?", "1778", ["1678", "1878", "1928"], "It opened in 1778."),
+    F("On which date does La Scala's season open?", "December 7", ["January 1", "May 1", "October 31"], "Its season opens December 7."),
+    F("Which composer's opera Otello premiered there?", "Verdi", ["Puccini", "Rossini", "Wagner"], "Verdi's Otello premiered there."),
+    F("Which conductor led La Scala and fought Mussolini?", "Arturo Toscanini", ["Leonard Bernstein", "Herbert von Karajan", "Riccardo Muti"], "Arturo Toscanini led it."),
+  ]),
+  T('amy-winehouse', 'Amy Winehouse', [
+    F("Which city was Amy Winehouse from?", "London", ["Manchester", "Liverpool", "Dublin"], "Winehouse was from London."),
+    F("Which song says They tried to make me go?", "Rehab", ["Valerie", "Back to Black", "Tears Dry"], "That line opens Rehab."),
+    F("Which album won Winehouse five Grammys?", "Back to Black", ["Frank", "Lioness", "Rehab"], "Back to Black won five Grammys."),
+    F("Which hairstyle was Winehouse's trademark?", "beehive", ["mohawk", "pixie", "bob"], "Her trademark was a beehive."),
+    F("Which producer made Back to Black with her?", "Mark Ronson", ["Pharrell", "Timbaland", "Rick Rubin"], "Mark Ronson produced it."),
+    F("Which club did she join dying at 27?", "27 Club", ["Forever Club", "Legends Club", "Golden Club"], "She joined the 27 Club."),
+  ]),
+  T('tritone', 'The Tritone', [
+    F("How many whole tones make a tritone?", "three", ["two", "four", "six"], "A tritone spans three whole tones."),
+    F("What was the tritone nicknamed in the Middle Ages?", "devil in music", ["angel's chord", "king's step", "monk's sigh"], "It was called the devil in music."),
+    F("Which TV theme opens with a tritone?", "The Simpsons", ["Friends", "Seinfeld", "Cheers"], "The Simpsons theme opens with one."),
+    F("Which West Side Story song starts with a tritone?", "Maria", ["Tonight", "America", "Somewhere"], "Maria starts with one."),
+    F("Which metal band's first song uses a tritone?", "Black Sabbath", ["Metallica", "Iron Maiden", "Slayer"], "Black Sabbath's first song uses it."),
+    F("What is half an octave called?", "a tritone", ["a fifth", "a fourth", "a third"], "Half an octave is a tritone."),
+  ]),
+];

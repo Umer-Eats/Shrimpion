@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('bible-words', 'Words From the Bible', [
+    F("Which word for a goat that takes blame comes from Leviticus?", "scapegoat", ["kid", "billy", "ram"], "Tyndale coined scapegoat for Leviticus."),
+    F("Which phrase from Matthew describes good, honest people?", "salt of the earth", ["bread of life", "light of day", "fruit of labor"], "Good people are the salt of the earth."),
+    F("Which phrase about Saul's eyes means seeing the truth at last?", "the scales fell", ["eyes opened", "light dawned", "the veil lifted"], "When the scales fell from his eyes, Saul could see."),
+    F("Which word for a good neighbor comes from a parable?", "Samaritan", ["Pharisee", "Levite", "Prodigal"], "A good Samaritan helps strangers."),
+    F("Which 1611 Bible gave English many phrases?", "King James", ["Gutenberg", "Wycliffe", "Douai"], "The King James Bible shaped English."),
+    F("Which phrase means to have barely escaped?", "by the skin", ["by a hair", "by a nose", "by a thread"], "Job escaped by the skin of his teeth."),
+  ]),
+  T('theatre-words', 'Words From Theatre', [
+    F("Which word for fame comes from old stage lighting?", "limelight", ["spotlight", "footlight", "headline"], "Burning lime lit up the limelight."),
+    F("Which word means to steal a scene by standing back?", "upstage", ["downstage", "backstage", "offstage"], "To upstage someone is to draw focus."),
+    F("What do actors say instead of good luck?", "break a leg", ["good show", "bravo", "chin up"], "Actors say break a leg."),
+    F("Which Shakespeare play must not be named in a theater?", "Macbeth", ["Hamlet", "Othello", "King Lear"], "Actors call Macbeth the Scottish play."),
+    F("Which word for a big failure is used in theater?", "flop", ["bomb", "dud", "miss"], "A failed show is a flop."),
+    F("What is a performer waiting to go on stage said to be in?", "the wings", ["the pit", "the gallery", "the stalls"], "Actors wait in the wings."),
+  ]),
+  T('printing-idioms', 'Book and Printing Idioms', [
+    F("Which printing words gave us upper case?", "type cases", ["book covers", "paper sizes", "ink pots"], "Capital letters sat in the upper of two type cases."),
+    F("Which idiom for a cliché came from a printing plate?", "stereotype", ["typecast", "proofread", "headline"], "A stereotype was a fixed printing plate."),
+    F("Which phrase means following exact rules, from printing?", "by the book", ["by the letter", "by heart", "on paper"], "Doing it by the book means following rules."),
+    F("What is a printed word error called?", "typo", ["blot", "smudge", "glitch"], "A typing error is a typo."),
+    F("Which phrase means the job is finished?", "put to bed", ["off the press", "closed book", "in ink"], "A finished newspaper is put to bed."),
+    F("Which idiom means to mind your manners, perhaps from printing?", "mind your p's and q's", ["dot your i's", "cross your t's", "watch your step"], "Typesetters warned apprentices: mind your p's and q's."),
+  ]),
+  T('undeciphered-scripts', 'Ancient Scripts Still Undeciphered', [
+    F("Which Cretan script is still undeciphered?", "Linear A", ["Linear B", "Cuneiform", "Hieratic"], "Linear A remains unread."),
+    F("Which valley civilization's script is still unread?", "Indus", ["Nile", "Yellow River", "Tigris"], "The Indus script is still unread."),
+    F("Which Easter Island script is unread?", "Rongorongo", ["Tiki", "Moai", "Kapa"], "Rongorongo is from Easter Island."),
+    F("Which clay disc from Crete is undeciphered?", "Phaistos Disc", ["Rosetta Stone", "Nebra Disc", "Antikythera"], "The Phaistos Disc is unread."),
+    F("Which strange medieval book has an unknown script?", "Voynich manuscript", ["Book of Kells", "Codex Gigas", "Domesday"], "The Voynich manuscript is still a mystery."),
+    F("Which architect cracked a Cretan script in 1952?", "Michael Ventris", ["Arthur Evans", "Jean Champollion", "Howard Carter"], "Michael Ventris cracked Linear B as an amateur."),
+  ]),
+  T('christmas-words', 'Christmas Words', [
+    F("Which Christmas word comes from Old English for festival?", "Yule", ["Noel", "Advent", "Xmas"], "The word Yule meant midwinter feast."),
+    F("Which French word for Christmas means birth?", "Noël", ["Advent", "Epiphany", "Natal"], "French Noël comes from Latin for birth."),
+    F("What does the X in Xmas stand for?", "Chi", ["unknown", "ten", "kiss"], "It is the Greek letter Chi for Christ."),
+    F("Which Latin word means coming?", "Advent", ["Noel", "Gloria", "Ave"], "Advent means coming."),
+    F("Which word for gift-time comes from Dutch Sinterklaas?", "Santa Claus", ["Father Christmas", "Kris Kringle", "Nicholas"], "Santa Claus comes from Dutch Sinterklaas."),
+    F("Which German name for the Christ child became a gift giver?", "Kris Kringle", ["Krampus", "Belsnickel", "Knecht"], "Kris Kringle comes from Christkindl."),
+  ]),
+  T('moon-words', 'Moon Words', [
+    F("Which word for madness comes from the Moon?", "lunatic", ["maniac", "loony bin", "frantic"], "A lunatic was thought moonstruck."),
+    F("Which weekday is named after the Moon?", "Monday", ["Sunday", "Friday", "Saturday"], "Monday is the Moon's day."),
+    F("What is a second full moon in one month called?", "blue moon", ["harvest moon", "new moon", "black moon"], "It is a blue moon."),
+    F("Which word for a time period comes from the Moon?", "month", ["week", "year", "season"], "The word month comes from moon."),
+    F("What is the moon called when it grows larger?", "waxing", ["waning", "gibbous", "eclipsing"], "A growing moon is waxing."),
+    F("What is the full moon nearest the autumn equinox called?", "harvest moon", ["hunter's moon", "wolf moon", "blue moon"], "It is the harvest moon."),
+  ]),
+  T('fish-names', 'Fish Names', [
+    F("Which fish is named for the sound it makes?", "croaker", ["grunt", "drum", "squeaker"], "The croaker makes a croaking sound."),
+    F("Which fish is named for the piggy noise it makes?", "grunt", ["snapper", "perch", "cod"], "The grunt grinds its teeth to make noise."),
+    F("Which fish is named after a knight's weapon?", "swordfish", ["lancefish", "macefish", "daggerfish"], "Its long bill is like a sword, hence swordfish."),
+    F("Which small fish may be named after a Mediterranean island?", "sardine", ["anchovy", "herring", "sprat"], "The sardine may be named after Sardinia."),
+    F("Which fish name comes from Spanish for anchovy?", "anchovy", ["sardine", "mackerel", "pilchard"], "The word anchovy came via Spanish."),
+    F("Which fish's name means horse-sea monster?", "seahorse", ["sea dragon", "hippocampus", "pipefish"], "Hippocampus is the seahorse's genus."),
+  ]),
+];

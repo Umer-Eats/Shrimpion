@@ -1,0 +1,54 @@
+import { F, T } from '../../../helpers.js';
+import { lib } from '../lib.js';
+
+export default [
+  ...lib('literature', 'lesmis'),
+  T('ngugi', "Ngũgĩ wa Thiong'o", [
+    F("Which country is Ngũgĩ wa Thiong'o from?", "Kenya", ["Uganda", "Tanzania", "Nigeria"], "Ngũgĩ is from Kenya."),
+    F("Which language did Ngũgĩ switch to writing in?", "Gikuyu", ["Swahili", "French", "Zulu"], "He switched to Gikuyu."),
+    F("Which essay book argues for African languages?", "Decolonising the Mind", ["Things Fall Apart", "Petals of Blood", "Weep Not, Child"], "He wrote Decolonising the Mind."),
+    F("Which was Ngũgĩ's first novel?", "Weep Not, Child", ["Petals of Blood", "Wizard of the Crow", "The River Between"], "His first was Weep Not, Child."),
+    F("Where did Ngũgĩ write a novel on toilet paper?", "in prison", ["on a ship", "in a hospital", "in exile"], "He wrote it in prison."),
+    F("Which name did Ngũgĩ drop?", "James", ["John", "Peter", "Paul"], "He dropped the name James."),
+  ]),
+  T('de-beauvoir', 'Simone de Beauvoir', [
+    F("Which country was Simone de Beauvoir from?", "France", ["Belgium", "Canada", "Switzerland"], "De Beauvoir was from France."),
+    F("Which book on women did de Beauvoir write?", "The Second Sex", ["A Room of One's Own", "The Feminine Mystique", "Sexual Politics"], "She wrote The Second Sex."),
+    F("Which philosopher was de Beauvoir's partner?", "Jean-Paul Sartre", ["Albert Camus", "Michel Foucault", "Martin Heidegger"], "Her partner was Jean-Paul Sartre."),
+    F("Which famous line opens part two of The Second Sex?", "One is not born a woman", ["I think therefore I am", "Hell is other people", "Man is born free"], "It begins One is not born a woman."),
+    F("Which prize did her novel The Mandarins win?", "Prix Goncourt", ["Nobel Prize", "Booker Prize", "Prix Femina"], "It won the Prix Goncourt."),
+    F("Which philosophy is de Beauvoir linked to?", "existentialism", ["stoicism", "pragmatism", "empiricism"], "She is linked to existentialism."),
+  ]),
+  T('salome', 'Salome', [
+    F("Who wrote the play Salome?", "Oscar Wilde", ["George Bernard Shaw", "W. B. Yeats", "Henrik Ibsen"], "Oscar Wilde wrote it."),
+    F("Which language did Wilde first write Salome in?", "French", ["English", "Latin", "Greek"], "He first wrote it in French."),
+    F("Which dance does Salome perform?", "Dance of the Seven Veils", ["Tarantella", "Can-can", "Bolero"], "She performs the Dance of the Seven Veils."),
+    F("Whose head does Salome demand?", "John the Baptist", ["Herod", "Pilate", "Judas"], "She demands John the Baptist's head."),
+    F("Which artist illustrated Wilde's Salome?", "Aubrey Beardsley", ["Gustav Klimt", "Alphonse Mucha", "William Morris"], "Aubrey Beardsley illustrated it."),
+    F("Which composer turned Salome into an opera?", "Richard Strauss", ["Giacomo Puccini", "Richard Wagner", "Claude Debussy"], "Richard Strauss made the opera."),
+  ]),
+  T('mistral', 'Gabriela Mistral', [
+    F("Which country was Gabriela Mistral from?", "Chile", ["Argentina", "Peru", "Mexico"], "Mistral was from Chile."),
+    F("In which year did Mistral win the Nobel Prize?", "1945", ["1925", "1965", "1985"], "She won in 1945."),
+    F("What was historic about Mistral's Nobel?", "first Latin American", ["first woman", "youngest", "refused"], "She was the first Latin American winner."),
+    F("What was Mistral's job before fame?", "teacher", ["nurse", "lawyer", "journalist"], "She was a teacher."),
+    F("Which country invited Mistral to reform education?", "Mexico", ["Spain", "Cuba", "Brazil"], "Mexico invited her."),
+    F("Which Chilean banknote shows Mistral?", "5,000 pesos", ["1,000 pesos", "10,000 pesos", "500 pesos"], "She is on the 5,000 pesos note."),
+  ]),
+  T('pulitzer', 'The Pulitzer Prize', [
+    F("Which publisher founded the Pulitzer Prize?", "Joseph Pulitzer", ["William Hearst", "Henry Luce", "Adolph Ochs"], "Joseph Pulitzer founded it."),
+    F("Which university runs the Pulitzer Prize?", "Columbia", ["Harvard", "Yale", "Princeton"], "Columbia runs it."),
+    F("In which year was the first Pulitzer given?", "1917", ["1901", "1927", "1937"], "The first was given in 1917."),
+    F("Which rapper won a Pulitzer for music?", "Kendrick Lamar", ["Jay-Z", "Kanye West", "Drake"], "Kendrick Lamar won one."),
+    F("Who won four Pulitzers for poetry?", "Robert Frost", ["Emily Dickinson", "Walt Whitman", "Langston Hughes"], "Robert Frost won four."),
+    F("Which Hemingway novel won the 1953 Pulitzer?", "The Old Man and the Sea", ["The Sun Also Rises", "A Farewell to Arms", "For Whom the Bell Tolls"], "The Old Man and the Sea won it."),
+  ]),
+  T('utopia', 'Utopia by Thomas More', [
+    F("Who wrote Utopia?", "Thomas More", ["Francis Bacon", "Erasmus", "John Milton"], "Thomas More wrote it."),
+    F("In which year was Utopia published?", "1516", ["1416", "1616", "1716"], "It was published in 1516."),
+    F("Which language was Utopia written in?", "Latin", ["English", "Greek", "French"], "It was written in Latin."),
+    F("What does utopia mean in Greek?", "no place", ["good land", "perfect city", "far island"], "Utopia means no place."),
+    F("Which king had Thomas More executed?", "Henry VIII", ["Henry VII", "Edward VI", "James I"], "Henry VIII had him executed."),
+    F("What is an imagined bad society called?", "dystopia", ["utopia", "arcadia", "Eden"], "A bad society is a dystopia."),
+  ]),
+];

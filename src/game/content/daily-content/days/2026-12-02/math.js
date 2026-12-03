@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('ftc', 'The Fundamental Theorem of Calculus', [
+    F("Integration undoes which other calculus operation?", "differentiation", ["multiplication", "factoring", "rounding"], "The theorem shows integration and differentiation undo each other."),
+    F("Which two people independently built calculus?", "Newton and Leibniz", ["Euler and Gauss", "Pascal and Fermat", "Kepler and Galileo"], "Newton and Leibniz both built it."),
+    F("Which teacher of Newton proved an early version?", "Isaac Barrow", ["Robert Hooke", "Edmund Halley", "John Wallis"], "Isaac Barrow proved an early version."),
+    F("What does an integral measure on a graph?", "area under a curve", ["slope", "length", "height"], "It measures the area under a curve."),
+    F("What does a derivative measure?", "rate of change", ["total area", "average", "volume"], "It measures the rate of change."),
+    F("Whose notation for integrals, the long S, do we still use?", "Leibniz", ["Newton", "Euler", "Cauchy"], "The long S comes from Leibniz."),
+  ]),
+  T('abel', 'Niels Henrik Abel', [
+    F("Which country was Niels Henrik Abel from?", "Norway", ["Sweden", "Denmark", "Finland"], "Abel was from Norway."),
+    F("Which equations did Abel prove have no general formula?", "quintic", ["quadratic", "linear", "cubic"], "He proved the general quintic has no formula."),
+    F("What kind of commutative group bears his name?", "abelian", ["Abelic", "Abelard", "Norse"], "Commutative groups are called abelian."),
+    F("Who printed Abel's proof at his own cost?", "Abel himself", ["the king", "Gauss", "his university"], "The proof was printed by Abel himself to save money."),
+    F("Which illness did Abel suffer from?", "tuberculosis", ["cholera", "smallpox", "flu"], "Abel suffered from tuberculosis."),
+    F("Which Norwegian bank note once showed Abel?", "500 kroner", ["10 kroner", "1,000 kroner", "50 kroner"], "He appeared on the 500 kroner note."),
+  ]),
+  T('cicadas', 'Cicadas and Prime Cycles', [
+    F("Every how many years do some cicadas emerge?", "17", ["10", "12", "20"], "Some broods emerge every 17 years."),
+    F("Besides 17, which prime cycle do cicadas use?", "13", ["11", "15", "16"], "Other broods use 13 years."),
+    F("What is special about 13 and 17?", "they are prime", ["they are even", "they are square", "they are lucky"], "Both numbers are prime, so they are prime cycles."),
+    F("Why might prime cycles help cicadas?", "avoid predator cycles", ["grow bigger", "sing louder", "eat more"], "Prime cycles help avoid predator cycles."),
+    F("Where do cicada nymphs live for years?", "underground", ["in trees", "in water", "in caves"], "They live underground, sucking roots."),
+    F("When did 13- and 17-year broods last emerge together?", "2024", ["2004", "2014", "2034"], "Two broods emerged together in 2024."),
+  ]),
+  T('ham-sandwich', 'The Ham Sandwich Theorem', [
+    F("What can a single cut do in the ham sandwich theorem?", "halve all three parts", ["make four pieces", "toast it", "remove the crust"], "One flat cut can halve all three parts."),
+    F("Which two foods are halved with the ham?", "two bread slices", ["lettuce and cheese", "eggs and toast", "butter and jam"], "The cut halves the ham and two bread slices."),
+    F("How many objects can a plane halve in 3D?", "three", ["two", "four", "any number"], "In 3D a plane can halve three."),
+    F("Which Polish mathematician posed the problem?", "Hugo Steinhaus", ["Stefan Banach", "Marian Rejewski", "Kuratowski"], "Hugo Steinhaus posed it."),
+    F("Which famous Lwów café saw this math discussed?", "Scottish Café", ["Café Central", "Café Mozart", "Café Prague"], "Mathematicians met at the Scottish Café."),
+    F("Which theorem is the ham sandwich theorem based on?", "Borsuk-Ulam", ["Pythagoras", "Fermat", "Bayes"], "It follows from Borsuk-Ulam."),
+  ]),
+  T('gregorian-calendar', "The Gregorian Calendar's Math", [
+    F("Which pope's 1582 reform fixed the calendar's drift?", "Gregory XIII", ["Gregory I", "Pius V", "Leo X"], "Gregory XIII's reform skipped days to catch up with the Sun."),
+    F("How many days were dropped in 1582?", "ten", ["one", "five", "thirty"], "October 4 was followed by October 15, skipping ten days."),
+    F("Is 1900 a leap year?", "no", ["yes", "sometimes", "only in Europe"], "Century years must divide by 400, so no."),
+    F("Is 2000 a leap year?", "yes", ["no", "half", "only in Asia"], "It divides by 400, so yes."),
+    F("How long is the average Gregorian year?", "365.2425 days", ["365 days", "365.25 days", "366 days"], "It averages 365.2425 days."),
+    F("Which country switched only in 1918, after its revolution?", "Russia", ["Britain", "France", "Spain"], "Russia switched in 1918."),
+  ]),
+  T('snowflake-symmetry', 'Snowflake Symmetry', [
+    F("How many arms does a snowflake have?", "six", ["four", "five", "eight"], "Snowflakes have six arms."),
+    F("Why do snowflakes have six-fold symmetry?", "ice crystal shape", ["wind", "gravity", "temperature only"], "It comes from the ice crystal shape."),
+    F("Which fractal curve looks like a snowflake?", "Koch snowflake", ["Mandelbrot set", "Dragon curve", "Cantor set"], "The Koch snowflake is an endless curve."),
+    F("What is odd about the Koch snowflake's perimeter?", "it is infinite", ["it is zero", "it is one", "it is prime"], "Its edge is endless, so it is infinite."),
+    F("Who wrote a booklet on the six-cornered snowflake?", "Johannes Kepler", ["Isaac Newton", "René Descartes", "Galileo"], "Johannes Kepler wrote it in 1611."),
+    F("Which farmer first photographed single snowflakes?", "Wilson Bentley", ["Ansel Adams", "Louis Daguerre", "George Eastman"], "Wilson Bentley photographed them."),
+  ]),
+  T('catalan-numbers', 'Catalan Numbers', [
+    F("Which Belgian gave Catalan numbers their name?", "Eugène Catalan", ["Joseph Plateau", "Georges Lemaître", "Adolphe Quetelet"], "They are named after Eugène Catalan."),
+    F("What is the fourth Catalan number, after 1, 1, 2?", "5", ["3", "4", "6"], "After 1, 1, 2 comes 5."),
+    F("What comes after 1, 1, 2, 5 in the Catalan numbers?", "14", ["10", "12", "15"], "The next is 14."),
+    F("What can Catalan numbers count, with brackets?", "valid pairs", ["primes", "squares", "digits"], "They count valid pairs of brackets."),
+    F("Which Mongolian mathematician found them first?", "Minggatu", ["Genghis", "Kublai", "Ulugh Beg"], "Minggatu found them in the 1730s."),
+    F("What shape cutting do Catalan numbers count?", "triangulations", ["circles", "spirals", "cubes"], "They count triangulations of polygons."),
+  ]),
+];

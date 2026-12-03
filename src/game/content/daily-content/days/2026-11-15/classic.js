@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('gustav-klimt', 'Gustav Klimt', [
+    F("Which city was Gustav Klimt from?", "Vienna", ["Paris", "Berlin", "Prague"], "Gustav Klimt was from Vienna."),
+    F("Which Klimt painting shows a couple embracing in gold?", "The Kiss", ["The Scream", "Judith", "Danaë"], "His painting The Kiss shows a couple in gold."),
+    F("Which precious material did Klimt use in his paintings?", "gold leaf", ["silver paint", "diamonds", "pearls"], "He famously used gold leaf."),
+    F("Which art group did Klimt help found in 1897?", "Vienna Secession", ["Bauhaus", "Blue Rider", "Die Brücke"], "He helped found the Vienna Secession."),
+    F("Whose golden portrait was the subject of the film Woman in Gold?", "Adele Bloch-Bauer", ["Emilie Flöge", "Alma Mahler", "Sonja Knips"], "Adele Bloch-Bauer's portrait is the Woman in Gold."),
+    F("Which young painter did Klimt mentor?", "Egon Schiele", ["Oskar Kokoschka", "Paul Klee", "Franz Marc"], "Klimt mentored Egon Schiele."),
+  ]),
+  T('gothic-cathedrals', 'Gothic Cathedrals', [
+    F("In which country did Gothic architecture begin?", "France", ["Italy", "England", "Germany"], "Gothic architecture began in France."),
+    F("What shape are Gothic arches?", "pointed", ["round", "flat", "square"], "Gothic arches are pointed."),
+    F("Which outside supports hold up Gothic walls?", "flying buttresses", ["columns", "domes", "towers"], "Stone flying buttresses hold up the walls."),
+    F("What are the huge round stained-glass windows called?", "rose windows", ["lancets", "oculi", "clerestories"], "The round windows are rose windows."),
+    F("Which French cathedral is famous for its blue stained glass?", "Chartres", ["Reims", "Amiens", "Rouen"], "Chartres is famous for its blue glass."),
+    F("Which German cathedral took over 600 years to finish?", "Cologne", ["Ulm", "Aachen", "Trier"], "Cologne Cathedral took over 600 years."),
+  ]),
+  T('concorde', 'Concorde', [
+    F("What kind of plane was Concorde?", "supersonic airliner", ["cargo jet", "fighter jet", "seaplane"], "Concorde was a supersonic airliner."),
+    F("Which two countries built Concorde?", "Britain and France", ["USA and Canada", "Germany and Italy", "Russia and France"], "Britain and France built Concorde."),
+    F("About how long did Concorde take from London to New York?", "3.5 hours", ["1 hour", "7 hours", "10 hours"], "It took about 3.5 hours."),
+    F("What was Concorde's droop-nose for?", "seeing the runway", ["fuel", "radar", "cargo"], "The nose drooped for seeing the runway."),
+    F("In which year did Concorde retire?", "2003", ["1993", "2010", "2013"], "Concorde retired in 2003."),
+    F("What was Concorde's top speed, in Mach number?", "Mach 2", ["Mach 1", "Mach 5", "Mach 10"], "Concorde cruised at about Mach 2."),
+  ]),
+  T('henry-viii', 'Henry VIII', [
+    F("How many wives did Henry VIII have?", "six", ["two", "four", "eight"], "Henry VIII had six wives."),
+    F("Which church did Henry VIII break from?", "Roman Catholic", ["Greek Orthodox", "Lutheran", "Baptist"], "He broke from the Roman Catholic Church."),
+    F("Which wife's marriage did Henry want annulled first?", "Catherine of Aragon", ["Anne Boleyn", "Jane Seymour", "Anne of Cleves"], "He wanted to annul Catherine of Aragon's marriage."),
+    F("Which royal house did Henry VIII belong to?", "Tudor", ["Stuart", "York", "Windsor"], "Henry VIII was a Tudor."),
+    F("Which warship of Henry's sank in 1545 and was raised in 1982?", "Mary Rose", ["Golden Hind", "Victory", "Revenge"], "The Mary Rose sank in 1545."),
+    F("How does the rhyme end: divorced, beheaded, died, divorced, beheaded...?", "survived", ["remarried", "escaped", "forgiven"], "The rhyme ends with survived."),
+  ]),
+  T('platypuses', 'Platypuses', [
+    F("Which country do platypuses live in?", "Australia", ["New Zealand", "Brazil", "Madagascar"], "Platypuses live in Australia."),
+    F("What is odd about how platypuses have babies?", "they lay eggs", ["they live in trees", "they fly", "they swim backward"], "Unusually for mammals, they lay eggs."),
+    F("What kind of bill does a platypus have?", "duck-like", ["eagle-like", "toucan-like", "pelican-like"], "A platypus has a duck-like bill."),
+    F("What do male platypuses have on their back legs?", "venom spurs", ["claws", "wings", "fins"], "Males have venom spurs."),
+    F("What do platypuses use to sense prey underwater?", "electricity", ["smell", "sight", "sound"], "They sense prey by electricity."),
+    F("What did British scientists think the first platypus was?", "a hoax", ["a bird", "a fish", "a reptile"], "They thought the first specimen was a hoax."),
+  ]),
+  T('potatoes', 'Potatoes', [
+    F("Which continent did potatoes come from?", "South America", ["Europe", "Africa", "Asia"], "Potatoes came from South America."),
+    F("In which mountains were potatoes first grown?", "Andes", ["Alps", "Rockies", "Himalayas"], "They were first grown in the Andes."),
+    F("Which Irish disaster of the 1840s involved potatoes?", "Great Famine", ["Great Fire", "Great Plague", "Great Flood"], "The Great Famine involved potato blight."),
+    F("What is freeze-dried potato from the Andes called?", "chuño", ["papa", "gnocchi", "rösti"], "Freeze-dried potato is chuño."),
+    F("Which French scientist promoted potatoes to Louis XVI?", "Antoine Parmentier", ["Louis Pasteur", "Antoine Lavoisier", "Jean Monet"], "Antoine Parmentier promoted potatoes."),
+    F("Which plant family includes potatoes and tomatoes?", "nightshade", ["rose", "mint", "grass"], "Potatoes are in the nightshade family."),
+  ]),
+  T('lighthouses', 'Lighthouses', [
+    F("What do lighthouses warn ships about?", "dangerous coasts", ["storms only", "pirates", "whales"], "Lighthouses warn ships of dangerous coasts."),
+    F("Which ancient lighthouse was a Wonder of the World?", "Pharos of Alexandria", ["Colossus of Rhodes", "Tower of London", "Hercules Tower"], "The Pharos of Alexandria was a Wonder."),
+    F("Which special lens made lighthouses much brighter?", "Fresnel lens", ["zoom lens", "fish-eye lens", "contact lens"], "The Fresnel lens made them brighter."),
+    F("Which Roman lighthouse in Spain is still working?", "Tower of Hercules", ["Pharos", "Eddystone", "Bell Rock"], "The Tower of Hercules still works."),
+    F("What is a lighthouse's flashing rhythm called?", "its characteristic", ["its signature", "its song", "its pulse"], "Each lighthouse flashes its characteristic."),
+    F("Which Scottish family built many famous lighthouses?", "the Stevensons", ["the Wallaces", "the Bruces", "the Stuarts"], "Lighthouses by the Stevensons ring Scotland."),
+  ]),
+];

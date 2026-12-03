@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('clockwork-orange', 'A Clockwork Orange', [
+    F("Who directed A Clockwork Orange?", "Stanley Kubrick", ["Ridley Scott", "Ken Russell", "Nicolas Roeg"], "Stanley Kubrick adapted the 1962 novel."),
+    F("Who wrote the novel A Clockwork Orange?", "Anthony Burgess", ["George Orwell", "Aldous Huxley", "Kingsley Amis"], "Anthony Burgess wrote it."),
+    F("What is the gang leader's name?", "Alex", ["Dim", "Georgie", "Pete"], "The leader is Alex."),
+    F("Which composer does Alex love?", "Beethoven", ["Mozart", "Bach", "Wagner"], "Alex loves Beethoven."),
+    F("What slang language do the gang speak?", "Nadsat", ["Newspeak", "Klingon", "Cockney"], "They speak Nadsat."),
+    F("Who withdrew the film from UK cinemas?", "Kubrick himself", ["the government", "the BBC", "the studio"], "It was withdrawn by Kubrick himself."),
+  ]),
+  T('david-lynch', 'David Lynch', [
+    F("Which TV series did David Lynch co-create?", "Twin Peaks", ["The X-Files", "Lost", "Fargo"], "He co-created Twin Peaks."),
+    F("Which 1984 desert-planet epic did Lynch direct?", "Dune", ["Avatar", "Tron", "Krull"], "Lynch's Dune flopped but gained a cult."),
+    F("Which film is set in a mysterious Los Angeles road?", "Mulholland Drive", ["Sunset Boulevard", "Lost Highway", "Chinatown"], "That is Mulholland Drive."),
+    F("Which Lynch film is about John Merrick?", "The Elephant Man", ["Eraserhead", "Blue Velvet", "Dune"], "It is The Elephant Man."),
+    F("Which drink does Agent Cooper love?", "coffee", ["tea", "milk", "soda"], "Cooper loves damn fine coffee."),
+    F("Which art did Lynch study before film?", "painting", ["sculpture", "music", "dance"], "Lynch studied painting."),
+  ]),
+  T('bette-davis', 'Bette Davis', [
+    F("Which film says Fasten your seatbelts?", "All About Eve", ["Jezebel", "Now, Voyager", "Dark Victory"], "That line is from All About Eve."),
+    F("Which 1981 Kim Carnes hit named the star?", "Bette Davis Eyes", ["Pretty Woman", "Lady in Red", "Brown Eyed Girl"], "Davis loved Bette Davis Eyes and thanked Carnes."),
+    F("Who was Bette Davis's famous rival?", "Joan Crawford", ["Katharine Hepburn", "Greta Garbo", "Vivien Leigh"], "Her rival was Joan Crawford."),
+    F("Which film paired Davis and Crawford as sisters?", "Baby Jane", ["Hush Hush", "Sisters", "Grey Gardens"], "They starred in What Ever Happened to Baby Jane?"),
+    F("How many Best Actress Oscars did Davis win?", "two", ["one", "three", "four"], "She won two."),
+    F("Which TV series dramatized the Davis-Crawford feud?", "Feud", ["Hollywood", "Babylon", "The Rivals"], "The series was Feud."),
+  ]),
+  T('rear-window', 'Rear Window', [
+    F("Who directed Rear Window?", "Alfred Hitchcock", ["Billy Wilder", "Orson Welles", "Fritz Lang"], "Alfred Hitchcock directed it."),
+    F("Why is Jeff stuck at home in Rear Window?", "a broken leg", ["a cold", "a storm", "a curfew"], "He is stuck with a broken leg."),
+    F("Who played Jeff?", "James Stewart", ["Cary Grant", "Gregory Peck", "Henry Fonda"], "James Stewart played Jeff."),
+    F("Who played Lisa Fremont?", "Grace Kelly", ["Kim Novak", "Tippi Hedren", "Eva Marie Saint"], "Grace Kelly played Lisa."),
+    F("What does Jeff use to spy on neighbors?", "a telephoto lens", ["binoculars only", "a mirror", "a radio"], "He spies with a telephoto lens."),
+    F("Which city is Rear Window set in?", "New York", ["Chicago", "San Francisco", "Boston"], "It is set in New York."),
+  ]),
+  T('nightmare-before-christmas', 'The Nightmare Before Christmas', [
+    F("Who is the Pumpkin King?", "Jack Skellington", ["Oogie Boogie", "Lock", "Dr. Finkelstein"], "The Pumpkin King is Jack Skellington."),
+    F("Which town is Jack from?", "Halloween Town", ["Christmas Town", "Spooky Town", "Ghost Town"], "Jack is from Halloween Town."),
+    F("Which rag doll loves Jack?", "Sally", ["Emily", "Coraline", "Wednesday"], "Sally loves Jack."),
+    F("Who directed The Nightmare Before Christmas?", "Henry Selick", ["Tim Burton", "Wes Anderson", "Travis Knight"], "Henry Selick directed it, not Tim Burton."),
+    F("Which ghost dog leads Jack's sleigh?", "Zero", ["Scraps", "Sparky", "Ghosty"], "The ghost dog is Zero."),
+    F("What does Jack call Santa?", "Sandy Claws", ["Father Frost", "Saint Nick", "Mr. Claus"], "Jack calls him Sandy Claws."),
+  ]),
+  T('rashomon', 'Rashomon', [
+    F("Who directed Rashomon?", "Akira Kurosawa", ["Yasujiro Ozu", "Kenji Mizoguchi", "Hayao Miyazaki"], "Akira Kurosawa directed it."),
+    F("What makes Rashomon's story unusual?", "conflicting accounts", ["no dialogue", "it's in reverse", "one shot"], "It tells conflicting accounts."),
+    F("What is the Rashomon effect?", "clashing memories", ["film flicker", "time loops", "lens flares"], "It names clashing memories of one event."),
+    F("Which actor plays the bandit?", "Toshiro Mifune", ["Takashi Shimura", "Tatsuya Nakadai", "Ken Watanabe"], "Toshiro Mifune plays him."),
+    F("Which festival prize did Rashomon win in 1951?", "Golden Lion", ["Palme d'Or", "Golden Bear", "Oscar only"], "It won the Golden Lion."),
+    F("Where do the storytellers shelter from rain?", "a city gate", ["a temple", "a cave", "a teahouse"], "They shelter under a city gate."),
+  ]),
+  T('aspect-ratio', 'The Academy Ratio and Widescreen', [
+    F("What is the classic Academy ratio?", "1.37:1", ["16:9", "2.39:1", "4:3 only"], "The Academy ratio is 1.37:1."),
+    F("Which widescreen format did Fox launch in 1953?", "CinemaScope", ["Cinerama", "VistaVision", "IMAX"], "Fox launched CinemaScope."),
+    F("Why did studios push widescreen in the 1950s?", "to beat television", ["cheaper film", "new laws", "bigger stars"], "They pushed it to beat television."),
+    F("Which three-projector format curved around the audience?", "Cinerama", ["CinemaScope", "Todd-AO", "IMAX"], "Cinerama used three projectors."),
+    F("Which shape is HDTV?", "16:9", ["4:3", "1:1", "2:1"], "HDTV is 16:9."),
+    F("What are black bars on widescreen TV called?", "letterboxing", ["pillarboxing", "masking", "framing"], "They are letterboxing."),
+  ]),
+];

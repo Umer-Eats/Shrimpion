@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('ryder-cup', 'The Ryder Cup', [
+    F("Which sport is the Ryder Cup played in?", "golf", ["tennis", "cricket", "polo"], "The Ryder Cup is played in golf."),
+    F("Which two teams play the Ryder Cup?", "Europe and the USA", ["Asia and Europe", "UK and Ireland", "Australia and USA"], "Europe and the USA play the Ryder Cup."),
+    F("How often is the Ryder Cup played?", "every two years", ["every year", "every four years", "every five years"], "The Ryder Cup is played every two years."),
+    F("Who donated the Ryder Cup trophy?", "Samuel Ryder", ["Bobby Jones", "Harry Vardon", "Walter Hagen"], "Samuel Ryder donated the trophy."),
+    F("What business was Samuel Ryder in?", "seeds", ["steel", "shipping", "tea"], "Samuel Ryder sold seeds in penny packets."),
+    F("What was Europe's 2012 comeback at Medinah called?", "Miracle at Medinah", ["Battle of Brookline", "War on the Shore", "Medinah Magic"], "Europe's 2012 comeback is the Miracle at Medinah."),
+  ]),
+  T('tiger-woods', 'Tiger Woods', [
+    F("Which sport does Tiger Woods play?", "golf", ["tennis", "baseball", "basketball"], "Tiger Woods plays golf."),
+    F("What is Tiger Woods's real first name?", "Eldrick", ["Edward", "Earl", "Ethan"], "Tiger Woods's real name is Eldrick."),
+    F("How many major championships has Woods won?", "15", ["10", "18", "20"], "Woods has won 15 majors."),
+    F("How many Masters titles has Woods won?", "five", ["three", "six", "four"], "Woods has won five Masters titles."),
+    F("What color shirt does Woods wear on Sundays?", "red", ["blue", "black", "white"], "Woods wears a red shirt on Sundays."),
+    F("On which TV show did a two-year-old Woods putt with Bob Hope?", "The Mike Douglas Show", ["Johnny Carson", "Ed Sullivan", "Oprah"], "At two, he putted with Bob Hope on The Mike Douglas Show."),
+  ]),
+  T('augusta-national', 'Augusta National', [
+    F("Which major golf tournament does Augusta National host each April?", "the Masters", ["the Open", "US Open", "PGA Championship"], "Every April, the Masters is played at Augusta National."),
+    F("The city of Augusta, home of the Masters, is in which state?", "Georgia", ["Florida", "Texas", "Alabama"], "Augusta National is in Georgia."),
+    F("What color jacket does the Masters winner get?", "green", ["red", "blue", "gold"], "The Masters winner gets a green jacket."),
+    F("What is the tricky stretch of holes 11 to 13 called?", "Amen Corner", ["Bear Trap", "Road Hole", "Postage Stamp"], "Holes 11 to 13 are called Amen Corner."),
+    F("Which golfer co-founded Augusta National?", "Bobby Jones", ["Ben Hogan", "Arnold Palmer", "Sam Snead"], "Bobby Jones co-founded Augusta National."),
+    F("What does the reigning champion host before the Masters?", "Champions Dinner", ["Green Ball", "Pairing Party", "Par 3 Feast"], "The reigning champion hosts the Champions Dinner."),
+  ]),
+  T('bobsleigh', 'Bobsleigh', [
+    F("On what surface is bobsleigh raced?", "an ice track", ["snow fields", "sand", "grass"], "Bobsleigh is raced on an ice track."),
+    F("How many people are in the biggest bobsleigh?", "four", ["two", "three", "six"], "The biggest bobsleigh carries four people."),
+    F("In which Swiss town did bobsleigh begin?", "St. Moritz", ["Zermatt", "Davos", "Geneva"], "Bobsleigh began in St. Moritz."),
+    F("Which film tells the story of the Jamaican bobsled team?", "Cool Runnings", ["Miracle", "Eddie the Eagle", "Ice Princess"], "Cool Runnings tells the Jamaican team's story."),
+    F("What is the person who steers the bobsleigh called?", "the pilot", ["the brakeman", "the pusher", "the captain"], "In bobsleigh, the pilot steers."),
+    F("What does the brakeman do after the finish?", "stops the sled", ["steers", "pushes", "cheers"], "The brakeman stops the sled after the finish."),
+  ]),
+  T('martina-navratilova', 'Martina Navratilova', [
+    F("Which sport did Martina Navratilova play?", "tennis", ["golf", "squash", "badminton"], "Martina Navratilova played tennis."),
+    F("In which country was Navratilova born?", "Czechoslovakia", ["Poland", "Hungary", "Austria"], "Navratilova was born in Czechoslovakia."),
+    F("How many Wimbledon singles titles did she win?", "nine", ["five", "seven", "eleven"], "She won a record nine Wimbledon singles titles."),
+    F("Which American rival did she face in 80 matches?", "Chris Evert", ["Steffi Graf", "Billie Jean King", "Tracy Austin"], "Her great rival was Chris Evert."),
+    F("To which country did she defect in 1975?", "United States", ["Canada", "UK", "Germany"], "Navratilova defected to the United States in 1975."),
+    F("At what age did she win her last Grand Slam title, in mixed doubles?", "49", ["35", "40", "45"], "She won her last Grand Slam title at 49."),
+  ]),
+  T('show-jumping', 'Equestrian Show Jumping', [
+    F("Which animal is ridden in show jumping?", "horse", ["camel", "pony only", "donkey"], "Show jumping is done on a horse."),
+    F("What do riders get for knocking down a pole?", "four faults", ["one fault", "ten faults", "nothing"], "Knocking down a pole gives four faults."),
+    F("What is a tie-breaking timed round called?", "jump-off", ["play-off", "shoot-out", "sprint"], "Ties are settled with a jump-off."),
+    F("In which Olympic sport do men and women compete together?", "equestrian", ["sailing only", "archery", "fencing"], "Olympic equestrian is one of the few mixed sports."),
+    F("What is the high wall jump competition called?", "puissance", ["derby", "grand prix", "speed"], "In puissance, horses jump a high wall."),
+    F("Which famous horse show is held at Hickstead?", "Hickstead Derby", ["Royal Ascot", "Badminton", "Burghley"], "The Hickstead Derby is a famous show jumping event."),
+  ]),
+  T('snooker', 'Snooker', [
+    F("How many red balls are in snooker?", "15", ["10", "12", "21"], "Snooker uses 15 red balls."),
+    F("What is the highest-value ball in snooker?", "black", ["pink", "blue", "brown"], "The black ball is worth seven points."),
+    F("What is the maximum break in snooker?", "147", ["100", "155", "180"], "The maximum break in snooker is 147."),
+    F("In which country was snooker invented?", "India", ["England", "Ireland", "Wales"], "Snooker was invented by British officers in India."),
+    F("Which English player has won seven world titles, nicknamed the Rocket?", "Ronnie O'Sullivan", ["Steve Davis", "Judd Trump", "Mark Selby"], "Ronnie O'Sullivan is nicknamed the Rocket."),
+    F("In which Sheffield theater is the World Championship held?", "the Crucible", ["the Lyceum", "the Apollo", "the Palladium"], "The World Championship is held at the Crucible."),
+  ]),
+];

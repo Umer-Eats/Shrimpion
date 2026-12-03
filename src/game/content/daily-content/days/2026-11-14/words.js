@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('persian-words', 'Words from Persian', [
+    F("Which board game word comes from Persian shah, king?", "chess", ["checkers", "backgammon", "go"], "The game of chess gets its name from shah."),
+    F("Which word for a walled garden comes from Persian?", "paradise", ["orchard", "meadow", "oasis"], "Our word paradise comes from a Persian walled garden."),
+    F("Which word for a market comes from Persian?", "bazaar", ["souk", "mall", "fair"], "The word bazaar comes from Persian."),
+    F("Which word for loose trousers came from Persian?", "pajamas", ["jeans", "kilts", "shorts"], "The word pajamas means leg garment in Persian."),
+    F("Which word for a travelers' group comes from Persian?", "caravan", ["convoy", "tribe", "fleet"], "The word caravan comes from Persian karvan."),
+    F("What do you say when the king is trapped, from Persian shah mat?", "checkmate", ["stalemate", "check", "game over"], "From shah mat, the king is helpless, comes checkmate."),
+  ]),
+  T('ipa', 'The International Phonetic Alphabet', [
+    F("What does the IPA show?", "speech sounds", ["word meanings", "spellings", "grammar"], "The IPA shows speech sounds."),
+    F("What does the P in IPA stand for?", "Phonetic", ["Phrase", "Print", "Pronoun"], "The P in IPA stands for Phonetic."),
+    F("In which decade was the IPA created?", "1880s", ["1780s", "1920s", "1960s"], "The IPA was created in the 1880s."),
+    F("What is the upside-down e symbol for the unstressed uh sound?", "schwa", ["eth", "thorn", "ash"], "The upside-down e is the schwa."),
+    F("Which symbol shows the th sound in this?", "eth", ["schwa", "ash", "eng"], "The th in this is shown by eth, ð."),
+    F("Where do dictionaries put IPA symbols?", "between slashes", ["in red", "upside down", "in bold only"], "Dictionaries write them between slashes."),
+  ]),
+  T('latin', 'Latin', [
+    F("Which ancient people spoke Latin?", "Romans", ["Greeks", "Egyptians", "Persians"], "The Romans spoke Latin."),
+    F("Which group of languages comes from Latin?", "Romance languages", ["Germanic languages", "Slavic languages", "Celtic languages"], "The Romance languages come from Latin."),
+    F("Which tiny state still uses Latin officially?", "Vatican City", ["Monaco", "San Marino", "Malta"], "Vatican City still uses Latin."),
+    F("What does the Latin carpe diem mean?", "seize the day", ["seize the fish", "live forever", "know yourself"], "Horace's carpe diem means seize the day."),
+    F("In Caesar's veni, vidi, vici, what does vici mean?", "I conquered", ["I came", "I saw", "I fled"], "In Caesar's boast, vici means I conquered."),
+    F("What does the abbreviation e.g. stand for in Latin?", "exempli gratia", ["et genus", "ego gratia", "ex gratia"], "The abbreviation e.g. stands for exempli gratia."),
+  ]),
+  T('ogham', 'Ogham', [
+    F("Which country is Ogham script mostly found in?", "Ireland", ["Wales", "Scotland", "Iceland"], "Ogham is mostly found in Ireland."),
+    F("What do Ogham letters look like?", "notches on a line", ["pictures", "circles", "dots"], "They look like notches on a line."),
+    F("Where were Ogham inscriptions usually carved?", "stone edges", ["tree bark only", "paper", "clay tablets"], "They were carved along stone edges."),
+    F("Which language did Ogham mostly write?", "Old Irish", ["Latin", "Norse", "English"], "Ogham mostly wrote Old Irish."),
+    F("Which god is said to have invented Ogham?", "Ogma", ["Lugh", "Dagda", "Manannán"], "The god Ogma is said to have invented it."),
+    F("What were many Ogham letters named after?", "trees", ["animals", "stars", "rivers"], "Many letters were named after trees."),
+  ]),
+  T('back-formations', 'Back-Formations', [
+    F("What is a word made by removing a supposed affix called?", "back-formation", ["acronym", "loanword", "blend"], "Such a word is a back-formation."),
+    F("Which noun gave English the verb edit?", "editor", ["edition", "editorial", "edict"], "The verb edit came from editor."),
+    F("Which verb was formed from burglar?", "burgle", ["burglary", "burger", "burgh"], "The verb burgle came from burglar."),
+    F("Which verb was formed from television?", "televise", ["telecast", "telephone", "telegraph"], "The verb televise came from television."),
+    F("Which old word, heard as a plural, gave us pea?", "pease", ["peas", "peasant", "peat"], "People heard pease as plural, giving the single pea."),
+    F("Which verb was formed from donation?", "donate", ["donor", "donut", "doom"], "The verb donate came from donation."),
+  ]),
+  T('british-american', 'British and American English', [
+    F("What do Americans call a British lift?", "elevator", ["escalator", "hoist", "crane"], "Americans call it an elevator."),
+    F("What do Britons call American french fries?", "chips", ["crisps", "wedges", "sticks"], "In Britain they are chips."),
+    F("What do Americans call British crisps?", "potato chips", ["fries", "crackers", "wafers"], "Americans call them potato chips."),
+    F("What do Britons call an American apartment?", "flat", ["house", "lodge", "suite"], "In Britain an apartment is a flat."),
+    F("Who wrote an 1828 dictionary with American spellings like color?", "Noah Webster", ["Samuel Johnson", "Daniel Webster", "Benjamin Franklin"], "Noah Webster introduced spellings like color."),
+    F("What do Britons call the American trunk of a car?", "boot", ["bonnet", "hood", "dash"], "In Britain the trunk is the boot."),
+  ]),
+  T('food-words', 'Food Words', [
+    F("Which bread snack is named after an English earl?", "sandwich", ["burger", "toastie", "panini"], "Our word sandwich honors the 4th Earl of Sandwich."),
+    F("Which red fruit's name comes from Nahuatl tomatl?", "tomato", ["pepper", "chili", "cherry"], "The word tomato comes from Nahuatl tomatl."),
+    F("Which fruit's name comes from Arabic al-barquq, via Spanish?", "apricot", ["plum", "cherry", "peach"], "The word apricot traveled from Arabic via Spanish."),
+    F("Which dessert's name means twice cooked?", "biscuit", ["cake", "pie", "tart"], "The word biscuit means twice cooked."),
+    F("Which food word comes from Aztec xocolatl?", "chocolate", ["vanilla", "cocoa", "coffee"], "The word chocolate comes from xocolatl."),
+    F("Which pasta word means little strings?", "spaghetti", ["linguine", "penne", "ravioli"], "The word spaghetti means little strings."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('greek-roots', 'Words from Greek Roots', [
+    F("What does the Greek root tele mean, as in telephone?", "far", ["near", "sound", "small"], "The root tele means far."),
+    F("What does the Greek root bio mean?", "life", ["book", "body", "light"], "The root bio means life."),
+    F("What does the Greek root graph mean?", "write", ["see", "hear", "count"], "The root graph means write."),
+    F("What does the Greek root chrono mean, as in chronology?", "time", ["color", "earth", "order"], "The root chrono means time."),
+    F("What does the Greek root phobia mean?", "fear", ["love", "study", "sickness"], "The root phobia means fear."),
+    F("What does the Greek root hippo mean, as in hippopotamus?", "horse", ["river", "big", "fat"], "The root hippo means horse, so the hippopotamus is the river one."),
+  ]),
+  T('rhetoric', 'Rhetoric', [
+    F("What is rhetoric the art of?", "persuasion", ["painting", "counting", "cooking"], "Rhetoric is the art of persuasion."),
+    F("Which Greek philosopher wrote a famous book on rhetoric?", "Aristotle", ["Socrates", "Homer", "Pythagoras"], "Aristotle wrote a famous book on it."),
+    F("What is an appeal to emotion called?", "pathos", ["logos", "ethos", "kairos"], "An appeal to emotion is pathos."),
+    F("What is an appeal to logic called?", "logos", ["pathos", "ethos", "mythos"], "An appeal to logic is logos."),
+    F("What is an appeal to the speaker's character called?", "ethos", ["pathos", "logos", "chaos"], "An appeal to character is ethos."),
+    F("What is a question asked for effect, not an answer, called?", "rhetorical question", ["trick question", "leading question", "open question"], "A question for effect is a rhetorical question."),
+  ]),
+  T('sanskrit', 'Sanskrit', [
+    F("Which country is Sanskrit most linked to?", "India", ["China", "Iran", "Egypt"], "Sanskrit is most linked to India."),
+    F("Which script is Sanskrit usually written in today?", "Devanagari", ["Latin", "Arabic", "Cyrillic"], "Sanskrit is usually written in Devanagari."),
+    F("Which ancient Hindu hymns are in Sanskrit?", "Vedas", ["Psalms", "Sutras only", "Sagas"], "The Vedas are in Sanskrit."),
+    F("Which ancient grammarian wrote rules for Sanskrit?", "Pāṇini", ["Patanjali", "Kalidasa", "Chanakya"], "Pāṇini wrote its famous grammar."),
+    F("Which English word comes from Sanskrit for union?", "yoga", ["karma", "guru", "mantra"], "The word yoga means union."),
+    F("Which word for an expert commentator comes from Sanskrit?", "pundit", ["guru", "avatar", "juggernaut"], "The word pundit comes from Sanskrit for scholar."),
+  ]),
+  T('great-vowel-shift', 'The Great Vowel Shift', [
+    F("Which language went through the Great Vowel Shift?", "English", ["French", "German", "Spanish"], "English went through the Great Vowel Shift."),
+    F("When did the Great Vowel Shift mostly happen?", "1400 to 1700", ["800 to 900", "1900 to 2000", "500 to 600"], "It mostly happened from 1400 to 1700."),
+    F("Which sounds changed in the shift?", "long vowels", ["consonants", "short vowels", "tones"], "The long vowels changed."),
+    F("How did Chaucer's word mouse sound?", "like moose", ["like mice", "like mass", "like moss"], "Chaucer's mouse sounded like moose."),
+    F("Why is English spelling odd for vowels?", "spelling froze first", ["typos", "French rule", "printing errors"], "English spelling froze first, then sounds moved."),
+    F("Which Danish linguist named the Great Vowel Shift?", "Otto Jespersen", ["Rasmus Rask", "Ferdinand de Saussure", "Noam Chomsky"], "Otto Jespersen named it."),
+  ]),
+  T('doublets', 'Doublets', [
+    F("What are two words from the same root by different paths called?", "doublets", ["twins", "synonyms", "anagrams"], "Such pairs are doublets."),
+    F("Which word is a doublet of shirt?", "skirt", ["short", "shout", "shore"], "The word skirt is a doublet of shirt."),
+    F("Which word is a doublet of hospital?", "hotel", ["hostel", "house", "hospice"], "The word hotel is a doublet of hospital."),
+    F("Which word is a doublet of guard?", "ward", ["guide", "yard", "word"], "The word ward is a doublet of guard."),
+    F("Which word is a doublet of fragile?", "frail", ["fragment", "fresh", "flimsy"], "The word frail is a doublet of fragile."),
+    F("Which word is a doublet of chief?", "chef", ["chin", "cheek", "chap"], "Both chief and chef come from Latin caput, head."),
+  ]),
+  T('australian-english', 'Australian English', [
+    F("What do Australians call the afternoon?", "arvo", ["avo", "brekkie", "barbie"], "Australians call the afternoon arvo."),
+    F("What do Australians call a barbecue?", "barbie", ["arvo", "esky", "ute"], "Australians call a barbecue a barbie."),
+    F("What is an Australian cool box called?", "esky", ["ute", "brekkie", "swag"], "A cool box is an esky."),
+    F("What is a pickup truck called in Australia?", "ute", ["esky", "servo", "dunny"], "A pickup is a ute."),
+    F("What do Australians call a gas station?", "servo", ["bottle-o", "maccas", "ute"], "A gas station is a servo."),
+    F("What does Aussie slang no worries mean?", "it's fine", ["hurry up", "go away", "be careful"], "No worries means it's fine."),
+  ]),
+  T('computer-words', 'Computer Words', [
+    F("What is a computer error often called after an insect?", "bug", ["moth", "beetle", "fly"], "A computer error is called a bug."),
+    F("Which pioneer found a real moth in a computer in 1947?", "Grace Hopper", ["Ada Lovelace", "Alan Turing", "Bill Gates"], "Grace Hopper's team found a moth."),
+    F("What does the term byte mean?", "8 bits", ["2 bits", "16 bits", "100 bits"], "A byte is 8 bits."),
+    F("What does Wi-Fi refer to?", "wireless networking", ["wide fiber", "wired files", "web filters"], "Wi-Fi refers to wireless networking."),
+    F("What was spam named after?", "a Monty Python sketch", ["a disease", "a robot", "a company"], "Spam was named after a Monty Python sketch."),
+    F("What does the word pixel combine?", "picture element", ["pixie light", "pick cell", "pixel art"], "Pixel combines picture element."),
+  ]),
+];

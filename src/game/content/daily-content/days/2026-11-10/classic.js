@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('great-wave', "Hokusai's Great Wave", [
+    F("Which country is The Great Wave print from?", "Japan", ["China", "Korea", "Vietnam"], "The Great Wave is a print from Japan."),
+    F("Which artist made The Great Wave off Kanagawa?", "Hokusai", ["Hiroshige", "Utamaro", "Sharaku"], "The print was made by Hokusai around 1831."),
+    F("Which mountain appears small in the background of The Great Wave?", "Mount Fuji", ["Mount Aso", "Mount Tate", "Mount Ontake"], "A tiny Mount Fuji sits beneath the giant wave."),
+    F("What printing method was used for The Great Wave?", "woodblock", ["etching", "lithograph", "screen print"], "Each copy was made from a carved woodblock."),
+    F("Which imported blue pigment made the print striking?", "Prussian blue", ["ultramarine", "indigo", "cobalt"], "The print uses imported Prussian blue."),
+    F("What is the Japanese art style of such prints called?", "ukiyo-e", ["sumi-e", "manga", "kabuki"], "Japanese woodblock art like this is called ukiyo-e."),
+  ]),
+  T('parthenon', 'The Parthenon', [
+    F("In which city is the Parthenon?", "Athens", ["Sparta", "Rome", "Corinth"], "The Parthenon stands in Athens."),
+    F("On which hill does the Parthenon stand?", "Acropolis", ["Palatine", "Olympus", "Capitoline"], "The Parthenon stands on the Acropolis."),
+    F("Which goddess was the Parthenon built for?", "Athena", ["Hera", "Aphrodite", "Artemis"], "The Parthenon was built for the goddess Athena."),
+    F("Which style of column does the Parthenon use?", "Doric", ["Ionic", "Corinthian", "Tuscan"], "The Parthenon uses Doric columns."),
+    F("Which statesman led the building of the Parthenon?", "Pericles", ["Solon", "Themistocles", "Cleisthenes"], "The statesman Pericles led the project."),
+    F("Which sculptures taken to Britain are disputed today?", "Elgin Marbles", ["Lewis Chessmen", "Benin Bronzes", "Rosetta Stone"], "Greece wants back the Elgin Marbles."),
+  ]),
+  T('golden-gate', 'The Golden Gate Bridge', [
+    F("In which city is the Golden Gate Bridge?", "San Francisco", ["Los Angeles", "Seattle", "San Diego"], "The bridge stands in San Francisco."),
+    F("What color is the Golden Gate Bridge painted?", "International Orange", ["gold", "red", "silver"], "The bridge is painted International Orange."),
+    F("In which year did the Golden Gate Bridge open?", "1937", ["1907", "1927", "1957"], "The bridge opened in 1937."),
+    F("What kind of bridge is the Golden Gate?", "suspension", ["arch", "cantilever", "beam"], "The Golden Gate is a suspension bridge."),
+    F("Which weather often hides the bridge?", "fog", ["snow", "dust", "smoke"], "Thick fog often hides the bridge."),
+    F("What club did men saved by the safety net join?", "Halfway to Hell Club", ["Lucky Net", "Golden Catch", "Sky Club"], "Men saved by the net joined the Halfway to Hell Club."),
+  ]),
+  T('inca-empire', 'The Inca Empire', [
+    F("On which continent was the Inca Empire?", "South America", ["Africa", "Asia", "North America"], "The Inca Empire was in South America."),
+    F("What was the Inca capital?", "Cusco", ["Lima", "Quito", "La Paz"], "The Inca capital was Cusco."),
+    F("Which mountain citadel did the Inca build?", "Machu Picchu", ["Tikal", "Teotihuacan", "Chan Chan"], "The Inca built Machu Picchu."),
+    F("Which conquistador conquered the Inca?", "Francisco Pizarro", ["Hernán Cortés", "Hernando de Soto", "Vasco da Gama"], "Francisco Pizarro conquered the Inca."),
+    F("What were the Inca knotted record strings called?", "quipu", ["glyphs", "tally sticks", "codices"], "The Inca kept records on knotted quipu."),
+    F("Which pack animal did the Inca use?", "llama", ["horse", "camel", "ox"], "The Inca used the llama as a pack animal."),
+  ]),
+  T('crocodiles', 'Crocodiles', [
+    F("What kind of animal is a crocodile?", "reptile", ["mammal", "amphibian", "fish"], "A crocodile is a reptile."),
+    F("What is the largest living crocodile?", "saltwater crocodile", ["Nile crocodile", "alligator", "gharial"], "The saltwater crocodile is the largest living reptile."),
+    F("How can you tell a crocodile from an alligator?", "visible lower teeth", ["color", "tail length", "eye size"], "Crocodiles show visible lower teeth when the mouth is shut."),
+    F("Which crocodilian has a very thin snout for catching fish?", "gharial", ["caiman", "alligator", "tuatara"], "The gharial has a very thin snout."),
+    F("What does the temperature of a crocodile nest decide?", "the babies' sex", ["their color", "their size", "the hatching day"], "Nest temperature decides the babies' sex."),
+    F("Which bird is said to clean crocodiles' teeth?", "Egyptian plover", ["heron", "stork", "ibis"], "Legend says the Egyptian plover cleans crocodile teeth."),
+  ]),
+  T('cheese', 'Cheese', [
+    F("Which animal's milk is used for most cheese?", "cow", ["camel", "horse", "pig"], "Most cheese is made from cow milk."),
+    F("Which Italian cheese is used on pizza?", "mozzarella", ["parmesan", "gorgonzola", "ricotta"], "Pizza is topped with mozzarella."),
+    F("Which Swiss cheese has holes?", "Emmental", ["Gruyère", "Raclette", "Tilsit"], "Emmental is known for its holes."),
+    F("Which blue cheese is aged in French caves?", "Roquefort", ["Stilton", "Gorgonzola", "Danish Blue"], "Roquefort is aged in caves in France."),
+    F("Which English cheese is named after a village in Somerset?", "Cheddar", ["Stilton", "Wensleydale", "Cheshire"], "Cheddar is named after a village in Somerset."),
+    F("What is the enzyme used to curdle milk for cheese?", "rennet", ["yeast", "pectin", "gelatin"], "Cheesemakers curdle milk with rennet."),
+  ]),
+  T('gunpowder', 'Gunpowder', [
+    F("Which country invented gunpowder?", "China", ["India", "Persia", "Turkey"], "Gunpowder was invented in China."),
+    F("What were Chinese alchemists searching for when they found gunpowder?", "an elixir of life", ["gold", "a cure for colds", "a new dye"], "Alchemists seeking an elixir of life found gunpowder."),
+    F("Which chemical makes up most of gunpowder?", "saltpeter", ["sulfur", "charcoal", "sand"], "Gunpowder is mostly saltpeter."),
+    F("Which yellow element is in gunpowder?", "sulfur", ["chlorine", "phosphorus", "iodine"], "Gunpowder contains sulfur."),
+    F("Who plotted to blow up Parliament with gunpowder in 1605?", "Guy Fawkes", ["Oliver Cromwell", "Titus Oates", "Walter Raleigh"], "Guy Fawkes guarded the gunpowder in 1605."),
+    F("Which English friar wrote a gunpowder recipe in code?", "Roger Bacon", ["Francis Bacon", "William of Ockham", "Thomas Becket"], "Roger Bacon wrote a gunpowder recipe in code."),
+  ]),
+];

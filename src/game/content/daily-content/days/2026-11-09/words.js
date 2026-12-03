@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('words-from-german', 'Words from German', [
+    F("Which German word means a nursery school, literally a children's garden?", "kindergarten", ["playschool", "daycare", "creche"], "Friedrich Froebel coined kindergarten, a children's garden."),
+    F("Which German word means pleasure at someone else's bad luck?", "Schadenfreude", ["Wanderlust", "Angst", "Zeitgeist"], "Enjoying another's misfortune is Schadenfreude."),
+    F("Which German word means a strong desire to travel?", "wanderlust", ["homesick", "fernweh", "gemütlich"], "A strong desire to travel is wanderlust."),
+    F("Which German word means the spirit of the age?", "zeitgeist", ["weltschmerz", "kitsch", "angst"], "The spirit of an age is its zeitgeist."),
+    F("Which German word means a double who looks just like you?", "doppelgänger", ["poltergeist", "wunderkind", "ersatz"], "A doppelgänger is literally a double-goer."),
+    F("Which German word means a noisy, mischievous ghost?", "poltergeist", ["doppelgänger", "kobold", "gremlin"], "A poltergeist is a noisy, knocking ghost."),
+  ]),
+  T('ampersand-at', 'The Ampersand and @', [
+    F("What is the & symbol called?", "ampersand", ["asterisk", "at sign", "tilde"], "The & symbol is called an ampersand."),
+    F("Which Latin word for and does the ampersand's shape come from?", "et", ["ad", "in", "est"], "It fuses the Latin word et."),
+    F("Which phrase gave the ampersand its name?", "and per se and", ["and so on", "and also", "and then"], "Children recited and per se and at the end of the alphabet."),
+    F("Who first put the @ sign in an email address in 1971?", "Ray Tomlinson", ["Tim Berners-Lee", "Vint Cerf", "Bill Gates"], "Ray Tomlinson first used @ in an email address in 1971."),
+    F("What do Italians call the @ sign, after a snail?", "chiocciola", ["lumaca", "spirale", "riccio"], "Italians call @ the chiocciola, the snail."),
+    F("Which museum added the @ sign to its design collection in 2010?", "MoMA", ["the Louvre", "the Tate", "the Prado"], "In 2010, MoMA added @ to its design collection."),
+  ]),
+  T('nato-alphabet', 'The NATO Phonetic Alphabet', [
+    F("Which word stands for A in the NATO alphabet?", "Alfa", ["Apple", "Able", "Alpha One"], "In the NATO alphabet, A is Alfa."),
+    F("Which word stands for B?", "Bravo", ["Baker", "Boy", "Beta"], "In the NATO alphabet, B is Bravo."),
+    F("Which word stands for Z?", "Zulu", ["Zebra", "Zero", "Zeta"], "In the NATO alphabet, Z is Zulu."),
+    F("Which word stands for the letter X?", "X-ray", ["Xylophone", "Xerox", "Xenon"], "In the NATO alphabet, X is X-ray."),
+    F("Which word for C names a South American nation?", "Charlie", ["Chile", "Cuba", "Colombia"], "C is Charlie, not a country."),
+    F("Why is Alfa spelled with an f?", "so all can say it", ["a typo", "for French", "to save ink"], "Alfa uses an f so all can say it, since ph confuses many speakers."),
+  ]),
+  T('arabic-script', 'Arabic Script', [
+    F("In which direction is Arabic written?", "right to left", ["left to right", "top to bottom", "in a spiral"], "Arabic is written right to left."),
+    F("How many letters are in the Arabic alphabet?", "28", ["22", "26", "32"], "The Arabic alphabet has 28 letters."),
+    F("Which art of beautiful handwriting is important in Islamic culture?", "calligraphy", ["painting", "sculpture", "pottery"], "In Islamic culture, calligraphy is a major art form."),
+    F("Which language besides Arabic uses the Arabic script?", "Persian", ["Hebrew", "Turkish today", "Greek"], "Persian is written in a form of the Arabic script."),
+    F("Which English words came from Arabic, like algebra?", "algorithm", ["telephone", "democracy", "biology"], "Algebra and algorithm both came from Arabic."),
+    F("What are Arabic short vowels usually shown as?", "small marks", ["full letters", "colors", "numbers"], "Short vowels are often left out or shown as small marks."),
+  ]),
+  T('cockney-slang', 'Cockney Rhyming Slang', [
+    F("In which city did Cockney rhyming slang develop?", "London", ["Liverpool", "Manchester", "Glasgow"], "Cockney rhyming slang developed in London."),
+    F("What does apples and pears mean?", "stairs", ["fruit", "pairs", "chairs"], "Apples and pears means stairs."),
+    F("What does dog and bone mean?", "phone", ["home", "alone", "stone"], "Dog and bone means phone."),
+    F("What does use your loaf mean?", "use your head", ["eat bread", "take a nap", "go home"], "From loaf of bread, use your loaf means use your head."),
+    F("What does Adam and Eve mean?", "believe", ["leave", "sleeve", "grieve"], "Would you Adam and Eve it means would you believe it."),
+    F("To be a true Cockney, within the sound of which bells must you be born?", "Bow Bells", ["Big Ben", "St Paul's", "Westminster"], "A true Cockney is born within the sound of Bow Bells."),
+  ]),
+  T('surnames', 'Surnames', [
+    F("What is the most common surname in England?", "Smith", ["Jones", "Brown", "Taylor"], "Smith is England's most common surname."),
+    F("Which job did the surname Smith come from?", "metalworker", ["farmer", "baker", "weaver"], "A smith was a metalworker."),
+    F("What does the prefix Mac mean in Scottish names?", "son of", ["king of", "house of", "from"], "In Scottish names, Mac means son of."),
+    F("What does the Irish prefix O' mean?", "descendant of", ["son of", "daughter of", "from"], "The Irish O' means grandson or descendant of."),
+    F("Which job does the surname Cooper come from?", "barrel maker", ["chicken keeper", "potter", "roofer"], "A cooper was a barrel maker."),
+    F("Which job did the surname Fletcher come from?", "arrow maker", ["butcher", "fisherman", "tailor"], "A fletcher was an arrow maker."),
+  ]),
+  T('proverbs', 'Proverbs', [
+    F("Complete the proverb: The early bird catches the ___.", "worm", ["fish", "seed", "fly"], "The early bird catches the worm."),
+    F("Complete the proverb: Don't count your chickens before they ___.", "hatch", ["grow", "fly", "lay"], "Don't count your chickens before they hatch."),
+    F("Complete the proverb: A stitch in time saves ___.", "nine", ["ten", "one", "many"], "A stitch in time saves nine."),
+    F("Complete the proverb: Too many cooks spoil the ___.", "broth", ["soup", "stew", "meal"], "Too many cooks spoil the broth."),
+    F("Complete the proverb: Don't judge a book by its ___.", "cover", ["title", "spine", "pages"], "Don't judge a book by its cover, meaning looks deceive."),
+    F("Which Biblical king is traditionally credited with the Book of Proverbs?", "Solomon", ["David", "Saul", "Herod"], "King Solomon is traditionally credited with the Book of Proverbs."),
+  ]),
+];

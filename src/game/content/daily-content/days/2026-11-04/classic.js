@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('monet', 'Claude Monet', [
+    F("Which art movement did Monet help found?", "Impressionism", ["Cubism", "Surrealism", "Baroque"], "Claude Monet was a founder of Impressionism."),
+    F("Which Monet painting gave Impressionism its name?", "Impression, Sunrise", ["Water Lilies", "Haystacks", "Rouen Cathedral"], "A critic mocked Impression, Sunrise, and the jab gave the movement its name."),
+    F("Which flowers did Monet paint in about 250 works in his garden pond?", "water lilies", ["sunflowers", "roses", "irises"], "Monet painted his garden's water lilies in about 250 works."),
+    F("In which French village did Monet create his famous garden?", "Giverny", ["Arles", "Barbizon", "Auvers"], "Monet created his garden and lily pond at Giverny."),
+    F("What kind of bridge spans Monet's lily pond?", "a Japanese bridge", ["a stone arch", "a drawbridge", "a rope bridge"], "Monet painted a Japanese bridge over his lily pond many times."),
+    F("Which Paris museum displays Monet's huge oval-room Water Lilies?", "Musée de l'Orangerie", ["Louvre", "Musée d'Orsay", "Centre Pompidou"], "Two oval rooms at the Musée de l'Orangerie hold Monet's giant Water Lilies."),
+  ]),
+  T('eiffel-tower', 'The Eiffel Tower', [
+    F("In which city is the Eiffel Tower?", "Paris", ["Lyon", "Brussels", "Marseille"], "The Eiffel Tower stands beside the Seine in Paris."),
+    F("What material is the Eiffel Tower made of?", "wrought iron", ["steel", "aluminum", "stone"], "The tower is made of about 7,300 tonnes of wrought iron."),
+    F("For which event was the Eiffel Tower built?", "1889 World's Fair", ["1900 Olympics", "French Revolution", "1924 Olympics"], "The tower was built as the entrance arch for the 1889 World's Fair."),
+    F("Whose company designed and built the tower?", "Gustave Eiffel", ["Le Corbusier", "Georges Haussmann", "Auguste Rodin"], "The company of the engineer Gustave Eiffel designed and built it."),
+    F("Why does the tower grow about 15 centimeters taller in summer?", "the iron expands", ["it is repainted", "it is raised", "the ground rises"], "In summer heat, the iron expands and the tower grows about 15 centimeters."),
+    F("Which con man famously sold the tower for scrap in 1925?", "Victor Lustig", ["Charles Ponzi", "George Parker", "Frank Abagnale"], "The con man Victor Lustig sold the tower for scrap to a dealer in 1925."),
+  ]),
+  T('panama-canal', 'The Panama Canal', [
+    F("Which two oceans does the Panama Canal link?", "Atlantic and Pacific", ["Atlantic and Indian", "Pacific and Arctic", "Indian and Pacific"], "The Panama Canal links the Atlantic and Pacific oceans."),
+    F("What raises and lowers ships along the canal?", "locks", ["cranes", "ramps", "tides"], "A series of locks raise and lower ships along the canal."),
+    F("Which country finished building the canal in 1914?", "United States", ["France", "Britain", "Spain"], "The United States finished the canal in 1914."),
+    F("Which Frenchman, builder of the Suez Canal, failed to build Panama's?", "Ferdinand de Lesseps", ["Gustave Eiffel", "Louis Pasteur", "Napoleon III"], "Ferdinand de Lesseps tried to build the canal in the 1880s and failed."),
+    F("Which disease, spread by mosquitoes, killed thousands of canal workers?", "yellow fever", ["cholera", "smallpox", "typhoid"], "Malaria and yellow fever killed thousands until mosquitoes were controlled."),
+    F("Which artificial lake forms the canal's middle section?", "Gatun Lake", ["Lake Nicaragua", "Lake Titicaca", "Miraflores Lake"], "Gatun Lake, created by a dam, forms the canal's middle section."),
+  ]),
+  T('alexander-the-great', 'Alexander the Great', [
+    F("Which kingdom was Alexander the Great king of?", "Macedon", ["Sparta", "Athens", "Persia"], "Alexander the Great was king of Macedon."),
+    F("Which famous philosopher tutored the young Alexander?", "Aristotle", ["Plato", "Socrates", "Pythagoras"], "Aristotle tutored the young Alexander."),
+    F("Which great empire did Alexander conquer?", "Persian Empire", ["Roman Empire", "Egyptian Empire", "Chinese Empire"], "Alexander conquered the vast Persian Empire."),
+    F("What was the name of Alexander's famous horse?", "Bucephalus", ["Pegasus", "Incitatus", "Marengo"], "Alexander's famous horse was Bucephalus."),
+    F("Which Egyptian city did Alexander found?", "Alexandria", ["Cairo", "Memphis", "Luxor"], "In 331 BC the young conqueror founded Alexandria in Egypt."),
+    F("Which knot did Alexander supposedly cut with his sword?", "Gordian knot", ["Celtic knot", "Hercules knot", "Persian knot"], "Legend says Alexander simply sliced through the Gordian knot."),
+  ]),
+  T('elephants', 'Elephants', [
+    F("What do elephants use their trunks for, among other things?", "drinking", ["hearing", "seeing", "sleeping"], "Elephants use their trunks for drinking, smelling and grasping."),
+    F("What are an elephant's tusks?", "teeth", ["horns", "bones", "claws"], "An elephant's tusks are enormously long teeth."),
+    F("Which elephant species has bigger ears?", "African elephant", ["Asian elephant", "Sri Lankan elephant", "Borneo elephant"], "The African elephant has much bigger ears than its Asian cousin."),
+    F("What is a group of elephants led by the oldest female called?", "herd", ["pride", "pack", "pod"], "A herd of elephants is led by its oldest female, the matriarch."),
+    F("About how long is an elephant's pregnancy?", "22 months", ["9 months", "12 months", "36 months"], "An elephant's pregnancy lasts about 22 months, the longest of any land mammal."),
+    F("Through which body part can elephants sense distant rumbles in the ground?", "their feet", ["their tusks", "their tails", "their tongues"], "Elephants can sense distant rumbles through their feet."),
+  ]),
+  T('spice-trade', 'Spices and the Spice Trade', [
+    F("Which spice, from a vine, was once called black gold?", "black pepper", ["cinnamon", "nutmeg", "saffron"], "Prized black pepper was so valuable it was nicknamed black gold."),
+    F("Which spice comes from the bark of a tree?", "cinnamon", ["clove", "nutmeg", "paprika"], "The spice cinnamon is made from the inner bark of a tree."),
+    F("Which costly spice comes from crocus flowers?", "saffron", ["turmeric", "mace", "cardamom"], "The costly spice saffron comes from the dried stigmas of crocus flowers."),
+    F("Which Indonesian islands were called the Spice Islands?", "Moluccas", ["Andamans", "Philippines", "Maldives"], "The Moluccas, or Maluku, were the original Spice Islands."),
+    F("Which Portuguese explorer reached India by sea in 1498?", "Vasco da Gama", ["Ferdinand Magellan", "Bartolomeu Dias", "Pedro Cabral"], "Vasco da Gama reached India by sea in 1498."),
+    F("Which nutmeg island did the Dutch keep in exchange for giving up Manhattan?", "Run", ["Banda Neira", "Ambon", "Ternate"], "In 1667 the Dutch kept the tiny nutmeg island of Run and gave up Manhattan."),
+  ]),
+  T('samurai', 'Samurai', [
+    F("In which country were the samurai warriors?", "Japan", ["China", "Korea", "Mongolia"], "The samurai were the warrior class of Japan."),
+    F("What is the samurai's curved sword called?", "katana", ["scimitar", "rapier", "jian"], "A samurai's main sword is the curved katana."),
+    F("What is the samurai code of honor called?", "bushido", ["shinto", "kendo", "zazen"], "The samurai code of honor is called bushido."),
+    F("What was a samurai without a master called?", "ronin", ["ninja", "shogun", "daimyo"], "A samurai without a master was called a ronin."),
+    F("In which decade was the samurai class abolished?", "1870s", ["1700s", "1820s", "1920s"], "The samurai class was abolished in the 1870s during the Meiji reforms."),
+    F("What is the story of 47 masterless samurai who avenged their lord called?", "Chūshingura", ["Heike Monogatari", "Genji Monogatari", "Taiheiki"], "The tale of the 47 avengers, retold as Chūshingura, is Japan's great revenge story."),
+  ]),
+];

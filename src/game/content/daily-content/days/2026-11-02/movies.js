@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('the-godfather', 'The Godfather', [
+    F("Which actor played Don Vito Corleone in The Godfather?", "Marlon Brando", ["Al Pacino", "Robert De Niro", "James Caan"], "Marlon Brando played Don Vito Corleone in The Godfather in 1972."),
+    F("Who directed The Godfather?", "Francis Ford Coppola", ["Martin Scorsese", "Brian De Palma", "Sergio Leone"], "Francis Ford Coppola directed The Godfather."),
+    F("Which son becomes the new Don?", "Michael", ["Sonny", "Fredo", "Tom"], "The youngest son, Michael, becomes the new head of the Corleone family."),
+    F("What animal's severed head is left in a film producer's bed?", "horse", ["dog", "pig", "goat"], "A film producer wakes up to find his prized horse's severed head in his bed."),
+    F("Who wrote the novel The Godfather?", "Mario Puzo", ["Gay Talese", "Nicholas Pileggi", "Dennis Lehane"], "Mario Puzo wrote the 1969 novel and co-wrote the screenplay."),
+    F("Which Godfather sequel was the first sequel to win Best Picture?", "The Godfather Part II", ["The Godfather Part III", "The French Connection II", "Rocky II"], "The Godfather Part II was the first sequel to win the Oscar for Best Picture."),
+  ]),
+  T('kubrick', 'Stanley Kubrick', [
+    F("Which Kubrick film features the computer HAL 9000?", "2001: A Space Odyssey", ["Dr. Strangelove", "The Shining", "Full Metal Jacket"], "The computer HAL 9000 turns on its crew in Kubrick's 2001: A Space Odyssey."),
+    F("Which Stephen King novel did Kubrick adapt in 1980?", "The Shining", ["Carrie", "It", "Misery"], "Kubrick adapted Stephen King's The Shining in 1980."),
+    F("In which US city was Kubrick born?", "New York", ["Los Angeles", "Chicago", "Boston"], "Stanley Kubrick was born in New York in 1928."),
+    F("In which country did Kubrick live and work from the 1960s on?", "England", ["France", "Ireland", "Italy"], "Kubrick lived and worked in England from the 1960s until his death in 1999."),
+    F("Which 1975 Kubrick film used NASA lenses to shoot scenes by candlelight?", "Barry Lyndon", ["Paths of Glory", "Spartacus", "Lolita"], "Kubrick used NASA lenses to film Barry Lyndon's candlelit scenes."),
+    F("Which Kubrick film was his last, released after his death in 1999?", "Eyes Wide Shut", ["Full Metal Jacket", "A.I.", "The Shining"], "Eyes Wide Shut was Kubrick's last film, released months after he died."),
+  ]),
+  T('marilyn-monroe', 'Marilyn Monroe', [
+    F("What was Marilyn Monroe's birth name?", "Norma Jeane Mortenson", ["Marilyn Baker", "Grace Kelly", "Jean Harlow"], "Marilyn Monroe was born Norma Jeane Mortenson in 1926."),
+    F("In which film does Monroe's white dress billow over a subway grate?", "The Seven Year Itch", ["Some Like It Hot", "Niagara", "Bus Stop"], "Monroe's white dress billows over a subway grate in The Seven Year Itch."),
+    F("In Gentlemen Prefer Blondes, Monroe sings that what are a girl's best friend?", "diamonds", ["pearls", "rubies", "furs"], "Monroe sings that diamonds are a girl's best friend in Gentlemen Prefer Blondes."),
+    F("To which US president did Monroe sing Happy Birthday in 1962?", "John F. Kennedy", ["Dwight Eisenhower", "Lyndon Johnson", "Richard Nixon"], "Monroe sang a breathy Happy Birthday to John F. Kennedy in 1962."),
+    F("Which baseball star was Monroe married to in 1954?", "Joe DiMaggio", ["Mickey Mantle", "Ted Williams", "Yogi Berra"], "Monroe married the baseball star Joe DiMaggio in 1954."),
+    F("Which playwright was Monroe's third husband?", "Arthur Miller", ["Tennessee Williams", "Clifford Odets", "William Inge"], "The playwright Arthur Miller was Monroe's third husband."),
+  ]),
+  T('jaws', 'Jaws', [
+    F("What kind of animal terrorizes the town in Jaws?", "great white shark", ["killer whale", "giant squid", "crocodile"], "A great white shark terrorizes a beach town in Jaws."),
+    F("Who composed the two-note Jaws theme?", "John Williams", ["Jerry Goldsmith", "Bernard Herrmann", "Hans Zimmer"], "John Williams composed the menacing two-note Jaws theme."),
+    F("What is the name of the island town in Jaws?", "Amity Island", ["Nantucket", "Martha's Vineyard", "Block Island"], "Jaws is set in the fictional beach town of Amity Island."),
+    F("Complete the line: You're gonna need a bigger ___.", "boat", ["gun", "net", "harpoon"], "Chief Brody tells Quint, You're gonna need a bigger boat."),
+    F("What did the crew nickname the mechanical shark?", "Bruce", ["Jaws", "Chomper", "Moby"], "The film crew nicknamed the troublesome mechanical shark Bruce."),
+    F("Which ship's sinking does Quint describe in his famous monologue?", "USS Indianapolis", ["USS Arizona", "Lusitania", "USS Maine"], "Quint describes surviving the sinking of the USS Indianapolis in 1945."),
+  ]),
+  T('snow-white', 'Snow White and the Seven Dwarfs', [
+    F("Which studio made Snow White and the Seven Dwarfs in 1937?", "Disney", ["Warner Bros.", "MGM", "Fleischer Studios"], "Disney released Snow White and the Seven Dwarfs in 1937."),
+    F("What poisoned fruit does the Queen give Snow White?", "apple", ["pear", "plum", "peach"], "The Queen, disguised as a peddler, gives Snow White a poisoned apple."),
+    F("Which dwarf never speaks?", "Dopey", ["Bashful", "Sleepy", "Doc"], "Dopey is the only one of the seven dwarfs who never speaks."),
+    F("Snow White was the first full-length feature of which kind?", "cel-animated", ["stop-motion", "Technicolor", "talking"], "Snow White was the first full-length cel-animated feature film."),
+    F("What did critics call the film while it was being made?", "Disney's Folly", ["Walt's Dream", "the Mouse Gamble", "Burbank's Bet"], "Doubters nicknamed the costly project Disney's Folly."),
+    F("Besides one full-size Oscar, how many miniature statuettes did Walt Disney receive for the film?", "seven", ["three", "six", "twelve"], "Shirley Temple handed Walt an honorary Oscar plus seven miniature statuettes, one for each dwarf."),
+  ]),
+  T('kurosawa', 'Akira Kurosawa', [
+    F("Which country was director Akira Kurosawa from?", "Japan", ["China", "South Korea", "Taiwan"], "Akira Kurosawa was one of Japan's greatest film directors."),
+    F("Which Kurosawa film tells one crime from four different points of view?", "Rashomon", ["Ikiru", "Ran", "Kagemusha"], "Rashomon tells one crime from four contradictory points of view."),
+    F("Which actor starred in 16 Kurosawa films, including as a wandering ronin?", "Toshiro Mifune", ["Takashi Shimura", "Tatsuya Nakadai", "Ken Watanabe"], "Toshiro Mifune starred in 16 Kurosawa films."),
+    F("Which Western remade Kurosawa's Yojimbo?", "A Fistful of Dollars", ["The Magnificent Seven", "High Noon", "Shane"], "Sergio Leone's A Fistful of Dollars remade Kurosawa's Yojimbo."),
+    F("Which Kurosawa film inspired the droids of Star Wars?", "The Hidden Fortress", ["Throne of Blood", "Sanjuro", "Dersu Uzala"], "George Lucas modeled R2-D2 and C-3PO on two bickering peasants in The Hidden Fortress."),
+    F("Which Shakespeare play did Kurosawa adapt as Ran?", "King Lear", ["Macbeth", "Hamlet", "Othello"], "Kurosawa's Ran adapts King Lear in feudal Japan."),
+  ]),
+  T('melies', 'Georges Méliès', [
+    F("Which 1902 Méliès film shows a rocket hitting the Moon in the eye?", "A Trip to the Moon", ["The Impossible Voyage", "From the Earth to the Moon", "The Moon Rocket"], "A Trip to the Moon, from 1902, shows a rocket landing in the Moon's eye."),
+    F("What was Méliès's profession before film?", "stage magician", ["photographer", "painter", "clockmaker"], "Georges Méliès was a stage magician before he turned to film."),
+    F("What camera trick did Méliès discover when his camera jammed?", "stop trick", ["slow motion", "zoom shot", "split screen"], "A jammed camera led Méliès to the stop trick, making objects vanish or transform."),
+    F("Which Paris theater did Méliès own?", "Théâtre Robert-Houdin", ["Moulin Rouge", "Folies Bergère", "Opéra Garnier"], "Méliès owned the Théâtre Robert-Houdin, a magic theater in Paris."),
+    F("Which 2011 Martin Scorsese film tells the story of Méliès's later life?", "Hugo", ["The Artist", "Amélie", "The Illusionist"], "Martin Scorsese's Hugo tells the story of Méliès's later life."),
+    F("Where was Méliès working when he was rediscovered in the late 1920s?", "a toy kiosk", ["a bakery", "a bookshop", "a railway office"], "Méliès was rediscovered selling sweets and toys from a toy kiosk at Montparnasse station."),
+  ]),
+];

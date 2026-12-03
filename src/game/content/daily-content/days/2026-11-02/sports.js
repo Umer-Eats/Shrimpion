@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('super-bowl', 'The Super Bowl', [
+    F("Which sport's championship game is the Super Bowl?", "American football", ["baseball", "basketball", "ice hockey"], "The Super Bowl is the championship game of American football's NFL."),
+    F("What numbering system is used to label each Super Bowl?", "Roman numerals", ["Arabic numerals", "Greek letters", "the year"], "Each Super Bowl is labeled with Roman numerals, like Super Bowl LVIII."),
+    F("What is the Super Bowl trophy named after?", "Vince Lombardi", ["George Halas", "Pete Rozelle", "Tom Landry"], "The Super Bowl trophy is named after the coach Vince Lombardi."),
+    F("Which team won the first two Super Bowls?", "Green Bay Packers", ["Kansas City Chiefs", "New York Jets", "Dallas Cowboys"], "The Green Bay Packers won the first two Super Bowls in 1967 and 1968."),
+    F("The first Super Bowl was a title game between which two leagues?", "AFL and NFL", ["NFL and CFL", "AFL and AAFC", "NFL and USFL"], "The first Super Bowl, in 1967, was a championship game between the rival AFL and NFL."),
+    F("Which Jets quarterback guaranteed and delivered an upset in Super Bowl III?", "Joe Namath", ["Johnny Unitas", "Bart Starr", "Len Dawson"], "Joe Namath guaranteed victory before Super Bowl III, then led the Jets to a shock win over the Colts."),
+  ]),
+  T('serena-williams', 'Serena Williams', [
+    F("Which sport did Serena Williams play?", "tennis", ["golf", "volleyball", "badminton"], "Serena Williams is one of the greatest players in tennis history."),
+    F("What is the name of Serena's older sister, also a tennis champion?", "Venus", ["Diana", "Athena", "Victoria"], "Her older sister Venus is also a multiple Grand Slam champion."),
+    F("How many Grand Slam singles titles did Serena win?", "23", ["18", "20", "24"], "Serena won 23 Grand Slam singles titles, the most in the Open Era."),
+    F("In which Los Angeles area city did Serena learn to play on public courts?", "Compton", ["Malibu", "Pasadena", "Santa Monica"], "Serena and Venus learned the game on public courts in Compton, California."),
+    F("Holding all four major titles at once in 2002–03 was nicknamed what?", "the Serena Slam", ["the Golden Slam", "the Williams Sweep", "the Calendar Slam"], "Holding all four major titles at once in 2002–03 was nicknamed the Serena Slam."),
+    F("At which 2017 tournament did Serena win while about eight weeks pregnant?", "Australian Open", ["Wimbledon", "US Open", "French Open"], "Serena won the 2017 Australian Open while about eight weeks pregnant."),
+  ]),
+  T('ancient-olympics', 'The Ancient Olympics', [
+    F("In which country were the ancient Olympic Games held?", "Greece", ["Italy", "Egypt", "Turkey"], "The ancient Olympic Games were held in Greece for over a thousand years."),
+    F("Which god were the ancient Olympics held in honor of?", "Zeus", ["Apollo", "Ares", "Poseidon"], "The ancient Olympics were held in honor of Zeus."),
+    F("What was the winner's prize at the ancient Olympics?", "olive wreath", ["gold medal", "silver cup", "laurel crown"], "Ancient Olympic winners were crowned with an olive wreath."),
+    F("In which year are the first recorded ancient Olympics dated?", "776 BC", ["1200 BC", "490 BC", "323 BC"], "The first recorded ancient Olympics are dated to 776 BC."),
+    F("What was the short sprint of one stadium length called?", "stadion", ["diaulos", "dolichos", "hoplitodromos"], "The stadion, a sprint of one stadium length, was the oldest Olympic event."),
+    F("What was the brutal combat sport mixing boxing and wrestling called?", "pankration", ["pygmachia", "pale", "agon"], "The pankration mixed boxing and wrestling, with only biting and eye-gouging banned."),
+  ]),
+  T('formula-one', 'Formula One', [
+    F("Which Italian team is the oldest and most successful in Formula One?", "Ferrari", ["Lamborghini", "Maserati", "Alfa Romeo"], "Ferrari has raced in every Formula One season since the first in 1950."),
+    F("Which tiny country hosts a famous street race on its harbor?", "Monaco", ["Andorra", "Liechtenstein", "San Marino"], "The Monaco Grand Prix winds through the streets around the harbor."),
+    F("What does a waved checkered flag mean?", "end of the race", ["start of the race", "danger ahead", "pit stop"], "A waved checkered flag signals the end of the race."),
+    F("Which German driver won five straight titles with Ferrari from 2000 to 2004?", "Michael Schumacher", ["Sebastian Vettel", "Nico Rosberg", "Niki Lauda"], "Michael Schumacher won five straight titles with Ferrari from 2000 to 2004."),
+    F("Which Brazilian driver, killed at Imola in 1994, won three titles?", "Ayrton Senna", ["Nelson Piquet", "Emerson Fittipaldi", "Rubens Barrichello"], "The three-time champion Ayrton Senna was killed at Imola in 1994."),
+    F("Which English circuit hosted the first World Championship race in 1950?", "Silverstone", ["Brands Hatch", "Donington Park", "Goodwood"], "The first World Championship race was held at Silverstone in May 1950."),
+  ]),
+  T('pele', 'Pelé', [
+    F("Which country did Pelé play for?", "Brazil", ["Argentina", "Portugal", "Uruguay"], "Pelé starred for Brazil and is often called the greatest footballer ever."),
+    F("How many World Cups did Pelé win?", "three", ["one", "two", "four"], "Pelé won three World Cups, in 1958, 1962 and 1970."),
+    F("How old was Pelé when he won his first World Cup in 1958?", "17", ["16", "19", "21"], "Pelé was just 17 when he won his first World Cup in 1958."),
+    F("Which Brazilian club did Pelé play for for most of his career?", "Santos", ["Flamengo", "Corinthians", "Palmeiras"], "Pelé spent nearly two decades at the Brazilian club Santos."),
+    F("For which New York club did Pelé play in the 1970s?", "New York Cosmos", ["New York Red Bulls", "New York Stars", "Brooklyn Kings"], "Pelé helped popularize soccer in the US with the New York Cosmos."),
+    F("What was Pelé's real first name?", "Edson", ["Ronaldo", "Arthur", "Carlos"], "Pelé was born Edson Arantes do Nascimento and was named after Thomas Edison."),
+  ]),
+  T('swimming', 'Competitive Swimming', [
+    F("Which is usually the fastest swimming stroke?", "freestyle", ["butterfly", "backstroke", "breaststroke"], "Swimmers almost always choose front crawl in freestyle races, the fastest stroke."),
+    F("How long is an Olympic swimming pool?", "50 meters", ["25 meters", "100 meters", "75 meters"], "An Olympic swimming pool is 50 meters long."),
+    F("Which American swimmer won eight gold medals at the 2008 Beijing Olympics?", "Michael Phelps", ["Mark Spitz", "Ryan Lochte", "Ian Thorpe"], "Michael Phelps won eight gold medals at the 2008 Beijing Olympics."),
+    F("Which stroke was developed from breaststroke in the 1930s?", "butterfly", ["backstroke", "sidestroke", "front crawl"], "The butterfly stroke grew out of breaststroke in the 1930s."),
+    F("In a medley relay, which stroke is swum first?", "backstroke", ["butterfly", "breaststroke", "freestyle"], "A medley relay opens with backstroke, because it starts in the water."),
+    F("Which Olympian won seven golds in 1972 swimming with a mustache?", "Mark Spitz", ["Johnny Weissmuller", "Matt Biondi", "Don Schollander"], "Mark Spitz won seven golds in 1972 while famously keeping his mustache."),
+  ]),
+  T('boxing', 'Boxing', [
+    F("What does KO stand for in boxing?", "knockout", ["kickout", "keep off", "knock over"], "A knockout, or KO, ends a fight when a boxer can't get up in time."),
+    F("How long is a standard professional boxing round?", "three minutes", ["two minutes", "five minutes", "ten minutes"], "A standard professional round lasts three minutes."),
+    F("Which set of 1867 rules introduced gloves and three-minute rounds?", "Queensberry Rules", ["Broughton Rules", "London Prize Ring Rules", "Marquess Code"], "The Queensberry Rules of 1867 introduced gloves and timed rounds."),
+    F("Which 1974 Ali–Foreman fight in Zaire got a famous nickname?", "Rumble in the Jungle", ["Thrilla in Manila", "Fight of the Century", "Brawl in Africa"], "Ali beat Foreman in Zaire in the 1974 Rumble in the Jungle."),
+    F("Who became the youngest heavyweight champion at age 20 in 1986?", "Mike Tyson", ["Floyd Patterson", "Evander Holyfield", "Joe Frazier"], "Mike Tyson became the youngest heavyweight champion at 20 in 1986."),
+    F("Which undefeated heavyweight retired with a 49–0 record in 1956?", "Rocky Marciano", ["Gene Tunney", "Jack Dempsey", "Joe Louis"], "Rocky Marciano retired undefeated with a 49–0 record in 1956."),
+  ]),
+];

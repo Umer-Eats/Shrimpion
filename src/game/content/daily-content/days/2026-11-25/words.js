@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('celtic-words', 'Words from Celtic Languages', [
+    F("Which word for whisky comes from Gaelic water of life?", "whisky", ["gin", "vodka", "brandy"], "Gaelic water of life became whisky."),
+    F("Which word for a loud cry comes from Gaelic war cry?", "slogan", ["shout", "chant", "anthem"], "A Gaelic war cry became slogan."),
+    F("Which word for a sea inlet is Gaelic?", "loch", ["fjord", "bay", "cove"], "A Scottish lake or inlet is a loch."),
+    F("Which word for a fairy woman wailing is Irish?", "banshee", ["kelpie", "selkie", "pixie"], "The wailing fairy is a banshee."),
+    F("Which word for a coastal shellfish comes from Welsh?", "cockle", ["clam", "whelk", "mussel"], "The cockle comes from Welsh."),
+    F("Which word for a wild party comes from Irish?", "hooley", ["rave", "bash", "ball"], "A wild party is a hooley."),
+  ]),
+  T('literary-words', 'Words From Literature', [
+    F("Which word for a nerdy person did Dr. Seuss coin?", "nerd", ["geek", "dork", "dweeb"], "Dr. Seuss coined nerd."),
+    F("Which word for a powerful robot came from a Czech play?", "robot", ["android", "cyborg", "droid"], "The play R.U.R. coined robot."),
+    F("Which word for constant surveillance comes from Orwell?", "Big Brother", ["Watchman", "Spy State", "Overlord"], "Orwell gave us Big Brother."),
+    F("Which word for happy chance did Horace Walpole coin?", "serendipity", ["fortune", "luck", "kismet"], "Walpole coined serendipity."),
+    F("Which word for a no-win rule came from Joseph Heller?", "Catch-22", ["Dead End", "Double Bind", "Stalemate"], "Heller gave us Catch-22."),
+    F("Which word for gibberish did Lewis Carroll create?", "chortle", ["babble", "mumble", "giggle"], "Lewis Carroll coined chortle."),
+  ]),
+  T('hashtag', 'The Hashtag', [
+    F("What is the # symbol called in Britain?", "hash", ["pound", "number", "tic"], "Britons call # a hash."),
+    F("What is # often called in the US?", "pound sign", ["hash", "grid", "tic-tac"], "Americans call it the pound sign."),
+    F("Who proposed the hashtag on Twitter in 2007?", "Chris Messina", ["Jack Dorsey", "Mark Zuckerberg", "Elon Musk"], "Chris Messina proposed it."),
+    F("What is # called in music?", "sharp", ["flat", "natural", "rest"], "In music, # resembles a sharp."),
+    F("What is the technical name for #?", "octothorpe", ["asterisk", "ampersand", "pilcrow"], "Its technical name is octothorpe."),
+    F("Which Latin abbreviation for pound weight became #?", "lb", ["oz", "kg", "st"], "It grew from a crossed lb."),
+  ]),
+  T('cursive', 'Penmanship and Cursive', [
+    F("What is joined-up handwriting called?", "cursive", ["print", "block", "italic"], "Joined writing is cursive."),
+    F("What does cursive come from in Latin?", "to run", ["to write", "to join", "to curve"], "Cursive comes from Latin for to run."),
+    F("Which US penmanship method dominated schools?", "Palmer Method", ["Spencer Method", "Zaner Method", "Bloom Method"], "The Palmer Method dominated."),
+    F("Which signature is the biggest on the Declaration?", "John Hancock", ["Thomas Jefferson", "Ben Franklin", "John Adams"], "John Hancock signed biggest."),
+    F("What is beautiful handwriting called?", "calligraphy", ["typography", "lithography", "cartography"], "Beautiful writing is calligraphy."),
+    F("What is the study of handwriting for personality?", "graphology", ["phrenology", "palmistry", "numerology"], "It is called graphology."),
+  ]),
+  T('time-words', 'Time Words', [
+    F("Which day is named after the Norse god Thor?", "Thursday", ["Tuesday", "Friday", "Wednesday"], "Thor gave us Thursday."),
+    F("Which summer month honors the Roman general Julius?", "July", ["June", "August", "March"], "Caesar gave us July."),
+    F("Which month's name means seventh, though it is ninth?", "September", ["October", "November", "December"], "September once was the seventh."),
+    F("What does a.m. stand for?", "ante meridiem", ["after morning", "at midnight", "all morning"], "A.m. is ante meridiem."),
+    F("Which word for two weeks comes from fourteen nights?", "fortnight", ["biweek", "duoweek", "twonight"], "Fourteen nights gave us fortnight."),
+    F("Which day is named after the Moon?", "Monday", ["Sunday", "Saturday", "Tuesday"], "The Moon gave us Monday."),
+  ]),
+  T('planet-names', 'Planet Names', [
+    F("Which planet is named after the Roman god of war?", "Mars", ["Jupiter", "Saturn", "Mercury"], "The red planet Mars is named for war."),
+    F("Which planet is named for the Roman messenger god?", "Mercury", ["Venus", "Mars", "Neptune"], "The messenger was Mercury."),
+    F("Which planet is named after a Greek sky god?", "Uranus", ["Neptune", "Saturn", "Jupiter"], "The sky god gave his name to Uranus."),
+    F("Which dwarf planet name was suggested by an 11-year-old girl?", "Pluto", ["Ceres", "Eris", "Makemake"], "An English girl named Pluto."),
+    F("Which girl suggested the name Pluto?", "Venetia Burney", ["Clyde Tombaugh", "Annie Cannon", "Henrietta Leavitt"], "Venetia Burney suggested it."),
+    F("What did planet mean in Greek?", "wanderer", ["star", "god", "light"], "Planet meant wanderer."),
+  ]),
+  T('mythical-creatures', 'Mythical Creature Names', [
+    F("Which horse with one horn's name means one horn?", "unicorn", ["pegasus", "kelpie", "centaur"], "The unicorn means one horn."),
+    F("Which beast is half eagle, half lion?", "griffin", ["sphinx", "chimera", "manticore"], "A griffin is half eagle."),
+    F("Which bird is reborn from its ashes?", "phoenix", ["roc", "thunderbird", "harpy"], "The phoenix is reborn."),
+    F("Which serpent's gaze can kill?", "basilisk", ["hydra", "wyvern", "naga"], "The basilisk's gaze kills."),
+    F("Which word for a goblin-like trickster is from Scandinavian folklore?", "troll", ["ogre", "imp", "elf"], "A troll comes from Scandinavia."),
+    F("Which nine-headed serpent did Hercules fight?", "Hydra", ["Medusa", "Cerberus", "Typhon"], "He fought the Hydra."),
+  ]),
+];

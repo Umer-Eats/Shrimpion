@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('x-games', 'The X Games', [
+    F("What kind of sports are in the X Games?", "extreme sports", ["ball sports", "water polo", "chess"], "The X Games feature extreme sports."),
+    F("Which TV network created the X Games?", "ESPN", ["NBC", "MTV", "CBS"], "ESPN created them."),
+    F("In which year were the first X Games held?", "1995", ["1985", "2005", "1975"], "They began in 1995."),
+    F("Which snowboarder won many X Games golds and Olympic golds?", "Shaun White", ["Chloe Kim", "Travis Rice", "Mark McMorris"], "Shaun White won many golds."),
+    F("What are winter X Games medals made of?", "gold, silver, bronze", ["wood", "glass", "plastic"], "They are gold, silver, bronze like others."),
+    F("Which motorbike trick event features huge backflips?", "freestyle motocross", ["drag racing", "enduro", "trials"], "Backflips star in freestyle motocross."),
+  ]),
+  T('tony-hawk', 'Tony Hawk', [
+    F("Which sport is Tony Hawk famous for?", "skateboarding", ["surfing", "snowboarding", "BMX"], "Tony Hawk is famous for skateboarding."),
+    F("Which trick did Hawk first land in 1999?", "the 900", ["the ollie", "the kickflip", "the 360"], "He landed the 900 in 1999."),
+    F("How many spins is a 900?", "two and a half", ["one", "two", "three"], "A 900 is two and a half spins."),
+    F("Which video game series is named after Hawk?", "Pro Skater", ["Skate", "Thrasher", "Shredder"], "Tony Hawk's Pro Skater bears his name."),
+    F("What is Hawk's nickname?", "Birdman", ["Hawkeye", "Skater X", "Flyboy"], "His nickname is Birdman."),
+    F("At which games did skateboarding debut in 2021?", "Olympics", ["X Games", "Commonwealth Games", "Pan Am Games"], "Skateboarding debuted at the Olympics."),
+  ]),
+  T('calcutta-cup', 'The Calcutta Cup', [
+    F("Which sport is the Calcutta Cup for?", "rugby union", ["cricket", "polo", "golf"], "It is a rugby union trophy."),
+    F("Which two teams play for the Calcutta Cup?", "England and Scotland", ["England and Wales", "Ireland and France", "Scotland and Wales"], "England and Scotland play for it."),
+    F("What is the Calcutta Cup made from?", "melted silver rupees", ["gold bars", "bronze", "old trophies"], "It was made from melted silver rupees."),
+    F("Which city's club gave the cup its name?", "Calcutta", ["Bombay", "Delhi", "Madras"], "It came from the Calcutta Football Club."),
+    F("Which animal sits on top of the cup's lid?", "an elephant", ["a lion", "a tiger", "a horse"], "On the lid sits an elephant."),
+    F("In which tournament is the match played?", "Six Nations", ["World Cup", "Rugby Championship", "Heineken Cup"], "It is played in the Six Nations."),
+  ]),
+  T('bodybuilding', 'Bodybuilding', [
+    F("Which bodybuilder became governor of California?", "Arnold Schwarzenegger", ["Lou Ferrigno", "Ronnie Coleman", "Franco Columbu"], "Arnold Schwarzenegger became governor."),
+    F("What is bodybuilding's top title?", "Mr. Olympia", ["Mr. Universe", "Mr. World", "Iron Man"], "The top title is Mr. Olympia."),
+    F("How many times did Arnold win Mr. Olympia?", "seven", ["three", "five", "eight"], "Arnold won seven times."),
+    F("Who is called the father of modern bodybuilding?", "Eugen Sandow", ["Charles Atlas", "Joe Weider", "Steve Reeves"], "Eugen Sandow is the father."),
+    F("Which 1977 documentary made Arnold famous?", "Pumping Iron", ["Iron Man", "Muscle Beach", "The Last Rep"], "Pumping Iron made him famous."),
+    F("Which California beach is called bodybuilding's birthplace?", "Muscle Beach", ["Venice Pier", "Malibu", "Santa Monica Pier"], "Muscle Beach was its birthplace."),
+  ]),
+  T('gebrselassie', 'Haile Gebrselassie', [
+    F("Which country is Haile Gebrselassie from?", "Ethiopia", ["Kenya", "Eritrea", "Uganda"], "Gebrselassie is from Ethiopia."),
+    F("Which distance did Gebrselassie win Olympic gold in twice?", "10,000 m", ["1,500 m", "marathon", "5,000 m"], "He won the 10,000 m twice."),
+    F("How did Gebrselassie run to school as a boy?", "carrying his books", ["barefoot only", "on a bike", "with his dog"], "He ran carrying his books, giving him a bent arm."),
+    F("How far did he run to school each way?", "10 km", ["1 km", "50 km", "100 m"], "He ran 10 km each way."),
+    F("Which marathon world record did he set in 2008?", "Berlin", ["London", "Boston", "Chicago"], "He set it in Berlin."),
+    F("Who was his great Kenyan rival on the track?", "Paul Tergat", ["Eliud Kipchoge", "David Rudisha", "Kenenisa Bekele"], "Paul Tergat was his rival."),
+  ]),
+  T('steeplechase', 'The Steeplechase', [
+    F("What is the standard Olympic steeplechase distance?", "3,000 m", ["1,500 m", "5,000 m", "10,000 m"], "The race is 3,000 m."),
+    F("Where did steeplechase get its name?", "church steeples", ["a horse", "a castle", "a farmer"], "Riders once raced toward church steeples."),
+    F("Which country has dominated men's Olympic steeplechase?", "Kenya", ["Ethiopia", "Morocco", "USA"], "Kenya has dominated it."),
+    F("How many water jumps are in each lap?", "one", ["two", "three", "none"], "Each lap has one water jump."),
+    F("Do steeplechase barriers fall when hit?", "no", ["yes", "sometimes", "only in heats"], "Unlike hurdles, no, they stay put."),
+    F("Which famous horse steeplechase is run at Aintree?", "Grand National", ["Derby", "Gold Cup", "Belmont"], "The Grand National is at Aintree."),
+  ]),
+  T('shinty', 'Shinty', [
+    F("Which country plays shinty?", "Scotland", ["Ireland", "Wales", "Canada"], "Shinty is played in Scotland."),
+    F("Which Irish sport is shinty's cousin?", "hurling", ["Gaelic football", "camogie only", "road bowling"], "Shinty is cousin to hurling."),
+    F("What is a shinty stick called?", "caman", ["hurley", "club", "bat"], "The stick is called a caman."),
+    F("What is the top shinty cup called?", "Camanachd Cup", ["Liam MacCarthy", "Sam Maguire", "Highland Cup"], "The top prize is the Camanachd Cup."),
+    F("Which region is shinty's heartland?", "the Highlands", ["the Lowlands", "the Borders", "the islands"], "Its heartland is the Highlands."),
+    F("Can players hit the ball in the air in shinty?", "yes", ["no", "only goalies", "only once"], "Players may hit it in the air, so yes."),
+  ]),
+];

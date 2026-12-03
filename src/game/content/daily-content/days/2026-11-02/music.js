@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('beethoven-ninth', "Beethoven's Ninth Symphony", [
+    F("Who composed the Ninth Symphony that ends with Ode to Joy?", "Beethoven", ["Mozart", "Haydn", "Brahms"], "Beethoven's Ninth Symphony ends with the famous Ode to Joy."),
+    F("What was unusual about the Ninth Symphony's finale for its time?", "a choir", ["an organ", "a piano solo", "no strings"], "The finale adds a choir and soloists, almost unheard of in a symphony then."),
+    F("Which poet wrote the words of Ode to Joy?", "Friedrich Schiller", ["Goethe", "Heinrich Heine", "Novalis"], "Beethoven set the words of Friedrich Schiller's poem Ode to Joy."),
+    F("Which organization uses Ode to Joy as its anthem?", "European Union", ["United Nations", "NATO", "the Olympics"], "Ode to Joy serves as the anthem of the European Union."),
+    F("In which city did the Ninth Symphony premiere in 1824?", "Vienna", ["Bonn", "Berlin", "Prague"], "The Ninth Symphony premiered in Vienna in 1824."),
+    F("At the premiere, what had to be done so the deaf Beethoven saw the applause?", "he was turned around", ["the lights flashed", "hats were thrown", "the floor shook"], "Unable to hear the ovation, he was turned around by a singer so he could see it."),
+  ]),
+  T('rolling-stones', 'The Rolling Stones', [
+    F("Who is the lead singer of the Rolling Stones?", "Mick Jagger", ["Keith Richards", "Ronnie Wood", "Charlie Watts"], "Mick Jagger has fronted the Rolling Stones since 1962."),
+    F("Which 1965 Stones hit has the refrain I can't get no?", "Satisfaction", ["Paint It Black", "Start Me Up", "Brown Sugar"], "Keith Richards wrote the riff for Satisfaction in his sleep, he said."),
+    F("Which blues musician's song gave the band its name?", "Muddy Waters", ["B.B. King", "Howlin' Wolf", "John Lee Hooker"], "The band took its name from a Muddy Waters song, Rollin' Stone."),
+    F("What is the band's famous lips-and-tongue logo often called?", "Hot Lips", ["Big Mouth", "The Lick", "Tongue Out"], "The famous lips-and-tongue logo is often called Hot Lips."),
+    F("Which drummer played with the band from 1963 until his death in 2021?", "Charlie Watts", ["Bill Wyman", "Brian Jones", "Ringo Starr"], "Charlie Watts drummed for the Stones from 1963 until his death in 2021."),
+    F("Which Stones founder drowned in his swimming pool in 1969?", "Brian Jones", ["Ian Stewart", "Mick Taylor", "Bill Wyman"], "The band's founder Brian Jones drowned in his swimming pool in 1969."),
+  ]),
+  T('cello', 'The Cello', [
+    F("How is a cello usually played?", "with a bow", ["with sticks", "by blowing", "with keys"], "A cello is usually played with a bow drawn across its strings."),
+    F("How many strings does a cello have?", "four", ["five", "six", "three"], "A cello has four strings, tuned C, G, D and A."),
+    F("What is the metal spike at the bottom of a cello that rests on the floor called?", "endpin", ["bridge", "scroll", "tailpiece"], "The cellist rests the instrument on its endpin."),
+    F("Which Baroque composer wrote six famous suites for unaccompanied cello?", "Bach", ["Vivaldi", "Handel", "Telemann"], "Bach's six suites for unaccompanied cello are cornerstones of the repertoire."),
+    F("Which Spanish cellist rediscovered Bach's cello suites as a teenager?", "Pablo Casals", ["Andrés Segovia", "Mstislav Rostropovich", "Gaspar Cassadó"], "Pablo Casals found the cello suites in a Barcelona shop as a teenager."),
+    F("What is the cello's full Italian name?", "violoncello", ["viola da gamba", "violone", "basso continuo"], "Cello is short for violoncello, meaning little violone."),
+  ]),
+  T('hip-hop', 'Hip-Hop', [
+    F("In which New York borough did hip-hop begin?", "The Bronx", ["Brooklyn", "Queens", "Manhattan"], "Hip-hop began at block parties in The Bronx in the 1970s."),
+    F("Which DJ's 1973 back-to-school party is often called hip-hop's birthday?", "DJ Kool Herc", ["Grandmaster Flash", "Afrika Bambaataa", "DJ Jazzy Jeff"], "DJ Kool Herc's party on Sedgwick Avenue in 1973 is often called hip-hop's birthday."),
+    F("Which 1979 song by the Sugarhill Gang was rap's first big hit?", "Rapper's Delight", ["The Message", "Planet Rock", "Walk This Way"], "The Sugarhill Gang's Rapper's Delight was rap's first big hit."),
+    F("Which hip-hop group sang Walk This Way with Aerosmith?", "Run-DMC", ["Public Enemy", "Beastie Boys", "N.W.A"], "Run-DMC's Walk This Way with Aerosmith helped bring hip-hop to rock radio."),
+    F("Which rapper won the first Pulitzer Prize for Music given to a non-classical, non-jazz work?", "Kendrick Lamar", ["Jay-Z", "Kanye West", "Eminem"], "Kendrick Lamar won the Pulitzer Prize for Music in 2018 for DAMN."),
+    F("What is the technique of isolating and looping a song's drum break called?", "breakbeat", ["sampling", "scratching", "beatboxing"], "Herc looped the drum break of records, creating the breakbeat."),
+  ]),
+  T('live-aid', 'Live Aid', [
+    F("In which year was the Live Aid concert held?", "1985", ["1979", "1989", "1992"], "Live Aid was held on 13 July 1985."),
+    F("What was Live Aid raising money for?", "Ethiopian famine", ["AIDS research", "earthquake relief", "rainforests"], "Live Aid raised money to relieve the Ethiopian famine."),
+    F("Which two cities hosted the main Live Aid concerts?", "London and Philadelphia", ["London and New York", "Paris and Los Angeles", "Dublin and Boston"], "Live Aid's two main shows were in London and Philadelphia, at Wembley and JFK Stadium."),
+    F("Which Irish musician co-organized Live Aid?", "Bob Geldof", ["Bono", "Van Morrison", "Sinéad O'Connor"], "Bob Geldof co-organized Live Aid with Midge Ure."),
+    F("Which band's 20-minute set is often called the greatest live performance ever?", "Queen", ["U2", "The Who", "Dire Straits"], "Queen's 20-minute set at Wembley is often called the greatest live performance in rock."),
+    F("Which musician played both London and Philadelphia by flying on Concorde?", "Phil Collins", ["Elton John", "Sting", "David Bowie"], "Phil Collins played both Live Aid concerts, crossing the Atlantic on Concorde."),
+  ]),
+  T('madonna', 'Madonna', [
+    F("What nickname is Madonna often given?", "Queen of Pop", ["Princess of Pop", "Material Queen", "Empress of Dance"], "Madonna is often called the Queen of Pop."),
+    F("Which Madonna song asks listeners to strike a pose?", "Vogue", ["Holiday", "Like a Prayer", "Material Girl"], "Madonna's Vogue tells listeners to strike a pose."),
+    F("In which US state was Madonna born?", "Michigan", ["New York", "California", "Ohio"], "Madonna was born in Bay City, Michigan, in 1958."),
+    F("Which Argentine first lady did Madonna play in a 1996 film musical?", "Eva Perón", ["Isabel Perón", "Cristina Kirchner", "Frida Kahlo"], "Madonna played Eva Perón in the 1996 film of Evita."),
+    F("Which 1984 MTV awards moment had Madonna in a wedding dress?", "Like a Virgin", ["Papa Don't Preach", "Lucky Star", "Borderline"], "She performed Like a Virgin in a wedding dress at the first MTV Video Music Awards."),
+    F("Which designer created her famous cone bra corset?", "Jean Paul Gaultier", ["Versace", "Karl Lagerfeld", "Vivienne Westwood"], "Jean Paul Gaultier designed the cone bra corset for her 1990 Blond Ambition tour."),
+  ]),
+  T('grammys', 'The Grammy Awards', [
+    F("What do the Grammy Awards honor?", "music", ["films", "theater", "television"], "The Grammy Awards honor achievement in music."),
+    F("What is the Grammy trophy shaped like?", "a gramophone", ["a microphone", "a guitar", "a record"], "The Grammy trophy is a gilded model of a gramophone."),
+    F("In which year were the first Grammy Awards held?", "1959", ["1949", "1965", "1971"], "The first Grammy Awards were held in 1959."),
+    F("Which category, the top award, honors a whole album?", "Album of the Year", ["Record of the Year", "Song of the Year", "Best New Artist"], "Album of the Year honors a whole album, the Grammys' most prestigious category."),
+    F("Which duo had their Best New Artist Grammy revoked in 1990?", "Milli Vanilli", ["Wham!", "Roxette", "Tears for Fears"], "Milli Vanilli lost their Best New Artist award after it emerged they hadn't sung on their record."),
+    F("Which conductor held the record for most Grammy wins until Beyoncé passed him in 2021?", "Georg Solti", ["Herbert von Karajan", "Leonard Bernstein", "Pierre Boulez"], "The conductor Georg Solti held the record for most Grammy wins, 31, for decades."),
+  ]),
+];

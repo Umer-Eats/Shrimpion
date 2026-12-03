@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('bernstein', 'Leonard Bernstein', [
+    F("Which musical did Leonard Bernstein compose about rival gangs?", "West Side Story", ["Guys and Dolls", "Grease", "Chicago"], "He composed West Side Story."),
+    F("Which orchestra did Bernstein lead?", "New York Philharmonic", ["Boston Symphony", "Berlin Philharmonic", "LA Philharmonic"], "He led the New York Philharmonic."),
+    F("Which TV series taught kids about music?", "Young People's Concerts", ["Sesame Street", "Music Hour", "Kids' Classics"], "He hosted Young People's Concerts."),
+    F("Which operetta by Bernstein is based on Voltaire?", "Candide", ["Zadig", "Micromégas", "Ingénu"], "He wrote Candide."),
+    F("Which wall's fall did Bernstein celebrate with Beethoven?", "Berlin Wall", ["Great Wall", "Hadrian's Wall", "Western Wall"], "He celebrated the Berlin Wall's fall."),
+    F("Which word did he swap into Ode to Joy in 1989?", "Freiheit", ["Liebe", "Frieden", "Heimat"], "He sang Freiheit, freedom."),
+  ]),
+  T('ewf', 'Earth, Wind & Fire', [
+    F("Which date does the song September mention?", "the 21st", ["the 1st", "the 9th", "the 30th"], "It asks if you remember the 21st night of September."),
+    F("Who founded Earth, Wind & Fire?", "Maurice White", ["Philip Bailey", "Verdine White", "Quincy Jones"], "Maurice White founded it."),
+    F("Which city was the band from?", "Chicago", ["Detroit", "Memphis", "Los Angeles"], "They came from Chicago."),
+    F("Which African instrument did Maurice White play?", "kalimba", ["djembe", "kora", "balafon"], "He played the kalimba."),
+    F("Which singer's falsetto defined the band?", "Philip Bailey", ["Maurice White", "Al McKay", "Larry Dunn"], "Philip Bailey's falsetto defined it."),
+    F("What is the band name based on?", "astrology", ["a film", "a book", "a song"], "The name is based on astrology."),
+  ]),
+  T('celesta', 'The Celesta', [
+    F("What kind of instrument is the celesta?", "keyboard", ["string", "wind", "drum"], "The celesta is a keyboard."),
+    F("What do the celesta's hammers strike?", "metal plates", ["strings", "drums", "glass"], "Its hammers strike metal plates."),
+    F("Which Nutcracker dance features the celesta?", "Sugar Plum Fairy", ["Waltz of the Flowers", "Russian Dance", "March"], "The Sugar Plum Fairy features it."),
+    F("Which country was the celesta invented in?", "France", ["Russia", "Germany", "Italy"], "It was invented in France."),
+    F("What does celesta mean?", "heavenly", ["bright", "bell", "light"], "Celesta means heavenly."),
+    F("Which Harry Potter theme is played on the celesta?", "Hedwig's Theme", ["Quidditch", "Dumbledore's Farewell", "Double Trouble"], "Hedwig's Theme uses the celesta."),
+  ]),
+  T('gamelan', 'Gamelan', [
+    F("Which country is gamelan from?", "Indonesia", ["Thailand", "Japan", "India"], "Gamelan is from Indonesia."),
+    F("Which instruments mainly make up a gamelan?", "gongs and metallophones", ["guitars", "violins", "flutes only"], "It is mostly gongs and metallophones."),
+    F("Which two islands have the main gamelan styles?", "Java and Bali", ["Sumatra and Borneo", "Lombok and Timor", "Bali and Sulawesi"], "The main styles are Java and Bali."),
+    F("Which French composer was inspired by gamelan in 1889?", "Claude Debussy", ["Maurice Ravel", "Erik Satie", "Hector Berlioz"], "Claude Debussy was inspired."),
+    F("Where was Debussy's gamelan moment?", "Paris World's Fair", ["Java", "London", "Bali"], "He heard it at the Paris World's Fair."),
+    F("Which gong is the biggest in a gamelan?", "gong ageng", ["bonang", "kenong", "saron"], "The biggest is the gong ageng."),
+  ]),
+  T('nutcracker', 'The Nutcracker', [
+    F("Who composed The Nutcracker?", "Tchaikovsky", ["Stravinsky", "Prokofiev", "Rachmaninoff"], "Tchaikovsky composed it."),
+    F("What is the girl called in many productions?", "Clara", ["Marie", "Alice", "Wendy"], "She is often called Clara."),
+    F("Whom does the Nutcracker battle?", "the Mouse King", ["the Rat Queen", "the Snow King", "a dragon"], "He battles the Mouse King."),
+    F("Which German writer's story inspired the ballet?", "E. T. A. Hoffmann", ["the Brothers Grimm", "Goethe", "Schiller"], "E. T. A. Hoffmann wrote the story."),
+    F("In which year did The Nutcracker premiere?", "1892", ["1872", "1912", "1932"], "It premiered in 1892."),
+    F("Which land does Clara visit in Act II?", "Land of Sweets", ["Land of Toys", "Snow Kingdom", "Fairyland"], "She visits the Land of Sweets."),
+  ]),
+  T('celia-cruz', 'Celia Cruz', [
+    F("Which country was Celia Cruz from?", "Cuba", ["Puerto Rico", "Dominican Republic", "Colombia"], "Cruz was from Cuba."),
+    F("What was Celia Cruz's title?", "Queen of Salsa", ["Queen of Soul", "Queen of Pop", "Queen of Tango"], "She was the Queen of Salsa."),
+    F("What was Cruz's famous catchphrase?", "¡Azúcar!", ["¡Olé!", "¡Vamos!", "¡Arriba!"], "She shouted ¡Azúcar!, sugar."),
+    F("Which song says Life is a carnival?", "La Vida Es un Carnaval", ["Quimbara", "Guantanamera", "Bemba Colorá"], "That is La Vida Es un Carnaval."),
+    F("Which band did Cruz sing with in Cuba?", "La Sonora Matancera", ["Fania All-Stars", "Buena Vista", "Irakere"], "She sang with La Sonora Matancera."),
+    F("Which bandleader did Cruz often record with?", "Tito Puente", ["Desi Arnaz", "Pérez Prado", "Xavier Cugat"], "She recorded with Tito Puente."),
+  ]),
+  T('lullabies', 'Lullabies', [
+    F("Which composer's Wiegenlied is a famous lullaby?", "Brahms", ["Mozart", "Bach", "Chopin"], "The famous one is by Brahms."),
+    F("Which nursery lullaby ends with the cradle falling?", "Rock-a-bye Baby", ["Hush Little Baby", "Twinkle Twinkle", "Brahms Lullaby"], "Rock-a-bye Baby has the fall."),
+    F("Which lullaby promises a mockingbird?", "Hush, Little Baby", ["Rock-a-bye Baby", "All the Pretty Horses", "Sleep Baby Sleep"], "Hush, Little Baby promises one."),
+    F("Which time signature do many lullabies use?", "6/8", ["4/4", "2/4", "5/4"], "Many use a rocking 6/8."),
+    F("Which word does lullaby come from?", "lulla and bye", ["lull and baby", "lily and by", "lute and ballad"], "It comes from lulla and bye."),
+    F("Which Spanish word means lullaby?", "nana", ["canción", "cuna", "arrorró only"], "In Spanish a lullaby is a nana."),
+  ]),
+];

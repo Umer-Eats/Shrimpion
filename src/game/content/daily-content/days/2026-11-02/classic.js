@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('van-gogh', 'Vincent van Gogh', [
+    F("Which Van Gogh painting shows a swirling night sky over a village?", "The Starry Night", ["Café Terrace at Night", "The Night Watch", "Impression, Sunrise"], "Vincent van Gogh painted The Starry Night in 1889 from the window of an asylum room."),
+    F("Which yellow flowers did Van Gogh paint in a famous series?", "sunflowers", ["tulips", "daffodils", "marigolds"], "Van Gogh painted a series of sunflowers to decorate his friend Gauguin's room."),
+    F("What was Van Gogh's nationality?", "Dutch", ["Belgian", "French", "German"], "Vincent van Gogh was a Dutch painter who did much of his greatest work in France."),
+    F("Which brother supported Van Gogh and received hundreds of his letters?", "Theo", ["Willem", "Cor", "Paul"], "His brother Theo, an art dealer, supported Vincent and received hundreds of his letters."),
+    F("In which southern French town did Van Gogh paint The Yellow House?", "Arles", ["Nice", "Avignon", "Marseille"], "Van Gogh rented the Yellow House in Arles in 1888 and hoped to found an artists' colony there."),
+    F("About how many paintings did Van Gogh sell in his lifetime, by most accounts?", "one", ["none", "a dozen", "about fifty"], "By most accounts Van Gogh sold just one painting in his lifetime, The Red Vineyard."),
+  ]),
+  T('great-wall', 'The Great Wall of China', [
+    F("What was the Great Wall of China mainly built to keep out?", "northern raiders", ["floods", "wild animals", "foreign traders"], "The Great Wall was built mainly to keep out northern raiders from the steppe."),
+    F("Which first emperor of China linked earlier walls together around 220 BC?", "Qin Shi Huang", ["Kublai Khan", "Emperor Wu", "Yongle"], "Qin Shi Huang linked earlier walls together around 220 BC after unifying China."),
+    F("During which dynasty were most of today's surviving brick sections built?", "Ming", ["Han", "Tang", "Song"], "Most of the brick and stone sections standing today were built during the Ming dynasty."),
+    F("Which famous claim about the Great Wall is actually a myth?", "visible from the Moon", ["built over centuries", "made partly of earth", "longer than 5,000 km"], "The claim that the wall is visible from the Moon is a myth: it is far too narrow."),
+    F("Which pass at the eastern end of the Ming wall meets the sea?", "Shanhai Pass", ["Jiayu Pass", "Yumen Pass", "Juyong Pass"], "The Ming wall meets the sea at Shanhai Pass, where it ends at the Old Dragon's Head."),
+    F("Which ingredient is said to have been mixed into some Ming wall mortar?", "sticky rice", ["egg whites", "honey", "goat's milk"], "Builders mixed sticky rice into some Ming wall mortar, making it remarkably strong."),
+  ]),
+  T('wright-brothers', 'The Wright Brothers', [
+    F("What were the first names of the Wright brothers?", "Orville and Wilbur", ["Orville and Walter", "William and Wilbur", "Oscar and Wilbur"], "Orville and Wilbur Wright made the first powered, controlled airplane flights."),
+    F("In which year did the Wright brothers first fly?", "1903", ["1893", "1910", "1927"], "The Wright brothers made their first powered flights on 17 December 1903."),
+    F("Near which North Carolina town did they make their first flights?", "Kitty Hawk", ["Wilmington", "Raleigh", "Asheville"], "They made their first flights at Kill Devil Hills near Kitty Hawk, North Carolina."),
+    F("What business did the Wright brothers run in Dayton, Ohio?", "bicycle shop", ["printing press", "hardware store", "clock repair"], "The Wrights funded their experiments by running a bicycle shop in Dayton, Ohio."),
+    F("About how long did the first powered flight last?", "12 seconds", ["3 seconds", "59 seconds", "2 minutes"], "Orville's first powered flight lasted about 12 seconds and covered 120 feet."),
+    F("What technique of twisting the wingtips did the Wrights use to steer?", "wing warping", ["aileron flaps", "tail rudders only", "weight shifting"], "The Wrights steered by wing warping, twisting the wingtips like a bird."),
+  ]),
+  T('vikings', 'The Vikings', [
+    F("Which region did the Vikings come from?", "Scandinavia", ["Iberia", "the Balkans", "Anatolia"], "The Vikings came from Scandinavia, in what is now Norway, Sweden and Denmark."),
+    F("What were the Vikings' long, shallow warships called?", "longships", ["galleons", "triremes", "junks"], "The Vikings raided and traded in fast, shallow longships."),
+    F("Which English monastery did Vikings raid in 793?", "Lindisfarne", ["Canterbury", "Whitby", "Iona"], "The Viking raid on Lindisfarne in 793 is often taken as the start of the Viking Age."),
+    F("Which Viking explorer reached North America around the year 1000?", "Leif Erikson", ["Erik the Red", "Harald Hardrada", "Ragnar Lothbrok"], "Leif Erikson reached North America around the year 1000, calling it Vinland."),
+    F("At which site in Newfoundland were Viking houses found?", "L'Anse aux Meadows", ["Port aux Basques", "Signal Hill", "Gros Morne"], "Viking houses were found at L'Anse aux Meadows in Newfoundland in 1960."),
+    F("Which battle in 1066 is often said to have ended the Viking Age?", "Stamford Bridge", ["Hastings", "Maldon", "Clontarf"], "Harald Hardrada's defeat at Stamford Bridge in 1066 is often said to have ended the Viking Age."),
+  ]),
+  T('sharks', 'Sharks', [
+    F("Which shark is the largest fish in the sea?", "whale shark", ["great white shark", "basking shark", "tiger shark"], "The whale shark is the largest fish in the sea, yet it eats tiny plankton."),
+    F("What are shark skeletons made of instead of bone?", "cartilage", ["chitin", "keratin", "coral"], "Shark skeletons are made of cartilage rather than bone."),
+    F("Which shark is famous for its flat, hammer-shaped head?", "hammerhead", ["thresher", "tiger shark", "mako"], "The hammerhead's wide head spreads out its eyes and electrical sensors."),
+    F("What do sharks do throughout their lives instead of keeping one set of teeth?", "replace their teeth", ["sharpen their teeth", "lose all their teeth", "grow tusks"], "Sharks replace their teeth throughout their lives, losing thousands of them."),
+    F("What are the jelly-filled pores sharks use to sense electric fields called?", "ampullae of Lorenzini", ["lateral lines", "spiracles", "gill rakers"], "The ampullae of Lorenzini let sharks sense the faint electric fields of prey."),
+    F("Which slow Arctic shark may live for around 400 years?", "Greenland shark", ["goblin shark", "frilled shark", "sleeper ray"], "The Greenland shark may live for around 400 years, longer than any other known vertebrate."),
+  ]),
+  T('chocolate', 'Chocolate', [
+    F("From which beans is chocolate made?", "cacao", ["coffee", "carob", "vanilla"], "Chocolate is made from the roasted, fermented beans of the cacao tree."),
+    F("Which ancient people drank cacao as a bitter, spicy drink?", "Maya", ["Inca", "Romans", "Vikings"], "The Maya drank cacao as a bitter, frothy drink, often spiced with chili."),
+    F("What did the Aztecs use cacao beans as, besides food?", "money", ["medicine only", "roof tiles", "fishing bait"], "The Aztecs used cacao beans as money in their markets."),
+    F("Which Swiss chocolatier invented milk chocolate in 1875?", "Daniel Peter", ["Rodolphe Lindt", "Philippe Suchard", "Jean Tobler"], "Daniel Peter used condensed milk to invent milk chocolate in 1875."),
+    F("Which process, invented by Rodolphe Lindt in 1879, makes chocolate smooth?", "conching", ["tempering", "dutching", "winnowing"], "Rodolphe Lindt invented conching in 1879, grinding chocolate for hours to make it smooth."),
+    F("Which West African country produces the most cacao?", "Ivory Coast", ["Ghana", "Nigeria", "Cameroon"], "Ivory Coast produces more cacao than any other country."),
+  ]),
+  T('titanic', 'The Titanic', [
+    F("What did the Titanic hit on its maiden voyage?", "an iceberg", ["a reef", "another ship", "a mine"], "The Titanic sank after hitting an iceberg on its maiden voyage in April 1912."),
+    F("In which year did the Titanic sink?", "1912", ["1905", "1915", "1921"], "The Titanic went down in the North Atlantic in the early hours of 15 April 1912."),
+    F("From which English port did the Titanic leave on its maiden voyage?", "Southampton", ["Liverpool", "Plymouth", "Portsmouth"], "The Titanic left Southampton on 10 April 1912."),
+    F("Which shipping line owned the Titanic?", "White Star Line", ["Cunard Line", "Hamburg America Line", "P&O"], "The Titanic belonged to the White Star Line."),
+    F("In which city was the Titanic built?", "Belfast", ["Glasgow", "Newcastle", "Liverpool"], "The Titanic was built at the Harland and Wolff shipyard in Belfast."),
+    F("Which ship rescued the Titanic's survivors?", "Carpathia", ["Californian", "Olympic", "Lusitania"], "The Carpathia rescued about 700 Titanic survivors from the lifeboats."),
+  ]),
+];

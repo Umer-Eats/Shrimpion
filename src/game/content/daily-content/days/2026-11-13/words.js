@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('malay-words', 'Words from Malay', [
+    F("Which ape's name comes from Malay for person of the forest?", "orangutan", ["gorilla", "gibbon", "chimpanzee"], "The name orangutan means person of the forest."),
+    F("Which sauce word may come from Malay or Chinese kecap?", "ketchup", ["mustard", "relish", "salsa"], "The word ketchup may come from kecap."),
+    F("Which word for a wild frenzy, as in to run ___, comes from Malay?", "amok", ["berserk", "havoc", "riot"], "To run amok comes from Malay."),
+    F("Which word for a large bamboo-like plant came via Malay?", "rattan", ["bamboo", "wicker", "jute"], "The word rattan came via Malay rotan."),
+    F("Which word for grilled meat on skewers came via Malay?", "satay", ["kebab", "teriyaki", "tandoori"], "Skewered satay came into English via Malay."),
+    F("Which word for a Chinese sailing ship came via Malay jong?", "junk", ["dhow", "sampan", "galleon"], "Malay jong gave English the ship word junk."),
+  ]),
+  T('shorthand', 'Shorthand', [
+    F("What is shorthand used for?", "writing fast", ["writing neatly", "secret codes", "drawing maps"], "Shorthand is used for writing fast."),
+    F("Who invented the popular Pitman shorthand?", "Isaac Pitman", ["John Gregg", "Samuel Pepys", "Louis Braille"], "Isaac Pitman invented Pitman shorthand."),
+    F("Which shorthand system is popular in the USA?", "Gregg", ["Pitman", "Teeline", "Tironian"], "The Gregg system is popular in the USA."),
+    F("Which famous diarist wrote in shorthand?", "Samuel Pepys", ["Anne Frank", "John Evelyn", "Virginia Woolf"], "Samuel Pepys wrote his diary in shorthand."),
+    F("Which Roman secretary created an early shorthand?", "Tiro", ["Cicero", "Pliny", "Seneca"], "Cicero's secretary Tiro created a Roman shorthand."),
+    F("Which symbol survives from Tironian notes?", "the ampersand-like et", ["the dollar sign", "the at sign", "the hash"], "One mark, the ampersand-like et, survives in Irish signs."),
+  ]),
+  T('klingon', 'Klingon and Invented Languages', [
+    F("Which TV franchise features Klingon?", "Star Trek", ["Star Wars", "Doctor Who", "Babylon 5"], "Klingon comes from Star Trek."),
+    F("Who designed the Klingon language?", "Marc Okrand", ["Gene Roddenberry", "J. R. R. Tolkien", "David Peterson"], "Marc Okrand designed Klingon."),
+    F("Which language did David Peterson create for Game of Thrones horse lords?", "Dothraki", ["Valyrian", "Elvish", "Na'vi"], "David Peterson created Dothraki for the show."),
+    F("Which language did Paul Frommer invent for Avatar?", "Na'vi", ["Klingon", "Huttese", "Simlish"], "In Avatar, they speak Na'vi."),
+    F("Which language do The Sims speak?", "Simlish", ["Minionese", "Gibberish", "Sindarin"], "The Sims speak Simlish."),
+    F("Which classic play has been translated into Klingon?", "Hamlet", ["Macbeth", "Othello", "King Lear"], "Shakespeare's Hamlet has been translated into Klingon."),
+  ]),
+  T('maya-glyphs', 'Maya Glyphs', [
+    F("Which ancient people wrote with Maya glyphs?", "Maya", ["Aztec", "Inca", "Olmec"], "The Maya wrote with glyphs."),
+    F("What were Maya books, folded like screens, called?", "codices", ["scrolls", "tablets", "quipus"], "Maya books are called codices."),
+    F("How many Maya codices survive?", "four", ["one", "forty", "four hundred"], "Only four codices survive."),
+    F("Which Spanish bishop burned many Maya books in 1562?", "Diego de Landa", ["Hernán Cortés", "Bartolomé de las Casas", "Francisco Pizarro"], "Diego de Landa burned many books."),
+    F("Which Russian scholar helped crack Maya writing?", "Yuri Knorozov", ["Michael Ventris", "Linda Schele", "Eric Thompson"], "Yuri Knorozov helped crack it."),
+    F("Which European city holds the best-known Maya codex?", "Dresden", ["Madrid", "Paris", "London"], "The Dresden Codex is the best known."),
+  ]),
+  T('neologisms', 'Neologisms', [
+    F("What is a newly made-up word called?", "neologism", ["archaism", "acronym", "idiom"], "A newly made-up word is a neologism."),
+    F("Which writer coined the most words in English, like bedroom?", "William Shakespeare", ["Charles Dickens", "Geoffrey Chaucer", "Samuel Johnson"], "William Shakespeare coined hundreds of words."),
+    F("Which word did Lewis Carroll coin by blending chuckle and snort?", "chortle", ["giggle", "snicker", "guffaw"], "Carroll coined chortle."),
+    F("Which word did Isaac Asimov coin for the study of robots?", "robotics", ["cybernetics", "android", "automaton"], "Asimov coined robotics."),
+    F("Which word did a Czech play introduce in 1920?", "robot", ["computer", "android", "cyborg"], "Karel Čapek's play introduced robot."),
+    F("What is a word formed by blending two words called?", "portmanteau", ["palindrome", "anagram", "acronym"], "A blended word is a portmanteau."),
+  ]),
+  T('words-of-year', 'Words of the Year', [
+    F("Which dictionary picks an annual Word of the Year in Britain?", "Oxford", ["Collins only", "Chambers", "Webster"], "Oxford picks a Word of the Year."),
+    F("Which pandemic-era word was popular in 2020?", "lockdown", ["staycation", "selfie", "vape"], "Collins chose lockdown in 2020."),
+    F("Which photo word was Oxford's 2013 Word of the Year?", "selfie", ["emoji", "hashtag", "meme"], "Oxford picked selfie in 2013."),
+    F("Which word was Oxford's 2016 choice after big votes?", "post-truth", ["Brexit", "fake news", "woke"], "Oxford chose post-truth in 2016."),
+    F("Which internet word was Oxford's 2024 pick?", "brain rot", ["rizz", "goblin mode", "slay"], "Oxford chose brain rot in 2024."),
+    F("Which word for charm did Oxford pick in 2023?", "rizz", ["vibe", "aura", "drip"], "Oxford chose rizz in 2023."),
+  ]),
+  T('weather-words', 'Weather Words', [
+    F("What does a meteorologist study?", "weather", ["meteors", "rocks", "stars"], "A meteorologist studies weather."),
+    F("What is the smell of rain on dry earth called?", "petrichor", ["ozone", "humus", "musk"], "The smell of rain is petrichor."),
+    F("Which word for a hurricane is used in the Pacific near Asia?", "typhoon", ["cyclone", "monsoon", "tornado"], "Near Asia it is called a typhoon."),
+    F("Which seasonal wind brings heavy rain to India?", "monsoon", ["mistral", "sirocco", "chinook"], "The monsoon brings heavy rain."),
+    F("Which hot dry wind blows from the Sahara to Europe?", "sirocco", ["mistral", "foehn", "bora"], "The sirocco blows from the Sahara."),
+    F("Which word comes from Arabic mawsim, meaning season?", "monsoon", ["typhoon", "simoom", "harmattan"], "From mawsim, season, came the word monsoon."),
+  ]),
+];

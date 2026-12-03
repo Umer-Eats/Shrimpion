@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('thanksgiving-football', 'The Thanksgiving Day Football Games', [
+    F("Which NFL team has hosted on Thanksgiving since 1934?", "Detroit Lions", ["Dallas Cowboys", "Chicago Bears", "Green Bay Packers"], "The Detroit Lions host every year."),
+    F("Which other team hosts every Thanksgiving?", "Dallas Cowboys", ["New York Giants", "Washington", "Kansas City Chiefs"], "The Dallas Cowboys also host."),
+    F("Which commentator handed out turkey legs on TV?", "John Madden", ["Al Michaels", "Pat Summerall", "Bob Costas"], "John Madden gave out turkey legs."),
+    F("Which award is given to the game's best player?", "Galloping Gobbler", ["Turkey Trophy", "Pilgrim Prize", "Wishbone Award"], "It is called the Galloping Gobbler."),
+    F("Which college rivalry was a famous Thanksgiving game?", "Texas vs Texas A&M", ["Army vs Navy", "Ohio State vs Michigan", "USC vs UCLA"], "Texas vs Texas A&M played on Thanksgiving."),
+    F("How many NFL games are played on Thanksgiving now?", "three", ["one", "two", "five"], "Now there are three games."),
+  ]),
+  T('walter-payton', 'Walter Payton', [
+    F("Which team did Walter Payton play for?", "Chicago Bears", ["Detroit Lions", "Green Bay Packers", "Dallas Cowboys"], "Payton played for the Chicago Bears."),
+    F("What was Walter Payton's nickname?", "Sweetness", ["The Bus", "Prime Time", "Juice"], "His nickname was Sweetness."),
+    F("What position did Payton play?", "running back", ["quarterback", "linebacker", "kicker"], "He played running back."),
+    F("Which Super Bowl did Payton win?", "Super Bowl XX", ["Super Bowl I", "Super Bowl X", "Super Bowl XXX"], "He won Super Bowl XX."),
+    F("Which NFL award is named after Payton?", "Man of the Year", ["MVP", "Rookie of the Year", "Comeback Player"], "The Man of the Year award honors him."),
+    F("Which Bears group made The Super Bowl Shuffle?", "the 1985 Bears", ["the 1963 Bears", "the 2006 Bears", "the 1940 Bears"], "The song was by the 1985 Bears."),
+  ]),
+  T('derbies', 'Football Derbies', [
+    F("What is the Old Firm derby?", "Celtic vs Rangers", ["Liverpool vs Everton", "Arsenal vs Spurs", "Milan vs Inter"], "The Old Firm is Celtic vs Rangers."),
+    F("Which two clubs play El Clásico?", "Real Madrid, Barcelona", ["Atlético, Real Madrid", "Sevilla, Betis", "Valencia, Barcelona"], "El Clásico pits Real Madrid, Barcelona against each other."),
+    F("What is the Milan derby called?", "Derby della Madonnina", ["Derby d'Italia", "Derby del Sole", "Derby della Capitale"], "It is the Derby della Madonnina."),
+    F("Which Buenos Aires derby is Boca vs River?", "Superclásico", ["El Clásico", "Gran Derby", "Derby Porteño"], "Boca vs River is the Superclásico."),
+    F("Which two Merseyside clubs play a derby?", "Liverpool and Everton", ["Manchester and Leeds", "Chelsea and Fulham", "Leeds and Hull"], "Liverpool and Everton play it."),
+    F("Where does the word derby come from?", "an English earl", ["a hat", "a horse", "a town fair"], "It comes from an English earl's horse race."),
+  ]),
+  T('bmx', 'BMX', [
+    F("What does BMX stand for?", "bicycle motocross", ["bike mountain extreme", "big motor X", "bicycle max"], "BMX means bicycle motocross."),
+    F("Which 1982 film featured flying BMX bikes?", "E.T.", ["Back to the Future", "The Goonies", "Rad"], "E.T. featured flying BMX bikes."),
+    F("In which Olympics did BMX racing debut?", "Beijing 2008", ["Sydney 2000", "London 2012", "Tokyo 2020"], "It debuted at Beijing 2008."),
+    F("Which BMX event debuted at Tokyo 2020?", "freestyle", ["racing", "slalom", "downhill"], "BMX freestyle debuted in Tokyo."),
+    F("What is a no-hands BMX trick called?", "no-hander", ["tailwhip", "barspin", "manual"], "It is called a no-hander."),
+    F("Which BMX legend is called the Miracle Boy?", "Dave Mirra", ["Mat Hoffman", "Tony Hawk", "Ryan Nyquist"], "Dave Mirra was the Miracle Boy."),
+  ]),
+  T('stenmark', 'Ingemar Stenmark', [
+    F("Which country was Ingemar Stenmark from?", "Sweden", ["Norway", "Austria", "Switzerland"], "Stenmark was from Sweden."),
+    F("Which sport did Stenmark compete in?", "alpine skiing", ["ski jumping", "biathlon", "speed skating"], "Stenmark competed in alpine skiing."),
+    F("How many World Cup races did Stenmark win?", "86", ["46", "66", "106"], "He won 86 World Cup races."),
+    F("Which two events did Stenmark specialize in?", "slalom and giant slalom", ["downhill and super-G", "jump and slalom", "combined only"], "He specialized in slalom and giant slalom."),
+    F("How many Olympic golds did Stenmark win in 1980?", "two", ["one", "three", "none"], "He won two golds in 1980."),
+    F("Who finally broke Stenmark's record in 2023?", "Mikaela Shiffrin", ["Lindsey Vonn", "Marcel Hirscher", "Hermann Maier"], "Mikaela Shiffrin broke it."),
+  ]),
+  T('marathon-origins', "The Marathon's Origins", [
+    F("Which messenger legend inspired the marathon?", "Pheidippides", ["Achilles", "Leonidas", "Hermes"], "The legend is of Pheidippides."),
+    F("Which battle victory did he announce?", "Marathon", ["Thermopylae", "Salamis", "Troy"], "He announced victory at Marathon."),
+    F("Which city did he run to?", "Athens", ["Sparta", "Corinth", "Delphi"], "He ran to Athens."),
+    F("Who won the first Olympic marathon in 1896?", "Spyridon Louis", ["Abebe Bikila", "Emil Zátopek", "Paavo Nurmi"], "Spyridon Louis won it."),
+    F("Why is the marathon 26.2 miles?", "the 1908 London route", ["the Greek road", "a king's rule", "a mistake"], "The distance came from the 1908 London route."),
+    F("Where did the 1908 marathon finish?", "the royal box", ["Big Ben", "Buckingham Palace", "Tower Bridge"], "It finished at the royal box."),
+  ]),
+  T('petanque', 'Petanque', [
+    F("Which country is petanque from?", "France", ["Italy", "Spain", "Belgium"], "Petanque is from France."),
+    F("What is the small target ball called?", "cochonnet", ["jack", "pallino", "bouchon"], "The target is the cochonnet."),
+    F("What does cochonnet mean?", "piglet", ["little ball", "cherry", "stone"], "Cochonnet means piglet."),
+    F("What does petanque mean in Provençal?", "feet together", ["throw far", "iron ball", "village game"], "It means feet together."),
+    F("Which town claims to have invented petanque?", "La Ciotat", ["Marseille", "Nice", "Lyon"], "La Ciotat claims it."),
+    F("What are petanque balls made of?", "steel", ["wood", "rubber", "stone"], "The balls are steel."),
+  ]),
+];

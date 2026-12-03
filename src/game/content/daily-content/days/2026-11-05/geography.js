@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('niagara-falls', 'Niagara Falls', [
+    F("Which two countries share Niagara Falls?", "Canada and the USA", ["USA and Mexico", "Canada and Greenland", "Canada and France"], "Niagara Falls straddles the border between Canada and the USA."),
+    F("Which horseshoe-shaped falls are the largest at Niagara?", "Horseshoe Falls", ["American Falls", "Bridal Veil Falls", "Rainbow Falls"], "Horseshoe Falls is the largest of the three Niagara falls."),
+    F("Which two Great Lakes does the Niagara River connect?", "Erie and Ontario", ["Huron and Erie", "Superior and Huron", "Michigan and Erie"], "The Niagara River links Lakes Erie and Ontario."),
+    F("Which famous boat takes visitors close to the falls?", "Maid of the Mist", ["Queen of the Falls", "Lady of the Lake", "Spirit of Niagara"], "The Maid of the Mist has carried visitors toward the falls since 1846."),
+    F("Who was the first person to go over the falls in a barrel and survive, in 1901?", "Annie Edson Taylor", ["Bobby Leach", "Charles Blondin", "Roger Woodward"], "Annie Edson Taylor survived going over the falls in a barrel in 1901."),
+    F("Which tightrope walker crossed the Niagara gorge in 1859?", "Charles Blondin", ["Philippe Petit", "Nik Wallenda", "Karl Wallenda"], "Charles Blondin crossed the Niagara gorge on a tightrope in 1859."),
+  ]),
+  T('mekong', 'The Mekong', [
+    F("On which continent is the Mekong River?", "Asia", ["Africa", "South America", "Europe"], "The Mekong flows through Southeast Asia."),
+    F("Into which sea does the Mekong empty?", "South China Sea", ["Andaman Sea", "Bay of Bengal", "Java Sea"], "The Mekong empties into the South China Sea in Vietnam."),
+    F("Which country's capital, Vientiane, sits on the Mekong?", "Laos", ["Cambodia", "Thailand", "Myanmar"], "Vientiane, the capital of Laos, sits on the Mekong."),
+    F("In which country does the Mekong Delta lie?", "Vietnam", ["Cambodia", "Thailand", "Laos"], "The Mekong Delta lies in southern Vietnam."),
+    F("Which giant fish of the Mekong is among the largest freshwater fish?", "Mekong giant catfish", ["arapaima", "sturgeon", "pike"], "The Mekong giant catfish can grow to about 3 meters."),
+    F("Which Cambodian lake reverses its flow each year with the Mekong floods?", "Tonlé Sap", ["Inle Lake", "Songkhla Lake", "Lake Toba"], "During floods, the Tonlé Sap river reverses and fills the great lake."),
+  ]),
+  T('london', 'London', [
+    F("Which river flows through London?", "Thames", ["Seine", "Severn", "Mersey"], "The Thames flows through London."),
+    F("What is London's famous clock tower bell called?", "Big Ben", ["Great Tom", "Big Tom", "Old Bell"], "Big Ben is the great bell in the Elizabeth Tower."),
+    F("Which ancient fortress on the Thames guards the Crown Jewels?", "Tower of London", ["Windsor Castle", "Hampton Court", "Westminster Abbey"], "The Crown Jewels are kept in the Tower of London."),
+    F("What was London called by the Romans?", "Londinium", ["Lutetia", "Eboracum", "Camulodunum"], "The Romans founded the city as Londinium around 47 AD."),
+    F("Which disaster destroyed much of London in 1666?", "Great Fire", ["Great Plague", "Great Flood", "Great Storm"], "The Great Fire of 1666 destroyed much of the city."),
+    F("What is the London Underground's nickname?", "the Tube", ["the Metro", "the Subway", "the Pipe"], "Londoners call the Underground the Tube."),
+  ]),
+  T('gobi-desert', 'The Gobi Desert', [
+    F("Which two countries does the Gobi Desert cover?", "Mongolia and China", ["China and India", "Russia and Kazakhstan", "Iran and Afghanistan"], "The Gobi covers parts of Mongolia and China."),
+    F("What kind of desert is the Gobi?", "cold desert", ["hot sand desert", "coastal desert", "polar ice desert"], "The Gobi is a cold desert, freezing in winter."),
+    F("Which two-humped animal lives in the Gobi?", "Bactrian camel", ["dromedary", "llama", "alpaca"], "The two-humped Bactrian camel lives in the Gobi."),
+    F("Which fossils did Roy Chapman Andrews find in the Gobi in the 1920s?", "dinosaur eggs", ["mammoth tusks", "whale bones", "human skulls"], "Roy Chapman Andrews found the first known dinosaur eggs in the Gobi."),
+    F("What are the red sandstone Flaming Cliffs famous for?", "dinosaur fossils", ["gold", "rock art", "hot springs"], "The Flaming Cliffs are famous for dinosaur fossils."),
+    F("Which bear, the only one living in a desert, roams the Gobi?", "Gobi bear", ["sun bear", "sloth bear", "spectacled bear"], "The rare Gobi bear is the only bear adapted to desert life."),
+  ]),
+  T('sicily', 'Sicily', [
+    F("Which country does Sicily belong to?", "Italy", ["Greece", "Malta", "Spain"], "Sicily belongs to Italy."),
+    F("What is the largest island in the Mediterranean?", "Sicily", ["Sardinia", "Cyprus", "Crete"], "Sicily is the largest island in the Mediterranean."),
+    F("Which active volcano is on Sicily?", "Mount Etna", ["Vesuvius", "Stromboli only", "Vulcano"], "Mount Etna is one of the world's most active volcanoes."),
+    F("What is Sicily's capital?", "Palermo", ["Catania", "Messina", "Syracuse"], "Palermo is the capital of Sicily."),
+    F("Which strait separates Sicily from mainland Italy?", "Strait of Messina", ["Strait of Otranto", "Strait of Bonifacio", "Strait of Sicily"], "The Strait of Messina separates Sicily from the mainland."),
+    F("Which valley in Agrigento holds well-preserved Greek temples?", "Valley of the Temples", ["Valley of the Kings", "Valley of Gods", "Temple Gorge"], "Agrigento's Valley of the Temples holds well-preserved Greek temples."),
+  ]),
+  T('panama-isthmus', 'The Panama Isthmus', [
+    F("Which two continents does the Isthmus of Panama connect?", "North and South America", ["Asia and Africa", "Europe and Asia", "Africa and Europe"], "The Isthmus of Panama connects North and South America."),
+    F("What is a narrow strip of land joining two larger areas called?", "isthmus", ["peninsula", "strait", "archipelago"], "A narrow strip of land joining two larger areas is an isthmus."),
+    F("Which explorer crossed the isthmus and saw the Pacific in 1513?", "Vasco Núñez de Balboa", ["Hernán Cortés", "Francisco Pizarro", "Ferdinand Magellan"], "Vasco Núñez de Balboa crossed the isthmus in 1513 and saw the Pacific."),
+    F("When the isthmus formed, animals crossed in the Great ___ Interchange. What fills the blank?", "American", ["Columbian Exchange", "Pacific Swap", "Darién Migration"], "The Great American Interchange let animals cross between the continents."),
+    F("Which roadless jungle gap interrupts the Pan-American Highway?", "Darién Gap", ["Mosquito Coast", "Chocó Gap", "Panama Pass"], "The Pan-American Highway is broken by the roadless Darién Gap."),
+    F("Which failed 1690s scheme tried to found a Scottish colony on the isthmus?", "Darien scheme", ["Panama Company", "Caledonia Trust", "Isthmus Plan"], "The disastrous Darien scheme helped push Scotland into union with England."),
+  ]),
+  T('double-landlocked', 'Double-Landlocked Countries', [
+    F("What is a country surrounded only by landlocked countries called?", "double-landlocked", ["enclaved", "island-locked", "inland"], "A country ringed only by landlocked countries is double-landlocked."),
+    F("Which European country is double-landlocked?", "Liechtenstein", ["Switzerland", "Austria", "Andorra"], "Liechtenstein is double-landlocked, bordered by Switzerland and Austria."),
+    F("Which Central Asian country is the other double-landlocked one?", "Uzbekistan", ["Kazakhstan", "Mongolia", "Afghanistan"], "Uzbekistan is the world's other double-landlocked country."),
+    F("How many double-landlocked countries are there in the world?", "two", ["one", "five", "ten"], "There are only two double-landlocked countries in the world."),
+    F("Which shrinking inland sea lies partly in Uzbekistan?", "Aral Sea", ["Caspian Sea", "Lake Balkhash", "Black Sea"], "The shrinking Aral Sea is itself landlocked."),
+    F("Which country, Liechtenstein's neighbor, uses the same currency, the franc?", "Switzerland", ["Austria", "Germany", "France"], "Liechtenstein uses the franc of Switzerland."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('van-eyck', 'Jan van Eyck', [
+    F("Which region was Jan van Eyck from?", "Flanders", ["Tuscany", "Bavaria", "Brittany"], "Van Eyck worked in Flanders."),
+    F("Which painting shows a couple with a mirror and a dog?", "Arnolfini Portrait", ["The Night Watch", "Girl with a Pearl Earring", "The Ambassadors"], "That is the Arnolfini Portrait."),
+    F("Which huge altarpiece did van Eyck help paint?", "Ghent Altarpiece", ["Isenheim Altarpiece", "Maestà", "Portinari Altarpiece"], "He helped paint the Ghent Altarpiece."),
+    F("Which paint medium did van Eyck master?", "oil paint", ["tempera", "fresco", "watercolor"], "He mastered oil paint."),
+    F("What did van Eyck write above the Arnolfini mirror?", "Jan van Eyck was here", ["God sees all", "Made in Bruges", "Love is eternal"], "The wall reads Jan van Eyck was here in Latin."),
+    F("Which panel of the Ghent Altarpiece is still missing after a 1934 theft?", "Just Judges", ["Holy Lamb", "Adam", "Eve"], "The Just Judges panel is still missing."),
+  ]),
+  T('frank-lloyd-wright', 'Frank Lloyd Wright', [
+    F("Which house by Frank Lloyd Wright sits over a waterfall?", "Fallingwater", ["Taliesin", "Robie House", "Glass House"], "He built Fallingwater over a waterfall."),
+    F("Which New York museum did Wright design?", "Guggenheim", ["MoMA", "the Met", "Whitney"], "He designed the Guggenheim."),
+    F("What shape is the Guggenheim's main ramp?", "a spiral", ["a square", "a zigzag", "a straight line"], "Inside the museum, a spiral ramp winds up."),
+    F("Which low, flat house style did Wright create?", "Prairie style", ["Art Deco", "Brutalism", "Gothic Revival"], "He created the Prairie style."),
+    F("What did Wright call his home and school in Wisconsin?", "Taliesin", ["Monticello", "Graceland", "Biltmore"], "He called it Taliesin."),
+    F("Which Tokyo hotel by Wright survived the 1923 quake?", "Imperial Hotel", ["Park Hyatt", "Okura", "Peninsula"], "His Imperial Hotel survived it."),
+  ]),
+  T('typewriter', 'The Typewriter', [
+    F("Which keyboard layout came from early typewriters?", "QWERTY", ["AZERTY", "Dvorak", "ABCDEF"], "The QWERTY layout came from them."),
+    F("Who is credited with the first practical typewriter?", "Christopher Sholes", ["Thomas Edison", "Samuel Morse", "Alexander Bell"], "Christopher Sholes built it."),
+    F("Which gun maker produced the first commercial typewriter?", "Remington", ["Colt", "Winchester", "Smith & Wesson"], "Remington produced it."),
+    F("Which author claimed the first typed manuscript?", "Mark Twain", ["Charles Dickens", "Herman Melville", "Jules Verne"], "Mark Twain claimed it."),
+    F("Which key makes the carriage return with a ding?", "return lever", ["space bar", "shift key", "tab key"], "A ding sounds before you hit the return lever."),
+    F("Which Leroy Anderson piece uses a typewriter as an instrument?", "The Typewriter", ["The Waltzing Cat", "Sleigh Ride", "Bugler's Holiday"], "His piece The Typewriter uses one."),
+  ]),
+  T('industrial-revolution', 'The Industrial Revolution', [
+    F("Which country did the Industrial Revolution begin in?", "Britain", ["France", "Germany", "USA"], "It began in Britain."),
+    F("Whose improved steam engine powered the revolution?", "James Watt", ["Thomas Newcomen", "George Stephenson", "Isaac Newton"], "James Watt improved the engine."),
+    F("Which industry mechanized first?", "textiles", ["steel", "cars", "oil"], "The first to mechanize was textiles."),
+    F("Who invented the spinning jenny?", "James Hargreaves", ["Richard Arkwright", "Eli Whitney", "John Kay"], "James Hargreaves invented it."),
+    F("Who were the machine-smashing protesters?", "Luddites", ["Chartists", "Levellers", "Diggers"], "The Luddites smashed machines."),
+    F("Which town was called Cottonopolis?", "Manchester", ["Leeds", "Glasgow", "Birmingham"], "Manchester was called Cottonopolis."),
+  ]),
+  T('dodos', 'Dodos and Lost Species', [
+    F("Which island was the dodo's only home?", "Mauritius", ["Madagascar", "Réunion", "Sri Lanka"], "The dodo lived only on Mauritius."),
+    F("What kind of bird was the dodo related to?", "pigeon", ["chicken", "penguin", "ostrich"], "The dodo was a giant pigeon."),
+    F("Which once-huge flock of birds went extinct in 1914?", "passenger pigeon", ["great auk", "dodo", "moa"], "The passenger pigeon went extinct in 1914."),
+    F("What was the last passenger pigeon named?", "Martha", ["Lucy", "Daisy", "Molly"], "The last one was named Martha."),
+    F("Which giant flightless bird lived in New Zealand?", "moa", ["emu", "kiwi", "cassowary"], "New Zealand's giant was the moa."),
+    F("Which striped wild cat-like marsupial vanished in 1936?", "Tasmanian tiger", ["quoll", "numbat", "bilby"], "The last Tasmanian tiger died in 1936."),
+  ]),
+  T('tomatoes', 'Tomatoes', [
+    F("Which continent do tomatoes come from?", "South America", ["Europe", "Asia", "Africa"], "Tomatoes come from South America."),
+    F("Botanically, what is a tomato?", "a fruit", ["a vegetable", "a root", "a nut"], "Botanically it is a fruit."),
+    F("Why did some Europeans fear tomatoes?", "thought poisonous", ["too sour", "too big", "too costly"], "They were thought poisonous."),
+    F("Which Spanish town throws tomatoes in a festival?", "Buñol", ["Seville", "Pamplona", "Valencia"], "Buñol holds La Tomatina."),
+    F("What did the 1893 US Supreme Court call tomatoes?", "vegetables", ["fruits", "berries", "herbs"], "For tax purposes, it called them vegetables."),
+    F("Which Italian word for tomato means golden apple?", "pomodoro", ["passata", "marinara", "pomodorino"], "Italian pomodoro means golden apple."),
+  ]),
+  T('faberge', 'Fabergé Eggs', [
+    F("Which country were Fabergé eggs made in?", "Russia", ["France", "Austria", "Poland"], "Fabergé eggs were made in Russia."),
+    F("Which royal family gave them as Easter gifts?", "the Romanovs", ["the Habsburgs", "the Windsors", "the Bourbons"], "Each Easter the Romanovs gave them."),
+    F("What was hidden inside the first Fabergé egg?", "a gold hen", ["a ruby", "a watch", "a ring"], "Inside was a gold hen."),
+    F("How many imperial eggs were made?", "50", ["10", "100", "500"], "Some 50 imperial eggs were made."),
+    F("What was Carl Fabergé's profession?", "jeweler", ["painter", "baker", "banker"], "Carl Fabergé was a jeweler."),
+    F("Where was a lost egg found in 2014?", "a scrap dealer's kitchen", ["a museum", "a bank", "a palace"], "It turned up in a scrap dealer's kitchen."),
+  ]),
+];

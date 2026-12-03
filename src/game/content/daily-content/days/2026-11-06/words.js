@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('words-from-french', 'Words from French', [
+    F("Which French phrase means a feeling you've already lived a moment?", "déjà vu", ["bon voyage", "faux pas", "joie de vivre"], "The phrase déjà vu means already seen."),
+    F("Which French phrase means a social blunder, literally a false step?", "faux pas", ["coup d'état", "tête-à-tête", "carte blanche"], "A social blunder is a faux pas, literally a false step."),
+    F("Which word for a restaurant's menu of separately priced dishes is French?", "à la carte", ["prix fixe", "table d'hôte", "buffet"], "Ordering à la carte means choosing from the menu dish by dish."),
+    F("Which language did English take about a third of its words from, after 1066?", "French", ["Latin", "Norse", "German"], "After the Norman Conquest of 1066, English took thousands of words from French."),
+    F("Which English word for cow's meat comes from French boeuf?", "beef", ["veal", "mutton", "pork"], "Normans ate beef, from boeuf, while Saxon farmers tended the cows."),
+    F("Which word for a long, unbroken speech by one character comes from French?", "monologue", ["soliloquy", "dialogue", "tirade"], "The word monologue came into English from French."),
+  ]),
+  T('tongue-twisters', 'Tongue Twisters', [
+    F("Complete the tongue twister: She sells sea shells by the ___.", "seashore", ["seaside", "sea wall", "harbor"], "She sells sea shells by the seashore."),
+    F("What did Peter Piper pick a peck of?", "pickled peppers", ["purple plums", "pink peaches", "pickled pears"], "Peter Piper picked a peck of pickled peppers."),
+    F("In the tongue twister, how much wood would a woodchuck chuck?", "as much as he could", ["a cord", "nothing", "a ton"], "A woodchuck would chuck as much as he could, if a woodchuck could chuck wood."),
+    F("Which famous tongue twister repeats a red and yellow word pair?", "red lorry, yellow lorry", ["red leather, yellow feather", "red bed, yellow sled", "red rose, yellow hose"], "Try saying red lorry, yellow lorry quickly."),
+    F("Who is said to have inspired She sells sea shells?", "Mary Anning", ["Mary Shelley", "Ada Lovelace", "Beatrix Potter"], "The fossil hunter Mary Anning, who sold shells, is said to have inspired the line."),
+    F("Which German tongue twister is about Fischers Fritz catching fresh fish?", "Fischers Fritz", ["Blaukraut", "Zwischen zwei Zwetschgen", "Der Cottbusser"], "Fischers Fritz fischt frische Fische is a classic German twister."),
+  ]),
+  T('nautical-idioms', 'Nautical Idioms', [
+    F("Which phrase from sailing means to be in serious trouble?", "in deep water", ["high and dry", "above board", "on deck"], "Being in deep water means being in serious trouble."),
+    F("Which phrase means stranded and helpless, from a beached ship?", "high and dry", ["dead in the water", "all at sea", "on the rocks"], "A ship left high and dry on the beach can't move."),
+    F("Which phrase meaning open and honest came from keeping things above deck?", "above board", ["by and large", "on deck", "shipshape"], "Business done above board was in plain view, not hidden below deck."),
+    F("Which phrase means generally, from sailing both into and off the wind?", "by and large", ["all hands", "full steam", "plain sailing"], "The phrase by and large comes from a ship sailing both into and off the wind."),
+    F("Which phrase for a failing marriage or business comes from a ship run aground?", "on the rocks", ["at sea", "under way", "overboard"], "A marriage or business on the rocks has run aground like a ship."),
+    F("Which phrase for feeling ill came from a seasick sailor sent below?", "under the weather", ["off color", "below par", "out of sorts"], "Seasick sailors went below deck, under the weather."),
+  ]),
+  T('chinese-characters', 'Chinese Characters', [
+    F("What are the units of written Chinese called?", "characters", ["letters", "syllables", "runes"], "Written Chinese uses characters, each standing for a syllable and meaning."),
+    F("What does the character 人 mean?", "person", ["tree", "mountain", "water"], "The character 人 means person, like a figure walking."),
+    F("What does the Chinese character drawn as three peaks mean?", "mountain", ["water", "tree", "fire"], "The character 山 shows three peaks: a mountain."),
+    F("Which simplified form was introduced in mainland China in the 1950s?", "Simplified Chinese", ["Traditional Chinese", "Pinyin", "Bopomofo"], "Simplified Chinese was introduced in mainland China in the 1950s."),
+    F("What is the system for writing Chinese in Latin letters called?", "Pinyin", ["Kanji", "Hangul", "Romaji"], "Pinyin writes Chinese sounds in Latin letters."),
+    F("On what were the oldest known Chinese characters carved?", "oracle bones", ["clay tablets", "bamboo only", "stone pillars"], "The oldest known Chinese characters were carved on oracle bones."),
+  ]),
+  T('malapropisms', 'Malapropisms', [
+    F("What is using a wrong word that sounds similar, often comically, called?", "malapropism", ["spoonerism", "oxymoron", "pun"], "A comic misuse of a similar-sounding word is a malapropism."),
+    F("In which play does Mrs. Malaprop appear?", "The Rivals", ["She Stoops to Conquer", "The School for Scandal", "Hamlet"], "Mrs. Malaprop appears in Sheridan's The Rivals."),
+    F("Who wrote The Rivals?", "Sheridan", ["Goldsmith", "Congreve", "Ben Jonson"], "Richard Brinsley Sheridan wrote The Rivals in 1775."),
+    F("Which French phrase gave Mrs. Malaprop her name?", "mal à propos", ["mal de mer", "malaise", "malheur"], "Her name comes from mal à propos, meaning inappropriate."),
+    F("Mrs. Malaprop says a headstrong man is like what on the banks of the Nile?", "an allegory", ["a hippopotamus", "a crocodile", "a pharaoh"], "She says he is as headstrong as an allegory on the banks of the Nile."),
+    F("Which Shakespeare constable mangled words long before Mrs. Malaprop?", "Dogberry", ["Bottom", "Falstaff", "Malvolio"], "Constable Dogberry in Much Ado About Nothing is famous for mangled words."),
+  ]),
+  T('heteronyms', 'Heteronyms', [
+    F("What are words spelled the same but pronounced differently with different meanings?", "heteronyms", ["homophones", "synonyms", "antonyms"], "Words like bow and bow are heteronyms."),
+    F("Which word means both a wind and to twist something round?", "wind", ["coil", "spin", "turn"], "The word wind can mean moving air or to twist a clock key."),
+    F("Which word is both a tear in fabric and a drop from the eye?", "tear", ["rip", "drop", "rent"], "A rip in your shirt is a tear that rhymes with bear, not with deer."),
+    F("Which word can mean a large group of fish or a low singing voice?", "bass", ["tenor", "carp", "alto"], "The word bass names both a fish and a low voice."),
+    F("Which word means both to abandon and a dry, sandy land?", "desert", ["dessert", "dune", "waste"], "To abandon a friend is to desert them, stressed on the second syllable."),
+    F("Which word sounds like reed in the present but like red in the past?", "read", ["bead", "plead", "heed"], "Today I read like reed, but yesterday I said it like red."),
+  ]),
+  T('crosswords', 'Crosswords', [
+    F("Which newspaper published the first crossword in 1913?", "New York World", ["New York Times", "The Times", "Chicago Tribune"], "The first crossword appeared in the New York World in 1913."),
+    F("Who created the first crossword?", "Arthur Wynne", ["Will Shortz", "Margaret Farrar", "Lewis Carroll"], "The journalist Arthur Wynne created the first crossword."),
+    F("What was the first crossword originally called?", "word-cross", ["cross-word", "grid puzzle", "letter box"], "Wynne called it a word-cross before the name flipped."),
+    F("What kind of crossword uses wordplay clues, popular in Britain?", "cryptic", ["quick", "barred", "themed"], "British papers are famous for the cryptic crossword."),
+    F("Who has edited the New York Times crossword since 1993?", "Will Shortz", ["Margaret Farrar", "Eugene Maleska", "Merl Reagle"], "Will Shortz has edited the New York Times crossword since 1993."),
+    F("Why did MI5 investigate the Daily Telegraph crossword in 1944?", "D-Day code names", ["spy messages", "Nazi symbols", "bank codes"], "Its answers included D-Day code names like Omaha and Overlord."),
+  ]),
+];

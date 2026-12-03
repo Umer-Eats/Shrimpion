@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('words-from-arabic', 'Words from Arabic', [
+    F("Which branch of math takes its name from the Arabic al-jabr?", "algebra", ["geometry", "calculus", "arithmetic"], "The word algebra comes from the Arabic al-jabr, meaning the reunion of broken parts."),
+    F("Which drink's name traveled from the Arabic qahwa through Turkish and Italian?", "coffee", ["tea", "cocoa", "lemonade"], "The word coffee traces back to the Arabic qahwa, by way of Turkish kahve and Italian caffè."),
+    F("Which word for a periodical comes from the Arabic for storehouses?", "magazine", ["journal", "gazette", "almanac"], "The word magazine comes from the Arabic makhāzin, meaning storehouses."),
+    F("Which word for the point directly overhead comes from Arabic?", "zenith", ["horizon", "meridian", "apogee"], "The astronomical term zenith comes from the Arabic samt ar-ra's, the path over the head."),
+    F("Which chess term comes from Persian and Arabic words meaning the king is helpless?", "checkmate", ["stalemate", "castling", "en passant"], "The chess term checkmate comes from shāh māt, meaning the king is helpless."),
+    F("Which word comes from al-kuḥl, a fine powder once used as eyeliner?", "alcohol", ["alkali", "elixir", "antimony"], "The word alcohol comes from the Arabic al-kuḥl, a fine powder once used as eyeliner."),
+  ]),
+  T('palindromes', 'Palindromes', [
+    F("What is a word that reads the same backward and forward called?", "palindrome", ["anagram", "homophone", "acronym"], "A palindrome reads the same backward and forward, like level or radar."),
+    F("Which small boat has a name that is a palindrome?", "kayak", ["canoe", "dinghy", "sloop"], "The kayak is a boat whose name is a palindrome."),
+    F("Complete the palindrome: A man, a plan, a canal: ___.", "Panama", ["Suez", "Kiel", "Corinth"], "A man, a plan, a canal: Panama is one of the best-known palindromes in English."),
+    F("Complete the palindrome jokingly given to Napoleon: Able was I ere I saw ___.", "Elba", ["Corsica", "Malta", "Sardinia"], "Able was I ere I saw Elba is a palindrome jokingly put in Napoleon's mouth."),
+    F("Which Latin word square that reads the same every way was found at Pompeii?", "Sator Square", ["Rota Square", "Tenet Square", "Arepo Square"], "The Sator Square, a Latin word square that reads the same in every direction, was found scratched on a wall at Pompeii."),
+    F("Which knock-at-the-door word coined by James Joyce is the Oxford English Dictionary's longest palindrome?", "tattarrattat", ["redivider", "detartrated", "rotavator"], "James Joyce coined tattarrattat for a knock at the door, and it is the longest palindrome in the Oxford English Dictionary."),
+  ]),
+  T('latin-phrases', 'Latin Phrases', [
+    F("What does et cetera mean?", "and the rest", ["for example", "that is", "see above"], "Et cetera, shortened to etc., means and the rest."),
+    F("Which Latin phrase from Horace means seize the day?", "carpe diem", ["memento mori", "tempus fugit", "ad astra"], "The phrase carpe diem, from a poem by Horace, means seize the day."),
+    F("What does the abbreviation e.g. stand for?", "exempli gratia", ["id est", "et alii", "nota bene"], "The abbreviation e.g. stands for exempli gratia, for the sake of example."),
+    F("Which Latin phrase, meaning remember that you will die, became a theme in art?", "memento mori", ["carpe diem", "ars longa", "sic transit gloria"], "Paintings with skulls and snuffed candles carry the theme memento mori, remember that you will die."),
+    F("Which phrase, meaning the die is cast, did Caesar reportedly say at the Rubicon?", "alea iacta est", ["veni, vidi, vici", "et tu, Brute", "sic semper tyrannis"], "Julius Caesar is said to have declared alea iacta est, the die is cast, as he crossed the Rubicon in 49 BC."),
+    F("What does sui generis mean?", "of its own kind", ["by itself", "in good faith", "for this purpose"], "Something described as sui generis is of its own kind, unlike anything else."),
+  ]),
+  T('egyptian-hieroglyphs', 'Egyptian Hieroglyphs', [
+    F("What material, made from a Nile reed, did Egyptian scribes write on?", "papyrus", ["parchment", "vellum", "bamboo"], "Egyptian scribes wrote on papyrus, made from a reed that grew along the Nile."),
+    F("What is the oval ring around a royal name in hieroglyphs called?", "cartouche", ["scarab", "obelisk", "ankh"], "A pharaoh's name in hieroglyphs is enclosed in an oval ring called a cartouche."),
+    F("What does the hieroglyph called the ankh stand for?", "life", ["death", "water", "power"], "The ankh, a cross with a loop on top, is the hieroglyph for life."),
+    F("Whose 1822 letter announced that Egyptian hieroglyphs had finally been cracked?", "Champollion", ["Thomas Young", "Auguste Mariette", "Howard Carter"], "Jean-François Champollion announced his decipherment of hieroglyphs in 1822."),
+    F("Which cursive form of hieroglyphs did priests and scribes use for everyday writing?", "hieratic", ["cuneiform", "Linear A", "Ogham"], "Scribes wrote quickly in hieratic, a flowing cursive form of hieroglyphs."),
+    F("Which last stage of the Egyptian language, written in a Greek-based alphabet, helped unlock hieroglyphs?", "Coptic", ["Demotic", "Aramaic", "Nubian"], "Knowing Coptic, the last stage of the Egyptian language, helped scholars read hieroglyphs."),
+  ]),
+  T('eponyms', 'Eponyms', [
+    F("Which food is named after an earl said to eat meat between bread at the card table?", "sandwich", ["burger", "toast", "wrap"], "The sandwich takes its name from John Montagu, 4th Earl of Sandwich."),
+    F("Which knitted jacket is named after a general from the Crimean War?", "cardigan", ["blazer", "anorak", "parka"], "The cardigan is named after the 7th Earl of Cardigan, who led the Charge of the Light Brigade."),
+    F("Which word for refusing to deal with someone comes from an Irish land agent?", "boycott", ["ostracize", "embargo", "blacklist"], "The word boycott comes from Charles Boycott, a land agent shunned by Irish tenants in 1880."),
+    F("Which word for a dark outline comes from a cost-cutting French finance minister?", "silhouette", ["shadow", "profile", "cameo"], "The silhouette is named after Étienne de Silhouette, a French finance minister famous for cutting costs."),
+    F("Which word for an extreme patriot comes from a possibly legendary French soldier?", "chauvinist", ["jingoist", "zealot", "partisan"], "A chauvinist was originally an over-the-top patriot, after the soldier Nicolas Chauvin."),
+    F("Which word for a traitor who collaborates with occupiers comes from a Norwegian politician?", "quisling", ["turncoat", "renegade", "Judas"], "A quisling is a traitor who serves an occupying power, after Norway's wartime leader Vidkun Quisling."),
+  ]),
+  T('collective-nouns', 'Collective Nouns', [
+    F("What is a group of lions called?", "pride", ["pack", "herd", "troop"], "A group of lions is called a pride."),
+    F("What is a group of crows called?", "murder", ["parliament", "flock", "colony"], "A group of crows is called a murder."),
+    F("What is a group of owls called?", "parliament", ["murder", "gaggle", "convocation"], "A group of owls is called a parliament."),
+    F("What is a group of flamingos called?", "flamboyance", ["blush", "dazzle", "flourish"], "A group of flamingos is called a flamboyance."),
+    F("What is a group of ferrets called?", "business", ["mischief", "romp", "skulk"], "A group of ferrets is called a business."),
+    F("Which 1486 book first recorded many collective nouns for animals?", "The Book of Saint Albans", ["The Canterbury Tales", "Domesday Book", "Le Morte d'Arthur"], "Many collective nouns for animals first appear in The Book of Saint Albans, printed in 1486."),
+  ]),
+  T('johnsons-dictionary', "Samuel Johnson's Dictionary", [
+    F("In which year was Samuel Johnson's Dictionary of the English Language published?", "1755", ["1605", "1828", "1884"], "Samuel Johnson's Dictionary of the English Language was published in 1755."),
+    F("Roughly how long did Johnson take to compile his dictionary?", "nine years", ["three years", "twenty years", "forty years"], "Johnson compiled his dictionary in about nine years, with only a few assistants."),
+    F("Johnson defined which word as a harmless drudge?", "lexicographer", ["scholar", "clerk", "grammarian"], "Johnson playfully defined a lexicographer as a harmless drudge."),
+    F("Johnson defined which grain as horse food in England but food for people in Scotland?", "oats", ["barley", "rye", "wheat"], "Johnson defined oats as a grain given to horses in England, but which in Scotland supports the people."),
+    F("Who wrote The Life of Samuel Johnson, published in 1791?", "James Boswell", ["Oliver Goldsmith", "Edmund Burke", "Horace Walpole"], "James Boswell wrote The Life of Samuel Johnson, published in 1791."),
+    F("Which lord did Johnson rebuke in a 1755 letter for offering help too late?", "Lord Chesterfield", ["Lord North", "Lord Bute", "Lord Halifax"], "Johnson's famous 1755 letter rebuked Lord Chesterfield for offering patronage only once the dictionary was done."),
+  ]),
+];

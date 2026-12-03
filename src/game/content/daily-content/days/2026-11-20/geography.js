@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('pamukkale', 'Pamukkale', [
+    F("Which country is Pamukkale in?", "Turkey", ["Greece", "Iran", "Egypt"], "Pamukkale is in Turkey."),
+    F("What does Pamukkale mean?", "cotton castle", ["white hill", "hot spring", "salt city"], "Its name means cotton castle."),
+    F("What are its white terraces made of?", "travertine", ["salt", "snow", "marble"], "The terraces are travertine."),
+    F("What flows over the terraces?", "hot springs", ["melted snow", "seawater", "lava"], "Warm water from hot springs flows over."),
+    F("Which ancient city sits above Pamukkale?", "Hierapolis", ["Ephesus", "Troy", "Pergamon"], "Hierapolis sits above it."),
+    F("Which queen is said to have bathed in a pool there?", "Cleopatra", ["Nefertiti", "Helen", "Dido"], "A pool is named for Cleopatra."),
+  ]),
+  T('dnieper', 'The Dnieper', [
+    F("Into which sea does the Dnieper flow?", "Black Sea", ["Baltic Sea", "Caspian Sea", "Red Sea"], "The Dnieper reaches the Black Sea."),
+    F("Which capital city does the Dnieper flow through?", "Kyiv", ["Minsk", "Moscow", "Warsaw"], "The river flows through Kyiv."),
+    F("Through how many countries does the Dnieper flow?", "three", ["one", "five", "seven"], "It crosses three countries."),
+    F("Which Viking trade route used the Dnieper?", "Varangians to the Greeks", ["Silk Road", "Amber Road", "Spice Route"], "The route ran from the Varangians to the Greeks."),
+    F("Which Cossack stronghold stood on a Dnieper island?", "Zaporizhian Sich", ["Kremlin", "Kyivan Rus", "Crimea"], "The Zaporizhian Sich stood there."),
+    F("What is the Dnieper's rank among Europe's rivers by length?", "fourth", ["first", "tenth", "second"], "It ranks fourth in Europe."),
+  ]),
+  T('buenos-aires', 'Buenos Aires', [
+    F("Which country is Buenos Aires the capital of?", "Argentina", ["Uruguay", "Chile", "Paraguay"], "Buenos Aires is Argentina's capital."),
+    F("What does Buenos Aires mean?", "good airs", ["blue skies", "fine winds", "kind people"], "The name means good airs."),
+    F("Which wide river estuary does the city sit on?", "Río de la Plata", ["Amazon", "Orinoco", "Paraná only"], "It sits on the Río de la Plata."),
+    F("What are people from Buenos Aires called?", "porteños", ["gauchos", "limeños", "cariocas"], "Locals are called porteños."),
+    F("Which colorful neighborhood has painted tin houses?", "La Boca", ["Palermo", "Recoleta", "San Telmo"], "La Boca has painted houses."),
+    F("Which avenue is among the widest in the world?", "9 de Julio", ["Corrientes", "Santa Fe", "Rivadavia"], "Avenida 9 de Julio is very wide."),
+  ]),
+  T('table-mountain', 'Table Mountain', [
+    F("Which city does Table Mountain overlook?", "Cape Town", ["Durban", "Johannesburg", "Pretoria"], "It overlooks Cape Town."),
+    F("What shape is the top of Table Mountain?", "flat", ["pointed", "round", "jagged"], "Its top is flat like a table."),
+    F("What is the cloud over the mountain called?", "tablecloth", ["blanket", "veil", "napkin"], "The cloud is the tablecloth."),
+    F("Which plant kingdom grows on and around it?", "fynbos", ["rainforest", "tundra", "savanna"], "It is rich in fynbos plants."),
+    F("Which small furry animal lives on its slopes?", "rock hyrax", ["meerkat", "rabbit", "squirrel"], "The rock hyrax lives there."),
+    F("Which cableway carries visitors to the top?", "rotating cable car", ["funicular", "chairlift", "train"], "A rotating cable car carries them."),
+  ]),
+  T('canary-islands', 'The Canary Islands', [
+    F("Which country do the Canary Islands belong to?", "Spain", ["Portugal", "Morocco", "France"], "The Canaries belong to Spain."),
+    F("Which animal are the Canary Islands named after?", "dogs", ["birds", "cats", "goats"], "Their name comes from dogs, Latin canis."),
+    F("Which volcano is Spain's highest peak?", "Teide", ["Etna", "Vesuvius", "Mulhacén"], "Spain's highest peak is Teide."),
+    F("On which island is Teide?", "Tenerife", ["Gran Canaria", "Lanzarote", "La Palma"], "Teide rises on Tenerife."),
+    F("Which whistled language is used on La Gomera?", "Silbo Gomero", ["Basque", "Catalan", "Guanche"], "Silbo Gomero is whistled."),
+    F("Who were the original people of the Canaries?", "Guanches", ["Moors", "Celts", "Phoenicians"], "The first people were the Guanches."),
+  ]),
+  T('gulf-stream', 'The Gulf Stream', [
+    F("What kind of current is the Gulf Stream?", "warm ocean current", ["cold river", "wind", "tide"], "It is a warm ocean current."),
+    F("Which gulf does the Gulf Stream start near?", "Gulf of Mexico", ["Persian Gulf", "Gulf of Aden", "Gulf of Guinea"], "It starts near the Gulf of Mexico."),
+    F("Which continent does it help keep mild?", "Europe", ["Africa", "Asia", "Australia"], "It keeps Europe milder."),
+    F("Which American mapped the Gulf Stream in 1770?", "Benjamin Franklin", ["Thomas Jefferson", "George Washington", "John Adams"], "Benjamin Franklin mapped it."),
+    F("Why did Franklin map it?", "to speed up mail ships", ["for fishing", "for war", "for fun"], "He wanted to speed up mail ships."),
+    F("Which palm-growing Scottish garden owes its warmth to the current?", "Inverewe", ["Kew", "Eden", "Wisley"], "Inverewe Garden grows exotic plants."),
+  ]),
+  T('archipelagos', 'Archipelagos', [
+    F("What is an archipelago?", "a group of islands", ["a mountain range", "a river delta", "a lake"], "An archipelago is a group of islands."),
+    F("Which country has the most islands?", "Sweden", ["Indonesia", "Philippines", "Japan"], "Sweden has the most islands."),
+    F("Which is the largest archipelago country?", "Indonesia", ["Japan", "Philippines", "UK"], "The largest is Indonesia."),
+    F("Which sea was first called the archipelago?", "Aegean Sea", ["Baltic Sea", "North Sea", "Red Sea"], "The word first meant the Aegean Sea."),
+    F("Which Ecuadorian islands inspired Darwin?", "Galápagos", ["Azores", "Canaries", "Falklands"], "The Galápagos inspired him."),
+    F("Which country is made of over 7,000 islands?", "Philippines", ["Fiji", "Malta", "Cuba"], "The Philippines has over 7,000 islands."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('2001-space-odyssey', '2001: A Space Odyssey', [
+    F("Who directed 2001: A Space Odyssey?", "Stanley Kubrick", ["Steven Spielberg", "George Lucas", "Ridley Scott"], "Stanley Kubrick directed 2001."),
+    F("What is the mysterious black slab in 2001 called?", "the monolith", ["the cube", "the obelisk", "the gate"], "Apes touch the monolith at the start of the film."),
+    F("What does HAL say when refusing to open the pod bay doors?", "I'm sorry, Dave", ["Access denied", "No, Frank", "Goodbye, Dave"], "HAL says I'm sorry, Dave, I'm afraid I can't do that."),
+    F("Which piece by Richard Strauss opens 2001?", "Also sprach Zarathustra", ["The Blue Danube", "Ride of the Valkyries", "Bolero"], "Also sprach Zarathustra opens the film."),
+    F("What does an ape throw into the air that cuts to a satellite?", "a bone", ["a stone", "a stick", "a spear"], "An ape throws a bone that cuts to a satellite."),
+    F("Which Oscar did 2001 win?", "Visual Effects", ["Best Picture", "Best Director", "Best Score"], "2001 won the Oscar for Visual Effects."),
+  ]),
+  T('fellini', 'Federico Fellini', [
+    F("Which country was Federico Fellini from?", "Italy", ["France", "Spain", "Greece"], "Federico Fellini was from Italy."),
+    F("Which Fellini film is set in Rome's high society?", "La Dolce Vita", ["Amarcord", "Nights of Cabiria", "La Strada"], "La Dolce Vita is set in Rome's high society."),
+    F("Which fountain does Anita Ekberg wade into in La Dolce Vita?", "Trevi Fountain", ["Fontana di Nettuno", "Bernini's fountain", "Piazza Navona"], "Anita Ekberg wades into the Trevi Fountain."),
+    F("Which word for celebrity photographers came from a Fellini character?", "paparazzi", ["photogs", "snappers", "shooters"], "The word paparazzi comes from the photographer Paparazzo."),
+    F("Which Fellini film's title is just a number?", "8½", ["9", "7½", "10"], "Fellini named 8½ after his count of films."),
+    F("Which actress, Fellini's wife, starred in La Strada?", "Giulietta Masina", ["Sophia Loren", "Anita Ekberg", "Claudia Cardinale"], "His wife Giulietta Masina starred in La Strada."),
+  ]),
+  T('james-dean', 'James Dean', [
+    F("Which James Dean film is about a troubled teen?", "Rebel Without a Cause", ["East of Eden", "Giant", "The Wild One"], "Rebel Without a Cause is about a troubled teen."),
+    F("How many major films did James Dean star in?", "three", ["one", "five", "ten"], "Dean starred in just three major films."),
+    F("At what age did James Dean die?", "24", ["30", "19", "35"], "James Dean died at 24."),
+    F("How did James Dean die in 1955?", "a car crash", ["an illness", "a plane crash", "a fall"], "James Dean died in a car crash in 1955."),
+    F("What was Dean's Porsche nicknamed?", "Little Bastard", ["Silver Arrow", "Speedy", "Road Runner"], "His Porsche was nicknamed Little Bastard."),
+    F("What Oscar first did Dean achieve after his death?", "posthumous nomination", ["youngest winner", "first host", "first refusal"], "Dean got the first posthumous nomination for acting."),
+  ]),
+  T('alien', 'Alien', [
+    F("Who directed the 1979 film Alien?", "Ridley Scott", ["James Cameron", "John Carpenter", "David Fincher"], "Ridley Scott directed Alien."),
+    F("Which actress played Ripley?", "Sigourney Weaver", ["Jamie Lee Curtis", "Linda Hamilton", "Carrie Fisher"], "Sigourney Weaver played Ripley."),
+    F("What is the spaceship in Alien called?", "Nostromo", ["Sulaco", "Serenity", "Discovery"], "The spaceship is called the Nostromo."),
+    F("Complete the Alien tagline: In space no one can hear you ___.", "scream", ["cry", "breathe", "die"], "Its tagline: In space no one can hear you scream."),
+    F("Which Swiss artist designed the alien?", "H. R. Giger", ["Moebius", "Syd Mead", "Ralph McQuarrie"], "H. R. Giger designed the alien."),
+    F("From which crew member's chest does the alien burst?", "Kane", ["Dallas", "Ash", "Parker"], "The alien bursts from Kane's chest."),
+  ]),
+  T('beauty-and-the-beast', 'Beauty and the Beast', [
+    F("What is the heroine of Beauty and the Beast called?", "Belle", ["Ariel", "Aurora", "Jasmine"], "The heroine is Belle."),
+    F("What flower counts down the Beast's curse?", "a rose", ["a lily", "a tulip", "a daisy"], "Petals falling from a rose count down the curse."),
+    F("Which candlestick sings Be Our Guest?", "Lumière", ["Cogsworth", "Chip", "Mrs. Potts"], "Lumière sings Be Our Guest."),
+    F("Which hunter wants to marry Belle?", "Gaston", ["LeFou", "Maurice", "Philippe"], "Gaston wants to marry Belle."),
+    F("What was special about the 1991 film at the Oscars?", "Best Picture nominee", ["first color film", "first sequel", "no songs"], "It was the first animated Best Picture nominee."),
+    F("Which French writer published the best-known version of the tale?", "Jeanne-Marie Leprince", ["Charles Perrault", "Victor Hugo", "Jules Verne"], "Jeanne-Marie Leprince de Beaumont wrote the best-known version."),
+  ]),
+  T('battleship-potemkin', 'Battleship Potemkin', [
+    F("Which country made Battleship Potemkin?", "Soviet Union", ["Germany", "France", "Italy"], "Battleship Potemkin was made in the Soviet Union."),
+    F("Who directed Battleship Potemkin?", "Sergei Eisenstein", ["Dziga Vertov", "Andrei Tarkovsky", "Vsevolod Pudovkin"], "Sergei Eisenstein directed it."),
+    F("What do the sailors rebel over at the start?", "rotten meat", ["low pay", "cold weather", "lost letters"], "The sailors rebel over rotten meat."),
+    F("Which famous steps scene shows a massacre?", "Odessa Steps", ["Spanish Steps", "Potemkin Stairs", "Moscow Steps"], "The Odessa Steps sequence shows a massacre."),
+    F("What rolls down the steps in the famous scene?", "a baby carriage", ["a barrel", "a ball", "a cart"], "In the famous scene, a baby carriage rolls down the steps."),
+    F("Which editing technique did Eisenstein pioneer?", "montage", ["long take", "jump cut", "split screen"], "Eisenstein pioneered montage."),
+  ]),
+  T('john-williams', "John Williams' Scores", [
+    F("Which space saga's music did John Williams compose?", "Star Wars", ["Star Trek", "Alien", "Dune"], "John Williams composed the Star Wars music."),
+    F("Which shark film has a famous two-note theme by Williams?", "Jaws", ["The Meg", "Deep Blue Sea", "Orca"], "Williams wrote the two-note theme for Jaws."),
+    F("Which boy wizard's films did Williams score first?", "Harry Potter", ["Percy Jackson", "Eragon", "Narnia"], "Williams scored the first Harry Potter films."),
+    F("How many notes are in the alien signal in Close Encounters?", "five notes", ["two notes", "three notes", "eight notes"], "Williams had the aliens speak in five notes."),
+    F("Which director has Williams worked with on almost every film?", "Steven Spielberg", ["George Lucas", "Ridley Scott", "James Cameron"], "Williams has scored almost every Steven Spielberg film."),
+    F("Which famous theme did Williams write for the 1984 Olympics?", "Olympic Fanfare", ["Olympic Hymn", "Chariots of Fire", "Gold Medal March"], "Williams wrote the Olympic Fanfare and Theme."),
+  ]),
+];

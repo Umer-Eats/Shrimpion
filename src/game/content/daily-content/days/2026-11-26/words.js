@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('romani-words', 'Words from Romani', [
+    F("Which word for a friend comes from Romani?", "pal", ["mate", "buddy", "chum"], "Romani for brother gave us pal."),
+    F("Which word for nonsense may come from Romani?", "bosh", ["bunk", "tosh", "rot"], "The word bosh may be Romani."),
+    F("Which word for a shoddy item may come from Romani?", "naff", ["tacky", "cheap", "junk"], "British naff may be Romani."),
+    F("Which UK slang word for a rough youth comes from Romani?", "chav", ["con", "scam", "grift"], "The word chav comes from Romani for child."),
+    F("What does Romani chavi mean?", "child", ["thief", "horse", "friend"], "Romani chavi means child."),
+    F("Which word for money in UK slang is Romani?", "wonga", ["dosh", "quid", "brass"], "UK slang wonga is Romani."),
+  ]),
+  T('shakespeare-insults', 'Shakespearean Insults', [
+    F("Which play has the insult Thou art a boil?", "King Lear", ["Hamlet", "Othello", "Macbeth"], "That insult comes from King Lear."),
+    F("Which phrase means a coward in Shakespeare?", "lily-livered", ["green-eyed", "hot-headed", "cold-hearted"], "A coward is lily-livered."),
+    F("Which insult means a fool's head of wood?", "blockhead", ["airhead", "egghead", "bonehead"], "Shakespeare used blockhead."),
+    F("Which play calls jealousy the green-eyed monster?", "Othello", ["Hamlet", "Macbeth", "King Lear"], "The phrase is from Othello."),
+    F("Which insult means a sneaky small dog?", "cur", ["mutt", "hound", "pup"], "A sneaky dog is a cur."),
+    F("What does Shakespeare call a foolish person in As You Like It?", "a motley fool", ["a jester", "a dunce", "a clown"], "Jaques meets a motley fool."),
+  ]),
+  T('text-abbreviations', 'Text Abbreviations', [
+    F("What does the text shorthand TBH mean?", "to be honest", ["talk by home", "too bad, huh", "take a break"], "TBH stands for to be honest."),
+    F("What does SMH mean?", "shaking my head", ["so much hate", "see my home", "small mind here"], "SMH means shaking my head."),
+    F("What does ICYMI mean?", "in case you missed it", ["I can't, you might", "I see you, my idol", "in class yet?"], "ICYMI means in case you missed it."),
+    F("What does AFK mean?", "away from keyboard", ["always free kick", "as far as known", "all fine, kid"], "AFK means away from keyboard."),
+    F("What does TL;DR mean?", "too long; didn't read", ["to learn; do review", "time left; don't run", "talk later; don't reply"], "TL;DR is too long; didn't read."),
+    F("Which word was used in Morse code era for laughing?", "HI HI", ["LOL", "HAHA", "XD"], "Telegraphers sent HI HI."),
+  ]),
+  T('calligraphy', 'Calligraphy', [
+    F("What does calligraphy mean in Greek?", "beautiful writing", ["fast writing", "ink drawing", "art letters"], "It means beautiful writing."),
+    F("Which tool do Chinese calligraphers use?", "brush", ["quill", "pencil", "chisel"], "They use a brush."),
+    F("Which Islamic calligraphy style is angular?", "Kufic", ["Naskh", "Thuluth", "Diwani"], "The angular style is Kufic."),
+    F("What is the Japanese calligraphy art called?", "shodō", ["ikebana", "origami", "kintsugi"], "Japanese calligraphy is shodō."),
+    F("Which pen tip style gives thick and thin strokes?", "broad nib", ["ballpoint", "felt tip", "rollerball"], "A broad nib gives them."),
+    F("Which class did Steve Jobs credit for Mac fonts?", "calligraphy class", ["art class", "design class", "math class"], "He credited a calligraphy class."),
+  ]),
+  T('measurement-words', 'Measurement Words', [
+    F("Which length unit came from a forearm?", "cubit", ["foot", "yard", "span"], "The cubit came from a forearm."),
+    F("Which horse power unit did James Watt coin?", "horsepower", ["watt", "joule", "newton"], "Watt coined horsepower."),
+    F("Which unit is the width of a hand for horses?", "hand", ["span", "foot", "palm"], "Horses are measured in hands."),
+    F("Which word for 1,000 comes from Greek?", "kilo", ["mega", "milli", "centi"], "Greek for thousand gave us kilo."),
+    F("Which unit is named after Celsius?", "degree Celsius", ["kelvin", "joule", "watt"], "The degree Celsius honors him."),
+    F("Which unit of land was what an ox could plow in a day?", "acre", ["hectare", "rod", "furlong"], "An acre was a day's plowing."),
+  ]),
+  T('element-names', 'Element Names', [
+    F("Which element is named after the Sun?", "helium", ["hydrogen", "solarium", "argon"], "Greek helios gave us helium."),
+    F("Which element is named after Marie Curie's homeland?", "polonium", ["curium", "radium", "francium"], "The element polonium honors Poland."),
+    F("Which element is named after a planet beyond Saturn?", "uranium", ["plutonium", "neptunium", "saturnium"], "The metal uranium is named after Uranus."),
+    F("Which element is named after a Swedish village?", "ytterbium", ["swedium", "nobelium", "osmium"], "Ytterby village gave ytterbium."),
+    F("Which element's name means stinky?", "bromine", ["sulfur", "chlorine", "fluorine"], "The name bromine means stench in Greek."),
+    F("Which element is named after Albert Einstein?", "einsteinium", ["fermium", "bohrium", "curium"], "Element 99, einsteinium, is named after him."),
+  ]),
+  T('dog-breeds', 'Dog Breed Names', [
+    F("Which dog's name means badger dog in German?", "dachshund", ["schnauzer", "poodle", "boxer"], "The dachshund means badger dog."),
+    F("Which dog breed is named after a Mexican state?", "Chihuahua", ["Xolo", "Havanese", "Maltese"], "The Chihuahua is named after a state."),
+    F("Which dog's name comes from German for splash?", "poodle", ["spaniel", "beagle", "terrier"], "German pudeln, splash, gave poodle."),
+    F("Which dog's name means earth dog in Latin?", "terrier", ["spaniel", "hound", "setter"], "Latin terra gave us terrier."),
+    F("Which dog breed is named after Spain?", "spaniel", ["Pomeranian", "Maltese", "Pekingese"], "Old Spain gave us spaniel."),
+    F("Which dog breed is named after a Chinese city?", "Pekingese", ["Shih Tzu", "Chow Chow", "Shar Pei"], "Peking gave us the Pekingese."),
+  ]),
+];

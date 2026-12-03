@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('naismith-rules', 'The Naismith Rules', [
+    F("How many original rules did basketball have?", "13", ["10", "21", "7"], "Basketball began with 13 rules."),
+    F("What were the first basketball hoops?", "peach baskets", ["metal rings", "barrels", "nets"], "The first hoops were peach baskets."),
+    F("What ball was first used in basketball?", "a soccer ball", ["a volleyball", "a rugby ball", "a medicine ball"], "They used a soccer ball."),
+    F("What was banned in the original rules?", "running with the ball", ["passing", "shooting", "jumping"], "The rules banned running with the ball."),
+    F("Where are Naismith's original rules now?", "University of Kansas", ["Smithsonian", "NBA HQ", "Hall of Fame"], "They are at the University of Kansas."),
+    F("How much did the rules sell for in 2010?", "$4.3 million", ["$43,000", "$430,000", "$43 million"], "They sold for $4.3 million."),
+  ]),
+  T('james-naismith', 'James Naismith', [
+    F("Which country was James Naismith from?", "Canada", ["USA", "Scotland", "Ireland"], "Naismith was from Canada."),
+    F("Which city did Naismith invent basketball in?", "Springfield", ["Boston", "Chicago", "Toronto"], "He invented it in Springfield."),
+    F("In which year was basketball invented?", "1891", ["1871", "1911", "1931"], "It was invented in 1891."),
+    F("Which childhood game inspired basketball?", "duck on a rock", ["tag", "marbles", "hopscotch"], "It was inspired by duck on a rock."),
+    F("Which college did Naismith coach at with a losing record?", "Kansas", ["Duke", "Kentucky", "UCLA"], "He coached Kansas."),
+    F("Which other sport's helmet did Naismith help invent?", "football", ["hockey", "baseball", "lacrosse"], "He helped invent the football helmet."),
+  ]),
+  T('fenway', 'Fenway Park', [
+    F("Which team plays at Fenway Park?", "Boston Red Sox", ["New York Yankees", "Chicago Cubs", "Boston Celtics"], "The Boston Red Sox play there."),
+    F("What is Fenway's tall left-field wall called?", "Green Monster", ["Big Wall", "Red Barrier", "Fenway Fence"], "It is the Green Monster."),
+    F("In which year did Fenway open?", "1912", ["1902", "1922", "1932"], "Fenway opened in 1912."),
+    F("What sank the same week Fenway opened?", "Titanic", ["Lusitania", "Bismarck", "Hindenburg"], "The Titanic sank that week."),
+    F("Which red seat marks Ted Williams's longest homer?", "the Red Seat", ["the Gold Seat", "the Blue Seat", "the Lucky Seat"], "It is the Red Seat."),
+    F("Which curse did the Red Sox end in 2004?", "Curse of the Bambino", ["Billy Goat Curse", "Black Sox Curse", "Madden Curse"], "They ended the Curse of the Bambino."),
+  ]),
+  T('ice-climbing', 'Ice Climbing', [
+    F("What do ice climbers swing into the ice?", "ice axes", ["hammers", "pitons", "ropes"], "They swing ice axes."),
+    F("What spiked boots do ice climbers wear?", "crampons", ["cleats", "spikes", "skates"], "They wear crampons."),
+    F("What frozen features do ice climbers often climb?", "frozen waterfalls", ["icebergs", "glaciers only", "snowmen"], "They often climb frozen waterfalls."),
+    F("Which screws protect ice climbers?", "ice screws", ["bolts", "nails", "cams"], "They are protected by ice screws."),
+    F("Which Olympic Games showcased ice climbing in 2014?", "Sochi", ["Vancouver", "PyeongChang", "Beijing"], "It was showcased at Sochi."),
+    F("What is climbing mixed rock and ice called?", "mixed climbing", ["bouldering", "trad climbing", "free soloing"], "That is mixed climbing."),
+  ]),
+  T('allyson-felix', 'Allyson Felix', [
+    F("Which sport does Allyson Felix compete in?", "sprinting", ["swimming", "gymnastics", "tennis"], "Felix competes in sprinting."),
+    F("How many Olympic medals has Felix won?", "11", ["5", "8", "15"], "She has won 11 Olympic medals."),
+    F("What is Felix's record among US track athletes?", "most medals", ["fastest ever", "youngest", "oldest"], "She has the most medals."),
+    F("What was Felix's nickname?", "Chicken Legs", ["Flash", "Rocket", "Bolt"], "Her nickname was Chicken Legs."),
+    F("Which shoe brand did Felix leave over maternity pay?", "Nike", ["Adidas", "Puma", "Reebok"], "She left Nike."),
+    F("Which shoe company did Felix start?", "Saysh", ["Felix Run", "Allyson", "Sprint Co"], "She started Saysh."),
+  ]),
+  T('sports-mascots', 'Sports Mascots', [
+    F("Which Philadelphia mascot is a fuzzy green creature?", "Phillie Phanatic", ["Gritty", "Mr. Met", "Youppi!"], "The Phillie Phanatic is green."),
+    F("Which orange NHL mascot became an internet star?", "Gritty", ["Youppi!", "Bailey", "Carlton"], "Gritty became an internet star."),
+    F("Which mascot was the first Olympic mascot?", "Waldi", ["Misha", "Sam", "Cobi"], "Waldi the dachshund was first."),
+    F("What animal was Waldi?", "a dachshund", ["a bear", "an eagle", "a lion"], "Waldi was a dachshund."),
+    F("Which bear was the 1980 Moscow mascot?", "Misha", ["Waldi", "Hodori", "Sam"], "Misha was the 1980 mascot."),
+    F("Which baseball-headed mascot plays for the Mets?", "Mr. Met", ["Mr. Red", "Mr. Ball", "Slider"], "Mr. Met is the Mets' mascot."),
+  ]),
+  T('chess-boxing', 'Chess Boxing', [
+    F("Which two sports does chess boxing combine?", "chess and boxing", ["chess and judo", "checkers and boxing", "go and karate"], "It combines chess and boxing."),
+    F("Which artist imagined chess boxing in a comic?", "Enki Bilal", ["Moebius", "Hergé", "Stan Lee"], "Enki Bilal imagined it."),
+    F("How many rounds does a chess boxing match have?", "11", ["5", "7", "15"], "A match has 11 rounds."),
+    F("Which round type comes first?", "chess", ["boxing", "both", "neither"], "The first round is chess."),
+    F("How can a fighter win besides knockout?", "checkmate", ["points only", "forfeit", "a draw"], "They can also win by checkmate."),
+    F("Which city hosted the first chess boxing fight in 2003?", "Amsterdam", ["London", "Berlin", "Moscow"], "Amsterdam hosted it."),
+  ]),
+];

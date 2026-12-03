@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('sanskrit-words', 'Words from Sanskrit in English', [
+    F("Which word for fate comes from Sanskrit for action?", "karma", ["dharma", "mantra", "yoga"], "The word karma means action."),
+    F("Which word for a repeated phrase is Sanskrit?", "mantra", ["karma", "guru", "chakra"], "A repeated phrase is a mantra."),
+    F("Which word for a teacher is Sanskrit?", "guru", ["swami", "yogi", "sage"], "A teacher is a guru."),
+    F("Which word for a god's earthly form became internet slang?", "avatar", ["icon", "emoji", "idol"], "A god's earthly form is an avatar."),
+    F("Which word means union in Sanskrit?", "yoga", ["zen", "tai chi", "pilates"], "Sanskrit for yoke or union is yoga."),
+    F("Which word for a wheel of energy in the body is Sanskrit?", "chakra", ["aura", "mandala", "lotus"], "Sanskrit for wheel is chakra."),
+  ]),
+  T('toponyms', 'Toponyms', [
+    F("What is a toponym?", "a place name", ["a plant name", "a pet name", "a nickname"], "A toponym is a place name."),
+    F("Which place has the longest name in English, in Wales?", "Llanfairpwll", ["Aberystwyth", "Cardiff", "Swansea"], "Llanfairpwll has the longest name."),
+    F("Which New Zealand hill has an 85-letter name?", "Taumata", ["Rotorua", "Aoraki", "Tongariro"], "The hill is known as Taumata."),
+    F("What does Los Angeles mean in Spanish?", "the angels", ["the saints", "the hills", "the sun"], "It means the angels."),
+    F("What does Argentina's name come from?", "silver", ["gold", "copper", "salt"], "Latin argentum, silver, named it."),
+    F("Which country's name means land of the free?", "Thailand", ["Liberia", "Laos", "Nepal"], "Thailand means land of the free."),
+  ]),
+  T('emoticons', 'Emoticons and Smileys', [
+    F("Who proposed the :-) smiley in 1982?", "Scott Fahlman", ["Tim Berners-Lee", "Ray Tomlinson", "Steve Jobs"], "Scott Fahlman proposed it."),
+    F("What face does the emoticon ;-) make?", "a wink", ["a frown", "a gasp", "a pout"], "The semicolon turns a smile into a wink."),
+    F("Which board did Fahlman post his smiley on?", "Carnegie Mellon", ["MIT", "Stanford", "Harvard"], "He posted it at Carnegie Mellon."),
+    F("Which emoji was the Oxford Word of the Year 2015?", "tears of joy", ["heart", "thumbs up", "smiley"], "The face with tears of joy won."),
+    F("Which yellow smiley was designed by Harvey Ball?", "smiley face", ["emoji", "Pac-Man", "happy sun"], "Harvey Ball drew the smiley face."),
+    F("Which Japanese-style emoticons are read upright?", "kaomoji", ["emoji", "manga", "kanji"], "Upright faces are kaomoji."),
+  ]),
+  T('printers-case', "The Printer's Case", [
+    F("Which case held capital letters?", "upper case", ["lower case", "top case", "big case"], "Capitals were kept in the upper case."),
+    F("Which case held small letters?", "lower case", ["upper case", "small case", "base case"], "Small letters sat in the lower case."),
+    F("Who were the printer's helpers called?", "printer's devils", ["printer's imps", "ink boys", "type monkeys"], "Helpers were printer's devils."),
+    F("Which phrase means mind your manners from type?", "mind your p's and q's", ["dot your i's", "cross your t's", "watch your step"], "Typesetters had to mind your p's and q's."),
+    F("Which word for a cliché came from a cast printing plate?", "stereotype", ["typecast", "pattern", "template"], "A stereotype was a cast plate."),
+    F("Which German invented movable type in Europe?", "Johannes Gutenberg", ["William Caxton", "Aldus Manutius", "Martin Luther"], "Johannes Gutenberg invented it."),
+  ]),
+  T('money-words', 'Money Words', [
+    F("Which word for pay comes from Latin for salt?", "salary", ["wage", "fee", "income"], "Salt money gave us salary."),
+    F("Which word comes from the Roman temple of Juno Moneta?", "money", ["cash", "coin", "mint"], "Juno Moneta's temple gave us money."),
+    F("Which word for a bank comes from Italian for bench?", "bank", ["vault", "safe", "till"], "Moneylenders' benches gave us bank."),
+    F("Which word for being broke comes from a broken bench?", "bankrupt", ["penniless", "insolvent", "skint"], "A broken bench meant bankrupt."),
+    F("Which US coin is nicknamed a nickel?", "five cents", ["one cent", "ten cents", "25 cents"], "A nickel is worth five cents."),
+    F("Which slang word for money also means bread dough?", "dough", ["cheddar", "bacon", "lettuce"], "Money is also called dough."),
+  ]),
+  T('plant-names', 'Plant Names', [
+    F("Which flower's name means lion's tooth in French?", "dandelion", ["daisy", "tulip", "lily"], "French dent de lion gave dandelion."),
+    F("Which flower's name means day's eye?", "daisy", ["dandelion", "rose", "poppy"], "The daisy is the day's eye."),
+    F("Which flower's name means little nail in French?", "clove", ["pink", "aster", "violet"], "French clou, nail, gave us clove."),
+    F("Which flower is named after the Greek rainbow goddess?", "iris", ["violet", "rose", "lily"], "The iris is named after her."),
+    F("Which plant's name means sea dew in Latin?", "rosemary", ["sage", "thyme", "basil"], "Latin ros marinus gave rosemary."),
+    F("Which flower's name means star in Greek?", "aster", ["lily", "tulip", "daisy"], "Greek for star gave us aster."),
+  ]),
+  T('ship-words', 'Ship Words', [
+    F("What is the left side of a ship called?", "port", ["starboard", "bow", "stern"], "The left side is port."),
+    F("Which word for the right side comes from steering board?", "starboard", ["port", "bow", "aft"], "Steering board became starboard."),
+    F("What is the front of a ship called?", "bow", ["stern", "keel", "hull"], "The front is the bow."),
+    F("Which nautical speed unit was measured with a knotted rope?", "knot", ["mile", "fathom", "league"], "Speed is measured in knots."),
+    F("Which depth unit is six feet?", "fathom", ["knot", "league", "cubit"], "A fathom is six feet."),
+    F("Which phrase from ships means unsure?", "at sea", ["on deck", "ahoy", "aboard"], "To be at sea means unsure."),
+  ]),
+];

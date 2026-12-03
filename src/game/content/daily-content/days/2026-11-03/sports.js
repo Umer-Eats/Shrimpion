@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('nba-finals', 'The NBA Finals', [
+    F("Which sport's championship series are the NBA Finals?", "basketball", ["baseball", "ice hockey", "football"], "The NBA Finals decide the champion of professional basketball."),
+    F("How many wins does a team need to take the Finals?", "four", ["three", "five", "seven"], "A team needs four wins in a best-of-seven series to take the Finals."),
+    F("What is the NBA championship trophy named after?", "Larry O'Brien", ["James Naismith", "Bill Russell", "Red Auerbach"], "The trophy is named after Larry O'Brien, a former NBA commissioner."),
+    F("Which franchise won eight straight titles from 1959 to 1966?", "Boston Celtics", ["Los Angeles Lakers", "Chicago Bulls", "Philadelphia Warriors"], "The Boston Celtics won eight straight titles from 1959 to 1966."),
+    F("Who is the Finals MVP award named after?", "Bill Russell", ["Magic Johnson", "Larry Bird", "Kareem Abdul-Jabbar"], "The Finals MVP award is named after the eleven-time champion Bill Russell."),
+    F("Which rookie played center for the Lakers in game 6 of the 1980 Finals?", "Magic Johnson", ["James Worthy", "Kareem Abdul-Jabbar", "Byron Scott"], "Rookie Magic Johnson filled in at center and scored 42 points to win the 1980 title."),
+  ]),
+  T('michael-jordan', 'Michael Jordan', [
+    F("For which team did Michael Jordan win six titles?", "Chicago Bulls", ["Boston Celtics", "Los Angeles Lakers", "Detroit Pistons"], "Michael Jordan won six titles with the Chicago Bulls."),
+    F("Which number did Jordan famously wear?", "23", ["33", "32", "45"], "Jordan famously wore number 23."),
+    F("Which brand of shoes did Nike create for Jordan?", "Air Jordan", ["Air Max", "Air Force 1", "Cortez"], "Nike's Air Jordan line launched in 1985."),
+    F("Which other sport did Jordan briefly play professionally in 1994?", "baseball", ["golf", "football", "tennis"], "Jordan briefly played minor-league baseball in 1994."),
+    F("Which 1996 film paired Jordan with Bugs Bunny?", "Space Jam", ["Like Mike", "Air Bud", "Eddie"], "Jordan starred alongside Bugs Bunny in Space Jam."),
+    F("At which university did Jordan hit the title-winning shot as a freshman in 1982?", "North Carolina", ["Duke", "Kentucky", "Georgetown"], "As a freshman at North Carolina, Jordan hit the winning shot in the 1982 final."),
+  ]),
+  T('the-masters', 'The Masters', [
+    F("Which sport is the Masters tournament for?", "golf", ["tennis", "snooker", "polo"], "The Masters is one of golf's four major championships."),
+    F("What does the Masters winner receive to wear?", "green jacket", ["gold blazer", "red cap", "white glove"], "The Masters winner is presented with a green jacket."),
+    F("In which US state is Augusta National?", "Georgia", ["Florida", "South Carolina", "Alabama"], "The Masters is played at Augusta National in Georgia."),
+    F("Who won a record six Masters titles?", "Jack Nicklaus", ["Tiger Woods", "Arnold Palmer", "Gary Player"], "Jack Nicklaus won a record six Masters titles."),
+    F("What is the stretch of holes 11, 12 and 13 at Augusta called?", "Amen Corner", ["Bear Trap", "Devil's Elbow", "Golden Mile"], "Holes 11, 12 and 13 at Augusta are called Amen Corner."),
+    F("Which legendary amateur co-founded Augusta National?", "Bobby Jones", ["Walter Hagen", "Gene Sarazen", "Ben Hogan"], "The amateur champion Bobby Jones co-founded Augusta National."),
+  ]),
+  T('cycling', 'Cycling', [
+    F("What is a rider who works for the team leader, fetching bottles and blocking wind, called?", "domestique", ["soigneur", "grimpeur", "rouleur"], "A domestique sacrifices their own chances to help the team leader win."),
+    F("What is the main bunch of riders in a road race known as?", "peloton", ["breakaway", "echelon", "gruppetto"], "Riding in the peloton saves energy, since riders shelter from the wind."),
+    F("What is the record for the farthest distance ridden in one hour called?", "Hour record", ["Day record", "Time trial", "Grand Tour"], "Riders attempt the Hour record, the farthest distance ridden in an hour."),
+    F("Which Italian race leader wears a pink jersey?", "Giro d'Italia", ["Vuelta a España", "Milan–San Remo", "Il Lombardia"], "The leader of the Giro d'Italia wears the pink maglia rosa."),
+    F("Which one-day race is nicknamed the Hell of the North?", "Paris–Roubaix", ["Tour of Flanders", "Liège–Bastogne–Liège", "Milan–San Remo"], "Paris–Roubaix, with its cobbled roads, is nicknamed the Hell of the North."),
+    F("Which Belgian rider, nicknamed the Cannibal, won five Tours de France?", "Eddy Merckx", ["Bernard Hinault", "Jacques Anquetil", "Miguel Induráin"], "Eddy Merckx, the Cannibal, won five Tours de France."),
+  ]),
+  T('jesse-owens', 'Jesse Owens', [
+    F("At which Olympics did Jesse Owens win four gold medals?", "1936 Berlin", ["1932 Los Angeles", "1948 London", "1928 Amsterdam"], "Jesse Owens won four gold medals at the 1936 Berlin Olympics."),
+    F("Which sport was Jesse Owens a star in?", "track and field", ["swimming", "boxing", "basketball"], "Jesse Owens was a star of track and field."),
+    F("Which dictator hoped the 1936 Games would show racial superiority?", "Adolf Hitler", ["Benito Mussolini", "Joseph Stalin", "Francisco Franco"], "Owens's wins undercut Adolf Hitler's racist propaganda."),
+    F("Which German long jumper befriended Owens and gave him advice?", "Luz Long", ["Carl Diem", "Max Schmeling", "Rudolf Harbig"], "The German long jumper Luz Long befriended Owens during the Games."),
+    F("At which 1935 meet did Owens set three world records in 45 minutes?", "Big Ten Championships", ["AAU Championships", "Penn Relays", "NCAA Championships"], "At the 1935 Big Ten Championships, Owens set three world records in about 45 minutes."),
+    F("For which university did Owens compete?", "Ohio State", ["Michigan", "Illinois", "Wisconsin"], "Owens competed for Ohio State, nicknamed the Buckeye Bullet."),
+  ]),
+  T('gymnastics', 'Gymnastics', [
+    F("Which piece of apparatus is only 10 centimeters wide?", "balance beam", ["vault", "uneven bars", "floor"], "The balance beam is just 10 centimeters wide."),
+    F("Who scored the first perfect 10 at the Olympics in 1976?", "Nadia Comăneci", ["Olga Korbut", "Mary Lou Retton", "Larisa Latynina"], "Nadia Comăneci scored the first perfect 10 at the 1976 Olympics."),
+    F("What did the scoreboard show for her perfect 10 because it lacked a fourth digit?", "1.00", ["0.00", "9.99", "10.0"], "The scoreboard could not show 10.00, so it displayed 1.00."),
+    F("Which American gymnast has the most world and Olympic medals?", "Simone Biles", ["Shannon Miller", "Gabby Douglas", "Aly Raisman"], "Simone Biles has won more world and Olympic medals than any other gymnast."),
+    F("Which apparatus for men has two handles on top?", "pommel horse", ["parallel bars", "rings", "vault"], "The pommel horse has two handles, called pommels."),
+    F("Which Soviet gymnast won 18 Olympic medals, a record for decades?", "Larisa Latynina", ["Olga Korbut", "Ludmilla Tourischeva", "Nellie Kim"], "Larisa Latynina won 18 Olympic medals, a record that stood until 2012."),
+  ]),
+  T('judo', 'Judo', [
+    F("In which country was judo created?", "Japan", ["China", "Korea", "Brazil"], "Judo was created in Japan in 1882."),
+    F("What does judo mean?", "gentle way", ["strong hand", "empty fist", "warrior path"], "Judo means gentle way."),
+    F("Who founded judo?", "Kanō Jigorō", ["Gichin Funakoshi", "Morihei Ueshiba", "Bruce Lee"], "Kanō Jigorō founded judo in 1882."),
+    F("What is a full-point winning throw or hold in judo called?", "ippon", ["waza-ari", "yuko", "shido"], "An ippon, a full point, wins a judo match outright."),
+    F("In which Olympics did judo debut, held in its home country?", "1964 Tokyo", ["1956 Melbourne", "1972 Munich", "1988 Seoul"], "Judo debuted at the 1964 Tokyo Olympics."),
+    F("Which Dutch giant shocked Japan by winning the open category in 1964?", "Anton Geesink", ["Wim Ruska", "Mark Huizinga", "Dennis van der Geest"], "Anton Geesink of the Netherlands won the open title in Tokyo in 1964."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('pollock', 'Jackson Pollock', [
+    F("What painting technique made Jackson Pollock famous?", "drip painting", ["pointillism", "fresco", "tempera"], "Pollock became famous for drip painting."),
+    F("Where did Pollock lay his canvases to paint?", "on the floor", ["on easels", "on walls", "on ceilings"], "He laid canvases on the floor."),
+    F("Which art movement was Pollock a leader of?", "Abstract Expressionism", ["Pop Art", "Cubism", "Surrealism"], "He led Abstract Expressionism."),
+    F("What nickname did Time magazine give Pollock?", "Jack the Dripper", ["Splash King", "Paint Thrower", "Mr. Drip"], "Time called him Jack the Dripper."),
+    F("Which painter was Pollock married to?", "Lee Krasner", ["Frida Kahlo", "Helen Frankenthaler", "Elaine de Kooning"], "He married Lee Krasner."),
+    F("Which kind of paint did Pollock often use?", "house paint", ["watercolor", "egg tempera", "pastel"], "He often used enamel house paint."),
+  ]),
+  T('sydney-opera-house', 'Sydney Opera House', [
+    F("Which country is the Sydney Opera House in?", "Australia", ["New Zealand", "UK", "USA"], "The Opera House stands in Australia."),
+    F("Which Danish architect designed it?", "Jørn Utzon", ["Frank Gehry", "Le Corbusier", "Norman Foster"], "Jørn Utzon designed it."),
+    F("What do the roof shells look like?", "sails", ["waves only", "leaves", "clouds"], "The roof shells look like sails."),
+    F("What fruit solved the roof geometry puzzle?", "an orange", ["an apple", "a melon", "a lemon"], "The shells are slices of a sphere, like peeling an orange."),
+    F("In which year did it open?", "1973", ["1953", "1963", "1983"], "It opened in 1973."),
+    F("How many roof tiles cover the shells?", "over a million", ["about 10,000", "about 100", "about 50,000"], "The shells wear over a million tiles."),
+  ]),
+  T('light-bulb', 'The Light Bulb', [
+    F("Which American is most linked to the light bulb?", "Thomas Edison", ["Nikola Tesla", "Benjamin Franklin", "Alexander Bell"], "Thomas Edison is most linked to it."),
+    F("Which British inventor made a bulb at the same time?", "Joseph Swan", ["Michael Faraday", "James Watt", "Humphry Davy"], "Joseph Swan made one too."),
+    F("What material did Edison's long-lasting filament use?", "carbonized bamboo", ["gold wire", "glass thread", "steel"], "He used carbonized bamboo."),
+    F("Which metal filament replaced carbon?", "tungsten", ["copper", "silver", "iron"], "Filaments of tungsten replaced carbon."),
+    F("Which California bulb has glowed since 1901?", "Centennial Light", ["Eternal Flame", "Liberty Lamp", "Edison Star"], "The Centennial Light has burned since 1901."),
+    F("Which modern bulbs use semiconductors?", "LED", ["halogen", "neon", "incandescent"], "LED bulbs use semiconductors."),
+  ]),
+  T('spanish-armada', 'The Spanish Armada', [
+    F("In which year did the Spanish Armada sail?", "1588", ["1066", "1492", "1688"], "The Armada sailed in 1588."),
+    F("Which English queen faced the Armada?", "Elizabeth I", ["Mary I", "Victoria", "Anne"], "Elizabeth I faced it."),
+    F("Which Spanish king sent the Armada?", "Philip II", ["Charles V", "Ferdinand", "Philip IV"], "Philip II sent it."),
+    F("Which English captain was said to finish his bowls game first?", "Francis Drake", ["Walter Raleigh", "John Hawkins", "Martin Frobisher"], "Francis Drake finished his game."),
+    F("What did the English send burning into the Armada?", "fireships", ["cannons", "arrows", "barrels"], "They sent fireships into the fleet."),
+    F("What wrecked many Spanish ships afterward?", "storms", ["icebergs", "pirates", "whales"], "Fierce storms wrecked many ships."),
+  ]),
+  T('tigers', 'Tigers', [
+    F("Which is the largest cat species?", "tiger", ["lion", "jaguar", "leopard"], "The largest cat is the tiger."),
+    F("Is a tiger's skin striped as well as its fur?", "yes", ["no", "only on the face", "only when young"], "Shave one and yes, the skin is striped."),
+    F("Which tiger subspecies lives in snowy Russia?", "Siberian", ["Bengal", "Sumatran", "Malayan"], "The Siberian tiger lives in snow."),
+    F("Do tigers like water?", "yes, they swim", ["no, never", "only cubs", "only in zoos"], "Tigers are fond of water: yes, they swim."),
+    F("Which country has the most wild tigers?", "India", ["China", "Russia", "Indonesia"], "Most wild tigers live in India."),
+    F("Are any two tigers' stripe patterns alike?", "no, each is unique", ["yes, all", "only twins", "only males"], "Like fingerprints: no, each is unique."),
+  ]),
+  T('vanilla', 'Vanilla', [
+    F("Which plant family does vanilla come from?", "orchid", ["lily", "rose", "bean"], "Vanilla comes from an orchid."),
+    F("Which country first grew vanilla?", "Mexico", ["Madagascar", "India", "Brazil"], "Vanilla was first grown in Mexico."),
+    F("Which island now grows most vanilla?", "Madagascar", ["Jamaica", "Sri Lanka", "Cuba"], "Madagascar grows most of it."),
+    F("Which 12-year-old enslaved boy found how to hand-pollinate vanilla?", "Edmond Albius", ["George Washington Carver", "Toussaint", "Frederick Douglass"], "Edmond Albius found the method."),
+    F("Why is vanilla so expensive?", "hand pollination", ["it is rare gold", "it grows slowly", "it is imported"], "Each flower needs hand pollination."),
+    F("Which spice is pricier than vanilla?", "saffron", ["pepper", "cinnamon", "nutmeg"], "Only saffron costs more."),
+  ]),
+  T('umbrellas', 'Umbrellas', [
+    F("What does umbrella mean in Latin?", "little shade", ["rain cover", "sky hat", "dry tent"], "The Latin root means little shade."),
+    F("Where were early umbrellas used mostly against sun?", "ancient Egypt", ["Iceland", "Scotland", "Norway"], "In ancient Egypt they blocked sun."),
+    F("Which English traveler popularized the umbrella in London?", "Jonas Hanway", ["Samuel Pepys", "John Evelyn", "Daniel Defoe"], "Jonas Hanway carried one boldly."),
+    F("Who jeered at early umbrella users in London?", "coachmen", ["kings", "priests", "children"], "Fearing lost fares, coachmen jeered."),
+    F("Which nanny flies with an umbrella?", "Mary Poppins", ["Nanny McPhee", "Maria", "Matilda"], "Mary Poppins flies with one."),
+    F("What is a sun umbrella called?", "parasol", ["canopy", "awning", "brolly"], "A sun umbrella is a parasol."),
+  ]),
+];

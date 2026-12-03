@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('ha-long-bay', 'Ha Long Bay', [
+    F("In which country is Ha Long Bay?", "Vietnam", ["Thailand", "Cambodia", "China"], "Ha Long Bay is in Vietnam."),
+    F("What rises from the water in Ha Long Bay?", "limestone islands", ["volcanoes", "icebergs", "coral towers"], "Thousands of limestone islands rise from the water."),
+    F("What does Ha Long mean?", "descending dragon", ["green sea", "stone forest", "golden bay"], "Ha Long means descending dragon."),
+    F("What kind of boat traditionally sails the bay?", "junk", ["gondola", "dhow", "felucca"], "Traditional junks sail the bay."),
+    F("What do many families in Ha Long Bay live in?", "floating villages", ["caves", "tree houses", "lighthouses"], "Some families live in floating villages."),
+    F("Which big cave in the bay is called the Cave of Surprises?", "Sung Sot", ["Son Doong", "Phong Nha", "Paradise Cave"], "Sung Sot is the Cave of Surprises."),
+  ]),
+  T('colorado-river', 'The Colorado River', [
+    F("Which famous canyon did the Colorado River carve?", "Grand Canyon", ["Bryce Canyon", "Zion Canyon", "Copper Canyon"], "The Colorado River carved the Grand Canyon."),
+    F("Which huge dam on the Colorado made Lake Mead?", "Hoover Dam", ["Glen Canyon Dam", "Grand Coulee", "Shasta Dam"], "The Hoover Dam made Lake Mead."),
+    F("Which lake behind Glen Canyon Dam lies on the Colorado?", "Lake Powell", ["Lake Tahoe", "Lake Mead", "Great Salt Lake"], "Lake Powell lies behind Glen Canyon Dam."),
+    F("Which famous horseshoe-shaped bend is on the Colorado?", "Horseshoe Bend", ["Hairpin Turn", "Snake Loop", "Ox Bow"], "Horseshoe Bend is in Arizona."),
+    F("Which one-armed explorer ran the river in 1869?", "John Wesley Powell", ["Lewis and Clark", "Zebulon Pike", "John Frémont"], "John Wesley Powell ran the river in 1869."),
+    F("Why does the Colorado often not reach the sea?", "used up for water", ["frozen", "blocked by sand", "goes underground"], "The river is so used up for water it often dries before the sea."),
+  ]),
+  T('mumbai', 'Mumbai', [
+    F("In which country is Mumbai?", "India", ["Pakistan", "Bangladesh", "Sri Lanka"], "Mumbai is in India."),
+    F("What was Mumbai called before 1995?", "Bombay", ["Madras", "Calcutta", "Poona"], "Mumbai was called Bombay before 1995."),
+    F("Which film industry is based in Mumbai?", "Bollywood", ["Tollywood", "Kollywood", "Nollywood"], "Bollywood is based in Mumbai."),
+    F("Which arch faces the sea in Mumbai?", "Gateway of India", ["India Gate", "Marine Arch", "Victoria Arch"], "The Gateway of India faces the sea."),
+    F("What are Mumbai's lunchbox delivery men called?", "dabbawalas", ["rickshawalas", "chaiwalas", "paanwalas"], "Mumbai's lunchbox deliverers are dabbawalas."),
+    F("What was Mumbai's UNESCO-listed station first named after?", "Queen Victoria", ["King George V", "Lord Curzon", "Prince Albert"], "Today's Chhatrapati Shivaji Terminus was first named after Queen Victoria."),
+  ]),
+  T('appalachians', 'The Appalachians', [
+    F("On which continent are the Appalachian Mountains?", "North America", ["South America", "Europe", "Asia"], "The Appalachians are in North America."),
+    F("Which long walking trail runs along the Appalachians?", "Appalachian Trail", ["Pacific Crest Trail", "Continental Divide", "Oregon Trail"], "The Appalachian Trail runs along the mountains."),
+    F("About how long is the Appalachian Trail?", "about 2,200 miles", ["about 200 miles", "about 800 miles", "about 5,000 miles"], "The trail is about 2,200 miles long."),
+    F("Which national park in the Appalachians is the most visited in the US?", "Great Smoky Mountains", ["Yellowstone", "Grand Canyon", "Yosemite"], "Great Smoky Mountains is the most visited."),
+    F("Which mountains in Scotland were once joined to the Appalachians?", "Caledonian mountains", ["the Alps", "the Pyrenees", "the Urals"], "They were once one range with the Caledonian mountains of Scotland."),
+    F("Which instrument is closely tied to Appalachian folk music?", "dulcimer", ["sitar", "bagpipes", "accordion"], "The Appalachian dulcimer is a folk instrument."),
+  ]),
+  T('sri-lanka', 'Sri Lanka', [
+    F("In which ocean is Sri Lanka?", "Indian Ocean", ["Pacific Ocean", "Atlantic Ocean", "Arctic Ocean"], "Sri Lanka is in the Indian Ocean."),
+    F("Which drink is Sri Lanka famous for?", "tea", ["coffee", "cocoa", "wine"], "Sri Lanka is famous for its tea."),
+    F("Which giant rock fortress is in Sri Lanka?", "Sigiriya", ["Petra", "Masada", "Mesa Verde"], "Sigiriya is a giant rock fortress."),
+    F("In 1960, Sri Lanka elected the world's first woman to which post?", "prime minister", ["president", "queen", "mayor"], "In 1960, Sri Lanka chose the world's first woman prime minister."),
+    F("Who was the first woman prime minister?", "Sirimavo Bandaranaike", ["Indira Gandhi", "Golda Meir", "Benazir Bhutto"], "Sirimavo Bandaranaike was the first woman prime minister."),
+    F("Which relic is kept in Kandy's Temple of the Tooth?", "a tooth of the Buddha", ["a hair", "a bone", "a robe"], "Kandy's temple keeps a tooth of the Buddha."),
+  ]),
+  T('baltic-sea', 'The Baltic Sea', [
+    F("In which continent is the Baltic Sea?", "Europe", ["Asia", "Africa", "North America"], "The Baltic Sea is in northern Europe."),
+    F("Why is the Baltic less salty than most seas?", "many rivers flow in", ["it is frozen", "it is deep", "no rain"], "The Baltic is brackish because many rivers flow in."),
+    F("Which fossil resin washes up on Baltic shores?", "amber", ["jet", "coral", "pearl"], "Baltic shores are famous for amber."),
+    F("Which Baltic state lies between Estonia and Lithuania?", "Latvia", ["Finland", "Poland", "Belarus"], "Estonia, Latvia and Lithuania are the three Baltic states."),
+    F("Which medieval trade league ruled Baltic trade?", "Hanseatic League", ["Delian League", "Lombard League", "Holy League"], "The Hanseatic League ruled Baltic trade."),
+    F("Which famous Swedish warship sank in 1628 and was raised in 1961?", "Vasa", ["Mary Rose", "Kronan", "Victory"], "The Vasa sank in 1628 and was raised in 1961."),
+  ]),
+  T('former-soviet', 'Former Soviet Republics', [
+    F("How many republics made up the Soviet Union at its end?", "15", ["10", "12", "20"], "The Soviet Union had 15 republics."),
+    F("Which is the largest former Soviet republic?", "Russia", ["Ukraine", "Kazakhstan", "Belarus"], "Russia is the largest former Soviet republic."),
+    F("Which former Soviet republic is the largest landlocked country?", "Kazakhstan", ["Mongolia", "Uzbekistan", "Belarus"], "Kazakhstan is the largest landlocked country."),
+    F("Which former Soviet republic lies in the Caucasus between the Black and Caspian Seas, alongside Armenia and Azerbaijan?", "Georgia", ["Moldova", "Turkmenistan", "Tajikistan"], "Georgia lies in the Caucasus."),
+    F("Which former Soviet republic's capital is Tashkent?", "Uzbekistan", ["Kyrgyzstan", "Tajikistan", "Turkmenistan"], "Tashkent is the capital of Uzbekistan."),
+    F("Which former Soviet republic is landlocked between Ukraine and Romania?", "Moldova", ["Belarus", "Armenia", "Latvia"], "Moldova lies between Ukraine and Romania."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('picasso', 'Pablo Picasso', [
+    F("Which art style did Picasso co-found with Georges Braque?", "Cubism", ["Impressionism", "Fauvism", "Pop Art"], "Picasso and Georges Braque co-founded Cubism around 1907."),
+    F("In which country was Picasso born?", "Spain", ["France", "Italy", "Portugal"], "Pablo Picasso was born in Málaga, Spain, in 1881."),
+    F("Which huge painting protests the bombing of a Basque town in 1937?", "Guernica", ["Les Demoiselles d'Avignon", "The Old Guitarist", "Three Musicians"], "Picasso painted Guernica after the bombing of the Basque town in 1937."),
+    F("What was the main color of Picasso's paintings from 1901 to 1904?", "blue", ["red", "green", "yellow"], "In his Blue Period, from 1901 to 1904, Picasso painted mostly in shades of blue."),
+    F("Which African art form strongly influenced Picasso's 1907 breakthrough?", "masks", ["textiles", "pottery", "jewelry"], "African and Iberian masks strongly influenced his 1907 breakthrough painting."),
+    F("Which famous painting was Picasso questioned about stealing in 1911?", "Mona Lisa", ["The Night Watch", "Venus de Milo", "Liberty Leading the People"], "Police questioned Picasso when the Mona Lisa was stolen from the Louvre in 1911."),
+  ]),
+  T('machu-picchu', 'Machu Picchu', [
+    F("In which country is Machu Picchu?", "Peru", ["Bolivia", "Chile", "Ecuador"], "Machu Picchu stands high in the Andes of Peru."),
+    F("Which empire built Machu Picchu?", "Inca", ["Aztec", "Maya", "Olmec"], "The Inca built Machu Picchu in the 15th century."),
+    F("Which American explorer brought Machu Picchu to world attention in 1911?", "Hiram Bingham", ["Percy Fawcett", "Robert Peary", "John Lloyd Stephens"], "Hiram Bingham brought Machu Picchu to world attention in 1911."),
+    F("Which emperor is thought to have built it as a royal estate?", "Pachacuti", ["Atahualpa", "Huáscar", "Manco Capac"], "Machu Picchu is thought to have been a royal estate of the emperor Pachacuti."),
+    F("What is finely cut stonework fitted together without mortar called?", "ashlar", ["adobe", "cob", "wattle"], "The masons fitted ashlar blocks so tightly that a knife blade can't slip between them."),
+    F("What is the carved ritual stone, sometimes called a sun clock, called?", "Intihuatana", ["Huaca", "Coricancha", "Saywite"], "The carved Intihuatana stone is thought to have tracked the sun."),
+  ]),
+  T('telephone', 'The Telephone', [
+    F("Who received the first US patent for the telephone in 1876?", "Alexander Graham Bell", ["Thomas Edison", "Elisha Gray", "Nikola Tesla"], "Alexander Graham Bell received the first US telephone patent in 1876."),
+    F("To whom did Bell make the first phone call?", "his assistant", ["his wife", "the president", "his mother"], "Bell called his assistant, Thomas Watson, in the next room."),
+    F("What were Bell's famous first words on the phone?", "Mr. Watson, come here", ["Hello, can you hear me", "What hath God wrought", "One small step"], "Bell said Mr. Watson, come here, I want to see you."),
+    F("Which inventor filed a rival telephone claim on the same day as Bell?", "Elisha Gray", ["Antonio Meucci", "Thomas Edison", "Philipp Reis"], "Elisha Gray filed a rival claim on the very same day."),
+    F("Which greeting did Thomas Edison suggest for answering the phone?", "hello", ["ahoy", "greetings", "yes"], "Edison suggested hello, while Bell preferred ahoy."),
+    F("Which Italian inventor's earlier telephone work was honored by the US Congress in 2002?", "Antonio Meucci", ["Guglielmo Marconi", "Alessandro Volta", "Galileo Ferraris"], "In 2002 the US Congress honored Antonio Meucci's early telephone work."),
+  ]),
+  T('cleopatra', 'Cleopatra', [
+    F("Which country did Cleopatra rule?", "Egypt", ["Greece", "Persia", "Carthage"], "Cleopatra VII was the last active ruler of Ptolemaic Egypt."),
+    F("Which Roman general did Cleopatra famously love after Caesar?", "Mark Antony", ["Pompey", "Brutus", "Octavian"], "After Caesar's death, Cleopatra allied with and loved Mark Antony."),
+    F("Which creature is said to have killed Cleopatra?", "an asp", ["a scorpion", "a spider", "a crocodile"], "Legend says Cleopatra died from the bite of an asp."),
+    F("What was Cleopatra's family background?", "Greek Macedonian", ["Egyptian", "Roman", "Nubian"], "Cleopatra came from a Greek Macedonian dynasty, the Ptolemies."),
+    F("Which sea battle in 31 BC did Antony and Cleopatra lose?", "Actium", ["Pharsalus", "Philippi", "Zama"], "Antony and Cleopatra lost the sea battle of Actium in 31 BC."),
+    F("Cleopatra was said to be the first of her dynasty to speak which language?", "Egyptian", ["Latin", "Greek", "Aramaic"], "Cleopatra is said to have been the first Ptolemy to learn Egyptian."),
+  ]),
+  T('giant-pandas', 'Giant Pandas', [
+    F("In which country do giant pandas live in the wild?", "China", ["Japan", "India", "Nepal"], "Giant pandas live in the wild only in China."),
+    F("What do giant pandas mostly eat?", "bamboo", ["fish", "fruit", "insects"], "Giant pandas eat mostly bamboo."),
+    F("How many hours a day can a panda spend eating?", "up to 14", ["about 2", "about 5", "all 24"], "A panda can spend up to 14 hours a day eating."),
+    F("What helps pandas grip bamboo stalks?", "a pseudo-thumb", ["a sixth toe", "a tail hook", "a long claw"], "An enlarged wrist bone works as a pseudo-thumb for gripping bamboo."),
+    F("What is China's lending of pandas abroad called?", "panda diplomacy", ["bamboo treaty", "black-and-white policy", "zoo exchange"], "China's loans of pandas to other countries are called panda diplomacy."),
+    F("Which order of mammals do giant pandas belong to, despite their diet?", "carnivores", ["herbivores", "rodents", "primates"], "Despite eating bamboo, giant pandas belong to the order of carnivores."),
+  ]),
+  T('trojan-war', 'The Trojan War', [
+    F("What did the Greeks hide inside to get into Troy?", "a wooden horse", ["a cart", "a ship", "a statue of Zeus"], "Greek soldiers hid inside a wooden horse to get into Troy."),
+    F("For how many years did the siege of Troy last?", "ten", ["one", "five", "twenty"], "The siege of Troy lasted ten years."),
+    F("Which Greek king led the army against Troy?", "Agamemnon", ["Menelaus", "Odysseus", "Nestor"], "Agamemnon of Mycenae led the Greek army."),
+    F("Which Trojan prophet was cursed so no one believed her?", "Cassandra", ["Andromache", "Hecuba", "Polyxena"], "Cassandra foresaw Troy's fall, but no one believed her."),
+    F("Which contest over a golden apple started the war?", "the Judgment of Paris", ["the Race of Atalanta", "the Labors of Heracles", "the Feast of Peleus"], "The war began with the Judgment of Paris over a golden apple."),
+    F("Which Trojan priest warned about the horse and was killed by sea serpents?", "Laocoön", ["Aeneas", "Priam", "Sinon"], "The priest Laocoön warned the Trojans and was killed by sea serpents."),
+  ]),
+  T('playing-cards', 'Playing Cards', [
+    F("How many cards are in a standard deck, not counting jokers?", "52", ["48", "54", "56"], "A standard deck has 52 cards, not counting jokers."),
+    F("Besides hearts, which suit in a French deck is red?", "diamonds", ["clubs", "spades", "crowns"], "The two red suits are hearts and diamonds."),
+    F("In which country were playing cards first used, around the 9th century?", "China", ["India", "Egypt", "France"], "Playing cards were first used in China around the 9th century."),
+    F("Which king card is nicknamed the suicide king?", "king of hearts", ["king of spades", "king of clubs", "king of diamonds"], "The king of hearts seems to stab himself with his sword."),
+    F("Which country's deck uses cups, coins, swords and clubs?", "Spain", ["Germany", "Switzerland", "Russia"], "Decks from Spain use cups, coins, swords and clubs."),
+    F("Which card is traditionally ornate because of an old British tax stamp?", "ace of spades", ["joker", "queen of hearts", "jack of clubs"], "The ace of spades is ornate because it once carried Britain's tax stamp."),
+  ]),
+];

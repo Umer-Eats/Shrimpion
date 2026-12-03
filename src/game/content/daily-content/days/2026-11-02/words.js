@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('words-from-hindi', 'Words from Hindi and Urdu', [
+    F("Which hair-washing word comes from the Hindi champo, to press or massage?", "shampoo", ["lather", "conditioner", "rinse"], "The word shampoo comes from the Hindi chāmpo, meaning press or knead."),
+    F("Which word for loose trousers worn to bed comes from Urdu and Persian?", "pajamas", ["slippers", "nightgown", "trousers"], "The word pajamas comes from Urdu and Persian words meaning leg garment."),
+    F("Which word for a one-story house comes from the Hindi for Bengali?", "bungalow", ["cottage", "chalet", "villa"], "The word bungalow comes from the Hindi bangla, meaning in the Bengal style."),
+    F("Which word for a forest-like tangle of plants comes from the Hindi jangal?", "jungle", ["thicket", "savanna", "swamp"], "The word jungle comes from the Hindi jangal, meaning rough, uncultivated land."),
+    F("Which word for a person's ill-gotten fortune comes from the Hindi for plunder?", "loot", ["booty", "swag", "haul"], "The word loot comes from the Hindi lūṭ, meaning plunder."),
+    F("Which word for a huge, unstoppable force comes from a Hindu god's temple cart?", "juggernaut", ["avalanche", "colossus", "leviathan"], "The word juggernaut comes from Jagannath, a form of Vishnu whose giant temple cart is pulled through Puri."),
+  ]),
+  T('anagrams', 'Anagrams', [
+    F("What is a word made by rearranging the letters of another word called?", "anagram", ["palindrome", "acronym", "homophone"], "An anagram rearranges the letters of a word, as listen becomes silent."),
+    F("Which word is an anagram of earth?", "heart", ["hater", "thread", "teeth"], "The word heart is an anagram of earth, using exactly the same letters."),
+    F("Which word is an anagram of night?", "thing", ["think", "tight", "nigh"], "Rearrange the letters of night and you can spell thing."),
+    F("Which phrase is a famous anagram of dormitory?", "dirty room", ["dim story", "dry motor", "tidy room"], "Dormitory is a famous anagram of dirty room."),
+    F("Which wizard's secret name in Harry Potter is an anagram of Tom Marvolo Riddle?", "Lord Voldemort", ["Grindelwald", "Salazar", "Severus Snape"], "Tom Marvolo Riddle rearranges into I am Lord Voldemort."),
+    F("Which French writer adopted a pen name thought to be an anagram of Arouet l.j.?", "Voltaire", ["Molière", "Stendhal", "Colette"], "François-Marie Arouet's pen name Voltaire is thought to be an anagram of Arouet l.j."),
+  ]),
+  T('greek-alphabet', 'The Greek Alphabet', [
+    F("What is the first letter of the Greek alphabet?", "alpha", ["beta", "omega", "gamma"], "The first two Greek letters, alpha and beta, gave English its word for the ABC."),
+    F("What is the last letter of the Greek alphabet?", "omega", ["zeta", "psi", "chi"], "The Greek alphabet ends with omega."),
+    F("Which Greek letter is the symbol for the circle constant 3.14159...?", "pi", ["phi", "psi", "sigma"], "The Greek letter pi stands for the circle constant 3.14159..."),
+    F("How many letters are in the modern Greek alphabet?", "24", ["22", "26", "28"], "The modern Greek alphabet has 24 letters."),
+    F("Which Greek letter is used in math for summing a series?", "sigma", ["delta", "lambda", "epsilon"], "A capital sigma, Σ, stands for adding up a series of terms."),
+    F("Which early Greek letter dropped out of the alphabet but lived on as the numeral 6?", "digamma", ["koppa", "sampi", "heta"], "The letter digamma, once used for a w sound, survived only as the Greek numeral for 6."),
+  ]),
+  T('cuneiform', 'Cuneiform', [
+    F("In which ancient region was cuneiform writing invented?", "Mesopotamia", ["Egypt", "Greece", "India"], "Cuneiform writing was invented in Mesopotamia, between the Tigris and Euphrates."),
+    F("What material were most cuneiform texts pressed into?", "clay tablets", ["papyrus", "bamboo strips", "silk"], "Scribes pressed cuneiform signs into wet clay tablets."),
+    F("What does cuneiform mean?", "wedge-shaped", ["picture-shaped", "sacred writing", "river writing"], "Cuneiform means wedge-shaped, after the marks a reed stylus left in clay."),
+    F("Which people first wrote in cuneiform, about 5,000 years ago?", "Sumerians", ["Hittites", "Persians", "Phoenicians"], "The Sumerians first wrote in cuneiform about 5,000 years ago."),
+    F("Which famous epic survives on cuneiform tablets?", "Gilgamesh", ["Beowulf", "the Iliad", "the Ramayana"], "The Epic of Gilgamesh survives on cuneiform clay tablets."),
+    F("Which inscription in Iran, on a cliff, helped scholars decipher cuneiform?", "Behistun", ["Persepolis", "Naqsh-e Rustam", "Susa"], "The trilingual Behistun Inscription, carved on a cliff in Iran, helped scholars decipher cuneiform."),
+  ]),
+  T('portmanteaus', 'Portmanteaus', [
+    F("Which word blends breakfast and lunch?", "brunch", ["lunchfast", "breaklunch", "elevenses"], "The word brunch is a portmanteau of breakfast and lunch."),
+    F("Which word blends smoke and fog?", "smog", ["fume", "haze", "smust"], "The word smog, blending smoke and fog, was popularized in London around 1905."),
+    F("Which word blends motor and hotel?", "motel", ["hostel", "motorinn", "hotor"], "The word motel blends motor and hotel, an inn for drivers."),
+    F("Which author coined the use of portmanteau for blended words in Through the Looking-Glass?", "Lewis Carroll", ["Edward Lear", "Roald Dahl", "Dr. Seuss"], "Lewis Carroll used portmanteau for blended words in Through the Looking-Glass."),
+    F("Which Carroll word blends slimy and lithe?", "slithy", ["slimber", "slurgy", "slinky"], "Humpty Dumpty explains that slithy means lithe and slimy."),
+    F("Which word for a laugh between a chuckle and a snort did Carroll coin?", "chortle", ["snicker", "guffaw", "titter"], "Lewis Carroll coined chortle, probably from chuckle and snort."),
+  ]),
+  T('phobias', 'Phobias', [
+    F("What is arachnophobia a fear of?", "spiders", ["heights", "snakes", "crowds"], "Arachnophobia is a fear of spiders."),
+    F("Which phobia is a fear of heights?", "acrophobia", ["agoraphobia", "claustrophobia", "aerophobia"], "The term acrophobia, a fear of heights, comes from the Greek akron, peak."),
+    F("What is claustrophobia a fear of?", "enclosed spaces", ["open spaces", "the dark", "water"], "Claustrophobia is a fear of enclosed spaces."),
+    F("From which Greek god of fear do phobias get their name?", "Phobos", ["Deimos", "Ares", "Pan"], "Phobias are named after Phobos, the Greek god of fear."),
+    F("What is triskaidekaphobia a fear of?", "the number 13", ["Friday", "black cats", "mirrors"], "Triskaidekaphobia is a fear of the number 13."),
+    F("Which formal term names the fear of long words?", "sesquipedalophobia", ["logophobia", "verbophobia", "macrophobia"], "The formal term for the fear of long words is sesquipedalophobia, from Horace's phrase for foot-and-a-half-long words."),
+  ]),
+  T('oed', 'The Oxford English Dictionary', [
+    F("Which university publishes the Oxford English Dictionary?", "Oxford", ["Cambridge", "Harvard", "Yale"], "The OED is published by the university press of Oxford, England's oldest university."),
+    F("In which year was the first full edition of the OED completed?", "1928", ["1828", "1755", "1989"], "The first full edition of the OED was completed in 1928, decades behind schedule."),
+    F("Which Scottish editor led the OED for 36 years?", "James Murray", ["Samuel Johnson", "Henry Bradley", "Noah Webster"], "James Murray edited the OED from 1879 until his death in 1915."),
+    F("What did Murray call his iron shed where the OED was compiled?", "the Scriptorium", ["the Wordhouse", "the Lexicon", "the Archive"], "Murray and his team worked in an iron shed he called the Scriptorium."),
+    F("Which major OED contributor was a patient at Broadmoor asylum?", "William Chester Minor", ["Frederick Furnivall", "Herbert Coleridge", "Henry Fowler"], "William Chester Minor sent the OED thousands of quotations from his cell at Broadmoor asylum."),
+    F("Which phantom word appeared in Webster's in 1934 by mistake?", "dord", ["zeen", "esquivalience", "mountweazel"], "The ghost word dord, meaning density, slipped into Webster's in 1934 through a misread note."),
+  ]),
+];

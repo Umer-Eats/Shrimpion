@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('gone-with-the-wind', 'Gone with the Wind', [
+    F("During which war is Gone with the Wind set?", "American Civil War", ["War of 1812", "First World War", "Mexican War"], "Gone with the Wind is set during the American Civil War."),
+    F("Who is the heroine of Gone with the Wind?", "Scarlett O'Hara", ["Melanie Wilkes", "Blanche DuBois", "Jo March"], "Scarlett O'Hara is the headstrong heroine of the story."),
+    F("What is the name of Scarlett's family plantation?", "Tara", ["Twelve Oaks", "Belle Reve", "Manderley"], "Scarlett's family plantation is called Tara."),
+    F("Which Southern city burns in the film?", "Atlanta", ["Richmond", "Savannah", "Charleston"], "The burning of Atlanta is one of the film's great set pieces."),
+    F("Who became the first Black actor to win an Oscar for this film?", "Hattie McDaniel", ["Butterfly McQueen", "Ethel Waters", "Dorothy Dandridge"], "Hattie McDaniel won Best Supporting Actress in 1940, the first Black Oscar winner."),
+    F("Which British actress won the role of Scarlett after a two-year search?", "Vivien Leigh", ["Bette Davis", "Olivia de Havilland", "Joan Fontaine"], "Vivien Leigh won the role after a two-year search involving over a thousand actresses."),
+  ]),
+  T('scorsese', 'Martin Scorsese', [
+    F("In which city was Martin Scorsese born?", "New York City", ["Chicago", "Boston", "Philadelphia"], "Martin Scorsese was born in New York City in 1942."),
+    F("Which actor starred in Taxi Driver and Raging Bull?", "Robert De Niro", ["Al Pacino", "Harvey Keitel", "Joe Pesci"], "Robert De Niro starred in Taxi Driver and Raging Bull."),
+    F("Which Scorsese film finally won him Best Director in 2007?", "The Departed", ["Goodfellas", "Gangs of New York", "The Aviator"], "The Departed finally won Scorsese the Oscar for Best Director."),
+    F("Which famous line does De Niro say to a mirror in Taxi Driver?", "You talkin' to me?", ["Are you looking at me?", "Say hello to my little friend", "Go ahead, make my day"], "Travis Bickle asks You talkin' to me? while staring into a mirror."),
+    F("Which boxer is the subject of Raging Bull?", "Jake LaMotta", ["Rocky Graziano", "Rocky Marciano", "Sugar Ray Robinson"], "Raging Bull tells the story of the boxer Jake LaMotta."),
+    F("Which longtime editor has cut nearly all of Scorsese's films?", "Thelma Schoonmaker", ["Walter Murch", "Dede Allen", "Verna Fields"], "Thelma Schoonmaker has edited nearly every Scorsese film since Raging Bull."),
+  ]),
+  T('audrey-hepburn', 'Audrey Hepburn', [
+    F("In which film does Audrey Hepburn play Holly Golightly?", "Breakfast at Tiffany's", ["Sabrina", "Roman Holiday", "Funny Face"], "Audrey Hepburn plays Holly Golightly in Breakfast at Tiffany's."),
+    F("What does Holly Golightly famously wear in the opening scene?", "a little black dress", ["a red gown", "a trench coat", "a white suit"], "Holly wears a little black dress by Givenchy as she eats breakfast at Tiffany's window."),
+    F("For which film did Hepburn win the Best Actress Oscar?", "Roman Holiday", ["My Fair Lady", "Charade", "Wait Until Dark"], "Hepburn won the Oscar for her first leading role, in Roman Holiday."),
+    F("Which flower-seller does Hepburn play in My Fair Lady?", "Eliza Doolittle", ["Gigi", "Maria von Trapp", "Sabrina Fairchild"], "Hepburn plays the flower-seller Eliza Doolittle in My Fair Lady."),
+    F("For which charity was Hepburn a goodwill ambassador?", "UNICEF", ["Red Cross", "Oxfam", "Save the Children"], "Hepburn spent her later years as a goodwill ambassador for UNICEF."),
+    F("In which country did Hepburn live through the Nazi occupation as a teenager?", "the Netherlands", ["Belgium", "France", "Norway"], "As a teenager, Hepburn lived through the Nazi occupation in the Netherlands."),
+  ]),
+  T('titanic-film', 'Titanic (1997)', [
+    F("Who directed the 1997 film Titanic?", "James Cameron", ["Steven Spielberg", "Ridley Scott", "Peter Jackson"], "James Cameron directed the 1997 film Titanic."),
+    F("Which actor played Jack Dawson?", "Leonardo DiCaprio", ["Brad Pitt", "Matt Damon", "Johnny Depp"], "Leonardo DiCaprio played the artist Jack Dawson."),
+    F("Who sang the theme song My Heart Will Go On?", "Céline Dion", ["Whitney Houston", "Mariah Carey", "Shania Twain"], "Céline Dion sang the theme song My Heart Will Go On."),
+    F("How many Oscars did Titanic win, tying the record?", "11", ["8", "10", "12"], "Titanic won 11 Oscars, tying the record set by Ben-Hur."),
+    F("What is the name of the blue diamond necklace in the film?", "Heart of the Ocean", ["Star of the Sea", "Blue Empress", "Hope of Atlantis"], "Rose drops the blue diamond, the Heart of the Ocean, into the sea."),
+    F("What did Cameron use to film the real wreck?", "submersibles", ["divers", "drones", "a glass-bottom boat"], "Cameron dived to the real wreck in Russian submersibles to film it."),
+  ]),
+  T('batman-on-film', 'Batman on Film', [
+    F("What is Batman's secret identity?", "Bruce Wayne", ["Clark Kent", "Peter Parker", "Dick Grayson"], "Batman's secret identity is the billionaire Bruce Wayne."),
+    F("In which city does Batman fight crime?", "Gotham City", ["Metropolis", "Star City", "Central City"], "Batman fights crime in Gotham City."),
+    F("Who directed The Dark Knight trilogy?", "Christopher Nolan", ["Tim Burton", "Zack Snyder", "Joel Schumacher"], "Christopher Nolan directed The Dark Knight trilogy."),
+    F("Which actor won a posthumous Oscar for playing the Joker?", "Heath Ledger", ["Jack Nicholson", "Jared Leto", "Mark Hamill"], "Heath Ledger won a posthumous Oscar for his Joker in The Dark Knight."),
+    F("Who directed the 1989 Batman with Michael Keaton?", "Tim Burton", ["Sam Raimi", "Richard Donner", "Joel Schumacher"], "Tim Burton directed the 1989 Batman, starring Michael Keaton."),
+    F("Which actor first played Batman on screen, in a 1943 serial?", "Lewis Wilson", ["Adam West", "Robert Lowery", "George Reeves"], "Lewis Wilson first played Batman in a 1943 film serial."),
+  ]),
+  T('bollywood', 'Bollywood', [
+    F("In which Indian city is Bollywood based?", "Mumbai", ["Delhi", "Kolkata", "Chennai"], "Bollywood is based in Mumbai, once called Bombay."),
+    F("What are Bollywood films famous for including?", "song and dance", ["silent scenes", "subtitles only", "puppets"], "Bollywood films are famous for their song and dance numbers."),
+    F("Which actor is nicknamed King Khan?", "Shah Rukh Khan", ["Salman Khan", "Aamir Khan", "Saif Ali Khan"], "Shah Rukh Khan is nicknamed King Khan."),
+    F("What was India's first full-length feature film, from 1913?", "Raja Harishchandra", ["Alam Ara", "Mother India", "Sholay"], "Raja Harishchandra, from 1913, was India's first full-length feature."),
+    F("Which actor, called the Shahenshah of Bollywood, hosted India's Who Wants to Be a Millionaire?", "Amitabh Bachchan", ["Dilip Kumar", "Raj Kapoor", "Rajesh Khanna"], "Amitabh Bachchan, the Shahenshah of Bollywood, hosted Kaun Banega Crorepati."),
+    F("Which song from RRR won the Oscar for Best Original Song?", "Naatu Naatu", ["Jai Ho", "Chaiyya Chaiyya", "Kesariya"], "Naatu Naatu from RRR won the Oscar for Best Original Song in 2023."),
+  ]),
+  T('technicolor', 'Technicolor', [
+    F("What did Technicolor bring to films?", "color", ["sound", "3D", "widescreen"], "The process made Hollywood films burst into vivid color."),
+    F("Which 1939 film switches from sepia to Technicolor when Dorothy reaches Oz?", "The Wizard of Oz", ["Snow White", "Fantasia", "Gone with the Wind"], "The Wizard of Oz bursts into Technicolor when Dorothy opens the door to Oz."),
+    F("Which three colors did the classic three-strip Technicolor process record?", "red, green and blue", ["red, yellow and blue", "cyan, magenta and yellow", "black, white and red"], "The three-strip camera recorded red, green and blue on separate films."),
+    F("Which Disney short was the first film in three-strip Technicolor?", "Flowers and Trees", ["Steamboat Willie", "The Three Little Pigs", "The Skeleton Dance"], "Disney's 1932 short Flowers and Trees was the first in three-strip Technicolor."),
+    F("Which university gave the Tech in Technicolor its name?", "MIT", ["Caltech", "Stanford", "Georgia Tech"], "The Tech in Technicolor honors MIT, where two founders studied."),
+    F("Who was the strict color adviser on Technicolor films?", "Natalie Kalmus", ["Edith Head", "Irene Sharaff", "Mary Blair"], "Natalie Kalmus was the color consultant who policed hues on Technicolor films."),
+  ]),
+];

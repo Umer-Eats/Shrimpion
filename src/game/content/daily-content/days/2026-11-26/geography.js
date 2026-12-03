@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('everglades', 'The Everglades', [
+    F("Which US state are the Everglades in?", "Florida", ["Louisiana", "Georgia", "Texas"], "The Everglades are in Florida."),
+    F("What are the Everglades nicknamed?", "River of Grass", ["Sea of Reeds", "Swamp Kingdom", "Green Desert"], "They are the River of Grass."),
+    F("Which two reptiles live side by side in the Everglades?", "gators and crocodiles", ["iguanas and geckos", "turtles and snakes", "lizards and frogs"], "Both gators and crocodiles live there."),
+    F("Which invasive snake is a big problem there?", "Burmese python", ["king cobra", "anaconda", "rattlesnake"], "The Burmese python is a big problem."),
+    F("Which gentle sea mammal lives in Everglades waters?", "manatee", ["dolphin", "seal", "otter"], "The manatee lives there."),
+    F("Which writer's book saved the Everglades?", "Marjory Stoneman Douglas", ["Rachel Carson", "John Muir", "Aldo Leopold"], "Marjory Stoneman Douglas's book helped."),
+  ]),
+  T('irrawaddy', 'The Irrawaddy', [
+    F("Which country does the Irrawaddy flow through?", "Myanmar", ["Thailand", "Laos", "Cambodia"], "The Irrawaddy flows through Myanmar."),
+    F("Which dolphin is named after the river?", "Irrawaddy dolphin", ["river dolphin", "pink dolphin", "Ganges dolphin"], "The Irrawaddy dolphin is named for it."),
+    F("Which ancient city of temples sits on the river?", "Bagan", ["Angkor", "Ayutthaya", "Luang Prabang"], "Bagan sits on the river."),
+    F("Which old royal city on the river did Kipling write about?", "Mandalay", ["Yangon", "Naypyidaw", "Pegu"], "Kipling wrote about Mandalay."),
+    F("Which sea does the Irrawaddy empty into?", "Andaman Sea", ["South China Sea", "Red Sea", "Java Sea"], "It empties into the Andaman Sea."),
+    F("How do fishermen work with Irrawaddy dolphins?", "dolphins herd fish", ["dolphins pull boats", "dolphins guard nets", "they don't"], "The dolphins herd fish into nets."),
+  ]),
+  T('lisbon', 'Lisbon', [
+    F("Which country's capital is Lisbon?", "Portugal", ["Spain", "Brazil", "Italy"], "Lisbon is the capital of Portugal."),
+    F("Which disaster destroyed Lisbon in 1755?", "an earthquake", ["a fire", "a plague", "a war"], "In 1755 an earthquake destroyed it."),
+    F("Which river does Lisbon sit on?", "Tagus", ["Douro", "Seine", "Ebro"], "Lisbon sits on the Tagus."),
+    F("Which yellow tram route is famous in Lisbon?", "Tram 28", ["Tram 1", "Tram 15", "Tram 99"], "Tram 28 is famous."),
+    F("Which custard tart is Lisbon famous for?", "pastel de nata", ["crème brûlée", "flan", "churro"], "It is famous for pastel de nata."),
+    F("Which tower guarded Lisbon's harbor?", "Belém Tower", ["Torre del Oro", "Galata Tower", "Tower of Hercules"], "The Belém Tower guarded it."),
+  ]),
+  T('mount-kenya', 'Mount Kenya', [
+    F("What is Mount Kenya's rank among Africa's peaks?", "second highest", ["highest", "third highest", "lowest"], "It is Africa's second highest."),
+    F("Which mountain is taller than Mount Kenya?", "Kilimanjaro", ["Mount Elgon", "Rwenzori", "Mount Meru"], "Only Kilimanjaro is taller."),
+    F("What kind of mountain is Mount Kenya?", "an extinct volcano", ["a fold mountain", "a mesa", "a plateau"], "It is an extinct volcano."),
+    F("Which line does Mount Kenya almost sit on?", "the equator", ["the Tropic of Cancer", "the prime meridian", "the date line"], "It sits almost on the equator."),
+    F("Which people consider Mount Kenya sacred?", "Kikuyu", ["Maasai", "Zulu", "Hausa"], "The Kikuyu consider it sacred."),
+    F("What is Mount Kenya's highest peak called?", "Batian", ["Nelion", "Lenana", "Uhuru"], "The highest peak is Batian."),
+  ]),
+  T('sardinia', 'Sardinia', [
+    F("Which country does Sardinia belong to?", "Italy", ["France", "Spain", "Greece"], "Sardinia belongs to Italy."),
+    F("Which ancient stone towers dot Sardinia?", "nuraghi", ["trulli", "menhirs", "pyramids"], "Sardinia is dotted with nuraghi."),
+    F("Which small fish is named after Sardinia?", "sardine", ["anchovy", "herring", "sprat"], "The sardine is named after it."),
+    F("Which longevity hotspot term describes Sardinia?", "Blue Zone", ["Green Belt", "Gold Coast", "Silver Region"], "It is a Blue Zone."),
+    F("Which French island lies just north of Sardinia?", "Corsica", ["Sicily", "Malta", "Elba"], "Corsica lies to the north."),
+    F("Which luxury coast is in northern Sardinia?", "Costa Smeralda", ["Costa Brava", "Amalfi Coast", "Riviera"], "The Costa Smeralda is there."),
+  ]),
+  T('sargasso-sea', 'The Sargasso Sea', [
+    F("What is unusual about the Sargasso Sea?", "no land borders", ["it's fresh water", "it's frozen", "it's tiny"], "It has no land borders."),
+    F("Which ocean is the Sargasso Sea in?", "Atlantic", ["Pacific", "Indian", "Arctic"], "It is in the Atlantic."),
+    F("Which floating seaweed fills the sea?", "sargassum", ["kelp", "nori", "eelgrass"], "Floating sargassum fills it."),
+    F("Which fish travel there to spawn?", "eels", ["salmon", "tuna", "cod"], "European and American eels spawn there."),
+    F("Which island chain is near the Sargasso Sea?", "Bermuda", ["Bahamas", "Azores", "Canaries"], "It lies near Bermuda."),
+    F("Which explorer's crew feared getting stuck in it?", "Columbus", ["Magellan", "Cook", "Drake"], "Columbus's crew feared it."),
+  ]),
+  T('countries-named-people', 'Countries Named After People', [
+    F("Which landlocked country honors the liberator Simón Bolívar?", "Bolivia", ["Colombia", "Venezuela", "Ecuador"], "Bolivia is named after him."),
+    F("Which country is named after Christopher Columbus?", "Colombia", ["Bolivia", "Costa Rica", "Chile"], "Colombia honors Columbus."),
+    F("Which Asian country is named after a Spanish king?", "Philippines", ["Indonesia", "Malaysia", "Vietnam"], "The Philippines honors King Philip II."),
+    F("Which explorer gave his name to the Americas?", "Amerigo Vespucci", ["Columbus", "Cabot", "Cortés"], "Amerigo Vespucci gave the name."),
+    F("Which country is named after a royal family, the Sauds?", "Saudi Arabia", ["Jordan", "Oman", "Kuwait"], "Saudi Arabia is named after them."),
+    F("Which Indian Ocean island nation honors a Dutch prince?", "Mauritius", ["Seychelles", "Maldives", "Comoros"], "Mauritius honors Prince Maurice."),
+  ]),
+];

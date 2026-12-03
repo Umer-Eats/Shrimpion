@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('asian-games', 'The Asian Games', [
+    F("How often are the Asian Games held?", "every four years", ["every year", "every two years", "every ten years"], "They are held every four years."),
+    F("Which city hosted the first Asian Games in 1951?", "New Delhi", ["Tokyo", "Manila", "Bangkok"], "New Delhi hosted the first games."),
+    F("Which country has won the most Asian Games medals?", "China", ["Japan", "South Korea", "India"], "China has won the most medals."),
+    F("Which mind sport has been included at the Asian Games?", "chess", ["poker", "bridge only", "checkers"], "Mind sports like chess have been included."),
+    F("Which Chinese city hosted the 2022 games, held in 2023?", "Hangzhou", ["Guangzhou", "Beijing", "Shanghai"], "Hangzhou hosted them in 2023."),
+    F("Which video game contests became medal events in 2022?", "esports", ["drone racing", "breakdancing", "parkour"], "In 2022, esports became medal events."),
+  ]),
+  T('sergey-bubka', 'Sergey Bubka', [
+    F("Which event did Sergey Bubka dominate?", "pole vault", ["high jump", "long jump", "javelin"], "Bubka dominated the pole vault."),
+    F("Which country did Bubka compete for, after the USSR?", "Ukraine", ["Russia", "Belarus", "Poland"], "Bubka later competed for Ukraine."),
+    F("Which height was Bubka first to clear?", "6 meters", ["5 meters", "7 meters", "4 meters"], "Bubka first cleared 6 meters."),
+    F("How many world records did Bubka set?", "35", ["5", "12", "60"], "Bubka set 35 world records."),
+    F("Why did Bubka break records by just one centimeter?", "bonus money", ["bad knees", "the wind", "rules"], "He earned bonus money for each record."),
+    F("Who finally broke Bubka's outdoor record in 2020?", "Mondo Duplantis", ["Renaud Lavillenie", "Sam Kendricks", "Thiago Braz"], "Mondo Duplantis broke it in 2020."),
+  ]),
+  T('daytona-500', 'The Daytona 500', [
+    F("Which motorsport series runs the Daytona 500?", "NASCAR", ["Formula One", "IndyCar", "MotoGP"], "The Daytona 500 is a NASCAR race."),
+    F("In which US state is Daytona?", "Florida", ["Texas", "California", "Georgia"], "Daytona is in Florida."),
+    F("How many laps of the 2.5-mile oval make up the race?", "200", ["100", "300", "500"], "The race is 200 laps of a 2.5-mile oval."),
+    F("What is the Daytona 500 nicknamed?", "Great American Race", ["Indy", "Big One", "Daytona Dash"], "It is the Great American Race."),
+    F("Which driver won the Daytona 500 seven times?", "Richard Petty", ["Dale Earnhardt", "Jeff Gordon", "Jimmie Johnson"], "Richard Petty won seven times."),
+    F("Before the speedway, where did Daytona racers race?", "on the beach", ["on ice", "in the desert", "on roads"], "Early Daytona racing was on the beach."),
+  ]),
+  T('biathlon', 'Biathlon', [
+    F("Which two sports make up biathlon?", "skiing and shooting", ["skating and archery", "running and swimming", "skiing and skating"], "Biathlon mixes skiing and shooting."),
+    F("What kind of skiing is used in biathlon?", "cross-country", ["downhill", "slalom", "ski jumping"], "Biathletes use cross-country skiing."),
+    F("What happens if a biathlete misses a target?", "penalty loop", ["disqualified", "extra shot", "nothing"], "A miss means a penalty loop."),
+    F("Which military patrol was biathlon's ancestor?", "Norwegian ski troops", ["Roman legions", "US Marines", "Swiss guards"], "It comes from Norwegian ski troops."),
+    F("Which Norwegian is the most decorated biathlete?", "Ole Einar Bjørndalen", ["Johannes Bø", "Marit Bjørgen", "Kjetil Jansrud"], "Ole Einar Bjørndalen is the most decorated."),
+    F("How far away are the biathlon targets?", "50 meters", ["10 meters", "100 meters", "500 meters"], "The targets are 50 meters away."),
+  ]),
+  T('djokovic', 'Novak Djokovic', [
+    F("Which country is Novak Djokovic from?", "Serbia", ["Croatia", "Bosnia", "Montenegro"], "Djokovic is from Serbia."),
+    F("Which Grand Slam has Djokovic won most often?", "Australian Open", ["Wimbledon", "US Open", "French Open"], "He has won the Australian Open most."),
+    F("What is Djokovic's nickname?", "Djoker", ["The Joker", "Nole Bear", "Serbinator"], "He is nicknamed Djoker."),
+    F("Which Olympic gold did Djokovic finally win in 2024?", "men's singles", ["doubles", "mixed doubles", "team"], "He won men's singles gold in 2024."),
+    F("What is winning all four majors plus Olympic gold called?", "Golden Slam", ["Grand Slam", "Career Slam", "Super Slam"], "All four majors plus gold is a Golden Slam."),
+    F("In which Serbian city was Djokovic born?", "Belgrade", ["Novi Sad", "Niš", "Kragujevac"], "Djokovic was born in Belgrade."),
+  ]),
+  T('modern-pentathlon', 'Modern Pentathlon', [
+    F("How many events are in a modern pentathlon?", "five", ["three", "seven", "ten"], "Modern pentathlon has five events."),
+    F("Who founded the modern Olympics and created this event?", "Pierre de Coubertin", ["Avery Brundage", "Juan Samaranch", "Jacques Rogge"], "Pierre de Coubertin created it."),
+    F("Which kind of soldier was the event meant to test?", "a cavalry officer", ["a sailor", "a pilot", "an archer"], "It tests a cavalry officer behind enemy lines."),
+    F("Which event was replaced in the pentathlon after 2024?", "horse riding", ["fencing", "swimming", "running"], "After 2024, horse riding was replaced."),
+    F("Which new event replaced riding?", "obstacle course", ["archery", "cycling", "rowing"], "An obstacle course replaced riding."),
+    F("Which weapon is used in the pentathlon fencing?", "épée", ["foil", "sabre", "rapier"], "Pentathletes fence with the épée."),
+  ]),
+  T('gaelic-football', 'Gaelic Football', [
+    F("Which country plays Gaelic football?", "Ireland", ["Scotland", "Wales", "Iceland"], "Gaelic football is played in Ireland."),
+    F("How many players are on a Gaelic football team?", "15", ["11", "13", "18"], "A team has 15 players."),
+    F("What shape is the Gaelic football?", "round", ["oval", "square", "egg"], "The ball is round."),
+    F("Which body governs Gaelic games?", "GAA", ["FAI", "IRFU", "FIFA"], "The GAA governs Gaelic games."),
+    F("What is the top prize in Gaelic football?", "Sam Maguire Cup", ["Liam MacCarthy Cup", "Webb Ellis Cup", "Ryder Cup"], "The top prize is the Sam Maguire Cup."),
+    F("What move lets a player bounce the ball off their foot to hand?", "solo", ["dribble", "punt", "flick"], "Kicking it to your own hand is a solo."),
+  ]),
+];

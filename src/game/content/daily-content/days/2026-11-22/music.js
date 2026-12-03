@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('ravel', 'Maurice Ravel', [
+    F("Which country was Maurice Ravel from?", "France", ["Belgium", "Switzerland", "Spain"], "Ravel was from France."),
+    F("Which Ravel piece repeats one melody while growing louder?", "Boléro", ["La Valse", "Daphnis", "Pavane"], "Ravel's Boléro repeats and builds."),
+    F("Which drum keeps Boléro's steady rhythm?", "snare drum", ["bass drum", "timpani", "tambourine"], "A snare drum keeps the rhythm."),
+    F("Which Mussorgsky piano work did Ravel orchestrate?", "Pictures", ["Bald Mountain", "Boris Godunov", "Khovanshchina"], "He orchestrated Pictures at an Exhibition in 1922."),
+    F("Which Ravel piano concerto was written for one hand?", "Left Hand Concerto", ["Right Hand Concerto", "Thumb Concerto", "Solo Concerto"], "He wrote the Left Hand Concerto."),
+    F("For which pianist who lost an arm in WWI was it written?", "Paul Wittgenstein", ["Alfred Cortot", "Arthur Rubinstein", "Vladimir Horowitz"], "It was for Paul Wittgenstein."),
+  ]),
+  T('supremes', 'The Supremes', [
+    F("Which record label were The Supremes signed to?", "Motown", ["Atlantic", "Stax", "Chess"], "The Supremes were a Motown act."),
+    F("Who was the lead singer of The Supremes?", "Diana Ross", ["Mary Wilson", "Florence Ballard", "Tammi Terrell"], "Diana Ross led them."),
+    F("Which US city did The Supremes come from?", "Detroit", ["Chicago", "Memphis", "Philadelphia"], "They came from Detroit."),
+    F("Which Supremes hit says stop in the name of love?", "Stop!", ["Baby Love", "Hurry Love", "Where Did Our Love Go"], "Their hit Stop! In the Name of Love says it."),
+    F("Which Broadway musical was loosely based on The Supremes?", "Dreamgirls", ["Hairspray", "Motown", "Jersey Boys"], "Dreamgirls was based loosely on them."),
+    F("How many US number ones did The Supremes have?", "12", ["2", "5", "20"], "They had 12 number ones."),
+  ]),
+  T('tuba', 'The Tuba', [
+    F("Which family of instruments is the tuba in?", "brass", ["woodwind", "string", "percussion"], "The tuba is a brass instrument."),
+    F("What is the tuba's place in the brass section?", "the lowest", ["the highest", "the middle", "the loudest only"], "It is the lowest brass."),
+    F("Which wrap-around tuba is used in marching bands?", "sousaphone", ["euphonium", "flugelhorn", "baritone"], "Marching bands use the sousaphone."),
+    F("Which march composer gave the sousaphone its name?", "John Philip Sousa", ["Scott Joplin", "Aaron Copland", "Leroy Anderson"], "John Philip Sousa gave it his name."),
+    F("In which year was the tuba patented?", "1835", ["1735", "1905", "1955"], "The tuba was patented in 1835."),
+    F("Which smaller cousin of the tuba is called the tenor tuba?", "euphonium", ["cornet", "trombone", "horn"], "The euphonium is the tenor tuba."),
+  ]),
+  T('calypso', 'Calypso', [
+    F("Which island nation is calypso from?", "Trinidad and Tobago", ["Jamaica", "Cuba", "Barbados"], "Calypso comes from Trinidad and Tobago."),
+    F("Which festival is calypso tied to?", "Carnival", ["Diwali", "Oktoberfest", "Easter"], "Calypso is tied to Carnival."),
+    F("Which singer's Banana Boat Song made calypso huge?", "Harry Belafonte", ["Bob Marley", "Lord Kitchener", "Mighty Sparrow"], "Harry Belafonte made it huge."),
+    F("Which steel instrument from Trinidad plays calypso?", "steelpan", ["marimba", "kalimba", "glockenspiel"], "The steelpan plays calypso."),
+    F("What were steelpans first made from?", "oil drums", ["car doors", "pots", "bells"], "Steelpans were made from oil drums."),
+    F("Which faster style grew from calypso in the 1970s?", "soca", ["ska", "reggae", "zouk"], "The faster style is soca."),
+  ]),
+  T('rock-hall', 'Rock and Roll Hall of Fame', [
+    F("Which US city is the Rock and Roll Hall of Fame in?", "Cleveland", ["Memphis", "New York", "Nashville"], "The Hall is in Cleveland."),
+    F("Which architect designed its glass pyramid building?", "I. M. Pei", ["Frank Gehry", "Zaha Hadid", "Renzo Piano"], "I. M. Pei designed it."),
+    F("How many years after a first record can an artist be inducted?", "25", ["5", "10", "50"], "Artists qualify 25 years after their first record."),
+    F("Which DJ coined the phrase rock and roll on Cleveland radio?", "Alan Freed", ["Wolfman Jack", "Dick Clark", "Casey Kasem"], "Alan Freed popularized it."),
+    F("In which year did the museum open?", "1995", ["1975", "1985", "2005"], "The museum opened in 1995."),
+    F("Who was in the first class of inductees in 1986?", "Elvis Presley", ["The Beatles", "Madonna", "Nirvana"], "Elvis Presley was in the first class."),
+  ]),
+  T('springsteen', 'Bruce Springsteen', [
+    F("What is Bruce Springsteen's nickname?", "The Boss", ["The King", "The Duke", "The Chief"], "He is called The Boss."),
+    F("Which US state is Springsteen from?", "New Jersey", ["New York", "Ohio", "Pennsylvania"], "Springsteen is from New Jersey."),
+    F("Which Springsteen album has a flag and jeans on the cover?", "Born in the U.S.A.", ["Born to Run", "Nebraska", "The River"], "Born in the U.S.A. shows them."),
+    F("What is Springsteen's backing band called?", "the E Street Band", ["the Heartbreakers", "the Wailers", "the Attractions"], "He plays with the E Street Band."),
+    F("Which song says baby, we were born to run?", "Born to Run", ["Thunder Road", "Glory Days", "Dancing in the Dark"], "Born to Run says it."),
+    F("Which Springsteen song won an Oscar in 1994?", "Streets of Philadelphia", ["Dancing in the Dark", "Secret Garden", "The Wrestler"], "Streets of Philadelphia won the Oscar."),
+  ]),
+  T('broadway-musicals', 'Broadway Musicals', [
+    F("Which New York street gives Broadway its name?", "Broadway", ["Fifth Avenue", "Wall Street", "Madison Avenue"], "The theaters are along Broadway."),
+    F("Which musical is Broadway's longest-running show?", "The Phantom of the Opera", ["Cats", "Chicago", "Les Misérables"], "The record goes to The Phantom of the Opera."),
+    F("Which musical tells of a founding father through hip-hop?", "Hamilton", ["1776", "Rent", "Wicked"], "Hamilton uses hip-hop."),
+    F("What are Broadway's top awards called?", "Tony Awards", ["Oscars", "Emmys", "Grammys"], "Broadway's top awards are the Tony Awards."),
+    F("Which musical follows the witches of Oz?", "Wicked", ["Matilda", "Annie", "Into the Woods"], "The witches of Oz star in Wicked."),
+    F("Which Rodgers and Hammerstein show was the first big book musical?", "Oklahoma!", ["Carousel", "South Pacific", "The King and I"], "Oklahoma! led the way in 1943."),
+  ]),
+];

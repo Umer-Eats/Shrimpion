@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('dolomites', 'The Dolomites', [
+    F("In which country are the Dolomites?", "Italy", ["Austria", "Switzerland", "France"], "The Dolomites are in northern Italy."),
+    F("Which mountain range are the Dolomites part of?", "Alps", ["Pyrenees", "Apennines", "Carpathians"], "The Dolomites are part of the Alps."),
+    F("What mineral are the Dolomites named after?", "dolomite", ["marble", "granite", "basalt"], "They are named after the mineral dolomite."),
+    F("Who was the mineral dolomite named after?", "Déodat de Dolomieu", ["Horace de Saussure", "Alexander von Humboldt", "Louis Agassiz"], "French geologist Déodat de Dolomieu studied the rock."),
+    F("What is the pink glow on the peaks at sunset called?", "enrosadira", ["alpenglow only", "rosatura", "sunfire"], "The pink sunset glow is called enrosadira."),
+    F("What are the WWI mountain paths with iron cables called?", "via ferrata", ["via appia", "via sacra", "via dolorosa"], "Climbers use the iron paths called via ferrata."),
+  ]),
+  T('thames', 'The Thames', [
+    F("Which city does the Thames flow through?", "London", ["Paris", "Dublin", "Edinburgh"], "The River Thames winds through the heart of London."),
+    F("Into which sea does the Thames flow?", "North Sea", ["Irish Sea", "Celtic Sea", "Baltic Sea"], "The Thames flows into the North Sea."),
+    F("Which barrier protects London from Thames floods?", "Thames Barrier", ["Thames Dam", "London Wall", "Tower Gate"], "The Thames Barrier protects London from floods."),
+    F("What was the smelly summer of 1858 called?", "the Great Stink", ["the Big Smell", "the Foul Summer", "the Long Stench"], "The summer of 1858 was the Great Stink."),
+    F("Which engineer built London's sewers after the Great Stink?", "Joseph Bazalgette", ["Isambard Brunel", "Thomas Telford", "John Rennie"], "Joseph Bazalgette built London's sewers."),
+    F("What were the fairs held on the frozen Thames called?", "frost fairs", ["ice markets", "winter fairs", "snow festivals"], "When the Thames froze, people held frost fairs on it."),
+  ]),
+  T('tokyo', 'Tokyo', [
+    F("Which country is Tokyo the capital of?", "Japan", ["China", "Korea", "Thailand"], "Tokyo is the capital of Japan."),
+    F("What was the old name of Tokyo, used before 1868?", "Edo", ["Kyoto", "Osaka", "Nara"], "Tokyo was called Edo before 1868."),
+    F("Which famous busy crossing is in Tokyo?", "Shibuya Crossing", ["Times Square", "Abbey Road", "Oxford Circus"], "Shibuya Crossing is one of the busiest in the world."),
+    F("Which tall tower opened in Tokyo in 2012?", "Tokyo Skytree", ["Tokyo Tower", "Burj Khalifa", "CN Tower"], "Tokyo Skytree opened in 2012."),
+    F("Which famous fish market moved from Tsukiji in 2018?", "Toyosu", ["Shinjuku", "Ueno", "Ginza"], "The fish market moved from Tsukiji to Toyosu."),
+    F("Which disaster destroyed much of Tokyo in 1923?", "Great Kanto earthquake", ["a tsunami", "a typhoon", "a volcano"], "The Great Kanto earthquake destroyed much of Tokyo in 1923."),
+  ]),
+  T('kalahari', 'The Kalahari', [
+    F("On which continent is the Kalahari Desert?", "Africa", ["Asia", "Australia", "South America"], "The Kalahari is in southern Africa."),
+    F("Which country is mostly covered by the Kalahari?", "Botswana", ["Kenya", "Egypt", "Morocco"], "The Kalahari covers most of Botswana."),
+    F("Which people have lived in the Kalahari for thousands of years?", "San", ["Maasai", "Zulu", "Tuareg"], "The San people have lived in the Kalahari for thousands of years."),
+    F("Which famous swampy delta lies on the Kalahari's edge?", "Okavango Delta", ["Nile Delta", "Niger Delta", "Zambezi Delta"], "The Okavango Delta floods into the Kalahari."),
+    F("What is a group of meerkats, common in the Kalahari, called?", "mob", ["pack", "herd", "pride"], "A group of meerkats is called a mob."),
+    F("What gives the Kalahari's sand its red color?", "iron oxide", ["copper", "clay", "algae"], "Its red sands get their color from iron oxide."),
+  ]),
+  T('crete', 'Crete', [
+    F("Which country is Crete part of?", "Greece", ["Italy", "Turkey", "Cyprus"], "Crete is part of Greece."),
+    F("What is special about Crete's size?", "largest Greek island", ["smallest Greek island", "only Greek island", "highest island"], "Crete is the largest Greek island."),
+    F("Which ancient civilization flourished on Crete?", "Minoan", ["Mycenaean", "Etruscan", "Phoenician"], "The Minoan civilization flourished on Crete."),
+    F("Which palace on Crete was home to King Minos in myth?", "Knossos", ["Mycenae", "Delphi", "Olympia"], "The palace of Knossos was home to King Minos in myth."),
+    F("Which monster lived in the labyrinth on Crete?", "Minotaur", ["Medusa", "Cyclops", "Hydra"], "The Minotaur lived in the labyrinth."),
+    F("Which archaeologist excavated Knossos from 1900?", "Arthur Evans", ["Heinrich Schliemann", "Howard Carter", "Flinders Petrie"], "Arthur Evans excavated Knossos from 1900."),
+  ]),
+  T('red-sea', 'The Red Sea', [
+    F("Which two continents does the Red Sea separate?", "Africa and Asia", ["Europe and Asia", "Africa and Europe", "Asia and Australia"], "The Red Sea separates Africa and Asia."),
+    F("Which canal links the Red Sea to the Mediterranean?", "Suez Canal", ["Panama Canal", "Kiel Canal", "Corinth Canal"], "The Suez Canal links the Red Sea to the Mediterranean."),
+    F("What is the Red Sea famous for underwater?", "coral reefs", ["shipwrecks only", "volcanoes", "icebergs"], "The Red Sea is famous for its coral reefs."),
+    F("Which story says the Red Sea parted for Moses?", "the Exodus", ["the Flood", "Genesis", "the Psalms"], "In the Exodus, the sea parted for Moses."),
+    F("What is the narrow strait at the Red Sea's southern end?", "Bab-el-Mandeb", ["Strait of Hormuz", "Bosporus", "Strait of Gibraltar"], "The Bab-el-Mandeb strait guards the Red Sea's south."),
+    F("Which Egyptian resort on the Red Sea is famous for diving?", "Sharm El Sheikh", ["Alexandria", "Luxor", "Aswan"], "Sharm El Sheikh is famous for diving."),
+  ]),
+  T('flags', 'Flags of the World', [
+    F("Which country's flag has a red maple leaf?", "Canada", ["Austria", "Switzerland", "Peru"], "Canada's flag has a red maple leaf."),
+    F("Which country's flag is a red circle on white?", "Japan", ["Bangladesh", "Korea", "Palau"], "Japan's flag is a red circle on white."),
+    F("What is the study of flags called?", "vexillology", ["heraldry", "numismatics", "philately"], "The study of flags is vexillology."),
+    F("Which is the only national flag that is not rectangular?", "Nepal", ["Switzerland", "Vatican City", "Qatar"], "Nepal's flag is the only non-rectangular national flag."),
+    F("Which country's flag is said to be the oldest in continuous use?", "Denmark", ["Scotland", "Austria", "Netherlands"], "Denmark's Dannebrog is said to be the oldest flag in continuous use."),
+    F("Which country besides Vatican City has a square flag?", "Switzerland", ["Nepal", "Japan", "Denmark"], "Switzerland and Vatican City have square flags."),
+  ]),
+];

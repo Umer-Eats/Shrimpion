@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('log-scales', 'Logarithmic Scales', [
+    F("Which earthquake scale is logarithmic?", "Richter scale", ["Mohs scale", "Beaufort scale", "Kelvin scale"], "The Richter scale is logarithmic."),
+    F("Which acidity scale is logarithmic?", "pH scale", ["Celsius", "Mohs", "Scoville"], "The pH scale is logarithmic."),
+    F("Which sound unit uses a log scale?", "decibel", ["hertz", "watt", "volt"], "Loudness is measured in decibels, each a log step."),
+    F("Who invented logarithms in 1614?", "John Napier", ["Isaac Newton", "Henry Briggs", "Leonhard Euler"], "John Napier invented them."),
+    F("A pH of 3 is how many times more acidic than pH 4?", "10", ["2", "4", "100"], "Each pH step is a factor of 10."),
+    F("Which star brightness scale runs backwards and logarithmic?", "magnitude", ["kelvin", "parsec", "lumen"], "Star brightness is measured in magnitude."),
+  ]),
+  T('diophantus', 'Diophantus', [
+    F("Which city did Diophantus work in?", "Alexandria", ["Athens", "Rome", "Babylon"], "Diophantus worked in Alexandria."),
+    F("What is Diophantus often called?", "father of algebra", ["father of geometry", "father of zero", "father of calculus"], "He is called the father of algebra."),
+    F("Which book did Diophantus write?", "Arithmetica", ["Elements", "Almagest", "Conics"], "He wrote the Arithmetica."),
+    F("What are equations seeking whole-number answers called?", "Diophantine", ["Euclidean", "Pythagorean", "Archimedean"], "They are Diophantine equations."),
+    F("In whose copy of Arithmetica was Fermat's Last Theorem scribbled?", "Fermat's", ["Euler's", "Newton's", "Gauss's"], "The note was in Fermat's own copy."),
+    F("How is Diophantus's age at death famously given?", "as a riddle", ["on a coin", "in a song", "unknown"], "His age is told as a riddle: 84."),
+  ]),
+  T('perelman', 'Grigori Perelman', [
+    F("Which country is Grigori Perelman from?", "Russia", ["Ukraine", "Poland", "Israel"], "Perelman is from Russia."),
+    F("Which famous conjecture did Perelman prove?", "Poincaré conjecture", ["Riemann hypothesis", "Goldbach conjecture", "Fermat's theorem"], "He proved the Poincaré conjecture."),
+    F("Which top math prize did Perelman refuse in 2006?", "Fields Medal", ["Nobel Prize", "Abel Prize", "Wolf Prize"], "He turned down the Fields Medal."),
+    F("How much prize money did he also refuse?", "$1 million", ["$1,000", "$100", "$10 million"], "He refused $1 million."),
+    F("Where did Perelman post his proof?", "online", ["in a journal", "in a book", "on a blackboard"], "He simply posted it online."),
+    F("Which branch of math is the Poincaré conjecture in?", "topology", ["algebra", "statistics", "number theory"], "It belongs to topology."),
+  ]),
+  T('arrows-theorem', "Arrow's Impossibility Theorem", [
+    F("What does Arrow's theorem study?", "voting systems", ["arrows", "archery", "maps"], "It studies voting systems."),
+    F("Who proved the theorem?", "Kenneth Arrow", ["John Nash", "Amartya Sen", "John von Neumann"], "Kenneth Arrow proved it."),
+    F("What does the theorem say no ranked voting system can be?", "perfectly fair", ["fast", "secret", "cheap"], "No ranked system is perfectly fair."),
+    F("Which prize did Arrow win in 1972?", "Nobel in Economics", ["Fields Medal", "Turing Award", "Pulitzer"], "He won the Nobel in Economics."),
+    F("What is the voting paradox where A beats B beats C beats A?", "Condorcet paradox", ["Simpson paradox", "Zeno paradox", "Monty Hall"], "This is the Condorcet paradox."),
+    F("Which French noble described that paradox in 1785?", "Marquis de Condorcet", ["Voltaire", "Rousseau", "Descartes"], "The Marquis de Condorcet described it."),
+  ]),
+  T('rubiks-cube', "The Rubik's Cube", [
+    F("Which country was Ernő Rubik from?", "Hungary", ["Austria", "Poland", "Czechia"], "Rubik was from Hungary."),
+    F("In which year was the Rubik's Cube invented?", "1974", ["1964", "1984", "1994"], "It was invented in 1974."),
+    F("What is the most moves needed to solve any Rubik's Cube?", "20", ["5", "50", "100"], "Any cube can be solved in 20 moves."),
+    F("What is 20 called in cube circles?", "God's number", ["the magic number", "the limit", "Rubik's number"], "Twenty is God's number."),
+    F("About how many positions can a Rubik's Cube have?", "43 quintillion", ["43 million", "43 billion", "43 thousand"], "It has about 43 quintillion positions."),
+    F("What was Rubik's original name for the cube?", "Magic Cube", ["Puzzle Box", "Color Cube", "Twist Block"], "He first called it the Magic Cube."),
+  ]),
+  T('hyperbolic-crochet', 'Hyperbolic Crochet', [
+    F("Which mathematician first crocheted hyperbolic planes?", "Daina Taimiņa", ["Emmy Noether", "Ada Lovelace", "Sofia Kovalevskaya"], "Daina Taimiņa first crocheted them."),
+    F("In what year did she first crochet one?", "1997", ["1897", "1957", "2017"], "She made the first in 1997."),
+    F("What do hyperbolic shapes look like?", "frilly and ruffled", ["flat", "round", "square"], "They look frilly and ruffled."),
+    F("Which sea creatures look hyperbolic?", "corals", ["sharks", "whales", "octopuses"], "Many corals are hyperbolic."),
+    F("Which big crochet art project models coral reefs?", "Crochet Coral Reef", ["Yarn Ocean", "Knitted Sea", "Woolly Reef"], "The Crochet Coral Reef models them."),
+    F("What do a hyperbolic triangle's angles sum to?", "less than 180°", ["exactly 180°", "more than 180°", "zero"], "Hyperbolic triangle angles add to less than 180°."),
+  ]),
+  T('square-roots', 'Square Roots', [
+    F("Which symbol is the square root sign?", "radical", ["caret", "sigma", "slash"], "The root sign is called a radical."),
+    F("What is the square root of 2 to three decimals?", "1.414", ["1.141", "1.732", "2.236"], "Root 2 is about 1.414."),
+    F("Which German introduced the radical sign in 1525?", "Christoff Rudolff", ["Martin Luther", "Johannes Kepler", "Albrecht Dürer"], "Christoff Rudolff introduced the sign."),
+    F("Which ancient method finds square roots by averaging?", "Babylonian method", ["Roman method", "Greek method", "Egyptian method"], "It is the Babylonian method."),
+    F("Which famous Quake game code used a fast inverse square root trick?", "Quake III", ["Doom", "Tetris", "Pac-Man"], "Quake III used the trick."),
+    F("What is the square root of 1 million?", "1,000", ["100", "10,000", "500"], "Its square root is 1,000."),
+  ]),
+];

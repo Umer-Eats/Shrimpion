@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('paralympics', 'The Paralympics', [
+    F("Which athletes compete in the Paralympics?", "disabled athletes", ["juniors", "veterans", "amateurs"], "The Paralympics are for disabled athletes."),
+    F("In which year were the first official Paralympics held?", "1960", ["1948", "1972", "1988"], "The first official Paralympics were held in Rome in 1960."),
+    F("Which English hospital's games led to the Paralympics?", "Stoke Mandeville", ["Great Ormond Street", "St Thomas'", "Guy's"], "Games at Stoke Mandeville led to the Paralympics."),
+    F("Which doctor founded the Stoke Mandeville Games?", "Ludwig Guttmann", ["Roger Bannister", "Pierre de Coubertin", "Philip Craven"], "Dr. Ludwig Guttmann founded the games in 1948."),
+    F("What does the Paralympic symbol of three crescents represent?", "agitos", ["rings", "stars", "waves"], "The three agitos mean I move in Latin."),
+    F("Which sport for visually impaired athletes uses a ball with bells?", "goalball", ["boccia", "sitting volleyball", "wheelchair rugby"], "The sport of goalball uses a ball with bells inside."),
+  ]),
+  T('sachin-tendulkar', 'Sachin Tendulkar', [
+    F("Which sport did Sachin Tendulkar play?", "cricket", ["hockey", "football", "tennis"], "Sachin Tendulkar played cricket."),
+    F("Which country did Tendulkar play for?", "India", ["Pakistan", "Sri Lanka", "England"], "Tendulkar played for India."),
+    F("How many international centuries did Tendulkar score?", "100", ["50", "75", "150"], "Tendulkar scored 100 international centuries."),
+    F("What is Tendulkar's nickname?", "Little Master", ["Big Show", "The Wall", "Run Machine"], "Tendulkar is nicknamed the Little Master."),
+    F("In which year did Tendulkar win the World Cup?", "2011", ["2003", "2007", "2015"], "Tendulkar won the World Cup in 2011."),
+    F("Who was the first man to score a double century in a one-day international?", "Sachin Tendulkar", ["Virender Sehwag", "Rohit Sharma", "Chris Gayle"], "Sachin Tendulkar scored the first ODI double century in 2010."),
+  ]),
+  T('le-mans', 'Le Mans 24 Hours', [
+    F("In which country is the Le Mans 24 Hours raced?", "France", ["Italy", "Belgium", "Germany"], "The Le Mans 24 Hours is raced in France."),
+    F("How long does the Le Mans race last?", "24 hours", ["12 hours", "6 hours", "48 hours"], "The race lasts 24 hours."),
+    F("In which year was the first Le Mans race held?", "1923", ["1903", "1950", "1966"], "The first Le Mans race was held in 1923."),
+    F("Which manufacturer has won Le Mans the most times?", "Porsche", ["Ferrari", "Audi", "Toyota"], "Porsche has won Le Mans the most times."),
+    F("Which film shows Ford beating Ferrari at Le Mans in 1966?", "Ford v Ferrari", ["Rush", "Le Mans", "Grand Prix"], "Ford v Ferrari shows Ford winning in 1966."),
+    F("What was the old Le Mans start where drivers ran to their cars called?", "Le Mans start", ["rolling start", "grid start", "flying start"], "In the old Le Mans start, drivers ran across the track."),
+  ]),
+  T('rock-climbing', 'Rock Climbing', [
+    F("What is climbing short walls without ropes called?", "bouldering", ["abseiling", "rappelling", "scrambling"], "Climbing short walls without ropes is bouldering."),
+    F("At which Olympics did sport climbing debut?", "Tokyo 2020", ["London 2012", "Rio 2016", "Beijing 2008"], "Sport climbing debuted at Tokyo 2020."),
+    F("Which giant granite wall in Yosemite is famous with climbers?", "El Capitan", ["Half Dome", "Devils Tower", "Matterhorn"], "El Capitan is famous with climbers."),
+    F("Who climbed El Capitan without ropes in 2017?", "Alex Honnold", ["Tommy Caldwell", "Lynn Hill", "Chris Sharma"], "Alex Honnold climbed El Capitan without ropes."),
+    F("Which film shows Honnold's ropeless climb?", "Free Solo", ["The Dawn Wall", "Meru", "Touching the Void"], "Free Solo shows Honnold's climb."),
+    F("What chalk powder do climbers use for grip?", "magnesium carbonate", ["talc", "salt", "flour"], "Climbers use magnesium carbonate for grip."),
+  ]),
+  T('billie-jean-king', 'Billie Jean King', [
+    F("Which sport did Billie Jean King play?", "tennis", ["golf", "squash", "badminton"], "Billie Jean King played tennis."),
+    F("What was King's famous 1973 match called?", "Battle of the Sexes", ["Game of the Century", "Clash of Titans", "Fight Night"], "King won the Battle of the Sexes in 1973."),
+    F("Whom did King beat in the Battle of the Sexes?", "Bobby Riggs", ["Jimmy Connors", "Arthur Ashe", "Rod Laver"], "King beat Bobby Riggs."),
+    F("How many Wimbledon titles did King win in all events?", "20", ["6", "12", "30"], "King won 20 Wimbledon titles across all events."),
+    F("Which women's tour did King help found?", "WTA", ["ATP", "ITF", "LPGA"], "King helped found the WTA."),
+    F("What is the women's team competition named after her?", "Billie Jean King Cup", ["Fed Cup", "Davis Cup", "Wightman Cup"], "The Fed Cup was renamed the Billie Jean King Cup."),
+  ]),
+  T('decathlon', 'Decathlon', [
+    F("How many events are in a decathlon?", "ten", ["five", "seven", "twelve"], "A decathlon has ten events."),
+    F("Over how many days is the decathlon held?", "two", ["one", "three", "five"], "The decathlon is held over two days."),
+    F("Which event ends the decathlon?", "1500 meters", ["100 meters", "javelin", "pole vault"], "The decathlon ends with the 1500 meters."),
+    F("What title does the Olympic decathlon champion often get?", "world's greatest athlete", ["fastest man", "strongest man", "king of sport"], "The champion is often called the world's greatest athlete."),
+    F("Which American won the 1912 decathlon but was later stripped of it?", "Jim Thorpe", ["Jesse Owens", "Bob Mathias", "Bruce Jenner"], "Jim Thorpe won in 1912 and had his medals restored later."),
+    F("What is the women's seven-event version called?", "heptathlon", ["pentathlon", "triathlon", "hexathlon"], "Women compete in the heptathlon."),
+  ]),
+  T('darts', 'Darts', [
+    F("What is the highest score with three darts?", "180", ["150", "160", "200"], "The highest score with three darts is 180."),
+    F("What is the bullseye's outer ring worth?", "25", ["10", "20", "50"], "The outer bull is worth 25."),
+    F("What number is at the top of a dartboard?", "20", ["1", "10", "12"], "The number 20 sits at the top of a dartboard."),
+    F("What is the line players throw from called?", "oche", ["mark", "toe line", "hockey"], "Darts players throw from the oche."),
+    F("Which player won 16 world titles, nicknamed The Power?", "Phil Taylor", ["Michael van Gerwen", "Eric Bristow", "Raymond van Barneveld"], "Phil Taylor won 16 world titles."),
+    F("Which teenager reached the 2024 world final at 16?", "Luke Littler", ["Josh Rock", "Gerwyn Price", "Luke Humphries"], "Luke Littler reached the 2024 final at 16."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('turkish-words', 'Words from Turkish', [
+    F("Which drink's name came to English through Turkish kahve?", "coffee", ["cocoa", "tea", "sherbet"], "English got coffee from Turkish kahve."),
+    F("Which spring flower's name comes from Turkish for turban?", "tulip", ["lily", "iris", "rose"], "The tulip looks like a turban."),
+    F("Which fermented milk food has a Turkish name?", "yogurt", ["kefir", "curd", "skyr"], "Even the word yogurt is Turkish."),
+    F("Which word for a small newsstand booth is Turkish?", "kiosk", ["booth", "kiosque", "stand"], "A garden pavilion gave us kiosk."),
+    F("Which Turkish dish of spit-roasted meat is popular worldwide?", "döner kebab", ["moussaka", "falafel", "paella"], "A rotating spit cooks döner kebab."),
+    F("Which word for a long sofa came from Turkish?", "divan", ["settee", "couch", "futon"], "A council room's seat gave us divan."),
+  ]),
+  T('irony', 'Irony', [
+    F("What is saying the opposite of what you mean called?", "verbal irony", ["dramatic irony", "a pun", "a simile"], "Saying lovely weather in a storm is verbal irony."),
+    F("What irony is it when the audience knows more than the characters?", "dramatic irony", ["verbal irony", "satire", "hyperbole"], "Romeo not knowing Juliet lives is dramatic irony."),
+    F("Which Greek tragic hero is a classic case of dramatic irony?", "Oedipus", ["Achilles", "Odysseus", "Jason"], "Oedipus hunts a killer who is himself."),
+    F("Which O. Henry story ends with swapped gifts that cancel out?", "The Gift of the Magi", ["The Ransom of Red Chief", "The Last Leaf", "The Cop and the Anthem"], "The Gift of the Magi ends with useless gifts."),
+    F("Which Alanis Morissette song is famous for misusing irony?", "Ironic", ["You Oughta Know", "Hand in My Pocket", "Thank U"], "Critics joke that Ironic has little real irony."),
+    F("Which Greek word for a feigned ignorance gave us irony?", "eironeia", ["ironos", "kairos", "ethos"], "Irony comes from Greek eironeia."),
+  ]),
+  T('finnish-hungarian', 'Finnish and Hungarian', [
+    F("Which language family do Finnish and Hungarian belong to?", "Uralic", ["Germanic", "Slavic", "Romance"], "Both belong to the Uralic family."),
+    F("Which mountain range gives the family its name?", "Ural Mountains", ["Alps", "Carpathians", "Caucasus"], "The family is named for the Ural Mountains."),
+    F("Which close relative of Finnish is spoken across the Gulf?", "Estonian", ["Latvian", "Swedish", "Russian"], "Estonian is close to Finnish."),
+    F("Which word for a hot steam room came from Finnish?", "sauna", ["spa", "hammam", "jacuzzi"], "The steam room sauna is Finnish."),
+    F("Which Hungarian word became a word for a horse-drawn carriage?", "coach", ["cab", "wagon", "cart"], "The town of Kocs gave us coach."),
+    F("Roughly how many grammatical cases does Hungarian have?", "18", ["4", "8", "40"], "Hungarian has about 18 cases."),
+  ]),
+  T('norman-english', 'The Norman Conquest and English', [
+    F("Which language did the Norman rulers speak?", "Norman French", ["Latin", "Old Norse", "Breton"], "They spoke Norman French."),
+    F("Which English word for the meat of a cow came from French?", "beef", ["cow", "ox", "calf"], "The farm animal stayed English, but beef is French."),
+    F("Which French-derived word names the meat of a pig?", "pork", ["swine", "hog", "boar"], "French gave us pork."),
+    F("Which Norman survey of England was finished in 1086?", "Domesday Book", ["Magna Carta", "Pipe Roll", "Anglo-Saxon Chronicle"], "The Domesday Book surveyed England."),
+    F("Which language did English law courts use for centuries after?", "Law French", ["Old English", "Latin only", "Welsh"], "Courts used Law French."),
+    F("Which pair shows English versus French origin?", "ask and inquire", ["sun and moon", "run and walk", "red and blue"], "The pair ask and inquire shows the split."),
+  ]),
+  T('reduplication', 'Reduplication', [
+    F("What is repeating a word or part of it, as in bye-bye, called?", "reduplication", ["alliteration", "rhyme", "echoism"], "Doubling words is reduplication."),
+    F("Which word means a messy jumble, like hodge-podge?", "mishmash", ["fiddle", "riddle", "bungle"], "A jumble is a mishmash."),
+    F("Which word means to dither indecisively?", "shilly-shally", ["hurry-scurry", "hocus-pocus", "tip-top"], "To dither is to shilly-shally."),
+    F("Which rule makes us say tick-tock, not tock-tick?", "vowel order", ["spelling", "rhythm", "length"], "A vowel order rule puts i before o."),
+    F("Which Malay language uses reduplication for plurals?", "Indonesian", ["Thai", "Japanese", "Hindi"], "In Indonesian, orang-orang means people."),
+    F("Which reduplicated word names a magician's nonsense?", "hocus-pocus", ["hanky-panky", "helter-skelter", "hurly-burly"], "A magician says hocus-pocus."),
+  ]),
+  T('hawaiian', 'Hawaiian', [
+    F("How many letters are in the Hawaiian alphabet?", "13", ["8", "21", "26"], "The Hawaiian alphabet has 13 letters."),
+    F("What does the Hawaiian word wiki mean?", "quick", ["know", "page", "help"], "Wiki means quick in Hawaiian."),
+    F("Which Hawaiian word means both hello and love?", "aloha", ["mahalo", "ohana", "lanai"], "Hello and love are both aloha."),
+    F("Which Hawaiian word means thank you?", "mahalo", ["aloha", "pono", "keiki"], "To say thanks, use mahalo."),
+    F("Which Hawaiian word means family?", "ohana", ["kai", "lei", "hale"], "Family is ohana, as in Lilo & Stitch."),
+    F("Which mark shows a glottal stop in Hawaiian?", "ʻokina", ["kahakō", "umlaut", "tilde"], "The ʻokina marks a glottal stop."),
+  ]),
+  T('cooking-terms', 'Cooking Terms', [
+    F("What does al dente mean for pasta?", "firm to the bite", ["very soft", "overcooked", "cold"], "Pasta al dente is firm to the bite."),
+    F("What is briefly boiling then chilling vegetables called?", "blanching", ["braising", "basting", "brining"], "That is blanching."),
+    F("Which French term means everything in its place?", "mise en place", ["à la carte", "sous vide", "bon appétit"], "Chefs prep with mise en place."),
+    F("What is cooking food sealed in a bag in warm water?", "sous vide", ["en papillote", "flambé", "confit"], "The bag method is sous vide."),
+    F("What is setting alcohol alight in a pan called?", "flambé", ["sauté", "julienne", "glaze"], "Lighting the pan is flambé."),
+    F("What are thin matchstick-cut vegetables called?", "julienne", ["brunoise", "chiffonade", "dice"], "Matchsticks are julienne."),
+  ]),
+];

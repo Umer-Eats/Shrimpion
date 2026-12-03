@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('copa-america', 'The Copa América', [
+    F("Which continent's football championship is the Copa América?", "South America", ["Europe", "Africa", "Asia"], "It is South America's football championship."),
+    F("When was the first Copa América held?", "1916", ["1930", "1950", "1966"], "The first Copa América was held in 1916."),
+    F("Which country has won the most Copa Américas?", "Argentina", ["Brazil", "Uruguay", "Chile"], "Argentina has won the most titles."),
+    F("Which star finally won his first Copa with Argentina in 2021?", "Lionel Messi", ["Diego Maradona", "Sergio Agüero", "Ángel Di María"], "Lionel Messi won in 2021."),
+    F("Which famous stadium hosted the 2021 final?", "Maracanã", ["Monumental", "Centenario", "Azteca"], "The 2021 final was at the Maracanã."),
+    F("Which country hosted the 2024 Copa América?", "USA", ["Brazil", "Mexico", "Argentina"], "The 2024 edition was held in the USA."),
+  ]),
+  T('johan-cruyff', 'Johan Cruyff', [
+    F("Which country did Johan Cruyff play for?", "Netherlands", ["Belgium", "Germany", "Spain"], "Cruyff played for the Netherlands."),
+    F("Which famous move is named after Cruyff?", "Cruyff Turn", ["Rabona", "Bicycle Kick", "Rainbow Flick"], "The Cruyff Turn is named after him."),
+    F("Which style of play is Cruyff linked to?", "Total Football", ["Catenaccio", "Long Ball", "Park the Bus"], "Cruyff is linked to Total Football."),
+    F("Which Dutch club did Cruyff star for?", "Ajax", ["PSV", "Feyenoord", "AZ"], "Cruyff starred for Ajax."),
+    F("Which Spanish club did Cruyff later coach?", "Barcelona", ["Real Madrid", "Sevilla", "Valencia"], "Cruyff coached Barcelona."),
+    F("Which shirt number did Cruyff famously wear?", "14", ["9", "10", "7"], "Cruyff famously wore 14."),
+  ]),
+  T('iditarod', 'The Iditarod', [
+    F("What kind of race is the Iditarod?", "sled dog race", ["car race", "horse race", "ski race"], "The Iditarod is a sled dog race."),
+    F("In which US state is the Iditarod?", "Alaska", ["Montana", "Maine", "Minnesota"], "The Iditarod is in Alaska."),
+    F("Which town is the finish line?", "Nome", ["Anchorage", "Fairbanks", "Juneau"], "The race finishes in Nome."),
+    F("Which 1925 serum run inspired the race?", "diphtheria", ["measles", "flu", "polio"], "A 1925 diphtheria serum run inspired it."),
+    F("Which famous dog led the last leg of the 1925 run?", "Balto", ["Togo", "Laika", "Rin Tin Tin"], "Balto led the last leg."),
+    F("What is the sled driver called?", "musher", ["jockey", "skipper", "rider"], "The driver is called a musher."),
+  ]),
+  T('speed-skating', 'Speed Skating', [
+    F("Which season's Olympics include speed skating?", "Winter Olympics", ["Summer Olympics", "Youth Games", "Paralympics only"], "Speed skating is in the Winter Olympics."),
+    F("How long is a standard speed skating oval?", "400 meters", ["100 meters", "200 meters", "1 km"], "A standard oval is 400 meters."),
+    F("Which country dominates long-track speed skating?", "Netherlands", ["USA", "Canada", "Norway"], "The Netherlands dominates it."),
+    F("Which short version is raced on a smaller rink?", "short track", ["mini track", "half track", "sprint track"], "The smaller version is short track."),
+    F("Which American won five golds in 1980?", "Eric Heiden", ["Dan Jansen", "Apolo Ohno", "Bonnie Blair"], "Eric Heiden won five golds in 1980."),
+    F("What hinged skate changed the sport in the 1990s?", "klapskate", ["roller skate", "blade skate", "flip skate"], "The hinged klapskate changed the sport."),
+  ]),
+  T('rafael-nadal', 'Rafael Nadal', [
+    F("Which country is Rafael Nadal from?", "Spain", ["Argentina", "Italy", "Portugal"], "Rafael Nadal is from Spain."),
+    F("Which surface is Nadal called the King of?", "clay", ["grass", "hard court", "carpet"], "Nadal is called the King of clay."),
+    F("How many French Open titles did Nadal win?", "14", ["7", "10", "20"], "Nadal won 14 French Open titles."),
+    F("Which hand does Nadal play tennis with?", "left", ["right", "both", "neither"], "Nadal plays with his left hand."),
+    F("Which Spanish island is Nadal from?", "Mallorca", ["Ibiza", "Tenerife", "Menorca"], "Nadal is from Mallorca."),
+    F("Which great rival did Nadal beat in the 2008 Wimbledon final?", "Roger Federer", ["Novak Djokovic", "Andy Murray", "Andy Roddick"], "Nadal beat Roger Federer in 2008."),
+  ]),
+  T('karate', 'Karate', [
+    F("Which country does karate come from?", "Japan", ["China", "Korea", "Thailand"], "Karate comes from Japan."),
+    F("What does karate mean?", "empty hand", ["strong fist", "fast foot", "quiet mind"], "Karate means empty hand."),
+    F("Which Japanese island is karate's birthplace?", "Okinawa", ["Hokkaido", "Kyushu", "Honshu"], "Karate was born on Okinawa."),
+    F("What color belt is the highest common rank?", "black", ["red", "white", "brown"], "The highest common rank is the black belt."),
+    F("What is a set sequence of karate moves called?", "kata", ["kumite", "dojo", "gi"], "A set sequence is a kata."),
+    F("At which Olympics did karate debut?", "Tokyo 2020", ["Beijing 2008", "London 2012", "Paris 2024"], "Karate debuted at Tokyo 2020."),
+  ]),
+  T('netball', 'Netball', [
+    F("How many players are on a netball team on court?", "seven", ["five", "six", "eleven"], "A netball team has seven players on court."),
+    F("Can netball players run with the ball?", "not allowed", ["yes", "only defenders", "for 3 steps"], "Running with the ball is not allowed."),
+    F("Which sport was netball adapted from?", "basketball", ["volleyball", "handball", "korfball"], "Netball was adapted from basketball."),
+    F("Does a netball hoop have a backboard?", "no backboard", ["yes", "only indoors", "a glass one"], "A netball hoop has no backboard."),
+    F("Which two positions can score goals?", "GS and GA", ["WA and WD", "C and GD", "GK and GD"], "Only GS and GA can score."),
+    F("Which country has won the most Netball World Cups?", "Australia", ["New Zealand", "England", "Jamaica"], "Australia has won the most."),
+  ]),
+];

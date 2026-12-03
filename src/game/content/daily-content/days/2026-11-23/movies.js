@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('oppenheimer', 'Oppenheimer', [
+    F("Who directed Oppenheimer?", "Christopher Nolan", ["Denis Villeneuve", "Steven Spielberg", "Ridley Scott"], "Christopher Nolan directed it."),
+    F("Which actor played J. Robert Oppenheimer?", "Cillian Murphy", ["Matt Damon", "Robert Downey Jr.", "Tom Hardy"], "Cillian Murphy played him."),
+    F("Which actor played Lewis Strauss and won an Oscar?", "Robert Downey Jr.", ["Matt Damon", "Gary Oldman", "Kenneth Branagh"], "Robert Downey Jr. won for Strauss."),
+    F("Which secret New Mexico lab is the film's setting?", "Los Alamos", ["Area 51", "Oak Ridge", "Sandia"], "The lab is at Los Alamos."),
+    F("What was the first atomic bomb test called?", "Trinity", ["Fat Man", "Little Boy", "Castle Bravo"], "The test was called Trinity."),
+    F("How was the Trinity explosion filmed without CGI?", "practical effects", ["real bomb", "animation", "stock footage"], "Nolan used practical effects."),
+  ]),
+  T('peter-jackson', 'Peter Jackson', [
+    F("Which country is Peter Jackson from?", "New Zealand", ["Australia", "UK", "Ireland"], "Peter Jackson is from New Zealand."),
+    F("Which trilogy did Jackson direct from Tolkien?", "The Lord of the Rings", ["The Chronicles of Narnia", "His Dark Materials", "Harry Potter"], "He directed The Lord of the Rings."),
+    F("How many Oscars did The Return of the King win?", "11", ["5", "8", "14"], "It won 11 Oscars."),
+    F("Which giant ape did Jackson remake in 2005?", "King Kong", ["Mighty Joe Young", "Godzilla", "Tarzan"], "He remade King Kong."),
+    F("Which WWI documentary did Jackson colorize?", "They Shall Not Grow Old", ["1917", "Paths of Glory", "War Horse"], "He colorized They Shall Not Grow Old."),
+    F("Which Beatles documentary did Jackson make?", "Get Back", ["Help!", "Yellow Submarine", "Let It Be"], "He made Get Back."),
+  ]),
+  T('day-lewis', 'Daniel Day-Lewis', [
+    F("How many Best Actor Oscars has Daniel Day-Lewis won?", "three", ["one", "two", "four"], "He has won three Best Actor Oscars."),
+    F("Which president did Day-Lewis play in 2012?", "Abraham Lincoln", ["George Washington", "Thomas Jefferson", "JFK"], "He played Abraham Lincoln."),
+    F("Which oil-man film says I drink your milkshake?", "There Will Be Blood", ["Giant", "Chinatown", "No Country"], "The line comes from There Will Be Blood."),
+    F("Which acting method is Day-Lewis known for?", "method acting", ["improv", "mime", "puppetry"], "He is known for method acting."),
+    F("Which film had him paint and write with only his left foot?", "My Left Foot", ["The Boxer", "In the Name of the Father", "Phantom Thread"], "He played Christy Brown in My Left Foot."),
+    F("Which fashion designer did he play in Phantom Thread?", "Reynolds Woodcock", ["Christian Dior", "Coco Chanel", "Yves Saint Laurent"], "He played Reynolds Woodcock."),
+  ]),
+  T('dark-knight', 'The Dark Knight', [
+    F("Who played the Joker in The Dark Knight?", "Heath Ledger", ["Jared Leto", "Joaquin Phoenix", "Jack Nicholson"], "Heath Ledger played the Joker."),
+    F("Who played Batman in The Dark Knight?", "Christian Bale", ["Ben Affleck", "Michael Keaton", "George Clooney"], "Christian Bale played Batman."),
+    F("Which district attorney becomes Two-Face?", "Harvey Dent", ["Jim Gordon", "Alfred", "Lucius Fox"], "Harvey Dent becomes Two-Face."),
+    F("What does the Joker famously ask?", "Why so serious?", ["Who am I?", "Are you afraid?", "Do you bleed?"], "He asks Why so serious?"),
+    F("Which real vehicle did they flip in Chicago for a stunt?", "a semi truck", ["a bus", "a tank", "a train"], "They flipped a semi truck for real."),
+    F("Which award did Heath Ledger win posthumously?", "Oscar", ["Emmy", "Grammy", "Tony"], "He won the Oscar posthumously."),
+  ]),
+  T('paddington', 'Paddington', [
+    F("Which country does Paddington Bear come from?", "Peru", ["Bolivia", "Chile", "Brazil"], "Paddington comes from darkest Peru."),
+    F("What is Paddington's favorite food?", "marmalade", ["honey", "jam", "porridge"], "He loves marmalade."),
+    F("Which London station was the bear found at?", "Paddington", ["Victoria", "King's Cross", "Waterloo"], "He was found at Paddington station."),
+    F("Who wrote the original Paddington books?", "Michael Bond", ["A. A. Milne", "Roald Dahl", "Beatrix Potter"], "Michael Bond wrote them."),
+    F("What does Paddington keep under his hat?", "a sandwich", ["a key", "a letter", "money"], "He keeps a sandwich there for emergencies."),
+    F("Which actor played the villain in Paddington 2?", "Hugh Grant", ["Hugh Bonneville", "Colin Firth", "Jim Broadbent"], "Hugh Grant played the villain."),
+  ]),
+  T('roman-holiday', 'Roman Holiday', [
+    F("Which actress starred in Roman Holiday?", "Audrey Hepburn", ["Grace Kelly", "Marilyn Monroe", "Sophia Loren"], "Audrey Hepburn starred."),
+    F("What kind of royal does Hepburn play?", "a princess", ["a queen", "a duchess", "a countess"], "She plays a princess."),
+    F("Which actor played the reporter Joe?", "Gregory Peck", ["Cary Grant", "James Stewart", "William Holden"], "Gregory Peck played Joe."),
+    F("Which Roman stone face bites liars' hands in the film?", "Mouth of Truth", ["Trevi Fountain", "Spanish Steps", "Colosseum"], "They visit the Mouth of Truth."),
+    F("What vehicle do they ride through Rome?", "a Vespa", ["a horse", "a bus", "a bicycle"], "They ride a Vespa."),
+    F("Which blacklisted writer secretly wrote Roman Holiday?", "Dalton Trumbo", ["Ring Lardner", "Ben Hecht", "Billy Wilder"], "Dalton Trumbo wrote it under another name."),
+  ]),
+  T('movie-trailers', 'Movie Trailers', [
+    F("Why are they called trailers?", "shown after the film", ["shown on trucks", "followed actors", "very long"], "They were first shown after the film, trailing it."),
+    F("Which famous voice said In a world...?", "Don LaFontaine", ["Morgan Freeman", "James Earl Jones", "Hal Douglas"], "Don LaFontaine said In a world."),
+    F("Which loud sound became a cliché in 2010s trailers?", "the braam", ["a whistle", "a gong", "a bell"], "A deep horn, the braam, became a cliché."),
+    F("Which 2010 film popularized the braam?", "Inception", ["Avatar", "Tron", "Iron Man"], "Inception popularized it."),
+    F("Which kind of trailer is very short and early?", "teaser", ["spoiler", "featurette", "promo reel"], "A short early one is a teaser."),
+    F("Which Star Wars trailer had fans buying tickets just to see it?", "The Phantom Menace", ["A New Hope", "Rogue One", "The Force Awakens"], "Fans paid to see The Phantom Menace trailer."),
+  ]),
+];

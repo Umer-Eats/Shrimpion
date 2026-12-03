@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('gaelic-words', 'Words from Irish and Scottish Gaelic', [
+    F("Which drink's name comes from Gaelic for water of life?", "whisky", ["gin", "brandy", "rum"], "The word whisky means water of life."),
+    F("Which catchphrase word began as a Gaelic battle cry?", "slogan", ["racket", "fuss", "riot"], "A slogan was once a Gaelic battle cry."),
+    F("Which word for a wet bog comes from Irish Gaelic?", "bog", ["fen", "marsh", "swamp"], "Even the word bog is Gaelic, meaning soft."),
+    F("Which Scottish word for a small lake is Gaelic?", "loch", ["tarn", "mere", "pond"], "A loch is a Gaelic lake."),
+    F("Which word for a lively party comes from Irish Gaelic?", "craic", ["ceilidh", "hooley", "shindig"], "Good fun in Ireland is called craic."),
+    F("Which word for a ghostly wailing woman is Irish?", "banshee", ["kelpie", "selkie", "brownie"], "Her wail marks the banshee."),
+  ]),
+  T('alliteration', 'Alliteration and Assonance', [
+    F("What is repeating the first sound of nearby words called?", "alliteration", ["rhyme", "assonance", "onomatopoeia"], "Big brown bears show alliteration."),
+    F("What is repeating vowel sounds called?", "assonance", ["consonance", "rhyme", "cadence"], "The rain in Spain shows assonance."),
+    F("Which Old English epic relies on alliteration, not rhyme?", "Beowulf", ["The Canterbury Tales", "Paradise Lost", "The Iliad"], "Each line of Beowulf alliterates."),
+    F("Which tongue twister alliterates on the letter p?", "Peter Piper", ["Sally Sells", "Betty Botter", "Red Lorry"], "The twister about Peter Piper repeats the p sound."),
+    F("What is a hissing repeat of s sounds called?", "sibilance", ["cadence", "rhyme", "meter"], "Snakes slithering show sibilance."),
+    F("Repeating end consonants, as in pitter-patter, is called?", "consonance", ["assonance", "refrain", "cadence"], "That repetition is consonance."),
+  ]),
+  T('icelandic', 'Icelandic', [
+    F("Which old language is Icelandic very close to?", "Old Norse", ["Latin", "Old English", "Gaelic"], "Icelandic is close to Old Norse."),
+    F("What do Icelandic surnames usually show?", "a parent's name", ["a job", "a town", "a clan"], "Most surnames show a parent's name."),
+    F("What does the ending -dóttir mean?", "daughter", ["son", "wife", "sister"], "The ending means daughter."),
+    F("Which old letter for th is still used in Icelandic?", "thorn", ["eth only", "wynn", "yogh"], "Icelandic keeps the letter thorn, þ."),
+    F("What does Iceland's naming committee do?", "approves names", ["prints books", "runs elections", "names streets"], "A committee approves names for babies."),
+    F("Which medieval Icelandic tales tell of feuds and families?", "the sagas", ["the eddas", "the runes", "the skalds"], "Many feuds fill the sagas."),
+  ]),
+  T('middle-english', 'Middle English', [
+    F("Which poet wrote The Canterbury Tales in Middle English?", "Geoffrey Chaucer", ["William Langland", "John Gower", "Thomas Malory"], "Geoffrey Chaucer wrote in Middle English."),
+    F("Which event began the Middle English period?", "Norman Conquest", ["Black Death", "Viking raids", "the Reformation"], "It began after the Norman Conquest."),
+    F("Which language mixed into English after 1066?", "French", ["Latin only", "Dutch", "Welsh"], "Many French words mixed into English."),
+    F("What was the vowel change ending Middle English called?", "Great Vowel Shift", ["Grimm's Law", "Umlaut", "Sound Drift"], "It ended with the Great Vowel Shift."),
+    F("Who printed English books from 1476?", "William Caxton", ["Johannes Gutenberg", "William Tyndale", "John Wycliffe"], "William Caxton printed English books."),
+    F("Which knightly poem features a green giant?", "Sir Gawain", ["Beowulf", "Piers Plowman", "Le Morte"], "Sir Gawain faces the Green Knight."),
+  ]),
+  T('clipped-words', 'Clipped Words', [
+    F("Which everyday word is clipped from omnibus?", "bus", ["bike", "cab", "van"], "From a Latin word meaning for all, we got bus."),
+    F("Which word is clipped from influenza?", "flu", ["fever", "cold", "flux"], "The sickness name flu is short for a word about stars' sway."),
+    F("Which word is clipped from mobile vulgus, the fickle crowd?", "mob", ["gang", "crowd", "horde"], "Short for a Latin phrase for a fickle crowd, mob dates from 1688."),
+    F("Which word is clipped from fanatic?", "fan", ["fad", "freak", "buff"], "Short for a word for wild zealots, fan caught on in baseball."),
+    F("Which word is clipped from taxicab, itself from taximeter cabriolet?", "cab", ["car", "van", "bus"], "Short for a French carriage word, cab came to mean taxis."),
+    F("Which word is clipped from periwig?", "wig", ["hat", "bun", "curl"], "Short for a longer word for false hair, wig was common by 1700."),
+  ]),
+  T('welsh', 'Welsh', [
+    F("Which family of languages does Welsh belong to?", "Celtic", ["Germanic", "Romance", "Slavic"], "Welsh is a Celtic language."),
+    F("Which Welsh letter combination sounds like a breathy L?", "ll", ["ch", "dd", "ff"], "The double ll is a breathy sound."),
+    F("Which bird's name may come from Welsh for white head?", "penguin", ["walrus", "seal", "otter"], "The word penguin may mean white head in Welsh."),
+    F("Which Welsh village has a 58-letter name?", "Llanfairpwll", ["Betws-y-Coed", "Portmeirion", "Hay-on-Wye"], "Llanfairpwll has the long name."),
+    F("Which Welsh book of tales features Pwyll and Rhiannon?", "Mabinogion", ["Kalevala", "Edda", "Tain"], "The Mabinogion is a Welsh treasure."),
+    F("What does the Welsh festival eisteddfod celebrate?", "poetry and music", ["harvest", "sheep", "rugby"], "The eisteddfod celebrates poetry and music."),
+  ]),
+  T('ballet-terms', 'Ballet Terms', [
+    F("Which language gives ballet most of its terms?", "French", ["Italian", "Russian", "Spanish"], "Most ballet terms are French."),
+    F("What is a spin on one foot called?", "pirouette", ["plié", "jeté", "arabesque"], "A spin is a pirouette."),
+    F("What does plié literally mean?", "bent", ["jumped", "turned", "stretched"], "Plié means bent."),
+    F("Which stiff short skirt do ballerinas wear?", "tutu", ["sari", "kilt", "toga"], "The short skirt is a tutu."),
+    F("What is dancing on the tips of the toes called?", "en pointe", ["en face", "en l'air", "à terre"], "Dancing on toe tips is en pointe."),
+    F("What is ballet's term for the leading male dancer?", "premier danseur", ["prima ballerina", "corps", "soloist"], "The lead man is the premier danseur."),
+  ]),
+];

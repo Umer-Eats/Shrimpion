@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('words-from-japanese', 'Words from Japanese', [
+    F("Which word for a huge sea wave comes from Japanese for harbor wave?", "tsunami", ["typhoon", "monsoon", "maelstrom"], "The word tsunami comes from the Japanese for harbor wave."),
+    F("Which word for a tiny potted tree comes from Japanese?", "bonsai", ["ikebana", "topiary", "origami"], "The word bonsai means tray planting in Japanese."),
+    F("Which word for singing along to recorded music means empty orchestra?", "karaoke", ["anime", "kabuki", "emoji"], "The word karaoke means empty orchestra in Japanese."),
+    F("Which word for a business magnate comes from a Japanese title for a shogun?", "tycoon", ["mogul", "baron", "nabob"], "The word tycoon comes from taikun, a title foreigners used for the shogun."),
+    F("Which word for a small picture character comes from Japanese for picture and letter?", "emoji", ["emoticon", "kanji", "glyph"], "The word emoji combines the Japanese e, picture, and moji, letter, so its look-alike emotion is a coincidence."),
+    F("Which word for a person's boss comes from the Japanese for squad leader?", "honcho", ["sensei", "shogun", "kingpin"], "The word honcho comes from the Japanese hanchō, squad leader, picked up by US soldiers."),
+  ]),
+  T('onomatopoeia', 'Onomatopoeia', [
+    F("What is a word that imitates a sound, like buzz or bang, called?", "onomatopoeia", ["alliteration", "metaphor", "oxymoron"], "Words like buzz and bang are examples of onomatopoeia."),
+    F("Which sound does a dog make in English?", "woof", ["meow", "moo", "oink"], "English dogs say woof."),
+    F("In Japanese, what sound does a dog make?", "wan wan", ["bow wow", "guau guau", "hav hav"], "A Japanese dog says wan wan."),
+    F("In which language does a rooster crow cocorico?", "French", ["Spanish", "German", "Italian"], "A French rooster cries cocorico."),
+    F("What does the word onomatopoeia mean in Greek?", "name making", ["sound copying", "noise word", "echo speech"], "Onomatopoeia comes from the Greek for name making."),
+    F("Which comic-book sound word did the 1960s Batman TV show splash on screen?", "Kapow", ["Thwip", "Snikt", "Bamf"], "The 1960s Batman show splashed words like Kapow across fight scenes."),
+  ]),
+  T('days-of-week', 'Days of the Week', [
+    F("Which day of the week is named after the Moon?", "Monday", ["Sunday", "Saturday", "Friday"], "Monday is named after the Moon."),
+    F("Which day is named after the Roman god Saturn?", "Saturday", ["Sunday", "Thursday", "Tuesday"], "Saturday is named after the Roman god Saturn."),
+    F("Which day is named after Odin, also called Woden?", "Wednesday", ["Tuesday", "Thursday", "Friday"], "Wednesday is named after Woden, the English form of Odin."),
+    F("Which god of war gave his name to Tuesday?", "Tyr", ["Mars", "Ares", "Thor"], "Tuesday is named after Tyr, the one-handed Norse god of war."),
+    F("Which goddess gave her name to Friday?", "Frigg", ["Freyja", "Venus", "Hel"], "Friday is usually traced to Frigg, Odin's wife."),
+    F("In Portuguese, the weekdays are mostly named by what?", "numbers", ["planets", "saints", "colors"], "Portuguese weekdays use numbers, like segunda-feira, second day, for Monday."),
+  ]),
+  T('rosetta-stone', 'The Rosetta Stone', [
+    F("Which ancient writing did the Rosetta Stone help decode?", "hieroglyphs", ["cuneiform", "Linear B", "runes"], "The Rosetta Stone was the key to decoding Egyptian hieroglyphs."),
+    F("In which museum is the Rosetta Stone displayed?", "British Museum", ["Louvre", "Egyptian Museum", "Met Museum"], "The Rosetta Stone has been in the British Museum since 1802."),
+    F("How many scripts are carved on the stone?", "three", ["two", "four", "five"], "The stone carries the same decree in three scripts: hieroglyphic, Demotic and Greek."),
+    F("Which army's soldiers found the stone in 1799?", "French", ["British", "Ottoman", "Egyptian"], "Soldiers of Napoleon's French army found the stone in 1799."),
+    F("Which king is honored in the decree on the stone?", "Ptolemy V", ["Ramesses II", "Cleopatra VII", "Alexander the Great"], "The decree honors the young king Ptolemy V."),
+    F("Which English scholar made early progress on the stone before Champollion?", "Thomas Young", ["Michael Faraday", "John Dalton", "Humphry Davy"], "Thomas Young, also famous for physics, made early progress on the stone."),
+  ]),
+  T('acronyms', 'Acronyms', [
+    F("In the acronym NASA, what does the S stand for?", "Space", ["Science", "Systems", "Satellite"], "NASA stands for National Aeronautics and Space Administration."),
+    F("Which word for a light amplifier began as an acronym?", "laser", ["lens", "lamp", "flash"], "The word laser stands for light amplification by stimulated emission of radiation."),
+    F("Which word for underwater breathing gear began as an acronym?", "scuba", ["snorkel", "aqualung", "rebreather"], "The word scuba stands for self-contained underwater breathing apparatus."),
+    F("Which detection system's name stands for radio detection and ranging?", "radar", ["sonar", "lidar", "GPS"], "The word radar stands for radio detection and ranging."),
+    F("What is an acronym that is spelled out letter by letter, like FBI, called?", "initialism", ["abbreviation", "backronym", "contraction"], "An initialism like FBI is read letter by letter rather than as a word."),
+    F("Which common word is often wrongly claimed to be an acronym for port out, starboard home?", "posh", ["swank", "plush", "snob"], "The tale that posh means port out, starboard home is a popular myth."),
+  ]),
+  T('baby-animals', 'Baby Animal Names', [
+    F("What is a baby kangaroo called?", "joey", ["kit", "pup", "cub"], "A baby kangaroo is called a joey."),
+    F("What is a baby goat called?", "kid", ["calf", "foal", "lamb"], "A baby goat is called a kid."),
+    F("What is a baby swan called?", "cygnet", ["gosling", "eyas", "squab"], "A baby swan is called a cygnet."),
+    F("What is a baby hawk or falcon in the nest called?", "eyas", ["eaglet", "owlet", "fledge"], "A young hawk taken from the nest is called an eyas."),
+    F("What is a baby eel called?", "elver", ["fry", "spat", "nymph"], "A young eel heading upriver is called an elver."),
+    F("What is a baby echidna or platypus nicknamed?", "puggle", ["joey", "kit", "squeaker"], "A baby echidna or platypus is nicknamed a puggle."),
+  ]),
+  T('noah-webster', 'Noah Webster', [
+    F("Noah Webster is famous for writing what?", "a dictionary", ["a constitution", "a novel", "an encyclopedia"], "Noah Webster is famous for compiling a dictionary of American English."),
+    F("Webster changed colour to which American spelling?", "color", ["colur", "culler", "colr"], "Webster dropped the u, so colour became color."),
+    F("In which year did Webster publish his great American dictionary?", "1828", ["1755", "1776", "1900"], "Webster published An American Dictionary of the English Language in 1828."),
+    F("Which schoolbook by Webster was nicknamed the Blue-Backed Speller?", "American Spelling Book", ["New England Primer", "McGuffey Reader", "Common Sense"], "Webster's American Spelling Book, the Blue-Backed Speller, taught generations to read."),
+    F("Which company bought the rights to Webster's dictionary after his death?", "Merriam", ["Oxford", "Collins", "Random House"], "George and Charles Merriam bought the rights after Webster died in 1843."),
+    F("Which language did Webster spend years studying for his etymologies?", "Anglo-Saxon", ["Hebrew only", "Chinese", "Cherokee"], "Webster studied Anglo-Saxon and some twenty other languages for his word histories."),
+  ]),
+];

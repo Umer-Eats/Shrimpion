@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('rodin', 'Auguste Rodin', [
+    F("Which famous Rodin bronze shows a man deep in thought?", "The Thinker", ["The Kiss", "David", "The Burghers"], "Rodin's The Thinker sits deep in thought."),
+    F("Which country was Auguste Rodin from?", "France", ["Italy", "Belgium", "Spain"], "Rodin worked in France."),
+    F("Which Rodin marble shows two lovers embracing?", "The Kiss", ["The Thinker", "The Gates", "Eternal Spring"], "Two lovers embrace in The Kiss."),
+    F("Which giant doorway was The Thinker first made for?", "The Gates of Hell", ["The Arc de Triomphe", "The Louvre", "Notre-Dame"], "It was made for The Gates of Hell."),
+    F("Which poem inspired The Gates of Hell?", "Dante's Inferno", ["The Iliad", "Paradise Lost", "Beowulf"], "It was inspired by Dante's Inferno."),
+    F("Which sculptor was Rodin's student and lover?", "Camille Claudel", ["Berthe Morisot", "Mary Cassatt", "Sarah Bernhardt"], "Camille Claudel was his student and lover."),
+  ]),
+  T('pyramids-giza', 'The Pyramids of Giza', [
+    F("Which pharaoh built the Great Pyramid of Giza?", "Khufu", ["Tutankhamun", "Ramesses II", "Cleopatra"], "The Great Pyramid was built for Khufu."),
+    F("How many main pyramids stand at Giza?", "three", ["two", "five", "nine"], "Giza has three main pyramids."),
+    F("Which statue with a lion's body guards Giza?", "the Great Sphinx", ["the Colossus", "the Moai", "Anubis"], "Giza is guarded by the Great Sphinx."),
+    F("For how long was the Great Pyramid the tallest building on Earth?", "about 3,800 years", ["about 100 years", "about 500 years", "about 10,000 years"], "It held the title for about 3,800 years."),
+    F("Which ancient wonders list does the Great Pyramid top as the last survivor?", "Seven Wonders", ["Nine Marvels", "Five Treasures", "Twelve Sights"], "It is the last of the Seven Wonders standing."),
+    F("What shiny stone once covered the pyramids?", "white limestone", ["gold", "marble", "glass"], "They were cased in polished white limestone."),
+  ]),
+  T('radio', 'Radio', [
+    F("Which Italian is credited with sending early radio signals?", "Guglielmo Marconi", ["Alessandro Volta", "Enrico Fermi", "Galileo"], "Guglielmo Marconi pioneered radio."),
+    F("Which ocean did Marconi send a signal across in 1901?", "Atlantic", ["Pacific", "Indian", "Arctic"], "His signal crossed the Atlantic."),
+    F("What letter did that first transatlantic message spell?", "S", ["A", "M", "X"], "It was the letter S in Morse code."),
+    F("Which 1938 radio drama caused panic about Martians?", "The War of the Worlds", ["Dracula", "Frankenstein", "The Shadow"], "Orson Welles aired The War of the Worlds."),
+    F("Which ship's distress calls by radio saved survivors in 1912?", "Titanic", ["Lusitania", "Britannic", "Olympic"], "Radio calls from Titanic saved survivors."),
+    F("What does FM stand for?", "frequency modulation", ["fast music", "far message", "free media"], "FM means frequency modulation."),
+  ]),
+  T('american-revolution', 'The American Revolution', [
+    F("In which year was the Declaration of Independence signed?", "1776", ["1765", "1783", "1789"], "It was signed in 1776."),
+    F("Which protest dumped tea into a harbor?", "Boston Tea Party", ["Stamp Riot", "Philadelphia Party", "Salem March"], "Tea went into the harbor at the Boston Tea Party."),
+    F("Who wrote most of the Declaration of Independence?", "Thomas Jefferson", ["John Adams", "Benjamin Franklin", "George Washington"], "Thomas Jefferson wrote most of it."),
+    F("Who rode at midnight to warn the British were coming?", "Paul Revere", ["Nathan Hale", "John Hancock", "Patrick Henry"], "Paul Revere rode at midnight."),
+    F("Which country helped the Americans win?", "France", ["Spain only", "Netherlands only", "Russia"], "France sent troops and ships."),
+    F("At which town did the British surrender in 1781?", "Yorktown", ["Saratoga", "Trenton", "Lexington"], "The British surrendered at Yorktown."),
+  ]),
+  T('parrots', 'Parrots', [
+    F("Which parrot is famous for copying human speech?", "African grey", ["kea", "budgie", "lovebird"], "The African grey copies speech well."),
+    F("Which scientist taught Alex the grey parrot over 100 words?", "Irene Pepperberg", ["Jane Goodall", "Dian Fossey", "Temple Grandin"], "Irene Pepperberg trained Alex."),
+    F("Which flightless New Zealand parrot is nocturnal?", "kakapo", ["kea", "kaka", "kiwi"], "The night parrot is the kakapo."),
+    F("Which cheeky alpine parrot steals from cars?", "kea", ["kakapo", "macaw", "cockatoo"], "In the mountains, the kea steals from cars."),
+    F("Which big colorful parrots eat clay in the Amazon?", "macaws", ["budgies", "cockatiels", "lovebirds"], "Clay-licking macaws gather at river banks."),
+    F("How many toes on each parrot foot point forward?", "two", ["one", "three", "four"], "Parrot feet have two forward, and the other pair points back."),
+  ]),
+  T('rice', 'Rice', [
+    F("Which continent grows most of the world's rice?", "Asia", ["Africa", "Europe", "South America"], "Most rice grows in Asia."),
+    F("What are flooded rice fields called?", "paddies", ["orchards", "meadows", "groves"], "Rice grows in flooded paddies."),
+    F("Which Spanish dish is made with saffron rice?", "paella", ["risotto", "biryani", "pilaf"], "Saffron rice makes paella."),
+    F("Which Italian rice dish is stirred slowly?", "risotto", ["paella", "jambalaya", "congee"], "Slow stirring makes risotto."),
+    F("Which Philippine rice terraces are 2,000 years old?", "Banaue", ["Bali", "Sapa", "Longji"], "The terraces at Banaue are ancient."),
+    F("Which rice was engineered to fight vitamin A deficiency?", "Golden Rice", ["Black Rice", "Wild Rice", "Jasmine Rice"], "Golden Rice adds vitamin A."),
+  ]),
+  T('knights', 'Knights and Chivalry', [
+    F("What ceremony made a man a knight?", "dubbing", ["crowning", "baptism", "jousting"], "A knight was made by dubbing."),
+    F("What was a young knight in training called?", "squire", ["page only", "yeoman", "serf"], "Before knighthood, he served as a squire."),
+    F("What was a mounted contest with lances called?", "a joust", ["a duel", "a melee", "a siege"], "Knights clashed in a joust."),
+    F("Which code of honor did knights follow?", "chivalry", ["bushido", "omertà", "dharma"], "Knights followed chivalry."),
+    F("Which order of knights wore white with red crosses?", "Knights Templar", ["Hospitallers", "Teutonic Knights", "Garter Knights"], "The Knights Templar wore red crosses."),
+    F("Which legendary king had a Round Table of knights?", "King Arthur", ["King Alfred", "King Richard", "King Henry"], "King Arthur had the Round Table."),
+  ]),
+];

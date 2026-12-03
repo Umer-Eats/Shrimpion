@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('bengali-words', 'Words from Bengali and Indian English', [
+    F("Which word for a small house comes from Bengali?", "bungalow", ["cottage", "cabin", "hut"], "The word bungalow means Bengal-style house."),
+    F("Which word for a raw sugar comes from Hindi?", "jaggery", ["molasses", "treacle", "syrup"], "Raw cane sugar is jaggery."),
+    F("Which Indian English word means to move a meeting earlier?", "prepone", ["postpone", "forward", "advance"], "Indian English coined prepone as the opposite of postpone."),
+    F("Which word for loose sleepwear trousers comes from Hindi?", "pajamas", ["khakis", "jodhpurs", "slacks"], "Hindi gave us pajamas, meaning leg garment."),
+    F("Which hair-washing word comes from Hindi champo, to press?", "shampoo", ["lather", "rinse", "soap"], "The word shampoo first meant a head massage."),
+    F("Which word for a small boat comes from Bengali?", "dinghy", ["canoe", "kayak", "raft"], "The dinghy comes from Bengali."),
+  ]),
+  T('wellerisms', 'Wellerisms and Sayings', [
+    F("Which Dickens character gave Wellerisms their name?", "Sam Weller", ["Mr. Pickwick", "Fagin", "Scrooge"], "Sam Weller gave them their name."),
+    F("Which Dickens novel features Sam Weller?", "The Pickwick Papers", ["Oliver Twist", "Bleak House", "Hard Times"], "Sam Weller is in The Pickwick Papers."),
+    F("What pattern does a Wellerism follow?", "as X said", ["if X then Y", "once upon a time", "the end"], "It follows as X said."),
+    F("What is a short wise saying called?", "aphorism", ["anecdote", "limerick", "parable"], "A wise saying is an aphorism."),
+    F("What is a saying that contradicts itself called?", "paradox", ["proverb", "pun", "simile"], "A self-contradiction is a paradox."),
+    F("What is an overused, tired saying called?", "cliché", ["motto", "maxim", "slogan"], "A tired saying is a cliché."),
+  ]),
+  T('hand-gestures', 'Hand Gestures', [
+    F("Which gesture means OK in America but is rude elsewhere?", "OK sign", ["thumbs up", "peace sign", "wave"], "The OK sign can be rude elsewhere."),
+    F("Which two-finger gesture did Churchill make famous?", "V for victory", ["peace sign", "horns", "crossed fingers"], "Churchill made V for victory famous."),
+    F("What do crossed fingers wish for?", "good luck", ["silence", "peace", "money"], "Crossed fingers wish for good luck."),
+    F("Which gesture did Italians make famous with pinched fingers?", "ma che vuoi", ["bella", "ciao", "basta"], "The pinch means ma che vuoi."),
+    F("Which hand sign became a heavy metal salute?", "devil horns", ["thumbs up", "fist", "peace"], "The metal salute is devil horns."),
+    F("Which hand sign is a Hawaiian greeting?", "shaka", ["aloha", "hula", "lei"], "The Hawaiian greeting is the shaka."),
+  ]),
+  T('newspaper-words', 'Newspaper Words', [
+    F("What is the top news story called?", "the lead", ["the tail", "the fold", "the box"], "The top story is the lead."),
+    F("What is a big exclusive story called?", "scoop", ["dish", "splash", "spill"], "An exclusive is a scoop."),
+    F("What is a story's headline line under the title called?", "subhead", ["byline", "dateline", "caption"], "The line under is the subhead."),
+    F("What is the writer's name line called?", "byline", ["dateline", "headline", "tagline"], "The writer's name is the byline."),
+    F("What is the top half of a front page called?", "above the fold", ["the masthead", "the lede", "the banner"], "The top half is above the fold."),
+    F("What is a newspaper's name at the top called?", "masthead", ["banner", "logo", "crest"], "The name at top is the masthead."),
+  ]),
+  T('fashion-words', 'Fashion Words', [
+    F("Which coat is named after a Crimean War earl?", "cardigan", ["blazer", "parka", "trench coat"], "The Earl of Cardigan gave us the cardigan."),
+    F("Which sleeve style honors a one-armed British general?", "raglan", ["bishop", "cap", "puff"], "Lord Raglan lost an arm at Waterloo; the raglan sleeve honors him."),
+    F("Which hat is named after an 1882 play's heroine?", "fedora", ["trilby", "bowler", "beret"], "The fedora takes its name from Sardou's play Fédora."),
+    F("Which hooded jacket's name came via Russian from Nenets?", "parka", ["anorak", "kagoule", "duffle"], "The parka came to English from Arctic peoples via Russian."),
+    F("Which toggled coat is named after a Belgian town?", "duffle", ["poncho", "pea coat", "bolero"], "The duffle is named after Duffel, Belgium."),
+    F("Which sweater is named after an island near Guernsey?", "jersey", ["guernsey", "aran", "fair isle"], "The jersey is named after Jersey."),
+  ]),
+  T('mountain-words', 'Mountain and Valley Words', [
+    F("Which Scottish word means a mountain?", "ben", ["glen", "loch", "brae"], "In Scotland a mountain is a ben."),
+    F("Which Scottish word means a valley?", "glen", ["ben", "loch", "moor"], "A Scottish valley is a glen."),
+    F("Which word for a high flat area comes from French?", "plateau", ["mesa", "butte", "ridge"], "French gave us plateau."),
+    F("Which word for a flat-topped hill is Spanish?", "mesa", ["butte", "sierra", "cerro"], "Spanish mesa means table."),
+    F("Which French word means a mountain pass, used in cycling?", "col", ["gap", "notch", "saddle"], "Tour de France climbs often end at a col."),
+    F("Which Spanish word means saw-toothed mountain range?", "sierra", ["cordillera", "mesa", "montaña"], "Spanish sierra means saw."),
+  ]),
+  T('bird-names', 'Bird Names', [
+    F("Which bird's name means sea-diver in old Norse?", "loon", ["gull", "puffin", "tern"], "The loon dives in the sea."),
+    F("Which bird is named after Saint Peter walking on water?", "petrel", ["pelican", "puffin", "penguin"], "The petrel honors Saint Peter."),
+    F("Which bird's name comes from Welsh for white head?", "penguin", ["puffin", "pelican", "petrel"], "The word penguin may mean white head."),
+    F("Which extinct bird's name may come from Portuguese for fool?", "dodo", ["moa", "auk", "kiwi"], "Sailors called the dodo a fool for its tameness."),
+    F("Which bird's name comes from Greek for axe?", "pelican", ["heron", "stork", "crane"], "The pelican may be named for its axe-like bill."),
+    F("Which bird is named after its call cu-coo?", "cuckoo", ["owl", "dove", "robin"], "The cuckoo is named for its call."),
+  ]),
+];

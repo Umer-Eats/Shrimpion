@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('chessboard-grains', 'Exponential Growth and the Chessboard', [
+    F("In the legend, what grain doubles on each chessboard square?", "rice", ["wheat only", "corn", "barley"], "One grain of rice doubles on each square."),
+    F("How many squares does a chessboard have?", "64", ["32", "48", "100"], "A chessboard has 64 squares."),
+    F("What kind of growth keeps doubling?", "exponential", ["linear", "flat", "random"], "Doubling is exponential growth."),
+    F("How many grains are on the 10th square?", "512", ["100", "1,000", "20"], "The 10th square holds 512 grains."),
+    F("Which country is the chess grain legend often set in?", "India", ["China", "Egypt", "Persia only"], "The legend is often set in India."),
+    F("What rule estimates doubling time from a growth rate?", "Rule of 72", ["Rule of 10", "Rule of 50", "Rule of 100"], "Divide 72 by the rate: the Rule of 72."),
+  ]),
+  T('thales', 'Thales of Miletus', [
+    F("In which ancient land did Thales live?", "Greece", ["Egypt", "Persia", "Rome"], "Thales lived in ancient Greece."),
+    F("What did Thales measure using shadows?", "a pyramid's height", ["the Earth", "the Moon", "the sea"], "He measured a pyramid's height."),
+    F("What does Thales' theorem say about a triangle in a semicircle?", "it has a right angle", ["it is equal", "it is obtuse", "it is flat"], "Drawn in a semicircle, it has a right angle."),
+    F("Which event did Thales reportedly predict in 585 BC?", "a solar eclipse", ["a flood", "an earthquake", "a comet"], "He predicted a solar eclipse."),
+    F("What did Thales think everything was made of?", "water", ["fire", "air", "earth"], "He thought all was made of water."),
+    F("What did Thales do to prove philosophers could get rich?", "rented olive presses", ["sold maps", "mined gold", "taught kings"], "He rented olive presses before a big harvest."),
+  ]),
+  T('godel', 'Kurt Gödel', [
+    F("Which city did Kurt Gödel work in before America?", "Vienna", ["Berlin", "Prague", "Zurich"], "Gödel worked in Vienna."),
+    F("What do Gödel's incompleteness theorems show?", "unprovable truths", ["all math is wrong", "zero is infinite", "pi is rational"], "Any rich system has unprovable truths."),
+    F("Which famous physicist walked with Gödel at Princeton?", "Albert Einstein", ["Niels Bohr", "Max Planck", "Enrico Fermi"], "He walked daily with Albert Einstein."),
+    F("What flaw did Gödel claim to find in the US Constitution?", "a path to dictatorship", ["a typo", "a missing state", "no flag"], "He saw a path to dictatorship."),
+    F("In which year did Gödel publish incompleteness?", "1931", ["1901", "1921", "1951"], "He published it in 1931."),
+    F("Which universe did Gödel describe in relativity?", "a rotating one", ["a flat one", "a shrinking one", "a frozen one"], "He found a rotating one allowing time travel."),
+  ]),
+  T('buffons-needle', "Buffon's Needle", [
+    F("Which constant can dropping needles on lines estimate?", "pi", ["e", "phi", "zero"], "Random needle drops can estimate the circle number, pi."),
+    F("Which country was the Comte de Buffon from?", "France", ["Italy", "England", "Spain"], "Buffon was from France."),
+    F("What field of math does Buffon's needle belong to?", "geometric probability", ["algebra", "number theory", "topology"], "It began geometric probability."),
+    F("What was Buffon's main field of fame?", "natural history", ["music", "warfare", "law"], "He was famous for natural history."),
+    F("What kind of method uses random trials to estimate answers?", "Monte Carlo", ["Las Vegas", "Riviera", "Sahara"], "Random trials are a Monte Carlo method."),
+    F("What do the needles land on?", "parallel lines", ["circles", "grids only", "dots"], "The needles drop across parallel lines."),
+  ]),
+  T('nine-chapters', 'The Nine Chapters on the Mathematical Art', [
+    F("Which country produced The Nine Chapters?", "China", ["India", "Greece", "Egypt"], "The Nine Chapters is from China."),
+    F("What kind of problems fill the book?", "practical problems", ["poems", "puzzles only", "proofs only"], "It is full of practical problems like land and taxes."),
+    F("Which method for solving equations appears there early?", "elimination", ["calculus", "logarithms", "matrices only"], "It uses elimination, centuries before Gauss."),
+    F("Which kind of numbers did it use long before Europe?", "negative numbers", ["complex numbers", "irrationals", "binary"], "It used negative numbers, red and black rods."),
+    F("Who wrote a famous commentary on it in 263 AD?", "Liu Hui", ["Zu Chongzhi", "Qin Jiushao", "Yang Hui"], "Liu Hui wrote a commentary."),
+    F("What tools were used for calculating?", "counting rods", ["abacus only", "pens", "fingers only"], "Calculations used counting rods."),
+  ]),
+  T('golden-angle', 'The Golden Angle in Plants', [
+    F("About how many degrees is the golden angle?", "137.5", ["90", "120", "180"], "The golden angle is about 137.5 degrees."),
+    F("Which flower's seeds show the golden angle?", "sunflower", ["rose", "tulip", "daisy only"], "Seeds in a sunflower follow it."),
+    F("Which number sequence appears in sunflower spirals?", "Fibonacci", ["primes", "squares", "evens"], "Spirals follow Fibonacci numbers."),
+    F("Why do plants use the golden angle?", "best packing", ["beauty", "color", "taste"], "It gives the best packing of seeds."),
+    F("What is the study of leaf arrangement called?", "phyllotaxis", ["photosynthesis", "taxonomy", "geotaxis"], "Leaf arrangement is phyllotaxis."),
+    F("Which fruit's scales show Fibonacci spirals?", "pineapple", ["banana", "apple", "grape"], "A pineapple shows them."),
+  ]),
+  T('irrational-numbers', 'Irrational Numbers', [
+    F("Which number was the first known irrational?", "√2", ["π", "3", "½"], "The first known irrational was √2."),
+    F("What can't an irrational number be written as?", "a fraction", ["a decimal", "a word", "a symbol"], "It can't be written as a fraction."),
+    F("Which Pythagorean is said to have drowned for revealing irrationals?", "Hippasus", ["Euclid", "Zeno", "Thales"], "Legend says Hippasus drowned."),
+    F("What do irrational decimals never do?", "repeat", ["start", "end in 1", "use 0"], "Their decimals never repeat."),
+    F("Can π be written as a fraction?", "no", ["yes", "only in base 10", "sometimes"], "Since π is irrational, the answer is no."),
+    F("Who proved π irrational in 1761?", "Johann Lambert", ["Leonhard Euler", "Isaac Newton", "Carl Gauss"], "Johann Lambert proved it."),
+  ]),
+];

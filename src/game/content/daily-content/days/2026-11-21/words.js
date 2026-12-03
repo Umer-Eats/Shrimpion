@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('portuguese-words', 'Words from Portuguese', [
+    F("Which marmalade word came from Portuguese for quince jam?", "marmalade", ["jelly", "jam", "preserve"], "Quince jam gave us marmalade."),
+    F("Which word for a Japanese dish came via Portuguese traders?", "tempura", ["sushi", "ramen", "miso"], "Portuguese traders inspired tempura."),
+    F("Which word for a charm or obsession came from Portuguese feitiço?", "fetish", ["fiesta", "samba", "carnival"], "Our word fetish came from Portuguese feitiço."),
+    F("Which word for India's social classes came from Portuguese casta?", "caste", ["cobra", "molasses", "albino"], "The word caste came from Portuguese casta."),
+    F("Which snake's name is Portuguese for snake?", "cobra", ["mamba", "boa", "viper"], "In Portuguese, cobra simply means snake."),
+    F("Which word for sweet syrup came from Portuguese melaço?", "molasses", ["treacle", "honey", "caramel"], "Sticky molasses comes from melaço."),
+  ]),
+  T('no-vowels', 'Words With No Vowels', [
+    F("Which common English word has no a, e, i, o or u?", "rhythm", ["river", "ruler", "rain"], "The word rhythm has no standard vowels."),
+    F("Which letter often acts as a vowel in such words?", "Y", ["W", "H", "R"], "In such words Y acts as a vowel."),
+    F("Which Welsh-origin word for a valley has no standard vowels?", "cwm", ["glen", "dale", "vale"], "A valley in Wales is a cwm, with w as a vowel."),
+    F("Which three-letter word for bashful has no standard vowels?", "shy", ["timid", "meek", "coy"], "Even shy has no standard vowel."),
+    F("Which Czech phrase means stick your finger through your throat?", "Strč prst skrz krk", ["Ahoj", "Dobrý den", "Na shledanou"], "Strč prst skrz krk has no vowels."),
+    F("Which seven-letter plural is a long word with no standard vowels?", "rhythms", ["syzygy", "crypts", "nymphs"], "With seven letters, rhythms has no vowels."),
+  ]),
+  T('dead-languages', 'Dead Languages', [
+    F("Which language of ancient Rome has no native speakers today?", "Latin", ["Greek", "Italian", "Romani"], "Latin has no native speakers."),
+    F("Which stone helped decode Egyptian hieroglyphs?", "Rosetta Stone", ["Moabite Stone", "Behistun Rock", "Ishtar Gate"], "The Rosetta Stone helped decode them."),
+    F("Who deciphered hieroglyphs in 1822?", "Champollion", ["Thomas Young", "Howard Carter", "Napoleon"], "Jean-François Champollion did it."),
+    F("Which ancient script was written with wedges on clay?", "cuneiform", ["hieroglyphs", "Linear B", "runes"], "Wedge script is cuneiform."),
+    F("Which Mycenaean script was decoded by Michael Ventris?", "Linear B", ["Linear A", "Rongorongo", "Indus script"], "Michael Ventris decoded Linear B."),
+    F("Which language did Jesus most likely speak?", "Aramaic", ["Latin", "Greek", "Arabic"], "He most likely spoke Aramaic."),
+  ]),
+  T('pig-latin', 'Pig Latin and Language Games', [
+    F("What does hello become in Pig Latin?", "ellohay", ["hellopig", "olleh", "hellay"], "In Pig Latin, hello becomes ellohay."),
+    F("Which French slang flips syllables, like femme to meuf?", "verlan", ["argot", "patois", "joual"], "Flipped French is verlan."),
+    F("What does verlan itself flip?", "l'envers", ["la vie", "le vent", "le verre"], "Verlan comes from l'envers, meaning reverse."),
+    F("Which London slang rhymes, like apples and pears for stairs?", "Cockney rhyming slang", ["Polari", "Pig Latin", "Thieves' cant"], "Stairs are apples and pears in Cockney rhyming slang."),
+    F("Which secret language was used by British gay men?", "Polari", ["Verlan", "Shelta", "Gibberish"], "Polari was a secret language."),
+    F("Which word means talking nonsense on purpose?", "gibberish", ["jargon", "slang", "dialect"], "Nonsense talk is gibberish."),
+  ]),
+  T('animal-idioms', 'Animal Idioms', [
+    F("Which animal do you let out of the bag when revealing a secret?", "the cat", ["the dog", "the rat", "the bird"], "Revealing a secret lets the cat out of the bag."),
+    F("What does crocodile tears mean?", "fake sadness", ["real grief", "happiness", "anger"], "Crocodile tears show fake sadness."),
+    F("What does a white elephant mean?", "a costly useless thing", ["a rare animal", "a gift of luck", "a big secret"], "A white elephant is a costly useless thing."),
+    F("Which idiom means to suspect a trick?", "smell a rat", ["hold your horses", "rat race", "drowned rat"], "To suspect something is to smell a rat."),
+    F("What does the elephant in the room mean?", "an ignored problem", ["a big guest", "a mess", "a surprise"], "It is an obvious but an ignored problem."),
+    F("Which idiom means to wait patiently?", "hold your horses", ["dark horse", "horse around", "high horse"], "Wait a moment: hold your horses."),
+  ]),
+  T('tagalog', 'Tagalog', [
+    F("Which country speaks Tagalog?", "Philippines", ["Indonesia", "Malaysia", "Thailand"], "Tagalog is spoken in the Philippines."),
+    F("What is the standardized form of Tagalog called?", "Filipino", ["Cebuano", "Ilocano", "Malay"], "Standard Tagalog is called Filipino."),
+    F("Which toy's name comes from Tagalog?", "yo-yo", ["kite", "top", "marble"], "The yo-yo has a Tagalog name."),
+    F("Which language gave Tagalog many words during 300 years of rule?", "Spanish", ["English", "Chinese", "Dutch"], "Many words come from Spanish."),
+    F("What does salamat mean?", "thank you", ["hello", "goodbye", "please"], "Salamat means thank you."),
+    F("Which ancient script was used for Tagalog?", "Baybayin", ["Devanagari", "Jawi", "Hangul"], "Tagalog was written in Baybayin."),
+  ]),
+  T('military-words', 'Military Words', [
+    F("Which word for a soldier's leave comes from Dutch?", "furlough", ["recess", "break", "pass"], "A soldier's leave is a furlough."),
+    F("Which word for a sudden attack came from German lightning war?", "blitz", ["raid", "rush", "storm"], "Lightning war gave us blitz."),
+    F("Which word for a fake attack came from French?", "feint", ["ruse", "trap", "trick"], "A fake attack is a feint."),
+    F("Which anti-aircraft fire word is a German abbreviation?", "flak", ["salvo", "volley", "fusillade"], "Anti-aircraft fire is flak."),
+    F("Which Italian word for a band of men became a military unit?", "brigade", ["platoon", "squad", "corps"], "Italian brigata gave us brigade."),
+    F("Which word for a soldier on watch came from Italian?", "sentinel", ["guard", "warden", "picket"], "A soldier on watch is a sentinel."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('mahler', 'Gustav Mahler', [
+    F("Which country was Gustav Mahler mostly based in?", "Austria", ["Italy", "Russia", "France"], "Mahler was mostly based in Austria."),
+    F("Which kind of works is Mahler best known for?", "symphonies", ["operas", "ballets", "piano solos"], "Mahler is best known for his symphonies."),
+    F("Which Mahler symphony is called the Symphony of a Thousand?", "Eighth", ["First", "Fifth", "Ninth"], "His Eighth is called the Symphony of a Thousand."),
+    F("Which film used Mahler's Adagietto from his Fifth?", "Death in Venice", ["Amadeus", "Fantasia", "Platoon"], "Death in Venice used the Adagietto."),
+    F("Which famous opera house did Mahler run?", "Vienna Court Opera", ["La Scala", "Paris Opéra", "the Met only"], "Mahler ran the Vienna Court Opera."),
+    F("Which number did Mahler fear to label his symphony?", "Ninth", ["Seventh", "Tenth", "Third"], "He feared calling a symphony his Ninth."),
+  ]),
+  T('ac-dc', 'AC/DC', [
+    F("Which country were AC/DC formed in?", "Australia", ["UK", "USA", "Canada"], "AC/DC formed in Australia."),
+    F("Which guitarist wears a school uniform on stage?", "Angus Young", ["Malcolm Young", "Brian Johnson", "Cliff Williams"], "Angus Young wears a school uniform."),
+    F("Which AC/DC album is one of the best-selling ever?", "Back in Black", ["Highway to Hell", "Let There Be Rock", "Powerage"], "Back in Black is one of the best-selling albums."),
+    F("Which singer died before Back in Black?", "Bon Scott", ["Brian Johnson", "Axl Rose", "Bon Jovi"], "Bon Scott died in 1980."),
+    F("What does AC/DC stand for?", "alternating current", ["all cool dudes", "a car door", "another chance"], "AC/DC stands for alternating current/direct current."),
+    F("Which AC/DC song features loud bells?", "Hells Bells", ["Thunderstruck", "T.N.T.", "Highway to Hell"], "Hells Bells opens with loud bells."),
+  ]),
+  T('theremin', 'The Theremin', [
+    F("What is special about playing the theremin?", "you don't touch it", ["you blow it", "you pluck it", "you hit it"], "You play it, but you don't touch it."),
+    F("Who invented the theremin?", "Léon Theremin", ["Robert Moog", "Thomas Edison", "Les Paul"], "Léon Theremin invented it."),
+    F("In which country was the theremin invented?", "Russia", ["USA", "Germany", "France"], "The theremin was invented in Russia."),
+    F("What kind of films often used the theremin's eerie sound?", "sci-fi", ["westerns", "musicals", "comedies"], "Many sci-fi films used it."),
+    F("How many antennas does a theremin have?", "two", ["one", "three", "none"], "A theremin has two antennas."),
+    F("What does one antenna control?", "pitch", ["color", "speed", "lyrics"], "One controls pitch, the other volume."),
+  ]),
+  T('bossa-nova', 'Bossa Nova', [
+    F("Which country is bossa nova from?", "Brazil", ["Argentina", "Cuba", "Portugal"], "Bossa nova is from Brazil."),
+    F("What does bossa nova mean?", "new trend", ["slow dance", "beach song", "soft voice"], "Bossa nova means new trend."),
+    F("Which song about a girl from a beach is a bossa nova classic?", "The Girl from Ipanema", ["Mas Que Nada", "Desafinado", "Corcovado"], "The Girl from Ipanema is a classic."),
+    F("Who composed The Girl from Ipanema?", "Antônio Carlos Jobim", ["João Gilberto", "Sergio Mendes", "Caetano Veloso"], "Antônio Carlos Jobim composed it."),
+    F("Which two music styles blended into bossa nova?", "samba and jazz", ["rock and folk", "tango and blues", "salsa and pop"], "Bossa nova blended samba and jazz."),
+    F("Which city's beaches gave birth to bossa nova?", "Rio de Janeiro", ["São Paulo", "Salvador", "Recife"], "Bossa nova was born in Rio de Janeiro."),
+  ]),
+  T('mtv', 'MTV', [
+    F("What does MTV stand for?", "Music Television", ["Movie TV", "Modern TV", "Mega TV"], "MTV stands for Music Television."),
+    F("In which year did MTV launch?", "1981", ["1971", "1991", "2001"], "MTV launched in 1981."),
+    F("Which band's video was the first shown on MTV?", "the Buggles", ["Duran Duran", "Queen", "Blondie"], "The first MTV video was by the Buggles."),
+    F("Which phrase was MTV's famous early slogan?", "I want my MTV", ["Turn it up", "Music for all", "Watch and listen"], "Its slogan was I want my MTV!"),
+    F("What is MTV's famous awards show?", "VMAs", ["Grammys", "Brits", "AMAs"], "MTV hosts the VMAs."),
+    F("What is the VMA trophy shaped like?", "an astronaut", ["a guitar", "a TV", "a microphone"], "The trophy is an astronaut, the Moonman."),
+  ]),
+  T('johnny-cash', 'Johnny Cash', [
+    F("What was Johnny Cash's nickname?", "The Man in Black", ["The King", "The Boss", "The Outlaw"], "Cash was called The Man in Black."),
+    F("Which Cash song is about a ring of fire?", "Ring of Fire", ["Hurt", "Jackson", "One"], "His hit Ring of Fire is about falling in love."),
+    F("At which prison did Cash record a famous live album in 1968?", "Folsom", ["Alcatraz", "Sing Sing", "Attica"], "He recorded live at Folsom Prison."),
+    F("Who was Cash's singer wife?", "June Carter", ["Dolly Parton", "Patsy Cline", "Loretta Lynn"], "June Carter was his wife."),
+    F("Which Nine Inch Nails song did Cash cover late in life?", "Hurt", ["Closer", "Head Like a Hole", "March of the Pigs"], "Cash covered Hurt."),
+    F("Which film told Cash's life story in 2005?", "Walk the Line", ["Ray", "Elvis", "Crazy Heart"], "Walk the Line told his story."),
+  ]),
+  T('compact-disc', 'The Compact Disc', [
+    F("What does CD stand for?", "Compact Disc", ["Computer Data", "Clear Digital", "Cool Disc"], "CD stands for Compact Disc."),
+    F("Which two companies developed the CD?", "Sony and Philips", ["Apple and IBM", "Panasonic and JVC", "Toshiba and Sharp"], "Sony and Philips developed the CD."),
+    F("In which year were CDs first sold?", "1982", ["1972", "1992", "2002"], "CDs were first sold in 1982."),
+    F("What reads the data on a CD?", "a laser", ["a needle", "a magnet", "a camera"], "Inside the player, a laser reads the data."),
+    F("About how many minutes of music fit on a CD?", "74", ["30", "45", "120"], "A standard CD holds about 74 minutes."),
+    F("Which symphony is said to have set the CD's length?", "Beethoven's Ninth", ["Mozart's 40th", "Mahler's Fifth", "Haydn's 104th"], "Legend says it was sized to fit Beethoven's Ninth."),
+  ]),
+];

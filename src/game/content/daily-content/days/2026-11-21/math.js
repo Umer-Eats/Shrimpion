@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('venn-diagrams', 'Venn Diagrams', [
+    F("What shapes are usually used in a Venn diagram?", "overlapping circles", ["squares", "triangles", "lines"], "Venn diagrams use overlapping circles."),
+    F("Which English logician introduced the diagrams in 1880?", "John Venn", ["George Boole", "Lewis Carroll", "Augustus De Morgan"], "John Venn introduced them."),
+    F("What does the overlap of two circles show?", "the intersection", ["the union", "the complement", "nothing"], "The overlap shows the intersection."),
+    F("What is everything in either circle called?", "the union", ["the overlap", "the gap", "the edge"], "Everything in either circle is the union."),
+    F("Which university has a stained-glass Venn window?", "Cambridge", ["Oxford", "Harvard", "Yale"], "A Venn window shines at Cambridge."),
+    F("Which earlier mathematician drew similar diagrams?", "Leonhard Euler", ["Isaac Newton", "Euclid", "Archimedes"], "Leonhard Euler drew similar ones."),
+  ]),
+  T('bhaskara', 'Bhaskara II', [
+    F("Which country was Bhaskara II from?", "India", ["Persia", "China", "Egypt"], "Bhaskara II was from India."),
+    F("Which book did Bhaskara name after his daughter?", "Lilavati", ["Bijaganita", "Siddhanta", "Aryabhatiya"], "He named Lilavati after his daughter."),
+    F("Which century did Bhaskara II live in?", "12th century", ["2nd century", "8th century", "16th century"], "He lived in the 12th century."),
+    F("Which famous one-word proof of Pythagoras is linked to Bhaskara?", "Behold!", ["Eureka!", "Done!", "Q.E.D."], "His picture proof simply says Behold!"),
+    F("Which perpetual motion machine did Bhaskara describe?", "a wheel", ["a pump", "a pendulum", "a windmill"], "He described a self-turning machine: a wheel with mercury."),
+    F("Which calculus ideas did Bhaskara foreshadow?", "derivatives", ["logarithms", "matrices", "vectors"], "He foreshadowed derivatives."),
+  ]),
+  T('george-boole', 'George Boole', [
+    F("Which country was George Boole from?", "England", ["Ireland", "Scotland", "Wales"], "Boole was from England."),
+    F("What kind of logic did Boole create?", "Boolean algebra", ["fuzzy logic", "set theory", "calculus"], "He created Boolean algebra."),
+    F("Which two values does Boolean logic use?", "true and false", ["one and ten", "up and down", "red and blue"], "It uses true and false."),
+    F("Which modern technology runs on Boole's logic?", "computers", ["steam engines", "clocks", "telescopes"], "All computers run on it."),
+    F("In which Irish city did Boole teach?", "Cork", ["Dublin", "Galway", "Belfast"], "He taught in Cork."),
+    F("Which search words come from Boole's logic?", "AND, OR, NOT", ["IF, THEN, ELSE", "YES, NO, MAYBE", "UP, DOWN, LEFT"], "Search engines use AND, OR, NOT."),
+  ]),
+  T('random-numbers', 'Random Numbers', [
+    F("Which object is the classic random number generator?", "a die", ["a coin only", "a ruler", "a clock"], "Rolling a die gives random numbers."),
+    F("What are computer-generated random numbers called?", "pseudorandom", ["true random", "fake numbers", "prime"], "Computer ones are pseudorandom."),
+    F("What does Cloudflare use to make random numbers?", "lava lamps", ["dice", "goldfish", "coins"], "Cloudflare films a wall of lava lamps."),
+    F("Which 1955 book was full of random digits?", "A Million Random Digits", ["The Book of Chance", "Random House", "Number Tables"], "RAND published A Million Random Digits."),
+    F("What is the starting number for a random generator called?", "a seed", ["a root", "a key", "a base"], "Generators start from a seed."),
+    F("Which casino city names random simulation methods?", "Monte Carlo", ["Reno", "Macau", "Las Vegas"], "Random simulations are Monte Carlo methods."),
+  ]),
+  T('babbage', 'Charles Babbage', [
+    F("Which country was Charles Babbage from?", "England", ["Scotland", "France", "USA"], "Babbage was from England."),
+    F("What is Babbage often called?", "father of the computer", ["father of physics", "king of steam", "prince of math"], "He is the father of the computer."),
+    F("Which general-purpose machine did Babbage design?", "Analytical Engine", ["Difference Engine", "Enigma", "Colossus"], "He designed the Analytical Engine."),
+    F("Which cards were to program his engine?", "punched cards", ["playing cards", "paper tape", "magnets"], "It was to use punched cards."),
+    F("Which loom inspired the punched cards?", "Jacquard loom", ["spinning jenny", "water frame", "flying shuttle"], "The Jacquard loom inspired them."),
+    F("Which museum built a working Difference Engine in 1991?", "Science Museum", ["British Museum", "Louvre", "Smithsonian"], "London's Science Museum built one."),
+  ]),
+  T('parabola', 'The Parabola', [
+    F("What path does a thrown ball follow?", "a parabola", ["a circle", "a straight line", "a spiral"], "Ignoring air, a ball's arc is a parabola."),
+    F("Which equation family makes parabolas?", "quadratic", ["linear", "cubic", "exponential"], "Parabolas graph quadratic equations."),
+    F("Which kind of dish uses a parabola to focus signals?", "satellite dish", ["soup bowl", "frying pan", "plate"], "A satellite dish focuses signals."),
+    F("Where do parallel rays meet in a parabolic mirror?", "the focus", ["the edge", "the center", "nowhere"], "Parallel rays meet at the focus."),
+    F("Which Greek named the parabola?", "Apollonius", ["Euclid", "Archimedes", "Pythagoras"], "Apollonius named it."),
+    F("Which bridge type often hangs in a parabola?", "suspension bridge", ["beam bridge", "drawbridge", "pontoon bridge"], "A loaded suspension bridge cable hangs as a parabola."),
+  ]),
+  T('liber-abaci', "Fibonacci's Liber Abaci", [
+    F("Which Italian city was Fibonacci from?", "Pisa", ["Florence", "Venice", "Rome"], "Fibonacci was from Pisa."),
+    F("What did Liber Abaci bring to Europe?", "Hindu-Arabic numerals", ["Roman numerals", "the abacus", "the zero sign only"], "It brought Hindu-Arabic numerals."),
+    F("In which year was Liber Abaci published?", "1202", ["1002", "1402", "1602"], "It came out in 1202."),
+    F("Which animals feature in Fibonacci's famous puzzle?", "rabbits", ["sheep", "birds", "fish"], "The puzzle counts breeding rabbits."),
+    F("Where did Fibonacci learn Arabic numerals as a boy?", "North Africa", ["China", "India", "Spain"], "He learned them in North Africa."),
+    F("What does Liber Abaci mean?", "Book of Calculation", ["Book of Numbers", "Book of Rabbits", "Book of Trade"], "It means Book of Calculation."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('esports', 'Esports', [
+    F("What does esports stand for?", "electronic sports", ["easy sports", "extreme sports", "elite sports"], "Esports means electronic sports."),
+    F("Which game's world championship fills stadiums each year?", "League of Legends", ["Tetris", "Pong", "Solitaire"], "The League of Legends finals fill stadiums."),
+    F("Which country is most famous for esports?", "South Korea", ["Brazil", "Germany", "Egypt"], "South Korea is famous for esports."),
+    F("Which streaming site is big for esports?", "Twitch", ["Netflix", "Hulu", "Vimeo"], "Twitch is big for esports."),
+    F("Which 1972 Stanford contest is often called the first esport?", "Spacewar!", ["Pong", "Tetris", "Asteroids"], "Students played Spacewar! in 1972."),
+    F("Which Dota 2 tournament has huge prize pools?", "The International", ["The Majors", "Worlds", "Blast"], "The International has had huge prize pools."),
+  ]),
+  T('kasparov', 'Garry Kasparov', [
+    F("Which game did Garry Kasparov rule?", "chess", ["go", "poker", "checkers"], "Kasparov was a chess champion."),
+    F("Which IBM computer beat Kasparov in 1997?", "Deep Blue", ["Watson", "AlphaZero", "HAL"], "Deep Blue beat him in 1997."),
+    F("Whom did Kasparov beat for the 1985 title?", "Anatoly Karpov", ["Bobby Fischer", "Magnus Carlsen", "Boris Spassky"], "He beat Anatoly Karpov."),
+    F("How old was Kasparov when he became champion?", "22", ["18", "30", "35"], "He became champion at 22."),
+    F("Which city was Kasparov born in?", "Baku", ["Moscow", "Kyiv", "Minsk"], "He was born in Baku."),
+    F("How long was Kasparov ranked world number one?", "about 20 years", ["one year", "five years", "50 years"], "He ranked first for about 20 years."),
+  ]),
+  T('msg', 'Madison Square Garden', [
+    F("Which city is Madison Square Garden in?", "New York", ["Boston", "Chicago", "Philadelphia"], "Madison Square Garden is in New York."),
+    F("Which NBA team plays at the Garden?", "Knicks", ["Nets", "Celtics", "76ers"], "The Knicks play there."),
+    F("Which NHL team plays at the Garden?", "Rangers", ["Islanders", "Devils", "Bruins"], "The Rangers play there."),
+    F("Which 1971 fight at the Garden was the Fight of the Century?", "Ali vs Frazier", ["Ali vs Foreman", "Tyson vs Spinks", "Louis vs Schmeling"], "Ali vs Frazier was the Fight of the Century."),
+    F("Which train station is under the Garden?", "Penn Station", ["Grand Central", "Union Station", "Port Authority"], "Penn Station is beneath it."),
+    F("Which version of the Garden is today's arena?", "the fourth", ["the first", "the second", "the tenth"], "Today's building is the fourth."),
+  ]),
+  T('hang-gliding', 'Hang Gliding', [
+    F("Which German glider pioneer is called the Glider King?", "Otto Lilienthal", ["Orville Wright", "Ferdinand von Zeppelin", "Igor Sikorsky"], "Otto Lilienthal flew gliders in the 1890s."),
+    F("Which NASA engineer designed the wing used for hang gliders?", "Francis Rogallo", ["Wernher von Braun", "John Glenn", "Robert Goddard"], "Francis Rogallo designed it."),
+    F("What lifts hang gliders upward?", "thermals", ["engines", "balloons", "magnets"], "Rising thermals lift them."),
+    F("How does a hang glider pilot steer?", "shifting weight", ["pedals", "a wheel", "a motor"], "Pilots steer by shifting weight."),
+    F("What kind of wing does a hang glider use?", "a delta wing", ["two wings", "rotor blades", "a balloon"], "Most use a delta wing."),
+    F("What is the place to take off from called?", "launch", ["dock", "pad", "pit"], "Pilots run off a launch."),
+  ]),
+  T('blankers-koen', 'Fanny Blankers-Koen', [
+    F("Which country did Fanny Blankers-Koen run for?", "Netherlands", ["Belgium", "Germany", "Denmark"], "She ran for the Netherlands."),
+    F("How many golds did she win at the 1948 Olympics?", "four", ["one", "two", "six"], "She won four golds in 1948."),
+    F("Which city hosted the 1948 Olympics?", "London", ["Paris", "Berlin", "Amsterdam"], "London hosted them."),
+    F("What was Blankers-Koen's nickname?", "Flying Housewife", ["Dutch Rocket", "Orange Flash", "Speed Queen"], "She was the Flying Housewife."),
+    F("Which athlete did she meet at the 1936 Olympics?", "Jesse Owens", ["Carl Lewis", "Paavo Nurmi", "Emil Zátopek"], "She met Jesse Owens in 1936."),
+    F("How old was she at the 1948 Games?", "30", ["18", "22", "40"], "She was 30 years old."),
+  ]),
+  T('photo-finishes', 'Photo Finishes', [
+    F("What camera type is used in photo finishes?", "slit camera", ["pinhole", "polaroid", "fisheye"], "A slit camera captures one line."),
+    F("What does a photo finish picture show across?", "time", ["distance", "speed", "color"], "Its width shows time, not space."),
+    F("What part of a runner counts at the finish?", "the torso", ["the head", "the foot", "the hand"], "It counts when the torso crosses the line."),
+    F("What is a race too close to call called?", "dead heat", ["draw", "tie-up", "split"], "It is a dead heat."),
+    F("Which sport first used photo finishes?", "horse racing", ["cycling", "rowing", "athletics"], "Early photo finishes came from horse racing."),
+    F("To how small a time can photo finishes separate runners?", "a thousandth", ["a second", "a tenth", "a minute"], "They can split a thousandth of a second."),
+  ]),
+  T('underwater-rugby', 'Underwater Rugby', [
+    F("Which country did underwater rugby begin in?", "Germany", ["New Zealand", "England", "France"], "Underwater rugby began in Germany."),
+    F("What is the ball in underwater rugby filled with?", "saltwater", ["air", "sand", "foam"], "The ball is filled with saltwater so it sinks."),
+    F("Where are the goals in underwater rugby?", "on the pool floor", ["at the surface", "above water", "on the walls"], "The goals sit on the pool floor."),
+    F("What do players wear on their feet?", "fins", ["boots", "socks", "nothing"], "Players wear fins."),
+    F("What are the goals shaped like?", "baskets", ["nets", "hoops", "boxes"], "The goals are metal baskets."),
+    F("How many players per team are underwater at once?", "six", ["four", "eleven", "fifteen"], "Each team has six in the water at once."),
+  ]),
+];

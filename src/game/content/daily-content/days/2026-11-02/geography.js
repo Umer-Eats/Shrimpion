@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('grand-canyon', 'The Grand Canyon', [
+    F("In which US state is the Grand Canyon?", "Arizona", ["Utah", "Nevada", "Colorado"], "The Grand Canyon is in northern Arizona."),
+    F("Which river carved the Grand Canyon?", "Colorado River", ["Rio Grande", "Snake River", "Green River"], "The Colorado River carved the Grand Canyon over millions of years."),
+    F("About how deep is the Grand Canyon at its deepest?", "1.8 kilometers", ["500 meters", "4 kilometers", "800 meters"], "The Grand Canyon is about 1.8 kilometers deep at its deepest."),
+    F("Which Native American tribe lives at the bottom of the canyon in Supai?", "Havasupai", ["Navajo", "Hopi", "Apache"], "The Havasupai live in the village of Supai, deep in the canyon, where mail still arrives by mule."),
+    F("Which one-armed Civil War veteran led the first known trip through the canyon by river?", "John Wesley Powell", ["Zebulon Pike", "John C. Frémont", "Kit Carson"], "John Wesley Powell led the first known river trip through the canyon in 1869."),
+    F("What is the gap in the rock record where a billion years are missing called?", "Great Unconformity", ["Grand Hiatus", "Vishnu Gap", "Deep Time Break"], "At the Great Unconformity, rocks over a billion years apart in age sit directly on top of each other."),
+  ]),
+  T('yangtze', 'The Yangtze', [
+    F("In which country does the Yangtze River flow?", "China", ["Vietnam", "Mongolia", "India"], "The Yangtze flows across China from the Tibetan Plateau to the sea at Shanghai."),
+    F("What rank does the Yangtze hold among Asia's rivers by length?", "longest", ["second longest", "third longest", "fifth longest"], "The Yangtze is the longest river in Asia."),
+    F("Which giant dam on the Yangtze is the world's largest power station?", "Three Gorges Dam", ["Hoover Dam", "Itaipu Dam", "Aswan Dam"], "The Three Gorges Dam is the world's largest power station by capacity."),
+    F("Which megacity sits near the mouth of the Yangtze?", "Shanghai", ["Beijing", "Guangzhou", "Hong Kong"], "Shanghai sits near the mouth of the Yangtze."),
+    F("Which freshwater dolphin of the Yangtze was declared functionally extinct in 2006?", "baiji", ["vaquita", "boto", "susu"], "The baiji, a Yangtze river dolphin, was declared functionally extinct in 2006."),
+    F("What do Chinese people usually call the Yangtze?", "Chang Jiang", ["Huang He", "Zhu Jiang", "Min Jiang"], "In China the Yangtze is usually called the Chang Jiang, meaning Long River."),
+  ]),
+  T('istanbul', 'Istanbul', [
+    F("In which country is Istanbul?", "Turkey", ["Greece", "Egypt", "Iran"], "Istanbul is the largest city in Turkey."),
+    F("Istanbul sits on which two continents?", "Europe and Asia", ["Africa and Asia", "Europe and Africa", "Asia and Oceania"], "Istanbul is split between Europe and Asia by the Bosphorus."),
+    F("Which strait runs through Istanbul?", "Bosphorus", ["Dardanelles", "Strait of Hormuz", "Strait of Messina"], "The Bosphorus strait runs through Istanbul, linking the Black Sea and the Sea of Marmara."),
+    F("What was Istanbul called during the Byzantine Empire?", "Constantinople", ["Byzantium Nova", "Nicaea", "Antioch"], "During the Byzantine Empire, Istanbul was called Constantinople."),
+    F("Which huge domed building was a church, then a mosque, then a museum, then a mosque again?", "Hagia Sophia", ["Blue Mosque", "Topkapı Palace", "Süleymaniye Mosque"], "The Hagia Sophia, finished in 537, has been a church, a mosque, a museum and a mosque again."),
+    F("What is the long, curved inlet that forms Istanbul's historic harbor called?", "Golden Horn", ["Silver Bay", "Blue Gulf", "Sultan's Arm"], "The Golden Horn, a curved inlet, forms Istanbul's historic harbor."),
+  ]),
+  T('rocky-mountains', 'The Rocky Mountains', [
+    F("On which continent are the Rocky Mountains?", "North America", ["South America", "Europe", "Asia"], "The Rocky Mountains run through western North America."),
+    F("Which two countries do the Rockies run through?", "Canada and the US", ["the US and Mexico", "Canada and Alaska", "Mexico and Canada"], "The Rockies stretch through Canada and the US."),
+    F("Which line along the Rockies separates rivers flowing to the Pacific and the Atlantic?", "Continental Divide", ["Mason–Dixon Line", "Fall Line", "Great Divide Basin"], "The Continental Divide runs along the Rockies, splitting Pacific and Atlantic drainage."),
+    F("What is the highest peak in the Rocky Mountains?", "Mount Elbert", ["Pikes Peak", "Longs Peak", "Mount Robson"], "Mount Elbert in Colorado, at 4,401 meters, is the highest peak in the Rockies."),
+    F("Which Canadian national park was the first in Canada, founded in 1885?", "Banff", ["Jasper", "Yoho", "Kootenay"], "Banff, founded in 1885, was Canada's first national park."),
+    F("What is the warm, dry wind that melts snow on the Rockies' eastern slopes called?", "chinook", ["zonda", "foehn", "santa ana"], "The chinook wind can raise temperatures dramatically in hours on the eastern slopes."),
+  ]),
+  T('greenland', 'Greenland', [
+    F("What is the world's largest island?", "Greenland", ["Australia", "Borneo", "New Guinea"], "Greenland is the world's largest island that is not a continent."),
+    F("Which European country is Greenland part of?", "Denmark", ["Norway", "Iceland", "Sweden"], "Greenland is an autonomous territory within the Kingdom of Denmark."),
+    F("What is the capital of Greenland?", "Nuuk", ["Reykjavik", "Ilulissat", "Tórshavn"], "Nuuk is the capital of Greenland."),
+    F("About how much of the island is covered by its ice sheet?", "about 80 percent", ["about 30 percent", "about 50 percent", "all of it"], "An ice sheet covers about 80 percent of the island."),
+    F("Which Viking reportedly gave Greenland its appealing name to attract settlers?", "Erik the Red", ["Leif Erikson", "Ingólfr Arnarson", "Bjarni Herjólfsson"], "Erik the Red reportedly named it Greenland to attract settlers."),
+    F("What do Greenlanders call their island in their own language?", "Kalaallit Nunaat", ["Inuit Nuna", "Sermersuaq", "Qaanaaq"], "In Greenlandic, the island is called Kalaallit Nunaat, land of the Greenlanders."),
+  ]),
+  T('dead-sea', 'The Dead Sea', [
+    F("Why can people float so easily in the Dead Sea?", "its salt", ["its depth", "its warmth", "its waves"], "Swimmers float easily because of its salt, which makes the water very dense."),
+    F("Which river flows into the Dead Sea?", "Jordan River", ["Nile", "Euphrates", "Litani"], "The Jordan River is the main river flowing into the Dead Sea."),
+    F("What makes the Dead Sea's shore unique on land?", "lowest point on land", ["hottest place", "driest place", "flattest place"], "The Dead Sea's shore is the lowest point on land on Earth."),
+    F("Which ancient scrolls were found in caves near the Dead Sea?", "Dead Sea Scrolls", ["Nag Hammadi codices", "Amarna letters", "Ebla tablets"], "The Dead Sea Scrolls were found in caves at Qumran starting in 1947."),
+    F("Which mountaintop fortress above the Dead Sea was Herod's palace?", "Masada", ["Petra", "Megiddo", "Herodium"], "Herod the Great built a palace atop the rock fortress of Masada."),
+    F("What is happening to the Dead Sea's water level each year?", "falling", ["rising", "staying the same", "freezing"], "The Dead Sea's level is falling by about a meter a year."),
+  ]),
+  T('island-nations', 'Island Nations', [
+    F("Which island country has the largest population?", "Indonesia", ["Japan", "Philippines", "United Kingdom"], "Indonesia, spread over thousands of islands, is the most populous island country."),
+    F("Which island nation is located off the southeast coast of Africa?", "Madagascar", ["Sri Lanka", "Cuba", "Iceland"], "The island nation of Madagascar lies off the southeast coast of Africa."),
+    F("Which island country in the Mediterranean has Valletta as its capital?", "Malta", ["Cyprus", "Sicily", "Crete"], "Valletta is the capital of Malta, an island country in the Mediterranean."),
+    F("Which Pacific country is made up of more than 300 islands, with Suva as capital?", "Fiji", ["Samoa", "Tonga", "Vanuatu"], "Fiji is made up of more than 300 islands, with Suva as its capital."),
+    F("Which low-lying Indian Ocean nation is the flattest country on Earth?", "Maldives", ["Seychelles", "Mauritius", "Comoros"], "The Maldives, with a highest point under three meters, is the flattest country on Earth."),
+    F("Which Pacific island nation is the smallest republic in the world?", "Nauru", ["Tuvalu", "Palau", "Kiribati"], "Nauru, at about 21 square kilometers, is the world's smallest republic."),
+  ]),
+];

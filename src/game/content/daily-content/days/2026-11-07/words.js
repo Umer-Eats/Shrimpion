@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('words-from-spanish', 'Words from Spanish', [
+    F("Which word for an afternoon nap comes from Spanish?", "siesta", ["snooze", "doze", "kip"], "The Spanish siesta is a nap after lunch."),
+    F("Which word for a cattle farm comes from Spanish?", "ranch", ["farm", "pasture", "barn"], "Cowboy words like ranch came from Mexican Spanish."),
+    F("Which word for a violent spinning storm comes from Spanish?", "tornado", ["cyclone", "typhoon", "monsoon"], "The word tornado comes from Spanish tronada, thunderstorm."),
+    F("Which reptile's name comes from Spanish el lagarto, the lizard?", "alligator", ["crocodile", "iguana", "gecko"], "The word alligator comes from Spanish el lagarto, the lizard."),
+    F("Which word for a small fleet comes from Spanish?", "flotilla", ["armada", "convoy", "squadron"], "A flotilla, a little fleet, comes from Spanish."),
+    F("Which cowboy word for a rope with a loop comes from Spanish lazo?", "lasso", ["lariat", "noose", "tether"], "Cowboys' lasso comes from Spanish lazo."),
+  ]),
+  T('long-words', 'Long Words', [
+    F("What is a very long word jokingly called, from Latin for a foot and a half?", "sesquipedalian", ["polysyllabic", "verbose", "grandiloquent"], "A sesquipedalian word is jokingly a foot and a half long."),
+    F("Which Welsh village on Anglesey has a 58-letter name?", "Llanfairpwllgwyngyll", ["Aberystwyth", "Betws-y-Coed", "Portmeirion"], "The village of Llanfairpwllgwyngyll on Anglesey has a 58-letter full name."),
+    F("In which Shakespeare play does honorificabilitudinitatibus appear?", "Love's Labour's Lost", ["Hamlet", "Macbeth", "Twelfth Night"], "The 27-letter honorificabilitudinitatibus appears in Love's Labour's Lost."),
+    F("Antidisestablishmentarians wanted to keep which church tied to the state?", "Church of England", ["Church of Rome", "Church of Scotland", "Greek Church"], "They opposed cutting the Church of England off from the state."),
+    F("What does floccinaucinihilipilification mean?", "judging as worthless", ["fear of words", "love of books", "endless talking"], "Floccinaucinihilipilification is the habit of judging as worthless."),
+    F("In which country is a hill with an 85-letter Māori name?", "New Zealand", ["Australia", "Fiji", "Samoa"], "A hill in New Zealand, Taumata for short, has an 85-letter name."),
+  ]),
+  T('morse-code', 'Morse Code', [
+    F("What two signals make up Morse code?", "dots and dashes", ["ones and zeros", "high and low", "long and loud"], "Morse code uses dots and dashes."),
+    F("Who helped invent Morse code?", "Samuel Morse", ["Alexander Bell", "Thomas Edison", "Guglielmo Marconi"], "Samuel Morse helped invent the code named after him."),
+    F("Which distress signal is three dots, three dashes, three dots?", "SOS", ["CQD", "MAYDAY", "HELP"], "The distress signal SOS is three dots, three dashes, three dots."),
+    F("What was the first official Morse message in 1844?", "What hath God wrought", ["Come here, Watson", "Hello, world", "Testing one two"], "The first message was What hath God wrought."),
+    F("What is the Morse code for the letter E?", "a single dot", ["a single dash", "two dots", "dot dash"], "The most common English letter, E, is a single dot."),
+    F("Which ship sent both CQD and SOS while sinking in 1912?", "Titanic", ["Lusitania", "Britannic", "Carpathia"], "The Titanic sent both CQD and SOS as it sank."),
+  ]),
+  T('korean-hangul', 'Korean Hangul', [
+    F("What is the name of the Korean writing system?", "Hangul", ["Kanji", "Hiragana", "Pinyin"], "Korean is written in Hangul."),
+    F("Which king created Hangul in the 1440s?", "Sejong the Great", ["Taejo", "Gojong", "Yeongjo"], "King Sejong the Great created Hangul in the 1440s."),
+    F("Why did Sejong create Hangul?", "so all could read", ["for poetry only", "to copy China", "for the army"], "He wanted a script so all could read, not only scholars."),
+    F("How are Hangul letters grouped?", "into syllable blocks", ["in long lines", "in circles", "vertically only"], "Hangul letters are grouped into syllable blocks."),
+    F("What do some Hangul consonant shapes copy?", "the mouth and tongue", ["animals", "stars", "rivers"], "Some consonants copy the shape of the mouth and tongue when speaking."),
+    F("On which date does South Korea celebrate Hangul Day?", "October 9", ["March 1", "August 15", "December 25"], "South Korea celebrates Hangul Day on October 9."),
+  ]),
+  T('mondegreens', 'Mondegreens', [
+    F("What is a misheard song lyric or phrase called?", "mondegreen", ["malapropism", "spoonerism", "pun"], "A misheard lyric is called a mondegreen."),
+    F("Who coined the word mondegreen in 1954?", "Sylvia Wright", ["Dorothy Parker", "Agatha Christie", "Virginia Woolf"], "The writer Sylvia Wright coined the word in 1954."),
+    F("Which misheard ballad line gave the mondegreen its name?", "laid him on the green", ["lay down by the river", "on the bonnie banks", "over the sea to Skye"], "She misheard laid him on the green as Lady Mondegreen."),
+    F("What do many people mishear in Jimi Hendrix's Purple Haze?", "kiss this guy", ["kiss the sky", "miss the sky", "kiss my eye"], "Many hear 'kiss this guy' instead of kiss the sky."),
+    F("What are mondegreens in hymns, like Gladly the cross-eyed bear, sometimes called?", "misheard lyrics", ["eggcorns", "puns", "anagrams"], "Gladly the cross-eyed bear is one of the most famous misheard lyrics."),
+    F("What is a misheard word that still makes some sense, like old-timer's disease, called?", "eggcorn", ["mondegreen", "kenning", "neologism"], "An eggcorn, from acorn, is a mistake that still sort of makes sense."),
+  ]),
+  T('contronyms', 'Contronyms', [
+    F("What are words that can mean their own opposite called?", "contronyms", ["synonyms", "antonyms", "homonyms"], "Words that can mean their own opposite are contronyms."),
+    F("Which word means both to fasten firmly and to run away?", "bolt", ["fix", "lock", "flee"], "Fastening a lock or fleeing the room: both are to bolt."),
+    F("Which word means both to add a cover and to remove a cover, like on a cake?", "dust", ["frost", "strip", "coat"], "Sprinkling sugar or cleaning a shelf: both are to dust."),
+    F("Which word means both to permit and to forbid?", "sanction", ["allow", "ban", "approve"], "A sanction can be an approval or a penalty."),
+    F("Which word means both to stick together and to split apart?", "cleave", ["bind", "sever", "cling"], "To cleave can mean to cling or to split."),
+    F("Which word means both visible and invisible, as stars that are out or lights that are out?", "out", ["off", "up", "on"], "Stars shining or lights gone dark: both are out."),
+  ]),
+  T('spelling-bees', 'Spelling Bees', [
+    F("In which country is the Scripps National Spelling Bee held?", "United States", ["Canada", "England", "Australia"], "The Scripps National Spelling Bee is held in the United States."),
+    F("In which year was the first national spelling bee held?", "1925", ["1900", "1950", "1975"], "The first national spelling bee was held in 1925."),
+    F("What happened at the 2019 Scripps bee for the first time?", "eight co-champions", ["no winner", "a tie of two", "a robot judge"], "In 2019 there were eight co-champions."),
+    F("Which word won the first national bee in 1925?", "gladiolus", ["chrysanthemum", "rhododendron", "begonia"], "Frank Neuhauser won by spelling gladiolus."),
+    F("What can spellers ask for besides the definition?", "language of origin", ["a hint", "the first letter", "a do-over"], "Spellers can ask for the language of origin."),
+    F("Who became the first African American Scripps champion, in 2021?", "Zaila Avant-garde", ["Jody-Anne Maxwell", "Harini Logan", "Dev Shah"], "Zaila Avant-garde won in 2021, the first African American champion."),
+  ]),
+];

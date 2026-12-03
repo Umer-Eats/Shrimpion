@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('iguazu-falls', 'Iguazu Falls', [
+    F("Which two countries share Iguazu Falls?", "Argentina and Brazil", ["Peru and Chile", "Brazil and Paraguay", "Bolivia and Peru"], "Iguazu Falls lies between Argentina and Brazil."),
+    F("On which continent is Iguazu Falls?", "South America", ["Africa", "Asia", "North America"], "Iguazu Falls is in South America."),
+    F("What is the largest horseshoe-shaped drop at Iguazu called?", "Devil's Throat", ["Angel's Leap", "Lion's Mouth", "Giant's Step"], "The largest drop is called the Devil's Throat."),
+    F("About how many separate waterfalls make up Iguazu?", "about 275", ["about 10", "about 50", "about 1,000"], "Iguazu is made up of about 275 separate waterfalls."),
+    F("What did Eleanor Roosevelt reportedly say on seeing Iguazu?", "Poor Niagara", ["How grand", "My goodness", "Wonderful"], "Eleanor Roosevelt reportedly said Poor Niagara."),
+    F("What does Iguazu mean in the Guaraní language?", "big water", ["white smoke", "loud river", "falling sky"], "Iguazu means big water in Guaraní."),
+  ]),
+  T('indus', 'The Indus', [
+    F("Which country does most of the Indus River flow through?", "Pakistan", ["India", "Afghanistan", "Iran"], "Most of the Indus flows through Pakistan."),
+    F("Which ancient civilization grew along the Indus?", "Indus Valley", ["Mesopotamian", "Egyptian", "Minoan"], "The Indus Valley civilization grew along the river."),
+    F("Which ancient Indus city had a Great Bath?", "Mohenjo-daro", ["Babylon", "Ur", "Knossos"], "Mohenjo-daro had a Great Bath."),
+    F("Which country's name comes from the Indus?", "India", ["Indonesia", "Iran", "Iraq"], "The name India comes from the Indus."),
+    F("Into which sea does the Indus flow?", "Arabian Sea", ["Bay of Bengal", "Red Sea", "Caspian Sea"], "The Indus flows into the Arabian Sea."),
+    F("Which rare dolphin lives in the Indus?", "Indus river dolphin", ["boto", "Irrawaddy dolphin", "vaquita"], "The nearly blind Indus river dolphin lives there."),
+  ]),
+  T('jerusalem', 'Jerusalem', [
+    F("Which faith holds Jerusalem holy along with Judaism and Islam?", "Christianity", ["Hinduism", "Buddhism", "Shinto"], "Judaism, Christianity and Islam all hold Jerusalem holy."),
+    F("Which wall in Jerusalem is a holy site for Jews?", "Western Wall", ["Eastern Wall", "Lion Wall", "Golden Wall"], "The Western Wall is a holy site for Jews."),
+    F("Which golden-domed shrine stands in Jerusalem?", "Dome of the Rock", ["Hagia Sophia", "Taj Mahal", "Blue Mosque"], "The Dome of the Rock has a golden dome."),
+    F("Which church is said to stand on the site of Jesus's tomb?", "Holy Sepulchre", ["St Peter's", "Nativity", "Annunciation"], "The Church of the Holy Sepulchre marks the tomb site."),
+    F("How many quarters is the Old City divided into?", "four", ["two", "three", "six"], "The Old City has four quarters."),
+    F("What is the path Jesus is said to have walked to the cross?", "Via Dolorosa", ["Via Appia", "Via Sacra", "Via Crucis Road"], "The Via Dolorosa marks the path to the cross."),
+  ]),
+  T('atlas-mountains', 'The Atlas Mountains', [
+    F("On which continent are the Atlas Mountains?", "Africa", ["Europe", "Asia", "South America"], "The Atlas Mountains are in North Africa."),
+    F("Which country holds most of the Atlas Mountains?", "Morocco", ["Egypt", "Libya", "Sudan"], "Most of the Atlas is in Morocco."),
+    F("Which Greek Titan held up the sky, giving the mountains their name?", "Atlas", ["Prometheus", "Cronus", "Hyperion"], "The mountains are named after the Titan Atlas."),
+    F("What is the highest peak in the Atlas?", "Toubkal", ["Kilimanjaro", "Elbrus", "Kenya"], "Toubkal is the highest peak in the Atlas."),
+    F("Which people have lived in the Atlas for thousands of years?", "Berbers", ["Bedouin", "Tuareg only", "Zulu"], "The Berbers, or Amazigh, have lived there for thousands of years."),
+    F("Which famous city lies at the foot of the High Atlas?", "Marrakesh", ["Casablanca", "Tangier", "Fez"], "Marrakesh lies at the foot of the High Atlas."),
+  ]),
+  T('cyprus', 'Cyprus', [
+    F("In which sea is Cyprus?", "Mediterranean", ["Black Sea", "Red Sea", "Aegean only"], "Cyprus is in the Mediterranean."),
+    F("What is the capital of Cyprus?", "Nicosia", ["Limassol", "Larnaca", "Paphos"], "Nicosia is the capital of Cyprus."),
+    F("Which goddess was said to be born from the sea near Cyprus?", "Aphrodite", ["Athena", "Hera", "Artemis"], "Aphrodite was said to rise from the sea near Paphos."),
+    F("Which metal is named after Cyprus?", "copper", ["tin", "iron", "silver"], "The word copper comes from the Latin name for Cyprus."),
+    F("What is the UN buffer zone dividing Cyprus called?", "the Green Line", ["the Red Line", "the Blue Zone", "the Iron Wall"], "The island is divided by the Green Line."),
+    F("Which squeaky grilling cheese comes from Cyprus?", "halloumi", ["feta", "paneer", "mozzarella"], "The squeaky grilling cheese halloumi comes from Cyprus."),
+  ]),
+  T('black-sea', 'The Black Sea', [
+    F("Which strait connects the Black Sea to the Mediterranean?", "Bosporus", ["Gibraltar", "Hormuz", "Malacca"], "The Bosporus connects the Black Sea to the Mediterranean."),
+    F("Which big city sits on the Bosporus?", "Istanbul", ["Athens", "Odessa", "Sofia"], "Istanbul sits on the Bosporus."),
+    F("Which peninsula juts into the Black Sea from the north?", "Crimea", ["Balkans", "Peloponnese", "Jutland"], "Crimea juts into the Black Sea."),
+    F("What is unusual about the Black Sea's deep water?", "no oxygen", ["it is fresh", "it is hot", "it is pink"], "Its deep water has no oxygen."),
+    F("Why are ancient shipwrecks well preserved in the Black Sea?", "no oxygen at depth", ["cold ice", "salt crystals", "thick mud"], "Wrecks survive because there is no oxygen at depth."),
+    F("Which river is the largest flowing into the Black Sea?", "Danube", ["Dnieper", "Don", "Volga"], "The Danube is the largest river flowing in."),
+  ]),
+  T('time-zones', 'Time Zones', [
+    F("How many standard time zones are there, roughly?", "24", ["12", "36", "48"], "There are roughly 24 standard time zones."),
+    F("Which English town gives its name to the zero time zone?", "Greenwich", ["Oxford", "Dover", "York"], "The zero time zone is named after Greenwich."),
+    F("Which line marks where the date changes?", "International Date Line", ["Equator", "Prime Meridian", "Tropic of Cancer"], "The International Date Line marks where the date changes."),
+    F("Which industry pushed for standard time zones?", "railways", ["shipping", "farming", "mining"], "To run timetables, railways pushed for standard time zones."),
+    F("Which huge country uses just one time zone?", "China", ["Russia", "USA", "Canada"], "China uses just one time zone."),
+    F("Which country has the most time zones counting territories?", "France", ["Russia", "USA", "UK"], "Counting its territories, France has the most time zones."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('victoria-falls', 'Victoria Falls', [
+    F("Which river plunges over Victoria Falls?", "Zambezi", ["Nile", "Congo", "Limpopo"], "The Zambezi River plunges over Victoria Falls."),
+    F("Which two countries share Victoria Falls?", "Zambia and Zimbabwe", ["Kenya and Tanzania", "Malawi and Mozambique", "Angola and Namibia"], "Victoria Falls lies on the border of Zambia and Zimbabwe."),
+    F("What does the local name Mosi-oa-Tunya mean?", "the smoke that thunders", ["the white water", "the great drop", "the river's end"], "Its local name, Mosi-oa-Tunya, means the smoke that thunders."),
+    F("Which Scottish explorer named the falls after Queen Victoria?", "David Livingstone", ["Mungo Park", "Richard Burton", "John Speke"], "David Livingstone named the falls in 1855."),
+    F("What is the natural rock pool at the edge of the falls called?", "Devil's Pool", ["Angel's Bath", "Lion's Basin", "Rainbow Pool"], "Brave visitors swim in Devil's Pool at the very lip of the falls."),
+    F("What does the spray from the falls make visible at night under a full moon?", "a moonbow", ["an aurora", "a halo", "fireflies"], "On full-moon nights, the spray creates a moonbow."),
+  ]),
+  T('rhine', 'The Rhine', [
+    F("Into which sea does the Rhine flow?", "North Sea", ["Baltic Sea", "Black Sea", "Mediterranean"], "The Rhine flows into the North Sea in the Netherlands."),
+    F("In which mountain range does the Rhine rise?", "Alps", ["Pyrenees", "Carpathians", "Vosges"], "The Rhine rises in the Swiss Alps."),
+    F("Which cathedral city on the Rhine is famous for its twin spires?", "Cologne", ["Strasbourg", "Basel", "Mainz"], "Cologne's twin-spired cathedral rises beside the Rhine."),
+    F("Which rock on the Rhine was said to be haunted by a singing siren?", "Lorelei", ["Drachenfels", "Ehrenbreitstein", "Mouse Tower"], "The Lorelei rock was said to lure boatmen with her song."),
+    F("Which lake does the Rhine flow through on the Swiss–German border?", "Lake Constance", ["Lake Geneva", "Lake Zurich", "Lake Lucerne"], "The Rhine flows through Lake Constance."),
+    F("What is the largest waterfall in Europe by volume, on the Rhine?", "Rhine Falls", ["Krimml Falls", "Dettifoss", "Gavarnie Falls"], "The Rhine Falls near Schaffhausen are Europe's largest plain waterfall."),
+  ]),
+  T('paris', 'Paris', [
+    F("Which river flows through Paris?", "Seine", ["Loire", "Rhône", "Thames"], "The Seine flows through Paris."),
+    F("What is Paris often called?", "City of Light", ["City of Bridges", "Eternal City", "Big Apple"], "Paris is often called the City of Light."),
+    F("Which famous art museum is in a former royal palace in Paris?", "Louvre", ["Prado", "Uffizi", "Hermitage"], "The Louvre occupies a former royal palace."),
+    F("Which hill in Paris is topped by the Sacré-Cœur basilica?", "Montmartre", ["Montparnasse", "Belleville", "Marais"], "The Sacré-Cœur crowns the hill of Montmartre."),
+    F("Into how many districts, or arrondissements, is Paris divided?", "20", ["12", "16", "32"], "Paris is divided into 20 arrondissements, spiraling out like a snail."),
+    F("Which baron rebuilt Paris with wide boulevards in the 1850s and 60s?", "Haussmann", ["Le Nôtre", "Mansart", "Colbert"], "Baron Haussmann rebuilt Paris with wide boulevards for Napoleon III."),
+  ]),
+  T('kilimanjaro', 'Mount Kilimanjaro', [
+    F("In which country is Mount Kilimanjaro?", "Tanzania", ["Kenya", "Uganda", "Ethiopia"], "Mount Kilimanjaro is in Tanzania."),
+    F("What is special about Kilimanjaro in Africa?", "highest mountain", ["oldest mountain", "only volcano", "widest mountain"], "Kilimanjaro is Africa's highest mountain."),
+    F("What kind of mountain is Kilimanjaro?", "volcano", ["fold mountain", "mesa", "block mountain"], "Kilimanjaro is a dormant volcano."),
+    F("What is the highest point of Kilimanjaro called?", "Uhuru Peak", ["Mawenzi Peak", "Shira Peak", "Gilman's Point"], "Kilimanjaro's highest point is Uhuru Peak, at 5,895 meters."),
+    F("Which three volcanic cones make up Kilimanjaro?", "Kibo, Mawenzi and Shira", ["Uhuru, Kibo and Meru", "Meru, Shira and Kibo", "Mawenzi, Meru and Uhuru"], "Kilimanjaro is made of three cones: Kibo, Mawenzi and Shira."),
+    F("Which German was first to reach the summit, in 1889?", "Hans Meyer", ["Johannes Rebmann", "Ludwig Purtscheller", "Karl Weule"], "Hans Meyer and Ludwig Purtscheller first reached the summit in 1889."),
+  ]),
+  T('galapagos', 'The Galápagos Islands', [
+    F("Which country do the Galápagos Islands belong to?", "Ecuador", ["Peru", "Chile", "Colombia"], "The Galápagos Islands belong to Ecuador."),
+    F("Which scientist's visit in 1835 inspired ideas about evolution?", "Charles Darwin", ["Alfred Wallace", "Gregor Mendel", "Louis Pasteur"], "Charles Darwin visited in 1835 aboard HMS Beagle."),
+    F("Which giant reptiles gave the islands their name?", "tortoises", ["iguanas", "turtles", "lizards"], "Galápagos is an old Spanish word for the islands' giant tortoises."),
+    F("Which lizard of the islands is the only one that swims in the sea?", "marine iguana", ["lava lizard", "Komodo dragon", "gecko"], "The marine iguana is the world's only sea-going lizard."),
+    F("Which birds with bright blue feet live there?", "blue-footed boobies", ["puffins", "albatrosses", "frigatebirds"], "Male blue-footed boobies show off their feet in a courtship dance."),
+    F("What was the famous last Pinta Island tortoise called?", "Lonesome George", ["Lonely Sam", "Old Pedro", "Darwin's Joe"], "Lonesome George, the last Pinta Island tortoise, died in 2012."),
+  ]),
+  T('caspian-sea', 'The Caspian Sea', [
+    F("What makes the Caspian Sea unique?", "largest lake", ["deepest sea", "saltiest sea", "coldest sea"], "The Caspian Sea is the largest lake on Earth."),
+    F("Which delicacy comes from Caspian sturgeon?", "caviar", ["truffles", "foie gras", "saffron"], "Caspian sturgeon produce prized caviar."),
+    F("Which river is the largest flowing into the Caspian?", "Volga", ["Ural", "Danube", "Don"], "The Volga is the largest river flowing into the Caspian."),
+    F("How many countries border the Caspian Sea?", "five", ["three", "four", "seven"], "The Caspian has five shoreline countries: Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan."),
+    F("Which capital city on the Caspian is famous for its oil?", "Baku", ["Tehran", "Astana", "Ashgabat"], "Baku, on the Caspian shore, grew rich on oil."),
+    F("Which seal lives only in the Caspian?", "Caspian seal", ["Baikal seal", "harp seal", "monk seal"], "The Caspian seal lives nowhere else on Earth."),
+  ]),
+  T('microstates', 'Microstates', [
+    F("What is the smallest country in the world?", "Vatican City", ["Monaco", "San Marino", "Liechtenstein"], "Vatican City is the smallest country in the world."),
+    F("Which tiny country is famous for its casino and Grand Prix?", "Monaco", ["Andorra", "Malta", "Luxembourg"], "Monaco is famous for its casino and Grand Prix."),
+    F("Which country lies between France and Spain in the Pyrenees?", "Andorra", ["San Marino", "Liechtenstein", "Monaco"], "Andorra sits in the Pyrenees between France and Spain."),
+    F("Which microstate inside Italy claims to be the oldest republic?", "San Marino", ["Vatican City", "Monaco", "Malta"], "San Marino claims to be the world's oldest republic, founded in 301."),
+    F("Which country lies between Switzerland and Austria?", "Liechtenstein", ["Luxembourg", "Andorra", "Monaco"], "Liechtenstein lies between Switzerland and Austria."),
+    F("Which Pacific microstate is made of nine coral islands?", "Tuvalu", ["Nauru", "Palau", "Tonga"], "Tuvalu is made up of nine coral islands and atolls."),
+  ]),
+];

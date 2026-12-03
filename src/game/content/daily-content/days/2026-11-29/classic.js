@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('durer', 'Albrecht Dürer', [
+    F("Which German city was Albrecht Dürer from?", "Nuremberg", ["Munich", "Cologne", "Berlin"], "Dürer was from Nuremberg."),
+    F("Which animal did Dürer famously draw without seeing it?", "rhinoceros", ["elephant", "giraffe", "lion"], "He drew a rhinoceros from a description."),
+    F("Which art form made Dürer famous across Europe?", "woodcuts", ["frescoes", "mosaics", "sculpture"], "His woodcuts made him famous."),
+    F("Which watercolor by Dürer shows a young animal?", "Young Hare", ["Little Fox", "Baby Deer", "Small Owl"], "He painted the Young Hare."),
+    F("Which engraving shows a brooding winged figure?", "Melencolia I", ["Knight, Death and the Devil", "Adam and Eve", "Saint Jerome"], "Melencolia I shows her."),
+    F("Which number grid appears in Melencolia I?", "a magic square", ["a sudoku", "a calendar", "a map"], "It includes a magic square."),
+  ]),
+  T('gaudi', 'Antoni Gaudí', [
+    F("Which city is full of Antoni Gaudí buildings?", "Barcelona", ["Madrid", "Valencia", "Seville"], "Barcelona is full of Gaudí buildings."),
+    F("Which unfinished basilica did Gaudí design?", "Sagrada Família", ["Montserrat", "La Seu", "El Escorial"], "He designed the Sagrada Família."),
+    F("Which park by Gaudí has a mosaic lizard?", "Park Güell", ["Retiro Park", "Ciutadella", "Montjuïc"], "Park Güell has the lizard."),
+    F("What is Casa Milà also called?", "La Pedrera", ["La Casa", "El Palau", "La Torre"], "Casa Milà is La Pedrera."),
+    F("Which broken-tile mosaic technique did Gaudí use?", "trencadís", ["azulejo", "terrazzo", "cloisonné"], "He used trencadís."),
+    F("How did Gaudí die in 1926?", "hit by a tram", ["fell from a tower", "illness", "in a fire"], "He was hit by a tram."),
+  ]),
+  T('compass', 'The Compass', [
+    F("Which country invented the magnetic compass?", "China", ["Greece", "Egypt", "Persia"], "The compass was invented in China."),
+    F("Which natural magnetic rock did early compasses use?", "lodestone", ["quartz", "flint", "obsidian"], "Early compasses used lodestone."),
+    F("Which way does a compass needle point?", "magnetic north", ["true north", "the Sun", "east"], "It points to magnetic north."),
+    F("What is the difference between true and magnetic north called?", "declination", ["latitude", "deviation", "inclination"], "The difference is declination."),
+    F("What is the decorated star on a compass called?", "compass rose", ["star dial", "wind wheel", "north star"], "It is called the compass rose."),
+    F("Which spoon-shaped compass was used in ancient China?", "south-pointing spoon", ["north fork", "east cup", "magnet bowl"], "They used a south-pointing spoon."),
+  ]),
+  T('south-pole-race', 'The Race to the South Pole', [
+    F("Who first reached the South Pole?", "Roald Amundsen", ["Robert Scott", "Ernest Shackleton", "Richard Byrd"], "Roald Amundsen reached it first."),
+    F("Which country was Amundsen from?", "Norway", ["Sweden", "Denmark", "Finland"], "Amundsen was from Norway."),
+    F("In which year did Amundsen reach the Pole?", "1911", ["1901", "1921", "1931"], "He reached it in 1911."),
+    F("Which animals did Amundsen rely on?", "sled dogs", ["ponies", "camels", "reindeer"], "He relied on sled dogs."),
+    F("Which British explorer arrived second and died?", "Robert Falcon Scott", ["Ernest Shackleton", "James Cook", "John Franklin"], "Robert Falcon Scott died returning."),
+    F("Which Scott team member said I may be some time?", "Lawrence Oates", ["Edward Wilson", "Henry Bowers", "Edgar Evans"], "Lawrence Oates said it."),
+  ]),
+  T('woolly-mammoths', 'Woolly Mammoths', [
+    F("Which modern animal is the mammoth's closest relative?", "Asian elephant", ["African elephant", "rhino", "hippo"], "Its closest relative is the Asian elephant."),
+    F("On which island did the last mammoths live?", "Wrangel Island", ["Greenland", "Iceland", "Svalbard"], "The last lived on Wrangel Island."),
+    F("When did the last mammoths die out?", "about 4,000 years ago", ["1 million years ago", "100 years ago", "65 million years ago"], "They died out about 4,000 years ago."),
+    F("Were the Egyptian pyramids built before mammoths went extinct?", "yes", ["no", "unknown", "never"], "Amazingly, yes, mammoths still lived."),
+    F("What were mammoth tusks used for by humans?", "tools and art", ["fuel", "food", "medicine"], "Humans used them for tools and art."),
+    F("Which frozen baby mammoth was found in 2007?", "Lyuba", ["Yuka", "Dima", "Masha"], "The baby mammoth Lyuba was found."),
+  ]),
+  T('chili-peppers', 'Chili Peppers', [
+    F("Which compound makes chili peppers hot?", "capsaicin", ["caffeine", "menthol", "nicotine"], "The heat comes from capsaicin."),
+    F("Which scale measures chili heat?", "Scoville scale", ["Richter scale", "Beaufort scale", "Mohs scale"], "Heat is measured on the Scoville scale."),
+    F("Which continent do chili peppers come from?", "the Americas", ["Asia", "Africa", "Europe"], "Chilies come from the Americas."),
+    F("Which animals can't feel chili heat?", "birds", ["dogs", "cats", "mice"], "Unlike mammals, birds can't feel it."),
+    F("Which drink calms chili burn best?", "milk", ["water", "soda", "beer"], "A glass of milk calms the burn."),
+    F("Which chili was the first to top a million Scoville units?", "ghost pepper", ["jalapeño", "habanero", "cayenne"], "The ghost pepper was first."),
+  ]),
+  T('mosaics', 'Mosaics', [
+    F("What are mosaic pieces called?", "tesserae", ["tiles", "chips", "pixels"], "The pieces are tesserae."),
+    F("Which Italian city is famous for Byzantine mosaics?", "Ravenna", ["Florence", "Milan", "Turin"], "Ravenna is famous for them."),
+    F("Which empress appears in Ravenna's mosaics?", "Theodora", ["Cleopatra", "Livia", "Irene"], "Empress Theodora appears."),
+    F("Which buried Roman city preserved the Alexander Mosaic?", "Pompeii", ["Herculaneum", "Ostia", "Rome"], "The Alexander Mosaic was in Pompeii."),
+    F("Which material gives mosaics their gold shimmer?", "gold leaf in glass", ["painted stone", "brass", "mica"], "They use gold leaf in glass."),
+    F("Which Istanbul church has famous Byzantine mosaics?", "Hagia Sophia", ["Blue Mosque", "Chora Church", "Topkapi"], "Hagia Sophia has famous mosaics."),
+  ]),
+];

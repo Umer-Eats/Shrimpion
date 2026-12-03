@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('cricket-world-cup', 'The Cricket World Cup', [
+    F("Which country won the first Cricket World Cup in 1975?", "West Indies", ["England", "Australia", "India"], "The West Indies won in 1975."),
+    F("Which country has won the most men's Cricket World Cups?", "Australia", ["India", "England", "Pakistan"], "With six titles, Australia leads the men's record."),
+    F("Which captain led India to the 1983 title?", "Kapil Dev", ["Sunil Gavaskar", "Sachin Tendulkar", "MS Dhoni"], "Kapil Dev lifted the cup in 1983."),
+    F("How was the 2019 final between England and New Zealand decided?", "boundary count", ["coin toss", "super over runs", "rain rule"], "England won on boundary count."),
+    F("Which ground hosted the 2019 final?", "Lord's", ["The Oval", "Eden Gardens", "MCG"], "The final was at Lord's."),
+    F("How many overs does each side get in a World Cup match?", "50", ["20", "40", "unlimited"], "Each side bats 50 overs."),
+  ]),
+  T('viv-richards', 'Viv Richards', [
+    F("Which sport did Viv Richards play?", "cricket", ["baseball", "football", "tennis"], "Viv Richards played cricket."),
+    F("Which island was Viv Richards from?", "Antigua", ["Jamaica", "Barbados", "Trinidad"], "He was from Antigua."),
+    F("What did Richards famously refuse to wear while batting?", "a helmet", ["gloves", "pads", "shoes"], "He batted without a helmet."),
+    F("What was Richards' nickname?", "Master Blaster", ["Little Master", "The Don", "The Wall"], "He was the Master Blaster."),
+    F("Which other sport did Richards play for Antigua?", "football", ["rugby", "hockey", "golf"], "He also played football for Antigua."),
+    F("What was Richards' famous chewing habit?", "gum", ["tobacco", "grass", "a toothpick"], "He swaggered in chewing gum."),
+  ]),
+  T('henley-regatta', 'Henley Royal Regatta', [
+    F("Which sport is the Henley Royal Regatta for?", "rowing", ["sailing", "swimming", "canoeing"], "Henley is a rowing regatta."),
+    F("Which river is Henley held on?", "Thames", ["Severn", "Cam", "Avon"], "Crews race on the Thames."),
+    F("How many crews race at once at Henley?", "two", ["four", "six", "eight"], "Only two crews race side by side."),
+    F("In which year was the first Henley regatta?", "1839", ["1739", "1900", "1950"], "It began in 1839."),
+    F("Which famous eights event is the top prize at Henley?", "Grand Challenge Cup", ["Boat Race", "Diamond Sculls", "Ladies' Plate"], "The Grand Challenge Cup is the top eights prize."),
+    F("What dress is required in the Stewards' Enclosure?", "jackets and ties", ["swimsuits", "tracksuits", "costumes"], "Men must wear jackets and ties."),
+  ]),
+  T('seven-summits', 'The Seven Summits', [
+    F("What are the Seven Summits?", "continental high points", ["seven Alps", "seven volcanoes", "seven Himalayas"], "The seven are the continental high points."),
+    F("Which is Africa's summit?", "Kilimanjaro", ["Mount Kenya", "Atlas", "Rwenzori"], "Africa's summit is Kilimanjaro."),
+    F("Which is South America's summit?", "Aconcagua", ["Chimborazo", "Huascarán", "Illimani"], "South America's top is Aconcagua."),
+    F("Which is Antarctica's summit?", "Vinson", ["Erebus", "Kirkpatrick", "Terror"], "Antarctica's top is Vinson."),
+    F("Who first climbed all Seven Summits, in 1985?", "Dick Bass", ["Reinhold Messner", "Edmund Hillary", "George Mallory"], "Dick Bass did it first in 1985."),
+    F("Which is North America's summit?", "Denali", ["Whitney", "Logan", "Rainier"], "North America's top is Denali."),
+  ]),
+  T('lewis-hamilton', 'Lewis Hamilton', [
+    F("Which country is Lewis Hamilton from?", "England", ["Scotland", "Ireland", "Wales"], "Hamilton is from England."),
+    F("How many F1 titles has Hamilton won?", "seven", ["four", "five", "six"], "Hamilton has won seven titles."),
+    F("Which team did Hamilton win six titles with?", "Mercedes", ["Ferrari", "McLaren", "Red Bull"], "He won six with Mercedes."),
+    F("Which team did Hamilton join in 2025?", "Ferrari", ["McLaren", "Williams", "Aston Martin"], "He joined Ferrari in 2025."),
+    F("What honor did Hamilton receive in 2021?", "knighthood", ["Oscar", "Nobel", "MBE only"], "He received a knighthood."),
+    F("Which pet bulldog often travels with Hamilton?", "Roscoe", ["Rex", "Buster", "Max"], "His bulldog is Roscoe."),
+  ]),
+  T('shot-discus', 'Shot Put and Discus', [
+    F("What do shot putters throw?", "a heavy ball", ["a disc", "a spear", "a hammer"], "Shot putters throw a heavy ball."),
+    F("How must the shot be released?", "pushed from the neck", ["thrown overhand", "rolled", "kicked"], "The shot is pushed from the neck."),
+    F("Which ancient sport is shown in the statue Discobolus?", "discus", ["javelin", "wrestling", "boxing"], "The Discobolus throws a discus."),
+    F("What do discus throwers do before release?", "spin", ["sprint", "jump", "crouch"], "Throwers spin before release."),
+    F("What surrounds the throwing area for safety?", "a cage", ["a moat", "a wall", "nothing"], "Throwers spin inside a cage of netting."),
+    F("Which American won four straight Olympic discus golds?", "Al Oerter", ["Carl Lewis", "Ryan Crouser", "Bob Beamon"], "Al Oerter won four in a row."),
+  ]),
+  T('aussie-rules', 'Australian Rules Football', [
+    F("Which shape is an Aussie Rules field?", "oval", ["rectangle", "circle", "square"], "It is played on an oval."),
+    F("How many players per side are on the field?", "18", ["11", "13", "15"], "Each side fields 18 players."),
+    F("Which city is the heartland of Aussie Rules?", "Melbourne", ["Sydney", "Brisbane", "Perth"], "Melbourne is its heartland."),
+    F("What is a spectacular leap onto others to catch called?", "a speccy", ["a smother", "a handball", "a behind"], "A high leaping catch is a speccy."),
+    F("How many points is a goal worth?", "six", ["one", "three", "seven"], "A goal is worth six points."),
+    F("What is the biggest match of the season called?", "AFL Grand Final", ["Super Bowl", "State of Origin", "Big Bash"], "The season ends with the AFL Grand Final."),
+  ]),
+];

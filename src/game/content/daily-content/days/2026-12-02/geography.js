@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('lake-como', 'Lake Como', [
+    F("Which country is Lake Como in?", "Italy", ["Switzerland", "Austria", "France"], "Lake Como lies in northern Italy."),
+    F("What shape is Lake Como?", "an upside-down Y", ["a circle", "a square", "a crescent"], "From above it looks like an upside-down Y."),
+    F("Which mountains surround Lake Como?", "the Alps", ["the Apennines", "the Pyrenees", "the Dolomites only"], "It sits at the foot of the Alps."),
+    F("Which lakeside town sits where its three arms meet?", "Bellagio", ["Menaggio", "Varenna", "Lecco"], "Bellagio is called the pearl of the lake."),
+    F("Which famous Como villa appears in Star Wars?", "Villa del Balbianello", ["Villa Carlotta", "Villa Olmo", "Villa Este"], "Anakin and Padmé wed at Villa del Balbianello."),
+    F("Which silk-making city sits at the lake's south tip?", "Como", ["Milan", "Bergamo", "Turin"], "The city of Como is famous for silk."),
+  ]),
+  T('jordan-river', 'The Jordan River', [
+    F("Which sea does the Jordan River flow into?", "Dead Sea", ["Red Sea", "Mediterranean", "Caspian"], "It ends in the Dead Sea."),
+    F("Which lake does the Jordan flow through?", "Sea of Galilee", ["Lake Van", "Lake Assad", "Lake Urmia"], "It flows through the Sea of Galilee."),
+    F("Which baptism is said to have happened in the Jordan?", "Jesus's baptism", ["Moses's crossing", "Noah's flood", "David's anointing"], "Tradition places Jesus's baptism there."),
+    F("Why is the Jordan shrinking today?", "water diversion", ["volcanoes", "earthquakes", "ice melt"], "Heavy water diversion has drained it."),
+    F("Which mountain's snow feeds the Jordan?", "Mount Hermon", ["Mount Sinai", "Mount Ararat", "Mount Carmel"], "Snow on Mount Hermon feeds its springs."),
+    F("Which country is named after the river?", "Jordan", ["Syria", "Lebanon", "Israel"], "The kingdom of Jordan takes its name from it."),
+  ]),
+  T('hanoi', 'Hanoi', [
+    F("Which country's capital is Hanoi?", "Vietnam", ["Laos", "Cambodia", "Thailand"], "Hanoi is the capital of Vietnam."),
+    F("What does Hanoi mean?", "inside the river", ["city of light", "dragon city", "high place"], "Hanoi means inside the river."),
+    F("Which river curves around Hanoi?", "Red River", ["Mekong", "Perfume River", "Yangtze"], "The Red River wraps around the city."),
+    F("Which lake in Hanoi has a legend of a returned sword?", "Hoan Kiem", ["West Lake", "Truc Bach", "Thien Quang"], "Hoan Kiem means lake of the returned sword."),
+    F("Which puppetry is performed on water in Hanoi?", "water puppetry", ["shadow puppetry", "marionettes", "sock puppets"], "Hanoi's water puppetry began in rice paddies."),
+    F("What was Hanoi's old name, meaning ascending dragon?", "Thăng Long", ["Saigon", "Huế", "Đà Nẵng"], "It was once called Thăng Long."),
+  ]),
+  T('drakensberg', 'The Drakensberg', [
+    F("What does Drakensberg mean?", "dragon mountain", ["dark peak", "lion rock", "sky wall"], "Drakensberg means dragon mountain."),
+    F("Which country is the Drakensberg mostly in?", "South Africa", ["Namibia", "Botswana", "Zimbabwe"], "It is mostly in South Africa."),
+    F("Which small mountain kingdom borders the Drakensberg?", "Lesotho", ["Eswatini", "Malawi", "Rwanda"], "The range forms Lesotho's border."),
+    F("What ancient art is found in Drakensberg caves?", "San rock paintings", ["Roman mosaics", "cave carvings", "Egyptian murals"], "The caves hold San rock paintings."),
+    F("Which giant cliff wall is in the Drakensberg?", "Amphitheatre", ["Table Mountain", "El Capitan", "Half Dome"], "The Amphitheatre is a huge cliff."),
+    F("Which waterfall drops off the Amphitheatre?", "Tugela Falls", ["Victoria Falls", "Angel Falls", "Iguazu"], "Tugela Falls is among the world's tallest."),
+  ]),
+  T('franz-josef-land', 'Franz Josef Land', [
+    F("Which country owns Franz Josef Land?", "Russia", ["Norway", "Denmark", "Canada"], "It belongs to Russia."),
+    F("Which ocean is Franz Josef Land in?", "Arctic", ["Atlantic", "Pacific", "Southern"], "It lies in the Arctic Ocean."),
+    F("Which empire's expedition found the islands in 1873?", "Austria-Hungary", ["Britain", "Russia", "Sweden"], "An Austria-Hungary expedition found them."),
+    F("Who were the islands named after?", "an emperor", ["a sailor", "a king", "a pope"], "They are named after an emperor, Franz Joseph."),
+    F("Which Norwegian explorer wintered there in 1895?", "Fridtjof Nansen", ["Roald Amundsen", "Otto Sverdrup", "Thor Heyerdahl"], "Fridtjof Nansen wintered there."),
+    F("Which round stone balls are found on Champ Island?", "spherical concretions", ["meteorites", "cannonballs", "geodes"], "Champ Island has spherical concretions."),
+  ]),
+  T('coral-triangle', 'The Coral Triangle', [
+    F("What is the Coral Triangle famous for?", "most coral species", ["coldest water", "deepest trench", "biggest island"], "It has the most coral species on Earth."),
+    F("Which ocean region is the Coral Triangle in?", "Western Pacific", ["Caribbean", "Red Sea", "Indian Ocean"], "It sits in the Western Pacific."),
+    F("Which country has the most of the Coral Triangle?", "Indonesia", ["Australia", "Japan", "Fiji"], "Most of it is in Indonesia."),
+    F("Which Indonesian islands are a famous dive spot in it?", "Raja Ampat", ["Bali", "Java", "Sumatra"], "Raja Ampat is a famous dive spot."),
+    F("What is the Coral Triangle nicknamed?", "Amazon of the seas", ["Sea of Gold", "Blue Desert", "Ocean Garden"], "It is called the Amazon of the seas."),
+    F("About what share of coral species live there?", "three quarters", ["one tenth", "half", "all"], "About three quarters of coral species live there."),
+  ]),
+  T('unusual-borders', 'Unusual Borders', [
+    F("Which country surrounds the Spanish town of Llívia?", "France", ["Portugal", "Andorra", "Italy"], "Llívia is a Spanish town inside France."),
+    F("Which border has a famous daily flag ceremony at Wagah?", "India-Pakistan", ["India-China", "Iran-Iraq", "Chile-Peru"], "The Wagah ceremony is on the India-Pakistan border."),
+    F("Which island is split between the Netherlands and France?", "Saint Martin", ["Aruba", "Curaçao", "Guadeloupe"], "Saint Martin is split between them."),
+    F("Which US state has a chunk reachable by land only via Canada?", "Minnesota", ["Maine", "Alaska", "Michigan"], "Minnesota's Northwest Angle is cut off by a lake."),
+    F("Which two countries take turns owning Pheasant Island?", "France and Spain", ["Italy and France", "Spain and Portugal", "Belgium and France"], "Pheasant Island swaps between France and Spain."),
+    F("Which Spanish city sits on Morocco's coast?", "Ceuta", ["Tangier", "Cádiz", "Gibraltar"], "Spain's Ceuta sits on the African shore."),
+  ]),
+];

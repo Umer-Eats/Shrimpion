@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('geysers', 'Geysers', [
+    F("Which Icelandic geyser gave all geysers their name?", "Geysir", ["Strokkur", "Hekla", "Katla"], "All are named after Geysir."),
+    F("Which national park has the most geysers?", "Yellowstone", ["Yosemite", "Zion", "Glacier"], "Yellowstone has the most."),
+    F("Which Yellowstone geyser erupts on a predictable schedule?", "Old Faithful", ["Steamboat", "Castle", "Grand"], "Old Faithful is predictable."),
+    F("Which is the world's tallest active geyser?", "Steamboat Geyser", ["Old Faithful", "Strokkur", "Pohutu"], "Steamboat Geyser is tallest."),
+    F("What heats the water in a geyser?", "magma", ["the Sun", "friction", "lightning"], "Underground magma heats it."),
+    F("Which Russian valley holds many geysers?", "Kamchatka", ["Ural", "Volga", "Altai"], "Kamchatka's valley holds many."),
+  ]),
+  T('niger', 'The Niger', [
+    F("What shape does the Niger River's course make?", "a boomerang", ["a straight line", "a circle", "a zigzag"], "Its course makes a boomerang shape."),
+    F("Which legendary trading city sits near the Niger?", "Timbuktu", ["Marrakesh", "Cairo", "Zanzibar"], "Timbuktu sits near it."),
+    F("Which sea-facing gulf does the Niger empty into?", "Gulf of Guinea", ["Gulf of Aden", "Red Sea", "Mediterranean"], "It empties into the Gulf of Guinea."),
+    F("Which country is named after the river besides Niger?", "Nigeria", ["Ghana", "Mali", "Chad"], "Nigeria is also named after it."),
+    F("Which inland delta forms in Mali?", "Inner Niger Delta", ["Okavango", "Sudd", "Nile Delta"], "The Inner Niger Delta forms in Mali."),
+    F("Which Scottish explorer died exploring the Niger?", "Mungo Park", ["David Livingstone", "John Speke", "Richard Burton"], "Mungo Park died on the Niger."),
+  ]),
+  T('vienna', 'Vienna', [
+    F("Which country's capital is Vienna?", "Austria", ["Germany", "Hungary", "Switzerland"], "Vienna is Austria's capital."),
+    F("Which river flows through Vienna?", "Danube", ["Rhine", "Elbe", "Vltava"], "The Danube flows through Vienna."),
+    F("Which palace was the Habsburg summer home?", "Schönbrunn", ["Hofburg", "Belvedere", "Versailles"], "Schönbrunn was their summer home."),
+    F("Which Viennese cake is a famous chocolate torte?", "Sachertorte", ["Linzer torte", "Black Forest", "Strudel"], "The famous torte is Sachertorte."),
+    F("Which giant Ferris wheel is a Vienna landmark?", "Riesenrad", ["London Eye", "Wiener Rad", "Prater Ring"], "The Riesenrad is a landmark."),
+    F("Which psychoanalyst lived and worked in Vienna?", "Sigmund Freud", ["Carl Jung", "Alfred Adler", "Jean Piaget"], "Sigmund Freud worked there."),
+  ]),
+  T('hindu-kush', 'The Hindu Kush', [
+    F("Which country holds most of the Hindu Kush?", "Afghanistan", ["India", "Nepal", "Iran"], "Most lies in Afghanistan."),
+    F("Which pass in the region links Afghanistan and Pakistan?", "Khyber Pass", ["Bolan Pass", "Salang Pass", "Wakhan Pass"], "The Khyber Pass links them."),
+    F("Which blue gemstone is mined in the Hindu Kush?", "lapis lazuli", ["sapphire", "turquoise", "aquamarine"], "Blue lapis lazuli is mined there."),
+    F("Which giant Buddhas were destroyed there in 2001?", "Bamiyan Buddhas", ["Leshan Buddha", "Tian Tan", "Kamakura"], "The Bamiyan Buddhas were destroyed."),
+    F("What is the highest peak of the Hindu Kush?", "Tirich Mir", ["K2", "Nanga Parbat", "Everest"], "The highest is Tirich Mir."),
+    F("Which conqueror crossed the Hindu Kush in 329 BC?", "Alexander the Great", ["Genghis Khan", "Hannibal", "Tamerlane"], "Alexander the Great crossed it."),
+  ]),
+  T('fiji', 'Fiji', [
+    F("Which ocean is Fiji in?", "Pacific", ["Indian", "Atlantic", "Arctic"], "Fiji is in the Pacific."),
+    F("About how many islands make up Fiji?", "330", ["30", "3,000", "33"], "Fiji has about 330 islands."),
+    F("Which sport is Fiji famous for?", "rugby sevens", ["cricket", "surfing", "soccer"], "Fiji is famous for rugby sevens."),
+    F("Which ceremonial drink is shared in Fiji?", "kava", ["coconut wine", "palm toddy", "sake"], "Fijians share kava."),
+    F("What is Fiji's capital?", "Suva", ["Nadi", "Lautoka", "Levuka"], "The capital is Suva."),
+    F("What is the Fijian greeting?", "Bula", ["Aloha", "Kia ora", "Talofa"], "Fijians greet with Bula."),
+  ]),
+  T('ross-ice-shelf', 'The Ross Ice Shelf', [
+    F("Which continent is the Ross Ice Shelf on?", "Antarctica", ["Greenland", "Arctic", "Iceland"], "The Ross Ice Shelf is in Antarctica."),
+    F("About how big is the Ross Ice Shelf?", "the size of France", ["the size of Malta", "the size of Russia", "the size of Texas"], "It is about the size of France."),
+    F("Which British explorer is it named after?", "James Clark Ross", ["Robert Scott", "James Cook", "John Ross"], "It honors James Clark Ross."),
+    F("What did Ross call the shelf's cliff edge?", "the Barrier", ["the Wall", "the Edge", "the Gate"], "He called it the Barrier."),
+    F("Which active volcano stands near the shelf?", "Mount Erebus", ["Mount Terror", "Mount Fuji", "Mount Etna"], "Mount Erebus stands nearby."),
+    F("Which explorers set off across the shelf for the Pole?", "Scott and Amundsen", ["Shackleton and Byrd", "Cook and Ross", "Hillary and Fuchs"], "Scott and Amundsen crossed it."),
+  ]),
+  T('lowest-points', 'The Lowest Points on Land', [
+    F("Which is the lowest point on land?", "Dead Sea shore", ["Death Valley", "Lake Assal", "Caspian shore"], "The lowest is the Dead Sea shore."),
+    F("About how far below sea level is the Dead Sea?", "430 meters", ["43 meters", "4,300 meters", "4 meters"], "It is about 430 meters below."),
+    F("Which is Africa's lowest point?", "Lake Assal", ["Qattara", "Lake Chad", "Danakil"], "Africa's lowest is Lake Assal."),
+    F("Which country is Lake Assal in?", "Djibouti", ["Ethiopia", "Eritrea", "Somalia"], "Lake Assal is in Djibouti."),
+    F("Which hot depression in Ethiopia is very low?", "Danakil Depression", ["Afar Rift", "Great Rift", "Ogaden"], "The Danakil Depression is very low."),
+    F("Which is Europe's lowest point?", "Caspian Sea shore", ["Dead Sea", "Zuiderzee", "Black Sea shore"], "Europe's lowest is the Caspian Sea shore."),
+  ]),
+];

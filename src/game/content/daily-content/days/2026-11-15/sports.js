@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('davis-cup', 'The Davis Cup', [
+    F("Which sport is the Davis Cup in?", "tennis", ["golf", "sailing", "cricket"], "The Davis Cup is a men's tennis team event."),
+    F("Who founded the Davis Cup?", "Dwight Davis", ["Arthur Ashe", "Billie Jean King", "Fred Perry"], "Dwight Davis founded it."),
+    F("In which year was the first Davis Cup held?", "1900", ["1850", "1920", "1950"], "The first Davis Cup was in 1900."),
+    F("Which two nations played in the first final?", "USA and Britain", ["France and Spain", "Australia and Britain", "USA and France"], "The USA and Britain played the first final."),
+    F("Which women's event is like the Davis Cup?", "Billie Jean King Cup", ["Fed Cup Classic", "Wightman Cup", "Hopman Cup"], "The women's equivalent is the Billie Jean King Cup."),
+    F("Which country has won the most Davis Cups?", "USA", ["Australia", "France", "Spain"], "The USA has won the most."),
+  ]),
+  T('eddy-merckx', 'Eddy Merckx', [
+    F("Which sport did Eddy Merckx dominate?", "cycling", ["running", "swimming", "tennis"], "Eddy Merckx dominated cycling."),
+    F("Which country is Merckx from?", "Belgium", ["France", "Netherlands", "Italy"], "Merckx is from Belgium."),
+    F("What was Merckx's nickname?", "The Cannibal", ["The Badger", "The Pirate", "The King"], "He was called The Cannibal."),
+    F("How many Tours de France did Merckx win?", "five", ["three", "seven", "ten"], "Merckx won five Tours."),
+    F("What jersey goes to the Tour de France leader?", "yellow", ["green", "polka dot", "white"], "The leader wears yellow."),
+    F("Which record did Merckx set in 1972 in Mexico City?", "the Hour record", ["the Mile record", "the sprint record", "the climb record"], "He set the Hour record in 1972."),
+  ]),
+  T('boat-race', 'The Oxford and Cambridge Boat Race', [
+    F("Which two universities race in the Boat Race?", "Oxford and Cambridge", ["Harvard and Yale", "Eton and Harrow", "Durham and York"], "Oxford and Cambridge race."),
+    F("On which river is the Boat Race held?", "Thames", ["Cam", "Isis", "Severn"], "The race is on the Thames."),
+    F("How many rowers are in each boat, plus a cox?", "eight", ["four", "six", "ten"], "Each boat has eight rowers."),
+    F("What does the cox do?", "steers and shouts", ["rows hardest", "bails water", "keeps time on a drum"], "The cox steers and shouts commands."),
+    F("In which year was the first Boat Race held?", "1829", ["1729", "1899", "1929"], "The first race was in 1829."),
+    F("What color are Cambridge's blades?", "light blue", ["dark blue", "red", "green"], "Cambridge row in light blue."),
+  ]),
+  T('luge', 'Luge', [
+    F("How do luge riders lie on the sled?", "on their back", ["on their front", "sitting up", "kneeling"], "Luge riders lie on their back, feet first."),
+    F("Which sliding sport lies face-first?", "skeleton", ["luge", "bobsleigh", "curling"], "In skeleton, riders go face-first."),
+    F("What does luge mean in French?", "sled", ["fast", "ice", "slide"], "Luge means sled in French."),
+    F("How do luge riders steer?", "with their calves", ["with a wheel", "with poles", "with ropes"], "Riders steer with their calves."),
+    F("About how fast can lugers go?", "140 km/h", ["40 km/h", "80 km/h", "300 km/h"], "Lugers can reach 140 km/h."),
+    F("Which country has dominated Olympic luge?", "Germany", ["USA", "Canada", "Japan"], "Germany has dominated Olympic luge."),
+  ]),
+  T('steffi-graf', 'Steffi Graf', [
+    F("Which country did Steffi Graf play for?", "Germany", ["Austria", "Switzerland", "Sweden"], "Steffi Graf played for Germany."),
+    F("What did Graf win in 1988 that no one else has?", "Golden Slam", ["Triple Crown", "Davis Cup", "Super Bowl"], "In 1988 she won the Golden Slam."),
+    F("How many Grand Slam singles titles did Graf win?", "22", ["12", "18", "24"], "Graf won 22 Grand Slam singles titles."),
+    F("Which tennis star did Graf marry?", "Andre Agassi", ["Pete Sampras", "Boris Becker", "Michael Chang"], "Graf married Andre Agassi."),
+    F("What was Graf's strongest shot?", "forehand", ["backhand", "lob", "drop shot"], "Graf's strongest shot was her forehand."),
+    F("What nickname did Graf's forehand earn her?", "Fräulein Forehand", ["Queen Steffi", "Iron Lady", "The Rocket"], "She was nicknamed Fräulein Forehand."),
+  ]),
+  T('pole-vault', 'The Pole Vault', [
+    F("What do pole vaulters use to clear the bar?", "a pole", ["a rope", "a trampoline", "a ladder"], "Vaulters use a pole to clear the bar."),
+    F("What were early vaulting poles made of?", "bamboo", ["fiberglass", "steel", "carbon"], "Early poles were made of bamboo."),
+    F("What material are modern poles made of?", "fiberglass or carbon", ["wood", "bamboo", "iron"], "Modern poles are fiberglass or carbon."),
+    F("Into what slot at the runway's end is the pole planted?", "the box", ["the pit", "the hole", "the slot"], "Vaulters plant the pole in the box."),
+    F("In the Netherlands, what canal-jumping sport uses a pole?", "fierljeppen", ["korfball", "klootschieten", "kaatsen"], "Canal jumping with a pole is fierljeppen."),
+    F("Which Swedish-American vaulter set records above 6.2 m?", "Mondo Duplantis", ["Sergey Bubka", "Bob Richards", "Steve Hooker"], "Mondo Duplantis set records above 6.2 m."),
+  ]),
+  T('sepak-takraw', 'Sepak Takraw', [
+    F("Which region is sepak takraw most popular in?", "Southeast Asia", ["South America", "Europe", "Africa"], "Sepak takraw is most popular in Southeast Asia."),
+    F("Which body parts can players NOT use?", "hands", ["feet", "head", "knees"], "Players cannot use their hands."),
+    F("What sport is sepak takraw like, but with feet?", "volleyball", ["basketball", "tennis", "football"], "It is like volleyball played with feet."),
+    F("What was the traditional ball made from?", "rattan", ["leather", "rubber", "plastic"], "The traditional ball was woven rattan."),
+    F("How many players are on a sepak takraw side?", "three", ["two", "five", "six"], "Each side has three players."),
+    F("What does sepak mean in Malay?", "kick", ["ball", "jump", "net"], "In Malay, sepak means kick."),
+  ]),
+];

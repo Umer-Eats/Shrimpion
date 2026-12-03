@@ -1,0 +1,54 @@
+import { F, T } from '../../../helpers.js';
+import { lib } from '../lib.js';
+
+export default [
+  ...lib('literature', 'solitude'),
+  T('lu-xun', 'Lu Xun', [
+    F("Which country was Lu Xun from?", "China", ["Japan", "Korea", "Vietnam"], "Lu Xun was from China."),
+    F("Which story by Lu Xun is told by a madman?", "Diary of a Madman", ["The True Story", "Kong Yiji", "Medicine"], "He wrote Diary of a Madman."),
+    F("Which hapless character did Lu Xun create?", "Ah Q", ["Monkey King", "Lin Daiyu", "Wu Song"], "He created Ah Q."),
+    F("What did Lu Xun first study in Japan?", "medicine", ["law", "art", "music"], "He first studied medicine."),
+    F("Which language style did Lu Xun champion?", "vernacular Chinese", ["classical Chinese", "Latin", "Japanese"], "He championed vernacular Chinese."),
+    F("What is Lu Xun often called?", "father of modern Chinese", ["China's Shakespeare", "the sage", "the poet king"], "He is the father of modern Chinese writing."),
+  ]),
+  T('proust', 'Marcel Proust', [
+    F("Which country was Marcel Proust from?", "France", ["Belgium", "Switzerland", "Italy"], "Proust was from France."),
+    F("Which giant novel did Proust write?", "In Search of Lost Time", ["Les Misérables", "Madame Bovary", "The Stranger"], "He wrote In Search of Lost Time."),
+    F("Which cake triggers a memory in Proust's novel?", "madeleine", ["croissant", "éclair", "macaron"], "A madeleine triggers it."),
+    F("What was Proust's bedroom lined with to block noise?", "cork", ["wool", "lead", "paper"], "He lined it with cork."),
+    F("How many volumes is In Search of Lost Time?", "seven", ["three", "five", "twelve"], "It runs seven volumes."),
+    F("Which questionnaire is named after Proust?", "Proust Questionnaire", ["Proust Test", "Proust Quiz", "Proust Survey"], "It is the Proust Questionnaire."),
+  ]),
+  T('hansberry', 'Lorraine Hansberry', [
+    F("Which play did Lorraine Hansberry write?", "A Raisin in the Sun", ["Fences", "The Piano Lesson", "Our Town"], "She wrote A Raisin in the Sun."),
+    F("Which poet's line gave the play its title?", "Langston Hughes", ["Maya Angelou", "Robert Frost", "Countee Cullen"], "The title comes from Langston Hughes."),
+    F("Which city is the play set in?", "Chicago", ["New York", "Atlanta", "Detroit"], "It is set in Chicago."),
+    F("What was historic about its 1959 Broadway run?", "first by a Black woman", ["first musical", "first in color", "first free show"], "It was the first by a Black woman."),
+    F("What is the family's name in the play?", "Younger", ["Walker", "Johnson", "Carter"], "The family is the Younger family."),
+    F("Which Nina Simone song honors Hansberry?", "Young, Gifted and Black", ["Feeling Good", "Sinnerman", "Four Women"], "Her song To Be Young, Gifted and Black honors her."),
+  ]),
+  T('tagore', 'Rabindranath Tagore', [
+    F("Which country was Rabindranath Tagore from?", "India", ["Pakistan", "Sri Lanka", "Nepal"], "Tagore was from India."),
+    F("In which year did Tagore win the Nobel Prize?", "1913", ["1903", "1923", "1950"], "He won in 1913."),
+    F("Which poetry book won Tagore the Nobel?", "Gitanjali", ["Kabuliwala", "Gora", "The Home"], "Gitanjali won it."),
+    F("How many national anthems did Tagore write?", "two", ["one", "three", "none"], "He wrote two national anthems."),
+    F("Which country's anthem is Amar Shonar Bangla?", "Bangladesh", ["India", "Sri Lanka", "Myanmar"], "That anthem belongs to Bangladesh."),
+    F("Which university did Tagore found?", "Visva-Bharati", ["Delhi University", "Jadavpur", "Nalanda"], "He founded Visva-Bharati."),
+  ]),
+  T('nobel-literature', 'The Nobel Prize in Literature', [
+    F("Who won the first Nobel Prize in Literature?", "Sully Prudhomme", ["Leo Tolstoy", "Mark Twain", "Rudyard Kipling"], "Sully Prudhomme won the first."),
+    F("Which famous Russian was snubbed for the first Nobel?", "Leo Tolstoy", ["Anton Chekhov", "Fyodor Dostoevsky", "Ivan Turgenev"], "Leo Tolstoy was snubbed."),
+    F("Which French writer refused the Nobel in 1964?", "Jean-Paul Sartre", ["Albert Camus", "André Gide", "Samuel Beckett"], "Jean-Paul Sartre refused it."),
+    F("Which singer-songwriter won in 2016?", "Bob Dylan", ["Leonard Cohen", "Paul Simon", "Joni Mitchell"], "Bob Dylan won in 2016."),
+    F("Which British PM won the literature Nobel?", "Winston Churchill", ["Margaret Thatcher", "Tony Blair", "Clement Attlee"], "Winston Churchill won in 1953."),
+    F("Which academy chooses the winner?", "Swedish Academy", ["Royal Society", "Norwegian Committee", "French Academy"], "The Swedish Academy chooses."),
+  ]),
+  T('banned-books', 'Banned Books', [
+    F("Which week celebrates challenged books each fall?", "Banned Books Week", ["Library Week", "Read Week", "Free Book Week"], "Banned Books Week celebrates them."),
+    F("Which Orwell novel has often been banned?", "Animal Farm", ["Burmese Days", "Coming Up for Air", "Homage to Catalonia"], "Animal Farm has often been banned."),
+    F("Which book-burning novel was itself challenged?", "Fahrenheit 451", ["The Giver", "Brave New World", "1984"], "Fahrenheit 451 was challenged."),
+    F("Which Joyce novel was banned in the US until 1933?", "Ulysses", ["Dubliners", "Finnegans Wake", "Exiles"], "Ulysses was banned until 1933."),
+    F("Which Salman Rushdie novel brought a fatwa?", "The Satanic Verses", ["Midnight's Children", "Shame", "Fury"], "The Satanic Verses brought it."),
+    F("Which D. H. Lawrence novel faced a 1960 obscenity trial?", "Lady Chatterley's Lover", ["Sons and Lovers", "Women in Love", "The Rainbow"], "Lady Chatterley's Lover faced trial."),
+  ]),
+];

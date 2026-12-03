@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('salar-de-uyuni', 'Salar de Uyuni', [
+    F("Which country is Salar de Uyuni in?", "Bolivia", ["Chile", "Peru", "Argentina"], "Salar de Uyuni is in Bolivia."),
+    F("What is Salar de Uyuni?", "a salt flat", ["a lake", "a desert dune", "a glacier"], "It is a salt flat, the world's largest."),
+    F("What happens when rain covers the salt flat?", "it becomes a mirror", ["it dissolves", "it turns red", "it freezes"], "After rain it becomes a mirror."),
+    F("Which battery metal lies under the salt flat?", "lithium", ["cobalt", "nickel", "lead"], "Huge lithium reserves lie beneath."),
+    F("What is the nearby hotel built from?", "salt blocks", ["ice", "mud", "glass"], "The hotel is built from salt blocks."),
+    F("What do satellites use the flat for?", "calibration", ["landing", "fuel", "signals"], "Its flatness makes it ideal for calibration."),
+  ]),
+  T('brahmaputra', 'The Brahmaputra', [
+    F("Which mountain region does the Brahmaputra rise in?", "Tibet", ["Nepal", "Bhutan", "Kashmir"], "It rises in Tibet."),
+    F("Which Indian state does the Brahmaputra flow through?", "Assam", ["Kerala", "Punjab", "Goa"], "It flows through Assam."),
+    F("Which world's largest river island is on the Brahmaputra?", "Majuli", ["Sundarbans", "Bhola", "Elephanta"], "Majuli is the largest river island."),
+    F("Which river does the Brahmaputra join in Bangladesh?", "Ganges", ["Indus", "Mekong", "Irrawaddy"], "It joins the Ganges."),
+    F("What does Brahmaputra mean?", "son of Brahma", ["holy water", "great river", "red river"], "It means son of Brahma."),
+    F("Which delta do the Ganges and Brahmaputra form?", "Sundarbans", ["Nile Delta", "Mekong Delta", "Okavango"], "Together they form the Sundarbans delta."),
+  ]),
+  T('athens', 'Athens', [
+    F("Which hill in Athens holds the Parthenon?", "Acropolis", ["Olympus", "Palatine", "Agora"], "The Parthenon is on the Acropolis."),
+    F("Which goddess is Athens named after?", "Athena", ["Hera", "Aphrodite", "Artemis"], "Athens is named after Athena."),
+    F("Which tree did Athena give the city in myth?", "olive tree", ["fig tree", "oak tree", "laurel"], "She gave an olive tree."),
+    F("Where did Athenians meet to trade and talk?", "Agora", ["Forum", "Bazaar", "Plaza"], "They met in the Agora."),
+    F("Which stadium hosted the 1896 Olympics?", "Panathenaic Stadium", ["Olympic Stadium", "Colosseum", "Wembley"], "The Panathenaic Stadium hosted them."),
+    F("Which guards wear pom-pom shoes in Athens?", "Evzones", ["Swiss Guard", "Beefeaters", "Hussars"], "The Evzones wear them."),
+  ]),
+  T('sierra-nevada', 'The Sierra Nevada', [
+    F("Which US state holds most of the Sierra Nevada?", "California", ["Nevada", "Oregon", "Arizona"], "Most of it is in California."),
+    F("What does Sierra Nevada mean?", "snowy range", ["sunny peaks", "rocky hills", "high desert"], "It means snowy range."),
+    F("Which famous valley is in the Sierra Nevada?", "Yosemite", ["Death Valley", "Napa", "Monument Valley"], "Yosemite is in the range."),
+    F("Which is the tallest peak in the lower 48 states?", "Mount Whitney", ["Mount Rainier", "Pikes Peak", "Mount Shasta"], "Mount Whitney is the tallest."),
+    F("Which giant trees grow in the Sierra Nevada?", "sequoias", ["redwoods only", "baobabs", "oaks"], "Giant sequoias grow there."),
+    F("Which pioneer party was trapped by snow there in 1846?", "Donner Party", ["Lewis and Clark", "Mormon trek", "Oregon party"], "The Donner Party was trapped."),
+  ]),
+  T('java', 'Java', [
+    F("Which country is Java part of?", "Indonesia", ["Malaysia", "Philippines", "Thailand"], "Java is part of Indonesia."),
+    F("What is Java's rank among islands by population?", "most populous", ["second", "tenth", "least"], "It is the most populous island."),
+    F("Which giant Buddhist temple is on Java?", "Borobudur", ["Angkor Wat", "Bagan", "Wat Arun"], "Borobudur is on Java."),
+    F("Which drink nickname comes from Java?", "java", ["joe", "brew", "mocha"], "Coffee is nicknamed java."),
+    F("Which famous volcano erupted near Java in 1883?", "Krakatoa", ["Tambora", "Merapi", "Bromo"], "Krakatoa erupted in 1883."),
+    F("Which early human fossil was found on Java?", "Java Man", ["Lucy", "Peking Man", "Ötzi"], "Java Man was found there."),
+  ]),
+  T('loch-ness', 'Loch Ness', [
+    F("Which country is Loch Ness in?", "Scotland", ["Ireland", "Wales", "Norway"], "Loch Ness is in Scotland."),
+    F("What is the Loch Ness monster's nickname?", "Nessie", ["Lochy", "Bessie", "Ness"], "The monster is Nessie."),
+    F("Which hoax photo became famous in 1934?", "Surgeon's Photograph", ["Doctor's Snap", "Priest's Photo", "Tourist Pic"], "The Surgeon's Photograph was a hoax."),
+    F("Which loch holds more water than all English lakes?", "Loch Ness", ["Loch Lomond", "Loch Tay", "Loch Awe"], "Loch Ness holds the most."),
+    F("Which castle ruin sits on Loch Ness?", "Urquhart Castle", ["Eilean Donan", "Stirling Castle", "Dunnottar"], "Urquhart Castle sits on its shore."),
+    F("What did a 2018 DNA survey suggest Nessie might be?", "a giant eel", ["a plesiosaur", "a seal", "a sturgeon"], "DNA hinted at a giant eel."),
+  ]),
+  T('volcanic-islands', 'Volcanic Islands', [
+    F("Which Icelandic island rose from the sea in 1963?", "Surtsey", ["Heimaey", "Grímsey", "Flatey"], "Surtsey rose in 1963."),
+    F("Which island chain formed over a hotspot in the Pacific?", "Hawaii", ["Japan", "Philippines", "Fiji"], "Hawaii formed over a hotspot."),
+    F("Which Hawaiian volcano is among the most active?", "Kīlauea", ["Mauna Kea", "Haleakalā", "Diamond Head"], "Kīlauea is among the most active."),
+    F("Which Greek island is a volcanic caldera?", "Santorini", ["Crete", "Rhodes", "Corfu"], "Santorini is a caldera."),
+    F("Which island chain are the Galápagos, by origin?", "volcanic", ["coral", "glacial", "continental"], "The Galápagos are volcanic."),
+    F("Which Tongan island appeared and vanished in 2022-23?", "Hunga Tonga", ["Tongatapu", "Vava'u", "Ha'apai"], "Hunga Tonga erupted in 2022."),
+  ]),
+];

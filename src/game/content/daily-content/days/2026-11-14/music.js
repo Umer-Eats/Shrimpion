@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('hildegard', 'Hildegard of Bingen', [
+    F("What was Hildegard of Bingen?", "a nun", ["a queen", "a farmer", "a knight"], "Hildegard of Bingen was a nun."),
+    F("In which country did Hildegard live?", "Germany", ["France", "Italy", "England"], "Hildegard lived in Germany."),
+    F("In which century did Hildegard live?", "12th century", ["8th century", "15th century", "18th century"], "She lived in the 12th century."),
+    F("What kind of music did Hildegard write?", "chant", ["opera", "jazz", "symphonies"], "Hildegard wrote sacred chant."),
+    F("Which musical play by Hildegard is the oldest known morality play?", "Ordo Virtutum", ["Carmina Burana", "Messiah", "Dido"], "Her Ordo Virtutum is the oldest known."),
+    F("What did Hildegard say inspired her work?", "visions", ["dreams of gold", "travels", "books"], "She said visions inspired her."),
+  ]),
+  T('the-doors', 'The Doors', [
+    F("Who was the singer of The Doors?", "Jim Morrison", ["Jimi Hendrix", "Janis Joplin", "Robert Plant"], "Jim Morrison sang for The Doors."),
+    F("Which 1967 Doors hit was mostly written by guitarist Robby Krieger?", "Light My Fire", ["Break On Through", "Riders on the Storm", "Roadhouse Blues"], "Robby Krieger wrote most of Light My Fire."),
+    F("Where did the band's name come from?", "a book by Aldous Huxley", ["a song", "a street", "a movie"], "It came from a book by Aldous Huxley."),
+    F("What did The Doors lack that most rock bands had?", "bass player", ["drummer", "singer", "guitarist"], "The Doors had no bass player."),
+    F("In which Paris cemetery is Jim Morrison buried?", "Père Lachaise", ["Montmartre", "Montparnasse", "Passy"], "Morrison is buried in Père Lachaise."),
+    F("At what age did Jim Morrison die?", "27", ["21", "33", "40"], "Morrison died at 27."),
+  ]),
+  T('pipe-organ', 'The Pipe Organ', [
+    F("Where are pipe organs most often found?", "churches", ["schools", "stadiums", "trains"], "Pipe organs are most often found in churches."),
+    F("What makes a pipe organ sound?", "air through pipes", ["strings", "drums", "bells"], "It sounds by blowing air through pipes."),
+    F("What are the keyboards on an organ called?", "manuals", ["pedals", "stops", "ranks"], "Organ keyboards are called manuals."),
+    F("What do organists play with their feet?", "pedals", ["drums", "keys", "bells"], "Organists play pedals with their feet."),
+    F("Which composer of Toccata and Fugue in D minor was a great organist?", "J. S. Bach", ["Mozart", "Chopin", "Haydn"], "J. S. Bach was a great organist."),
+    F("What is the largest pipe organ in the world, by pipes?", "Boardwalk Hall organ", ["Notre-Dame organ", "Sydney organ", "Royal Albert organ"], "The Boardwalk Hall organ in Atlantic City is largest."),
+  ]),
+  T('grunge', 'Grunge', [
+    F("Which city is grunge most linked to?", "Seattle", ["Los Angeles", "London", "New York"], "Grunge is linked to Seattle."),
+    F("Which Nirvana song launched grunge into the mainstream?", "Smells Like Teen Spirit", ["Come as You Are", "Lithium", "In Bloom"], "Smells Like Teen Spirit launched it."),
+    F("Who was Nirvana's singer?", "Kurt Cobain", ["Eddie Vedder", "Chris Cornell", "Layne Staley"], "Kurt Cobain was Nirvana's singer."),
+    F("Which grunge band was fronted by Eddie Vedder?", "Pearl Jam", ["Soundgarden", "Alice in Chains", "Mudhoney"], "Eddie Vedder fronted Pearl Jam."),
+    F("Which shirt style was part of the grunge look?", "flannel", ["silk", "tuxedo", "Hawaiian"], "Grunge fans wore flannel shirts."),
+    F("Which Seattle record label championed grunge?", "Sub Pop", ["Motown", "Def Jam", "Island"], "Sub Pop championed grunge."),
+  ]),
+  T('tin-pan-alley', 'Tin Pan Alley', [
+    F("In which city was Tin Pan Alley?", "New York", ["Chicago", "Nashville", "Memphis"], "Tin Pan Alley was in New York."),
+    F("What did Tin Pan Alley produce?", "popular songs", ["movies", "cars", "tin pans"], "Tin Pan Alley produced popular songs."),
+    F("Why was it called Tin Pan Alley?", "pianos sounded like pans", ["it sold pans", "it was a mine", "a man named Tin"], "Its many pianos sounded like pans."),
+    F("What did songwriters sell before records were common?", "sheet music", ["tapes", "CDs", "radios"], "They sold sheet music."),
+    F("Which songwriter wrote White Christmas?", "Irving Berlin", ["Cole Porter", "George Gershwin", "Jerome Kern"], "Irving Berlin wrote White Christmas."),
+    F("What did song pluggers do?", "promote songs", ["fix pianos", "sell pans", "repair roads"], "Song pluggers would promote songs in stores."),
+  ]),
+  T('dolly-parton', 'Dolly Parton', [
+    F("Which style of music is Dolly Parton famous for?", "country", ["jazz", "rap", "opera"], "Dolly Parton is a country star."),
+    F("Which Dolly song is about a working day?", "9 to 5", ["Jolene", "Coat of Many Colors", "Islands in the Stream"], "Her song 9 to 5 is about work."),
+    F("Which Dolly song begs another woman not to take her man?", "Jolene", ["Here You Come Again", "Two Doors Down", "Heartbreaker"], "She begs in Jolene."),
+    F("Which Dolly song did Whitney Houston make a huge hit?", "I Will Always Love You", ["Jolene", "9 to 5", "Islands"], "Whitney made I Will Always Love You a hit."),
+    F("What is Dolly's Tennessee theme park called?", "Dollywood", ["Dollyland", "Parton Park", "Smoky World"], "Her theme park is Dollywood."),
+    F("What does her Imagination Library give children?", "free books", ["free toys", "free music", "free food"], "It gives children free books."),
+  ]),
+  T('streaming-music', 'Streaming Music', [
+    F("Which Swedish streaming service launched in 2008?", "Spotify", ["Apple Music", "Tidal", "Deezer"], "Spotify launched in Sweden in 2008."),
+    F("Which file-sharing service shook the music industry in 1999?", "Napster", ["LimeWire", "Kazaa", "eMule"], "Napster shook the industry in 1999."),
+    F("What do services pay artists for?", "each stream", ["each download only", "each fan", "each concert"], "Services pay artists for each stream."),
+    F("Which streaming service is owned by Jay-Z, at first?", "Tidal", ["Spotify", "Pandora", "Deezer"], "Jay-Z bought Tidal in 2015."),
+    F("Which app made a music service out of iTunes in 2015?", "Apple Music", ["YouTube", "Napster", "Amazon"], "Apple Music launched in 2015."),
+    F("What does a streaming algorithm suggest?", "new songs", ["concert tickets", "lyrics only", "instruments"], "Algorithms suggest new songs you might like."),
+  ]),
+];

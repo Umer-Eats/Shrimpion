@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('cappadocia', 'Cappadocia', [
+    F("In which country is Cappadocia?", "Turkey", ["Greece", "Iran", "Syria"], "Cappadocia is in Turkey."),
+    F("What are Cappadocia's tall rock towers called?", "fairy chimneys", ["hoodoos", "mesas", "stacks"], "The rock towers are fairy chimneys."),
+    F("What do tourists ride over Cappadocia at sunrise?", "hot air balloons", ["helicopters", "zip lines", "gliders"], "Tourists ride hot air balloons."),
+    F("What did people carve deep into the ground there?", "underground cities", ["mines", "tombs only", "wells"], "People carved underground cities."),
+    F("Which is the biggest underground city in Cappadocia?", "Derinkuyu", ["Kaymaklı", "Göreme", "Ürgüp"], "Derinkuyu is the biggest."),
+    F("What soft volcanic rock shaped Cappadocia?", "tuff", ["granite", "marble", "slate"], "The soft rock is tuff."),
+  ]),
+  T('amur', 'The Amur', [
+    F("Which two countries does the Amur River separate?", "Russia and China", ["China and Mongolia", "Russia and Kazakhstan", "China and Korea"], "It separates Russia and China."),
+    F("Which big cat is named after the Amur region?", "Amur tiger", ["snow leopard", "lynx", "jaguar"], "The Amur tiger is named after it."),
+    F("Which other name is the Amur tiger known by?", "Siberian tiger", ["Bengal tiger", "Sumatran tiger", "Caspian tiger"], "It is also the Siberian tiger."),
+    F("What do the Chinese call the Amur?", "Heilongjiang", ["Yangtze", "Huang He", "Mekong"], "The Chinese call it Heilongjiang, Black Dragon River."),
+    F("Into which sea does the Amur flow?", "Sea of Okhotsk", ["Black Sea", "Caspian Sea", "Yellow Sea"], "The Amur flows into the Sea of Okhotsk area."),
+    F("Which big Russian city stands on the Amur?", "Khabarovsk", ["Vladivostok", "Irkutsk", "Moscow"], "Khabarovsk stands on the Amur."),
+  ]),
+  T('barcelona', 'Barcelona', [
+    F("Which Spanish region is Barcelona the capital of?", "Catalonia", ["Andalusia", "Galicia", "Aragon"], "Barcelona is Catalonia's capital."),
+    F("What is Barcelona's famous tree-lined street?", "La Rambla", ["Gran Vía", "Champs-Élysées", "Las Ramblas Sur"], "La Rambla is its famous street."),
+    F("Which Gaudí park has a colorful mosaic lizard?", "Park Güell", ["Retiro", "Montjuïc", "Ciutadella"], "Park Güell has the mosaic lizard."),
+    F("In which year did Barcelona host the Olympics?", "1992", ["1972", "1982", "2002"], "Barcelona hosted the 1992 Olympics."),
+    F("What language besides Spanish is spoken in Barcelona?", "Catalan", ["Basque", "Portuguese", "French"], "Many there speak Catalan."),
+    F("Which football club's stadium is the Camp Nou?", "FC Barcelona", ["Real Madrid", "Espanyol", "Valencia"], "The Camp Nou is FC Barcelona's stadium."),
+  ]),
+  T('pyrenees', 'The Pyrenees', [
+    F("Which two countries do the Pyrenees separate?", "France and Spain", ["Italy and France", "Spain and Portugal", "Swiss and Italy"], "They separate France and Spain."),
+    F("Which tiny country sits in the Pyrenees?", "Andorra", ["Monaco", "Liechtenstein", "San Marino"], "Andorra sits in the Pyrenees."),
+    F("Which famous cycling race climbs the Pyrenees?", "Tour de France", ["Giro d'Italia", "Vuelta only", "Paris-Roubaix"], "The Tour de France climbs them."),
+    F("Which French pilgrimage town is near the Pyrenees?", "Lourdes", ["Chartres", "Reims", "Avignon"], "Lourdes is near the Pyrenees."),
+    F("Which pilgrim route crosses the Pyrenees into Spain?", "Camino de Santiago", ["Via Francigena", "Silk Road", "Appian Way"], "The Camino de Santiago crosses them."),
+    F("Which is the highest peak in the Pyrenees?", "Aneto", ["Mont Blanc", "Mulhacén", "Teide"], "Aneto is the highest peak."),
+  ]),
+  T('newfoundland', 'Newfoundland', [
+    F("Which country is Newfoundland part of?", "Canada", ["USA", "UK", "Greenland"], "Newfoundland is part of Canada."),
+    F("Which Viking site is in Newfoundland?", "L'Anse aux Meadows", ["Jamestown", "Vinland Fort", "Plymouth"], "L'Anse aux Meadows is a Viking site."),
+    F("Which huge dog breed comes from Newfoundland?", "Newfoundland", ["Labrador", "Saint Bernard", "Husky"], "The giant Newfoundland dog comes from there."),
+    F("Which floating ice hazards pass Newfoundland in spring?", "icebergs", ["glaciers", "ice shelves", "floes only"], "Each spring, icebergs drift past Newfoundland."),
+    F("Which rich fishing grounds lie off Newfoundland?", "Grand Banks", ["Dogger Bank", "Georges Bank", "Great Reef"], "The Grand Banks lie off Newfoundland."),
+    F("When did Newfoundland join Canada?", "1949", ["1867", "1900", "1982"], "Newfoundland joined Canada in 1949."),
+  ]),
+  T('hudson-bay', 'Hudson Bay', [
+    F("Which country is Hudson Bay in?", "Canada", ["USA", "Russia", "Greenland"], "Hudson Bay is in Canada."),
+    F("Which explorer is Hudson Bay named after?", "Henry Hudson", ["John Cabot", "Jacques Cartier", "James Cook"], "It is named after Henry Hudson."),
+    F("Which fur-trading company was named after the bay?", "Hudson's Bay Company", ["East India Company", "North West Company", "Royal African"], "The Hudson's Bay Company was named after it."),
+    F("Which town is called the polar bear capital?", "Churchill", ["Iqaluit", "Yellowknife", "Nome"], "Churchill is the polar bear capital."),
+    F("What happened to Henry Hudson in 1611?", "set adrift by his crew", ["became king", "found gold", "drowned in a storm"], "In 1611 he was set adrift by his crew."),
+    F("Which whales gather at Churchill in summer?", "belugas", ["blue whales", "humpbacks", "orcas"], "Thousands of belugas gather there."),
+  ]),
+  T('renamed-countries', 'Countries That Changed Their Names', [
+    F("What was Sri Lanka called before 1972?", "Ceylon", ["Siam", "Burma", "Formosa"], "Before 1972, Sri Lanka was Ceylon."),
+    F("What was Thailand formerly called?", "Siam", ["Burma", "Ceylon", "Annam"], "Thailand was formerly Siam."),
+    F("What was Iran called in the West until 1935?", "Persia", ["Babylon", "Assyria", "Media"], "Iran was called Persia."),
+    F("What is Myanmar's old name?", "Burma", ["Siam", "Ceylon", "Bengal"], "Myanmar's old name is Burma."),
+    F("Which country changed its name to Türkiye in 2022?", "Turkey", ["Tunisia", "Turkmenistan", "Tuvalu"], "In 2022, Turkey became Türkiye."),
+    F("What was Ghana called before independence?", "Gold Coast", ["Ivory Coast", "Slave Coast", "Grain Coast"], "Ghana was once the Gold Coast."),
+  ]),
+];

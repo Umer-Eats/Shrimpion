@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('caravaggio', 'Caravaggio', [
+    F("Which country was the painter Caravaggio from?", "Italy", ["Spain", "France", "Netherlands"], "Caravaggio worked across Italy."),
+    F("What dramatic light-and-dark style is Caravaggio known for?", "tenebrism", ["pointillism", "sfumato", "cubism"], "His harsh spotlight style is called tenebrism."),
+    F("What did Caravaggio use as models for saints?", "ordinary street people", ["marble statues", "nobles only", "priests only"], "He painted saints using ordinary street people."),
+    F("Why did Caravaggio flee Rome in 1606?", "he killed a man", ["he owed taxes", "he lost a contest", "the plague"], "He fled after a brawl in which he killed a man."),
+    F("Which island's knights first honored, then jailed Caravaggio?", "Malta", ["Sicily", "Rhodes", "Crete"], "The Knights of Malta jailed him."),
+    F("Whose severed head did Caravaggio paint with his own face?", "Goliath", ["Holofernes", "Medusa", "John the Baptist"], "He gave Goliath his own face."),
+  ]),
+  T('burj-khalifa', 'Burj Khalifa', [
+    F("In which city is the Burj Khalifa?", "Dubai", ["Abu Dhabi", "Doha", "Riyadh"], "The tower rises in Dubai."),
+    F("About how tall is the Burj Khalifa?", "828 meters", ["450 meters", "600 meters", "1,000 meters"], "It stands about 828 meters tall."),
+    F("In which year did the Burj Khalifa open?", "2010", ["2000", "2005", "2015"], "It opened in 2010."),
+    F("Which desert flower inspired its Y-shaped floor plan?", "spider lily", ["desert rose", "lotus", "tulip"], "Its plan echoes the spider lily."),
+    F("Which film had Tom Cruise climb its outside?", "Ghost Protocol", ["Top Gun", "Fallout", "Oblivion"], "He climbed it in Ghost Protocol."),
+    F("Which emirate's ruler is the tower named after?", "Abu Dhabi", ["Sharjah", "Ajman", "Dubai"], "It honors the ruler of Abu Dhabi, who lent Dubai money."),
+  ]),
+  T('apollo-11', 'Apollo 11', [
+    F("In which year did Apollo 11 land on the Moon?", "1969", ["1959", "1965", "1972"], "The landing came in 1969."),
+    F("Who was the second man to walk on the Moon?", "Buzz Aldrin", ["Michael Collins", "Neil Armstrong", "John Glenn"], "Buzz Aldrin followed Armstrong."),
+    F("Which astronaut stayed in orbit alone?", "Michael Collins", ["Buzz Aldrin", "Jim Lovell", "Alan Shepard"], "Michael Collins circled above."),
+    F("What was the lunar module named?", "Eagle", ["Columbia", "Falcon", "Odyssey"], "The lander was named Eagle."),
+    F("What was the landing site called?", "Sea of Tranquility", ["Ocean of Storms", "Sea of Rains", "Crater Copernicus"], "They landed on the Sea of Tranquility."),
+    F("Which alarm code nearly aborted the landing?", "1202", ["404", "911", "007"], "A 1202 program alarm flashed."),
+  ]),
+  T('columbus', 'Christopher Columbus', [
+    F("Which Italian city was Columbus from?", "Genoa", ["Venice", "Florence", "Pisa"], "Columbus came from Genoa."),
+    F("Which monarchs funded his 1492 voyage?", "Ferdinand and Isabella", ["Henry and Catherine", "Louis and Marie", "Philip and Mary"], "Ferdinand and Isabella paid for it."),
+    F("Which was the largest of his three ships?", "Santa María", ["Niña", "Pinta", "Victoria"], "The Santa María was the flagship."),
+    F("Where did Columbus think he had landed?", "Asia", ["Africa", "Australia", "Greenland"], "He believed he had reached Asia."),
+    F("What did Columbus wrongly call the native people?", "Indians", ["Chinese", "Moors", "Vikings"], "He called them Indians."),
+    F("What did Columbus name his first landfall in the Bahamas?", "San Salvador", ["Cuba", "Hispaniola", "Jamaica"], "He named his first island San Salvador."),
+  ]),
+  T('giraffes', 'Giraffes', [
+    F("How many neck bones does a giraffe have?", "seven", ["three", "twelve", "twenty"], "A giraffe has seven neck bones, like us."),
+    F("What color is a giraffe's tongue?", "dark blue-black", ["pink", "red", "white"], "Its tongue is dark blue-black."),
+    F("What are the horn-like knobs on a giraffe's head called?", "ossicones", ["antlers", "tusks", "crests"], "They are called ossicones."),
+    F("Which thorny tree do giraffes love to eat?", "acacia", ["baobab", "palm", "oak"], "Giraffes browse the acacia."),
+    F("What is a group of giraffes called?", "a tower", ["a herd only", "a stack", "a spire"], "A group of giraffes is a tower."),
+    F("What do male giraffes do with their necks to fight?", "necking", ["butting", "kicking", "biting"], "Their swinging fights are called necking."),
+  ]),
+  T('salt', 'Salt', [
+    F("What is the chemical name for table salt?", "sodium chloride", ["calcium carbonate", "potassium nitrate", "sodium bicarbonate"], "Table salt is sodium chloride."),
+    F("Which word comes from the salt paid to Roman soldiers?", "salary", ["sale", "sauce", "salad"], "Our word salary may come from salt pay."),
+    F("Which Indian protest march in 1930 was about salt?", "Salt March", ["Long March", "Dandi Walk", "Freedom Ride"], "Gandhi led the Salt March."),
+    F("Which giant Bolivian salt flat looks like a mirror?", "Salar de Uyuni", ["Atacama", "Bonneville", "Etosha"], "Salar de Uyuni becomes a mirror after rain."),
+    F("Which Polish mine has a chapel carved from salt?", "Wieliczka", ["Kraków", "Gdańsk", "Wrocław"], "Wieliczka has a salt chapel."),
+    F("Which Austrian city's name means salt castle?", "Salzburg", ["Innsbruck", "Vienna", "Graz"], "Salzburg grew rich on nearby salt mines."),
+  ]),
+  T('mummies', 'Mummies', [
+    F("Which organ did Egyptians leave inside mummies?", "the heart", ["the brain", "the liver", "the lungs"], "They left the heart inside."),
+    F("How did embalmers remove the brain?", "through the nose", ["through the ear", "through the mouth", "they didn't"], "They pulled it out through the nose."),
+    F("Which salt dried out mummies?", "natron", ["table salt", "saltpeter", "borax"], "Embalmers packed bodies in natron."),
+    F("What were the jars for organs called?", "canopic jars", ["amphoras", "urns", "pithoi"], "Organs went in canopic jars."),
+    F("Which iceman mummy was found in the Alps in 1991?", "Ötzi", ["Tutankhamun", "Lindow Man", "Juanita"], "Hikers found Ötzi in 1991."),
+    F("Which South American culture made mummies before Egypt?", "Chinchorro", ["Inca", "Maya", "Aztec"], "The Chinchorro mummified earlier than Egypt."),
+  ]),
+];

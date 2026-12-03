@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('strangelove', 'Dr. Strangelove', [
+    F("Who directed Dr. Strangelove?", "Stanley Kubrick", ["Billy Wilder", "Mel Brooks", "Sidney Lumet"], "Stanley Kubrick directed it."),
+    F("Which actor played three roles in Dr. Strangelove?", "Peter Sellers", ["George C. Scott", "Alec Guinness", "Sterling Hayden"], "Peter Sellers played three roles."),
+    F("What is the film's satirical target?", "nuclear war", ["the Moon race", "the stock market", "Hollywood"], "It satirizes nuclear war."),
+    F("What does Major Kong ride down onto the target?", "a nuclear bomb", ["a horse", "a missile ladder", "a parachute"], "Kong rides a nuclear bomb like a bronco."),
+    F("What does the President tell brawlers in the War Room?", "you can't fight in here", ["precious bodily fluids", "Mein Führer, I can walk", "the doomsday machine"], "Gentlemen, you can't fight in here!"),
+    F("Which song plays over the final explosions?", "We'll Meet Again", ["Dream a Little", "Stormy Weather", "Lili Marlene"], "Vera Lynn sings We'll Meet Again."),
+  ]),
+  T('spike-lee', 'Spike Lee', [
+    F("Which New York borough is Spike Lee's home base?", "Brooklyn", ["Queens", "Bronx", "Manhattan"], "Spike Lee is rooted in Brooklyn."),
+    F("Which 1989 Spike Lee film is set on a hot day?", "Do the Right Thing", ["Malcolm X", "Jungle Fever", "Inside Man"], "Do the Right Thing is set on a hot day."),
+    F("Which civil rights leader did Denzel play for Lee?", "Malcolm X", ["Martin Luther King", "Medgar Evers", "Nat Turner"], "Denzel played Malcolm X."),
+    F("Which film won Lee his screenplay Oscar?", "BlacKkKlansman", ["Da 5 Bloods", "Inside Man", "He Got Game"], "BlacKkKlansman won him the Oscar."),
+    F("Which NBA team is Spike Lee a famous courtside fan of?", "New York Knicks", ["Brooklyn Nets", "Lakers", "Bulls"], "He cheers the New York Knicks."),
+    F("What is Lee's production company called?", "40 Acres and a Mule", ["Brooklyn Films", "Joint Works", "Red Hook"], "His company is 40 Acres and a Mule."),
+  ]),
+  T('denzel', 'Denzel Washington', [
+    F("For which film did Denzel win Best Actor in 2002?", "Training Day", ["Glory", "Malcolm X", "Fences"], "He won Best Actor for Training Day."),
+    F("For which Civil War film did Denzel win his first Oscar?", "Glory", ["Gettysburg", "Lincoln", "Cold Mountain"], "He won supporting actor for Glory."),
+    F("Which August Wilson play did Denzel direct and star in?", "Fences", ["Ma Rainey", "Jitney", "The Piano Lesson"], "He directed and starred in Fences."),
+    F("Which football coach did Denzel play in Remember the Titans?", "Herman Boone", ["Vince Lombardi", "Bear Bryant", "Tony Dungy"], "He played coach Herman Boone."),
+    F("Which assassin-for-hire series did Denzel lead?", "The Equalizer", ["John Wick", "Taken", "Bourne"], "He starred in The Equalizer."),
+    F("Which Roman role did Denzel play in Gladiator II?", "Macrinus", ["Maximus", "Commodus", "Lucius"], "He played Macrinus."),
+  ]),
+  T('star-trek-film', 'Star Trek on Film', [
+    F("What is the starship in Star Trek called?", "Enterprise", ["Millennium Falcon", "Serenity", "Galactica"], "The ship is the Enterprise."),
+    F("Which Vulcan is famous for logic?", "Spock", ["Kirk", "Sulu", "Uhura"], "Spock lives by logic."),
+    F("Which Star Trek villain shouts in the 1982 film?", "Khan", ["Nero", "Shinzon", "General Chang"], "Kirk screams the name Khan."),
+    F("Which film had the crew go back to save whales?", "The Voyage Home", ["First Contact", "Generations", "Nemesis"], "In The Voyage Home they save whales."),
+    F("Which director rebooted Star Trek in 2009?", "J. J. Abrams", ["Ridley Scott", "James Cameron", "Steven Spielberg"], "J. J. Abrams rebooted it."),
+    F("Which hand greeting comes from Vulcans?", "live long and prosper", ["may the force", "beam me up", "make it so"], "The salute says live long and prosper."),
+  ]),
+  T('minions', 'Despicable Me and the Minions', [
+    F("What color are the Minions?", "yellow", ["blue", "green", "purple"], "The Minions are yellow."),
+    F("Which villain do the Minions serve in Despicable Me?", "Gru", ["Vector", "Scarlet", "Dru"], "The Minions serve Gru."),
+    F("Which fruit do Minions go crazy for?", "banana", ["apple", "mango", "cherry"], "Minions go crazy for banana."),
+    F("What does Gru plan to steal in the first film?", "the Moon", ["the Sun", "a pyramid", "Mars"], "Gru plans to steal the Moon."),
+    F("How many girls does Gru adopt?", "three", ["one", "two", "four"], "Gru adopts three girls."),
+    F("Who voices the Minions?", "Pierre Coffin", ["Steve Carell", "Jason Segel", "Russell Brand"], "Director Pierre Coffin voices them."),
+  ]),
+  T('amelie', 'Amélie', [
+    F("In which Paris district is Amélie set?", "Montmartre", ["Marais", "Latin Quarter", "Bastille"], "Amélie lives in Montmartre."),
+    F("Which actress played Amélie?", "Audrey Tautou", ["Marion Cotillard", "Juliette Binoche", "Léa Seydoux"], "Audrey Tautou played Amélie."),
+    F("What does Amélie find hidden in her flat?", "a tin box of toys", ["a letter", "a cat", "a map"], "She finds a tin box of toys."),
+    F("Which garden ornament travels the world in photos?", "a gnome", ["a flamingo", "a fountain", "a frog"], "Her father's garden statue, a gnome, tours the world."),
+    F("What does Amélie love to crack with a spoon?", "crème brûlée", ["eggs", "ice", "nuts"], "She cracks crème brûlée."),
+    F("Who directed Amélie?", "Jean-Pierre Jeunet", ["Luc Besson", "François Truffaut", "Jacques Tati"], "Jean-Pierre Jeunet directed it."),
+  ]),
+  T('cinemascope', 'CinemaScope', [
+    F("What kind of picture did CinemaScope create?", "widescreen", ["3D", "black and white", "square"], "It created widescreen films."),
+    F("Which studio launched CinemaScope?", "20th Century Fox", ["MGM", "Warner Bros.", "Paramount"], "20th Century Fox launched it."),
+    F("Which 1953 Bible epic was the first CinemaScope film?", "The Robe", ["Ben-Hur", "Quo Vadis", "The Ten Commandments"], "The Robe was the first."),
+    F("Why did Hollywood push widescreen in the 1950s?", "to fight television", ["to save film", "for 3D", "for color"], "Studios wanted to fight television."),
+    F("What kind of lens squeezed the wide image?", "anamorphic", ["fisheye", "macro", "zoom"], "An anamorphic lens squeezed it."),
+    F("Which French inventor created the original lens?", "Henri Chrétien", ["Louis Lumière", "Georges Méliès", "Léon Gaumont"], "Henri Chrétien created it."),
+  ]),
+];

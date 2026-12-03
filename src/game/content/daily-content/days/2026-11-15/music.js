@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('rachmaninoff', 'Sergei Rachmaninoff', [
+    F("Which country was Rachmaninoff from?", "Russia", ["Poland", "Austria", "Hungary"], "Rachmaninoff was from Russia."),
+    F("Which instrument did Rachmaninoff play brilliantly?", "piano", ["violin", "cello", "organ"], "He was a brilliant pianist who played piano."),
+    F("Which Rachmaninoff piano concerto is a famous showpiece?", "Second", ["First", "Fifth", "Seventh"], "His Second Piano Concerto is a famous showpiece."),
+    F("Which work is based on a theme by Paganini?", "Rhapsody on a Theme", ["Vocalise", "The Bells", "Isle of the Dead"], "His Rhapsody on a Theme of Paganini uses it."),
+    F("What was unusual about Rachmaninoff's hands?", "very large", ["very small", "six fingers", "missing a thumb"], "His hands were very large."),
+    F("Which film features Rachmaninoff's Third Concerto?", "Shine", ["Amadeus", "Whiplash", "La La Land"], "The film Shine features his Third."),
+  ]),
+  T('metallica', 'Metallica', [
+    F("What genre of music do Metallica play?", "heavy metal", ["jazz", "country", "reggae"], "Metallica play heavy metal."),
+    F("Which country are Metallica from?", "USA", ["UK", "Germany", "Australia"], "Metallica are from the USA."),
+    F("Which Metallica album is known as the Black Album?", "Metallica", ["Master of Puppets", "Ride the Lightning", "Kill 'Em All"], "The self-titled Metallica is the Black Album."),
+    F("Which Metallica song begins Exit light, enter night?", "Enter Sandman", ["One", "Nothing Else Matters", "Fade to Black"], "Enter Sandman begins that way."),
+    F("Who is Metallica's singer and rhythm guitarist?", "James Hetfield", ["Lars Ulrich", "Kirk Hammett", "Ozzy Osbourne"], "James Hetfield sings for Metallica."),
+    F("On which continent did Metallica play a concert in 2013?", "Antarctica", ["Africa", "Asia", "Oceania"], "Metallica played in Antarctica in 2013."),
+  ]),
+  T('french-horn', 'The French Horn', [
+    F("What family of instruments is the French horn in?", "brass", ["woodwind", "strings", "percussion"], "The French horn is brass."),
+    F("Where does a horn player put their hand?", "in the bell", ["on the keys", "on a string", "on the mouthpiece"], "The player puts a hand in the bell."),
+    F("What were early horns used for?", "hunting", ["fishing", "farming", "battle only"], "Early horns were used for hunting."),
+    F("About how long is the coiled tubing of a horn?", "4 meters", ["1 meter", "10 meters", "50 cm"], "Its tubing is about 4 meters long."),
+    F("Which Peter and the Wolf character does the horn play?", "the wolf", ["the cat", "the bird", "Peter"], "The horns play the wolf."),
+    F("Which composer wrote four famous horn concertos?", "Mozart", ["Bach", "Chopin", "Liszt"], "Mozart wrote four horn concertos."),
+  ]),
+  T('ska', 'Ska', [
+    F("Which country is ska from?", "Jamaica", ["Cuba", "Trinidad", "USA"], "Ska is from Jamaica."),
+    F("Which later Jamaican style grew out of ska?", "reggae", ["calypso", "salsa", "soca"], "Out of ska grew rocksteady and then reggae."),
+    F("Which beat does ska stress?", "the offbeat", ["the downbeat", "no beat", "every beat"], "Ska stresses the offbeat."),
+    F("Which English city was home to the 2 Tone ska label?", "Coventry", ["Birmingham", "Liverpool", "Leeds"], "The Specials founded the label in Coventry."),
+    F("Which band from 2 Tone sang Ghost Town?", "The Specials", ["Madness", "The Beat", "UB40"], "The Specials sang Ghost Town."),
+    F("Which Nutty Boys band sang Our House?", "Madness", ["The Specials", "Bad Manners", "The Selecter"], "Madness sang Our House."),
+  ]),
+  T('apollo-theater', 'The Apollo Theater', [
+    F("In which New York neighborhood is the Apollo?", "Harlem", ["Brooklyn", "SoHo", "Queens"], "The Apollo is in Harlem."),
+    F("Which famous talent contest is held at the Apollo?", "Amateur Night", ["Talent Show", "Open Mic", "Star Search"], "The Apollo holds Amateur Night."),
+    F("Which singer won Amateur Night in 1934 at 17?", "Ella Fitzgerald", ["Billie Holiday", "Sarah Vaughan", "Nina Simone"], "Ella Fitzgerald won in 1934."),
+    F("What do performers rub for luck at the Apollo?", "the Tree of Hope", ["a horseshoe", "a coin", "a statue"], "Performers rub the Tree of Hope."),
+    F("Which young brothers' group won at the Apollo in 1967?", "the Jackson 5", ["the Temptations", "the Four Tops", "the Isley Brothers"], "In 1967, the Jackson 5 won."),
+    F("Which singer recorded a famous live album there in 1962?", "James Brown", ["Ray Charles", "Sam Cooke", "Otis Redding"], "James Brown's Live at the Apollo was recorded in 1962."),
+  ]),
+  T('jimi-hendrix', 'Jimi Hendrix', [
+    F("Which instrument did Jimi Hendrix play?", "electric guitar", ["drums", "piano", "bass"], "Hendrix played electric guitar."),
+    F("Which hand did Hendrix play guitar with?", "left", ["right", "both", "neither"], "Hendrix played left-handed."),
+    F("Which festival did Hendrix close in 1969?", "Woodstock", ["Glastonbury", "Monterey", "Isle of Wight"], "Hendrix closed Woodstock."),
+    F("Which anthem did Hendrix famously play at Woodstock?", "The Star-Spangled Banner", ["America", "God Save the Queen", "Dixie"], "He played The Star-Spangled Banner."),
+    F("What did Hendrix do to his guitar at Monterey in 1967?", "set it on fire", ["signed it", "painted it", "threw it in a lake"], "He set it on fire."),
+    F("Which Bob Dylan song did Hendrix make his own?", "All Along the Watchtower", ["Like a Rolling Stone", "Blowin' in the Wind", "Mr. Tambourine Man"], "Hendrix made All Along the Watchtower his own."),
+  ]),
+  T('jukebox', 'The Jukebox', [
+    F("What does a jukebox play?", "chosen records", ["videos", "radio", "games"], "A jukebox plays chosen records."),
+    F("What do you put in a jukebox to play a song?", "a coin", ["a ticket", "a card", "a token only"], "You put in a coin."),
+    F("Which company made the classic bubble jukeboxes?", "Wurlitzer", ["Sony", "RCA", "Philips"], "Wurlitzer made the classic jukeboxes."),
+    F("Where were jukeboxes popular?", "diners and bars", ["churches", "libraries", "schools"], "Jukeboxes were popular in diners and bars."),
+    F("What was a juke joint?", "a music bar", ["a prison", "a dance shoe", "a car part"], "A juke joint was a music bar, often in the South."),
+    F("Which decade was the jukebox's golden age?", "1940s", ["1900s", "1970s", "1990s"], "Its golden age was the 1940s."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('words-from-dutch', 'Words from Dutch', [
+    F("Which word for a small sailing boat for pleasure comes from Dutch?", "yacht", ["dinghy", "sloop", "ketch"], "The Dutch jacht gave English the yacht."),
+    F("Which word for a sweet baked treat comes from Dutch koekje?", "cookie", ["biscuit", "cake", "muffin"], "The American cookie comes from Dutch koekje, little cake."),
+    F("Which word for a boss comes from Dutch baas?", "boss", ["chief", "master", "foreman"], "New Yorkers got the boss from Dutch baas."),
+    F("Which word for a cabbage salad comes from Dutch koolsla?", "coleslaw", ["sauerkraut", "kimchi", "slaw dog"], "Dutch koolsla gave us coleslaw."),
+    F("Which winter sport word comes from Dutch schaats?", "skate", ["sled", "ski", "luge"], "The word skate comes from Dutch schaats."),
+    F("Which New York neighborhood name comes from Dutch for farm?", "the Bowery", ["Harlem", "Brooklyn", "Flatbush"], "Dutch bouwerij, farm, gave New York the Bowery."),
+  ]),
+  T('lost-letters', 'Lost Letters of English', [
+    F("Which lost letter, þ, made a th sound?", "thorn", ["eth", "wynn", "yogh"], "The lost letter thorn made a th sound."),
+    F("Why do old signs say Ye Olde?", "printers used Y", ["it is French", "it means old", "it is a typo"], "Lacking thorn, printers used Y, so the became Ye."),
+    F("Which lost letter, ð, also made a th sound?", "eth", ["thorn", "ash", "yogh"], "The letter eth, ð, also made a th sound."),
+    F("Which letter æ is still used in Danish and Icelandic?", "ash", ["thorn", "wynn", "ethel"], "The letter æ, called ash, is still used in Danish."),
+    F("Which lost letter ȝ survives in Scottish names like Menzies?", "yogh", ["wynn", "eth", "thorn"], "The letter yogh explains odd Scots spellings like Menzies."),
+    F("What was once often listed as the 27th letter of the alphabet?", "ampersand", ["thorn", "eth", "at sign"], "Schoolchildren once recited the ampersand as the 27th letter."),
+  ]),
+  T('braille', 'Braille', [
+    F("Who uses braille to read?", "blind people", ["deaf people", "babies", "sailors"], "Braille lets blind people read by touch."),
+    F("How is braille read?", "by touch", ["by sight", "by sound", "by smell"], "Braille is read by touch."),
+    F("Who invented braille?", "Louis Braille", ["Helen Keller", "Samuel Morse", "Alexander Bell"], "Louis Braille invented the system."),
+    F("How many dots are in a braille cell?", "six", ["four", "eight", "ten"], "A standard braille cell has six dots."),
+    F("At what age did Louis Braille become blind?", "three", ["ten", "twenty", "birth"], "Louis Braille became blind at three after an accident."),
+    F("Which military code inspired braille?", "night writing", ["Morse code", "semaphore", "Enigma"], "Braille was inspired by an army system called night writing."),
+  ]),
+  T('japanese-writing', 'Japanese Writing', [
+    F("What are Chinese characters used in Japanese called?", "kanji", ["hangul", "pinyin", "romaji"], "Japanese borrows Chinese characters, called kanji."),
+    F("Which curvy Japanese script is used for grammar and native words?", "hiragana", ["katakana", "kanji", "romaji"], "The curvy hiragana script is used for grammar."),
+    F("Which angular script is used for foreign words?", "katakana", ["hiragana", "kanji", "kana"], "The angular katakana script is used for foreign words."),
+    F("What is Japanese written in Latin letters called?", "romaji", ["kanji", "kana", "pinyin"], "Japanese in Latin letters is called romaji."),
+    F("What is the art of Japanese calligraphy called?", "shodo", ["origami", "ikebana", "sumie"], "The art of Japanese calligraphy is shodo."),
+    F("Which court lady used hiragana to write a famous early novel?", "Murasaki Shikibu", ["Sei Shonagon", "Ono no Komachi", "Izumi Shikibu"], "Lady Murasaki Shikibu wrote The Tale of Genji."),
+  ]),
+  T('euphemisms', 'Euphemisms', [
+    F("What is a mild word used in place of a harsh one called?", "euphemism", ["insult", "slogan", "oxymoron"], "A mild word in place of a harsh one is a euphemism."),
+    F("Which euphemism means someone has died?", "passed away", ["gone out", "moved on up", "stepped out"], "People say someone passed away instead of died."),
+    F("What does kick the bucket mean?", "to die", ["to quit", "to fall", "to win"], "To kick the bucket is a slangy way to say to die."),
+    F("What does let go mean in an office?", "fired", ["promoted", "retired", "on holiday"], "Being let go is a polite way of saying fired."),
+    F("Which Greek word means speaking well?", "euphemia", ["eulogia", "euphonia", "eustasia"], "The word euphemism comes from Greek euphemia, speaking well."),
+    F("What is the opposite of a euphemism, a harsh word for a mild thing?", "dysphemism", ["antonym", "malapropism", "hyperbole"], "A harsh word for a mild thing is a dysphemism."),
+  ]),
+  T('place-name-endings', 'Place-Name Endings', [
+    F("Which place-name ending means fortified town, as in Edinburgh?", "-burgh", ["-ton", "-by", "-ham"], "The ending -burgh means a fortified town."),
+    F("Which ending, from Latin castra, means a Roman fort, as in Lancaster?", "-caster", ["-wick", "-ford", "-ham"], "Roman forts gave us endings like -caster and -chester."),
+    F("Which ending, from Old Norse, means farm or village, as in Whitby?", "-by", ["-ton", "-ley", "-ing"], "Viking settlers left the ending -by, meaning farm or village."),
+    F("Which ending means a river crossing, as in Oxford?", "-ford", ["-port", "-mouth", "-bridge"], "The ending -ford marks a river crossing."),
+    F("Which ending in US place names means city in Greek?", "-polis", ["-ville", "-burg", "-ton"], "Minneapolis and Annapolis end in Greek -polis, city."),
+    F("Which ending means clearing in a wood, as in Hadley?", "-ley", ["-ham", "-by", "-wick"], "The ending -ley means a woodland clearing."),
+  ]),
+  T('riddles', 'Riddles', [
+    F("Which creature asked Oedipus a famous riddle?", "the Sphinx", ["the Minotaur", "Medusa", "the Cyclops"], "Oedipus answered the riddle of the Sphinx."),
+    F("What walks on four legs in the morning, two at noon and three at night?", "a human", ["a dog", "a horse", "a spider"], "The answer is a human: crawling, walking, then using a cane."),
+    F("Which Tolkien character trades riddles with Gollum?", "Bilbo Baggins", ["Frodo", "Gandalf", "Sam"], "Bilbo Baggins trades riddles with Gollum."),
+    F("What does Bilbo ask Gollum at the end of their riddle game?", "what's in his pocket", ["his name", "the time", "the way out"], "Bilbo asks what's in his pocket, which is not fair."),
+    F("Which Batman villain leaves riddles at crime scenes?", "the Riddler", ["the Joker", "the Penguin", "Two-Face"], "In Batman, the Riddler leaves clues as riddles."),
+    F("Which Old English book holds about 90 riddles?", "Exeter Book", ["Domesday Book", "Book of Kells", "Lindisfarne Gospels"], "The Exeter Book holds about 90 Old English riddles."),
+  ]),
+];

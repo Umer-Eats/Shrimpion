@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('commonwealth-games', 'The Commonwealth Games', [
+    F("How often are the Commonwealth Games held?", "every four years", ["every year", "every two years", "every ten years"], "The Commonwealth Games are held every four years."),
+    F("In which country were the first games held in 1930?", "Canada", ["England", "Australia", "New Zealand"], "The first games were held in Canada in 1930."),
+    F("Which Canadian city hosted the first games?", "Hamilton", ["Toronto", "Vancouver", "Montreal"], "Hamilton hosted the first games."),
+    F("What were the games called in 1930?", "British Empire Games", ["Empire Olympics", "Royal Games", "Crown Games"], "They began as the British Empire Games."),
+    F("What does the Queen's Baton carry?", "a message", ["a flame", "a flag", "a medal"], "The baton carries a message from the monarch."),
+    F("Which English city hosted the 2022 games?", "Birmingham", ["London", "Manchester", "Glasgow"], "Birmingham hosted the 2022 games."),
+  ]),
+  T('don-bradman', 'Don Bradman', [
+    F("Which sport did Don Bradman play?", "cricket", ["rugby", "tennis", "golf"], "Don Bradman played cricket."),
+    F("Which country did Bradman play for?", "Australia", ["England", "New Zealand", "South Africa"], "Bradman played for Australia."),
+    F("What was Bradman's Test batting average?", "99.94", ["50.5", "75.2", "100.0"], "Bradman's Test average was 99.94."),
+    F("What did Bradman practice with as a boy?", "a stump", ["a cricket bat", "a broom", "a racket"], "He hit a golf ball with a stump against a water tank."),
+    F("How many runs did Bradman need in his last innings for a 100 average?", "four", ["one", "ten", "zero"], "He needed four runs but was out for a duck."),
+    F("What was Bradman's nickname?", "The Don", ["The Wall", "The Master", "The Boss"], "Bradman was known as The Don."),
+  ]),
+  T('grand-national', 'The Grand National', [
+    F("What kind of race is the Grand National?", "horse race", ["car race", "boat race", "foot race"], "The Grand National is a horse race."),
+    F("At which racecourse is the Grand National run?", "Aintree", ["Ascot", "Epsom", "Cheltenham"], "The Grand National is run at Aintree."),
+    F("Which horse won the Grand National three times?", "Red Rum", ["Aldaniti", "Tiger Roll", "Foinavon"], "Red Rum won the race three times."),
+    F("Which famous fence is named after a brook?", "Becher's Brook", ["The Chair", "Canal Turn", "Valentine's"], "Becher's Brook is a famous fence."),
+    F("Which horse won in 1967 after a pile-up at a fence?", "Foinavon", ["Red Rum", "Aldaniti", "Mr Frisk"], "Foinavon won after a pile-up."),
+    F("Who became the first woman jockey to win, in 2021?", "Rachael Blackmore", ["Katie Walsh", "Hollie Doyle", "Nina Carberry"], "Rachael Blackmore won in 2021."),
+  ]),
+  T('sailing', 'Sailing', [
+    F("What is the front of a boat called?", "bow", ["stern", "port", "keel"], "The front of a boat is the bow."),
+    F("What is the left side of a boat called?", "port", ["starboard", "bow", "aft"], "The left side of a boat is port."),
+    F("Which famous yacht race trophy is the oldest in international sport?", "America's Cup", ["Admiral's Cup", "Fastnet Trophy", "Volvo Cup"], "The America's Cup is the oldest trophy in international sport."),
+    F("Which British sailor won five Olympic medals in a row?", "Ben Ainslie", ["Robin Knox-Johnston", "Ellen MacArthur", "Francis Chichester"], "Ben Ainslie won Olympic medals at five Games."),
+    F("What is a knot as a unit of speed?", "a nautical mile an hour", ["a mile an hour", "a km an hour", "a meter a second"], "A knot is a nautical mile an hour."),
+    F("Who sailed alone nonstop around the world first, in 1969?", "Robin Knox-Johnston", ["Francis Chichester", "Joshua Slocum", "Ellen MacArthur"], "Robin Knox-Johnston did it first in 1969."),
+  ]),
+  T('carl-lewis', 'Carl Lewis', [
+    F("Which country did Carl Lewis compete for?", "United States", ["Canada", "Jamaica", "UK"], "Carl Lewis competed for the United States."),
+    F("How many Olympic gold medals did Lewis win?", "nine", ["four", "six", "twelve"], "Carl Lewis won nine Olympic golds."),
+    F("Whose 1936 feat did Lewis match with four golds in 1984?", "Jesse Owens", ["Bob Beamon", "Jim Thorpe", "Edwin Moses"], "Lewis matched Jesse Owens's four golds."),
+    F("How many Olympic long jump golds did Lewis win in a row?", "four", ["two", "three", "five"], "Lewis won four long jump golds in a row."),
+    F("Which athlete was stripped of 1988 100m gold, giving it to Lewis?", "Ben Johnson", ["Linford Christie", "Donovan Bailey", "Maurice Greene"], "Ben Johnson was stripped, so Lewis got gold."),
+    F("What was Lewis's nickname?", "King Carl", ["Lightning", "the Bolt", "Flash"], "Lewis was nicknamed King Carl."),
+  ]),
+  T('triathlon', 'Triathlon', [
+    F("How many sports are in a triathlon?", "three", ["two", "four", "five"], "A triathlon has three sports."),
+    F("What are the three triathlon sports in order?", "swim, bike, run", ["run, bike, swim", "bike, swim, run", "swim, run, bike"], "A triathlon goes swim, bike, run."),
+    F("Which famous long triathlon is held in Hawaii?", "Ironman", ["Titan", "Challenge", "Xterra"], "The Ironman World Championship is in Hawaii."),
+    F("How far is the Ironman run?", "a marathon", ["10 km", "a half marathon", "5 km"], "The Ironman ends with a marathon of 42.2 km."),
+    F("What is the area where athletes switch sports called?", "transition", ["pit stop", "pit lane", "relay zone"], "Athletes switch sports in the transition."),
+    F("At which Olympics did triathlon debut?", "Sydney 2000", ["Atlanta 1996", "Athens 2004", "Barcelona 1992"], "Triathlon debuted at Sydney 2000."),
+  ]),
+  T('bowling', 'Bowling', [
+    F("How many pins are in tenpin bowling?", "ten", ["eight", "nine", "twelve"], "Tenpin bowling uses ten pins."),
+    F("What is knocking all pins down with the first ball called?", "a strike", ["a spare", "a split", "a gutter"], "All pins down with the first ball is a strike."),
+    F("What is the highest score in a game of tenpin bowling?", "300", ["200", "250", "400"], "A perfect game scores 300."),
+    F("What is three strikes in a row called?", "a turkey", ["a hat trick", "a hambone", "a triple"], "Three strikes in a row is a turkey."),
+    F("What is the outdoor British game of rolling balls at a jack called?", "lawn bowls", ["bocce", "pétanque", "skittles"], "The game of lawn bowls is played on grass."),
+    F("Who is said to have finished a game of bowls before facing the Armada?", "Francis Drake", ["Walter Raleigh", "John Hawkins", "Henry VIII"], "Francis Drake is said to have finished his game of bowls first."),
+  ]),
+];

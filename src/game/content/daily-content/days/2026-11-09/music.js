@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('schubert', 'Franz Schubert', [
+    F("Which country was Franz Schubert from?", "Austria", ["Germany", "Italy", "Hungary"], "Franz Schubert was from Austria."),
+    F("What kind of piece is Schubert best known for?", "songs", ["operas", "ballets", "film scores"], "Schubert wrote over 600 songs."),
+    F("Which Schubert symphony was left incomplete?", "Unfinished Symphony", ["Great Symphony", "Tragic Symphony", "Little Symphony"], "His Unfinished Symphony has only two movements."),
+    F("Which fish gives its name to a Schubert quintet?", "trout", ["salmon", "carp", "pike"], "His Trout Quintet is named after a song about a trout."),
+    F("At what age did Schubert die?", "31", ["21", "41", "51"], "Schubert died at 31."),
+    F("What were Schubert's evenings of music with friends called?", "Schubertiades", ["salons", "soirées", "concerts"], "His friends held Schubertiades to hear his music."),
+  ]),
+  T('u2', 'U2', [
+    F("Which country is U2 from?", "Ireland", ["England", "Scotland", "USA"], "U2 is from Ireland."),
+    F("Who is U2's lead singer?", "Bono", ["The Edge", "Adam Clayton", "Larry Mullen"], "Bono is U2's lead singer."),
+    F("What is U2's guitarist known as?", "The Edge", ["Slash", "The Boss", "Ace"], "U2's guitarist is known as The Edge."),
+    F("Which U2 album is named after a desert tree?", "The Joshua Tree", ["Achtung Baby", "War", "Boy"], "U2 named an album The Joshua Tree."),
+    F("In which Las Vegas venue did U2 open a residency in 2023?", "the Sphere", ["Caesars Palace", "the Bellagio", "the MGM Grand"], "U2 opened the Sphere in Las Vegas in 2023."),
+    F("Which album was put on iPhones for free in 2014?", "Songs of Innocence", ["No Line on the Horizon", "Pop", "Zooropa"], "Apple put Songs of Innocence on iPhones for free."),
+  ]),
+  T('didgeridoo', 'The Didgeridoo', [
+    F("Which country does the didgeridoo come from?", "Australia", ["New Zealand", "Papua New Guinea", "Fiji"], "The didgeridoo comes from Australia."),
+    F("What is a traditional didgeridoo made from?", "termite-hollowed wood", ["bamboo", "clay", "bone"], "Didgeridoos are made of termite-hollowed wood."),
+    F("Which people created the didgeridoo?", "Aboriginal Australians", ["Māori", "Polynesians", "Torres Islanders only"], "Aboriginal Australians created the didgeridoo."),
+    F("What breathing technique lets players make a nonstop drone?", "circular breathing", ["deep breathing", "holding breath", "panting"], "Players use circular breathing for a nonstop drone."),
+    F("What is the didgeridoo called in the Yolngu language?", "yidaki", ["boomerang", "kookaburra", "corroboree"], "In Yolngu, the didgeridoo is the yidaki."),
+    F("What kind of instrument is the didgeridoo?", "wind instrument", ["string instrument", "drum", "keyboard"], "The didgeridoo is a wind instrument."),
+  ]),
+  T('heavy-metal', 'Heavy Metal', [
+    F("Which English city is called the birthplace of heavy metal?", "Birmingham", ["London", "Liverpool", "Manchester"], "Birmingham is called the birthplace of heavy metal."),
+    F("Which band is often called the first heavy metal band?", "Black Sabbath", ["Led Zeppelin", "Deep Purple", "Iron Maiden"], "Black Sabbath is often called the first metal band."),
+    F("Who was Black Sabbath's singer?", "Ozzy Osbourne", ["Rob Halford", "Bruce Dickinson", "Ronnie James Dio"], "Ozzy Osbourne was Black Sabbath's singer."),
+    F("What is Iron Maiden's zombie mascot called?", "Eddie", ["Vic", "Snaggletooth", "Chester"], "Iron Maiden's mascot is Eddie."),
+    F("Which Metallica album has a black cover?", "the Black Album", ["Master of Puppets", "Load", "Kill 'Em All"], "Metallica's self-titled record is known as the Black Album."),
+    F("What is the hand sign of metal fans called?", "devil horns", ["peace sign", "thumbs up", "shaka"], "Metal fans raise devil horns."),
+  ]),
+  T('carnegie-hall', 'Carnegie Hall', [
+    F("In which city is Carnegie Hall?", "New York", ["Boston", "Chicago", "Philadelphia"], "Carnegie Hall is in New York."),
+    F("Which businessman paid for Carnegie Hall?", "Andrew Carnegie", ["John D. Rockefeller", "J. P. Morgan", "Henry Ford"], "Andrew Carnegie paid for the hall."),
+    F("In which year did Carnegie Hall open?", "1891", ["1851", "1931", "1961"], "Carnegie Hall opened in 1891."),
+    F("Which Russian composer conducted on opening night?", "Tchaikovsky", ["Rachmaninoff", "Stravinsky", "Mussorgsky"], "Tchaikovsky conducted on opening night."),
+    F("How do you get to Carnegie Hall, says the old joke?", "practice", ["take the subway", "walk", "ask a cop"], "The old joke's punchline is just: practice."),
+    F("Which jazz bandleader's 1938 concert there was historic?", "Benny Goodman", ["Duke Ellington", "Count Basie", "Glenn Miller"], "Benny Goodman's 1938 concert brought jazz to the hall."),
+  ]),
+  T('frank-sinatra', 'Frank Sinatra', [
+    F("What was Frank Sinatra's nickname?", "Ol' Blue Eyes", ["the King", "the Boss", "Satchmo"], "Frank Sinatra was nicknamed Ol' Blue Eyes."),
+    F("Which Sinatra song ends a life with I did it my way?", "My Way", ["New York, New York", "Fly Me to the Moon", "That's Life"], "My Way ends I did it my way."),
+    F("What was Sinatra's group of entertainer friends called?", "the Rat Pack", ["the Crew", "the Gang", "the Club"], "Sinatra led the Rat Pack."),
+    F("Which film won Sinatra an Oscar in 1954?", "From Here to Eternity", ["Ocean's 11", "Guys and Dolls", "High Society"], "From Here to Eternity won him an Oscar."),
+    F("In which New Jersey city was Sinatra born?", "Hoboken", ["Newark", "Trenton", "Jersey City"], "Sinatra was born in Hoboken."),
+    F("Which song did Sinatra sing about a city that never sleeps?", "New York, New York", ["My Kind of Town", "Chicago", "Summer Wind"], "In New York, New York, the city never sleeps."),
+  ]),
+  T('electric-guitar', 'The Electric Guitar', [
+    F("What does an electric guitar need to be heard loudly?", "an amplifier", ["a drum", "a microphone only", "a horn"], "An electric guitar needs an amplifier."),
+    F("What device on an electric guitar senses the strings?", "pickup", ["bridge", "nut", "fret"], "A pickup senses the vibrating strings."),
+    F("Which guitarist gave his name to a famous Gibson model?", "Les Paul", ["B. B. King", "Chet Atkins", "Eric Clapton"], "The Gibson Les Paul is named after him."),
+    F("Which Fender guitar has a curvy double-cut body?", "Stratocaster", ["Telecaster", "Jazzmaster", "Mustang"], "The Fender Stratocaster has a curvy body."),
+    F("Which early electric guitar was nicknamed the Frying Pan?", "Rickenbacker", ["Gibson", "Fender", "Gretsch"], "The Rickenbacker Frying Pan was an early electric guitar."),
+    F("What did B. B. King name his guitars?", "Lucille", ["Betty", "Mary", "Rosie"], "B. B. King named his guitars Lucille."),
+  ]),
+];

@@ -1,0 +1,54 @@
+import { F, T } from '../../../helpers.js';
+import { lib } from '../lib.js';
+
+export default [
+  ...lib('math', 'units'),
+  T('regression-to-mean', 'Regression to the Mean', [
+    F("What does regression to the mean say extreme results tend to do?", "move toward average", ["get more extreme", "stay the same", "disappear"], "Extreme results tend to move toward average."),
+    F("Who first described regression to the mean?", "Francis Galton", ["Karl Pearson", "Carl Gauss", "Ronald Fisher"], "Francis Galton first described it."),
+    F("What did Galton study when he found it?", "family heights", ["coin flips", "stars", "weather"], "He studied family heights across generations."),
+    F("Which magazine cover is jokingly said to jinx athletes?", "Sports Illustrated", ["Time", "Vogue", "Rolling Stone"], "The Sports Illustrated jinx is regression at work."),
+    F("Very tall parents tend to have children who are...?", "less tall", ["taller", "shorter than average", "the same"], "Their children tend to be less tall."),
+    F("Which kind of mistake does ignoring regression cause?", "false cause", ["rounding error", "typo", "unit error"], "It can lead to a false cause."),
+  ]),
+  T('cantor', 'Georg Cantor', [
+    F("Which country did Georg Cantor work in?", "Germany", ["Russia", "Denmark", "France"], "Cantor worked in Germany."),
+    F("What branch of math did Cantor create?", "set theory", ["calculus", "geometry", "algebra"], "Cantor created set theory."),
+    F("What did Cantor show about infinities?", "some are bigger", ["all are equal", "none exist", "they are small"], "He showed some are bigger than others."),
+    F("Which Hebrew letter did Cantor use for infinite sizes?", "aleph", ["beth", "gimel", "shin"], "Cantor used aleph for infinite sizes."),
+    F("Which proof shows real numbers can't be listed?", "diagonal argument", ["pigeonhole proof", "induction", "contradiction table"], "His diagonal argument shows it."),
+    F("Which mathematician called Cantor's work a paradise?", "David Hilbert", ["Kurt Gödel", "Henri Poincaré", "Leopold Kronecker"], "David Hilbert called it Cantor's paradise."),
+  ]),
+  T('traveling-salesman', 'The Traveling Salesman Problem', [
+    F("What does the traveling salesman problem seek?", "the shortest route", ["the cheapest hotel", "the fastest car", "the best map"], "It seeks the shortest route through all cities."),
+    F("What must the salesman do at the end?", "return home", ["sell everything", "stop anywhere", "fly"], "The salesman must return home."),
+    F("Why is the problem hard for many cities?", "too many routes", ["no maps", "no roads", "bad weather"], "There are too many routes to check."),
+    F("Which delivery industry cares about this problem?", "parcel delivery", ["painting", "baking", "farming"], "Firms in parcel delivery care about short routes."),
+    F("Which tiny creatures can solve route puzzles in experiments?", "slime molds", ["ants only", "bees only", "worms"], "In experiments, slime molds can find short routes."),
+    F("What kind of answer do most real solvers give?", "a near-best route", ["a random route", "the worst route", "no route"], "Real solvers give a near-best route."),
+  ]),
+  T('math-symbols', 'Mathematical Symbols', [
+    F("What does the sideways-8 symbol stand for?", "infinity", ["zero", "eight", "a loop"], "John Wallis made the sign for infinity in 1655."),
+    F("Which English mathematician first used ∞ in print?", "John Wallis", ["Isaac Newton", "Leonhard Euler", "René Descartes"], "John Wallis introduced it."),
+    F("Who popularized π for the circle constant?", "Leonhard Euler", ["Archimedes", "Euclid", "Gauss"], "Leonhard Euler popularized π."),
+    F("What does the symbol Σ mean in math?", "sum", ["product", "difference", "square root"], "The symbol Σ means sum."),
+    F("Which operation does the radical sign √ show?", "square root", ["divide", "times", "minus"], "The symbol √ means square root."),
+    F("Which comparison does the arrow-like symbol > show?", "greater than", ["less than", "equal to", "not equal"], "The open side faces the bigger number, so > means greater than."),
+  ]),
+  T('symmetry', 'Symmetry', [
+    F("How many lines of symmetry does a square have?", "4", ["2", "6", "8"], "A square has 4 lines of symmetry."),
+    F("How many lines of symmetry does a circle have?", "infinitely many", ["one", "two", "four"], "A circle has infinitely many."),
+    F("What is symmetry where a shape looks the same after turning called?", "rotational", ["reflective", "sliding", "mirror"], "Turning symmetry is rotational."),
+    F("Which kind of symmetry does a butterfly have?", "bilateral", ["radial", "rotational", "none"], "A butterfly has bilateral symmetry."),
+    F("Which kind of symmetry does a starfish have?", "radial", ["bilateral", "none", "spiral"], "A starfish has radial symmetry."),
+    F("Which Moorish palace shows all 17 wallpaper symmetry groups?", "the Alhambra", ["Versailles", "Taj Mahal", "Topkapı"], "Tilework in the Alhambra is said to show all 17."),
+  ]),
+  T('amicable-numbers', 'Amicable Numbers', [
+    F("Which pair is the smallest pair of amicable numbers?", "220 and 284", ["6 and 28", "12 and 24", "100 and 200"], "The smallest pair is 220 and 284."),
+    F("The proper divisors of 220 add up to what?", "284", ["220", "200", "300"], "The divisors of 220 add up to 284."),
+    F("What is a number whose divisors add to itself called?", "perfect", ["amicable", "prime", "square"], "Such a number is perfect."),
+    F("Which is the smallest perfect number?", "6", ["1", "12", "28"], "The smallest perfect number is 6."),
+    F("Which ancient Greek school studied amicable numbers?", "Pythagoreans", ["Stoics", "Epicureans", "Sophists"], "The Pythagoreans studied them."),
+    F("Which 16-year-old found the pair 1184 and 1210 in 1866?", "Nicolò Paganini", ["Carl Gauss", "Évariste Galois", "Blaise Pascal"], "Teenager Nicolò Paganini found them."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('death-valley', 'Death Valley', [
+    F("In which US state is most of Death Valley?", "California", ["Arizona", "Nevada", "Utah"], "Most of Death Valley is in California."),
+    F("What record does Death Valley hold?", "hottest air temperature", ["coldest place", "wettest place", "windiest place"], "It holds the record for hottest air temperature."),
+    F("Which basin in Death Valley is the lowest point in North America?", "Badwater Basin", ["Salton Sea", "Dead Sea", "Mojave Pit"], "Badwater Basin is the lowest point."),
+    F("What do the sailing stones of Racetrack Playa do?", "slide across the ground", ["float", "glow", "sing"], "They slide across the ground on thin ice."),
+    F("How did Death Valley get its name?", "lost gold seekers", ["a battle", "a plague", "a movie"], "In 1849, lost gold seekers named it."),
+    F("Which desert contains Death Valley?", "Mojave", ["Sonoran", "Chihuahuan", "Great Basin"], "Death Valley lies in the Mojave."),
+  ]),
+  T('yukon', 'The Yukon', [
+    F("Which country is the Yukon territory in?", "Canada", ["USA", "Russia", "Greenland"], "The Yukon is in Canada."),
+    F("Which 1890s rush brought crowds to the Yukon?", "Klondike Gold Rush", ["California Gold Rush", "Oil Boom", "Fur Rush"], "The Klondike Gold Rush brought crowds."),
+    F("What is the Yukon's capital?", "Whitehorse", ["Dawson City", "Yellowknife", "Iqaluit"], "The capital is Whitehorse."),
+    F("Which is Canada's highest mountain, in the Yukon?", "Mount Logan", ["Mount Robson", "Denali", "Mount Saint Elias"], "Mount Logan is in the Yukon."),
+    F("Into which sea does the Yukon River flow?", "Bering Sea", ["Beaufort Sea", "Hudson Bay", "Gulf of Alaska"], "The Yukon River flows into the Bering Sea."),
+    F("Which writer's Call of the Wild draws on the Klondike?", "Jack London", ["Mark Twain", "Robert Service", "Farley Mowat"], "Jack London wrote The Call of the Wild."),
+  ]),
+  T('kyoto', 'Kyoto', [
+    F("In which country is Kyoto?", "Japan", ["China", "Korea", "Vietnam"], "Kyoto is in Japan."),
+    F("For about how long was Kyoto Japan's capital?", "over 1,000 years", ["50 years", "200 years", "10 years"], "Kyoto was capital for over 1,000 years."),
+    F("Which golden temple stands in Kyoto?", "Kinkaku-ji", ["Senso-ji", "Todai-ji", "Itsukushima"], "The golden Kinkaku-ji stands in Kyoto."),
+    F("Which shrine has thousands of orange torii gates?", "Fushimi Inari", ["Meiji Jingu", "Ise", "Yasaka"], "Fushimi Inari has thousands of gates."),
+    F("Which Kyoto district is famous for geisha?", "Gion", ["Shibuya", "Ginza", "Dotonbori"], "Gion is famous for geisha."),
+    F("Which 1997 climate treaty is named after this city?", "Kyoto Protocol", ["Paris Agreement", "Montreal Protocol", "Rio Accord"], "The Kyoto Protocol was signed there."),
+  ]),
+  T('caucasus', 'The Caucasus', [
+    F("Which two seas lie on either side of the Caucasus?", "Black and Caspian", ["Red and Dead", "Baltic and North", "Aral and Caspian"], "The Black and Caspian seas flank it."),
+    F("Which is the highest mountain in the Caucasus?", "Mount Elbrus", ["Mount Ararat", "Kazbek", "Mont Blanc"], "Mount Elbrus is the highest."),
+    F("Which country forms the South Caucasus with Armenia and Azerbaijan?", "Georgia", ["Turkey", "Iran", "Kazakhstan"], "Georgia, Armenia and Azerbaijan form the South Caucasus."),
+    F("Which Greek hero was chained to a Caucasus mountain?", "Prometheus", ["Hercules", "Atlas", "Jason"], "Prometheus was chained there."),
+    F("Which fleece did Jason seek near the Caucasus?", "the Golden Fleece", ["the Silver Fleece", "the Holy Grail", "the Apple"], "He sought the Golden Fleece in Colchis."),
+    F("Which country claims to be the birthplace of wine, in the Caucasus?", "Georgia", ["Armenia", "Azerbaijan", "Russia"], "Georgia claims to be wine's birthplace."),
+  ]),
+  T('azores', 'The Azores', [
+    F("Which country do the Azores belong to?", "Portugal", ["Spain", "France", "UK"], "The Azores belong to Portugal."),
+    F("In which ocean are the Azores?", "Atlantic", ["Pacific", "Indian", "Arctic"], "The Azores are in the Atlantic."),
+    F("How many main islands make up the Azores?", "nine", ["three", "five", "twelve"], "The Azores have nine main islands."),
+    F("What formed the Azores?", "volcanoes", ["coral", "glaciers", "sand"], "The islands were formed by volcanoes."),
+    F("Which bird gave the Azores their name, by mistake?", "goshawk", ["eagle", "gull", "parrot"], "They were named for a goshawk, açor, maybe mistaken buzzards."),
+    F("Which European tea plantation is on the Azores?", "Gorreana", ["Darjeeling", "Assam", "Cornwall"], "Gorreana is Europe's oldest tea plantation."),
+  ]),
+  T('persian-gulf', 'The Persian Gulf', [
+    F("Which country lies on the north side of the Persian Gulf?", "Iran", ["Saudi Arabia", "Oman", "Qatar"], "Iran lies on the north side."),
+    F("Which strait links the Persian Gulf to the ocean?", "Strait of Hormuz", ["Strait of Gibraltar", "Bosporus", "Bab-el-Mandeb"], "The Strait of Hormuz links it to the ocean."),
+    F("Which resource made the Gulf countries rich?", "oil", ["gold", "diamonds", "rice"], "Gulf countries grew rich on oil."),
+    F("Which city has the world's tallest building, the Burj Khalifa?", "Dubai", ["Doha", "Abu Dhabi", "Kuwait City"], "The Burj Khalifa is in Dubai."),
+    F("Which island country sits in the Persian Gulf?", "Bahrain", ["Qatar", "Kuwait", "Oman"], "Bahrain is an island country."),
+    F("What was the Gulf's main trade before oil?", "pearl diving", ["silk", "spices", "fishing only"], "Before oil, pearl diving was the main trade."),
+  ]),
+  T('tropics', 'The Tropics of Cancer and Capricorn', [
+    F("Which tropic is north of the Equator?", "Tropic of Cancer", ["Tropic of Capricorn", "Arctic Circle", "Prime Meridian"], "The Tropic of Cancer is north."),
+    F("Which tropic is south of the Equator?", "Tropic of Capricorn", ["Tropic of Cancer", "Antarctic Circle", "Date Line"], "The Tropic of Capricorn is south."),
+    F("At about what latitude are the tropics?", "23.4 degrees", ["10 degrees", "45 degrees", "66 degrees"], "They lie at about 23.4 degrees."),
+    F("What happens at the Tropic of Cancer at the June solstice?", "Sun is directly overhead", ["it snows", "night lasts all day", "nothing"], "On that day the Sun is directly overhead."),
+    F("Why are they named Cancer and Capricorn?", "star signs", ["explorers", "diseases", "goats"], "They are named after star signs."),
+    F("Which Australian city lies near the Tropic of Capricorn?", "Rockhampton", ["Sydney", "Perth", "Hobart"], "Rockhampton lies right on it."),
+  ]),
+];

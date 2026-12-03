@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('duke-ellington', 'Duke Ellington', [
+    F("Which kind of music did Duke Ellington lead a band in?", "jazz", ["opera", "country", "blues rock"], "Duke Ellington led a jazz big band."),
+    F("Which Harlem nightclub made Ellington's band famous?", "Cotton Club", ["Apollo", "Savoy", "Birdland"], "They became stars at the Cotton Club."),
+    F("Which Ellington theme says to take a train?", "Take the A Train", ["Mood Indigo", "Caravan", "Satin Doll"], "Take the A Train became his theme."),
+    F("Who wrote Take the A Train for Ellington's band?", "Billy Strayhorn", ["Johnny Hodges", "Count Basie", "Cab Calloway"], "Billy Strayhorn wrote it."),
+    F("Which instrument did Ellington play?", "piano", ["trumpet", "saxophone", "drums"], "Ellington played piano."),
+    F("Which Ellington song says it don't mean a thing?", "It Don't Mean a Thing", ["Sophisticated Lady", "In a Sentimental Mood", "Solitude"], "It Don't Mean a Thing has that swing."),
+  ]),
+  T('the-police', 'The Police', [
+    F("Who was the singer and bassist of The Police?", "Sting", ["Bono", "Phil Collins", "Peter Gabriel"], "Sting sang and played bass."),
+    F("Which Police song is sung to a woman named Roxanne?", "Roxanne", ["Message in a Bottle", "Every Breath You Take", "Synchronicity"], "Roxanne is sung to her by name."),
+    F("Which Police song sends an SOS to the world?", "Message in a Bottle", ["Roxanne", "Walking on the Moon", "So Lonely"], "Message in a Bottle sends an SOS."),
+    F("Which Police hit is often mistaken for a love song?", "Every Breath You Take", ["Roxanne", "King of Pain", "Spirits"], "Every Breath You Take is about obsession."),
+    F("Which Police drummer later scored films?", "Stewart Copeland", ["Andy Summers", "Phil Collins", "Ringo Starr"], "Stewart Copeland became a film composer."),
+    F("Which genre did The Police mix with rock?", "reggae", ["jazz", "country", "polka"], "They mixed rock with reggae."),
+  ]),
+  T('erhu', 'The Erhu', [
+    F("Which country is the erhu from?", "China", ["Japan", "India", "Vietnam"], "The erhu is from China."),
+    F("How many strings does an erhu have?", "two", ["one", "four", "six"], "An erhu has two strings."),
+    F("How is the erhu played?", "with a bow", ["by plucking", "by striking", "by blowing"], "It is played with a bow."),
+    F("Where does the erhu's bow hair sit?", "between the strings", ["above the strings", "under the body", "on the neck"], "The hair passes between the strings."),
+    F("What skin covers the erhu's sound box?", "python skin", ["cow skin", "goat skin", "paper"], "Traditionally, python skin covers it."),
+    F("What English nickname does the erhu have?", "Chinese violin", ["Chinese guitar", "Chinese harp", "Chinese flute"], "It is called the Chinese violin."),
+  ]),
+  T('tango', 'Tango', [
+    F("Which city is tango most linked to?", "Buenos Aires", ["Madrid", "Havana", "Lisbon"], "Tango was born in Buenos Aires."),
+    F("Which squeezebox instrument drives tango music?", "bandoneón", ["accordion", "harmonica", "concertina"], "The bandoneón drives tango."),
+    F("Which country did the bandoneón come from?", "Germany", ["Argentina", "Italy", "Spain"], "The bandoneón came from Germany."),
+    F("Which composer created nuevo tango?", "Astor Piazzolla", ["Carlos Gardel", "Manuel de Falla", "Heitor Villa-Lobos"], "Astor Piazzolla created nuevo tango."),
+    F("Which singer is the legendary voice of tango?", "Carlos Gardel", ["Astor Piazzolla", "Julio Iglesias", "Mercedes Sosa"], "Carlos Gardel is tango's legend."),
+    F("Which famous tango has a title meaning the little parade?", "La Cumparsita", ["Por una Cabeza", "Libertango", "El Choclo"], "La Cumparsita means the little parade."),
+  ]),
+  T('sun-records', 'Sun Records', [
+    F("In which city was Sun Records?", "Memphis", ["Nashville", "Chicago", "Detroit"], "Sun Records was in Memphis."),
+    F("Who founded Sun Records?", "Sam Phillips", ["Berry Gordy", "Phil Spector", "Ahmet Ertegun"], "Sam Phillips founded it."),
+    F("Which future King recorded his first songs at Sun?", "Elvis Presley", ["Buddy Holly", "Little Richard", "Chuck Berry"], "Elvis Presley first recorded at Sun."),
+    F("What was the 1956 jam with Elvis, Cash and others called?", "Million Dollar Quartet", ["Super Group", "Rock Four", "Golden Band"], "That jam was the Million Dollar Quartet."),
+    F("Which Sun artist sang Great Balls of Fire?", "Jerry Lee Lewis", ["Carl Perkins", "Roy Orbison", "Johnny Cash"], "Jerry Lee Lewis sang it."),
+    F("Which Sun song is often called the first rock and roll record?", "Rocket 88", ["Hound Dog", "Blue Suede Shoes", "Tutti Frutti"], "Many call Rocket 88 the first."),
+  ]),
+  T('janis-joplin', 'Janis Joplin', [
+    F("Which US state was Janis Joplin from?", "Texas", ["California", "Ohio", "Georgia"], "Joplin was from Texas."),
+    F("Which Kris Kristofferson song became Joplin's only number one?", "Me and Bobby McGee", ["Piece of My Heart", "Cry Baby", "Ball and Chain"], "Me and Bobby McGee went to number one."),
+    F("Which 1969 festival did Joplin play?", "Woodstock", ["Glastonbury", "Coachella", "Live Aid"], "Joplin played Woodstock."),
+    F("Which song asks the Lord for a Mercedes Benz?", "Mercedes Benz", ["Cry Baby", "Summertime", "Move Over"], "Joplin sang Mercedes Benz a cappella."),
+    F("At what age did Joplin die?", "27", ["24", "30", "33"], "She died at 27."),
+    F("Which band backed Joplin early on?", "Big Brother", ["The Doors", "Jefferson Airplane", "The Band"], "Big Brother and the Holding Company backed her."),
+  ]),
+  T('leitmotif', 'The Leitmotif', [
+    F("What is a leitmotif?", "a recurring tune", ["a dance step", "a loud chord", "a lyric"], "A leitmotif is a recurring tune tied to an idea."),
+    F("Which composer made leitmotifs central to opera?", "Richard Wagner", ["Giuseppe Verdi", "Mozart", "Puccini"], "Richard Wagner built operas on them."),
+    F("Which Wagner cycle is full of leitmotifs?", "The Ring", ["Carmen", "Aida", "Tosca"], "The Ring cycle is full of them."),
+    F("Which film composer used leitmotifs for Darth Vader?", "John Williams", ["Hans Zimmer", "Howard Shore", "James Horner"], "John Williams wrote the Imperial March."),
+    F("Which shark film uses a two-note leitmotif?", "Jaws", ["Deep Blue Sea", "The Meg", "Orca"], "Two notes signal the shark in Jaws."),
+    F("Which Prokofiev work gives each character an instrument?", "Peter and the Wolf", ["Romeo and Juliet", "Cinderella", "Lieutenant Kijé"], "Each character has a tune in Peter and the Wolf."),
+  ]),
+];

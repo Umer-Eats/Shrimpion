@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('citizen-kane', 'Citizen Kane', [
+    F("Who directed and starred in Citizen Kane?", "Orson Welles", ["John Huston", "Howard Hawks", "Joseph Cotten"], "Orson Welles directed, co-wrote and starred in Citizen Kane in 1941."),
+    F("What is Charles Foster Kane's dying word?", "Rosebud", ["Charlie", "Xanadu", "Snowflake"], "Kane's dying word, Rosebud, sets the film's mystery in motion."),
+    F("What is the name of Kane's vast Florida estate?", "Xanadu", ["Shangri-La", "Tara", "Manderley"], "Kane retreats to Xanadu, a vast and unfinished estate in Florida."),
+    F("Which newspaper magnate was Kane widely seen as based on?", "William Randolph Hearst", ["Joseph Pulitzer", "Howard Hughes", "Henry Luce"], "Kane was widely seen as a portrait of the newspaper magnate William Randolph Hearst."),
+    F("Whose deep-focus cinematography kept near and far objects sharp in Citizen Kane?", "Gregg Toland", ["James Wong Howe", "Stanley Cortez", "Karl Freund"], "Gregg Toland's deep-focus cinematography kept near and far objects sharp in the same shot."),
+    F("Who shared Citizen Kane's only Oscar, for its screenplay, with Welles?", "Herman J. Mankiewicz", ["Ben Hecht", "John Houseman", "Joseph L. Mankiewicz"], "Herman J. Mankiewicz shared the film's only Oscar, for Best Original Screenplay, with Welles."),
+  ]),
+  T('spielberg', 'Steven Spielberg', [
+    F("Which director made Jaws, E.T. and Jurassic Park?", "Steven Spielberg", ["George Lucas", "James Cameron", "Robert Zemeckis"], "Steven Spielberg directed Jaws, E.T. the Extra-Terrestrial and Jurassic Park."),
+    F("Which studio did Spielberg co-found in 1994 with Jeffrey Katzenberg and David Geffen?", "DreamWorks", ["Lucasfilm", "Miramax", "Pixar"], "Spielberg co-founded DreamWorks in 1994 with Jeffrey Katzenberg and David Geffen."),
+    F("Which Spielberg company's logo shows a bike flying across the moon?", "Amblin Entertainment", ["Lucasfilm", "Bad Robot", "Imagine Entertainment"], "Amblin Entertainment's logo shows the boy's bike flying across the moon from E.T."),
+    F("Which 1971 TV movie about a menacing truck was Spielberg's breakthrough?", "Duel", ["Convoy", "Killdozer", "Road Rage"], "Spielberg's TV movie Duel, about a motorist hunted by a truck, launched his career in 1971."),
+    F("Which 1974 film starring Goldie Hawn was Spielberg's first theatrical feature?", "The Sugarland Express", ["Badlands", "Thieves Like Us", "Night Moves"], "The Sugarland Express, starring Goldie Hawn, was Spielberg's first theatrical feature in 1974."),
+    F("Which 2022 film is Spielberg's semi-autobiographical story of his childhood?", "The Fabelmans", ["Belfast", "Armageddon Time", "Roma"], "The Fabelmans is Spielberg's semi-autobiographical film about a boy who falls in love with movies."),
+  ]),
+  T('chaplin', 'Charlie Chaplin', [
+    F("What was Charlie Chaplin's bowler-hatted character called?", "the Tramp", ["the Kid", "the Clown", "the Dandy"], "Chaplin's most famous character was the Tramp, with a bowler hat, cane and baggy trousers."),
+    F("In which country was Charlie Chaplin born?", "England", ["United States", "France", "Ireland"], "Charlie Chaplin was born in London, England, in 1889."),
+    F("Which 1940 Chaplin film mocked Adolf Hitler?", "The Great Dictator", ["Modern Times", "City Lights", "The Gold Rush"], "In The Great Dictator, Chaplin mocked Adolf Hitler as the dictator Adenoid Hynkel."),
+    F("In which 1925 film does Chaplin's starving character cook and eat a boot?", "The Gold Rush", ["City Lights", "The Kid", "The Circus"], "In The Gold Rush, the starving Tramp cooks and eats his own boot."),
+    F("Which studio did Chaplin co-found in 1919 with Mary Pickford and Douglas Fairbanks?", "United Artists", ["Paramount", "Warner Bros.", "MGM"], "In 1919 Chaplin joined Mary Pickford, Douglas Fairbanks and D. W. Griffith to found the studio United Artists."),
+    F("In which Swiss village did Chaplin spend his last years?", "Corsier-sur-Vevey", ["Montreux", "Lausanne", "Gstaad"], "Chaplin spent his last years in Corsier-sur-Vevey, Switzerland, where he died in 1977."),
+  ]),
+  T('casablanca', 'Casablanca', [
+    F("Which actor played Rick Blaine in Casablanca?", "Humphrey Bogart", ["Cary Grant", "Clark Gable", "Gary Cooper"], "Humphrey Bogart played the nightclub owner Rick Blaine in Casablanca."),
+    F("Which actress played Ilsa Lund, Rick's former love?", "Ingrid Bergman", ["Lauren Bacall", "Greta Garbo", "Bette Davis"], "Ingrid Bergman played Ilsa Lund, Rick's former love from Paris."),
+    F("Which song does Sam play, though no one says play it again, Sam?", "As Time Goes By", ["Night and Day", "Stardust", "Moonlight Serenade"], "The song As Time Goes By is central to Casablanca, though no one ever says play it again, Sam."),
+    F("Who won the Best Director Oscar for Casablanca?", "Michael Curtiz", ["William Wyler", "Billy Wilder", "Howard Hawks"], "Michael Curtiz won the Best Director Oscar for Casablanca."),
+    F("Which papers, letting their holders leave Casablanca, drive the plot?", "letters of transit", ["coded telegrams", "stolen diamonds", "diplomatic pouches"], "The plot turns on two letters of transit that let their holders leave Casablanca."),
+    F("Rick's last line calls this the beginning of what?", "a beautiful friendship", ["a long war", "a great adventure", "a new life"], "Rick ends the film by telling Captain Renault this is the beginning of a beautiful friendship."),
+  ]),
+  T('james-bond', 'James Bond', [
+    F("Which author created James Bond?", "Ian Fleming", ["John le Carré", "Len Deighton", "Frederick Forsyth"], "Ian Fleming created James Bond in the 1953 novel Casino Royale."),
+    F("What is James Bond's code number?", "007", ["006", "009", "001"], "James Bond's code number is 007, the double-0 meaning he is licensed to kill."),
+    F("Which actor first played Bond on film, in Dr. No?", "Sean Connery", ["Roger Moore", "George Lazenby", "David Niven"], "Sean Connery first played Bond on film in Dr. No in 1962."),
+    F("Which CIA agent is Bond's most frequent American ally?", "Felix Leiter", ["Bill Tanner", "Jack Wade", "Charles Robinson"], "Felix Leiter of the CIA is Bond's most frequent American ally."),
+    F("Which Australian actor played Bond only once, in On Her Majesty's Secret Service?", "George Lazenby", ["Timothy Dalton", "Roger Moore", "Pierce Brosnan"], "George Lazenby played Bond only once, in On Her Majesty's Secret Service in 1969."),
+    F("Fleming took his spy's name from the author of which bird guide?", "Birds of the West Indies", ["Birds of America", "Birds of Jamaica", "Field Guide to Birds"], "Fleming borrowed his spy's name from the ornithologist who wrote Birds of the West Indies."),
+  ]),
+  T('toy-story', 'Toy Story', [
+    F("Which cowboy doll is Andy's favorite toy in Toy Story?", "Woody", ["Buzz", "Jessie", "Rex"], "Woody the cowboy doll is Andy's favorite toy in Toy Story."),
+    F("Who voices Woody?", "Tom Hanks", ["Tim Allen", "Billy Crystal", "John Goodman"], "Tom Hanks voices Woody in the Toy Story films."),
+    F("What is Buzz Lightyear's catchphrase?", "To infinity and beyond", ["Reach for the sky", "Up, up and away", "Live long and prosper"], "Buzz Lightyear's catchphrase is To infinity and beyond!"),
+    F("Toy Story was the first feature film made entirely with what?", "computer animation", ["stop motion", "hand-drawn cels", "motion capture"], "Toy Story was the first feature-length film made entirely with computer animation, in 1995."),
+    F("Who directed Toy Story?", "John Lasseter", ["Pete Docter", "Andrew Stanton", "Brad Bird"], "John Lasseter directed Toy Story for Pixar."),
+    F("Which restaurant's delivery truck from Toy Story appears in almost every Pixar film?", "Pizza Planet", ["Pizza Galaxy", "Rocket Pizza", "Star Diner"], "The Pizza Planet delivery truck from Toy Story appears in almost every Pixar film."),
+  ]),
+  T('lumiere-brothers', 'The Lumière Brothers', [
+    F("In which country did the Lumière brothers pioneer cinema?", "France", ["Germany", "United States", "Belgium"], "Auguste and Louis Lumière pioneered cinema in France in the 1890s."),
+    F("What was the Lumières' combined camera and projector called?", "Cinématographe", ["Kinetoscope", "Zoopraxiscope", "Praxinoscope"], "The Lumières' Cinématographe could film, print and project moving pictures."),
+    F("In which city did the Lumières hold a famous paid film screening in December 1895?", "Paris", ["Lyon", "Berlin", "London"], "On 28 December 1895 the Lumières held a paid public film screening at the Grand Café in Paris."),
+    F("At which French station did the Lumières film a steam train pulling in?", "La Ciotat", ["Gare du Nord", "Perrache", "Marseille"], "The Lumières filmed a steam train pulling into the station at La Ciotat."),
+    F("In which city did the Lumière family run a photographic plate factory?", "Lyon", ["Marseille", "Lille", "Bordeaux"], "The Lumière family ran a factory making photographic plates in Lyon."),
+    F("Which early color photography process did the Lumières patent in 1903?", "Autochrome", ["Kodachrome", "Technicolor", "Daguerreotype"], "The Lumières patented the Autochrome, an early color photography process, in 1903."),
+  ]),
+];

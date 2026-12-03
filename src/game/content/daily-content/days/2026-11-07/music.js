@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('handel', 'George Frideric Handel', [
+    F("Which famous oratorio did Handel write?", "Messiah", ["The Creation", "Elijah", "St Matthew Passion"], "Handel wrote the oratorio Messiah."),
+    F("Which chorus from Messiah makes audiences stand?", "Hallelujah", ["Gloria", "Amen", "Hosanna"], "Audiences stand for the Hallelujah chorus."),
+    F("In which country was Handel born?", "Germany", ["England", "Italy", "Austria"], "Handel was born in Germany."),
+    F("In which country did Handel spend most of his career?", "England", ["France", "Italy", "Austria"], "Handel spent most of his career in England."),
+    F("Which suite was played on a barge on the Thames for King George I?", "Water Music", ["Fireworks Music", "Royal Suite", "River Music"], "Handel's Water Music was played on the Thames for King George I."),
+    F("Which famous rock musician later lived next door to Handel's London house?", "Jimi Hendrix", ["David Bowie", "John Lennon", "Freddie Mercury"], "Jimi Hendrix later lived next door to Handel's house."),
+  ]),
+  T('bob-dylan', 'Bob Dylan', [
+    F("Which instrument does Bob Dylan play on a neck rack?", "harmonica", ["kazoo", "flute", "ukulele"], "Dylan plays harmonica on a neck rack."),
+    F("Which Dylan song asks How many roads must a man walk down?", "Blowin' in the Wind", ["Like a Rolling Stone", "Mr. Tambourine Man", "Knockin' on Heaven's Door"], "Blowin' in the Wind asks How many roads must a man walk down."),
+    F("Which prize did Dylan win in 2016?", "Nobel Prize", ["Pulitzer Prize", "Booker Prize", "Polar Music Prize"], "Dylan won the Nobel Prize in Literature in 2016."),
+    F("At which festival did Dylan go electric in 1965?", "Newport Folk Festival", ["Woodstock", "Monterey", "Isle of Wight"], "Dylan went electric at the Newport Folk Festival."),
+    F("What was Bob Dylan's birth name?", "Robert Zimmerman", ["Robert Allen", "Bobby Dillon", "Robert Thomas"], "Dylan was born Robert Zimmerman."),
+    F("Which Dylan song was named the greatest song by Rolling Stone?", "Like a Rolling Stone", ["Tangled Up in Blue", "Visions of Johanna", "Hurricane"], "Like a Rolling Stone topped Rolling Stone's greatest songs list in 2004."),
+  ]),
+  T('banjo', 'The Banjo', [
+    F("How does a banjo's body differ from a guitar's?", "drum-like skin", ["metal plate", "no body", "glass top"], "A banjo has a drum-like skin over its round body."),
+    F("Where did the banjo's ancestors come from?", "West Africa", ["Spain", "Ireland", "India"], "The banjo's ancestors came from West Africa."),
+    F("Which kind of music is the banjo central to?", "bluegrass", ["opera", "reggae", "techno"], "The banjo is central to bluegrass."),
+    F("Who pioneered three-finger bluegrass banjo?", "Earl Scruggs", ["Pete Seeger", "Bill Monroe", "Béla Fleck"], "Earl Scruggs pioneered three-finger banjo picking."),
+    F("Which 1972 film features the tune Dueling Banjos?", "Deliverance", ["Easy Rider", "Fargo", "O Brother"], "Deliverance features the famous Dueling Banjos."),
+    F("How many strings does a standard bluegrass banjo have?", "five", ["four", "six", "eight"], "A bluegrass banjo has five strings, one short."),
+  ]),
+  T('kpop-bts', 'K-Pop and BTS', [
+    F("Which country does K-pop come from?", "South Korea", ["Japan", "China", "Thailand"], "K-pop comes from South Korea."),
+    F("How many members does BTS have?", "seven", ["four", "five", "nine"], "BTS has seven members."),
+    F("Which 2012 song by Psy was the first YouTube video to reach a billion views?", "Gangnam Style", ["Gentleman", "Daddy", "Right Now"], "Gangnam Style was the first video to reach a billion views."),
+    F("What are BTS fans called?", "ARMY", ["Blinks", "Beliebers", "Swifties"], "BTS fans are called ARMY."),
+    F("Which BTS song was their first US number one?", "Dynamite", ["Butter", "Fake Love", "Boy With Luv"], "Dynamite was their first US number one in 2020."),
+    F("Which girl group's fans are called Blinks?", "Blackpink", ["Twice", "Red Velvet", "NewJeans"], "Fans of Blackpink are called Blinks."),
+  ]),
+  T('glastonbury', 'Glastonbury', [
+    F("In which country is the Glastonbury Festival held?", "England", ["Scotland", "Wales", "Ireland"], "Glastonbury Festival is held in England."),
+    F("Which famous stage looks like a pyramid?", "Pyramid Stage", ["Main Stage", "Big Top", "Other Stage"], "The Pyramid Stage is the main stage."),
+    F("Who founded Glastonbury Festival on his farm?", "Michael Eavis", ["Richard Branson", "Bob Geldof", "John Peel"], "Michael Eavis founded the festival on his dairy farm."),
+    F("In which year was the first Glastonbury Festival?", "1970", ["1960", "1985", "1995"], "The first Glastonbury Festival was in 1970."),
+    F("What did the first festival-goers get free with their ticket?", "milk", ["cider", "a T-shirt", "a tent"], "Early ticket holders got free milk from the farm."),
+    F("Why does the festival take a fallow year every few years?", "to rest the land", ["for money", "for weather", "for law"], "The festival skips a year now and then to rest the land."),
+  ]),
+  T('louis-armstrong', 'Louis Armstrong', [
+    F("Which instrument did Louis Armstrong play?", "trumpet", ["saxophone", "piano", "clarinet"], "Louis Armstrong played the trumpet."),
+    F("In which city was Armstrong born?", "New Orleans", ["Chicago", "Memphis", "New York"], "Armstrong was born in New Orleans."),
+    F("What was Armstrong's nickname?", "Satchmo", ["Bird", "Duke", "Count"], "Armstrong was nicknamed Satchmo."),
+    F("Which Armstrong song begins I see trees of green?", "What a Wonderful World", ["Hello, Dolly!", "La Vie en Rose", "Mack the Knife"], "What a Wonderful World begins I see trees of green."),
+    F("What style of singing with nonsense syllables did Armstrong popularize?", "scat", ["yodel", "rap", "falsetto"], "Armstrong popularized scat singing."),
+    F("Which Armstrong record knocked the Beatles off No. 1 in 1964?", "Hello, Dolly!", ["Blueberry Hill", "Mack the Knife", "When the Saints"], "Hello, Dolly! knocked the Beatles off No. 1 in 1964."),
+  ]),
+  T('sheet-music', 'Sheet Music', [
+    F("How many lines does a music staff have?", "five", ["four", "six", "three"], "A music staff has five lines."),
+    F("Which clef is used for higher notes?", "treble clef", ["bass clef", "alto clef", "tenor clef"], "The treble clef is used for higher notes."),
+    F("What does a fermata tell a player to do?", "hold the note", ["play loud", "repeat", "stop"], "A fermata tells the player to hold the note."),
+    F("What does forte mean in music?", "loud", ["soft", "fast", "slow"], "Forte means loud."),
+    F("Which Italian monk invented the basis of modern staff notation?", "Guido of Arezzo", ["Benedict", "Gregory", "Francis"], "Guido of Arezzo created the basis of the staff around 1000."),
+    F("Which syllable did ut become in do re mi?", "do", ["la", "ti", "mi"], "The first syllable ut later became do."),
+  ]),
+];

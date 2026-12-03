@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('eeaao', 'Everything Everywhere All at Once', [
+    F("Who starred as Evelyn Wang?", "Michelle Yeoh", ["Zhang Ziyi", "Gong Li", "Lucy Liu"], "Michelle Yeoh starred as Evelyn."),
+    F("What is the directing duo called?", "Daniels", ["Coens", "Russos", "Safdies"], "The duo is called Daniels."),
+    F("What kind of business does Evelyn run?", "a laundromat", ["a bakery", "a restaurant", "a shop"], "She runs a laundromat."),
+    F("Which food item holds an evil universe-destroying void?", "everything bagel", ["donut", "pizza", "pretzel"], "The void is an everything bagel."),
+    F("What do characters have in one universe?", "hot dog fingers", ["wings", "tails", "claws"], "They have hot dog fingers."),
+    F("How many Oscars did the film win?", "seven", ["three", "five", "eleven"], "It won seven Oscars."),
+  ]),
+  T('leone', 'Sergio Leone', [
+    F("Which country was Sergio Leone from?", "Italy", ["Spain", "Mexico", "USA"], "Leone was from Italy."),
+    F("What are Italian-made Westerns called?", "spaghetti Westerns", ["pasta Westerns", "Roman Westerns", "euro Westerns"], "They are called spaghetti Westerns."),
+    F("Which composer scored Leone's Westerns?", "Ennio Morricone", ["John Williams", "Nino Rota", "Hans Zimmer"], "Ennio Morricone scored them."),
+    F("Which Leone film has a three-way showdown in a cemetery?", "The Good, the Bad", ["A Fistful of Dollars", "Duck, You Sucker", "For a Few Dollars More"], "That is The Good, the Bad and the Ugly."),
+    F("Which Leone epic is about Jewish gangsters in New York?", "Once Upon a Time", ["The Godfather", "Goodfellas", "Mean Streets"], "He made Once Upon a Time in America."),
+    F("Which Japanese film did A Fistful of Dollars copy?", "Yojimbo", ["Seven Samurai", "Rashomon", "Ran"], "It copied Yojimbo."),
+  ]),
+  T('harrison-ford', 'Harrison Ford', [
+    F("Which Star Wars smuggler did Harrison Ford play?", "Han Solo", ["Luke Skywalker", "Lando", "Obi-Wan"], "He played Han Solo."),
+    F("Which whip-cracking archaeologist did Ford play?", "Indiana Jones", ["Allan Quatermain", "Lara Croft", "Nathan Drake"], "He played Indiana Jones."),
+    F("What was Ford's job before acting fame?", "carpenter", ["plumber", "teacher", "pilot"], "He was a carpenter."),
+    F("Which film had Ford hunt replicants?", "Blade Runner", ["Total Recall", "Minority Report", "The Matrix"], "He hunted replicants in Blade Runner."),
+    F("Which US president did Ford play in Air Force One?", "President Marshall", ["President Whitmore", "President Bartlet", "President Palmer"], "He played President Marshall."),
+    F("Which TV Western prequel did Ford star in?", "1923", ["1883", "Yellowstone", "Deadwood"], "He starred in 1923."),
+  ]),
+  T('avengers', 'The Avengers', [
+    F("Who directed the 2012 Avengers?", "Joss Whedon", ["the Russo brothers", "Jon Favreau", "James Gunn"], "Joss Whedon directed it."),
+    F("Which city do the Avengers defend in 2012?", "New York", ["Chicago", "Los Angeles", "London"], "They defend New York."),
+    F("Which alien army attacks in The Avengers?", "Chitauri", ["Skrulls", "Kree", "Ultrons"], "The Chitauri attack."),
+    F("Which god of mischief is the villain?", "Loki", ["Thor", "Odin", "Hela"], "The villain is Loki."),
+    F("Which Avengers film became the top grosser in 2019?", "Endgame", ["Infinity War", "Age of Ultron", "Civil War"], "Endgame became the top grosser."),
+    F("What does Tony Stark say before snapping?", "I am Iron Man", ["I love you 3000", "Avengers assemble", "We have a Hulk"], "He says I am Iron Man."),
+  ]),
+  T('your-name', 'Your Name', [
+    F("Which country made Your Name?", "Japan", ["Korea", "China", "France"], "Your Name was made in Japan."),
+    F("Who directed Your Name?", "Makoto Shinkai", ["Hayao Miyazaki", "Mamoru Hosoda", "Satoshi Kon"], "Makoto Shinkai directed it."),
+    F("What do the two teens do in Your Name?", "swap bodies", ["time travel only", "fly", "become ghosts"], "They swap bodies."),
+    F("What threatens Mitsuha's town?", "a comet", ["a flood", "a volcano", "a war"], "Her town is threatened by a comet."),
+    F("Which band made the film's soundtrack?", "Radwimps", ["X Japan", "One Ok Rock", "Babymetal"], "Radwimps made the soundtrack."),
+    F("What does Mitsuha make by chewing rice?", "kuchikamizake", ["mochi", "sushi", "onigiri"], "She makes kuchikamizake."),
+  ]),
+  T('modern-times', 'Modern Times', [
+    F("Who starred in Modern Times?", "Charlie Chaplin", ["Buster Keaton", "Harold Lloyd", "Stan Laurel"], "Charlie Chaplin starred."),
+    F("Where does Chaplin's character work at the start?", "a factory", ["a bank", "a farm", "a shop"], "He works in a factory."),
+    F("What famous machine swallows Chaplin?", "giant gears", ["a printing press", "a train", "a clock"], "He is swallowed by giant gears."),
+    F("What is unusual about Chaplin's song in the film?", "gibberish lyrics", ["no music", "a duet", "sung in French"], "He sings gibberish lyrics."),
+    F("Which character was Chaplin's last appearance as?", "the Tramp", ["the Dictator", "the Kid", "the Clown"], "It was his last as the Tramp."),
+    F("In which year was Modern Times released?", "1936", ["1926", "1946", "1956"], "It was released in 1936."),
+  ]),
+  T('venice-berlin', 'Film Festivals of Venice and Berlin', [
+    F("Which is the oldest film festival?", "Venice", ["Cannes", "Berlin", "Sundance"], "The oldest is in Venice."),
+    F("What is Venice's top prize?", "Golden Lion", ["Golden Bear", "Palme d'Or", "Golden Globe"], "Venice gives the Golden Lion."),
+    F("What is Berlin's top prize?", "Golden Bear", ["Golden Lion", "Silver Shell", "Crystal Globe"], "Berlin gives the Golden Bear."),
+    F("Why is a bear Berlin's symbol?", "the city's emblem", ["zoo fame", "a film", "a king"], "The bear is the city's emblem."),
+    F("What is the Berlin festival also called?", "Berlinale", ["Berlinfest", "BerFF", "Bearfest"], "It is called the Berlinale."),
+    F("Which Venice island hosts the festival?", "the Lido", ["Murano", "Burano", "Giudecca"], "It is held on the Lido."),
+  ]),
+];

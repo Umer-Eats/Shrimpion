@@ -1,0 +1,54 @@
+import { F, T } from '../../../helpers.js';
+import { lib } from '../lib.js';
+
+export default [
+  ...lib('science', 'faraday'),
+  T('buoyancy', 'Buoyancy', [
+    F("Which Greek shouted Eureka after discovering buoyancy?", "Archimedes", ["Euclid", "Pythagoras", "Aristotle"], "Archimedes shouted Eureka."),
+    F("Where was Archimedes when he had his idea?", "in the bath", ["at sea", "in a temple", "in a garden"], "He had it while in the bath."),
+    F("Which king's crown did Archimedes test?", "Hiero", ["Croesus", "Midas", "Darius"], "He tested King Hiero's crown."),
+    F("A floating object displaces water equal to its what?", "weight", ["color", "length", "age"], "It displaces its own weight of water."),
+    F("Why is it easier to float in the Dead Sea?", "salty water", ["warm water", "shallow water", "calm water"], "Its very salty water is denser."),
+    F("What organ helps fish control buoyancy?", "swim bladder", ["gills", "liver", "fins"], "A swim bladder controls depth."),
+  ]),
+  T('scurvy-lind', 'Scurvy and James Lind', [
+    F("Which vitamin's lack causes scurvy?", "vitamin C", ["vitamin A", "vitamin D", "vitamin K"], "Scurvy is caused by lack of vitamin C."),
+    F("Who was struck by scurvy on long voyages?", "sailors", ["farmers", "miners", "monks"], "Scurvy struck sailors."),
+    F("Which Scottish naval surgeon ran a trial against scurvy in 1747?", "James Lind", ["John Snow", "Joseph Lister", "Edward Jenner"], "James Lind ran the trial."),
+    F("Which fruits worked best in Lind's trial?", "oranges and lemons", ["apples", "bananas", "grapes"], "Sailors given oranges and lemons recovered."),
+    F("Which nickname did British sailors get from citrus?", "limeys", ["tars", "jacks", "salts"], "British sailors became limeys."),
+    F("Why is Lind's test famous in medicine?", "early controlled trial", ["first vaccine", "first surgery", "first X-ray"], "It was an early controlled trial."),
+  ]),
+  T('neutrinos', 'Neutrinos', [
+    F("What charge does a neutrino have?", "none", ["positive", "negative", "double"], "A neutrino has none."),
+    F("About how many neutrinos pass through you every second?", "trillions", ["ten", "hundreds", "none"], "Every second, trillions pass through you."),
+    F("Where do most neutrinos reaching Earth come from?", "the Sun", ["the Moon", "volcanoes", "lightning"], "Most come from the Sun."),
+    F("Which physicist first proposed the neutrino?", "Wolfgang Pauli", ["Enrico Fermi", "Paul Dirac", "Niels Bohr"], "Wolfgang Pauli proposed it."),
+    F("What does neutrino mean in Italian?", "little neutral one", ["big ghost", "tiny light", "fast one"], "It means little neutral one."),
+    F("Where is the IceCube neutrino detector?", "South Pole", ["Greenland", "Siberia", "Alaska"], "IceCube is buried at the South Pole."),
+  ]),
+  T('taste-smell', 'Taste and Smell', [
+    F("How many basic tastes are usually counted?", "five", ["three", "four", "ten"], "There are five basic tastes."),
+    F("Which savory taste was named in Japan?", "umami", ["kokumi", "salty", "sour"], "The taste umami was named in Japan."),
+    F("Who named umami?", "Kikunae Ikeda", ["Hideki Yukawa", "Shinya Yamanaka", "Akira Yoshino"], "Kikunae Ikeda named it."),
+    F("How much of flavor comes from smell?", "most of it", ["none", "a little", "exactly half"], "Smell gives most of it."),
+    F("Is the tongue map with zones for each taste true?", "it's a myth", ["yes, exactly", "only for sweet", "only in children"], "The tongue map: it's a myth."),
+    F("What is losing your sense of smell called?", "anosmia", ["amnesia", "anemia", "aphasia"], "Losing smell is anosmia."),
+  ]),
+  T('hydrogen', 'Hydrogen', [
+    F("Which element is the lightest?", "hydrogen", ["helium", "lithium", "oxygen"], "The lightest element is hydrogen."),
+    F("What is hydrogen's atomic number?", "1", ["2", "6", "8"], "Its atomic number is 1."),
+    F("Which airship burned in 1937?", "Hindenburg", ["Graf Zeppelin", "R101", "Akron"], "The Hindenburg burned in 1937."),
+    F("Who named hydrogen, meaning water-maker?", "Antoine Lavoisier", ["Henry Cavendish", "Joseph Priestley", "John Dalton"], "Antoine Lavoisier named it."),
+    F("Who first identified hydrogen as an element in 1766?", "Henry Cavendish", ["Robert Boyle", "Isaac Newton", "Marie Curie"], "Henry Cavendish identified it."),
+    F("Which process in stars fuses hydrogen?", "nuclear fusion", ["fission", "combustion", "rusting"], "Stars burn by nuclear fusion."),
+  ]),
+  T('zhang-heng', 'Zhang Heng', [
+    F("Which country was Zhang Heng from?", "China", ["Japan", "Korea", "India"], "Zhang Heng was from China."),
+    F("What kind of device did Zhang Heng invent in 132 AD?", "seismoscope", ["telescope", "compass", "clock"], "He invented a seismoscope."),
+    F("What dropped from dragon mouths to signal an earthquake?", "a bronze ball", ["water", "a flag", "sand"], "In a quake, a bronze ball dropped into a toad's mouth."),
+    F("Which animals caught the balls on his device?", "toads", ["birds", "fish", "tigers"], "Bronze toads caught them."),
+    F("Which dynasty did Zhang Heng serve?", "Han", ["Tang", "Ming", "Qin"], "He served the Han dynasty."),
+    F("What did Zhang say causes lunar eclipses?", "Earth's shadow", ["a dragon", "clouds", "the Sun"], "He said Earth's shadow blocks the light."),
+  ]),
+];

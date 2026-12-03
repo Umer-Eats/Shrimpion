@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('uluru', 'Uluru', [
+    F("In which country is Uluru?", "Australia", ["New Zealand", "South Africa", "USA"], "Uluru is in Australia."),
+    F("What was Uluru once called in English?", "Ayers Rock", ["Red Rock", "Big Rock", "Desert Rock"], "Uluru was once called Ayers Rock."),
+    F("What color does Uluru glow at sunset?", "red", ["blue", "green", "white"], "At sunset, Uluru glows red."),
+    F("Which Aboriginal people own Uluru?", "Anangu", ["Yolngu", "Noongar", "Koori"], "The Anangu people own Uluru."),
+    F("When was climbing Uluru banned?", "2019", ["1985", "2000", "2010"], "Climbing Uluru was banned in 2019."),
+    F("What kind of rock is Uluru?", "sandstone", ["granite", "basalt", "marble"], "Uluru is made of sandstone."),
+  ]),
+  T('congo-river', 'The Congo River', [
+    F("On which continent is the Congo River?", "Africa", ["Asia", "South America", "Europe"], "The Congo River is in Africa."),
+    F("What record does the Congo hold?", "deepest river", ["longest river", "widest river", "fastest river"], "The Congo is the world's deepest river."),
+    F("Which line does the Congo cross twice?", "the Equator", ["the Tropic of Cancer", "the Prime Meridian", "the Date Line"], "The river crosses the Equator twice."),
+    F("Which two capital cities face each other across the Congo?", "Kinshasa and Brazzaville", ["Lagos and Abuja", "Nairobi and Kampala", "Cairo and Khartoum"], "Kinshasa and Brazzaville face each other."),
+    F("Which explorer traced the Congo to the sea in 1877?", "Henry Morton Stanley", ["David Livingstone", "Richard Burton", "Mungo Park"], "Henry Morton Stanley traced the Congo."),
+    F("Which Joseph Conrad novel is set on the Congo?", "Heart of Darkness", ["Lord Jim", "Nostromo", "The Secret Agent"], "Heart of Darkness is set on the Congo."),
+  ]),
+  T('rio-de-janeiro', 'Rio de Janeiro', [
+    F("In which country is Rio de Janeiro?", "Brazil", ["Argentina", "Portugal", "Chile"], "Rio de Janeiro is in Brazil."),
+    F("Which statue overlooks Rio?", "Christ the Redeemer", ["Statue of Liberty", "The Thinker", "Our Lady"], "Christ the Redeemer overlooks Rio."),
+    F("Which famous beach is in Rio?", "Copacabana", ["Bondi", "Waikiki", "Miami Beach"], "Copacabana beach is in Rio."),
+    F("Which mountain has a cable car to its top in Rio?", "Sugarloaf", ["Corcovado", "Table Mountain", "Pão Grande"], "A cable car runs up Sugarloaf."),
+    F("What does Rio de Janeiro mean?", "River of January", ["Golden River", "City of God", "Beautiful Bay"], "Rio de Janeiro means River of January."),
+    F("Which stadium in Rio hosted two World Cup finals?", "Maracanã", ["Morumbi", "Mineirão", "Azteca"], "The Maracanã hosted two World Cup finals."),
+  ]),
+  T('patagonia', 'Patagonia', [
+    F("Which two countries share Patagonia?", "Argentina and Chile", ["Peru and Bolivia", "Brazil and Uruguay", "Chile and Peru"], "Argentina and Chile share Patagonia."),
+    F("Which famous granite peaks rise in Chilean Patagonia?", "Torres del Paine", ["Aconcagua", "Fitz Roy only", "Huascarán"], "Torres del Paine rises in Chilean Patagonia."),
+    F("Which huge glacier in Argentina is famous for calving?", "Perito Moreno", ["Vatnajökull", "Aletsch", "Hubbard"], "The Perito Moreno Glacier is famous for calving."),
+    F("Which Welsh community settled in Patagonia in 1865?", "Welsh settlers", ["Irish settlers", "German settlers", "Italian settlers"], "Welsh settlers arrived in Patagonia in 1865."),
+    F("Which flightless bird runs across Patagonia?", "rhea", ["emu", "ostrich", "kiwi"], "The rhea runs across Patagonia."),
+    F("Who is said to have named Patagonia?", "Ferdinand Magellan", ["Christopher Columbus", "Amerigo Vespucci", "Francis Drake"], "Ferdinand Magellan is said to have named it."),
+  ]),
+  T('faroe-islands', 'The Faroe Islands', [
+    F("Which country do the Faroe Islands belong to?", "Denmark", ["Norway", "Iceland", "UK"], "The Faroe Islands belong to Denmark."),
+    F("In which ocean are the Faroe Islands?", "North Atlantic", ["Pacific", "Indian", "Arctic"], "The Faroes are in the North Atlantic."),
+    F("Which animal outnumbers people on the Faroes?", "sheep", ["cows", "goats", "horses"], "On the Faroes, sheep outnumber people."),
+    F("What does Faroe Islands mean?", "Sheep Islands", ["Far Islands", "Fire Islands", "Fish Islands"], "Faroe Islands means Sheep Islands."),
+    F("What is the capital of the Faroe Islands?", "Tórshavn", ["Reykjavík", "Nuuk", "Bergen"], "Tórshavn is the capital."),
+    F("Which lake seems to hover above the ocean on the Faroes?", "Sørvágsvatn", ["Loch Ness", "Lake Mývatn", "Thingvallavatn"], "Lake Sørvágsvatn seems to hover over the sea."),
+  ]),
+  T('mediterranean', 'The Mediterranean', [
+    F("Which strait connects the Mediterranean to the Atlantic?", "Strait of Gibraltar", ["Bosporus", "Strait of Hormuz", "Dover Strait"], "The Strait of Gibraltar connects it to the Atlantic."),
+    F("What does Mediterranean mean in Latin?", "middle of the land", ["blue sea", "warm water", "great sea"], "Mediterranean means middle of the land."),
+    F("Which is the largest island in the Mediterranean?", "Sicily", ["Sardinia", "Crete", "Cyprus"], "The biggest Mediterranean island is Sicily, ahead of Sardinia."),
+    F("Which canal links the Mediterranean to the Red Sea?", "Suez Canal", ["Panama Canal", "Corinth Canal", "Kiel Canal"], "The Suez Canal links it to the Red Sea."),
+    F("What did the Romans call the Mediterranean?", "Mare Nostrum", ["Mare Magnum", "Mare Album", "Mare Medium"], "The Romans called it Mare Nostrum, our sea."),
+    F("In which geologic age did the Mediterranean nearly dry up?", "Messinian", ["Jurassic", "Cambrian", "Pleistocene"], "It nearly dried up in the Messinian age, about 6 million years ago."),
+  ]),
+  T('enclaves', 'Enclaves and Exclaves', [
+    F("What is a country entirely surrounded by one other country called?", "an enclave", ["an island", "a colony", "a province"], "A country inside another is an enclave."),
+    F("Which country is entirely surrounded by South Africa?", "Lesotho", ["Eswatini", "Botswana", "Namibia"], "Lesotho is surrounded by South Africa."),
+    F("Which tiny country is surrounded by Italy and the city of Rome?", "Vatican City", ["Monaco", "Andorra", "Liechtenstein"], "Vatican City is surrounded by Rome."),
+    F("Which Russian region is cut off from the rest of Russia on the Baltic?", "Kaliningrad", ["Murmansk", "Karelia", "Pskov"], "Kaliningrad is a Russian exclave."),
+    F("Which Belgian town is famous for its many border enclaves?", "Baarle-Hertog", ["Bruges", "Ghent", "Liège"], "Baarle-Hertog has many Belgian-Dutch enclaves."),
+    F("Which ancient republic is completely surrounded by Italy?", "San Marino", ["Malta", "Slovenia", "Corsica"], "San Marino is completely surrounded by Italy."),
+  ]),
+];

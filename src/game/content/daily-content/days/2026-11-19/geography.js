@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('plitvice', 'Plitvice Lakes', [
+    F("Which country has the Plitvice Lakes?", "Croatia", ["Slovenia", "Serbia", "Bosnia"], "Plitvice is in Croatia."),
+    F("How many main lakes are at Plitvice?", "16", ["4", "8", "40"], "There are 16 main lakes."),
+    F("What rock barriers separate the lakes?", "travertine", ["granite", "basalt", "ice"], "Barriers of travertine divide them."),
+    F("What connects the lakes in steps?", "waterfalls", ["canals", "tunnels", "pipes"], "The lakes step down via waterfalls."),
+    F("What do visitors walk on above the water?", "wooden boardwalks", ["ropes", "rafts", "stepping stones"], "Visitors use wooden boardwalks."),
+    F("Why is swimming banned at Plitvice?", "to protect it", ["sharks", "cold", "depth"], "Swimming is banned to protect it."),
+  ]),
+  T('mackenzie', 'The Mackenzie', [
+    F("Which country does the Mackenzie River flow through?", "Canada", ["USA", "Russia", "Greenland"], "The Mackenzie flows through Canada."),
+    F("Into which ocean does the Mackenzie empty?", "Arctic Ocean", ["Pacific Ocean", "Atlantic Ocean", "Hudson Bay"], "It empties into the Arctic Ocean."),
+    F("Which explorer followed it in 1789?", "Alexander Mackenzie", ["Henry Hudson", "John Franklin", "David Thompson"], "Alexander Mackenzie followed it."),
+    F("Which great lake does it flow out of?", "Great Slave Lake", ["Lake Superior", "Lake Winnipeg", "Great Bear Lake"], "It drains Great Slave Lake."),
+    F("What did Mackenzie reportedly call it in disappointment?", "River of Disappointment", ["River of Sorrow", "Cold River", "Long River"], "He called it the River of Disappointment."),
+    F("Which territory does it mostly flow through?", "Northwest Territories", ["Yukon", "Nunavut", "Alberta"], "It crosses the Northwest Territories."),
+  ]),
+  T('marrakech', 'Marrakech', [
+    F("Which country is Marrakech in?", "Morocco", ["Algeria", "Tunisia", "Egypt"], "Marrakech is in Morocco."),
+    F("Which great square fills with storytellers and snake charmers?", "Jemaa el-Fnaa", ["Tahrir", "Taksim", "Naqsh-e Jahan"], "Jemaa el-Fnaa fills each evening."),
+    F("What is Marrakech's nickname, from its walls?", "Red City", ["White City", "Blue City", "Gold City"], "Its walls earn the name Red City."),
+    F("Which mountain range rises behind Marrakech?", "Atlas", ["Rif", "Alps", "Zagros"], "The Atlas rises behind it."),
+    F("Which blue garden did Yves Saint Laurent restore there?", "Jardin Majorelle", ["Menara", "Agdal", "Le Jardin Secret"], "He restored the Jardin Majorelle."),
+    F("What are the maze-like old markets called?", "souks", ["bazaars only", "malls", "plazas"], "Shoppers wander the souks."),
+  ]),
+  T('tibetan-plateau', 'The Tibetan Plateau', [
+    F("What is the Tibetan Plateau nicknamed?", "Roof of the World", ["Top of Asia", "Sky Land", "Cloud Kingdom"], "It is the Roof of the World."),
+    F("About how high is the plateau on average?", "4,500 meters", ["500 meters", "1,500 meters", "8,000 meters"], "It averages 4,500 meters."),
+    F("Which great rivers rise on the plateau?", "Yangtze and Mekong", ["Nile and Congo", "Rhine and Danube", "Amazon"], "The Yangtze and Mekong start there."),
+    F("Which shaggy animal is the plateau's iconic beast?", "yak", ["camel", "bison", "llama"], "The yak thrives there."),
+    F("What is the plateau called for its ice?", "Third Pole", ["Ice Crown", "Frozen Heart", "White Roof"], "Its glaciers make it the Third Pole."),
+    F("Which palace in Lhasa was the Dalai Lama's home?", "Potala Palace", ["Forbidden City", "Jokhang", "Norbulingka"], "He lived in the Potala Palace."),
+  ]),
+  T('socotra', 'Socotra', [
+    F("Which country does Socotra belong to?", "Yemen", ["Oman", "Somalia", "Egypt"], "Socotra belongs to Yemen."),
+    F("Which umbrella-shaped tree is Socotra famous for?", "dragon's blood tree", ["baobab", "acacia", "date palm"], "It is famous for the dragon's blood tree."),
+    F("What is the red resin from the tree called?", "dragon's blood", ["myrrh", "amber", "rubber"], "The resin is called dragon's blood."),
+    F("Why is Socotra called alien-looking?", "unique plants", ["craters", "red sand", "ice"], "Its unique plants look alien."),
+    F("Which ocean surrounds Socotra?", "Indian Ocean", ["Atlantic", "Pacific", "Arctic"], "It sits in the Indian Ocean."),
+    F("Which swollen tree looks like a bottle?", "desert rose", ["sequoia", "willow", "pine"], "The desert rose has a bottle trunk."),
+  ]),
+  T('sea-of-japan', 'The Sea of Japan', [
+    F("Which country lies to the east of the Sea of Japan?", "Japan", ["China", "Russia", "Taiwan"], "Japan lies to its east."),
+    F("What do Koreans call the Sea of Japan?", "East Sea", ["Blue Sea", "North Sea", "Yellow Sea"], "Koreans call it the East Sea."),
+    F("Which Russian port lies on it?", "Vladivostok", ["Murmansk", "Sochi", "Kaliningrad"], "Vladivostok lies on it."),
+    F("Which warm current flows into it?", "Tsushima Current", ["Gulf Stream", "Humboldt", "Kuroshio only"], "The Tsushima Current warms it."),
+    F("Which 1905 naval battle was fought nearby?", "Tsushima", ["Midway", "Jutland", "Leyte"], "Japan won at Tsushima in 1905."),
+    F("Which squid fleets light up its waters at night?", "squid boats", ["whalers", "tankers", "ferries"], "Bright squid boats glow at night."),
+  ]),
+  T('deserts-world', 'Deserts of the World', [
+    F("Which is the largest desert of all?", "Antarctica", ["Sahara", "Gobi", "Arabian"], "The largest desert is Antarctica."),
+    F("Which is the largest hot desert?", "Sahara", ["Kalahari", "Gobi", "Mojave"], "The largest hot desert is Sahara."),
+    F("Which Chilean desert is the driest non-polar place?", "Atacama", ["Sechura", "Patagonian", "Monte"], "The Atacama is the driest."),
+    F("Which desert holds Death Valley?", "Mojave", ["Sonoran", "Chihuahuan", "Great Basin"], "The hottest spot of the Mojave is Death Valley."),
+    F("Which cold Asian desert has dinosaur fossils?", "Gobi", ["Thar", "Karakum", "Taklamakan"], "The Gobi is rich in dinosaur fossils."),
+    F("What defines a desert?", "very little rain", ["sand", "heat", "camels"], "A desert gets very little rain."),
+  ]),
+];

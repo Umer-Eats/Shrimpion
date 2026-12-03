@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('polynesian-words', 'Words from Hawaiian and Polynesian', [
+    F("Which word for forbidden comes from Tongan?", "taboo", ["tattoo", "tiki", "mana"], "The word taboo comes from Tongan tabu."),
+    F("Which word for ink art on skin comes from Tahitian?", "tattoo", ["henna", "taboo", "tiki"], "Tahitian tatau gave us tattoo."),
+    F("Which small guitar's name means jumping flea in Hawaiian?", "ukulele", ["banjo", "mandolin", "lute"], "The ukulele means jumping flea."),
+    F("Which Hawaiian word names a big feast?", "luau", ["lei", "hula", "poke"], "A Hawaiian feast is a luau."),
+    F("Which Hawaiian raw fish dish is now popular worldwide?", "poke", ["sushi", "ceviche", "sashimi"], "Diced raw fish is poke."),
+    F("Which Polynesian word means spiritual power?", "mana", ["aloha", "tapu", "kahuna"], "Spiritual power is mana."),
+  ]),
+  T('letter-x', 'The Letter X', [
+    F("Which letter marks the spot on treasure maps?", "X", ["T", "O", "Z"], "On maps, X marks the spot."),
+    F("Which Greek letter looks like X?", "chi", ["xi", "psi", "phi"], "The Greek chi looks like X."),
+    F("Why does Xmas use X?", "chi stands for Christ", ["it's shorter", "it's a cross", "it's Latin ten"], "In Greek, chi stands for Christ."),
+    F("Which Roman numeral is X?", "10", ["5", "50", "100"], "In Roman numerals X means 10."),
+    F("What did illiterate people sign with?", "an X", ["a circle", "a dot", "a star"], "Many signed with an X."),
+    F("Which physicist named X-rays for their mystery?", "Wilhelm Röntgen", ["Marie Curie", "Ernest Rutherford", "Max Planck"], "Wilhelm Röntgen named them."),
+  ]),
+  T('semaphore', 'Semaphore and Signal Flags', [
+    F("What do semaphore signalers hold?", "two flags", ["one lamp", "a mirror", "a drum"], "Semaphore uses two flags."),
+    F("Which famous message did Nelson signal at Trafalgar?", "England expects", ["Fire at will", "Full speed", "Hold fast"], "His signal began England expects."),
+    F("Which peace symbol is built from semaphore letters?", "N and D", ["P and S", "L and V", "O and K"], "It combines N and D for nuclear disarmament."),
+    F("Which Beatles album cover shows them doing semaphore?", "Help!", ["Abbey Road", "Revolver", "Let It Be"], "Help! shows them signaling."),
+    F("Which French inventor built semaphore towers in the 1790s?", "Claude Chappe", ["Louis Braille", "Samuel Morse", "Nicéphore Niépce"], "Claude Chappe built the towers."),
+    F("Which signal flag means I need help?", "V", ["A", "B", "Q"], "The flag V means I require help."),
+  ]),
+  T('hobo-codes', 'Hobo and Secret Codes', [
+    F("Who used hobo signs?", "traveling workers", ["sailors", "spies", "monks"], "They were used by traveling workers."),
+    F("What did hobos draw their signs with?", "chalk", ["paint", "blood", "ink"], "Hobos drew signs in chalk."),
+    F("What did a drawn cat mean in hobo code?", "a kind lady lives here", ["danger", "no water", "a dog"], "A cat meant a kind lady lives here."),
+    F("When were hobos most common in America?", "Great Depression", ["Civil War", "1990s", "1700s"], "They spread during the Great Depression."),
+    F("Which song did escaping enslaved people use as a map?", "Drinking Gourd", ["Swing Low", "Wade in the Water", "Go Down Moses"], "The song Follow the Drinking Gourd pointed north."),
+    F("What did the drinking gourd stand for?", "the Big Dipper", ["a river", "a farm", "a church"], "The gourd stood for the Big Dipper."),
+  ]),
+  T('weather-idioms', 'Weather Idioms', [
+    F("What does under the weather mean?", "feeling ill", ["outside", "very cold", "happy"], "Under the weather means feeling ill."),
+    F("What does raining cats and dogs mean?", "raining heavily", ["pets everywhere", "sunny", "foggy"], "It means raining heavily."),
+    F("What does steal someone's thunder mean?", "take their credit", ["shout loudly", "make a storm", "run away"], "It means to take their credit."),
+    F("Which playwright coined steal my thunder over a stage effect?", "John Dennis", ["Shakespeare", "Ben Jonson", "Oscar Wilde"], "John Dennis's thunder machine was stolen."),
+    F("What does a storm in a teacup mean?", "fuss over nothing", ["a disaster", "a party", "a recipe"], "It is a fuss over nothing."),
+    F("What does on cloud nine mean?", "very happy", ["very tired", "lost", "dreaming"], "On cloud nine means very happy."),
+  ]),
+  T('place-words', 'Words From Places', [
+    F("Which fabric is named after the French city Nîmes?", "denim", ["corduroy", "satin", "tweed"], "From Nîmes we got denim."),
+    F("Which word for uproar comes from a London hospital?", "bedlam", ["havoc", "chaos", "mayhem"], "Chaos is bedlam, from London's Bethlem hospital."),
+    F("Which meat patty is named after a German city?", "hamburger", ["frankfurter", "wiener", "bratwurst"], "Hamburg gave the hamburger."),
+    F("Which long race is named after a Greek battle site?", "marathon", ["sprint", "derby", "relay"], "The battle site Marathon gave the marathon its name."),
+    F("Which word for tight swimwear comes from a Pacific atoll?", "bikini", ["tankini", "speedo", "trunks"], "The atoll gave the bikini its name."),
+    F("Which cheese is named after a Dutch town?", "Gouda", ["Brie", "Feta", "Cheddar"], "The town of Gouda named the cheese."),
+  ]),
+  T('gemstone-names', 'Gemstone Names', [
+    F("Which gem's name means not drunk in Greek?", "amethyst", ["ruby", "opal", "topaz"], "The amethyst was thought to prevent drunkenness."),
+    F("Which red gem's name comes from Latin for red?", "ruby", ["garnet", "jasper", "coral"], "Latin ruber gave us ruby."),
+    F("Which gem's name comes from a word for pomegranate seed?", "garnet", ["ruby", "spinel", "agate"], "A garnet resembles pomegranate seeds."),
+    F("Which gem's name means unconquerable in Greek?", "diamond", ["emerald", "sapphire", "jade"], "The word diamond comes from adamas."),
+    F("Which green gem was prized by Cleopatra?", "emerald", ["jade", "peridot", "malachite"], "Cleopatra prized the emerald."),
+    F("Which gem's name comes from a word for kidney stone cure?", "jade", ["opal", "onyx", "pearl"], "Spanish piedra de ijada gave us jade."),
+  ]),
+];

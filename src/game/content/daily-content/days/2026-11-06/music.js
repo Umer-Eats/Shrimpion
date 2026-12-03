@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('verdi', 'Giuseppe Verdi', [
+    F("Which country was Verdi from?", "Italy", ["Austria", "France", "Spain"], "Giuseppe Verdi was from Italy."),
+    F("What kind of music is Verdi best known for?", "opera", ["symphonies", "ballet", "jazz"], "Verdi is best known for opera."),
+    F("Which Verdi opera is set in ancient Egypt?", "Aida", ["Rigoletto", "Otello", "Nabucco"], "Aida is set in ancient Egypt."),
+    F("Which famous drinking song is from La Traviata?", "Brindisi", ["La donna è mobile", "Nessun dorma", "Va, pensiero"], "La Traviata's famous drinking song is the Brindisi."),
+    F("Which Verdi chorus of Hebrew slaves became an Italian anthem?", "Va, pensiero", ["Dies irae", "Libiamo", "Anvil Chorus"], "The slaves' chorus Va, pensiero from Nabucco became a patriotic anthem."),
+    F("Which king did the slogan Viva VERDI secretly hail?", "Victor Emmanuel", ["Umberto", "Charles Albert", "Ferdinand II"], "Viva VERDI secretly hailed Victor Emmanuel, King of Italy."),
+  ]),
+  T('nirvana', 'Nirvana', [
+    F("Who was Nirvana's lead singer?", "Kurt Cobain", ["Eddie Vedder", "Chris Cornell", "Layne Staley"], "Kurt Cobain was Nirvana's lead singer."),
+    F("Which Nirvana song was a huge 1991 hit?", "Smells Like Teen Spirit", ["Come as You Are", "Lithium", "In Bloom"], "Smells Like Teen Spirit was a huge hit in 1991."),
+    F("Which album has a baby swimming after a dollar on its cover?", "Nevermind", ["In Utero", "Bleach", "Incesticide"], "A baby swims after a dollar on the cover of Nevermind."),
+    F("Which city's grunge scene did Nirvana come from?", "Seattle", ["Portland", "Los Angeles", "Chicago"], "Nirvana came from the grunge scene around Seattle."),
+    F("Which Nirvana drummer later founded the Foo Fighters?", "Dave Grohl", ["Krist Novoselic", "Chad Channing", "Pat Smear"], "Dave Grohl drummed for Nirvana, then founded the Foo Fighters."),
+    F("Which acoustic TV concert did Nirvana record in 1993?", "MTV Unplugged", ["Saturday Night Live", "Top of the Pops", "Live at Reading"], "Nirvana recorded MTV Unplugged in New York in 1993."),
+  ]),
+  T('accordion', 'The Accordion', [
+    F("How is air pushed through an accordion?", "bellows", ["pipes", "a fan", "breath"], "An accordion pushes air with its bellows."),
+    F("Which kind of instrument is the accordion?", "free-reed", ["string", "brass", "percussion"], "The accordion is a free-reed instrument."),
+    F("Which Argentine dance music features the bandoneón, a type of concertina?", "tango", ["salsa", "samba", "flamenco"], "The bandoneón is the voice of tango."),
+    F("Which bouncy central European dance helped spread the accordion?", "polka", ["waltz", "minuet", "gavotte"], "Bands playing the polka spread the accordion across Europe and America."),
+    F("In which year was an accordion first patented, in Vienna?", "1829", ["1729", "1900", "1950"], "Cyrill Demian patented an accordion in Vienna in 1829."),
+    F("Which Italian town is the world capital of accordion making?", "Castelfidardo", ["Cremona", "Bologna", "Modena"], "Castelfidardo is the world capital of accordion making."),
+  ]),
+  T('punk-rock', 'Punk Rock', [
+    F("Which British band sang Anarchy in the U.K.?", "Sex Pistols", ["The Clash", "The Damned", "Buzzcocks"], "The Sex Pistols sang Anarchy in the U.K."),
+    F("Which New York club was the home of early punk?", "CBGB", ["Studio 54", "the Fillmore", "Cotton Club"], "CBGB in New York was the home of early punk."),
+    F("Which band sang Blitzkrieg Bop?", "Ramones", ["Television", "Talking Heads", "Blondie"], "The Ramones sang Blitzkrieg Bop."),
+    F("Which Clash album has a smashed bass guitar on its cover?", "London Calling", ["Combat Rock", "Sandinista!", "Give 'Em Enough Rope"], "London Calling's cover shows a bass being smashed."),
+    F("What do-it-yourself publications spread punk news?", "fanzines", ["broadsheets", "pamphlets", "newsletters"], "Punk news spread through photocopied fanzines."),
+    F("Which shop on King's Road did Vivienne Westwood run with Malcolm McLaren?", "SEX", ["Biba", "Granny Takes a Trip", "Mr Freedom"], "Westwood and McLaren ran the shop SEX on the King's Road."),
+  ]),
+  T('abbey-road-studios', 'Abbey Road Studios', [
+    F("In which city is Abbey Road Studios?", "London", ["Liverpool", "Manchester", "Dublin"], "Abbey Road Studios is in London."),
+    F("Which band recorded most of its music there?", "The Beatles", ["The Rolling Stones", "Queen", "The Who"], "The Beatles recorded most of their music there."),
+    F("What do fans recreate on the street outside?", "the zebra crossing photo", ["a concert", "a parade", "a sit-in"], "Fans recreate the zebra crossing photo from the Abbey Road cover."),
+    F("Which company founded the studios in 1931?", "EMI", ["Decca", "RCA", "Columbia"], "EMI founded the studios in 1931."),
+    F("Which composer opened the studios by recording with the London Symphony?", "Edward Elgar", ["Ralph Vaughan Williams", "Gustav Holst", "Benjamin Britten"], "Edward Elgar conducted at the studios' opening in 1931."),
+    F("What was the studio called before 1970?", "EMI Studios", ["Abbey Studios", "Parlophone House", "St John's Wood Studios"], "It was called EMI Studios until the Beatles album made Abbey Road famous."),
+  ]),
+  T('edith-piaf', 'Édith Piaf', [
+    F("Which country was Édith Piaf from?", "France", ["Belgium", "Canada", "Switzerland"], "Édith Piaf was from France."),
+    F("Which Piaf song is about seeing life through rose-tinted glasses?", "La Vie en rose", ["Milord", "Padam padam", "Hymne à l'amour"], "La Vie en rose sees life through rose-tinted glasses."),
+    F("Which Piaf song says she regrets nothing?", "Non, je ne regrette rien", ["Mon Dieu", "L'Accordéoniste", "Les Feuilles mortes"], "Non, je ne regrette rien says she regrets nothing."),
+    F("What does Piaf mean in Parisian slang?", "sparrow", ["nightingale", "dove", "robin"], "Piaf means sparrow in Parisian slang."),
+    F("Where did Piaf begin singing?", "on the streets", ["in church", "at the opera", "on radio"], "Piaf began singing on the streets of Paris."),
+    F("Which boxer, Piaf's great love, died in a 1949 plane crash?", "Marcel Cerdan", ["Georges Carpentier", "Jake LaMotta", "Ray Robinson"], "The boxer Marcel Cerdan, Piaf's great love, died in a 1949 plane crash."),
+  ]),
+  T('the-symphony', 'The Symphony', [
+    F("What is a large orchestral piece in several movements called?", "symphony", ["sonata", "concerto", "aria"], "A large orchestral piece in several movements is a symphony."),
+    F("How many movements does a classical symphony usually have?", "four", ["two", "three", "six"], "A classical symphony usually has four movements."),
+    F("Which composer is called the father of the symphony?", "Joseph Haydn", ["Mozart", "Bach", "Handel"], "Joseph Haydn is called the father of the symphony."),
+    F("How many symphonies did Haydn write?", "104", ["9", "41", "250"], "Haydn wrote 104 numbered symphonies."),
+    F("Which Haydn symphony has a sudden loud chord to wake the audience?", "Surprise Symphony", ["Clock Symphony", "Farewell Symphony", "Military Symphony"], "The Surprise Symphony has a sudden loud chord."),
+    F("In Haydn's Farewell Symphony, what do players do at the end?", "leave one by one", ["sing", "stand up", "stop together"], "Players leave one by one, hinting their employer should let them go home."),
+  ]),
+];

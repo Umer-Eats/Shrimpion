@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('ben-hur', 'Ben-Hur', [
+    F("Which actor starred as Ben-Hur in 1959?", "Charlton Heston", ["Kirk Douglas", "Burt Lancaster", "Yul Brynner"], "Charlton Heston starred as Judah Ben-Hur."),
+    F("What famous race is the highlight of Ben-Hur?", "chariot race", ["horse race", "foot race", "boat race"], "The chariot race is the film's famous highlight."),
+    F("How many Oscars did Ben-Hur win?", "11", ["5", "8", "14"], "Ben-Hur won 11 Oscars, a record later tied."),
+    F("In which empire is Ben-Hur set?", "Roman Empire", ["Greek Empire", "Persian Empire", "Ottoman Empire"], "The story is set in the Roman Empire."),
+    F("Which 1997 film tied Ben-Hur's record of 11 Oscars?", "Titanic", ["Avatar", "Gladiator", "The English Patient"], "In 1997, Titanic tied the record of 11 Oscars set by Ben-Hur."),
+    F("Who wrote the novel Ben-Hur?", "Lew Wallace", ["Mark Twain", "Henry James", "Herman Melville"], "Civil War general Lew Wallace wrote the novel in 1880."),
+  ]),
+  T('del-toro', 'Guillermo del Toro', [
+    F("Which country is Guillermo del Toro from?", "Mexico", ["Spain", "Argentina", "Chile"], "Guillermo del Toro is from Mexico."),
+    F("Which del Toro film is a love story with a fish-man?", "The Shape of Water", ["Pan's Labyrinth", "Crimson Peak", "Hellboy"], "The Shape of Water is a love story with a fish-man."),
+    F("Which del Toro film features a faun in Franco's Spain?", "Pan's Labyrinth", ["The Devil's Backbone", "Cronos", "Mimic"], "Pan's Labyrinth features a faun in Franco's Spain."),
+    F("Which red comic-book hero did del Toro bring to film?", "Hellboy", ["Daredevil", "Deadpool", "the Flash"], "Del Toro brought the red hero Hellboy to film."),
+    F("Which stop-motion film won del Toro an Oscar in 2023?", "Pinocchio", ["Coraline", "Isle of Dogs", "Frankenweenie"], "His stop-motion Pinocchio won the Oscar in 2023."),
+    F("Which eyeless monster in Pan's Labyrinth has eyes in its hands?", "the Pale Man", ["the Faun", "the Toad", "the Captain"], "In the film, the Pale Man keeps his eyes in his hands."),
+  ]),
+  T('astaire-rogers', 'Fred Astaire and Ginger Rogers', [
+    F("What were Fred Astaire and Ginger Rogers famous for?", "dancing", ["singing only", "comedy", "westerns"], "Fred Astaire and Ginger Rogers were famous for dancing together."),
+    F("How many films did they make together?", "10", ["3", "20", "30"], "Astaire and Rogers made 10 films together."),
+    F("Which 1935 film featured the song Cheek to Cheek?", "Top Hat", ["Swing Time", "Shall We Dance", "Follow the Fleet"], "Top Hat featured Cheek to Cheek."),
+    F("What was Ginger Rogers' famous dress in Top Hat decorated with?", "feathers", ["sequins", "pearls", "fur"], "Her dress in Top Hat shed feathers everywhere."),
+    F("What did Rogers do backwards, a famous quote says?", "everything he did", ["only the waltz", "sing", "walk"], "Ginger did everything he did, backwards and in high heels."),
+    F("Which studio made the Astaire–Rogers musicals?", "RKO", ["MGM", "Paramount", "Warner Bros."], "RKO made the Astaire–Rogers musicals of the 1930s."),
+  ]),
+  T('forrest-gump', 'Forrest Gump', [
+    F("Which actor played Forrest Gump?", "Tom Hanks", ["Kevin Costner", "Jim Carrey", "Robin Williams"], "Tom Hanks played Forrest Gump."),
+    F("Life is like a box of what, says Forrest's mama?", "chocolates", ["cookies", "candy", "surprises"], "Mama always said life was like a box of chocolates."),
+    F("What sport does Forrest play at college?", "football", ["baseball", "basketball", "tennis"], "Forrest plays football at college."),
+    F("Which table sport does Forrest play for the US team in China?", "ping-pong", ["badminton", "chess", "billiards"], "Forrest plays ping-pong for the US team in China."),
+    F("What is the name of Forrest's shrimp company?", "Bubba Gump", ["Gump & Co.", "Jenny Shrimp", "Lieutenant Dan's"], "Forrest names his shrimp company Bubba Gump after his friend."),
+    F("What is Forrest's famous catchphrase about being dumb?", "Stupid is as stupid does", ["Run, Forrest, run", "Life is a box", "That's all I have to say"], "Forrest replies Stupid is as stupid does."),
+  ]),
+  T('mary-poppins', 'Mary Poppins', [
+    F("Which actress played Mary Poppins in 1964?", "Julie Andrews", ["Audrey Hepburn", "Judy Garland", "Debbie Reynolds"], "Julie Andrews played Mary Poppins in 1964."),
+    F("How does Mary Poppins fly?", "with an umbrella", ["on a broom", "with wings", "on a kite"], "Mary Poppins flies with an umbrella."),
+    F("Which chimney sweep is Mary's friend?", "Bert", ["Ernie", "Alfie", "Jack"], "Bert the chimney sweep is played by Dick Van Dyke."),
+    F("A spoonful of what helps the medicine go down?", "sugar", ["honey", "jam", "syrup"], "A spoonful of sugar helps the medicine go down."),
+    F("Who wrote the Mary Poppins books?", "P. L. Travers", ["Roald Dahl", "Enid Blyton", "E. Nesbit"], "P. L. Travers wrote the Mary Poppins books."),
+    F("Which 2013 film shows Walt Disney wooing P. L. Travers?", "Saving Mr. Banks", ["Finding Neverland", "Walt Before Mickey", "The Founder"], "Saving Mr. Banks shows Disney wooing Travers for the rights."),
+  ]),
+  T('nosferatu', 'Nosferatu', [
+    F("What kind of monster is Count Orlok in Nosferatu?", "vampire", ["werewolf", "zombie", "ghost"], "Count Orlok is a vampire."),
+    F("In which year was Nosferatu released?", "1922", ["1910", "1935", "1950"], "Nosferatu was released in 1922."),
+    F("Which novel did Nosferatu borrow from without permission?", "Dracula", ["Frankenstein", "Carmilla", "The Vampyre"], "Nosferatu borrowed from Dracula without permission."),
+    F("Who directed Nosferatu?", "F. W. Murnau", ["Fritz Lang", "Robert Wiene", "Carl Dreyer"], "F. W. Murnau directed Nosferatu."),
+    F("What did a court order to happen to all copies of Nosferatu?", "be destroyed", ["be colored", "be sold", "be dubbed"], "A court ordered all copies to be destroyed, but some survived."),
+    F("What kills Count Orlok at the end?", "sunlight", ["a stake", "garlic", "silver"], "Count Orlok is destroyed by sunlight at dawn."),
+  ]),
+  T('film-noir', 'Film Noir', [
+    F("What does film noir mean in French?", "black film", ["dark night", "crime story", "sad film"], "Film noir means black film."),
+    F("Which kind of stories does film noir tell?", "crime", ["comedy", "musicals", "westerns"], "Film noir tells dark crime stories."),
+    F("What is the dangerous seductive woman in noir called?", "femme fatale", ["ingénue", "damsel", "matriarch"], "The femme fatale lures the hero into danger."),
+    F("Which detective is the hero of The Maltese Falcon?", "Sam Spade", ["Philip Marlowe", "Mike Hammer", "Lew Archer"], "Humphrey Bogart plays Sam Spade in The Maltese Falcon."),
+    F("Which 1944 film about insurance fraud is a noir classic?", "Double Indemnity", ["The Big Sleep", "Laura", "Gilda"], "Double Indemnity is a noir classic about insurance fraud."),
+    F("Which style of lighting makes noir's strong shadows?", "low-key lighting", ["high-key lighting", "natural light", "neon only"], "Noir uses low-key lighting for strong shadows."),
+  ]),
+];

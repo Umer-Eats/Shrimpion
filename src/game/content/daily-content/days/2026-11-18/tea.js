@@ -1,0 +1,54 @@
+import { F, T } from '../../../helpers.js';
+import { lib } from '../lib.js';
+
+export default [
+  ...lib('tea', 'dongding'),
+  T('yuja-cha', 'Yuja-cha', [
+    F("Which country is yuja-cha from?", "Korea", ["Japan", "China", "Vietnam"], "Yuja-cha is from Korea."),
+    F("Which citrus fruit is yuja-cha made from?", "yuzu", ["lemon", "lime", "orange"], "It is made from yuzu, called yuja."),
+    F("What form does yuja-cha come in before mixing?", "a marmalade", ["loose leaves", "a powder", "tea bags"], "It comes as a marmalade in jars."),
+    F("What is mixed with the fruit to make the jam?", "honey or sugar", ["salt", "vinegar", "milk"], "Fruit is preserved in honey or sugar."),
+    F("Does yuja-cha contain tea leaves?", "no", ["yes", "sometimes black", "only green"], "Despite the name, no tea leaves."),
+    F("When is yuja-cha most popular?", "winter", ["summer", "spring", "monsoon"], "It is a winter remedy for colds."),
+  ]),
+  T('moonlight-white', 'Moonlight White', [
+    F("Which Chinese province makes Moonlight White tea?", "Yunnan", ["Fujian", "Zhejiang", "Anhui"], "Moonlight White comes from Yunnan."),
+    F("What are the leaves' two colors?", "black and white", ["red and gold", "green and blue", "brown and pink"], "The leaves are black and white."),
+    F("Where is Moonlight White said to be dried?", "by moonlight", ["over fire", "in sun", "in ovens"], "Legend says it is dried by moonlight."),
+    F("Which tea plant variety is used for it?", "Yunnan big leaf", ["Assam", "small leaf", "Darjeeling"], "It uses Yunnan big leaf plants."),
+    F("Which tea type is Moonlight White often classed as?", "white tea", ["oolong", "green", "pu-erh"], "It is usually called a white tea."),
+    F("What is its Chinese name?", "Yue Guang Bai", ["Bai Mu Dan", "Bai Hao", "Yin Zhen"], "It is called Yue Guang Bai."),
+  ]),
+  T('yixing-masters', 'Yixing Masters', [
+    F("Which clay are Yixing teapots made of?", "purple clay", ["white porcelain", "red brick", "black stone"], "Yixing pots use purple clay."),
+    F("Which Chinese province is Yixing in?", "Jiangsu", ["Fujian", "Yunnan", "Guangdong"], "Yixing is in Jiangsu."),
+    F("Why are Yixing pots left unglazed?", "to absorb tea flavor", ["to save money", "to stay cold", "to look plain"], "Bare clay is left unglazed to absorb tea flavor."),
+    F("What is the Chinese name for the clay?", "zisha", ["kaolin", "terra", "jun"], "The clay is called zisha."),
+    F("What title do the best Yixing potters receive?", "Master", ["Saint", "Duke", "Grand Champion"], "The best become a Master potter."),
+    F("Which 16th-century potter is a legend of Yixing?", "Gong Chun", ["Li Bai", "Lu Yu", "Su Shi"], "Gong Chun is a Yixing legend."),
+  ]),
+  T('builders-tea', "Builder's Tea", [
+    F("Which country is builder's tea from?", "Britain", ["India", "China", "Japan"], "Builder's tea is from Britain."),
+    F("What is builder's tea like?", "strong and milky", ["weak and black", "iced", "green"], "It is strong and milky."),
+    F("What is usually added to builder's tea?", "sugar", ["lemon", "mint", "honey"], "Builders often add sugar."),
+    F("What color is a good builder's tea?", "dark orange-brown", ["pale gold", "green", "pink"], "It is dark orange-brown."),
+    F("What is builder's tea usually made with?", "tea bags", ["loose leaf", "matcha", "bricks"], "It is made with tea bags."),
+    F("Which kind of cup is builder's tea served in?", "a mug", ["a teacup", "a bowl", "a glass"], "It is served in a mug."),
+  ]),
+  T('chawan', 'The Matcha Chawan', [
+    F("What is a chawan?", "a tea bowl", ["a teapot", "a whisk", "a scoop"], "A chawan is a tea bowl."),
+    F("Which tea is whisked in a chawan?", "matcha", ["sencha", "oolong", "chai"], "Powdered matcha is whisked in it."),
+    F("Which bamboo tool whisks matcha?", "chasen", ["chashaku", "kama", "natsume"], "The whisk is a chasen."),
+    F("Which pottery style made from hand-shaped clay is prized for chawan?", "Raku", ["Delft", "Wedgwood", "Meissen"], "Raku bowls are prized."),
+    F("Why do guests turn the chawan before drinking?", "to avoid the front", ["to cool it", "to mix it", "to check it"], "Guests turn it to avoid the front, honoring the host."),
+    F("What is the art of mending bowls with gold?", "kintsugi", ["origami", "ikebana", "bonsai"], "Broken bowls are mended by kintsugi."),
+  ]),
+  T('senegal-attaya', 'Senegalese Attaya', [
+    F("Which country is famous for attaya tea gatherings?", "Senegal", ["Kenya", "Egypt", "Nigeria"], "Attaya is a ritual in Senegal."),
+    F("Which Wolof word for hospitality do attaya sessions embody?", "teranga", ["ubuntu", "harambee", "aloha"], "Attaya embodies teranga."),
+    F("What is the first round of attaya like?", "very bitter", ["very sweet", "milky", "cold"], "The first round is very bitter."),
+    F("Which round of attaya is sweetest?", "the third", ["the first", "the second", "none"], "The sweetest is the third."),
+    F("How long can a full attaya session last?", "hours", ["minutes", "days", "seconds"], "A session can take hours."),
+    F("What small vessels is attaya drunk from?", "small glasses", ["mugs", "bowls", "cans"], "It is sipped from small glasses."),
+  ]),
+];

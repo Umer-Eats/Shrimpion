@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('tchaikovsky', 'Pyotr Tchaikovsky', [
+    F("Which Tchaikovsky ballet is a Christmas favorite?", "The Nutcracker", ["Giselle", "Coppélia", "The Firebird"], "The Nutcracker is a Christmas favorite."),
+    F("Which country was Tchaikovsky from?", "Russia", ["Poland", "Ukraine", "Austria"], "Tchaikovsky was from Russia."),
+    F("Which Tchaikovsky ballet features a princess turned into a swan?", "Swan Lake", ["Sleeping Beauty", "Giselle", "La Sylphide"], "In Swan Lake, Odette is turned into a swan."),
+    F("Which overture ends with cannon fire?", "1812 Overture", ["Romeo and Juliet", "Capriccio Italien", "Marche Slave"], "The 1812 Overture ends with cannon fire and bells."),
+    F("Which wealthy widow supported Tchaikovsky for 13 years without meeting him?", "Nadezhda von Meck", ["Catherine the Great", "Anna Pavlova", "Countess Tolstoy"], "Nadezhda von Meck supported him for 13 years, writing over a thousand letters."),
+    F("At which new New York hall's opening did Tchaikovsky conduct in 1891?", "Carnegie Hall", ["Metropolitan Opera", "Lincoln Center", "Radio City"], "Tchaikovsky conducted at the opening of Carnegie Hall in 1891."),
+  ]),
+  T('pink-floyd', 'Pink Floyd', [
+    F("Which Pink Floyd album has a prism on the cover?", "Dark Side of the Moon", ["The Wall", "Animals", "Wish You Were Here"], "The Dark Side of the Moon has a prism splitting light on its cover."),
+    F("Which album includes Another Brick in the Wall?", "The Wall", ["Meddle", "Animals", "The Division Bell"], "Another Brick in the Wall is on The Wall."),
+    F("Which founding member left in 1968?", "Syd Barrett", ["Roger Waters", "David Gilmour", "Nick Mason"], "Syd Barrett left the band in 1968."),
+    F("Which animal floated over Battersea Power Station on the Animals cover?", "a pig", ["a cow", "a sheep", "a dog"], "On the Animals cover, a pig floats over Battersea Power Station."),
+    F("Which 1975 album, with a burning man on its cover, pays tribute to Syd Barrett?", "Wish You Were Here", ["Animals", "Meddle", "Atom Heart Mother"], "Wish You Were Here, from 1975, pays tribute to Syd Barrett."),
+    F("How long did Dark Side of the Moon stay on the Billboard 200?", "over 900 weeks", ["52 weeks", "200 weeks", "500 weeks"], "The album stayed on the Billboard 200 for over 900 weeks."),
+  ]),
+  T('sitar', 'The Sitar', [
+    F("From which country does the sitar come?", "India", ["Turkey", "Iran", "China"], "The sitar comes from India."),
+    F("Which Indian musician made the sitar famous worldwide?", "Ravi Shankar", ["Zakir Hussain", "Ali Akbar Khan", "Bismillah Khan"], "Ravi Shankar made the sitar famous worldwide."),
+    F("Which Beatle learned the sitar from Ravi Shankar?", "George Harrison", ["John Lennon", "Paul McCartney", "Ringo Starr"], "George Harrison studied the sitar with Ravi Shankar."),
+    F("What are the extra strings that ring by themselves called?", "sympathetic strings", ["drones", "frets", "bridges"], "The sitar's sympathetic strings ring on their own when others are played."),
+    F("What is the sitar's resonating chamber made from?", "a gourd", ["a coconut", "a shell", "metal"], "The sitar's body is made from a gourd, dried and hollowed out."),
+    F("What is the melodic framework in Indian classical music called?", "raga", ["tala", "mantra", "gharana"], "Sitar players improvise on a raga."),
+  ]),
+  T('rock-and-roll', 'Rock and Roll', [
+    F("Who was called the King of Rock and Roll?", "Elvis Presley", ["Chuck Berry", "Little Richard", "Buddy Holly"], "Elvis Presley was called the King of Rock and Roll."),
+    F("Which guitarist recorded Johnny B. Goode?", "Chuck Berry", ["Bo Diddley", "Elvis Presley", "Jerry Lee Lewis"], "Chuck Berry recorded Johnny B. Goode in 1958."),
+    F("Which DJ helped popularize the term rock and roll?", "Alan Freed", ["Dick Clark", "Casey Kasem", "Wolfman Jack"], "DJ Alan Freed helped popularize the term rock and roll."),
+    F("Which song by Bill Haley became a huge hit in 1955?", "Rock Around the Clock", ["Hound Dog", "Tutti Frutti", "Great Balls of Fire"], "Rock Around the Clock was a huge hit in 1955."),
+    F("Which plane crash in 1959 became known as the Day the Music Died?", "Buddy Holly's", ["Otis Redding's", "Patsy Cline's", "Jim Croce's"], "The 1959 crash that killed Buddy Holly's group is the Day the Music Died."),
+    F("Which Memphis studio recorded Elvis's first hits?", "Sun Studio", ["Stax", "Chess", "Muscle Shoals"], "Elvis recorded his first hits at Sun Studio in Memphis."),
+  ]),
+  T('grand-ole-opry', 'The Grand Ole Opry', [
+    F("What kind of music is the Grand Ole Opry famous for?", "country", ["jazz", "opera", "rock"], "The Grand Ole Opry is famous for country music."),
+    F("In which city is the Grand Ole Opry?", "Nashville", ["Memphis", "Atlanta", "Dallas"], "The Opry is in Nashville."),
+    F("How did the Opry begin in 1925?", "a radio show", ["a TV show", "a festival", "a church choir"], "The Opry began in 1925 as a radio show."),
+    F("Which famous auditorium was the Opry's home from 1943 to 1974?", "Ryman Auditorium", ["Bridgestone Arena", "Fox Theatre", "Grand Theatre"], "The Ryman Auditorium was the Opry's home from 1943 to 1974."),
+    F("The Ryman is nicknamed the ___ of Country Music. What fills the blank?", "Mother Church", ["Cathedral of Song", "Country Chapel", "Opry Hall"], "The Ryman is nicknamed the Mother Church of Country Music."),
+    F("What piece of the Ryman's stage was moved to the new Opry House?", "a wooden circle", ["the curtain", "the pews", "the piano"], "In 1974, a wooden circle cut from the Ryman's stage was set into the new Opry House."),
+  ]),
+  T('aretha-franklin', 'Aretha Franklin', [
+    F("What was Aretha Franklin's nickname?", "Queen of Soul", ["Queen of Pop", "First Lady of Jazz", "Empress of Blues"], "Aretha Franklin was called the Queen of Soul."),
+    F("Which song by Aretha spells out a word?", "Respect", ["Think", "Natural Woman", "Chain of Fools"], "In Respect, Aretha spells out R-E-S-P-E-C-T."),
+    F("Who originally wrote and recorded Respect?", "Otis Redding", ["Sam Cooke", "Ray Charles", "James Brown"], "Otis Redding wrote and first recorded Respect."),
+    F("Which city did Aretha grow up in?", "Detroit", ["Memphis", "Chicago", "New York"], "Aretha grew up in Detroit."),
+    F("What kind of music did Aretha sing first, in her father's church?", "gospel", ["blues", "jazz", "country"], "Aretha began singing gospel in her father's church."),
+    F("In 1987 Aretha became the first woman in the ___ Hall of Fame. What fills the blank?", "Rock and Roll", ["Country Music", "Gospel Music", "Blues"], "In 1987 she became the first woman inducted into the Rock and Roll Hall of Fame."),
+  ]),
+  T('opera', 'Opera', [
+    F("In which country did opera begin?", "Italy", ["France", "Germany", "Austria"], "Opera began in Italy around 1600."),
+    F("What is a solo song in an opera called?", "aria", ["chorus", "overture", "recitative"], "A solo song in an opera is called an aria."),
+    F("Which famous Sydney building is an opera house?", "Sydney Opera House", ["Royal Albert Hall", "Lincoln Center", "La Scala"], "The Sydney Opera House opened in 1973."),
+    F("What is the text of an opera called?", "libretto", ["score", "script", "lyric"], "The text of an opera is called the libretto."),
+    F("Which famous Milan opera house opened in 1778?", "La Scala", ["La Fenice", "Teatro San Carlo", "Teatro Regio"], "Milan's La Scala opened in 1778."),
+    F("Which opera by Monteverdi, from 1607, is the earliest still often performed?", "L'Orfeo", ["Dafne", "Euridice", "Poppea"], "Monteverdi's L'Orfeo, from 1607, is the earliest opera still regularly staged."),
+  ]),
+];

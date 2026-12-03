@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('vermeer', 'Johannes Vermeer', [
+    F("What does the girl wear in Vermeer's most famous painting?", "a pearl earring", ["a gold necklace", "a diamond ring", "a silver brooch"], "In Vermeer's most famous painting, a girl wears a pearl earring."),
+    F("In which Dutch city did Vermeer live all his life?", "Delft", ["Amsterdam", "Haarlem", "Utrecht"], "Vermeer lived all his life in Delft."),
+    F("Which Vermeer painting shows a woman pouring milk?", "The Milkmaid", ["The Lacemaker", "The Astronomer", "The Geographer"], "In The Milkmaid, a woman pours milk from a jug."),
+    F("Which costly blue pigment, made from lapis lazuli, did Vermeer love?", "ultramarine", ["cobalt", "indigo", "Prussian blue"], "Vermeer used costly ultramarine, ground from lapis lazuli."),
+    F("About how many paintings by Vermeer survive?", "about 35", ["about 5", "about 150", "about 500"], "Only about 35 paintings by Vermeer survive."),
+    F("Which optical device may Vermeer have used to help paint?", "camera obscura", ["telescope", "microscope", "magic lantern"], "Some think Vermeer used a camera obscura to study light."),
+  ]),
+  T('angkor-wat', 'Angkor Wat', [
+    F("In which country is Angkor Wat?", "Cambodia", ["Thailand", "Vietnam", "Laos"], "Angkor Wat is in Cambodia."),
+    F("What kind of building is Angkor Wat?", "temple", ["palace", "fortress", "tomb only"], "Angkor Wat is a vast temple, the largest religious monument on Earth."),
+    F("Which god was Angkor Wat first built for?", "Vishnu", ["Buddha", "Shiva", "Brahma"], "Angkor Wat was first dedicated to Vishnu."),
+    F("Which empire built Angkor Wat?", "Khmer Empire", ["Mughal Empire", "Ming Empire", "Siamese Empire"], "The Khmer Empire built Angkor Wat."),
+    F("Which way does Angkor Wat face, unlike most Khmer temples?", "west", ["east", "north", "south"], "Angkor Wat faces west, toward the setting sun."),
+    F("Which king built Angkor Wat in the 1100s?", "Suryavarman II", ["Jayavarman VII", "Indravarman I", "Yasovarman I"], "King Suryavarman II built Angkor Wat in the 1100s."),
+  ]),
+  T('nikola-tesla', 'Nikola Tesla', [
+    F("Which kind of electric current did Tesla champion?", "alternating current", ["direct current", "static", "lightning"], "Tesla championed alternating current."),
+    F("What does the SI unit named after Tesla measure?", "magnetic field", ["heat", "light", "sound"], "The tesla is the SI unit of magnetic field."),
+    F("Which device invented by Tesla makes huge sparks?", "Tesla coil", ["Faraday cage", "Leyden jar", "Van de Graaff"], "The Tesla coil makes huge electric sparks."),
+    F("In which modern country was Tesla born?", "Croatia", ["Serbia", "Austria", "Hungary"], "Tesla was born in Smiljan, in modern Croatia."),
+    F("Which Long Island tower did Tesla build for wireless power?", "Wardenclyffe", ["Colorado Springs", "Niagara", "Menlo"], "Tesla built Wardenclyffe Tower for wireless power."),
+    F("Which birds did Tesla famously love and feed?", "pigeons", ["sparrows", "crows", "parrots"], "Tesla famously loved and fed pigeons."),
+  ]),
+  T('aztecs', 'The Aztecs', [
+    F("In which modern country did the Aztecs live?", "Mexico", ["Peru", "Guatemala", "Chile"], "The Aztecs lived in what is now Mexico."),
+    F("What was the Aztec capital city?", "Tenochtitlan", ["Cusco", "Tikal", "Chichen Itza"], "The Aztec capital was Tenochtitlan."),
+    F("On what was Tenochtitlan built?", "an island in a lake", ["a mountain", "a desert", "a river delta"], "Tenochtitlan was built on an island in a lake."),
+    F("Which Spanish conquistador conquered the Aztecs?", "Hernán Cortés", ["Francisco Pizarro", "Hernando de Soto", "Juan Ponce"], "Hernán Cortés conquered the Aztecs."),
+    F("Which drink did the Aztecs make from cacao?", "chocolate", ["coffee", "tea", "pulque"], "The Aztecs drank bitter chocolate made from cacao."),
+    F("What were the Aztecs' floating farm plots called?", "chinampas", ["terraces", "milpas", "haciendas"], "The Aztecs farmed on floating chinampas."),
+  ]),
+  T('owls', 'Owls', [
+    F("When are most owls active?", "at night", ["at noon", "in the morning", "never"], "Most owls hunt at night."),
+    F("How far can some owls turn their heads?", "270 degrees", ["90 degrees", "180 degrees", "360 degrees"], "Some owls can turn their heads 270 degrees."),
+    F("What do owls cough up after eating?", "pellets", ["seeds", "stones", "feathers only"], "Owls cough up pellets of bone and fur."),
+    F("Which Greek goddess had an owl as her symbol?", "Athena", ["Artemis", "Hera", "Aphrodite"], "The owl was the symbol of Athena."),
+    F("What makes owls fly almost silently?", "soft-edged feathers", ["small wings", "light bones", "slow speed"], "Their soft-edged feathers muffle the sound of flight."),
+    F("Which owl lives in burrows on the ground?", "burrowing owl", ["snowy owl", "barn owl", "eagle owl"], "The burrowing owl nests underground."),
+  ]),
+  T('sushi', 'Sushi', [
+    F("From which country does sushi come?", "Japan", ["China", "Korea", "Thailand"], "Sushi comes from Japan."),
+    F("What is sliced raw fish served without rice called?", "sashimi", ["nigiri", "maki", "tempura"], "Raw fish without rice is called sashimi."),
+    F("What is the seaweed wrapper on sushi rolls called?", "nori", ["kombu", "wakame", "hijiki"], "Sushi rolls are wrapped in nori."),
+    F("What is the hot green paste served with sushi?", "wasabi", ["miso", "pesto", "matcha"], "Sushi is served with hot green wasabi."),
+    F("What is the pink pickled ginger served with sushi called?", "gari", ["umeboshi", "takuan", "tsukemono"], "The pickled ginger served with sushi is gari."),
+    F("What was sushi originally a way to do?", "preserve fish", ["cook rice", "serve guests", "use leftovers"], "Sushi began as a way to preserve fish in fermented rice."),
+  ]),
+  T('crown-jewels', 'The Crown Jewels', [
+    F("Where are the British Crown Jewels kept?", "Tower of London", ["Buckingham Palace", "Windsor Castle", "Westminster Abbey"], "Today the Crown Jewels are guarded in the Tower of London."),
+    F("Which crown is used to crown British monarchs?", "St Edward's Crown", ["Imperial State Crown", "Crown of Scotland", "Tudor Crown"], "Monarchs are crowned with St Edward's Crown."),
+    F("Which huge diamond is set in the Sovereign's Sceptre?", "Cullinan I", ["Koh-i-Noor", "Hope Diamond", "Regent"], "The Sceptre holds Cullinan I, the Great Star of Africa."),
+    F("Which famous diamond from India is in the Queen Mother's crown?", "Koh-i-Noor", ["Cullinan II", "Hope", "Orlov"], "The Koh-i-Noor is set in the Queen Mother's crown."),
+    F("Who tried to steal the Crown Jewels in 1671?", "Colonel Blood", ["Guy Fawkes", "Dick Turpin", "Jack Sheppard"], "Colonel Blood tried to steal the jewels in 1671."),
+    F("Who had the old Crown Jewels melted down after 1649?", "Oliver Cromwell", ["Charles II", "James I", "William III"], "After Charles I's execution, Oliver Cromwell had the old regalia melted down."),
+  ]),
+];

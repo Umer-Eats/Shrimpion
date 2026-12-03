@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('tamil-words', 'Words from Tamil and Dravidian', [
+    F("Which spicy sauce dish name comes from Tamil kari?", "curry", ["dal", "chutney", "masala"], "Tamil kari gave us curry."),
+    F("Which tied-log boat's name comes from Tamil?", "catamaran", ["canoe", "kayak", "raft"], "A tied-log boat is a catamaran."),
+    F("Which fruit name comes from Tamil mankay?", "mango", ["papaya", "guava", "lychee"], "Tamil mankay became mango."),
+    F("Which word for a pepper water soup comes from Tamil?", "mulligatawny", ["rasam only", "chowder", "gumbo"], "Pepper water became mulligatawny."),
+    F("Which ancient poetry age is Tamil's oldest literature?", "Sangam", ["Vedic", "Mughal", "Gupta"], "Tamil's oldest works are Sangam poems."),
+    F("Which Indian state's main language is Tamil?", "Tamil Nadu", ["Kerala", "Karnataka", "Odisha"], "Tamil is the main language of Tamil Nadu."),
+  ]),
+  T('letter-z', 'The Letter Z', [
+    F("What is the letter Z called in British English?", "zed", ["zee", "zeta", "izzard"], "In Britain it is zed."),
+    F("Which Greek letter did Z come from?", "zeta", ["xi", "sigma", "chi"], "Z came from Greek zeta."),
+    F("Which letter did the Romans drop, then bring back for Greek words?", "Z", ["G", "J", "W"], "The Romans dropped and later restored Z."),
+    F("Which Shakespeare character insults someone as thou whoreson zed?", "Kent", ["Hamlet", "Iago", "Falstaff"], "In King Lear, Kent says it."),
+    F("Which hero signs his work with a Z?", "Zorro", ["Zelda", "Zeus", "Zoro"], "The masked Zorro signs with Z."),
+    F("Which highest-scoring Scrabble letters include Z?", "Q and Z", ["X and J", "K and V", "W and Y"], "Q and Z score 10 points."),
+  ]),
+  T('endangered-languages', 'Endangered Languages', [
+    F("About how many languages are spoken in the world?", "about 7,000", ["about 700", "about 70,000", "about 200"], "There are about 7,000 languages."),
+    F("About what share may vanish by 2100?", "half", ["a tenth", "all", "none"], "Experts fear half may vanish."),
+    F("Which language was revived in Cornwall after dying out?", "Cornish", ["Manx only", "Norn", "Pictish"], "Cornish was revived."),
+    F("Which Isle of Man language was revived from recordings?", "Manx", ["Cornish", "Breton", "Norn"], "Manx was revived."),
+    F("Which Pacific nation has over 800 languages?", "Papua New Guinea", ["India", "Brazil", "China"], "Papua New Guinea has over 800."),
+    F("What is a language with no speakers left called?", "extinct", ["endangered", "dormant only", "frozen"], "A language with none is extinct."),
+  ]),
+  T('accents-dialects', 'Accents and Dialects', [
+    F("What is a dialect?", "a regional variety", ["a new language", "a code", "slang"], "A dialect is a regional variety of a language."),
+    F("Which accent is the old BBC standard?", "Received Pronunciation", ["Cockney", "Scouse", "Geordie"], "The old standard is Received Pronunciation."),
+    F("What is the Liverpool accent called?", "Scouse", ["Brummie", "Geordie", "Mancunian"], "Liverpool speaks Scouse."),
+    F("What is the Newcastle accent called?", "Geordie", ["Scouse", "Cockney", "Brummie"], "Newcastle speaks Geordie."),
+    F("Which famous joke says a language is a dialect with an army and navy?", "Max Weinreich", ["Noam Chomsky", "George Orwell", "Mark Twain"], "Max Weinreich popularized it."),
+    F("Which Pygmalion professor studies accents?", "Henry Higgins", ["Doctor Dolittle", "Professor Plum", "Doctor Watson"], "Henry Higgins studies accents."),
+  ]),
+  T('body-idioms', 'Body-Part Idioms', [
+    F("What does cost an arm and a leg mean?", "very expensive", ["very painful", "very cheap", "very hard"], "It means very expensive."),
+    F("Which idiom means to be nervous before a show?", "cold feet", ["butterflies", "itchy palms", "stiff neck"], "Nerves can give you cold feet."),
+    F("What does break a leg mean to an actor?", "good luck", ["fall down", "quit", "be careful"], "Actors say it for good luck."),
+    F("What does pulling someone's leg mean?", "joking with them", ["helping them", "tripping them", "hurrying them"], "It means joking with them."),
+    F("What does see eye to eye mean?", "agree", ["argue", "stare", "spy"], "To see eye to eye is to agree."),
+    F("Which body part do you keep a stiff one of to stay brave?", "upper lip", ["back", "neck", "jaw"], "Brave Britons keep a stiff upper lip."),
+  ]),
+  T('tok-pisin', 'Tok Pisin and Creoles', [
+    F("Which country speaks Tok Pisin?", "Papua New Guinea", ["Fiji", "Samoa", "Vanuatu"], "Tok Pisin is spoken in Papua New Guinea."),
+    F("What does Tok Pisin mean?", "talk pidgin", ["true talk", "big talk", "island talk"], "Its name means talk pidgin."),
+    F("What is a pidgin that becomes a mother tongue called?", "a creole", ["a dialect", "a jargon", "a code"], "A native pidgin becomes a creole."),
+    F("Which creole is spoken widely in Haiti?", "Haitian Creole", ["Papiamento", "Bislama", "Krio"], "Haiti speaks Haitian Creole."),
+    F("Which Caribbean creole mixes Spanish, Portuguese and Dutch?", "Papiamento", ["Patois", "Gullah", "Sranan"], "Papiamento is spoken in Aruba."),
+    F("Which Tok Pisin word means thank you?", "tenkyu", ["salamat", "merci", "asante"], "Thanks in Tok Pisin is tenkyu."),
+  ]),
+  T('legal-words', 'Legal Words', [
+    F("Which Latin phrase means you must produce the body?", "habeas corpus", ["pro bono", "ad hoc", "in absentia"], "The writ of habeas corpus means produce the body."),
+    F("Which Latin phrase names unpaid legal work for the public good?", "pro bono", ["ad hoc", "de facto", "quid pro quo"], "Free legal help is called pro bono."),
+    F("What do court criers shout, from Old French for hear ye?", "oyez", ["gavel", "verdict", "bailiff"], "Court criers shout oyez."),
+    F("Which word means a true saying, from Latin?", "verdict", ["sentence", "plea", "appeal"], "A verdict is a true saying."),
+    F("Which document is a sworn written statement?", "affidavit", ["subpoena", "writ", "bail"], "A sworn statement is an affidavit."),
+    F("Which word means under penalty, ordering a witness to appear?", "subpoena", ["affidavit", "habeas", "warrant"], "A subpoena orders a witness."),
+  ]),
+];

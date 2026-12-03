@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('womens-world-cup', "The Women's World Cup", [
+    F("In which year was the first Women's World Cup held?", "1991", ["1971", "1981", "2001"], "The first was held in 1991."),
+    F("Which country hosted the first Women's World Cup?", "China", ["USA", "Sweden", "Germany"], "China hosted the first one."),
+    F("Which country has won the most Women's World Cups?", "USA", ["Germany", "Norway", "Japan"], "The USA has won the most Women's World Cups."),
+    F("Which country won the 2023 Women's World Cup?", "Spain", ["England", "USA", "Sweden"], "Spain won in 2023."),
+    F("Which country co-hosted the 2023 tournament with Australia?", "New Zealand", ["Fiji", "Japan", "Indonesia"], "Australia and New Zealand co-hosted."),
+    F("Which Brazilian has scored the most Women's World Cup goals?", "Marta", ["Formiga", "Sissi", "Cristiane"], "Marta has scored the most goals."),
+  ]),
+  T('mia-hamm', 'Mia Hamm', [
+    F("Which sport did Mia Hamm play?", "soccer", ["basketball", "tennis", "softball"], "Mia Hamm played soccer."),
+    F("Which country did Hamm play for?", "USA", ["Canada", "England", "Norway"], "Hamm played for the USA."),
+    F("How many Women's World Cups did Hamm win?", "two", ["one", "three", "four"], "Hamm won two World Cups."),
+    F("How many Olympic golds did Hamm win?", "two", ["one", "three", "none"], "Hamm won two Olympic golds."),
+    F("Which famous 1999 final did Hamm's team win on penalties?", "against China", ["against Brazil", "against Norway", "against Germany"], "They won the 1999 final against China."),
+    F("Which NBA star did Hamm famously compete with in an ad?", "Michael Jordan", ["Kobe Bryant", "Shaquille O'Neal", "LeBron James"], "She competed with Michael Jordan in an ad."),
+  ]),
+  T('open-championship', 'The Open Championship', [
+    F("Which sport is The Open Championship in?", "golf", ["tennis", "cricket", "snooker"], "The Open is a golf major."),
+    F("What makes The Open special among golf majors?", "the oldest", ["the newest", "the shortest", "the richest"], "The Open is the oldest major."),
+    F("What trophy does the Open winner get?", "Claret Jug", ["Green Jacket", "Wanamaker Trophy", "Ryder Cup"], "The winner gets the Claret Jug."),
+    F("Which Scottish course is called the home of golf?", "St Andrews", ["Carnoustie", "Muirfield", "Troon"], "St Andrews is the home of golf."),
+    F("In which year was the first Open held?", "1860", ["1760", "1900", "1950"], "The first Open was held in 1860."),
+    F("What kind of seaside course is The Open always played on?", "links", ["parkland", "desert", "mountain"], "The Open is always played on a links course."),
+  ]),
+  T('kitesurfing', 'Kitesurfing', [
+    F("What pulls a kitesurfer across the water?", "a kite", ["a boat", "a sail", "a motor"], "Kitesurfers are pulled by a kite."),
+    F("What does a kitesurfer stand on?", "a board", ["skis", "a raft", "nothing"], "Kitesurfers stand on a board."),
+    F("What power source does kitesurfing need?", "wind", ["waves", "engine", "current"], "Kitesurfing needs wind."),
+    F("At which Olympics did kitesurfing debut?", "Paris 2024", ["Tokyo 2020", "Rio 2016", "London 2012"], "Kitesurfing debuted at Paris 2024."),
+    F("Which French brothers helped invent inflatable kites?", "the Legaignoux", ["the Montgolfiers", "the Lumières", "the Michelins"], "Inflatable kites came from the Legaignoux brothers."),
+    F("What is a kitesurfing jump with spin called?", "a rotation", ["a hang ten", "a barrel", "a cutback"], "A spinning jump is a rotation."),
+  ]),
+  T('ayrton-senna', 'Ayrton Senna', [
+    F("Which country was Ayrton Senna from?", "Brazil", ["Argentina", "Portugal", "Spain"], "Senna was from Brazil."),
+    F("Which sport did Senna race in?", "Formula One", ["IndyCar", "rally", "MotoGP"], "Senna raced in Formula One."),
+    F("How many F1 world titles did Senna win?", "three", ["one", "five", "seven"], "Senna won three world titles."),
+    F("Who was Senna's great rival?", "Alain Prost", ["Nigel Mansell", "Nelson Piquet", "Michael Schumacher"], "Alain Prost was his great rival."),
+    F("Which team did Senna win titles with?", "McLaren", ["Ferrari", "Williams", "Lotus"], "Senna won titles with McLaren."),
+    F("At which Italian circuit did Senna die in 1994?", "Imola", ["Monza", "Mugello", "Misano"], "Senna died at Imola in 1994."),
+  ]),
+  T('long-jump', 'The Long Jump', [
+    F("Into what do long jumpers land?", "a sand pit", ["water", "a mat", "grass"], "Long jumpers land in a sand pit."),
+    F("What happens if you step over the board?", "a foul", ["a bonus", "nothing", "a restart"], "Stepping over the board is a foul."),
+    F("Whose 1968 jump of 8.90 m stunned the world?", "Bob Beamon", ["Carl Lewis", "Jesse Owens", "Mike Powell"], "Bob Beamon jumped 8.90 m in 1968."),
+    F("Who holds the men's long jump world record?", "Mike Powell", ["Bob Beamon", "Carl Lewis", "Ivan Pedroso"], "Mike Powell holds the record."),
+    F("In which city did Beamon set his record?", "Mexico City", ["Rome", "Tokyo", "Munich"], "Beamon jumped in Mexico City."),
+    F("Why did thin air help Beamon?", "high altitude", ["strong wind", "cold weather", "soft sand"], "The high altitude helped him."),
+  ]),
+  T('pickleball', 'Pickleball', [
+    F("Which country invented pickleball?", "USA", ["Canada", "UK", "Australia"], "Pickleball was invented in the USA."),
+    F("In which year was pickleball invented?", "1965", ["1925", "1985", "2005"], "Pickleball was invented in 1965."),
+    F("What kind of ball is used in pickleball?", "plastic with holes", ["felt-covered rubber", "feathered cork", "solid leather"], "It uses a ball of plastic with holes."),
+    F("What is the no-volley zone near the net called?", "the kitchen", ["the pit", "the box", "the moat"], "The no-volley zone is the kitchen."),
+    F("What do players hit the ball with?", "paddles", ["rackets", "bats", "hands"], "Players hit with paddles."),
+    F("Which US state named pickleball its official sport?", "Washington", ["Florida", "Texas", "Arizona"], "Washington named it the official sport."),
+  ]),
+];

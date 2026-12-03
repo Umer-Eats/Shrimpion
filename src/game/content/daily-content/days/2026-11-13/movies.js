@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('saving-private-ryan', 'Saving Private Ryan', [
+    F("Who directed Saving Private Ryan?", "Steven Spielberg", ["Clint Eastwood", "Oliver Stone", "Ridley Scott"], "Steven Spielberg directed it."),
+    F("Which actor played Captain Miller?", "Tom Hanks", ["Matt Damon", "Tom Sizemore", "Edward Burns"], "Tom Hanks played Captain Miller."),
+    F("Which actor played Private Ryan?", "Matt Damon", ["Ben Affleck", "Vin Diesel", "Barry Pepper"], "Matt Damon played Private Ryan."),
+    F("Which D-Day beach is shown in the opening?", "Omaha Beach", ["Utah Beach", "Juno Beach", "Gold Beach"], "The opening shows Omaha Beach."),
+    F("Why is Ryan being rescued?", "his brothers died", ["he is a general", "he has secrets", "he is sick"], "He is rescued because his brothers died."),
+    F("Which war is the film set in?", "World War II", ["World War I", "Vietnam War", "Korean War"], "The film is set in World War II."),
+  ]),
+  T('ang-lee', 'Ang Lee', [
+    F("Where was Ang Lee born?", "Taiwan", ["China", "Hong Kong", "Japan"], "Ang Lee was born in Taiwan."),
+    F("Which Ang Lee film is about two cowboys in love?", "Brokeback Mountain", ["Lust, Caution", "Hulk", "Taking Woodstock"], "Brokeback Mountain is about two cowboys."),
+    F("Which Ang Lee film follows a boy and a tiger on a lifeboat?", "Life of Pi", ["Cast Away", "The Jungle Book", "Kon-Tiki"], "Life of Pi follows a boy and a tiger."),
+    F("How many Best Director Oscars has Ang Lee won?", "two", ["one", "three", "none"], "Ang Lee has won two Best Director Oscars."),
+    F("Which Jane Austen novel did Ang Lee film in 1995?", "Sense and Sensibility", ["Emma", "Persuasion", "Pride and Prejudice"], "He filmed Sense and Sensibility."),
+    F("Which superhero film did Ang Lee direct in 2003?", "Hulk", ["Spider-Man", "X-Men", "Daredevil"], "Ang Lee directed Hulk in 2003."),
+  ]),
+  T('sidney-poitier', 'Sidney Poitier', [
+    F("What was Poitier the first Black man to win?", "Best Actor Oscar", ["Grammy", "Nobel Prize", "Tony"], "Poitier was the first Black man to win the Best Actor Oscar."),
+    F("For which film did Poitier win his Oscar?", "Lilies of the Field", ["In the Heat of the Night", "To Sir, with Love", "The Defiant Ones"], "He won for Lilies of the Field."),
+    F("Which detective says They call me Mister Tibbs?", "Virgil Tibbs", ["Shaft", "Columbo", "Harry Callahan"], "Poitier's Virgil Tibbs says it."),
+    F("In Guess Who's Coming to Dinner, whom does Poitier's doctor meet?", "his fiancée's parents", ["his boss", "his twin", "a ghost"], "He meets his fiancée's parents over dinner."),
+    F("Which island nation did Poitier grow up in?", "the Bahamas", ["Jamaica", "Cuba", "Haiti"], "Poitier grew up in the Bahamas."),
+    F("In which film is Poitier a teacher in a London school?", "To Sir, with Love", ["Dead Poets Society", "Lean on Me", "Stand and Deliver"], "He plays a teacher in To Sir, with Love."),
+  ]),
+  T('top-gun', 'Top Gun', [
+    F("Which actor played Maverick?", "Tom Cruise", ["Val Kilmer", "Brad Pitt", "Tom Hanks"], "Tom Cruise played Maverick."),
+    F("What does Maverick fly?", "fighter jets", ["helicopters", "airliners", "spaceships"], "Maverick flies fighter jets."),
+    F("What is Val Kilmer's character called?", "Iceman", ["Goose", "Viper", "Jester"], "Val Kilmer plays Iceman."),
+    F("Who is Maverick's best friend and radar officer?", "Goose", ["Iceman", "Rooster", "Hangman"], "Goose is Maverick's best friend."),
+    F("Which song by Kenny Loggins opens Top Gun?", "Danger Zone", ["Footloose", "Highway to Hell", "Take My Breath Away"], "Danger Zone opens the film."),
+    F("Which 2022 sequel followed Top Gun?", "Top Gun: Maverick", ["Top Gun 2", "Iceman Returns", "Danger Zone"], "Top Gun: Maverick followed in 2022."),
+  ]),
+  T('fantasia', 'Fantasia', [
+    F("Which studio made Fantasia?", "Disney", ["Pixar", "Warner Bros.", "DreamWorks"], "Disney made Fantasia in 1940."),
+    F("What does Fantasia set to animation?", "classical music", ["pop songs", "poems", "news"], "Fantasia sets classical music to animation."),
+    F("Which character plays the Sorcerer's Apprentice?", "Mickey Mouse", ["Donald Duck", "Goofy", "Pluto"], "Mickey Mouse plays the apprentice."),
+    F("What does Mickey enchant to carry water?", "a broom", ["a bucket", "a mop", "a chair"], "Mickey enchants a broom."),
+    F("Which conductor appears in Fantasia?", "Leopold Stokowski", ["Leonard Bernstein", "Arturo Toscanini", "Herbert von Karajan"], "Leopold Stokowski appears and conducts."),
+    F("Which mountain-top demon appears in Fantasia's finale?", "Chernabog", ["Hades", "Maleficent", "Jafar"], "Chernabog appears on Bald Mountain."),
+  ]),
+  T('crouching-tiger', 'Crouching Tiger, Hidden Dragon', [
+    F("Which Taiwanese-born director made Crouching Tiger?", "Ang Lee", ["Zhang Yimou", "John Woo", "Wong Kar-wai"], "Ang Lee directed it."),
+    F("Which language is the film in?", "Mandarin", ["Cantonese", "Japanese", "Korean"], "The film is in Mandarin."),
+    F("What kind of film is Crouching Tiger?", "wuxia", ["western", "musical", "horror"], "It is a wuxia martial arts film."),
+    F("What is the stolen sword called?", "Green Destiny", ["Excalibur", "Red Phoenix", "Jade Dragon"], "The stolen sword is the Green Destiny."),
+    F("Which actress played Yu Shu Lien?", "Michelle Yeoh", ["Zhang Ziyi", "Gong Li", "Maggie Cheung"], "Michelle Yeoh played Yu Shu Lien."),
+    F("Where does the famous fight take place in the trees?", "a bamboo forest", ["a pine forest", "a jungle", "an orchard"], "The fight takes place in a bamboo forest."),
+  ]),
+  T('drive-ins', 'Drive-In Theaters', [
+    F("Where do you watch a movie at a drive-in?", "in your car", ["on a boat", "on a plane", "at home"], "At a drive-in, you watch in your car."),
+    F("In which country did drive-ins begin?", "USA", ["Canada", "UK", "Australia"], "Drive-ins began in the USA."),
+    F("In which US state did the first drive-in open in 1933?", "New Jersey", ["California", "Texas", "Florida"], "The first drive-in opened in New Jersey."),
+    F("Who opened the first drive-in?", "Richard Hollingshead", ["Walt Disney", "Henry Ford", "Thomas Edison"], "Richard Hollingshead opened it."),
+    F("How do modern drive-ins send sound to cars?", "FM radio", ["loud speakers", "phones", "headsets"], "They send sound over FM radio."),
+    F("In which decade were drive-ins most popular?", "1950s", ["1920s", "1980s", "2000s"], "They were most popular in the 1950s."),
+  ]),
+];

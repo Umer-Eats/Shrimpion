@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('sunset-boulevard', 'Sunset Boulevard', [
+    F("Which faded silent star does Gloria Swanson play in Sunset Boulevard?", "Norma Desmond", ["Margo Channing", "Blanche DuBois", "Mildred Pierce"], "Gloria Swanson plays Norma Desmond."),
+    F("Who directed Sunset Boulevard in 1950?", "Billy Wilder", ["John Huston", "Howard Hawks", "George Cukor"], "Billy Wilder directed the Hollywood noir in 1950."),
+    F("Who narrates the film, though he is already dead?", "the screenwriter Joe", ["the butler", "the director", "the starlet"], "It is narrated by the screenwriter Joe from a pool."),
+    F("Which line ends the film?", "ready for my close-up", ["here's looking at you", "frankly my dear", "rosebud"], "Norma says she is ready for my close-up."),
+    F("Which pet does Norma hold a funeral for?", "a chimpanzee", ["a dog", "a parrot", "a cat"], "She holds a funeral for a chimpanzee."),
+    F("Which real silent director plays the butler Max?", "Erich von Stroheim", ["Cecil B. DeMille", "D. W. Griffith", "Buster Keaton"], "Erich von Stroheim plays Max."),
+  ]),
+  T('zhang-yimou', 'Zhang Yimou', [
+    F("Which country is director Zhang Yimou from?", "China", ["Japan", "Korea", "Taiwan"], "Zhang Yimou is from China."),
+    F("Which colorful 2002 martial arts film did Zhang direct?", "Hero", ["Crouching Tiger", "Kung Fu Hustle", "Ip Man"], "Zhang directed Hero in 2002."),
+    F("Which Olympic opening ceremony did Zhang stage?", "Beijing 2008", ["Tokyo 2020", "London 2012", "Sydney 2000"], "He staged Beijing 2008's opening."),
+    F("Which actress starred in many of his early films?", "Gong Li", ["Zhang Ziyi", "Michelle Yeoh", "Maggie Cheung"], "Gong Li starred in his early films."),
+    F("Which Zhang film is about a concubine and red lanterns?", "Raise the Red Lantern", ["Red Sorghum", "Ju Dou", "To Live"], "Raise the Red Lantern follows a young concubine."),
+    F("What was Zhang's first job in film?", "cinematographer", ["actor", "editor", "composer"], "He began as a cinematographer."),
+  ]),
+  T('gene-kelly', 'Gene Kelly', [
+    F("Which 1952 musical has Gene Kelly dancing in a downpour?", "Singin' in the Rain", ["An American in Paris", "On the Town", "Brigadoon"], "He dances in a downpour in Singin' in the Rain."),
+    F("What does Kelly swing around in the famous rain dance?", "a lamppost", ["a chair", "a mop", "a cane"], "Kelly swings around a lamppost."),
+    F("Which cartoon mouse danced with Kelly in Anchors Aweigh?", "Jerry", ["Mickey", "Mighty", "Speedy"], "He danced with Jerry the mouse."),
+    F("Which city is the setting of An American in Paris?", "Paris", ["Rome", "Vienna", "London"], "Kelly paints and dances in Paris."),
+    F("What illness did Kelly have while filming the rain dance?", "a fever", ["a broken leg", "the flu shot", "a cold sore"], "He reportedly danced with a fever."),
+    F("Which dance style was Kelly famous for mixing with ballet?", "tap", ["salsa", "tango", "waltz"], "Kelly mixed tap with ballet."),
+  ]),
+  T('spider-man-film', 'Spider-Man on Film', [
+    F("Who played Spider-Man in Sam Raimi's 2002 film?", "Tobey Maguire", ["Andrew Garfield", "Tom Holland", "Jake Gyllenhaal"], "Tobey Maguire played him in 2002."),
+    F("Which famous line does Uncle Ben teach?", "great responsibility", ["with great speed", "never give up", "be yourself"], "Great power comes with great responsibility."),
+    F("Which villain throws pumpkin bombs?", "Green Goblin", ["Venom", "Doc Ock", "Sandman"], "The Green Goblin throws pumpkin bombs."),
+    F("Which 2018 animated film follows Miles Morales?", "Into the Spider-Verse", ["Homecoming", "No Way Home", "Far From Home"], "Miles stars in Into the Spider-Verse."),
+    F("Which villain has four mechanical arms?", "Doctor Octopus", ["Electro", "Vulture", "Lizard"], "Doctor Octopus has four metal arms."),
+    F("Which actor plays Spider-Man in the Avengers films?", "Tom Holland", ["Tobey Maguire", "Andrew Garfield", "Chris Evans"], "Tom Holland plays him with the Avengers."),
+  ]),
+  T('kung-fu-panda', 'Kung Fu Panda', [
+    F("What is the panda hero of Kung Fu Panda called?", "Po", ["Tai Lung", "Shifu", "Oogway"], "The panda hero is Po."),
+    F("What is Po's adoptive father's business?", "noodle shop", ["bakery", "tea house", "dojo"], "His goose father runs a noodle shop."),
+    F("Which animal is Master Shifu?", "red panda", ["raccoon", "fox", "monkey"], "Master Shifu is a red panda."),
+    F("Which actor voices Po?", "Jack Black", ["Seth Rogen", "Jim Carrey", "Adam Sandler"], "Jack Black voices Po."),
+    F("What is the title Po is chosen for?", "Dragon Warrior", ["Kung Fu Master", "Jade Emperor", "Furious Five"], "Po is named the Dragon Warrior."),
+    F("What blank item is the Dragon Scroll revealed to be?", "a mirror", ["a map", "a poem", "a recipe"], "The scroll acts as a mirror."),
+  ]),
+  T('muybridge', 'Eadweard Muybridge', [
+    F("Which animal did Muybridge photograph to settle a bet?", "a galloping horse", ["a flying bird", "a running dog", "a jumping cat"], "He photographed a galloping horse."),
+    F("What did the photos prove about a horse's hooves?", "all off the ground", ["always one down", "two always down", "they never lift"], "At one moment, all off the ground."),
+    F("Which railroad baron hired Muybridge?", "Leland Stanford", ["Cornelius Vanderbilt", "John D. Rockefeller", "Andrew Carnegie"], "Leland Stanford hired him."),
+    F("What did Muybridge use to trigger a row of cameras?", "tripwires", ["a timer", "a button", "a whistle"], "The horse broke tripwires that set off each camera."),
+    F("Which device did he invent to project moving images?", "zoopraxiscope", ["kinetoscope", "zoetrope", "magic lantern"], "He projected with the zoopraxiscope."),
+    F("Which country was Muybridge born in?", "England", ["USA", "France", "Germany"], "He was born in England."),
+  ]),
+  T('kuleshov-effect', 'The Kuleshov Effect', [
+    F("Which country was filmmaker Lev Kuleshov from?", "Russia", ["Poland", "Germany", "France"], "Lev Kuleshov was from Russia."),
+    F("What film skill does the Kuleshov effect show?", "editing", ["lighting", "sound", "costume"], "It shows the power of editing."),
+    F("In the test, what stayed the same in every shot?", "an actor's face", ["the music", "the set", "the camera"], "The same blank, an actor's face, was used."),
+    F("Which food shot made viewers think the man looked hungry?", "a bowl of soup", ["a cake", "an apple", "bread"], "Paired with a bowl of soup, he seemed hungry."),
+    F("Which shot made him seem sad?", "a child's coffin", ["a rainstorm", "a train", "a sunset"], "Paired with a child's coffin, he seemed sad."),
+    F("Which British director loved explaining this effect?", "Alfred Hitchcock", ["David Lean", "Ridley Scott", "Charlie Chaplin"], "Alfred Hitchcock often explained it."),
+  ]),
+];

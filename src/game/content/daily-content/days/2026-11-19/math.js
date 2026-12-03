@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('vectors', 'Vectors', [
+    F("What two things does a vector have?", "size and direction", ["color and shape", "mass and age", "length only"], "A vector has size and direction."),
+    F("What is a quantity with size but no direction called?", "a scalar", ["a vector", "a tensor", "a matrix"], "Temperature is a scalar."),
+    F("Which is a vector: speed or velocity?", "velocity", ["speed", "both", "neither"], "Speed with direction is velocity."),
+    F("What is a vector usually drawn as?", "an arrow", ["a circle", "a dot", "a square"], "A vector is drawn as an arrow."),
+    F("Which rule adds vectors tip to tail?", "triangle rule", ["square rule", "circle rule", "zigzag rule"], "Tip to tail is the triangle rule."),
+    F("Which physicist helped develop modern vector notation?", "Josiah Gibbs", ["Isaac Newton", "Galileo", "Kepler"], "Josiah Gibbs helped develop it."),
+  ]),
+  T('liu-hui', 'Liu Hui', [
+    F("Which country was mathematician Liu Hui from?", "China", ["Japan", "India", "Korea"], "Liu Hui lived in China."),
+    F("In which century did Liu Hui work?", "3rd century", ["10th century", "15th century", "1st century BC"], "He worked in the 3rd century."),
+    F("Which shapes did Liu Hui fit in a circle to estimate pi?", "polygons", ["squares only", "triangles only", "stars"], "He inscribed polygons in a circle."),
+    F("How many sides did his biggest polygon have?", "3,072", ["12", "96", "360"], "His polygon reached 3,072 sides."),
+    F("Which island-measuring work did Liu Hui write?", "Sea Island Manual", ["Zhoubi Suanjing", "Suanshu Shu", "Nine Chapters"], "He wrote the Sea Island Manual."),
+    F("What did his manual teach measuring from afar?", "heights and distances", ["weights", "time", "money"], "It taught heights and distances."),
+  ]),
+  T('von-neumann', 'John von Neumann', [
+    F("Which city was John von Neumann born in?", "Budapest", ["Vienna", "Prague", "Berlin"], "He was born in Budapest."),
+    F("Which computer design is named after him?", "von Neumann design", ["Turing machine", "Harvard design", "Babbage engine"], "Most computers use the von Neumann design."),
+    F("Which field did he found with Oskar Morgenstern?", "game theory", ["topology", "set theory", "statistics"], "They founded game theory."),
+    F("Which wartime project did von Neumann work on?", "Manhattan Project", ["Bletchley Park", "Apollo", "Enigma"], "He worked on the Manhattan Project."),
+    F("Which kind of machines that copy themselves did he imagine?", "self-replicating", ["self-driving", "self-cleaning", "self-cooling"], "He imagined self-replicating machines."),
+    F("Which party trick was von Neumann known for as a boy?", "dividing big numbers", ["juggling", "magic tricks", "singing"], "He was dividing big numbers in his head at six."),
+  ]),
+  T('gamblers-fallacy', "The Gambler's Fallacy", [
+    F("After five heads, what are the odds of tails on a fair coin?", "50 percent", ["higher", "lower", "zero"], "Each flip is still 50 percent."),
+    F("Which casino gave its name to the fallacy in 1913?", "Monte Carlo", ["Las Vegas", "Macau", "Atlantic City"], "At Monte Carlo, one color came up 26 times."),
+    F("What color came up 26 times in a row?", "black", ["red", "green", "white"], "The roulette ball landed on black 26 times."),
+    F("What are fair coin flips called because they don't affect each other?", "independent", ["linked", "dependent", "biased"], "Flips are independent events."),
+    F("What is the opposite belief that streaks will continue?", "hot hand", ["cold feet", "lucky charm", "rabbit's foot"], "Believing streaks continue is the hot hand."),
+    F("Which game's wheel was involved in the 1913 streak?", "roulette", ["craps", "poker", "baccarat"], "It happened at roulette."),
+  ]),
+  T('counting-rods', 'Counting Rods', [
+    F("What were counting rods often made of?", "bamboo", ["iron", "glass", "stone"], "Counting rods were often bamboo."),
+    F("Which color rods stood for positive numbers?", "red", ["black", "white", "blue"], "Positive rods were red."),
+    F("Which color rods stood for negative numbers?", "black", ["red", "green", "gold"], "Negative rods were black."),
+    F("What did an empty space on the board mean?", "zero", ["ten", "one", "error"], "An empty space meant zero."),
+    F("What kind of number system did rods use?", "place value", ["Roman", "tally only", "binary"], "Rods used place value."),
+    F("Which device later replaced counting rods in China?", "the abacus", ["the slide rule", "the calculator", "paper"], "Over time, the abacus replaced them."),
+  ]),
+  T('origami-math', 'Origami Mathematics', [
+    F("Which task, impossible with ruler and compass, can folding do?", "angle trisection", ["bisection", "a square", "a circle"], "Folding allows angle trisection."),
+    F("Which space telescope's mirror folds like origami?", "James Webb", ["Hubble", "Kepler", "Spitzer"], "The James Webb mirror folds up."),
+    F("Which Japanese fold packs maps and solar panels?", "Miura fold", ["crane fold", "boat fold", "fan fold"], "The Miura fold packs solar panels."),
+    F("How many times can you fold paper in half, the myth says?", "seven", ["three", "twelve", "a hundred"], "The myth says seven, but it was beaten."),
+    F("Which student folded paper 12 times in 2002?", "Britney Gallivan", ["Erik Demaine", "Robert Lang", "Tomoko Fuse"], "Britney Gallivan folded it 12 times."),
+    F("Which MIT mathematician studies folding?", "Erik Demaine", ["Andrew Wiles", "Terence Tao", "Grigori Perelman"], "Erik Demaine studies folding."),
+  ]),
+  T('transcendental-numbers', 'Transcendental Numbers', [
+    F("What is a number that solves no integer polynomial called?", "transcendental", ["rational", "prime", "even"], "Such a number is transcendental."),
+    F("Who proved e transcendental in 1873?", "Charles Hermite", ["Georg Cantor", "Leonhard Euler", "Carl Gauss"], "Charles Hermite proved it."),
+    F("Who proved π transcendental in 1882?", "Ferdinand Lindemann", ["Georg Cantor", "David Hilbert", "Carl Gauss"], "Ferdinand Lindemann proved it."),
+    F("Which old puzzle did π's transcendence settle?", "squaring the circle", ["the bridges", "four colors", "Fermat's theorem"], "It proved squaring the circle impossible."),
+    F("Who built the first known transcendental number?", "Joseph Liouville", ["Leonhard Euler", "Isaac Newton", "Euclid"], "Joseph Liouville built one in 1844."),
+    F("Are most real numbers transcendental?", "yes, almost all", ["no, few", "none are", "half"], "Cantor showed yes, almost all are."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('debussy', 'Claude Debussy', [
+    F("Which country was Claude Debussy from?", "France", ["Italy", "Germany", "Belgium"], "Claude Debussy was from France."),
+    F("Which dreamy Debussy piano piece is named after moonlight?", "Clair de Lune", ["Für Elise", "Moonlight Sonata", "Gymnopédie"], "Debussy's Clair de Lune means moonlight."),
+    F("Which art style is Debussy's music often linked to?", "Impressionism", ["Cubism", "Baroque", "Realism"], "Debussy's music is linked to Impressionism."),
+    F("Which piece describes the sea in three parts?", "La Mer", ["Images", "Nocturnes", "Jeux"], "Debussy's La Mer describes the sea."),
+    F("Which Debussy work is about a faun's afternoon?", "Prélude à l'après-midi", ["Pelléas", "Children's Corner", "Estampes"], "His Prélude à l'après-midi d'un faune is about a faun."),
+    F("Which Debussy piano suite was written for his daughter?", "Children's Corner", ["Suite bergamasque", "Estampes", "Images"], "Children's Corner was written for his daughter."),
+  ]),
+  T('beach-boys', 'The Beach Boys', [
+    F("Which US state are the Beach Boys from?", "California", ["Florida", "Hawaii", "Texas"], "The Beach Boys are from California."),
+    F("Which sport do many Beach Boys songs celebrate?", "surfing", ["skiing", "golf", "tennis"], "Many of their songs celebrate surfing."),
+    F("Which Beach Boys album from 1966 is a classic?", "Pet Sounds", ["Surfin' Safari", "Smiley Smile", "Holland"], "Pet Sounds is a classic 1966 album."),
+    F("Which Beach Boys song is a pocket symphony?", "Good Vibrations", ["Surfin' USA", "Kokomo", "Barbara Ann"], "Good Vibrations was called a pocket symphony."),
+    F("Who was the Beach Boys' musical genius?", "Brian Wilson", ["Mike Love", "Al Jardine", "Bruce Johnston"], "Brian Wilson was the band's musical genius."),
+    F("Which electronic instrument features in Good Vibrations?", "Electro-Theremin", ["Moog", "Mellotron", "Clavinet"], "An Electro-Theremin features in Good Vibrations."),
+  ]),
+  T('oboe', 'The Oboe', [
+    F("What kind of instrument is the oboe?", "woodwind", ["brass", "string", "percussion"], "The oboe is a woodwind."),
+    F("How many reeds does an oboe use?", "two", ["one", "none", "three"], "The oboe uses a double reed, two reeds."),
+    F("Which instrument tunes the orchestra?", "oboe", ["violin", "flute", "piano"], "Orchestras tune to the oboe's A."),
+    F("Which note does the oboe play to tune the orchestra?", "A", ["C", "G", "E"], "The oboe plays an A to tune the orchestra."),
+    F("Which animal does the oboe play in Peter and the Wolf?", "the duck", ["the bird", "the cat", "the wolf"], "In Peter and the Wolf, the oboe is the duck."),
+    F("What is the lower relative of the oboe called?", "cor anglais", ["bassoon", "clarinet", "piccolo"], "The cor anglais is the oboe's lower relative."),
+  ]),
+  T('flamenco', 'Flamenco', [
+    F("Which country is flamenco from?", "Spain", ["Mexico", "Portugal", "Argentina"], "Flamenco is from Spain."),
+    F("Which Spanish region is flamenco's heartland?", "Andalusia", ["Catalonia", "Galicia", "Basque Country"], "Andalusia is flamenco's heartland."),
+    F("Which people helped create flamenco?", "Romani", ["Basques", "Celts", "Moors only"], "Romani people helped create flamenco."),
+    F("What are the castanets of flamenco played with?", "the fingers", ["sticks", "feet", "mouth"], "Castanets are played with the fingers."),
+    F("What is the rhythmic hand clapping in flamenco called?", "palmas", ["olé", "zapateado", "jaleo"], "The hand clapping is called palmas."),
+    F("Which guitarist made flamenco guitar world-famous?", "Paco de Lucía", ["Andrés Segovia", "Carlos Santana", "Django Reinhardt"], "Paco de Lucía made flamenco guitar famous."),
+  ]),
+  T('brit-awards', 'The Brit Awards', [
+    F("In which country are the Brit Awards held?", "United Kingdom", ["USA", "Ireland", "Australia"], "The Brit Awards are held in the United Kingdom."),
+    F("What kind of awards are the Brits?", "music awards", ["film awards", "TV awards", "book awards"], "The Brits are music awards."),
+    F("In which year were the Brit Awards first held?", "1977", ["1957", "1987", "1997"], "The Brits were first held in 1977."),
+    F("Which London arena has hosted the Brits since 2011?", "O2 Arena", ["Wembley Arena", "Royal Albert Hall", "Earls Court"], "The Brits are held at London's O2 Arena."),
+    F("Who has won the most Brit Awards?", "Robbie Williams", ["Adele", "Elton John", "Harry Styles"], "Robbie Williams has won the most Brits."),
+    F("Which Pulp singer invaded Michael Jackson's 1996 Brits performance?", "Jarvis Cocker", ["Liam Gallagher", "Damon Albarn", "Brett Anderson"], "Jarvis Cocker invaded the stage in 1996."),
+  ]),
+  T('stevie-wonder', 'Stevie Wonder', [
+    F("Which instrument is Stevie Wonder famous for besides keys?", "harmonica", ["trumpet", "violin", "drums"], "Stevie Wonder plays harmonica."),
+    F("Which record label signed Stevie Wonder at 11?", "Motown", ["Atlantic", "Stax", "Columbia"], "Motown signed Stevie Wonder at 11."),
+    F("Which 1972 Stevie Wonder hit warns about broken mirrors?", "Superstition", ["Sir Duke", "Isn't She Lovely", "Higher Ground"], "His hit Superstition warns about broken mirrors and ladders."),
+    F("Which Stevie Wonder song celebrates his baby daughter?", "Isn't She Lovely", ["My Cherie Amour", "Sir Duke", "I Just Called"], "Isn't She Lovely celebrates his daughter."),
+    F("Whose birthday did Stevie campaign to make a holiday?", "Martin Luther King Jr.", ["Abraham Lincoln", "John F. Kennedy", "Malcolm X"], "Stevie campaigned for Martin Luther King Jr. Day."),
+    F("How many Grammy Awards has Stevie Wonder won?", "25", ["5", "12", "40"], "Stevie Wonder has won 25 Grammys."),
+  ]),
+  T('auto-tune', 'Auto-Tune', [
+    F("What does Auto-Tune correct?", "pitch", ["tempo", "volume", "lyrics"], "Auto-Tune corrects pitch."),
+    F("Which Cher song made Auto-Tune famous in 1998?", "Believe", ["Strong Enough", "If I Could Turn Back Time", "Gypsys"], "Cher's Believe made Auto-Tune famous."),
+    F("Which industry did Auto-Tune's inventor first work in?", "oil", ["film", "banking", "space"], "Its inventor first worked in the oil industry."),
+    F("Who invented Auto-Tune?", "Andy Hildebrand", ["Robert Moog", "Ray Dolby", "Les Paul"], "Andy Hildebrand invented Auto-Tune."),
+    F("Which rapper made heavy Auto-Tune his trademark?", "T-Pain", ["Eminem", "Jay-Z", "Nas"], "T-Pain made Auto-Tune his trademark."),
+    F("Which effect sounds like a robotic voice?", "vocoder", ["reverb", "echo", "chorus"], "A vocoder makes a robotic voice."),
+  ]),
+];

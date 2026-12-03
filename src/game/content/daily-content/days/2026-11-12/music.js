@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('stravinsky', 'Igor Stravinsky', [
+    F("Which country was Igor Stravinsky born in?", "Russia", ["Poland", "Germany", "Austria"], "Stravinsky was born in Russia."),
+    F("Which Stravinsky ballet caused a riot in Paris in 1913?", "The Rite of Spring", ["Swan Lake", "Giselle", "Coppélia"], "The Rite of Spring caused a riot in 1913."),
+    F("Which Stravinsky ballet features a magical glowing bird?", "The Firebird", ["Petrushka", "Apollo", "Orpheus"], "The Firebird features a magical bird."),
+    F("Which Stravinsky ballet is about a puppet who comes to life?", "Petrushka", ["Pulcinella", "Jeu de cartes", "Agon"], "Petrushka is about a puppet."),
+    F("Which impresario's Ballets Russes staged Stravinsky's ballets?", "Sergei Diaghilev", ["George Balanchine", "Vaslav Nijinsky", "Marius Petipa"], "Sergei Diaghilev staged them."),
+    F("Which Disney film used The Rite of Spring for dinosaurs?", "Fantasia", ["Dumbo", "Bambi", "Pinocchio"], "Disney's Fantasia used it for dinosaurs."),
+  ]),
+  T('the-who', 'The Who', [
+    F("Which country are The Who from?", "England", ["USA", "Ireland", "Australia"], "The Who are from England."),
+    F("Which guitarist smashed guitars on stage?", "Pete Townshend", ["Eric Clapton", "Jimmy Page", "Keith Richards"], "Pete Townshend smashed guitars on stage."),
+    F("Which Who rock opera is about a deaf, dumb and blind boy?", "Tommy", ["Quadrophenia", "Who's Next", "A Quick One"], "Tommy is about a deaf, dumb and blind boy."),
+    F("Which Who song says I hope I die before I get old?", "My Generation", ["Baba O'Riley", "Pinball Wizard", "Substitute"], "My Generation says it."),
+    F("Who was The Who's wild drummer?", "Keith Moon", ["Ringo Starr", "John Bonham", "Charlie Watts"], "Keith Moon was the wild drummer."),
+    F("Which Who song is often mistakenly called Teenage Wasteland?", "Baba O'Riley", ["Won't Get Fooled Again", "Who Are You", "I Can See for Miles"], "Baba O'Riley is often called Teenage Wasteland."),
+  ]),
+  T('steelpan', 'The Steelpan', [
+    F("Which country invented the steelpan?", "Trinidad and Tobago", ["Jamaica", "Cuba", "Barbados"], "The steelpan was invented in Trinidad and Tobago."),
+    F("What were the first steelpans made from?", "oil drums", ["car doors", "pots", "cans"], "The first steelpans were made from oil drums."),
+    F("What is a steelpan band called?", "steel band", ["brass band", "pipe band", "jazz band"], "A steelpan group is a steel band."),
+    F("Which festival features steelpan competitions?", "Carnival", ["Diwali", "Halloween", "Easter"], "Carnival features steelpan competitions."),
+    F("What is the big Trinidad steelpan competition called?", "Panorama", ["Calypso Cup", "Soca Fest", "Drum Off"], "The big competition is Panorama."),
+    F("In which century was the steelpan invented?", "20th century", ["18th century", "19th century", "21st century"], "The steelpan was invented in the 20th century."),
+  ]),
+  T('gospel', 'Gospel', [
+    F("What is gospel music about?", "Christian faith", ["cars", "love only", "dancing"], "Gospel music is about Christian faith."),
+    F("Who was known as the Queen of Gospel?", "Mahalia Jackson", ["Aretha Franklin", "Whitney Houston", "Diana Ross"], "Mahalia Jackson was the Queen of Gospel."),
+    F("Who is known as the father of gospel music?", "Thomas A. Dorsey", ["James Brown", "Ray Charles", "Sam Cooke"], "Thomas A. Dorsey is called the father of gospel."),
+    F("Which Dorsey song did Martin Luther King Jr. love?", "Precious Lord", ["Amazing Grace", "Oh Happy Day", "Swing Low"], "King loved Precious Lord, Take My Hand."),
+    F("Which 1969 gospel song became a pop hit?", "Oh Happy Day", ["Amazing Grace", "I'll Fly Away", "We Shall Overcome"], "Oh Happy Day became a pop hit."),
+    F("Which singer started in church and became the Queen of Soul?", "Aretha Franklin", ["Mahalia Jackson", "Tina Turner", "Gladys Knight"], "Aretha Franklin started singing in church."),
+  ]),
+  T('royal-albert-hall', 'The Royal Albert Hall', [
+    F("In which city is the Royal Albert Hall?", "London", ["Edinburgh", "Manchester", "Bath"], "The Royal Albert Hall is in London."),
+    F("Who is the hall named after?", "Prince Albert", ["King Albert", "Albert Einstein", "Albert Finney"], "It is named after Prince Albert."),
+    F("Which summer concert series is held at the hall?", "The Proms", ["Glastonbury", "Live Aid", "The Brits"], "The Proms is held there each summer."),
+    F("What shape is the Royal Albert Hall?", "oval", ["square", "triangle", "star"], "The hall is oval."),
+    F("In which year did the hall open?", "1871", ["1801", "1851", "1921"], "The hall opened in 1871."),
+    F("What hangs from the ceiling to fix the echo?", "mushrooms", ["flags", "curtains", "bells"], "Acoustic mushrooms hang to stop the echo."),
+  ]),
+  T('ray-charles', 'Ray Charles', [
+    F("Which instrument did Ray Charles play?", "piano", ["violin", "trumpet", "drums"], "Ray Charles played piano."),
+    F("At what age did Ray Charles go blind?", "seven", ["one", "twenty", "forty"], "Ray Charles went blind by age seven."),
+    F("Which song about a US state did Ray Charles make famous?", "Georgia on My Mind", ["New York, New York", "Sweet Home Alabama", "California Dreamin'"], "He made Georgia on My Mind famous."),
+    F("Which Ray Charles song tells someone to hit the road?", "Hit the Road Jack", ["What'd I Say", "I Got a Woman", "Unchain My Heart"], "Hit the Road Jack tells Jack to go."),
+    F("Which actor won an Oscar playing Ray Charles?", "Jamie Foxx", ["Will Smith", "Denzel Washington", "Don Cheadle"], "Jamie Foxx won an Oscar playing him."),
+    F("What was Ray Charles's nickname?", "The Genius", ["The King", "The Boss", "The Voice"], "Ray Charles was called The Genius."),
+  ]),
+  T('walkman', 'The Walkman', [
+    F("Which company made the Walkman?", "Sony", ["Panasonic", "Apple", "Philips"], "Sony made the Walkman."),
+    F("In which year was the Walkman launched?", "1979", ["1969", "1989", "1999"], "The Walkman launched in 1979."),
+    F("What did the first Walkman play?", "cassette tapes", ["CDs", "vinyl", "MP3s"], "The first Walkman played cassette tapes."),
+    F("Which country is Sony from?", "Japan", ["Korea", "China", "Taiwan"], "Sony is from Japan."),
+    F("How many headphone jacks did the first Walkman have?", "two", ["one", "three", "none"], "The first Walkman had two jacks for sharing."),
+    F("Which Sony co-founder wanted a portable player for flights?", "Masaru Ibuka", ["Akio Morita", "Kenichiro Yoshida", "Nobuyuki Idei"], "Masaru Ibuka wanted music on flights."),
+  ]),
+];

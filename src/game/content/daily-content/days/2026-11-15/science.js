@@ -1,0 +1,54 @@
+import { F, T } from '../../../helpers.js';
+import { lib } from '../lib.js';
+
+export default [
+  ...lib('science', 'copernicus'),
+  T('temperature-scales', 'Temperature Scales', [
+    F("At what Celsius temperature does water freeze?", "0°C", ["32°C", "100°C", "-10°C"], "Water freezes at 0°C."),
+    F("At what Fahrenheit temperature does water freeze?", "32°F", ["0°F", "100°F", "212°F"], "Water freezes at 32°F."),
+    F("Which Swedish scientist created the Celsius scale?", "Anders Celsius", ["Carl Linnaeus", "Alfred Nobel", "Svante Arrhenius"], "Anders Celsius created it."),
+    F("Which way was Celsius's original scale?", "upside down", ["the same", "in reverse letters", "in Roman numerals"], "His original scale was upside down, with 100 for freezing."),
+    F("At what temperature do Celsius and Fahrenheit match?", "-40", ["0", "100", "-273"], "The two scales match at -40."),
+    F("Which scale starts at absolute zero?", "Kelvin", ["Celsius", "Fahrenheit", "Rankine only"], "Only the Kelvin scale begins at absolute zero."),
+  ]),
+  T('insulin', 'Insulin', [
+    F("Which disease is treated with insulin?", "diabetes", ["asthma", "flu", "malaria"], "Insulin treats diabetes."),
+    F("In which pancreas cells is insulin made?", "islets of Langerhans", ["red blood cells", "neurons", "hair cells"], "Insulin is made in the islets of Langerhans."),
+    F("What does insulin control in the blood?", "sugar", ["salt", "iron", "oxygen"], "Insulin controls blood sugar."),
+    F("Which two scientists discovered insulin in 1921?", "Banting and Best", ["Watson and Crick", "Curie and Becquerel", "Lister and Koch"], "Banting and Best discovered it."),
+    F("In which country was insulin discovered?", "Canada", ["USA", "UK", "Germany"], "Insulin was discovered in Canada."),
+    F("For how much did the discoverers sell the patent?", "one dollar", ["a million", "nothing", "a thousand"], "They sold the patent for one dollar each."),
+  ]),
+  T('cmb', 'The Cosmic Microwave Background', [
+    F("What is the cosmic microwave background left over from?", "the Big Bang", ["a supernova", "the Sun", "a black hole"], "It is light left over from the Big Bang."),
+    F("Who discovered the CMB in 1964?", "Penzias and Wilson", ["Hubble and Humason", "Hawking and Penrose", "Bell and Hewish"], "Penzias and Wilson discovered it."),
+    F("What did Penzias and Wilson first blame the noise on?", "pigeon droppings", ["aliens", "radios", "rain"], "They blamed pigeon droppings."),
+    F("About what temperature is the CMB?", "2.7 kelvin", ["270 kelvin", "27 kelvin", "0 kelvin"], "The CMB is about 2.7 kelvin."),
+    F("Where could you once see the CMB at home?", "TV static", ["a candle", "a mirror", "a fridge"], "Some old TV static came from the CMB."),
+    F("Which satellite made a famous detailed CMB map in 2013?", "Planck", ["Hubble", "Kepler", "Gaia"], "The Planck satellite made the map."),
+  ]),
+  T('microbiome', 'The Microbiome', [
+    F("What is the microbiome?", "microbes living in us", ["a cell part", "a bone", "a type of food"], "The microbiome means microbes living in us."),
+    F("Where do most of our microbes live?", "the gut", ["the skin", "the brain", "the bones"], "Most of our microbes live in the gut."),
+    F("What do helpful gut bacteria help with?", "digestion", ["seeing", "hearing", "walking"], "Gut bacteria help with digestion."),
+    F("Which foods add live microbes?", "yogurt and kimchi", ["bread and rice", "candy and soda", "salt and pepper"], "Foods like yogurt and kimchi add live microbes."),
+    F("How do babies first get their microbes?", "at birth", ["from food only", "from air only", "at age five"], "Babies first get them at birth."),
+    F("What are foods that feed good microbes called?", "prebiotics", ["antibiotics", "probiotics", "vitamins"], "Foods that feed them are prebiotics."),
+  ]),
+  T('lithium-ion', 'Lithium-Ion Batteries', [
+    F("Which light metal is in lithium-ion batteries?", "lithium", ["lead", "iron", "gold"], "The batteries contain lithium."),
+    F("Which everyday device often uses lithium-ion batteries?", "phone", ["toaster", "lamp", "fan"], "Your phone often uses one."),
+    F("Who won the 2019 Nobel for lithium-ion batteries with two others?", "John Goodenough", ["Elon Musk", "Steve Jobs", "Alessandro Volta"], "John Goodenough won at 97."),
+    F("How old was Goodenough when he won the Nobel?", "97", ["57", "67", "77"], "He was 97, the oldest winner."),
+    F("Which Japanese scientist made the first commercial version?", "Akira Yoshino", ["Shuji Nakamura", "Hideki Yukawa", "Koichi Tanaka"], "Akira Yoshino made the first commercial version."),
+    F("Which company first sold lithium-ion batteries, in 1991?", "Sony", ["Panasonic", "Samsung", "Tesla"], "Sony first sold them in 1991."),
+  ]),
+  T('cv-raman', 'C. V. Raman', [
+    F("Which country was C. V. Raman from?", "India", ["Sri Lanka", "Pakistan", "Bangladesh"], "C. V. Raman was from India."),
+    F("What did Raman study?", "scattering of light", ["sound", "magnets", "germs"], "Raman studied the scattering of light."),
+    F("What is the effect named after Raman?", "Raman effect", ["Doppler effect", "Hall effect", "Zeeman effect"], "The Raman effect is named after him."),
+    F("What did Raman win in 1930?", "Nobel Prize in Physics", ["Fields Medal", "Bharat Ratna only", "Copley Medal"], "He won the Nobel Prize in Physics."),
+    F("What question about the sea inspired Raman?", "why it is blue", ["why it is salty", "why it has waves", "why it is cold"], "He wondered why it is blue."),
+    F("Which Indian day celebrates his discovery on February 28?", "National Science Day", ["Republic Day", "Teachers' Day", "Raman Day"], "National Science Day marks it."),
+  ]),
+];

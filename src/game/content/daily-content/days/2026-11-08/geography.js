@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('yellowstone', 'Yellowstone', [
+    F("In which country is Yellowstone National Park?", "United States", ["Canada", "Mexico", "Australia"], "Yellowstone is in the United States."),
+    F("Which famous geyser erupts regularly at Yellowstone?", "Old Faithful", ["Strokkur", "Geysir", "Steamboat"], "Old Faithful erupts regularly."),
+    F("What was special about Yellowstone in 1872?", "first national park", ["first city", "first dam", "first railroad"], "Yellowstone became the first national park in 1872."),
+    F("What lies under Yellowstone?", "a supervolcano", ["an ocean", "a glacier", "a salt mine"], "Beneath the park lies a supervolcano."),
+    F("Which colorful hot spring is Yellowstone's largest?", "Grand Prismatic Spring", ["Morning Glory Pool", "Mammoth Spring", "Emerald Pool"], "Grand Prismatic Spring is the largest hot spring."),
+    F("Which animals were reintroduced to Yellowstone in 1995?", "gray wolves", ["bison", "grizzly bears", "elk"], "In 1995, gray wolves were reintroduced."),
+  ]),
+  T('zambezi', 'The Zambezi', [
+    F("On which continent is the Zambezi River?", "Africa", ["Asia", "South America", "Australia"], "The Zambezi is in Africa."),
+    F("Which famous waterfall is on the Zambezi?", "Victoria Falls", ["Angel Falls", "Niagara Falls", "Iguazu Falls"], "Victoria Falls is on the Zambezi."),
+    F("What do locals call Victoria Falls?", "Mosi-oa-Tunya", ["Kilimanjaro", "Ngorongoro", "Serengeti"], "Locals call it Mosi-oa-Tunya, the Smoke that Thunders."),
+    F("Into which ocean does the Zambezi flow?", "Indian Ocean", ["Atlantic Ocean", "Pacific Ocean", "Southern Ocean"], "The Zambezi flows into the Indian Ocean."),
+    F("Which huge dam on the Zambezi created Lake Kariba?", "Kariba Dam", ["Aswan Dam", "Cahora Bassa", "Inga Dam"], "The Kariba Dam created Lake Kariba."),
+    F("Which natural pool sits on the edge of Victoria Falls?", "Devil's Pool", ["Angel's Bath", "Lion's Pool", "Dragon's Eye"], "Swimmers sit in Devil's Pool at the edge of the falls."),
+  ]),
+  T('cairo', 'Cairo', [
+    F("Which country is Cairo the capital of?", "Egypt", ["Sudan", "Libya", "Jordan"], "Cairo is the capital of Egypt."),
+    F("Which river flows through Cairo?", "Nile", ["Tigris", "Euphrates", "Jordan"], "The Nile flows through Cairo."),
+    F("Which famous monuments stand near Cairo at Giza?", "the Pyramids", ["the Colosseum", "Petra", "Stonehenge"], "At Giza, near Cairo, stand the Pyramids."),
+    F("Which ancient university in Cairo is one of the oldest?", "Al-Azhar", ["Bologna", "Oxford", "Al-Qarawiyyin"], "Al-Azhar University is one of the oldest in the world."),
+    F("Which huge market is Cairo's most famous bazaar?", "Khan el-Khalili", ["Grand Bazaar", "Souq Waqif", "Jemaa el-Fnaa"], "Khan el-Khalili is Cairo's most famous bazaar."),
+    F("What does the name Cairo mean in Arabic?", "the victorious", ["the river", "the desert", "the mother"], "The name Cairo means the victorious."),
+  ]),
+  T('mount-fuji', 'Mount Fuji', [
+    F("In which country is Mount Fuji?", "Japan", ["China", "Korea", "Taiwan"], "Mount Fuji is in Japan."),
+    F("What kind of mountain is Mount Fuji?", "volcano", ["plateau", "mesa", "fault block"], "Mount Fuji is an active volcano."),
+    F("When did Mount Fuji last erupt?", "1707", ["1507", "1907", "2007"], "Mount Fuji last erupted in 1707."),
+    F("Which artist made Thirty-Six Views of Mount Fuji?", "Hokusai", ["Hiroshige", "Utamaro", "Sesshu"], "Hokusai made Thirty-Six Views of Mount Fuji."),
+    F("How many lakes lie at the foot of Fuji?", "five", ["two", "seven", "ten"], "There are five lakes at the foot of Fuji."),
+    F("Which forest at Fuji's base is famously dense?", "Aokigahara", ["Shirakami", "Yakushima", "Arashiyama"], "The dense Aokigahara forest grows at Fuji's base."),
+  ]),
+  T('tasmania', 'Tasmania', [
+    F("Which country is Tasmania part of?", "Australia", ["New Zealand", "Indonesia", "Papua New Guinea"], "Tasmania is part of Australia."),
+    F("Which carnivorous marsupial is named after Tasmania?", "Tasmanian devil", ["koala", "wombat", "quokka"], "The Tasmanian devil is named after the island."),
+    F("Which striped marsupial from Tasmania is thought extinct?", "thylacine", ["numbat", "quoll", "bilby"], "The striped thylacine is thought extinct."),
+    F("What is Tasmania's capital?", "Hobart", ["Launceston", "Darwin", "Perth"], "Hobart is Tasmania's capital."),
+    F("Which Dutch explorer reached Tasmania in 1642?", "Abel Tasman", ["Willem Janszoon", "Dirk Hartog", "James Cook"], "Abel Tasman reached Tasmania in 1642."),
+    F("What was Tasmania called before 1856?", "Van Diemen's Land", ["New Holland", "Tasman Isle", "Southern Land"], "It was called Van Diemen's Land before 1856."),
+  ]),
+  T('english-channel', 'The English Channel', [
+    F("Which two countries does the English Channel separate?", "England and France", ["England and Ireland", "France and Spain", "England and Belgium"], "The Channel separates England and France."),
+    F("What is the rail tunnel under the Channel called?", "Channel Tunnel", ["Euro Bridge", "Sea Link", "Dover Tube"], "The Channel Tunnel runs under the sea."),
+    F("What do the French call the English Channel?", "La Manche", ["Le Canal", "La Mer", "Le Détroit"], "The French call it La Manche, the sleeve."),
+    F("Which famous white cliffs face the Channel?", "Dover", ["Beachy", "Seven Sisters", "Etretat"], "The White Cliffs of Dover face the Channel."),
+    F("Who was the first person to swim the Channel, in 1875?", "Matthew Webb", ["Gertrude Ederle", "Lord Byron", "Mercedes Gleitze"], "Captain Matthew Webb swam the Channel in 1875."),
+    F("Who first flew across the Channel in 1909?", "Louis Blériot", ["the Wright brothers", "Charles Lindbergh", "Amelia Earhart"], "Louis Blériot first flew across the Channel in 1909."),
+  ]),
+  T('the-equator', 'The Equator', [
+    F("What latitude is the Equator?", "0 degrees", ["90 degrees", "45 degrees", "180 degrees"], "The Equator is at 0 degrees latitude."),
+    F("Which two hemispheres does the Equator divide?", "north and south", ["east and west", "land and sea", "day and night"], "The Equator divides north and south."),
+    F("Which South American country is named after the Equator?", "Ecuador", ["Colombia", "Peru", "Brazil"], "Ecuador is named after the Equator."),
+    F("What is the ceremony for sailors crossing the Equator called?", "line-crossing ceremony", ["equator dance", "pole party", "sea baptism"], "Sailors hold a line-crossing ceremony."),
+    F("Which African lake does the Equator cross?", "Lake Victoria", ["Lake Tanganyika", "Lake Malawi", "Lake Chad"], "The Equator crosses Lake Victoria."),
+    F("Which Ecuador monument marks the Equator, though slightly off?", "Mitad del Mundo", ["Cristo Rey", "La Linea", "Puerta del Sol"], "The Mitad del Mundo monument sits slightly off the true line."),
+  ]),
+];

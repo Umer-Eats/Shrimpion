@@ -1,0 +1,54 @@
+import { F, T } from '../../../helpers.js';
+import { lib } from '../lib.js';
+
+export default [
+  ...lib('tea', 'assam'),
+  T('lemon-balm', 'Lemon Balm Tea', [
+    F("Which plant family is lemon balm in?", "mint", ["citrus", "rose", "daisy"], "Lemon balm is in the mint family."),
+    F("What is lemon balm tea traditionally used for?", "calming nerves", ["waking up", "losing weight", "building muscle"], "It is used for calming nerves."),
+    F("Which insect loves lemon balm flowers?", "bees", ["ants", "flies", "beetles"], "Lemon balm is loved by bees."),
+    F("What is lemon balm's Latin name?", "Melissa officinalis", ["Mentha piperita", "Citrus limon", "Salvia officinalis"], "Its name is Melissa officinalis."),
+    F("What does Melissa mean in Greek?", "honeybee", ["lemon", "calm", "green"], "Melissa means honeybee."),
+    F("Which French liqueur includes lemon balm?", "Chartreuse", ["Cointreau", "Pastis", "Absinthe only"], "Chartreuse includes it."),
+  ]),
+  T('gaba-oolong', 'GABA Oolong', [
+    F("Which country invented GABA tea?", "Japan", ["China", "Taiwan", "Korea"], "GABA tea was invented in Japan."),
+    F("What gas is GABA tea processed in?", "nitrogen", ["oxygen", "helium", "carbon dioxide"], "It is processed in nitrogen."),
+    F("What does GABA stand for?", "gamma-aminobutyric acid", ["green amino base acid", "glucose acid", "gamma basic acid"], "GABA is gamma-aminobutyric acid."),
+    F("Which island now makes most GABA oolong?", "Taiwan", ["Japan", "Sri Lanka", "Java"], "Most comes from Taiwan."),
+    F("What flavor note is GABA oolong known for?", "fruity and sour", ["smoky", "salty", "minty"], "It tastes fruity and sour."),
+    F("In which decade was GABA tea invented?", "1980s", ["1950s", "1960s", "2000s"], "It was invented in the 1980s."),
+  ]),
+  T('pg-tips', 'PG Tips', [
+    F("Which country is PG Tips from?", "UK", ["India", "Ireland", "Kenya"], "PG Tips is from the UK."),
+    F("What did PG originally stand for?", "Pre-Gest-Tee", ["Pure Gold", "Premium Grade", "Prince George"], "PG stood for Pre-Gest-Tee."),
+    F("Which animals starred in PG Tips ads for decades?", "chimpanzees", ["dogs", "cats", "penguins"], "Its ads starred chimpanzees."),
+    F("Which knitted puppet later fronted the ads?", "Monkey", ["Bear", "Owl", "Duck"], "A puppet called Monkey fronted them."),
+    F("What shape tea bag did PG Tips introduce?", "pyramid", ["round", "square", "drawstring"], "It introduced the pyramid bag."),
+    F("Why was it called Pre-Gest-Tee?", "aid digestion", ["royal favorite", "pure leaves", "fast brew"], "It was sold to aid digestion."),
+  ]),
+  T('tea-break', 'The Tea Break', [
+    F("Which country made the tea break a workplace ritual?", "Britain", ["China", "Japan", "India"], "The ritual started in Britain."),
+    F("Which industry popularized tea breaks in factories?", "textile mills", ["coal mines", "banks", "shipyards"], "The textile mills popularized them."),
+    F("Which war led factories to add tea breaks for morale?", "World War II", ["Crimean War", "Boer War", "Korean War"], "They spread in World War II."),
+    F("What is a mid-afternoon tea break called in Australia?", "smoko", ["arvo", "brekkie", "cuppa"], "Australians call it smoko."),
+    F("What is a mid-morning break called in Britain?", "elevenses", ["noonsies", "tenners", "brunch"], "A morning break is elevenses."),
+    F("Which hobbit loves elevenses?", "Bilbo", ["Sam", "Gandalf", "Frodo only"], "Bilbo loves elevenses."),
+  ]),
+  T('two-leaves-bud', 'Two Leaves and a Bud', [
+    F("What is the classic tea pluck?", "two leaves and a bud", ["one leaf", "three stems", "a whole branch"], "The classic pluck is two leaves and a bud."),
+    F("Why is the bud prized?", "most flavor", ["most caffeine-free", "the biggest", "the cheapest"], "The bud holds the most flavor."),
+    F("What is a pluck of just buds called?", "tippy tea", ["flat tea", "stem tea", "broken tea"], "Bud-heavy tea is tippy tea."),
+    F("Which Fujian white tea uses buds alone?", "Silver Needle", ["White Peony", "Shou Mei", "Gong Mei"], "Silver Needle is only buds."),
+    F("Who usually plucks tea by hand?", "tea pluckers", ["farmers' dogs", "machines only", "robots"], "Leaves are picked by tea pluckers."),
+    F("Which Mulk Raj Anand novel is titled after the pluck?", "Two Leaves and a Bud", ["Untouchable", "Coolie", "The Sword"], "He wrote Two Leaves and a Bud."),
+  ]),
+  T('podstakannik', 'Podstakannik Glass Holders', [
+    F("Which country is the podstakannik from?", "Russia", ["Turkey", "Poland", "Iran"], "The podstakannik is from Russia."),
+    F("What does podstakannik mean?", "thing under the glass", ["tea cup", "hot hand", "silver cup"], "It means thing under the glass."),
+    F("Where are podstakanniki most iconic?", "on trains", ["in temples", "at weddings", "in schools"], "They are most iconic on trains."),
+    F("What is a podstakannik usually made of?", "metal", ["wood", "plastic", "glass"], "It is usually made of metal."),
+    F("Which famous train still serves tea in them?", "Trans-Siberian", ["Orient Express", "Shinkansen", "Eurostar"], "The Trans-Siberian still does."),
+    F("Which Soviet space item was on podstakanniki?", "Sputnik", ["Mir", "Vostok", "Soyuz"], "Many showed Sputnik."),
+  ]),
+];

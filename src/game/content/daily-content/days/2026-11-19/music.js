@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('haydn', 'Joseph Haydn', [
+    F("Which country was Joseph Haydn from?", "Austria", ["Germany", "Hungary", "Italy"], "Haydn was from Austria."),
+    F("What is Haydn often called for his many symphonies?", "Father of the Symphony", ["King of Waltz", "Prince of Opera", "Master of Fugue"], "He is the Father of the Symphony."),
+    F("Which Haydn symphony has a sudden loud chord?", "Surprise Symphony", ["Clock Symphony", "Farewell Symphony", "Military Symphony"], "The Surprise Symphony jolts listeners."),
+    F("In which symphony do players leave one by one?", "Farewell Symphony", ["Surprise Symphony", "London Symphony", "Oxford Symphony"], "Players leave during the Farewell Symphony."),
+    F("Which noble family employed Haydn for decades?", "Esterházy", ["Habsburg", "Medici", "Bourbon"], "He served the Esterházy family."),
+    F("Which national anthem uses a Haydn melody?", "Germany's", ["Austria's", "Britain's", "France's"], "The tune is now Germany's anthem."),
+  ]),
+  T('daft-punk', 'Daft Punk', [
+    F("Which country were Daft Punk from?", "France", ["Belgium", "Germany", "UK"], "Daft Punk were from France."),
+    F("What did Daft Punk wear to hide their faces?", "robot helmets", ["masks", "hoods", "sunglasses"], "They wore robot helmets."),
+    F("Which Daft Punk hit features Pharrell?", "Get Lucky", ["One More Time", "Around the World", "Digital Love"], "Pharrell sings on Get Lucky."),
+    F("Which Disney film did Daft Punk score in 2010?", "Tron: Legacy", ["Wall-E", "Bolt", "Frozen"], "They scored Tron: Legacy."),
+    F("Which 2013 album won Album of the Year Grammy?", "Random Access Memories", ["Discovery", "Homework", "Human After All"], "Random Access Memories won."),
+    F("Which song repeats its title 144 times?", "Around the World", ["One More Time", "Robot Rock", "Aerodynamic"], "Around the World repeats its title 144 times."),
+  ]),
+  T('koto', 'The Koto', [
+    F("Which country is the koto from?", "Japan", ["China", "Korea", "Vietnam"], "The koto is from Japan."),
+    F("How many strings does a standard koto have?", "13", ["6", "21", "4"], "A standard koto has 13 strings."),
+    F("What animal is the koto said to resemble?", "a dragon", ["a horse", "a snake", "a crane"], "Its body is likened to a dragon."),
+    F("What do players wear on their fingers?", "picks", ["rings", "gloves", "thimbles"], "Players wear finger picks."),
+    F("What tree's wood is the koto body made from?", "paulownia", ["oak", "pine", "maple"], "The body is made from paulownia."),
+    F("Which famous koto piece evokes spring sea?", "Haru no Umi", ["Sakura", "Rokudan", "Chidori"], "Haru no Umi means spring sea."),
+  ]),
+  T('edm', 'Electronic Dance Music', [
+    F("Which city is the birthplace of house music?", "Chicago", ["Detroit", "London", "Berlin"], "House music began in Chicago."),
+    F("Which city gave birth to techno?", "Detroit", ["Chicago", "Ibiza", "Paris"], "Techno was born in Detroit."),
+    F("What is the moment before a big beat returns called?", "the drop", ["the fade", "the loop", "the hook"], "Crowds wait for the drop."),
+    F("Which Spanish island is famous for clubbing?", "Ibiza", ["Mallorca", "Tenerife", "Menorca"], "Ibiza is famous for clubbing."),
+    F("Which French DJ made Titanium with Sia?", "David Guetta", ["Avicii", "Tiësto", "Skrillex"], "Titanium came from David Guetta."),
+    F("Which Swedish DJ made Levels?", "Avicii", ["Kygo", "Calvin Harris", "Tiësto"], "Avicii made Levels."),
+  ]),
+  T('bayreuth', 'The Bayreuth Festival', [
+    F("Which composer's operas are played at Bayreuth?", "Richard Wagner", ["Mozart", "Verdi", "Beethoven"], "Bayreuth plays only Richard Wagner."),
+    F("Which country is Bayreuth in?", "Germany", ["Austria", "Switzerland", "Italy"], "Bayreuth is in Germany."),
+    F("Which king helped fund Wagner's theater?", "Ludwig II", ["Frederick the Great", "Wilhelm I", "Otto I"], "Ludwig II funded him."),
+    F("Where is the orchestra hidden at Bayreuth?", "under the stage", ["behind a wall", "outside", "on a balcony"], "The pit is hidden under the stage."),
+    F("How long can fans wait for tickets?", "years", ["days", "weeks", "never"], "Fans can wait years."),
+    F("Which family still runs the festival?", "the Wagner family", ["the Strauss family", "the Bach family", "the Liszt family"], "It is run by the Wagner family."),
+  ]),
+  T('ed-sheeran', 'Ed Sheeran', [
+    F("Which country is Ed Sheeran from?", "England", ["Ireland", "Scotland", "Australia"], "Ed Sheeran is from England."),
+    F("Which Sheeran song begins The club isn't the best place?", "Shape of You", ["Perfect", "Photograph", "Thinking Out Loud"], "Shape of You opens that way."),
+    F("What do his album titles use?", "maths symbols", ["colors", "animals", "numbers spelled"], "His albums use maths symbols."),
+    F("Which looping device does Sheeran use on stage?", "a loop pedal", ["a band", "a choir", "a laptop only"], "He builds songs with a loop pedal."),
+    F("Which TV fantasy did Sheeran cameo in?", "Game of Thrones", ["The Witcher", "Lord of the Rings", "Merlin"], "He cameoed in Game of Thrones."),
+    F("Which instrument does Sheeran play?", "guitar", ["piano", "drums", "violin"], "Sheeran plays guitar."),
+  ]),
+  T('gregorian-chant', 'Gregorian Chant', [
+    F("Who usually sang Gregorian chant?", "monks", ["knights", "kings", "farmers"], "Gregorian chant was sung by monks."),
+    F("Which language is Gregorian chant sung in?", "Latin", ["Greek", "English", "French"], "It is sung in Latin."),
+    F("Which pope is the chant named after?", "Gregory the Great", ["Leo X", "Pius II", "Urban II"], "It is named for Gregory the Great."),
+    F("How many melody lines does chant have?", "one", ["two", "four", "eight"], "Chant has just one melody line."),
+    F("What is singing in one voice line called?", "monophony", ["polyphony", "harmony", "counterpoint"], "Single-line music is monophony."),
+    F("What square notes were used to write chant?", "neumes", ["staves", "tabs", "clefs"], "Chant was written in neumes."),
+  ]),
+];

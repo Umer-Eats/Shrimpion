@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('michelangelo', 'Michelangelo', [
+    F("Which chapel ceiling did Michelangelo paint?", "Sistine Chapel", ["Scrovegni Chapel", "Brancacci Chapel", "Medici Chapel"], "Michelangelo painted the Sistine Chapel ceiling between 1508 and 1512."),
+    F("Which famous marble statue of a biblical hero stands in Florence?", "David", ["Moses", "Goliath", "Samson"], "Michelangelo carved his 5-meter marble David from a block other sculptors had abandoned."),
+    F("In which modern country was Michelangelo born?", "Italy", ["France", "Spain", "Greece"], "Michelangelo was born in 1475 near Florence, in today's Italy."),
+    F("Which sculpture shows Mary holding the dead Jesus in St. Peter's Basilica?", "Pietà", ["Madonna of Bruges", "Bacchus", "Rondanini Madonna"], "Michelangelo's Pietà in St. Peter's is the only work he ever signed."),
+    F("Which pope commissioned the Sistine Chapel ceiling?", "Julius II", ["Leo X", "Sixtus IV", "Paul III"], "Pope Julius II commissioned the ceiling, though Michelangelo considered himself a sculptor."),
+    F("Which statue has small horns, from a mistranslation of rays of light?", "Moses", ["David", "Bacchus", "Brutus"], "Michelangelo's Moses has horns, from a Latin mistranslation of the Hebrew for rays of light."),
+  ]),
+  T('colosseum', 'The Colosseum', [
+    F("In which city is the Colosseum?", "Rome", ["Athens", "Naples", "Florence"], "The Colosseum stands in the heart of Rome."),
+    F("Which fighters performed in the Colosseum?", "gladiators", ["samurai", "knights", "jousters"], "Crowds watched gladiators fight in the Colosseum."),
+    F("What was the Colosseum's original name?", "Flavian Amphitheatre", ["Circus Maximus", "Theatre of Pompey", "Nero's Arena"], "Its original name was the Flavian Amphitheatre, after the dynasty that built it."),
+    F("About how many spectators could the Colosseum hold?", "50,000", ["5,000", "15,000", "250,000"], "The Colosseum held around 50,000 spectators."),
+    F("What was the huge retractable awning over the seats called?", "velarium", ["tegula", "velum maximum", "pergola"], "Sailors rigged the velarium, a vast awning, to shade spectators."),
+    F("What is the maze of tunnels under the arena floor called?", "hypogeum", ["catacomb", "cryptoporticus", "vomitorium"], "Animals and fighters waited in the hypogeum, a maze of tunnels under the floor."),
+  ]),
+  T('steam-engine', 'The Steam Engine', [
+    F("What fuel was mostly burned to power early steam engines?", "coal", ["oil", "gas", "peat"], "Early steam engines mostly burned coal to boil water."),
+    F("Which Scottish engineer greatly improved the steam engine in the 1760s?", "James Watt", ["George Stephenson", "Richard Trevithick", "Isambard Brunel"], "James Watt's separate condenser made the steam engine far more efficient."),
+    F("Which unit of power is named after the Scottish engineer of the separate condenser?", "watt", ["joule", "volt", "newton"], "The unit of power, the watt, honors the steam pioneer from Greenock."),
+    F("Who built the first practical steam engine for pumping water from mines, in 1712?", "Thomas Newcomen", ["Thomas Savery", "James Watt", "Denis Papin"], "Thomas Newcomen built the first practical steam engine in 1712 to pump water from mines."),
+    F("Which Stephenson locomotive won the Rainhill Trials in 1829?", "Rocket", ["Puffing Billy", "Locomotion", "Novelty"], "George and Robert Stephenson's Rocket won the Rainhill Trials in 1829."),
+    F("Which ancient Greek inventor built a spinning steam ball called the aeolipile?", "Hero of Alexandria", ["Archimedes", "Ctesibius", "Philo of Byzantium"], "Hero of Alexandria described the aeolipile, a spinning steam ball, in the first century."),
+  ]),
+  T('julius-caesar', 'Julius Caesar', [
+    F("On which date was Julius Caesar assassinated?", "the Ides of March", ["the Kalends of April", "New Year's Day", "the Nones of May"], "Caesar was stabbed to death on the Ides of March, 44 BC."),
+    F("Which close friend was among Caesar's assassins?", "Brutus", ["Mark Antony", "Pompey", "Crassus"], "Caesar's friend Brutus was among the senators who stabbed him."),
+    F("Which river did Caesar cross in 49 BC, starting a civil war?", "Rubicon", ["Tiber", "Po", "Rhine"], "By crossing the Rubicon with his army, Caesar started a civil war."),
+    F("Which Egyptian queen had a child with Caesar?", "Cleopatra", ["Nefertiti", "Hatshepsut", "Berenice"], "Cleopatra had a son with Caesar, called Caesarion."),
+    F("Which three-word Latin phrase did Caesar use to report a quick victory?", "Veni, vidi, vici", ["Alea iacta est", "Et tu, Brute", "Carpe diem"], "After a swift win in 47 BC, Caesar reported Veni, vidi, vici: I came, I saw, I conquered."),
+    F("Which calendar, the basis of ours, did Caesar introduce?", "Julian calendar", ["Gregorian calendar", "Roman lunar calendar", "Augustan calendar"], "Caesar introduced the Julian calendar in 46 BC, with a 365-day year and leap years."),
+  ]),
+  T('penguins', 'Penguins', [
+    F("Penguins can't fly, but which activity are they superb at?", "swimming", ["climbing", "burrowing", "gliding"], "Penguins use their flippers for swimming, flying through the water."),
+    F("Which is the largest penguin species?", "emperor penguin", ["king penguin", "gentoo penguin", "Adélie penguin"], "The emperor penguin can stand over a meter tall."),
+    F("In emperor penguins, which parent keeps the egg warm through winter?", "the father", ["the mother", "both equally", "neither"], "Among emperors, the father balances the egg on his feet through the Antarctic winter."),
+    F("Which penguins live farthest north, on islands at the equator?", "Galápagos penguins", ["African penguins", "Humboldt penguins", "fairy penguins"], "Galápagos penguins live right on the equator."),
+    F("What is the world's smallest penguin species?", "little penguin", ["rockhopper", "macaroni", "chinstrap"], "The little penguin, or fairy penguin, stands about 33 centimeters tall."),
+    F("What gift do male Adélie penguins give potential mates?", "pebbles", ["fish", "feathers", "shells"], "Male Adélie penguins court mates with pebbles for their nests."),
+  ]),
+  T('norse-gods', 'Norse Gods', [
+    F("Which Norse god wields the hammer Mjölnir?", "Thor", ["Odin", "Loki", "Tyr"], "Thor wields the hammer Mjölnir."),
+    F("Who is the chief of the Norse gods?", "Odin", ["Thor", "Freyr", "Baldur"], "Odin, the one-eyed Allfather, rules the Norse gods."),
+    F("Which day of the week is named after the thunder god?", "Thursday", ["Tuesday", "Wednesday", "Friday"], "Thursday is named after Thor, the god of thunder."),
+    F("What is the great tree that links the nine worlds?", "Yggdrasil", ["Bifröst", "Valhalla", "Asgard"], "The world tree Yggdrasil links the nine worlds of Norse myth."),
+    F("What is the doomsday battle at the end of the world called?", "Ragnarök", ["Fimbulwinter", "Ginnungagap", "Valkyrie"], "At Ragnarök, the gods fight a final battle and the world sinks into the sea."),
+    F("Which Icelandic writer recorded much of Norse myth in the Prose Edda around 1220?", "Snorri Sturluson", ["Egill Skallagrímsson", "Ari Thorgilsson", "Saemund the Wise"], "Snorri Sturluson wrote the Prose Edda around 1220."),
+  ]),
+  T('magna-carta', 'The Magna Carta', [
+    F("What does Magna Carta mean?", "Great Charter", ["Royal Law", "Grand Treaty", "Free Letter"], "Magna Carta is Latin for Great Charter."),
+    F("Which English king agreed to the Magna Carta?", "King John", ["Henry II", "Richard I", "Edward I"], "King John agreed to the Magna Carta under pressure from rebel barons."),
+    F("In which year was the Magna Carta sealed?", "1215", ["1066", "1314", "1492"], "The Magna Carta was sealed in 1215."),
+    F("At which meadow by the Thames was it sealed?", "Runnymede", ["Hampton Court", "Windsor Great Park", "Greenwich"], "The charter was sealed at Runnymede, a meadow by the Thames."),
+    F("Which group of nobles forced the king to agree?", "barons", ["bishops", "knights", "merchants"], "Rebel barons forced the king to accept the charter's limits on his power."),
+    F("Which pope declared the charter void just weeks later?", "Innocent III", ["Gregory IX", "Honorius III", "Boniface VIII"], "Pope Innocent III annulled the charter just ten weeks after it was sealed."),
+  ]),
+];

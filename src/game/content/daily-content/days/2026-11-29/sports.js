@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('hockey-hof', 'The Hockey Hall of Fame', [
+    F("Which city is the Hockey Hall of Fame in?", "Toronto", ["Montreal", "Ottawa", "Boston"], "It is in Toronto."),
+    F("Which trophy is displayed there?", "Stanley Cup", ["Grey Cup", "Lombardi Trophy", "Calder Cup"], "The Stanley Cup is displayed there."),
+    F("What kind of building houses the Hall?", "an old bank", ["a church", "a train station", "a factory"], "It is in an old bank."),
+    F("Which player had the waiting period waived in 1999?", "Wayne Gretzky", ["Mario Lemieux", "Gordie Howe", "Bobby Orr"], "Wayne Gretzky's was waived."),
+    F("What is the Cup's keeper called?", "Keeper of the Cup", ["Cup Guard", "Trophy Master", "Cup Captain"], "Its minder is the Keeper of the Cup."),
+    F("Which governor general donated the Stanley Cup?", "Lord Stanley", ["Lord Elgin", "Lord Grey", "Lord Byng"], "Lord Stanley donated it."),
+  ]),
+  T('lemieux', 'Mario Lemieux', [
+    F("Which team did Mario Lemieux play for?", "Pittsburgh Penguins", ["Montreal Canadiens", "Boston Bruins", "NY Rangers"], "He played for the Pittsburgh Penguins."),
+    F("What was Lemieux's nickname?", "Super Mario", ["The Great One", "Mr. Hockey", "The Rocket"], "He was Super Mario."),
+    F("Which illness did Lemieux beat mid-career?", "Hodgkin's lymphoma", ["polio", "flu", "diabetes"], "He beat Hodgkin's lymphoma."),
+    F("What did Lemieux later become for the Penguins?", "owner", ["coach", "mascot", "announcer"], "He became an owner."),
+    F("Which country is Lemieux from?", "Canada", ["USA", "France", "Sweden"], "Lemieux is from Canada."),
+    F("What does Lemieux mean in French?", "the best", ["the king", "the strong", "the big"], "Lemieux means the best."),
+  ]),
+  T('wembley', 'Wembley Stadium', [
+    F("Which city is Wembley Stadium in?", "London", ["Manchester", "Birmingham", "Liverpool"], "Wembley is in London."),
+    F("What tops the new Wembley Stadium?", "an arch", ["a dome", "a tower", "a spire"], "The stadium is topped by an arch."),
+    F("Which twin features did the old Wembley have?", "twin towers", ["twin arches", "twin domes", "twin spires"], "The old Wembley had twin towers."),
+    F("Which World Cup final was played at old Wembley?", "1966", ["1970", "1982", "1990"], "The 1966 final was there."),
+    F("Which charity concert was held at Wembley in 1985?", "Live Aid", ["Band Aid", "Farm Aid", "Live 8"], "Live Aid was held there."),
+    F("Which band's Live Aid set at Wembley is legendary?", "Queen", ["U2", "The Who", "Duran Duran"], "Queen's set is legendary."),
+  ]),
+  T('parkour', 'Parkour', [
+    F("Which country did parkour start in?", "France", ["UK", "USA", "Brazil"], "Parkour started in France."),
+    F("Who is called the founder of parkour?", "David Belle", ["Sébastien Foucan", "Jackie Chan", "Tony Hawk"], "David Belle is the founder."),
+    F("What do parkour runners call themselves?", "traceurs", ["runners", "jumpers", "climbers"], "They are traceurs."),
+    F("Which Bond film opens with a parkour chase?", "Casino Royale", ["Skyfall", "Spectre", "Quantum of Solace"], "Casino Royale opens with one."),
+    F("Which military training inspired parkour?", "obstacle courses", ["boxing", "marching", "shooting"], "It grew from obstacle courses."),
+    F("Which acrobatic offshoot adds flips?", "freerunning", ["tricking", "bouldering", "slacklining"], "Flips are part of freerunning."),
+  ]),
+  T('ledecky', 'Katie Ledecky', [
+    F("Which sport does Katie Ledecky compete in?", "swimming", ["running", "diving", "rowing"], "Ledecky competes in swimming."),
+    F("Which stroke is Ledecky's specialty?", "freestyle", ["butterfly", "breaststroke", "backstroke"], "Her specialty is freestyle."),
+    F("How old was Ledecky at her first Olympic gold?", "15", ["13", "18", "21"], "She won her first gold at 15."),
+    F("Which distances does Ledecky dominate?", "long distances", ["sprints", "relays only", "medleys"], "She dominates long distances."),
+    F("Which country does Ledecky swim for?", "USA", ["Canada", "Australia", "UK"], "She swims for the USA."),
+    F("Which event did Ledecky win at four straight Olympics?", "800 m freestyle", ["100 m freestyle", "200 m butterfly", "400 m medley"], "She won the 800 m freestyle four times."),
+  ]),
+  T('mma', 'Mixed Martial Arts', [
+    F("What does MMA stand for?", "mixed martial arts", ["modern martial arts", "multi match action", "main martial arts"], "MMA is mixed martial arts."),
+    F("What shape is the UFC fighting ring?", "octagon", ["square", "circle", "hexagon"], "The UFC uses the octagon."),
+    F("Which Brazilian family helped start the UFC?", "Gracie", ["Silva", "Machida", "Nogueira"], "The Gracie family helped."),
+    F("Which martial art is Brazil famous for?", "Brazilian jiu-jitsu", ["karate", "taekwondo", "judo"], "Brazil is famous for Brazilian jiu-jitsu."),
+    F("Which Irish fighter held two UFC titles at once?", "Conor McGregor", ["Khabib", "Jon Jones", "Nate Diaz"], "Conor McGregor held two."),
+    F("Which ancient Greek sport was early MMA?", "pankration", ["pentathlon", "stadion", "wrestling"], "Early MMA was pankration."),
+  ]),
+  T('underwater-hockey', 'Underwater Hockey', [
+    F("What is underwater hockey also called?", "Octopush", ["Aquaball", "Sub-hockey", "Deep puck"], "It is also called Octopush."),
+    F("Which country invented underwater hockey?", "England", ["Canada", "Australia", "Japan"], "It was invented in England."),
+    F("What do players breathe through?", "snorkels", ["tanks", "tubes", "nothing"], "Players use snorkels."),
+    F("Where does the puck slide?", "the pool bottom", ["the surface", "the walls", "mid-water"], "The puck slides on the pool bottom."),
+    F("How long are the sticks?", "about 30 cm", ["1 meter", "2 meters", "5 cm"], "The sticks are about 30 cm."),
+    F("Who invented the game to keep fit in winter?", "divers", ["swimmers", "hockey players", "sailors"], "It was invented by divers."),
+  ]),
+];

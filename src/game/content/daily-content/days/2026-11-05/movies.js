@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('sound-of-music', 'The Sound of Music', [
+    F("Which actress played Maria in The Sound of Music?", "Julie Andrews", ["Audrey Hepburn", "Natalie Wood", "Shirley Jones"], "Julie Andrews played Maria in The Sound of Music."),
+    F("In which country is The Sound of Music set?", "Austria", ["Switzerland", "Germany", "Italy"], "The Sound of Music is set in Austria."),
+    F("In which city was most of the film shot?", "Salzburg", ["Vienna", "Innsbruck", "Munich"], "Most of the film was shot in and around Salzburg."),
+    F("Which song teaches the musical scale?", "Do-Re-Mi", ["Edelweiss", "My Favorite Things", "Climb Ev'ry Mountain"], "Maria teaches the children the scale with Do-Re-Mi."),
+    F("How many von Trapp children are in the film?", "seven", ["five", "six", "eight"], "The film has seven von Trapp children."),
+    F("Which song, written for the musical, is often mistaken for an Austrian anthem?", "Edelweiss", ["Do-Re-Mi", "Sixteen Going on Seventeen", "So Long, Farewell"], "Edelweiss was written for the musical but is often mistaken for an Austrian folk song."),
+  ]),
+  T('tarantino', 'Quentin Tarantino', [
+    F("Which 1994 Tarantino film won the Palme d'Or?", "Pulp Fiction", ["Reservoir Dogs", "Jackie Brown", "Kill Bill"], "Pulp Fiction won the Palme d'Or in 1994."),
+    F("What job did Tarantino have before directing?", "video store clerk", ["taxi driver", "chef", "lawyer"], "Tarantino worked as a video store clerk before directing."),
+    F("Which film follows the Bride seeking revenge?", "Kill Bill", ["Death Proof", "The Hateful Eight", "Jackie Brown"], "In Kill Bill, the Bride seeks revenge on her former gang."),
+    F("Which Tarantino film is set in Nazi-occupied France?", "Inglourious Basterds", ["Django Unchained", "Once Upon a Time in Hollywood", "The Hateful Eight"], "Inglourious Basterds is set in Nazi-occupied France."),
+    F("What does Tarantino say his tenth film will be?", "his last", ["a musical", "a sequel", "a cartoon"], "Tarantino has long said his tenth film will be his last."),
+    F("Which fictional cigarette brand appears in many of his films?", "Red Apple", ["Big Kahuna", "Morley", "Jack Rabbit"], "The fictional Red Apple cigarettes appear in many of his films."),
+  ]),
+  T('humphrey-bogart', 'Humphrey Bogart', [
+    F("Which film has Bogart running a nightclub in Morocco?", "Casablanca", ["The Maltese Falcon", "Key Largo", "Sabrina"], "Bogart plays a nightclub owner in Casablanca."),
+    F("Which actress did Bogart marry after meeting on To Have and Have Not?", "Lauren Bacall", ["Ingrid Bergman", "Katharine Hepburn", "Bette Davis"], "Bogart married Lauren Bacall after they met making To Have and Have Not."),
+    F("For which film did Bogart win his only Oscar?", "The African Queen", ["Casablanca", "The Caine Mutiny", "Sabrina"], "Bogart won his only Oscar for The African Queen."),
+    F("Which detective did Bogart play in The Maltese Falcon?", "Sam Spade", ["Philip Marlowe", "Mike Hammer", "Nick Charles"], "Bogart played Sam Spade in The Maltese Falcon."),
+    F("What did the American Film Institute name Bogart in 1999?", "greatest male star", ["best villain", "best dancer", "best director"], "The AFI named Bogart the greatest male star of classic Hollywood."),
+    F("Which unstable captain did Bogart play in The Caine Mutiny?", "Captain Queeg", ["Captain Ahab", "Captain Bligh", "Captain Blood"], "Bogart played the unstable Captain Queeg, rolling steel balls in his hand."),
+  ]),
+  T('avatar', 'Avatar', [
+    F("Who directed Avatar?", "James Cameron", ["Steven Spielberg", "Peter Jackson", "George Lucas"], "James Cameron directed Avatar in 2009."),
+    F("What is the name of the moon where Avatar is set?", "Pandora", ["Endor", "Arrakis", "Naboo"], "Avatar is set on the moon Pandora."),
+    F("What color are the Na'vi?", "blue", ["green", "gray", "purple"], "The Na'vi are tall and blue."),
+    F("What valuable mineral are humans mining on Pandora?", "unobtanium", ["vibranium", "kryptonite", "adamantium"], "Humans are mining a mineral called unobtanium."),
+    F("Which 2022 sequel is set mostly in the ocean?", "The Way of Water", ["The Seed Bearer", "Fire and Ash", "Deep Sea"], "Avatar: The Way of Water is set mostly among ocean clans."),
+    F("What is Avatar's record in box office history?", "highest-grossing film", ["longest film", "most Oscars", "most sequels"], "Avatar is the highest-grossing film of all time, not adjusted for inflation."),
+  ]),
+  T('harry-potter-film', 'Harry Potter on Film', [
+    F("Which actor played Harry Potter?", "Daniel Radcliffe", ["Rupert Grint", "Tom Felton", "Elijah Wood"], "Daniel Radcliffe played Harry Potter in all eight films."),
+    F("How many Harry Potter films are there?", "eight", ["six", "seven", "nine"], "The series ran to eight films, splitting the last book in two."),
+    F("Which actor played Severus Snape?", "Alan Rickman", ["Gary Oldman", "Ralph Fiennes", "Jason Isaacs"], "Alan Rickman played Severus Snape."),
+    F("Which Oxford college hall inspired the Great Hall?", "Christ Church", ["Balliol", "Magdalen", "Trinity"], "The hall of Christ Church, Oxford, inspired the Great Hall."),
+    F("Which Scottish viaduct does the Hogwarts Express cross?", "Glenfinnan Viaduct", ["Forth Bridge", "Ribblehead Viaduct", "Tay Bridge"], "The Hogwarts Express crosses the Glenfinnan Viaduct."),
+    F("Which actor played Dumbledore in the first two films?", "Richard Harris", ["Michael Gambon", "Ian McKellen", "John Hurt"], "Richard Harris played Dumbledore until his death in 2002."),
+  ]),
+  T('king-kong', 'King Kong', [
+    F("What kind of giant animal is King Kong?", "ape", ["lizard", "bear", "gorilla-dog"], "King Kong is a giant ape."),
+    F("Which building does Kong climb in the 1933 film?", "Empire State Building", ["Chrysler Building", "Eiffel Tower", "Statue of Liberty"], "Kong climbs the Empire State Building."),
+    F("On which island is Kong found?", "Skull Island", ["Monster Island", "Isla Nublar", "Lost Island"], "Kong is found on Skull Island."),
+    F("Which actress screamed as Ann Darrow in the 1933 original?", "Fay Wray", ["Jessica Lange", "Naomi Watts", "Mae West"], "Fay Wray played Ann Darrow in 1933."),
+    F("What is the famous last line? It was beauty killed the what?", "beast", ["ape", "monster", "king"], "The last line is It was beauty killed the beast."),
+    F("Which animator brought the 1933 Kong to life in stop motion?", "Willis O'Brien", ["Ray Harryhausen", "Phil Tippett", "Merian Cooper"], "Willis O'Brien animated the 1933 Kong frame by frame."),
+  ]),
+  T('stop-motion', 'Stop-Motion Animation', [
+    F("How is stop-motion animation made?", "one frame at a time", ["with a computer", "drawn by hand", "live action"], "Stop motion is filmed one frame at a time, moving models slightly between shots."),
+    F("Which British duo are a man and his clever dog made of clay?", "Wallace and Gromit", ["Shaun and Timmy", "Bert and Ernie", "Pinky and Perky"], "Wallace and Gromit are a man and his clever dog made of clay."),
+    F("Which studio made Wallace and Gromit?", "Aardman", ["Laika", "Pixar", "Ghibli"], "Aardman Animations made Wallace and Gromit."),
+    F("Which skeleton is the Pumpkin King in a 1993 stop-motion film?", "Jack Skellington", ["Victor Van Dort", "Oogie Boogie", "Sparky"], "Jack Skellington, the Pumpkin King, stars in The Nightmare Before Christmas."),
+    F("Which effects legend animated the skeleton fight in Jason and the Argonauts?", "Ray Harryhausen", ["Willis O'Brien", "Phil Tippett", "Henry Selick"], "Ray Harryhausen animated the famous skeleton fight."),
+    F("Which studio made Coraline and Kubo and the Two Strings?", "Laika", ["Aardman", "DreamWorks", "Illumination"], "The studio Laika made Coraline and Kubo and the Two Strings."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('great-rift-valley', 'The Great Rift Valley', [
+    F("On which continent is most of the Great Rift Valley?", "Africa", ["Asia", "South America", "Europe"], "Most of the rift runs through Africa."),
+    F("What is slowly splitting apart along the rift?", "tectonic plates", ["glaciers", "rivers", "deserts"], "Here, tectonic plates are pulling apart."),
+    F("Which deep rift lake is the world's second deepest?", "Lake Tanganyika", ["Lake Victoria", "Lake Chad", "Lake Malawi"], "Lake Tanganyika is the second deepest lake."),
+    F("Which famous early human fossil was found in Ethiopia's rift?", "Lucy", ["Ötzi", "Turkana Boy", "Peking Man"], "The fossil called Lucy came from the rift."),
+    F("Which Tanzanian gorge is called the cradle of mankind?", "Olduvai Gorge", ["Ngorongoro", "Fish River", "Blyde River"], "Olduvai Gorge yielded many early tools."),
+    F("Which sea in the north may become part of the rift?", "Red Sea", ["Black Sea", "Caspian Sea", "Dead Sea"], "The Red Sea is a flooded part of it."),
+  ]),
+  T('orinoco', 'The Orinoco', [
+    F("Which country does most of the Orinoco flow through?", "Venezuela", ["Brazil", "Peru", "Ecuador"], "The Orinoco crosses Venezuela."),
+    F("Which world's tallest waterfall drains toward the Orinoco?", "Angel Falls", ["Iguazu Falls", "Kaieteur Falls", "Victoria Falls"], "Angel Falls drains into its basin."),
+    F("Which natural canal links the Orinoco to the Amazon?", "Casiquiare", ["Panama", "Suez", "Magdalena"], "The Casiquiare links two great rivers."),
+    F("Which pink river mammal lives in the Orinoco?", "river dolphin", ["manatee", "otter", "seal"], "The pink river dolphin swims there."),
+    F("Which explorer described the Casiquiare in 1800?", "Alexander von Humboldt", ["Charles Darwin", "Francisco Pizarro", "David Livingstone"], "Alexander von Humboldt mapped it."),
+    F("Which grassy plains does the Orinoco flood?", "the Llanos", ["the Pampas", "the Steppes", "the Outback"], "It floods the Llanos each year."),
+  ]),
+  T('saint-petersburg', 'Saint Petersburg', [
+    F("Which tsar founded Saint Petersburg in 1703?", "Peter the Great", ["Ivan the Terrible", "Nicholas II", "Alexander I"], "Peter the Great founded it."),
+    F("What was Saint Petersburg called in Soviet times?", "Leningrad", ["Stalingrad", "Petrograd", "Kaliningrad"], "In Soviet times it was Leningrad."),
+    F("Which giant art museum is in the Winter Palace?", "Hermitage", ["Louvre", "Prado", "Uffizi"], "The Hermitage fills the Winter Palace."),
+    F("Which river flows through Saint Petersburg?", "Neva", ["Volga", "Don", "Dnieper"], "The Neva runs through the city."),
+    F("What are summer nights there called, when it barely gets dark?", "White Nights", ["Polar Days", "Silver Nights", "Long Dusk"], "These are the White Nights."),
+    F("For about how long was the city besieged in WWII?", "872 days", ["90 days", "300 days", "five years"], "The siege lasted about 872 days."),
+  ]),
+  T('arabian-desert', 'The Arabian Desert', [
+    F("Which peninsula does the Arabian Desert cover?", "Arabian Peninsula", ["Sinai", "Anatolia", "Iberia"], "It covers the Arabian Peninsula."),
+    F("What is the largest sand sea in this desert called?", "Empty Quarter", ["Great Erg", "Dark Quarter", "Red Sands"], "The vast sand sea is the Empty Quarter."),
+    F("Which animal is called the ship of the desert?", "camel", ["horse", "donkey", "oryx"], "The camel is the ship of the desert."),
+    F("Which white antelope is the symbol of Arabian deserts?", "Arabian oryx", ["gazelle", "ibex", "addax"], "The Arabian oryx survives without drinking for weeks."),
+    F("Which liquid resource lies beneath much of the desert?", "oil", ["gold", "water only", "salt"], "Huge reserves of oil lie beneath it."),
+    F("What is a green fertile spot in the desert called?", "oasis", ["wadi", "dune", "erg"], "A spring creates an oasis."),
+  ]),
+  T('corsica', 'Corsica', [
+    F("Which country does Corsica belong to?", "France", ["Italy", "Spain", "Greece"], "Corsica belongs to France."),
+    F("Which famous emperor was born on Corsica?", "Napoleon", ["Caesar", "Charlemagne", "Augustus"], "Ajaccio on Corsica was the birthplace of Napoleon."),
+    F("Which Italian republic ruled Corsica before France?", "Genoa", ["Venice", "Pisa", "Florence"], "Genoa ruled Corsica before 1768."),
+    F("What is the capital of Corsica?", "Ajaccio", ["Bastia", "Calvi", "Corte"], "The capital is Ajaccio."),
+    F("Which famous tough hiking trail crosses Corsica?", "GR20", ["GR10", "Camino", "Haute Route"], "The GR20 crosses the island."),
+    F("What is Corsica's nickname?", "Island of Beauty", ["Island of Fire", "Green Isle", "Pearl of the Sea"], "It is called the Island of Beauty."),
+  ]),
+  T('adriatic', 'The Adriatic', [
+    F("Which two countries face each other across the Adriatic?", "Italy and Croatia", ["Spain and Morocco", "Greece and Turkey", "France and Spain"], "Italy and Croatia face each other."),
+    F("Which canal city lies at the north of the Adriatic?", "Venice", ["Genoa", "Naples", "Marseille"], "Venice lies at its northern end."),
+    F("Which walled Croatian city is the Pearl of the Adriatic?", "Dubrovnik", ["Split", "Zadar", "Pula"], "Dubrovnik is the Pearl of the Adriatic."),
+    F("Which strait links the Adriatic to the Ionian Sea?", "Strait of Otranto", ["Strait of Messina", "Bosporus", "Gibraltar"], "The Strait of Otranto joins them."),
+    F("What strong cold wind blows over the Adriatic?", "bora", ["sirocco", "mistral", "chinook"], "The bora is a cold wind."),
+    F("Which Roman emperor's palace forms Split's old town?", "Diocletian", ["Nero", "Hadrian", "Trajan"], "Split grew inside Diocletian's palace."),
+  ]),
+  T('country-names', 'Place Names of Countries', [
+    F("Which country's name means silver?", "Argentina", ["Chile", "Peru", "Bolivia"], "Argentina comes from the Latin for silver."),
+    F("Which country is named after a line on the globe?", "Ecuador", ["Colombia", "Panama", "Guyana"], "Ecuador is named for the equator."),
+    F("Which country is named after Simón Bolívar?", "Bolivia", ["Venezuela", "Colombia", "Ecuador"], "Bolivia is named for Bolívar."),
+    F("Which country's name means land of the Franks?", "France", ["Germany", "Belgium", "Andorra"], "France was land of the Franks."),
+    F("Which country's name comes from Portuguese for little Venice?", "Venezuela", ["Venice", "Uruguay", "Paraguay"], "The name Venezuela means little Venice."),
+    F("Which country's name means low lands?", "Netherlands", ["Belgium", "Denmark", "Poland"], "The Netherlands are the low lands."),
+  ]),
+];

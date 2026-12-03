@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('afrikaans-zulu', 'Words from Afrikaans and Zulu', [
+    F("Which word for a hunting trip comes via Swahili and Arabic, used in South Africa?", "safari", ["trek", "veld", "kraal"], "The word safari means journey."),
+    F("Which Afrikaans word means a long journey by wagon?", "trek", ["safari", "laager", "spoor"], "In Afrikaans, a trek is a long journey."),
+    F("Which word for open grassland comes from Afrikaans?", "veld", ["savanna", "prairie", "steppe"], "Open grassland is called the veld."),
+    F("Which Afrikaans word means the track of an animal?", "spoor", ["trek", "veld", "boer"], "An animal's track is its spoor."),
+    F("Which word for a mythical South African sea creature, or a gnu, comes from Afrikaans?", "wildebeest", ["springbok", "aardvark", "meerkat"], "In Afrikaans, wildebeest means wild beast."),
+    F("Which animal's Afrikaans name means earth pig?", "aardvark", ["warthog", "meerkat", "pangolin"], "Its name aardvark means earth pig."),
+  ]),
+  T('figures-of-speech', 'Figures of Speech', [
+    F("What is giving human traits to things called?", "personification", ["simile", "pun", "irony"], "Giving human traits to things is personification."),
+    F("What is a word that sounds like what it means, like buzz?", "onomatopoeia", ["alliteration", "metaphor", "idiom"], "A sound word like buzz is onomatopoeia."),
+    F("What is a joke using two meanings of a word called?", "pun", ["simile", "oxymoron", "idiom"], "A joke using two meanings is a pun."),
+    F("What is a phrase like jumbo shrimp, joining opposites, called?", "oxymoron", ["paradox", "pun", "simile"], "Jumbo shrimp is an oxymoron."),
+    F("What is a mild word used for a harsh one, like passed away?", "euphemism", ["metaphor", "slang", "jargon"], "Passed away is a euphemism."),
+    F("What is a part standing for the whole, like all hands on deck?", "synecdoche", ["metonymy", "litotes", "anaphora"], "All hands on deck uses synecdoche."),
+  ]),
+  T('basque', 'Basque', [
+    F("Which two countries is Basque spoken in?", "Spain and France", ["Italy and Spain", "France and Belgium", "Portugal and Spain"], "Basque is spoken in Spain and France."),
+    F("What is special about Basque's family tree?", "an isolate", ["Germanic", "Romance", "Slavic"], "Basque is an isolate, related to no known language."),
+    F("What do Basques call their language?", "Euskara", ["Castellano", "Catalan", "Gallego"], "Basques call it Euskara."),
+    F("Which English word for a cap comes via French from the Basque region?", "beret", ["bonnet", "fedora", "cap"], "The beret is linked to the Basque region."),
+    F("Which fast wall sport is Basque?", "jai alai", ["squash", "handball", "racquetball"], "The sport of jai alai is Basque."),
+    F("Which Basque city has the Guggenheim Museum?", "Bilbao", ["San Sebastián", "Pamplona", "Vitoria"], "Bilbao has the Guggenheim Museum."),
+  ]),
+  T('old-english', 'Old English', [
+    F("Which epic poem is the most famous in Old English?", "Beowulf", ["The Canterbury Tales", "Paradise Lost", "Le Morte d'Arthur"], "Beowulf is the most famous."),
+    F("Which peoples brought Old English to Britain?", "Anglo-Saxons", ["Normans", "Romans", "Celts"], "The Anglo-Saxons brought Old English."),
+    F("Which runic letter þ made the th sound?", "thorn", ["eth", "wynn", "ash"], "The letter þ is called thorn."),
+    F("What did Old English cyning become?", "king", ["queen", "kin", "knight"], "Old English cyning became king."),
+    F("Whose mother does Beowulf fight in her underwater lair?", "Grendel", ["Hrothgar", "Wiglaf", "Unferth"], "Beowulf fights Grendel's mother in her lair."),
+    F("Which king of Wessex promoted English writing?", "Alfred the Great", ["Canute", "Harold", "Edward"], "Alfred the Great promoted English writing."),
+  ]),
+  T('hyperbole-litotes', 'Hyperbole and Litotes', [
+    F("What is extreme exaggeration called?", "hyperbole", ["litotes", "irony", "simile"], "Extreme exaggeration is hyperbole."),
+    F("Which makes this hyperbole: I've told you...?", "a million times", ["twice", "once", "before"], "Saying I've told you a million times is hyperbole."),
+    F("What is understatement using a negative, like not bad, called?", "litotes", ["hyperbole", "euphemism", "pun"], "Understatement like not bad is litotes."),
+    F("Which is an example of litotes?", "not the worst idea", ["the best ever", "a ton of homework", "starving"], "Saying not the worst idea is litotes."),
+    F("What does the Greek hyperbole mean?", "throwing beyond", ["going under", "speaking softly", "breaking apart"], "Hyperbole means throwing beyond."),
+    F("Which British habit is often linked to understatement?", "a bit of rain", ["shouting", "boasting", "singing"], "Britons call a storm a bit of rain."),
+  ]),
+  T('scots', 'Scots', [
+    F("What does the Scots word wee mean?", "small", ["big", "wet", "early"], "In Scots, wee means small."),
+    F("What does the Scots word bairn mean?", "child", ["barn", "bear", "beer"], "A bairn is a child."),
+    F("What does the Scots word loch mean?", "lake", ["hill", "lock", "castle"], "A loch is a lake."),
+    F("What does the Scots word kirk mean?", "church", ["kitchen", "king", "castle"], "A kirk is a church."),
+    F("What does the Scots word dreich mean?", "dull and wet", ["sunny", "windy", "snowy"], "Dreich weather is dull and wet."),
+    F("Which poet wrote famously in Scots?", "Robert Burns", ["Walter Scott", "Lord Byron", "Robert Frost"], "Robert Burns wrote in Scots."),
+  ]),
+  T('space-words', 'Space Words', [
+    F("What does the word astronaut mean?", "star sailor", ["space man", "sky pilot", "moon walker"], "Astronaut means star sailor."),
+    F("What are Russian astronauts called?", "cosmonauts", ["taikonauts", "spacenauts", "skynauts"], "Russian astronauts are cosmonauts."),
+    F("What are Chinese astronauts called?", "taikonauts", ["cosmonauts", "astronauts", "skymen"], "Chinese astronauts are taikonauts."),
+    F("What does the word planet mean in Greek?", "wanderer", ["star", "stone", "light"], "Planet means wanderer."),
+    F("What does the word galaxy come from?", "milk", ["light", "dust", "sky"], "Galaxy comes from Greek for milk."),
+    F("What is a small space rock called before it enters the air?", "meteoroid", ["meteorite", "comet", "quasar"], "Out in space, the small rock is a meteoroid."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('world-series', 'The World Series', [
+    F("Which sport's championship is the World Series?", "baseball", ["basketball", "football", "hockey"], "The World Series decides the champion of Major League Baseball, the top level of baseball."),
+    F("How many wins does a team need to win the World Series?", "four", ["three", "five", "seven"], "A team needs four wins in a best-of-seven series."),
+    F("Which team has won the most World Series titles?", "New York Yankees", ["Boston Red Sox", "St. Louis Cardinals", "Los Angeles Dodgers"], "The New York Yankees have won the most World Series titles."),
+    F("Which team ended an 86-year title drought in 2004?", "Boston Red Sox", ["Chicago Cubs", "Cleveland Guardians", "San Francisco Giants"], "The Boston Red Sox ended their 86-year drought in 2004."),
+    F("Which team ended a 108-year drought in 2016?", "Chicago Cubs", ["Chicago White Sox", "Houston Astros", "Kansas City Royals"], "The Chicago Cubs won in 2016, ending a 108-year drought."),
+    F("Which pitcher threw the only perfect game in World Series history, in 1956?", "Don Larsen", ["Sandy Koufax", "Whitey Ford", "Bob Gibson"], "Don Larsen pitched a perfect game in the 1956 World Series."),
+  ]),
+  T('babe-ruth', 'Babe Ruth', [
+    F("Which sport did Babe Ruth play?", "baseball", ["boxing", "football", "golf"], "Babe Ruth is one of the greatest names in baseball."),
+    F("For which team did Ruth hit most of his home runs?", "New York Yankees", ["Boston Red Sox", "Boston Braves", "Chicago Cubs"], "Ruth hit most of his home runs for the New York Yankees."),
+    F("What was the Bambino's given first name?", "George", ["Henry", "William", "Babe"], "Babe Ruth's real name was George Herman Ruth."),
+    F("What was the supposed curse after Boston sold Ruth called?", "Curse of the Bambino", ["Curse of the Babe", "Ruth's Revenge", "Curse of the Goat"], "Boston's long drought was blamed on the Curse of the Bambino."),
+    F("How many career home runs did Ruth hit?", "714", ["500", "660", "755"], "Ruth hit 714 career home runs, a record for decades."),
+    F("What position did Ruth play when he began with Boston?", "pitcher", ["catcher", "shortstop", "first base"], "Ruth began his career with Boston as a star pitcher."),
+  ]),
+  T('americas-cup', "The America's Cup", [
+    F("What kind of race is the America's Cup?", "sailing", ["rowing", "swimming", "powerboat"], "The America's Cup is the most famous trophy in sailing."),
+    F("What was the name of the yacht that first won the Cup in 1851?", "America", ["Britannia", "Endeavour", "Columbia"], "The yacht America won the Cup in 1851, giving it its name."),
+    F("Which country ended the US winning streak in 1983?", "Australia", ["New Zealand", "Britain", "Italy"], "Australia II ended the US streak in 1983."),
+    F("How long did the US hold the Cup before 1983?", "132 years", ["50 years", "75 years", "200 years"], "The US held the Cup for 132 years, the longest streak in sport."),
+    F("What special keel helped Australia II win?", "a winged keel", ["a twin keel", "no keel", "a lifting keel"], "Australia II's secret weapon was a winged keel."),
+    F("What is the America's Cup trophy nicknamed?", "the Auld Mug", ["the Silver Bowl", "the Old Jug", "the Big Pot"], "Sailors nickname the trophy the Auld Mug."),
+  ]),
+  T('surfing', 'Surfing', [
+    F("Where did surfing begin?", "Polynesia", ["California", "Australia", "Portugal"], "Surfing began in Polynesia and flourished in Hawaii."),
+    F("Which Hawaiian swimmer is called the father of modern surfing?", "Duke Kahanamoku", ["Eddie Aikau", "Kelly Slater", "Laird Hamilton"], "Duke Kahanamoku is called the father of modern surfing."),
+    F("At which Olympics did surfing debut?", "Tokyo 2020", ["Rio 2016", "Paris 2024", "London 2012"], "Surfing debuted at the Tokyo 2020 Olympics, held in 2021."),
+    F("What is riding inside the hollow of a wave called?", "barrel", ["wipeout", "cutback", "ollie"], "Surfers call riding inside the hollow of a wave getting into the barrel."),
+    F("Which Portuguese town is famous for record-breaking giant waves?", "Nazaré", ["Ericeira", "Peniche", "Sagres"], "Nazaré is famous for record-breaking giant waves."),
+    F("Which American surfer has won a record 11 world titles?", "Kelly Slater", ["Andy Irons", "Tom Curren", "John John Florence"], "Kelly Slater has won a record 11 world titles."),
+  ]),
+  T('nadia-comaneci', 'Nadia Comăneci', [
+    F("Which country did Nadia Comăneci represent?", "Romania", ["Hungary", "Russia", "Bulgaria"], "Nadia Comăneci represented Romania."),
+    F("At which Olympics did Comăneci become famous?", "1976 Montreal", ["1972 Munich", "1980 Moscow", "1984 Los Angeles"], "Comăneci became famous at the 1976 Montreal Olympics."),
+    F("How old was Comăneci at the 1976 Olympics?", "14", ["12", "16", "18"], "Comăneci was just 14 at the 1976 Olympics."),
+    F("How many perfect 10s did she score at the 1976 Games?", "seven", ["one", "three", "ten"], "She scored seven perfect 10s at the 1976 Games."),
+    F("Which famous coach trained Comăneci?", "Béla Károlyi", ["Márta Károlyi", "Valeri Liukin", "Mihai Brestyan"], "Béla Károlyi coached Comăneci."),
+    F("Which American gymnast did Comăneci marry?", "Bart Conner", ["Kurt Thomas", "Peter Vidmar", "Mitch Gaylord"], "Comăneci married the American gymnast Bart Conner in 1996."),
+  ]),
+  T('archery', 'Archery', [
+    F("What does an archer shoot?", "arrows", ["darts", "spears", "bullets"], "An archer shoots arrows."),
+    F("What color is the bullseye on an Olympic target?", "gold", ["red", "black", "white"], "The center of an Olympic target is gold."),
+    F("Which country dominates Olympic women's team archery?", "South Korea", ["Japan", "China", "USA"], "South Korea has won every Olympic women's team archery event since 1988."),
+    F("What is the large English bow of medieval battles called?", "longbow", ["crossbow", "recurve", "shortbow"], "English archers used the longbow at Agincourt."),
+    F("At which 1415 battle did English longbows defeat the French?", "Agincourt", ["Hastings", "Crécy only", "Bannockburn"], "Henry V's longbowmen won at Agincourt in 1415."),
+    F("What is a person who makes arrows called?", "fletcher", ["bowyer", "cooper", "chandler"], "A fletcher makes arrows, while a bowyer makes bows."),
+  ]),
+  T('lacrosse', 'Lacrosse', [
+    F("What do lacrosse players carry?", "a stick with a net", ["a bat", "a racket", "a club"], "Lacrosse players carry a stick with a net, called a crosse."),
+    F("Who invented lacrosse?", "Indigenous peoples", ["the French", "the British", "the Dutch"], "Lacrosse was invented by Indigenous peoples of North America."),
+    F("Which country's national summer sport is lacrosse?", "Canada", ["USA", "England", "Australia"], "Lacrosse is Canada's national summer sport."),
+    F("What was lacrosse called for its role in training warriors?", "little brother of war", ["war dance", "great game", "stick battle"], "Lacrosse was called the little brother of war for its role in training warriors."),
+    F("Which nation's team competes internationally as a sovereign team?", "Haudenosaunee", ["Navajo", "Cherokee", "Sioux"], "The Haudenosaunee Nationals compete as their own nation in world lacrosse."),
+    F("Who gave the game the name lacrosse?", "French missionaries", ["English soldiers", "Spanish explorers", "Dutch traders"], "French missionaries named the game lacrosse, after the crosier-like stick."),
+  ]),
+];

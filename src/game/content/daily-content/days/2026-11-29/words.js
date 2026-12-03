@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('scandi-words', 'Words from Swedish and Danish', [
+    F("Which word for an official who handles complaints is Swedish?", "ombudsman", ["referee", "auditor", "consul"], "The word ombudsman is Swedish."),
+    F("Which word for a buffet comes from Swedish?", "smorgasbord", ["buffet", "banquet", "potluck"], "A buffet is a smorgasbord."),
+    F("Which word for cozy comfort is Danish?", "hygge", ["lagom", "fika", "sisu"], "Cozy comfort is hygge."),
+    F("Which Swedish word means just the right amount?", "lagom", ["hygge", "fika", "mys"], "Just right is lagom."),
+    F("Which Swedish coffee break word is popular?", "fika", ["hygge", "lagom", "skål"], "A coffee break is fika."),
+    F("Which toy brand name comes from Danish play well?", "Lego", ["Brio", "Playmobil", "Meccano"], "Danish leg godt gave us Lego."),
+  ]),
+  T('limericks', 'Limericks and Light Verse', [
+    F("How many lines does a limerick have?", "five", ["four", "six", "fourteen"], "A limerick has five lines."),
+    F("Who popularized limericks in 1846?", "Edward Lear", ["Lewis Carroll", "Ogden Nash", "Hilaire Belloc"], "Edward Lear popularized them."),
+    F("Which Irish city may limericks be named after?", "Limerick", ["Cork", "Galway", "Dublin"], "They may be named after Limerick."),
+    F("Which Lear poem features an owl and a pussycat?", "Owl and the Pussy-cat", ["Jabberwocky", "The Walrus", "The Jumblies"], "That is The Owl and the Pussy-cat."),
+    F("Which American wrote Candy is dandy?", "Ogden Nash", ["Dr. Seuss", "Shel Silverstein", "Dorothy Parker"], "Ogden Nash wrote it."),
+    F("What is a short, witty poem called?", "epigram", ["sonnet", "ode", "ballad"], "A short witty poem is an epigram."),
+  ]),
+  T('accent-marks', 'Accent Marks in Names', [
+    F("What is the mark in Zoë called?", "diaeresis", ["umlaut", "tilde", "cedilla"], "The mark in Zoë is a diaeresis."),
+    F("What is the hook under ç called?", "cedilla", ["tilde", "caron", "macron"], "The hook is a cedilla."),
+    F("What is the wavy line over ñ called?", "tilde", ["cedilla", "breve", "acute"], "The wavy line is a tilde."),
+    F("Which mark is in Beyoncé's name?", "acute accent", ["grave accent", "tilde", "umlaut"], "Beyoncé has an acute accent."),
+    F("What is the little v over č called?", "caron", ["hacek only", "breve", "ogonek"], "The little v is a caron."),
+    F("Which band added an umlaut just to look metal?", "Motörhead", ["Metallica", "Slayer", "Megadeth"], "Motörhead added one."),
+  ]),
+  T('ciphers', 'Codes and Ciphers', [
+    F("Which Roman cipher shifts letters by three?", "Caesar cipher", ["Vigenère cipher", "Enigma", "Playfair"], "That is the Caesar cipher."),
+    F("Which German machine was cracked at Bletchley?", "Enigma", ["Lorenz only", "Purple", "Colossus"], "The Enigma machine was cracked."),
+    F("Which cipher uses a keyword to shift letters?", "Vigenère cipher", ["Caesar cipher", "Atbash", "Morse code"], "The Vigenère cipher uses a keyword."),
+    F("Which Hebrew cipher swaps A with Z?", "Atbash", ["Caesar", "Rot13", "Pigpen"], "That is Atbash."),
+    F("Which cipher uses grids and dots?", "pigpen cipher", ["Caesar cipher", "book cipher", "Enigma"], "The pigpen cipher uses grids."),
+    F("Which unsolved CIA sculpture holds a cipher?", "Kryptos", ["Enigma", "Zodiac", "Voynich"], "The sculpture Kryptos holds one."),
+  ]),
+  T('royal-words', 'Royal Words', [
+    F("What does regal come from in Latin?", "rex, king", ["regis, road", "regalo, gift", "rego, rule"], "Regal comes from Latin rex, king."),
+    F("What is the we used by monarchs called?", "royal we", ["king's we", "crown we", "throne we"], "It is the royal we."),
+    F("What is a ruler's period on the throne called?", "reign", ["rein", "rain", "realm"], "A ruler's time is a reign."),
+    F("What is the queen's husband called if not king?", "prince consort", ["duke regent", "lord king", "baron"], "He is a prince consort."),
+    F("What is a ruler for a child monarch called?", "regent", ["vizier", "steward", "chancellor"], "That ruler is a regent."),
+    F("What does the word monarch mean in Greek?", "rule of one", ["crowned one", "high king", "god's choice"], "Monarch means rule of one."),
+  ]),
+  T('dino-names', 'Dinosaur Names', [
+    F("What does dinosaur mean?", "terrible lizard", ["old lizard", "big beast", "giant bird"], "Dinosaur means terrible lizard."),
+    F("Who coined the word dinosaur in 1842?", "Richard Owen", ["Charles Darwin", "Mary Anning", "Georges Cuvier"], "Richard Owen coined it."),
+    F("What does Tyrannosaurus rex mean?", "tyrant lizard king", ["terrible tooth", "giant hunter", "king of bones"], "It means tyrant lizard king."),
+    F("What does Triceratops mean?", "three-horned face", ["three toes", "triple tail", "horn head"], "It means three-horned face."),
+    F("What does Velociraptor mean?", "swift thief", ["fast hunter", "quick claw", "speedy lizard"], "It means swift thief."),
+    F("Which dinosaur name was dropped for Apatosaurus?", "Brontosaurus", ["Diplodocus", "Brachiosaurus", "Stegosaurus"], "Brontosaurus was dropped, then revived."),
+  ]),
+  T('card-words', 'Card Game Words', [
+    F("Which poker word means an unconscious giveaway?", "tell", ["ante", "flop", "river"], "An unconscious giveaway is a tell."),
+    F("What is the forced bet before poker hands called?", "ante", ["blind", "pot", "chip"], "The forced bet is the ante."),
+    F("Which phrase from cards means to reveal plans?", "show your hand", ["deal me in", "cut the deck", "fold"], "To reveal plans is show your hand."),
+    F("What is a wild card in a deck?", "joker", ["ace", "king", "deuce"], "The wild card is the joker."),
+    F("Which card game word means to give up?", "fold", ["call", "raise", "check"], "To give up is to fold."),
+    F("What does above board mean, from cards?", "honest", ["rich", "winning", "hidden"], "Above board means honest."),
+  ]),
+];

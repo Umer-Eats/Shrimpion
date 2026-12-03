@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('ballon-dor', "The Ballon d'Or", [
+    F("What does Ballon d'Or mean?", "Golden Ball", ["Golden Boot", "Golden Cup", "Golden Star"], "Ballon d'Or means Golden Ball."),
+    F("Which magazine created the Ballon d'Or?", "France Football", ["L'Équipe", "World Soccer", "Kicker"], "France Football created it."),
+    F("Who has won the most Ballon d'Or awards?", "Lionel Messi", ["Cristiano Ronaldo", "Michel Platini", "Johan Cruyff"], "Lionel Messi has won the most."),
+    F("Who won the first Ballon d'Or in 1956?", "Stanley Matthews", ["Alfredo Di Stéfano", "Pelé", "Lev Yashin"], "Stanley Matthews won the first."),
+    F("Which goalkeeper is the only keeper to win it?", "Lev Yashin", ["Gianluigi Buffon", "Manuel Neuer", "Oliver Kahn"], "Lev Yashin is the only keeper."),
+    F("In which year was the women's Ballon d'Or first awarded?", "2018", ["1998", "2008", "2022"], "The women's award began in 2018."),
+  ]),
+  T('zidane', 'Zinedine Zidane', [
+    F("Which country did Zinedine Zidane play for?", "France", ["Algeria", "Spain", "Italy"], "Zidane played for France."),
+    F("How many goals did Zidane score in the 1998 World Cup final?", "two", ["one", "three", "none"], "He scored two headers in the final."),
+    F("What did Zidane do in the 2006 final that got him sent off?", "headbutt", ["handball", "dive", "punch"], "He was sent off for a headbutt."),
+    F("Which Italian player did Zidane headbutt?", "Marco Materazzi", ["Paolo Maldini", "Fabio Cannavaro", "Gennaro Gattuso"], "He headbutted Marco Materazzi."),
+    F("Which club did Zidane coach to three straight Champions Leagues?", "Real Madrid", ["Juventus", "Barcelona", "PSG"], "He coached Real Madrid to three in a row."),
+    F("Which volley goal did Zidane score in the 2002 final?", "a left-foot volley", ["a header", "a penalty", "a free kick"], "He scored with a left-foot volley."),
+  ]),
+  T('dakar-rally', 'The Dakar Rally', [
+    F("What kind of race is the Dakar Rally?", "off-road rally", ["sailing race", "marathon", "bike sprint"], "It is an off-road rally."),
+    F("Which city was the rally originally raced to?", "Dakar", ["Cairo", "Algiers", "Tunis"], "It ended in Dakar, Senegal."),
+    F("Which European city did the early rallies start from?", "Paris", ["Madrid", "Lisbon", "Rome"], "Early rallies started in Paris."),
+    F("Which country hosts the Dakar Rally today?", "Saudi Arabia", ["Senegal", "Chile", "Morocco"], "It is now run in Saudi Arabia."),
+    F("Which vehicles race besides cars?", "trucks and motorbikes", ["boats", "planes", "trains"], "Cars race alongside trucks and motorbikes."),
+    F("Who founded the Dakar after getting lost in the desert?", "Thierry Sabine", ["Jean Todt", "Ari Vatanen", "Stéphane Peterhansel"], "Thierry Sabine founded it."),
+  ]),
+  T('synchronized-swimming', 'Synchronized Swimming', [
+    F("What is synchronized swimming now officially called?", "artistic swimming", ["water ballet", "aqua dance", "team diving"], "It is now artistic swimming."),
+    F("What do swimmers wear on their noses?", "nose clips", ["goggles", "tape", "masks"], "Swimmers wear nose clips."),
+    F("What lets swimmers hear music underwater?", "underwater speakers", ["earphones", "vibrating floors", "lights"], "They hear underwater speakers."),
+    F("What gel keeps swimmers' hair in place?", "gelatin", ["glue", "wax", "oil"], "They slick hair with gelatin."),
+    F("Which nation has dominated Olympic artistic swimming?", "Russia", ["USA", "Japan", "Spain"], "Russia has dominated it."),
+    F("Which 1940s film star made water ballet popular?", "Esther Williams", ["Grace Kelly", "Rita Hayworth", "Ginger Rogers"], "Esther Williams made it popular."),
+  ]),
+  T('ian-thorpe', 'Ian Thorpe', [
+    F("Which country is Ian Thorpe from?", "Australia", ["New Zealand", "USA", "Canada"], "Ian Thorpe is from Australia."),
+    F("What was Ian Thorpe's nickname?", "Thorpedo", ["Thunder", "Flash", "Shark"], "He was called the Thorpedo."),
+    F("How many Olympic golds did Thorpe win?", "five", ["two", "seven", "nine"], "Thorpe won five Olympic golds."),
+    F("What was unusual about Thorpe's feet?", "size 17", ["webbed", "very small", "flat"], "He had size 17 feet."),
+    F("At what age did Thorpe become a world champion?", "15", ["12", "18", "21"], "He was world champion at 15."),
+    F("Which Olympics did Thorpe star at in his home country?", "Sydney 2000", ["Atlanta 1996", "Athens 2004", "Beijing 2008"], "He starred at Sydney 2000."),
+  ]),
+  T('javelin', 'The Javelin', [
+    F("What do javelin throwers throw?", "a spear", ["a disc", "a ball", "a hammer"], "Throwers hurl a spear."),
+    F("Why was the men's javelin redesigned in 1986?", "throws were too long", ["it broke", "too heavy", "too short"], "It changed because throws were too long."),
+    F("Who threw over 100 m before the redesign?", "Uwe Hohn", ["Jan Železný", "Steve Backley", "Neeraj Chopra"], "Uwe Hohn threw 104.80 m."),
+    F("Who holds the men's world record with the new javelin?", "Jan Železný", ["Neeraj Chopra", "Johannes Vetter", "Thomas Röhler"], "Jan Železný holds the record."),
+    F("Which Indian won javelin gold at Tokyo 2020?", "Neeraj Chopra", ["Arshad Nadeem", "Jakub Vadlejch", "Julian Weber"], "Neeraj Chopra won gold."),
+    F("What must touch the ground first for a valid throw?", "the tip", ["the tail", "the middle", "the grip"], "A valid throw lands the tip first."),
+  ]),
+  T('korfball', 'Korfball', [
+    F("Which country invented korfball?", "Netherlands", ["Belgium", "Germany", "Denmark"], "Korfball was invented in the Netherlands."),
+    F("What is special about korfball teams?", "mixed men and women", ["only women", "only men", "only children"], "Teams are mixed men and women."),
+    F("What does korf mean in Dutch?", "basket", ["ball", "net", "pole"], "Korf means basket."),
+    F("What is the basket attached to?", "a tall pole", ["a wall", "a backboard", "a tree"], "The basket sits on a tall pole."),
+    F("Can you run while holding the ball in korfball?", "no", ["yes", "only defenders", "only in finals"], "Like netball, the answer is no."),
+    F("Which teacher invented korfball in 1902?", "Nico Broekhuysen", ["James Naismith", "William Morgan", "Pierre de Coubertin"], "Nico Broekhuysen invented it."),
+  ]),
+];

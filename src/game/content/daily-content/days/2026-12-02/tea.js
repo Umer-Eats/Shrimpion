@@ -1,0 +1,33 @@
+import { F, T } from '../../../helpers.js';
+import { lib } from '../lib.js';
+
+export default [
+  ...lib('tea', 'clippers'),
+  ...lib('tea', 'britishtea'),
+  ...lib('tea', 'minttea'),
+  ...lib('tea', 'samovar'),
+  T('christmas-tea', 'Christmas Spiced Teas', [
+    F("Which bark spice is common in Christmas tea?", "cinnamon", ["nutmeg", "anise", "mace"], "Christmas tea is often flavored with cinnamon."),
+    F("Which nail-shaped spice is in holiday tea?", "clove", ["cardamom", "pepper", "allspice"], "The nail-shaped clove adds warmth."),
+    F("Which star-shaped spice is in spiced tea?", "star anise", ["cumin", "turmeric", "paprika"], "Its eight points make star anise easy to spot."),
+    F("Which dried fruit peel is in Christmas tea?", "orange peel", ["apple peel", "pear peel", "plum skin"], "Dried orange peel adds citrus."),
+    F("What is mulled tea heated with?", "spices", ["salt", "ice", "milk only"], "Mulled tea is warmed with spices."),
+    F("Which German spiced winter drink inspires tea blends?", "Glühwein", ["Schnapps", "Radler", "Kölsch"], "Glühwein inspires many tea blends."),
+  ]),
+  T('lychee-tea', 'Lychee Black Tea', [
+    F("Which fruit flavors lychee black tea?", "lychee", ["mango", "peach", "plum"], "The tea is flavored with lychee."),
+    F("Which Chinese province is lychee tea from?", "Guangdong", ["Yunnan", "Fujian", "Sichuan"], "Lychee tea comes from Guangdong."),
+    F("How is lychee flavor added to the tea?", "scenting", ["boiling", "spraying", "freezing"], "Leaves absorb lychee juice through scenting."),
+    F("Which emperor's concubine loved lychees?", "Yang Guifei", ["Wu Zetian", "Cixi", "Xi Shi"], "Yang Guifei loved lychees."),
+    F("What does lychee tea taste of?", "floral sweetness", ["smoke", "salt", "bitterness"], "It tastes of floral sweetness."),
+    F("Is lychee tea black or green?", "black", ["green", "white", "yellow"], "It is a black tea."),
+  ]),
+  T('darjeeling-train', "Darjeeling's Toy Train", [
+    F("What is the Darjeeling Himalayan Railway nicknamed?", "Toy Train", ["Tea Train", "Hill Express", "Cloud Rail"], "It is called the Toy Train."),
+    F("How wide is the Toy Train's track?", "2 feet", ["4 feet", "6 feet", "1 foot"], "Its track is just 2 feet wide."),
+    F("Which loop is famous on the Darjeeling line?", "Batasia Loop", ["Ghum Loop", "Kurseong Loop", "Tiger Loop"], "The Batasia Loop circles a war memorial."),
+    F("What powers the oldest Toy Train engines?", "steam", ["diesel", "electric", "horses"], "The oldest engines run on steam."),
+    F("Which UNESCO list did the railway join in 1999?", "World Heritage", ["Memory of the World", "Biosphere", "Intangible"], "It joined the World Heritage list."),
+    F("Which station is the highest on the line?", "Ghum", ["Siliguri", "Kurseong", "Sukna"], "Ghum is the highest station."),
+  ]),
+];

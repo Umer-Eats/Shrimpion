@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('heisman', 'The Heisman Trophy', [
+    F("Which sport is the Heisman Trophy for?", "college football", ["college basketball", "baseball", "hockey"], "It honors college football's best player."),
+    F("What pose does the Heisman statue strike?", "a stiff-arm", ["a kick", "a throw", "a dive"], "The statue strikes a stiff-arm."),
+    F("Which player won the Heisman twice?", "Archie Griffin", ["Tim Tebow", "Barry Sanders", "Bo Jackson"], "Archie Griffin won it twice."),
+    F("Which city's athletic club awards the Heisman?", "New York", ["Chicago", "Boston", "Dallas"], "The New York club awards it."),
+    F("Who was John Heisman?", "a football coach", ["a player", "a writer", "a mayor"], "John Heisman was a football coach."),
+    F("Which two-sport star won the 1985 Heisman?", "Bo Jackson", ["Deion Sanders", "Herschel Walker", "Doug Flutie"], "Bo Jackson won in 1985."),
+  ]),
+  T('jim-thorpe', 'Jim Thorpe', [
+    F("Which Olympic events did Jim Thorpe win in 1912?", "pentathlon and decathlon", ["100m and 200m", "marathon", "swimming"], "He won the pentathlon and decathlon."),
+    F("Which heritage did Jim Thorpe have?", "Native American", ["Irish", "Italian", "Mexican"], "Thorpe was Native American."),
+    F("Why were Thorpe's medals taken away?", "semi-pro baseball", ["doping", "cheating", "fighting"], "Officials said he'd played semi-pro baseball."),
+    F("Which king called Thorpe the greatest athlete?", "Gustav V", ["George V", "Edward VII", "Haakon VII"], "Sweden's Gustav V praised him."),
+    F("In which year were his medals fully restored?", "2022", ["1950", "1982", "2002"], "His sole gold was restored in 2022."),
+    F("Which pro league did Thorpe help found?", "NFL", ["MLB", "NBA", "NHL"], "He was the NFL's first president."),
+  ]),
+  T('melbourne-cup', 'The Melbourne Cup', [
+    F("Which sport is the Melbourne Cup?", "horse racing", ["cricket", "rowing", "golf"], "The Melbourne Cup is horse racing."),
+    F("The Melbourne Cup is the race that does what?", "stops a nation", ["wakes a city", "never ends", "rules them all"], "It is the race that stops a nation."),
+    F("On which weekday is the Cup run?", "Tuesday", ["Saturday", "Friday", "Monday"], "It runs on the first Tuesday of November."),
+    F("Which mare won three Cups in a row?", "Makybe Diva", ["Phar Lap", "Winx", "Black Caviar"], "Makybe Diva won three straight."),
+    F("Which legendary horse won in 1930?", "Phar Lap", ["Seabiscuit", "Secretariat", "Winx"], "Phar Lap won in 1930."),
+    F("Which racecourse hosts the Cup?", "Flemington", ["Randwick", "Caulfield", "Ascot"], "The Cup is run at Flemington."),
+  ]),
+  T('water-skiing', 'Water Skiing', [
+    F("What pulls a water skier?", "a motorboat", ["a kite", "a horse", "a jet ski only"], "The skier is towed by a motorboat."),
+    F("Which US state saw water skiing invented in 1922?", "Minnesota", ["Florida", "California", "Texas"], "Water skiing began in Minnesota."),
+    F("Who invented water skiing at 18?", "Ralph Samuelson", ["Tony Hawk", "Duke Kahanamoku", "Jake Burton"], "Ralph Samuelson invented it."),
+    F("What did Samuelson first use as skis?", "barrel staves", ["doors", "planks only", "surfboards"], "He first tried barrel staves."),
+    F("Which event weaves around buoys?", "slalom", ["jump", "tricks", "sprint"], "Skiers weave in slalom."),
+    F("Which board sport grew out of water skiing?", "wakeboarding", ["surfing", "snowboarding", "skateboarding"], "From it grew wakeboarding."),
+  ]),
+  T('bjorn-borg', 'Bjørn Borg', [
+    F("Which country is Björn Borg from?", "Sweden", ["Norway", "Denmark", "Finland"], "Borg is from Sweden."),
+    F("How many Wimbledon titles in a row did Borg win?", "five", ["three", "four", "seven"], "Borg won five in a row."),
+    F("Who was Borg's fiery American rival?", "John McEnroe", ["Jimmy Connors", "Arthur Ashe", "Pete Sampras"], "John McEnroe was his rival."),
+    F("Which clay-court Slam did Borg win six times?", "French Open", ["US Open", "Australian Open", "Wimbledon"], "He won the French Open six times."),
+    F("What was Borg's nickname for his calm?", "Ice Borg", ["Iron Björn", "Cool Swede", "The Viking"], "His calm earned him Ice Borg."),
+    F("At what age did Borg shock fans by retiring?", "26", ["20", "30", "35"], "He retired at 26."),
+  ]),
+  T('hurdles', 'Hurdles', [
+    F("How many hurdles are in a 110 m hurdles race?", "ten", ["eight", "twelve", "five"], "There are ten hurdles."),
+    F("Is knocking over a hurdle allowed?", "yes, usually", ["no, it's a foul", "only once", "only in heats"], "Knocking one is yes, usually allowed."),
+    F("Which steeplechase obstacle includes a pool?", "water jump", ["sand pit", "mud pit", "river bridge"], "Runners splash through the water jump."),
+    F("Which American won 110 m hurdles gold in 1984 and 1988?", "Roger Kingdom", ["Edwin Moses", "Carl Lewis", "Allen Johnson"], "Roger Kingdom won both."),
+    F("Who won 122 straight 400 m hurdles races?", "Edwin Moses", ["Kevin Young", "Karsten Warholm", "Roger Kingdom"], "Edwin Moses won 122 in a row."),
+    F("Who broke 46 seconds in the 400 m hurdles in Tokyo?", "Karsten Warholm", ["Rai Benjamin", "Abderrahman Samba", "Edwin Moses"], "Karsten Warholm broke 46 seconds."),
+  ]),
+  T('jai-alai', 'Jai Alai', [
+    F("Which region did jai alai come from?", "Basque Country", ["Catalonia", "Andalusia", "Brittany"], "Jai alai came from the Basque Country."),
+    F("What curved basket do players use?", "cesta", ["racket", "bat", "glove"], "Players use a curved cesta."),
+    F("What is the very hard ball called?", "pelota", ["bola", "puck", "shuttle"], "The ball is a pelota."),
+    F("Which US state had many jai alai venues?", "Florida", ["Texas", "Nevada", "Maine"], "Florida built many frontons."),
+    F("How many walls does a jai alai court have?", "three", ["one", "two", "four"], "The court has three walls."),
+    F("What is jai alai often called because of its ball speed?", "fastest ball sport", ["slowest sport", "oldest sport", "quietest sport"], "It is called the fastest ball sport."),
+  ]),
+];

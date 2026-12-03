@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('offenbach', 'Jacques Offenbach', [
+    F("Which can-can tune did Offenbach write?", "Infernal Galop", ["Radetzky March", "Blue Danube", "Bolero"], "The can-can music is the Infernal Galop."),
+    F("Which operetta contains the can-can?", "Orpheus", ["The Merry Widow", "Die Fledermaus", "Carmen"], "It comes from Orpheus in the Underworld."),
+    F("Which German city was Offenbach born in?", "Cologne", ["Berlin", "Munich", "Hamburg"], "He was born in Cologne."),
+    F("Which instrument did Offenbach play brilliantly?", "cello", ["violin", "piano", "harp"], "He was a star of the cello."),
+    F("Which unfinished opera holds the Barcarolle?", "Tales of Hoffmann", ["La Bohème", "Faust", "Tosca"], "The Barcarolle is from Tales of Hoffmann."),
+    F("Which light musical form did Offenbach help invent?", "operetta", ["oratorio", "symphony", "sonata"], "He helped create the operetta."),
+  ]),
+  T('carpenters', 'The Carpenters', [
+    F("How are Karen and Richard Carpenter related?", "brother and sister", ["husband and wife", "cousins", "twins"], "The Carpenters were brother and sister."),
+    F("Which instrument did Karen Carpenter first play on stage?", "drums", ["guitar", "piano", "bass"], "Karen started out on drums."),
+    F("Which song begins Why do birds suddenly appear?", "Close to You", ["Superstar", "Yesterday Once More", "Top of the World"], "That line opens Close to You."),
+    F("Who wrote Close to You?", "Bacharach and David", ["Lennon and McCartney", "Simon and Garfunkel", "Goffin and King"], "Bacharach and David wrote it."),
+    F("Which illness took Karen Carpenter's life?", "anorexia", ["cancer", "pneumonia", "diabetes"], "Her death raised anorexia awareness."),
+    F("Which hit is about remembering old radio songs?", "Yesterday Once More", ["Close to You", "Superstar", "Rainy Days"], "Yesterday Once More looks back at oldies."),
+  ]),
+  T('oud', 'The Oud', [
+    F("Which European instrument descends from the oud?", "lute", ["violin", "harp", "banjo"], "The lute descends from the oud."),
+    F("What does oud mean in Arabic?", "wood", ["song", "string", "voice"], "Oud means wood."),
+    F("Which feature does the oud lack that guitars have?", "frets", ["strings", "a body", "a neck"], "It has no frets, so notes can slide."),
+    F("What is an oud pick traditionally called?", "risha", ["plectra", "mizrab", "tabla"], "The pick is a risha, once a feather."),
+    F("What shape is the oud's body?", "pear", ["box", "circle", "star"], "The body is pear-shaped."),
+    F("Which famous Iraqi oud player is called the prince?", "Naseer Shamma", ["Ravi Shankar", "Rabih Abou-Khalil", "Fairuz"], "Naseer Shamma is an oud master."),
+  ]),
+  T('mariachi', 'Mariachi', [
+    F("Which country is mariachi from?", "Mexico", ["Spain", "Cuba", "Peru"], "Mariachi comes from Mexico."),
+    F("Which Mexican state is mariachi's home?", "Jalisco", ["Oaxaca", "Sonora", "Yucatán"], "Jalisco is its home."),
+    F("Which big bass guitar keeps mariachi rhythm?", "guitarrón", ["requinto", "vihuela", "bajo sexto"], "The guitarrón gives the bass."),
+    F("What outfit do mariachi musicians wear?", "charro suit", ["poncho", "tuxedo", "guayabera"], "They wear the charro suit."),
+    F("Which Mexico City square is famous for mariachis?", "Plaza Garibaldi", ["Zócalo", "Alameda", "Coyoacán"], "Plaza Garibaldi is full of mariachis."),
+    F("Which UNESCO list added mariachi in 2011?", "Intangible Heritage", ["World Heritage", "Memory of the World", "Biosphere"], "Mariachi joined the Intangible Heritage list."),
+  ]),
+  T('vienna-new-year', "Vienna's New Year's Concert", [
+    F("Which orchestra plays the New Year's Concert?", "Vienna Philharmonic", ["Berlin Philharmonic", "London Symphony", "Royal Concertgebouw"], "The Vienna Philharmonic plays it."),
+    F("Which family's waltzes dominate the program?", "Strauss", ["Mozart", "Haydn", "Brahms"], "The Strauss family dominates."),
+    F("Which march ends the concert with clapping?", "Radetzky March", ["Blue Danube", "Pomp and Circumstance", "Wedding March"], "The audience claps along to the Radetzky March."),
+    F("Which hall hosts the concert?", "Musikverein", ["Staatsoper", "Konzerthaus", "Burgtheater"], "It takes place in the Musikverein."),
+    F("Which waltz is always played as an encore?", "The Blue Danube", ["Emperor Waltz", "Tales from Vienna", "Wine Women Song"], "The Blue Danube comes in the encore."),
+    F("What decorates the hall every year?", "flowers", ["candles", "flags", "balloons"], "The hall is filled with flowers."),
+  ]),
+  T('marvin-gaye', 'Marvin Gaye', [
+    F("Which label was Marvin Gaye signed to?", "Motown", ["Stax", "Atlantic", "Chess"], "Gaye recorded for Motown."),
+    F("Which 1971 album asked about war and poverty?", "What's Going On", ["Let's Get It On", "Here, My Dear", "Songs in the Key"], "The album was What's Going On."),
+    F("Which singer duetted with Gaye on Ain't No Mountain?", "Tammi Terrell", ["Diana Ross", "Kim Weston", "Mary Wells"], "Tammi Terrell sang it with him."),
+    F("In Gaye's 1968 hit, what did he hear it through?", "the grapevine", ["the wall", "the radio", "the door"], "He heard it through the grapevine."),
+    F("Which 1982 hit won Gaye his first Grammys?", "Sexual Healing", ["Let's Get It On", "Got to Give It Up", "Mercy Mercy Me"], "Sexual Healing won him Grammys."),
+    F("Which anthem did Gaye sing at the 1983 NBA All-Star Game?", "national anthem", ["America the Beautiful", "God Bless America", "Lift Every Voice"], "His slow national anthem became legendary."),
+  ]),
+  T('silent-night', 'Silent Night', [
+    F("Which country is Silent Night from?", "Austria", ["Germany", "Switzerland", "England"], "Silent Night is from Austria."),
+    F("In which year was Silent Night first sung?", "1818", ["1718", "1868", "1918"], "It was first sung in 1818."),
+    F("Which instrument first accompanied it?", "guitar", ["organ", "piano", "violin"], "It was first played on guitar."),
+    F("Who wrote the music for Silent Night?", "Franz Xaver Gruber", ["Franz Schubert", "Joseph Mohr", "Johann Strauss"], "Franz Xaver Gruber wrote the tune."),
+    F("Who wrote Silent Night's words?", "Joseph Mohr", ["Martin Luther", "Franz Gruber", "Isaac Watts"], "The priest Joseph Mohr wrote the words."),
+    F("When did troops sing it across the trenches?", "1914 truce", ["1918 armistice", "1940 blitz", "1944 bulge"], "Soldiers sang it during the 1914 truce."),
+  ]),
+];

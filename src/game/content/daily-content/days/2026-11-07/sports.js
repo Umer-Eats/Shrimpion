@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('rugby-world-cup', 'The Rugby World Cup', [
+    F("Which shape of ball is used in rugby?", "oval", ["round", "square", "flat"], "Rugby is played with an oval ball."),
+    F("In which year was the first Rugby World Cup?", "1987", ["1960", "1975", "1995"], "The first Rugby World Cup was held in 1987."),
+    F("What is the Rugby World Cup trophy called?", "Webb Ellis Cup", ["Calcutta Cup", "Bledisloe Cup", "Six Nations Trophy"], "The winners lift the Webb Ellis Cup."),
+    F("Which team performs the haka before matches?", "New Zealand", ["Australia", "Fiji", "Samoa"], "New Zealand's All Blacks perform the haka."),
+    F("Which country won the 1995 World Cup, with Mandela presenting the trophy?", "South Africa", ["New Zealand", "England", "Australia"], "South Africa won in 1995, with Nelson Mandela presenting the trophy."),
+    F("Which school gave rugby its name?", "Rugby School", ["Eton College", "Harrow School", "Winchester College"], "The sport is named after Rugby School in England."),
+  ]),
+  T('cristiano-ronaldo', 'Cristiano Ronaldo', [
+    F("Which country does Cristiano Ronaldo play for?", "Portugal", ["Spain", "Brazil", "Italy"], "Cristiano Ronaldo plays for Portugal."),
+    F("On which island was Ronaldo born?", "Madeira", ["Azores", "Sicily", "Mallorca"], "Ronaldo was born on the island of Madeira."),
+    F("Which English club did Ronaldo first join in 2003?", "Manchester United", ["Chelsea", "Arsenal", "Liverpool"], "Ronaldo joined Manchester United in 2003."),
+    F("Which tournament did Ronaldo win with Portugal in 2016?", "Euro 2016", ["World Cup", "Copa América", "Nations League"], "Portugal won Euro 2016."),
+    F("What is Ronaldo's famous goal celebration shout?", "Siu", ["Gol", "Vamos", "Olé"], "Ronaldo leaps and shouts Siu after scoring."),
+    F("Which Saudi club did Ronaldo join in 2023?", "Al Nassr", ["Al Hilal", "Al Ittihad", "Al Ahli"], "Ronaldo joined Al Nassr in 2023."),
+  ]),
+  T('the-ashes', 'The Ashes', [
+    F("Which sport is the Ashes series played in?", "cricket", ["rugby", "tennis", "golf"], "The Ashes is a cricket series."),
+    F("Which two countries play for the Ashes?", "England and Australia", ["India and Pakistan", "England and India", "Australia and New Zealand"], "England and Australia play for the Ashes."),
+    F("What is said to be inside the tiny Ashes urn?", "a burnt bail", ["a ball", "gold dust", "tea leaves"], "The tiny urn is said to hold a burnt bail."),
+    F("Which newspaper's mock obituary of English cricket started the Ashes?", "The Sporting Times", ["The Times", "The Telegraph", "The Guardian"], "The Sporting Times printed a mock obituary in 1882."),
+    F("Which Australian batter averaged 99.94 in Tests?", "Don Bradman", ["Steve Waugh", "Ricky Ponting", "Shane Warne"], "Don Bradman's Test average was 99.94."),
+    F("What was England's aggressive bowling tactic of 1932–33 called?", "Bodyline", ["Leg theory", "Chin music", "Bouncer war"], "England's Bodyline tactic nearly caused a diplomatic row."),
+  ]),
+  T('skateboarding', 'Skateboarding', [
+    F("Where did skateboarding begin?", "California", ["Florida", "Hawaii", "New York"], "Skateboarding began in California."),
+    F("Which sport inspired skateboarding?", "surfing", ["skiing", "ice skating", "cycling"], "It grew from surfing, as surfers rode the streets when waves were flat."),
+    F("What is the basic jump trick in skateboarding called?", "ollie", ["kickflip", "grind", "manual"], "The ollie is the basic jump trick."),
+    F("Which skater landed the first 900 at the X Games in 1999?", "Tony Hawk", ["Bob Burnquist", "Rodney Mullen", "Shaun White"], "Tony Hawk landed the first 900 in 1999."),
+    F("At which Olympics did skateboarding debut?", "Tokyo 2020", ["London 2012", "Rio 2016", "Paris 2024"], "Skateboarding debuted at the Tokyo 2020 Olympics."),
+    F("What do skaters call riding up and down a U-shaped ramp?", "vert", ["street", "park", "flat"], "Riding a big U-shaped ramp is called vert skating."),
+  ]),
+  T('michael-phelps', 'Michael Phelps', [
+    F("Which sport did Michael Phelps compete in?", "swimming", ["running", "cycling", "diving"], "Michael Phelps competed in swimming."),
+    F("How many Olympic gold medals did Phelps win?", "23", ["13", "18", "28"], "Phelps won 23 Olympic gold medals."),
+    F("How many golds did Phelps win at Beijing 2008?", "eight", ["six", "seven", "nine"], "Phelps won eight golds at Beijing 2008."),
+    F("Whose record of seven golds at one Games did Phelps break?", "Mark Spitz", ["Carl Lewis", "Ian Thorpe", "Matt Biondi"], "Phelps broke Mark Spitz's record of seven golds."),
+    F("What is Phelps's nickname?", "the Baltimore Bullet", ["the Flying Fish", "the Shark", "the Torpedo"], "Phelps is nicknamed the Baltimore Bullet."),
+    F("By what margin did Phelps win the 100m butterfly in 2008?", "0.01 seconds", ["0.1 seconds", "1 second", "0.5 seconds"], "Phelps won the 2008 100m butterfly by 0.01 seconds."),
+  ]),
+  T('weightlifting', 'Weightlifting', [
+    F("What do weightlifters lift?", "a barbell", ["dumbbells only", "kettlebells", "stones"], "Weightlifters lift a barbell."),
+    F("Which Olympic lift brings the bar to the shoulders, then overhead?", "clean and jerk", ["snatch", "press", "deadlift"], "In the clean and jerk, the bar goes to the shoulders, then overhead."),
+    F("In which lift is the bar raised overhead in one motion?", "snatch", ["clean", "press", "deadlift"], "In the snatch, the bar goes overhead in one motion."),
+    F("What do lifters put on their hands for grip?", "chalk", ["oil", "glue", "water"], "Lifters use chalk for grip."),
+    F("Which sport is based on the squat, bench press and deadlift?", "powerlifting", ["bodybuilding", "strongman", "CrossFit"], "The sport of powerlifting uses the squat, bench and deadlift."),
+    F("Which country's Naim Süleymanoğlu was called Pocket Hercules?", "Turkey", ["Bulgaria", "Greece", "Iran"], "Turkey's Naim Süleymanoğlu was called Pocket Hercules."),
+  ]),
+  T('squash', 'Squash', [
+    F("What do squash players hit the ball against?", "walls", ["a net", "a target", "the floor"], "Squash players hit the ball against walls."),
+    F("In which country was squash invented?", "England", ["USA", "India", "Egypt"], "Squash was invented in England."),
+    F("At which school was squash invented in the 1830s?", "Harrow School", ["Eton College", "Rugby School", "Winchester College"], "Squash was invented at Harrow School in the 1830s."),
+    F("Which country has produced many recent world squash champions?", "Egypt", ["Brazil", "Japan", "Kenya"], "Egypt has produced many recent world champions."),
+    F("Which Pakistani player went unbeaten for over five years in the 1980s?", "Jahangir Khan", ["Jansher Khan", "Hashim Khan", "Imran Khan"], "Jahangir Khan won 555 matches in a row."),
+    F("Which sport, played with a hard ball, came before squash?", "rackets", ["tennis", "badminton", "fives"], "Squash grew from the older game of rackets."),
+  ]),
+];

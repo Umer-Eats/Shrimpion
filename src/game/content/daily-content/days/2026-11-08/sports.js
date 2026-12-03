@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('winter-olympics', 'The Winter Olympics', [
+    F("In which year were the first Winter Olympics held?", "1924", ["1896", "1936", "1952"], "The first Winter Olympics were held in 1924."),
+    F("In which French town were the first Winter Olympics?", "Chamonix", ["Grenoble", "Albertville", "Lyon"], "The first Winter Olympics were held in Chamonix."),
+    F("Which country has won the most Winter Olympic medals?", "Norway", ["USA", "Canada", "Germany"], "Norway has won the most Winter Olympic medals."),
+    F("Which Caribbean country's bobsled team ran in 1988?", "Jamaica", ["Cuba", "Haiti", "Barbados"], "Jamaica's bobsled team famously competed in 1988."),
+    F("Which Italian cities co-host the 2026 Winter Olympics?", "Milan and Cortina", ["Rome and Turin", "Venice and Bolzano", "Naples and Bari"], "Milan and Cortina co-host the 2026 Winter Olympics."),
+    F("Which British ski jumper became a folk hero in 1988?", "Eddie the Eagle", ["Torvill", "Amy Williams", "Ski Sunday"], "Eddie the Eagle became a folk hero in 1988."),
+  ]),
+  T('diego-maradona', 'Diego Maradona', [
+    F("Which country did Diego Maradona play for?", "Argentina", ["Brazil", "Uruguay", "Italy"], "Maradona played for Argentina."),
+    F("In which year did Maradona win the World Cup?", "1986", ["1978", "1990", "1994"], "Maradona won the World Cup in 1986."),
+    F("What is Maradona's handball goal against England called?", "Hand of God", ["Golden Goal", "Miracle Goal", "Fist of Fate"], "His handball goal is called the Hand of God."),
+    F("Which Italian club did Maradona lead to league titles?", "Napoli", ["Juventus", "AC Milan", "Roma"], "Maradona led Napoli to league titles."),
+    F("What was Maradona's second goal against England in 1986 voted?", "Goal of the Century", ["Goal of the Year", "Best Solo Goal", "Golden Boot"], "His second goal was voted the Goal of the Century."),
+    F("Which club in Buenos Aires did Maradona support and play for?", "Boca Juniors", ["River Plate", "Racing Club", "Independiente"], "Maradona played for Boca Juniors."),
+  ]),
+  T('indy-500', 'The Indianapolis 500', [
+    F("How many laps of the 2.5-mile oval make up the Indy 500?", "200", ["100", "250", "500"], "Drivers complete 200 laps of the 2.5-mile oval."),
+    F("What does the winner traditionally drink?", "milk", ["champagne", "water", "lemonade"], "The Indy 500 winner traditionally drinks milk."),
+    F("What is the Indianapolis track nicknamed?", "the Brickyard", ["the Oval", "the Speedbowl", "the Ring"], "The track is nicknamed the Brickyard."),
+    F("What do winners kiss at the finish line?", "the yard of bricks", ["the trophy", "the flag", "the car"], "Winners kiss the yard of bricks at the finish line."),
+    F("On which holiday weekend is the race held?", "Memorial Day", ["Labor Day", "Independence Day", "Thanksgiving"], "The race is held on Memorial Day weekend."),
+    F("What is the trophy covered in winners' faces called?", "Borg-Warner Trophy", ["Stanley Cup", "Vince Lombardi Trophy", "Harley J. Earl Trophy"], "Winners' faces are added to the Borg-Warner Trophy."),
+  ]),
+  T('snowboarding', 'Snowboarding', [
+    F("Which sports inspired snowboarding?", "surfing and skating", ["skiing and golf", "rowing", "cycling"], "Snowboarding grew from surfing and skating."),
+    F("In which Winter Olympics did snowboarding debut?", "Nagano 1998", ["Calgary 1988", "Lillehammer 1994", "Salt Lake 2002"], "Snowboarding debuted at Nagano 1998."),
+    F("What is a U-shaped snow ramp called?", "halfpipe", ["quarterpipe", "kicker", "rail"], "Riders do tricks in a halfpipe."),
+    F("Which American rider won three Olympic halfpipe golds?", "Shaun White", ["Tony Hawk", "Chloe Kim", "Jake Burton"], "Shaun White won three Olympic halfpipe golds."),
+    F("Riding with your right foot forward is called what?", "goofy", ["regular", "switch", "fakie"], "Right foot forward is called goofy."),
+    F("Who founded Burton Snowboards in 1977?", "Jake Burton Carpenter", ["Tom Sims", "Sherman Poppen", "Shaun White"], "Jake Burton Carpenter founded Burton Snowboards."),
+  ]),
+  T('roger-federer', 'Roger Federer', [
+    F("Which country is Roger Federer from?", "Switzerland", ["Austria", "Germany", "Sweden"], "Roger Federer is from Switzerland."),
+    F("How many Wimbledon singles titles did Federer win?", "eight", ["five", "seven", "nine"], "Federer won a record eight Wimbledon singles titles."),
+    F("How many Grand Slam singles titles did Federer win?", "20", ["14", "18", "24"], "Federer won 20 Grand Slam singles titles."),
+    F("Which Spaniard was Federer's greatest rival?", "Rafael Nadal", ["Carlos Alcaraz", "David Ferrer", "Carlos Moyá"], "Rafael Nadal was Federer's great rival."),
+    F("In which year did Federer retire?", "2022", ["2018", "2020", "2024"], "Federer retired in 2022."),
+    F("Which shot was Federer especially famous for?", "one-handed backhand", ["two-handed backhand", "underarm serve", "drop shot only"], "Federer was famous for his one-handed backhand."),
+  ]),
+  T('wrestling', 'Wrestling', [
+    F("Which Olympic wrestling style allows holds below the waist?", "freestyle", ["Greco-Roman", "sumo", "catch"], "In freestyle wrestling, holds below the waist are allowed."),
+    F("In Greco-Roman wrestling, which body part cannot be attacked?", "legs", ["arms", "head", "back"], "Greco-Roman wrestlers cannot attack the legs."),
+    F("Which Japanese wrestling uses a circular ring?", "sumo", ["judo", "karate", "aikido"], "Wrestlers in sumo fight in a circular ring."),
+    F("Which grand champion rank tops the sumo rankings?", "yokozuna", ["ozeki", "sekiwake", "komusubi"], "A grand champion in sumo holds the rank of yokozuna."),
+    F("Which Russian wrestler won three Olympic golds and was nicknamed the Experiment?", "Aleksandr Karelin", ["Fedor Emelianenko", "Buvaisar Saitiev", "Khabib Nurmagomedov"], "Aleksandr Karelin was nicknamed the Experiment."),
+    F("What is a hold where a wrestler pins both shoulders called?", "a fall", ["a takedown", "a reversal", "an escape"], "Pinning both shoulders is a fall, which wins the bout."),
+  ]),
+  T('water-polo', 'Water Polo', [
+    F("Where is water polo played?", "in a pool", ["on ice", "on a field", "on sand"], "Water polo is played in a pool."),
+    F("How many players per team are in the water?", "seven", ["five", "six", "eleven"], "Each team has seven players in the water."),
+    F("Which country has won the most Olympic water polo golds?", "Hungary", ["Italy", "USA", "Serbia"], "Hungary has won the most Olympic water polo golds."),
+    F("What is the leg motion used to stay upright called?", "eggbeater kick", ["flutter kick", "frog kick", "dolphin kick"], "Players stay upright with the eggbeater kick."),
+    F("What was early water polo played riding?", "floating barrels", ["horses", "boats", "surfboards"], "Early players rode floating barrels like horses."),
+    F("Which bloody 1956 Olympic match was Hungary v USSR?", "Blood in the Water", ["the Red Pool", "the Melbourne Battle", "the Cold War Game"], "The 1956 Hungary v USSR match was called Blood in the Water."),
+  ]),
+];

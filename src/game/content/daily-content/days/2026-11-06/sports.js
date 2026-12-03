@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('champions-league', 'The UEFA Champions League', [
+    F("Which sport is the UEFA Champions League for?", "soccer", ["basketball", "rugby", "cricket"], "The Champions League is Europe's top club competition in soccer."),
+    F("Which club has won the most European Cups?", "Real Madrid", ["Barcelona", "AC Milan", "Bayern Munich"], "Real Madrid has won the most European Cups."),
+    F("What is the Champions League trophy nicknamed?", "Big Ears", ["the Jug", "the Pot", "the Crown"], "The trophy is nicknamed Big Ears for its large handles."),
+    F("What was the competition called before 1992?", "European Cup", ["UEFA Cup", "Cup Winners' Cup", "Inter-Cities Cup"], "Before 1992 it was called the European Cup."),
+    F("Which English club came back from 3–0 down to win the 2005 final?", "Liverpool", ["Manchester United", "Chelsea", "Arsenal"], "Liverpool came back from 3–0 down against AC Milan in Istanbul."),
+    F("Which club won the first five European Cups, from 1956 to 1960?", "Real Madrid", ["Benfica", "Inter Milan", "Ajax"], "From 1956 to 1960, Real Madrid won the first five European Cups."),
+  ]),
+  T('lionel-messi', 'Lionel Messi', [
+    F("Which country does Lionel Messi play for?", "Argentina", ["Spain", "Brazil", "Uruguay"], "Lionel Messi plays for Argentina."),
+    F("Which club did Messi join as a boy?", "Barcelona", ["Real Madrid", "River Plate", "Boca Juniors"], "Messi joined Barcelona as a boy."),
+    F("In which year did Messi win the World Cup?", "2022", ["2014", "2018", "2010"], "Messi won the World Cup in 2022 in Qatar."),
+    F("What was Messi's first contract with Barcelona reportedly written on?", "a napkin", ["a receipt", "a menu", "a ticket"], "His first Barcelona deal was reportedly written on a napkin in 2000."),
+    F("In which Argentine city was Messi born?", "Rosario", ["Buenos Aires", "Córdoba", "Mendoza"], "Messi was born in Rosario in 1987."),
+    F("Which US club did Messi join in 2023?", "Inter Miami", ["LA Galaxy", "New York City FC", "Atlanta United"], "Messi joined Inter Miami in 2023."),
+  ]),
+  T('boston-marathon', 'The Boston Marathon', [
+    F("Since which year has the Boston Marathon been run?", "1897", ["1920", "1950", "1870"], "The Boston Marathon has been run every year since 1897."),
+    F("On which holiday is the Boston Marathon run?", "Patriots' Day", ["Memorial Day", "Labor Day", "Thanksgiving"], "The race is run on Patriots' Day in April."),
+    F("What is the famous hill near mile 20 called?", "Heartbreak Hill", ["Agony Hill", "Breakneck Hill", "Last Hill"], "Runners face Heartbreak Hill near mile 20."),
+    F("Who ran Boston in 1967 as the first woman with an official number?", "Kathrine Switzer", ["Bobbi Gibb", "Joan Benoit", "Grete Waitz"], "Kathrine Switzer ran with an official number in 1967 despite an official trying to stop her."),
+    F("Who was the first woman to run the whole race, unofficially, in 1966?", "Bobbi Gibb", ["Kathrine Switzer", "Nina Kuscsik", "Sara Mae Berman"], "Bobbi Gibb ran the whole race unofficially in 1966, hiding in the bushes at the start."),
+    F("Which college's students form a famous Scream Tunnel?", "Wellesley", ["Harvard", "MIT", "Boston College"], "The students of Wellesley College cheer runners in the Scream Tunnel."),
+  ]),
+  T('figure-skating', 'Figure Skating', [
+    F("On what surface is figure skating performed?", "ice", ["wood", "grass", "sand"], "Figure skating is performed on ice."),
+    F("Which jump starts forward and has an extra half rotation?", "Axel", ["Lutz", "Salchow", "Loop"], "The Axel starts forward, so it has an extra half rotation."),
+    F("Who is the Axel jump named after?", "Axel Paulsen", ["Axel Salchow", "Ulrich Salchow", "Dick Button"], "The jump is named after the Norwegian skater Axel Paulsen."),
+    F("Which American skater landed the first quadruple Axel in competition, in 2022?", "Ilia Malinin", ["Nathan Chen", "Yuzuru Hanyu", "Vincent Zhou"], "Ilia Malinin landed the first quad Axel in competition in 2022."),
+    F("Which British pair scored perfect 6.0s for Boléro in 1984?", "Torvill and Dean", ["Gordeeva and Grinkov", "Belbin and Agosto", "Virtue and Moir"], "Torvill and Dean won gold in 1984 dancing to Boléro."),
+    F("Which Norwegian skater won three Olympic golds and became a film star?", "Sonja Henie", ["Katarina Witt", "Peggy Fleming", "Dorothy Hamill"], "Sonja Henie won three Olympic golds and starred in Hollywood films."),
+  ]),
+  T('jackie-robinson', 'Jackie Robinson', [
+    F("Which sport did Jackie Robinson play?", "baseball", ["basketball", "football", "boxing"], "Jackie Robinson played baseball."),
+    F("What barrier did Robinson break in 1947?", "the color line", ["the sound barrier", "the age limit", "the salary cap"], "In 1947 Robinson broke the color line in Major League Baseball."),
+    F("For which team did Robinson play?", "Brooklyn Dodgers", ["New York Yankees", "Boston Red Sox", "Chicago Cubs"], "Robinson played for the Brooklyn Dodgers."),
+    F("Which number did Robinson wear, now retired by every team?", "42", ["24", "7", "23"], "Robinson's number 42 is retired by every MLB team."),
+    F("Which executive signed Robinson?", "Branch Rickey", ["Walter O'Malley", "Leo Durocher", "Bill Veeck"], "The Dodgers executive Branch Rickey signed Robinson."),
+    F("At which university did Robinson letter in four sports?", "UCLA", ["USC", "Stanford", "Berkeley"], "Robinson lettered in four sports at UCLA."),
+  ]),
+  T('rowing', 'Rowing', [
+    F("What do rowers sit facing?", "backward", ["forward", "sideways", "upward"], "Rowers sit facing backward, toward the stern."),
+    F("Who steers a rowing eight and calls the rhythm?", "the coxswain", ["the stroke", "the bow", "the captain"], "In an eight, the coxswain steers and calls the rhythm."),
+    F("Which famous annual race on the Thames is between two universities?", "Boat Race", ["Henley Regatta", "Head of the River", "Thames Cup"], "Oxford and Cambridge meet in the Boat Race on the Thames."),
+    F("Which British rower won gold at five straight Olympics?", "Steve Redgrave", ["Matthew Pinsent", "James Cracknell", "Ben Ainslie"], "Steve Redgrave won gold at five straight Olympics."),
+    F("What is a race on a river where boats start one after another called?", "head race", ["regatta", "sprint", "bumps"], "In a head race, boats start one after another and race the clock."),
+    F("Which Cambridge race has boats trying to physically bump the boat ahead?", "the Bumps", ["the Clash", "the Knock", "the Ram"], "In the Bumps, crews try to catch and bump the boat in front."),
+  ]),
+  T('kabaddi', 'Kabaddi', [
+    F("In which country did kabaddi originate?", "India", ["Pakistan", "Iran", "China"], "Kabaddi originated in India."),
+    F("What must a raider keep chanting during a raid?", "kabaddi", ["go go", "victory", "one two"], "The raider must chant the word kabaddi without taking a breath."),
+    F("How many players are on court per team in standard kabaddi?", "seven", ["five", "nine", "eleven"], "Each team has seven players on court."),
+    F("Which professional kabaddi league began in India in 2014?", "Pro Kabaddi League", ["Indian Super League", "IPL", "Hockey India League"], "The Pro Kabaddi League began in 2014."),
+    F("Which country has won every men's Kabaddi World Cup?", "India", ["Iran", "Pakistan", "Bangladesh"], "India has won every men's Kabaddi World Cup."),
+    F("What is a tag by the raider that scores a point called?", "a touch point", ["a strike", "a hit", "a goal"], "Touching a defender and escaping earns a touch point."),
+  ]),
+];

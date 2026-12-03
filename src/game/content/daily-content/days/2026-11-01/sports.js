@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('fifa-world-cup', 'The FIFA World Cup', [
+    F("Which country has won the men's FIFA World Cup the most times?", "Brazil", ["Germany", "Italy", "Argentina"], "Brazil has won the men's FIFA World Cup a record five times."),
+    F("Which country hosted and won the first World Cup in 1930?", "Uruguay", ["Brazil", "Italy", "Argentina"], "Uruguay hosted and won the first FIFA World Cup in 1930."),
+    F("Which FIFA president was the original World Cup trophy named after?", "Jules Rimet", ["Sepp Blatter", "João Havelange", "Stanley Rous"], "The original trophy was named after FIFA president Jules Rimet."),
+    F("What was the name of the dog that found the stolen World Cup trophy in London in 1966?", "Pickles", ["Lassie", "Rover", "Bobby"], "A dog named Pickles found the stolen World Cup trophy under a hedge in London in 1966."),
+    F("Who scored a hat-trick for England in the 1966 World Cup final?", "Geoff Hurst", ["Bobby Charlton", "Martin Peters", "Roger Hunt"], "Geoff Hurst scored a hat-trick for England in the 1966 World Cup final."),
+    F("Which French striker scored a record 13 goals at a single World Cup in 1958?", "Just Fontaine", ["Raymond Kopa", "Michel Platini", "Thierry Henry"], "Just Fontaine of France scored 13 goals at the 1958 World Cup, a record for one tournament."),
+  ]),
+  T('usain-bolt', 'Usain Bolt', [
+    F("Which country did Usain Bolt sprint for?", "Jamaica", ["Trinidad and Tobago", "Bahamas", "Barbados"], "Usain Bolt sprinted for Jamaica and became the fastest man in recorded history."),
+    F("What is Bolt's 100 meters world record?", "9.58 seconds", ["9.63 seconds", "9.69 seconds", "9.72 seconds"], "Bolt set the 100 meters world record of 9.58 seconds in 2009."),
+    F("What is Bolt's archer-like victory pose known as?", "the Lightning Bolt", ["the Mobot", "the Dab", "the Archer"], "Bolt's victory pose, pointing to the sky like an archer, is known as the Lightning Bolt."),
+    F("In which city did Bolt set both his 100 and 200 meters world records in 2009?", "Berlin", ["Beijing", "London", "Osaka"], "Bolt ran 19.19 seconds for 200 meters at the 2009 World Championships in Berlin."),
+    F("How many Olympic gold medals does Bolt hold after one relay gold was stripped?", "eight", ["six", "nine", "eleven"], "Bolt holds eight Olympic gold medals after a 2008 relay gold was stripped over a teammate's doping."),
+    F("Who coached Usain Bolt through his record-breaking career?", "Glen Mills", ["Stephen Francis", "John Smith", "Dennis Johnson"], "Glen Mills coached Usain Bolt through his record-breaking career."),
+  ]),
+  T('wimbledon', 'Wimbledon', [
+    F("On what surface is Wimbledon played?", "grass", ["clay", "hard court", "carpet"], "Wimbledon is the only Grand Slam tournament still played on grass."),
+    F("Which fruit do Wimbledon spectators traditionally eat with cream?", "strawberries", ["raspberries", "cherries", "blueberries"], "Spectators at Wimbledon traditionally eat strawberries and cream."),
+    F("What color must players wear almost entirely at Wimbledon?", "white", ["green", "purple", "cream"], "Wimbledon's dress code requires players to wear almost entirely white."),
+    F("In which year was the first Wimbledon Championship held?", "1877", ["1857", "1897", "1912"], "The first Wimbledon Championship was held in 1877, making it the oldest tennis tournament in the world."),
+    F("Who in 2013 became the first British man in 77 years to win Wimbledon's singles?", "Andy Murray", ["Tim Henman", "Greg Rusedski", "Fred Perry"], "Andy Murray became the first British man in 77 years to win Wimbledon's singles title in 2013."),
+    F("Which private club hosts Wimbledon?", "All England Club", ["Queen's Club", "Hurlingham Club", "Royal Tennis Club"], "Wimbledon is hosted by the All England Club, officially the All England Lawn Tennis and Croquet Club."),
+  ]),
+  T('cricket', 'Cricket', [
+    F("How many players does a cricket team put on the field?", "eleven", ["nine", "ten", "twelve"], "A cricket team fields eleven players."),
+    F("What are the two small pieces resting on top of the stumps called?", "bails", ["pegs", "caps", "tips"], "Two bails rest on top of the three stumps to form the wicket."),
+    F("How many legal deliveries make up a standard over?", "six", ["four", "five", "eight"], "A standard over in cricket is made up of six legal deliveries."),
+    F("What is a batter's score of zero called?", "duck", ["blank", "goose", "nil"], "A batter dismissed without scoring is said to be out for a duck."),
+    F("Which 20-overs-a-side format did England introduce professionally in 2003?", "Twenty20", ["The Hundred", "One Day International", "Test cricket"], "England introduced professional Twenty20 cricket in 2003, with each side batting for 20 overs."),
+    F("What is running out a non-striker who leaves the crease early nicknamed?", "Mankad", ["Bodyline", "Doosra", "Nightwatchman"], "Running out a non-striker who backs up too far is nicknamed a Mankad, after an Indian all-rounder who did it in a 1947 Test."),
+  ]),
+  T('tour-de-france', 'The Tour de France', [
+    F("What color jersey does the overall leader of the Tour de France wear?", "yellow", ["green", "white", "red"], "The overall leader of the Tour de France wears the yellow jersey."),
+    F("In which city does the Tour de France traditionally finish?", "Paris", ["Lyon", "Marseille", "Bordeaux"], "The Tour de France traditionally finishes on the Champs-Élysées in Paris."),
+    F("What is the main pack of riders in a road race called?", "peloton", ["echelon", "breakaway", "domestique"], "The main pack of riders in a road race is called the peloton."),
+    F("Which rider wins the polka-dot jersey?", "best climber", ["best sprinter", "best young rider", "most aggressive rider"], "The polka-dot jersey goes to the best climber, the King of the Mountains."),
+    F("Which famous Tour climb winds up 21 numbered hairpin bends?", "Alpe d'Huez", ["Mont Ventoux", "Col du Galibier", "Col du Tourmalet"], "The climb to Alpe d'Huez winds up 21 numbered hairpin bends."),
+    F("Who became the first five-time winner of the Tour de France, in 1964?", "Jacques Anquetil", ["Eddy Merckx", "Bernard Hinault", "Miguel Induráin"], "Jacques Anquetil became the first five-time Tour de France winner in 1964."),
+  ]),
+  T('muhammad-ali', 'Muhammad Ali', [
+    F("What was Muhammad Ali's birth name?", "Cassius Clay", ["Joseph Barrow", "Walker Smith", "Rocco Marchegiano"], "Muhammad Ali was born Cassius Clay in Louisville, Kentucky, in 1942."),
+    F("Complete Ali's boast: float like a butterfly, sting like a what?", "bee", ["wasp", "scorpion", "hornet"], "Ali promised to float like a butterfly, sting like a bee."),
+    F("What was Ali's 1974 fight with George Foreman in Zaire called?", "Rumble in the Jungle", ["Thrilla in Manila", "Fight of the Century", "Brawl in Kinshasa"], "Ali beat George Foreman in the Rumble in the Jungle in Kinshasa, Zaire, in 1974."),
+    F("What was Ali's tactic of leaning on the ropes to tire Foreman out called?", "rope-a-dope", ["bob and weave", "peek-a-boo", "Philly shell"], "Ali let Foreman punch himself out with the rope-a-dope tactic."),
+    F("In which city did Ali win Olympic gold in 1960?", "Rome", ["Melbourne", "Tokyo", "Helsinki"], "As a young amateur, Ali won light heavyweight gold at the 1960 Olympics in Rome."),
+    F("Who trained Ali for most of his career?", "Angelo Dundee", ["Cus D'Amato", "Eddie Futch", "Emanuel Steward"], "Angelo Dundee trained Ali for most of his professional career."),
+  ]),
+  T('sumo', 'Sumo Wrestling', [
+    F("Which country is sumo's homeland?", "Japan", ["China", "Korea", "Mongolia"], "Sumo is the national sport of Japan, with roots in Shinto ritual."),
+    F("What is the highest rank in sumo?", "yokozuna", ["ozeki", "sekiwake", "komusubi"], "The highest rank a sumo wrestler can reach is yokozuna."),
+    F("What do sumo wrestlers throw into the ring to purify it?", "salt", ["rice", "sand", "water"], "Before a bout, wrestlers throw salt into the ring to purify it."),
+    F("What is the raised clay sumo ring called?", "dohyō", ["dojo", "tatami", "hanamichi"], "Sumo bouts take place in a raised clay ring called the dohyō."),
+    F("How many official grand tournaments does professional sumo hold each year?", "six", ["four", "eight", "twelve"], "Professional sumo holds six official grand tournaments each year."),
+    F("Which Hawaiian-born wrestler became the first foreign-born yokozuna in 1993?", "Akebono", ["Konishiki", "Musashimaru", "Hakuhō"], "Hawaiian-born Akebono became the first foreign-born yokozuna in 1993."),
+  ]),
+];

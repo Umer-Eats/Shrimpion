@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('salvador-dali', 'Salvador Dalí', [
+    F("Which art movement is Salvador Dalí famous for?", "Surrealism", ["Cubism", "Impressionism", "Pop Art"], "Dalí was a leading figure of Surrealism."),
+    F("What melts in Dalí's The Persistence of Memory?", "clocks", ["candles", "faces", "ice"], "Soft, melting clocks drape over branches in The Persistence of Memory."),
+    F("What famous facial feature did Dalí have?", "an upturned mustache", ["a long beard", "a monocle", "a scar"], "Dalí was known for an upturned mustache."),
+    F("Which country was Dalí from?", "Spain", ["France", "Italy", "Mexico"], "Salvador Dalí was from Spain."),
+    F("Which famous phone sculpture did Dalí make with a seafood handset?", "Lobster Telephone", ["Crab Radio", "Fish Clock", "Shrimp Lamp"], "Dalí's Lobster Telephone has a lobster for a handset."),
+    F("Which candy's logo did Dalí design in 1969?", "Chupa Chups", ["Haribo", "Toblerone", "Mentos"], "Dalí designed the Chupa Chups logo in 1969."),
+  ]),
+  T('petra', 'Petra', [
+    F("In which country is Petra?", "Jordan", ["Egypt", "Syria", "Saudi Arabia"], "Petra is in Jordan."),
+    F("Into what is Petra carved?", "rose-red rock", ["white marble", "ice", "volcanic glass"], "Petra is carved into rose-red rock."),
+    F("Which people built Petra?", "Nabataeans", ["Romans", "Persians", "Egyptians"], "The Nabataeans built Petra."),
+    F("What is Petra's most famous building, with a carved facade?", "the Treasury", ["the Palace", "the Temple", "the Tower"], "Visitors first see the Treasury at the end of the gorge."),
+    F("What is the narrow gorge leading into Petra called?", "the Siq", ["the Wadi", "the Gate", "the Pass"], "Visitors walk through the Siq to reach Petra."),
+    F("Which Indiana Jones film used Petra's Treasury?", "The Last Crusade", ["Raiders of the Lost Ark", "Temple of Doom", "Dial of Destiny"], "Petra's Treasury appears in The Last Crusade."),
+  ]),
+  T('brooklyn-bridge', 'The Brooklyn Bridge', [
+    F("Which city is the Brooklyn Bridge in?", "New York", ["Boston", "Chicago", "Philadelphia"], "The Brooklyn Bridge is in New York."),
+    F("Which river does the Brooklyn Bridge cross?", "East River", ["Hudson River", "Harlem River", "Potomac"], "The bridge crosses the East River."),
+    F("What kind of bridge is the Brooklyn Bridge?", "suspension bridge", ["arch bridge", "beam bridge", "drawbridge"], "The Brooklyn Bridge is a suspension bridge."),
+    F("In which year did the Brooklyn Bridge open?", "1883", ["1850", "1900", "1931"], "The Brooklyn Bridge opened in 1883."),
+    F("Who took over building the bridge after her husband fell ill?", "Emily Roebling", ["Clara Barton", "Edith Wharton", "Nellie Bly"], "Emily Roebling oversaw the work after her husband fell ill."),
+    F("Which circus animals crossed the bridge to prove it was safe?", "elephants", ["horses", "camels", "lions"], "P. T. Barnum marched 21 elephants across to prove it was safe."),
+  ]),
+  T('napoleon', 'Napoleon Bonaparte', [
+    F("Which country did Napoleon rule?", "France", ["Italy", "Spain", "Austria"], "Napoleon ruled France."),
+    F("On which island was Napoleon born?", "Corsica", ["Sicily", "Sardinia", "Malta"], "Napoleon was born on Corsica."),
+    F("At which battle was Napoleon finally defeated in 1815?", "Waterloo", ["Austerlitz", "Trafalgar", "Leipzig"], "Napoleon was finally defeated at Waterloo."),
+    F("On which remote island did Napoleon die in exile?", "Saint Helena", ["Elba", "Corsica", "Madeira"], "Napoleon died in exile on Saint Helena."),
+    F("Which legal code did Napoleon introduce?", "Napoleonic Code", ["Magna Carta", "Code of Hammurabi", "Justinian Code"], "The Napoleonic Code is still the basis of law in many countries."),
+    F("Which stone, found during his Egypt campaign, unlocked hieroglyphs?", "Rosetta Stone", ["Moabite Stone", "Behistun Stone", "Palermo Stone"], "French soldiers found the Rosetta Stone in 1799."),
+  ]),
+  T('dolphins', 'Dolphins', [
+    F("What kind of animal is a dolphin?", "mammal", ["fish", "reptile", "amphibian"], "A dolphin is a mammal, not a fish."),
+    F("How do dolphins breathe?", "through a blowhole", ["through gills", "through skin", "through a snout"], "Dolphins breathe through a blowhole."),
+    F("What do dolphins use to find food by sound?", "echolocation", ["sonar pings", "smell", "magnetism"], "Dolphins use echolocation to find food."),
+    F("Which is the largest member of the dolphin family?", "orca", ["blue whale", "beluga", "narwhal"], "The orca is the largest member of the dolphin family."),
+    F("Which pink dolphin lives in the Amazon River?", "boto", ["vaquita", "beluga", "dugong"], "The pink boto lives in the Amazon River."),
+    F("What do bottlenose dolphins use as names for each other?", "signature whistles", ["clicks", "songs", "slaps"], "Bottlenose dolphins use signature whistles like names."),
+  ]),
+  T('labors-of-hercules', 'The Labors of Hercules', [
+    F("How many labors did Hercules perform?", "twelve", ["seven", "ten", "nine"], "Hercules performed twelve labors."),
+    F("Which lion did Hercules kill in his first labor?", "Nemean lion", ["Cretan lion", "Lion of Thebes", "Golden lion"], "His first labor was to kill the Nemean lion."),
+    F("Which many-headed serpent did Hercules fight?", "Hydra", ["Medusa", "Cerberus", "Typhon"], "Hercules fought the many-headed Hydra."),
+    F("Which three-headed dog did Hercules bring up from the underworld?", "Cerberus", ["Orthrus", "Ladon", "Argos"], "His last labor was to fetch Cerberus."),
+    F("How did Hercules clean the huge Augean stables in one day?", "rerouted two rivers", ["used a broom", "burned them", "hired help"], "Hercules rerouted two rivers through the stables."),
+    F("Which king set Hercules his labors?", "Eurystheus", ["Minos", "Priam", "Agamemnon"], "King Eurystheus set Hercules his labors."),
+  ]),
+  T('paper', 'Paper', [
+    F("Which country invented paper?", "China", ["Egypt", "Greece", "India"], "Paper was invented in China."),
+    F("Which Chinese official is credited with inventing paper around 105 AD?", "Cai Lun", ["Confucius", "Sun Tzu", "Lu Yu"], "Cai Lun is credited with inventing paper around 105 AD."),
+    F("What is most paper made from today?", "wood pulp", ["cotton only", "papyrus", "plastic"], "Most paper today is made from wood pulp."),
+    F("Which Egyptian writing material gave paper its name?", "papyrus", ["parchment", "vellum", "linen"], "The word paper comes from papyrus."),
+    F("Which battle in 751 is said to have spread papermaking west?", "Battle of Talas", ["Battle of Hastings", "Battle of Tours", "Battle of Manzikert"], "Papermaking is said to have spread west after the Battle of Talas."),
+    F("What is Japanese paper made from mulberry bark called?", "washi", ["origami", "shoji", "kozo"], "Traditional Japanese washi is made from mulberry bark."),
+  ]),
+];

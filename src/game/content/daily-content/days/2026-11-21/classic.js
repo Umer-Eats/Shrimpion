@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('matisse', 'Henri Matisse', [
+    F("Which country was Henri Matisse from?", "France", ["Spain", "Belgium", "Italy"], "Matisse was from France."),
+    F("Which wild-color movement did Matisse lead?", "Fauvism", ["Cubism", "Dadaism", "Futurism"], "He led Fauvism, the wild beasts."),
+    F("What does Fauves mean in French?", "wild beasts", ["bright lights", "loud colors", "free spirits"], "Critics called them wild beasts."),
+    F("What did Matisse make late in life with scissors?", "paper cut-outs", ["sculptures", "quilts", "masks"], "He made paper cut-outs."),
+    F("Which Matisse painting shows five figures dancing in a ring?", "Dance", ["Music", "Joy of Life", "The Red Studio"], "His painting Dance shows a ring of dancers."),
+    F("Which painter was Matisse's friendly rival?", "Pablo Picasso", ["Claude Monet", "Paul Cézanne", "Georges Braque"], "Pablo Picasso was his rival and friend."),
+  ]),
+  T('moai', 'The Moai of Easter Island', [
+    F("What are the moai?", "giant stone statues", ["wooden totems", "cave paintings", "stone temples"], "The moai are giant stone statues."),
+    F("Which ocean is Easter Island in?", "Pacific", ["Atlantic", "Indian", "Southern"], "Easter Island lies in the Pacific."),
+    F("Which country does Easter Island belong to?", "Chile", ["Peru", "New Zealand", "France"], "It belongs to Chile."),
+    F("What is the island's native name?", "Rapa Nui", ["Tahiti", "Aotearoa", "Hawaiki"], "The native name is Rapa Nui."),
+    F("Which way do most moai face?", "inland", ["out to sea", "north", "upward"], "Most face inland, toward villages."),
+    F("How do some experts think the moai were moved?", "walked with ropes", ["rolled on logs", "floated", "carried by giants"], "Rocked side to side, they may have been walked with ropes."),
+  ]),
+  T('hot-air-balloons', 'Hot Air Balloons', [
+    F("Which French brothers flew the first hot air balloon?", "Montgolfier", ["Wright", "Lumière", "Michelin"], "The Montgolfier brothers flew it."),
+    F("In which year did the first crewed balloon flight happen?", "1783", ["1683", "1883", "1903"], "The first crewed flight was in 1783."),
+    F("Which animals were the first balloon passengers?", "farm animals", ["two dogs", "a cat", "mice"], "A sheep, a duck and a rooster, all farm animals, flew first."),
+    F("What makes a hot air balloon rise?", "hot air is lighter", ["helium", "magnets", "wind only"], "It rises because hot air is lighter."),
+    F("What is the balloon's basket made of traditionally?", "wicker", ["steel", "plastic", "glass"], "The basket is woven wicker."),
+    F("Which Turkish region is famous for balloon rides at dawn?", "Cappadocia", ["Antalya", "Bodrum", "Izmir"], "Cappadocia fills with balloons at dawn."),
+  ]),
+  T('silk-road', 'The Silk Road', [
+    F("Which two regions did the Silk Road connect?", "China and Rome", ["India and Africa", "Japan and Korea", "Europe and America"], "It linked China and Rome's world."),
+    F("Which luxury fabric gave the road its name?", "silk", ["wool", "cotton", "linen"], "It is named after silk."),
+    F("Which German geographer coined the name Silk Road?", "Ferdinand von Richthofen", ["Alexander von Humboldt", "Carl Ritter", "Sven Hedin"], "Ferdinand von Richthofen coined it."),
+    F("Which disease spread along trade routes in the 1340s?", "the Black Death", ["smallpox", "cholera", "measles"], "Along them spread the Black Death."),
+    F("Which Uzbek city was a Silk Road jewel?", "Samarkand", ["Tashkent", "Almaty", "Baku"], "Samarkand was a Silk Road jewel."),
+    F("What were roadside inns for caravans called?", "caravanserais", ["hostels", "motels", "pagodas"], "Caravans rested in caravanserais."),
+  ]),
+  T('ants', 'Ants', [
+    F("What is the egg-laying leader of an ant colony called?", "queen", ["king", "chief", "mother"], "The colony's eggs come from the queen."),
+    F("How do ants mostly communicate?", "chemical trails", ["sounds", "colors", "dances"], "They use chemical trails."),
+    F("Which ants grow fungus gardens?", "leafcutter ants", ["fire ants", "army ants", "carpenter ants"], "Fungus is farmed by leafcutter ants."),
+    F("Which insects do some ants herd like cattle?", "aphids", ["bees", "beetles", "flies"], "Some ants herd aphids for honeydew."),
+    F("About how many times their weight can ants carry?", "50 times", ["2 times", "5 times", "1,000 times"], "Some carry 50 times their weight."),
+    F("Which ants form living bridges with their bodies?", "army ants", ["sugar ants", "red wood ants", "honeypot ants"], "Living bridges are built by army ants."),
+  ]),
+  T('gold', 'Gold', [
+    F("What is gold's chemical symbol?", "Au", ["Ag", "Gd", "Go"], "Gold's symbol is Au."),
+    F("What does the symbol Au come from?", "aurum", ["aureus", "aura", "auric"], "It comes from Latin aurum."),
+    F("Why doesn't gold rust or tarnish?", "it barely reacts", ["it's painted", "it's cold", "it's soft"], "Gold stays shiny because it barely reacts."),
+    F("How thin can gold be beaten into leaf?", "see-through thin", ["1 cm", "1 mm", "a coin's width"], "Gold leaf can be see-through thin."),
+    F("What does 24 karat gold mean?", "pure gold", ["half gold", "gold-plated", "gold-colored"], "24 karat means pure gold."),
+    F("Which country holds the most gold reserves?", "USA", ["Switzerland", "China", "UK"], "The USA holds the most reserves."),
+  ]),
+  T('pirates', 'Pirates', [
+    F("What was Blackbeard's real name?", "Edward Teach", ["William Kidd", "Henry Morgan", "Calico Jack"], "Blackbeard was Edward Teach."),
+    F("What is the skull-and-crossbones flag called?", "Jolly Roger", ["Black Jack", "Union Jack", "Red Duster"], "The pirate flag is the Jolly Roger."),
+    F("Which two women pirates sailed with Calico Jack?", "Anne Bonny and Mary Read", ["Grace O'Malley and Ching Shih", "Jane and Mary", "Ann and Kate"], "Anne Bonny and Mary Read sailed with him."),
+    F("Which Chinese pirate commanded a fleet of hundreds of ships?", "Ching Shih", ["Zheng He", "Koxinga", "Wang Zhi"], "Ching Shih commanded a vast fleet."),
+    F("Which pirate buried treasure, legend says, on Gardiners Island?", "William Kidd", ["Blackbeard", "Henry Morgan", "Bartholomew Roberts"], "William Kidd buried treasure there."),
+    F("What were government-licensed pirates called?", "privateers", ["buccaneers", "corsairs", "freebooters"], "Licensed pirates were privateers."),
+  ]),
+];

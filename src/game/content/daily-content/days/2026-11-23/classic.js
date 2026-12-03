@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('lascaux', 'Lascaux Cave Paintings', [
+    F("Which country is the Lascaux cave in?", "France", ["Spain", "Italy", "Portugal"], "Lascaux is in France."),
+    F("Who found Lascaux in 1940?", "four teenagers", ["a priest", "a farmer", "soldiers"], "It was found by four teenagers and a dog."),
+    F("About how old are the Lascaux paintings?", "17,000 years", ["1,700 years", "170,000 years", "500 years"], "They are about 17,000 years old."),
+    F("Which animals appear most often at Lascaux?", "horses", ["lions", "fish", "birds"], "Painted horses appear most often."),
+    F("Why was Lascaux closed to the public in 1963?", "breath damaged it", ["a flood", "a war", "a collapse"], "Visitors' breath damaged it."),
+    F("What is the replica cave for visitors called?", "Lascaux IV", ["Lascaux Lite", "New Lascaux", "Lascaux Park"], "Visitors tour Lascaux IV."),
+  ]),
+  T('neuschwanstein', 'Neuschwanstein Castle', [
+    F("Which country is Neuschwanstein Castle in?", "Germany", ["Austria", "Switzerland", "France"], "Neuschwanstein is in Germany."),
+    F("Which king built Neuschwanstein?", "Ludwig II", ["Frederick I", "Wilhelm II", "Otto I"], "King Ludwig II built it."),
+    F("What was Ludwig II's nickname?", "the Fairy Tale King", ["the Iron King", "the Bald King", "the Sun King"], "He was the Fairy Tale King."),
+    F("Which Disney castle was inspired by Neuschwanstein?", "Sleeping Beauty Castle", ["Cinderella Castle", "Beast's Castle", "Elsa's Palace"], "Sleeping Beauty Castle was inspired by it."),
+    F("Which composer's operas inspired the castle's rooms?", "Richard Wagner", ["Mozart", "Verdi", "Brahms"], "Its rooms honor Richard Wagner."),
+    F("How long did Ludwig live in the castle?", "only 172 days", ["50 years", "10 years", "never"], "He stayed only 172 days."),
+  ]),
+  T('bicycle', 'The Bicycle', [
+    F("What was the early pedal-less bicycle called?", "dandy horse", ["penny-farthing", "boneshaker", "tandem"], "The first one was the dandy horse."),
+    F("Which bike had a huge front wheel?", "penny-farthing", ["dandy horse", "safety bicycle", "BMX"], "The penny-farthing had a huge front wheel."),
+    F("Which Scottish vet invented the air-filled tire?", "John Dunlop", ["John McAdam", "James Watt", "Alexander Bell"], "John Dunlop invented it."),
+    F("Which country has more bikes than people?", "Netherlands", ["China", "Denmark", "Japan"], "The Netherlands has more bikes than people."),
+    F("Which brothers ran a bicycle shop before flying?", "the Wright brothers", ["the Lumière brothers", "the Grimm brothers", "the Marx brothers"], "Before flying, the Wright brothers sold bicycles."),
+    F("What was the design with equal wheels and a chain called?", "safety bicycle", ["dandy horse", "penny-farthing", "velocipede"], "It was called the safety bicycle."),
+  ]),
+  T('gold-rush', 'The Gold Rush', [
+    F("Which US state had the famous 1849 gold rush?", "California", ["Alaska", "Nevada", "Colorado"], "The 1849 rush was in California."),
+    F("What were the 1849 prospectors called?", "forty-niners", ["sooners", "pioneers", "gold diggers"], "They were called forty-niners."),
+    F("At whose mill was gold found in 1848?", "Sutter's Mill", ["Miller's Mill", "Gold Mill", "Smith's Mill"], "Gold was found at Sutter's Mill."),
+    F("Which Canadian region had a gold rush in 1896?", "the Klondike", ["Ontario", "Quebec", "Nova Scotia"], "Prospectors rushed the Klondike."),
+    F("Which jeans maker got rich supplying miners?", "Levi Strauss", ["Wrangler", "Lee", "Calvin Klein"], "Levi Strauss sold them sturdy pants."),
+    F("Which San Francisco football team is named after the miners?", "49ers", ["Raiders", "Giants", "Warriors"], "The 49ers are named for them."),
+  ]),
+  T('snakes', 'Snakes', [
+    F("How do snakes smell?", "with their tongues", ["with their eyes", "with their tails", "with scales"], "Snakes smell with their tongues."),
+    F("Which is the longest venomous snake?", "king cobra", ["black mamba", "rattlesnake", "taipan"], "The longest venomous snake is the king cobra."),
+    F("Which snake shakes its tail as a warning?", "rattlesnake", ["python", "boa", "viper"], "The rattlesnake shakes its tail."),
+    F("Which country has no native snakes besides New Zealand?", "Ireland", ["Iceland only", "Japan", "Wales"], "Ireland has no native snakes."),
+    F("What do snakes shed as they grow?", "their skin", ["their fangs", "their tails", "their eyes"], "Snakes shed their skin."),
+    F("Which pit organs let some snakes sense heat?", "pit organs", ["gills", "horns", "whiskers"], "Vipers sense heat with pit organs."),
+  ]),
+  T('tulip-mania', 'Tulip Mania', [
+    F("Which country had Tulip Mania in the 1630s?", "Netherlands", ["Turkey", "France", "England"], "Tulip Mania gripped the Netherlands."),
+    F("Which country did tulips originally come from?", "Turkey", ["Netherlands", "China", "Spain"], "Tulips came from Turkey."),
+    F("What made striped tulips so prized?", "a virus", ["paint", "rare soil", "crossbreeding only"], "The stripes came from a virus."),
+    F("Which tulip was the most prized?", "Semper Augustus", ["Black Parrot", "Queen of Night", "Red Emperor"], "Semper Augustus was the prize."),
+    F("In which year did the tulip market crash?", "1637", ["1537", "1737", "1837"], "The crash came in 1637."),
+    F("What is Tulip Mania often called today?", "the first bubble", ["the first bank", "the first war", "the first fair"], "It is called the first bubble."),
+  ]),
+  T('sundials', 'Sundials', [
+    F("What tells time on a sundial?", "a shadow", ["a needle", "a spring", "water"], "On a sundial, a shadow tells the time."),
+    F("What is the shadow-casting part called?", "gnomon", ["dial", "spike", "hand"], "The pointer is the gnomon."),
+    F("Why are sundials useless at night?", "no sunlight", ["too cold", "too dark to read", "they rust"], "With no sunlight, there is no shadow."),
+    F("Which way does a sundial's shadow move in the north?", "clockwise", ["counterclockwise", "up and down", "it doesn't"], "It moves clockwise, which clocks copied."),
+    F("Where must the gnomon point in the Northern Hemisphere?", "true north", ["east", "the Sun", "south"], "It must point to true north."),
+    F("Which Mars rover carried a sundial?", "Spirit", ["Sojourner", "Curiosity only", "Viking"], "The rover Spirit carried one."),
+  ]),
+];

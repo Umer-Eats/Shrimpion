@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('cezanne', 'Paul Cézanne', [
+    F("Which country was Paul Cézanne from?", "France", ["Spain", "Belgium", "Italy"], "Cézanne was from France."),
+    F("Which mountain did Cézanne paint over and over?", "Mont Sainte-Victoire", ["Mont Blanc", "Matterhorn", "Mont Ventoux"], "He painted Mont Sainte-Victoire many times."),
+    F("Which art movement did Cézanne help lead to?", "Cubism", ["Baroque", "Surrealism", "Rococo"], "His work led toward Cubism."),
+    F("Which card game scene did Cézanne paint in a series?", "The Card Players", ["The Gamblers", "Poker Night", "The Cheat"], "He painted The Card Players."),
+    F("Which famous novelist was Cézanne's childhood friend?", "Émile Zola", ["Victor Hugo", "Gustave Flaubert", "Marcel Proust"], "Émile Zola was his friend."),
+    F("Which painter called Cézanne the father of us all?", "Pablo Picasso", ["Henri Matisse", "Claude Monet", "Vincent van Gogh"], "Pablo Picasso called him that."),
+  ]),
+  T('kremlin', 'The Kremlin', [
+    F("Which city is the Kremlin in?", "Moscow", ["St. Petersburg", "Kyiv", "Minsk"], "The Kremlin is in Moscow."),
+    F("What does kremlin mean in Russian?", "fortress", ["palace", "church", "red"], "Kremlin means fortress."),
+    F("Which giant bell sits broken in the Kremlin?", "Tsar Bell", ["Liberty Bell", "Big Ben", "Kremlin Chime"], "The Tsar Bell sits broken."),
+    F("Which huge cannon was never fired in war?", "Tsar Cannon", ["Big Bertha", "Dardanelles Gun", "Mons Meg"], "The Tsar Cannon was never fired in war."),
+    F("Which colorful cathedral stands just outside the Kremlin?", "St. Basil's", ["St. Isaac's", "Christ the Saviour", "Kazan"], "St. Basil's stands just outside."),
+    F("Which square lies beside the Kremlin?", "Red Square", ["Palace Square", "Freedom Square", "Revolution Square"], "Red Square lies beside it."),
+  ]),
+  T('bletchley', 'Bletchley Park', [
+    F("What was Bletchley Park in WWII?", "a codebreaking center", ["an airbase", "a prison", "a hospital"], "It was a codebreaking center."),
+    F("Which mathematician helped break Enigma there?", "Alan Turing", ["John von Neumann", "Kurt Gödel", "Paul Dirac"], "Alan Turing helped break it."),
+    F("Which machine did Turing design to crack Enigma?", "the Bombe", ["Colossus", "ENIAC", "the Analyzer"], "He designed the Bombe."),
+    F("Which early computer was built for Lorenz codes?", "Colossus", ["the Bombe", "ENIAC", "UNIVAC"], "Colossus was built for them."),
+    F("How were some codebreakers recruited?", "crossword puzzles", ["chess games", "radio ads", "lotteries"], "Some were recruited by crossword puzzles."),
+    F("What share of Bletchley staff were women?", "about three-quarters", ["a tenth", "a quarter", "none"], "Women were about three-quarters."),
+  ]),
+  T('berlin-wall', 'The Berlin Wall', [
+    F("In which year was the Berlin Wall built?", "1961", ["1945", "1953", "1971"], "It was built in 1961."),
+    F("In which year did the Berlin Wall fall?", "1989", ["1979", "1991", "1985"], "It fell in 1989."),
+    F("Which famous checkpoint crossed the wall?", "Checkpoint Charlie", ["Checkpoint Alpha", "Gate Delta", "Point Bravo"], "Checkpoint Charlie crossed it."),
+    F("Which US president said Tear down this wall?", "Ronald Reagan", ["John F. Kennedy", "Jimmy Carter", "George H. W. Bush"], "Ronald Reagan said it."),
+    F("Which president said Ich bin ein Berliner?", "John F. Kennedy", ["Ronald Reagan", "Nixon", "Eisenhower"], "John F. Kennedy said it."),
+    F("Which longest surviving stretch is covered in murals?", "East Side Gallery", ["Wall Park", "Berlin Mile", "Peace Line"], "The East Side Gallery has murals."),
+  ]),
+  T('coral', 'Coral', [
+    F("Is coral a plant or an animal?", "an animal", ["a plant", "a rock", "a fungus"], "Coral is an animal."),
+    F("Which tiny algae live inside coral?", "zooxanthellae", ["diatoms", "kelp", "plankton"], "Coral hosts zooxanthellae."),
+    F("What happens when stressed coral loses its algae?", "bleaching", ["blooming", "molting", "rusting"], "It suffers bleaching."),
+    F("Which is the largest coral reef system?", "Great Barrier Reef", ["Belize Reef", "Red Sea Reef", "Florida Reef"], "The Great Barrier Reef is largest."),
+    F("Which night event sees corals spawn together?", "mass spawning", ["moon dance", "tide bloom", "reef glow"], "Corals spawn together in mass spawning."),
+    F("What are individual coral animals called?", "polyps", ["cells", "pods", "buds"], "Coral animals are tiny polyps."),
+  ]),
+  T('ice-cream', 'Ice Cream', [
+    F("Which country claims the oldest frozen desserts?", "China", ["Italy", "France", "USA"], "Early frozen desserts came from China."),
+    F("Which Italian frozen dessert is denser than ice cream?", "gelato", ["sorbet", "sherbet", "frozen yogurt"], "Italian gelato is denser."),
+    F("Which world's fair popularized the ice cream cone?", "1904 St. Louis", ["1889 Paris", "1851 London", "1939 New York"], "It took off at the 1904 St. Louis fair."),
+    F("Which flavor is the most popular worldwide?", "vanilla", ["chocolate", "strawberry", "mint"], "The top flavor is vanilla."),
+    F("What is the pain from eating ice cream fast called?", "brain freeze", ["head chill", "ice ache", "cold snap"], "It is called brain freeze."),
+    F("Which Vermont duo founded a famous ice cream brand?", "Ben & Jerry", ["Bob & Larry", "Tom & Dick", "Sam & Max"], "Ben & Jerry founded it."),
+  ]),
+  T('stained-glass', 'Stained Glass', [
+    F("What holds stained glass pieces together?", "lead strips", ["glue", "nails", "tape"], "The pieces are held by lead strips."),
+    F("Which Paris chapel has walls almost all of stained glass?", "Sainte-Chapelle", ["Notre-Dame", "Sacré-Cœur", "Saint-Sulpice"], "Sainte-Chapelle is almost all glass."),
+    F("Which French cathedral is famous for its blue glass?", "Chartres", ["Reims", "Amiens", "Rouen"], "Chartres is famous for its blue."),
+    F("What is a large circular stained glass window called?", "rose window", ["oculus", "lancet", "bay window"], "It is a rose window."),
+    F("Which metal oxide makes ruby-red glass?", "gold", ["iron", "copper", "cobalt"], "Ruby glass gets its color from gold."),
+    F("Which American designer made famous lamps of stained glass?", "Louis Comfort Tiffany", ["Frank Lloyd Wright", "John La Farge", "William Morris"], "Louis Comfort Tiffany made them."),
+  ]),
+];

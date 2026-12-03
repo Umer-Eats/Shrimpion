@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('lake-titicaca', 'Lake Titicaca', [
+    F("Which two countries share Lake Titicaca?", "Peru and Bolivia", ["Chile and Peru", "Bolivia and Brazil", "Ecuador and Peru"], "Lake Titicaca lies between Peru and Bolivia."),
+    F("What is special about Titicaca's height?", "highest navigable lake", ["lowest lake", "deepest lake", "saltiest lake"], "It is called the highest navigable lake."),
+    F("What are the Uros islands made of?", "reeds", ["rock", "coral", "ice"], "The Uros islands float on reeds."),
+    F("Which reed do the Uros use?", "totora", ["papyrus", "bamboo", "cattail only"], "They build with totora reed."),
+    F("Which empire believed the Sun was born at Titicaca?", "Inca", ["Aztec", "Maya", "Olmec"], "The Inca saw it as the Sun's birthplace."),
+    F("Which giant frog lives only in the lake?", "Titicaca water frog", ["bullfrog", "dart frog", "cane toad"], "The Titicaca water frog has baggy skin."),
+  ]),
+  T('douro', 'The Douro', [
+    F("Which two countries does the Douro flow through?", "Spain and Portugal", ["France and Spain", "Italy and France", "Spain and Morocco"], "The Douro crosses Spain and Portugal."),
+    F("Which fortified wine comes from the Douro valley?", "port", ["sherry", "madeira", "marsala"], "Douro grapes make port."),
+    F("Which city stands at the Douro's mouth?", "Porto", ["Lisbon", "Coimbra", "Braga"], "Porto stands at its mouth."),
+    F("What were the flat boats that carried port barrels?", "rabelos", ["gondolas", "dhows", "junks"], "Barrels rode down in rabelos."),
+    F("Which Eiffel-linked iron bridge spans the Douro?", "Maria Pia Bridge", ["Golden Gate", "Ponte Vecchio", "Tower Bridge"], "Eiffel's firm built the Maria Pia Bridge."),
+    F("What shape are the vineyard slopes cut into?", "terraces", ["circles", "pyramids", "spirals"], "The slopes are cut into terraces."),
+  ]),
+  T('prague', 'Prague', [
+    F("Which country is Prague the capital of?", "Czechia", ["Slovakia", "Austria", "Hungary"], "Prague is the capital of Czechia."),
+    F("Which medieval clock on the Old Town Square draws crowds?", "astronomical clock", ["cuckoo clock", "water clock", "atomic clock"], "Crowds watch its astronomical clock."),
+    F("Which statue-lined bridge crosses the Vltava?", "Charles Bridge", ["Rialto Bridge", "Chain Bridge", "Tower Bridge"], "Charles Bridge crosses the Vltava."),
+    F("Which river runs through Prague?", "Vltava", ["Danube", "Elbe", "Rhine"], "The Vltava runs through Prague."),
+    F("Which writer of The Metamorphosis lived in Prague?", "Franz Kafka", ["Milan Kundera", "Václav Havel", "Rilke"], "Franz Kafka lived in Prague."),
+    F("What is throwing officials out of windows in Prague called?", "defenestration", ["exile", "banishment", "dethroning"], "Prague is famous for defenestration."),
+  ]),
+  T('mount-etna', 'Mount Etna', [
+    F("On which island is Mount Etna?", "Sicily", ["Sardinia", "Corsica", "Malta"], "Etna is on Sicily."),
+    F("What is Etna's claim among European volcanoes?", "the most active", ["the oldest", "extinct", "the coldest"], "It is among the most active."),
+    F("Which mythical one-eyed giants were said to work under Etna?", "Cyclopes", ["Titans", "Gorgons", "Harpies"], "The Cyclopes forged there."),
+    F("Which blacksmith god's forge was said to be under Etna?", "Hephaestus", ["Ares", "Hermes", "Poseidon"], "Hephaestus forged beneath it."),
+    F("What crop grows well on Etna's rich soil?", "pistachios", ["rice", "wheat only", "coffee"], "Bronte pistachios grow on its slopes."),
+    F("What status did UNESCO give Etna in 2013?", "World Heritage Site", ["national park", "biosphere", "geopark only"], "It became a World Heritage Site."),
+  ]),
+  T('maldives', 'The Maldives', [
+    F("Which ocean are the Maldives in?", "Indian Ocean", ["Pacific Ocean", "Atlantic Ocean", "Arctic Ocean"], "The Maldives lie in the Indian Ocean."),
+    F("What is special about the Maldives' height?", "the lowest country", ["the highest", "the steepest", "below sea level"], "It is the lowest country on Earth."),
+    F("What are the ring-shaped coral islands called?", "atolls", ["fjords", "cays", "deltas"], "The islands form atolls."),
+    F("What is the capital of the Maldives?", "Malé", ["Colombo", "Addu", "Victoria"], "The capital is Malé."),
+    F("Where did the Maldives cabinet meet in 2009 for climate?", "underwater", ["on a glacier", "in space", "in a tree"], "They met underwater in scuba gear."),
+    F("What glows blue on some Maldives beaches at night?", "plankton", ["jellyfish", "algae paint", "fireflies"], "Glowing plankton lights the shore."),
+  ]),
+  T('strait-hormuz', 'The Strait of Hormuz', [
+    F("Which gulf does the Strait of Hormuz connect to the ocean?", "Persian Gulf", ["Gulf of Aden", "Red Sea", "Gulf of Mexico"], "It connects the Persian Gulf to the ocean."),
+    F("Which country lies on the strait's north side?", "Iran", ["Iraq", "Saudi Arabia", "Kuwait"], "The strait's northern shore belongs to Iran."),
+    F("Which country's exclave lies on the south side?", "Oman", ["Qatar", "Yemen", "Bahrain"], "Oman's Musandam lies on the south."),
+    F("Which resource makes Hormuz so important?", "oil", ["gold", "fish", "salt"], "Much of the world's oil passes through it."),
+    F("Which medieval trading kingdom was based on Hormuz island?", "Kingdom of Ormus", ["Kingdom of Aksum", "Kingdom of Kush", "Kingdom of Saba"], "The Kingdom of Ormus traded there."),
+    F("What color is much of Hormuz island's soil?", "red", ["black", "white", "green"], "Its soil is famous for being red."),
+  ]),
+  T('tallest-mountains', 'Tallest Mountains by Continent', [
+    F("Which is the tallest mountain in Europe, in the Caucasus?", "Elbrus", ["Mont Blanc", "Matterhorn", "Olympus"], "The tallest in Europe is Elbrus."),
+    F("Which is Oceania's tallest, in New Guinea?", "Puncak Jaya", ["Kosciuszko", "Aoraki", "Wilhelm"], "Oceania's top is Puncak Jaya."),
+    F("Which is Australia's mainland tallest?", "Kosciuszko", ["Uluru", "Bogong", "Townsend"], "Mainland Australia tops out at Kosciuszko."),
+    F("Which mountain is tallest from base to peak?", "Mauna Kea", ["Everest", "K2", "Denali"], "From base, Mauna Kea is tallest."),
+    F("Which peak is farthest from Earth's center?", "Chimborazo", ["Everest", "Kilimanjaro", "Aconcagua"], "The equator bulge favors Chimborazo."),
+    F("Which is the second highest mountain on Earth?", "K2", ["Kangchenjunga", "Lhotse", "Makalu"], "The second highest is K2."),
+  ]),
+];

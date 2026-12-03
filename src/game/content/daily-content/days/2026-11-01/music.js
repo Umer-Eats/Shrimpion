@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('bach', 'Johann Sebastian Bach', [
+    F("In which country was Johann Sebastian Bach born?", "Germany", ["Austria", "Italy", "Netherlands"], "Johann Sebastian Bach was born in Eisenach, Germany, in 1685."),
+    F("Which era of music is Bach's death in 1750 said to have ended?", "Baroque", ["Classical", "Romantic", "Renaissance"], "Bach's death in 1750 is often taken to mark the end of the Baroque era."),
+    F("Which six concertos did Bach dedicate to a margrave in 1721?", "Brandenburg Concertos", ["Goldberg Concertos", "Leipzig Concertos", "Weimar Concertos"], "Bach dedicated the six Brandenburg Concertos to Margrave Christian Ludwig in 1721."),
+    F("In which city did Bach work as cantor of St. Thomas Church?", "Leipzig", ["Weimar", "Dresden", "Cöthen"], "Bach spent his last 27 years as cantor of St. Thomas Church in Leipzig."),
+    F("How many children did Bach father?", "20", ["8", "12", "28"], "Bach fathered 20 children, though only ten survived to adulthood."),
+    F("Which keyboard work was supposedly written to soothe an insomniac count?", "Goldberg Variations", ["The Art of Fugue", "Italian Concerto", "French Suites"], "The Goldberg Variations were supposedly written to soothe the sleepless Count Keyserlingk."),
+  ]),
+  T('queen', 'Queen', [
+    F("Who was Queen's lead singer?", "Freddie Mercury", ["Roger Taylor", "Brian May", "John Deacon"], "Freddie Mercury was the flamboyant lead singer of Queen."),
+    F("Which 1975 single mixes ballad, opera and hard rock in about six minutes?", "Bohemian Rhapsody", ["We Are the Champions", "Killer Queen", "Somebody to Love"], "Bohemian Rhapsody mixes ballad, opera and hard rock in about six minutes."),
+    F("Which Queen song is built on a stomp-stomp-clap rhythm?", "We Will Rock You", ["Radio Ga Ga", "Under Pressure", "Another One Bites the Dust"], "We Will Rock You is built on a stomp-stomp-clap rhythm that whole stadiums join in."),
+    F("Which Queen guitarist built his Red Special guitar with his father?", "Brian May", ["Roger Taylor", "John Deacon", "Mick Ronson"], "Brian May built his Red Special guitar with his father, partly from an old fireplace."),
+    F("In which subject does Brian May hold a doctorate?", "astrophysics", ["chemistry", "geology", "mathematics"], "Brian May earned his PhD in astrophysics in 2007, decades after starting it."),
+    F("Which Queen member wrote Another One Bites the Dust?", "John Deacon", ["Roger Taylor", "Brian May", "Freddie Mercury"], "Bassist John Deacon wrote Another One Bites the Dust."),
+  ]),
+  T('saxophone', 'The Saxophone', [
+    F("Which instrument family does the brass-bodied saxophone belong to?", "woodwind", ["brass", "percussion", "strings"], "The saxophone is a woodwind instrument because it uses a reed, even though its body is brass."),
+    F("Who invented the saxophone in the 1840s?", "Adolphe Sax", ["Theobald Boehm", "Johann Denner", "Wilhelm Heckel"], "The instrument maker Adolphe Sax invented the saxophone in the 1840s."),
+    F("In which country was the saxophone's inventor born?", "Belgium", ["France", "Germany", "Netherlands"], "The saxophone's inventor was born in Dinant, Belgium, in 1814."),
+    F("Which saxophone is often straight, looking a little like a clarinet?", "soprano saxophone", ["alto saxophone", "tenor saxophone", "baritone saxophone"], "The soprano saxophone is often straight, looking a little like a clarinet."),
+    F("Which bebop saxophonist was nicknamed Bird?", "Charlie Parker", ["John Coltrane", "Sonny Rollins", "Lester Young"], "Charlie Parker, the pioneer of bebop, went by the nickname Bird."),
+    F("Which saxophonist recorded the spiritual jazz album A Love Supreme?", "John Coltrane", ["Sonny Rollins", "Wayne Shorter", "Ornette Coleman"], "John Coltrane recorded the spiritual jazz album A Love Supreme, released in 1965."),
+  ]),
+  T('the-blues', 'The Blues', [
+    F("In which US delta did the blues grow up?", "Mississippi", ["Texas", "Georgia", "Carolina"], "The blues grew up in the Mississippi Delta in the late 1800s."),
+    F("How many bars long is the most common blues form?", "twelve", ["eight", "sixteen", "thirty-two"], "The most common blues form is twelve bars long."),
+    F("Which blues guitarist called each of his guitars Lucille?", "B.B. King", ["Muddy Waters", "Howlin' Wolf", "John Lee Hooker"], "B.B. King called each of his guitars Lucille."),
+    F("Which bluesman was said to have sold his soul at a crossroads?", "Robert Johnson", ["Son House", "Charley Patton", "Lead Belly"], "Legend says Robert Johnson sold his soul to the devil at a crossroads for his guitar skills."),
+    F("In which city did Muddy Waters help electrify the blues?", "Chicago", ["Detroit", "St. Louis", "Memphis"], "Muddy Waters and others electrified the blues in Chicago after moving north."),
+    F("Who published Memphis Blues and is called the Father of the Blues?", "W. C. Handy", ["Jelly Roll Morton", "Ma Rainey", "Scott Joplin"], "W. C. Handy, called the Father of the Blues, published Memphis Blues in 1912."),
+  ]),
+  T('woodstock', 'Woodstock', [
+    F("In which year was the Woodstock festival held?", "1969", ["1967", "1971", "1973"], "The Woodstock festival took place in August 1969."),
+    F("In which US state was Woodstock held?", "New York", ["New Jersey", "Pennsylvania", "Vermont"], "Woodstock was held on a dairy farm in Bethel, New York."),
+    F("Whose dairy farm hosted Woodstock?", "Max Yasgur", ["Michael Lang", "Artie Kornfeld", "Bill Graham"], "The festival took place on Max Yasgur's dairy farm."),
+    F("Who closed Woodstock with a searing Star-Spangled Banner?", "Jimi Hendrix", ["Carlos Santana", "Pete Townshend", "Jerry Garcia"], "Jimi Hendrix closed Woodstock on Monday morning with a searing Star-Spangled Banner."),
+    F("Which singer-songwriter wrote the song Woodstock without attending?", "Joni Mitchell", ["Joan Baez", "Janis Joplin", "Judy Collins"], "Joni Mitchell wrote the song Woodstock after following the festival on TV instead of attending."),
+    F("Which folk singer opened Woodstock, improvising the song Freedom?", "Richie Havens", ["Arlo Guthrie", "Country Joe McDonald", "Melanie"], "Richie Havens opened Woodstock and improvised the song Freedom to fill time."),
+  ]),
+  T('taylor-swift', 'Taylor Swift', [
+    F("In which genre did Taylor Swift begin her career?", "country", ["hip-hop", "punk", "jazz"], "Taylor Swift began her career as a country singer in Nashville."),
+    F("What do Taylor Swift's fans call themselves?", "Swifties", ["Beliebers", "Little Monsters", "Arianators"], "Taylor Swift's fans call themselves Swifties."),
+    F("Which tour of 2023 and 2024 became the highest-grossing concert tour ever?", "Eras Tour", ["Reputation Tour", "1989 World Tour", "Speak Now Tour"], "The Eras Tour of 2023 and 2024 became the highest-grossing concert tour of all time."),
+    F("What does the label (Taylor's Version) mark on her songs?", "re-recordings", ["live versions", "remixes", "demos"], "Swift labeled her re-recordings with (Taylor's Version) so she would own the masters."),
+    F("Which album, named after her birth year, marked her full switch to pop?", "1989", ["1999", "Red", "Lover"], "Swift named her album 1989 after her birth year and fully switched to pop with it."),
+    F("Which surprise 2020 album did Swift make in lockdown with Aaron Dessner?", "folklore", ["Midnights", "Lover", "Reputation"], "Swift made the surprise 2020 album folklore in lockdown with Aaron Dessner of The National."),
+  ]),
+  T('musical-notation', 'Musical Notation', [
+    F("How many lines make up a standard musical staff?", "five", ["four", "six", "seven"], "A standard musical staff has five lines."),
+    F("Which clef, also called the G clef, curls around the line for G?", "treble clef", ["bass clef", "alto clef", "tenor clef"], "The treble clef, or G clef, curls around the line for the G above middle C."),
+    F("Which symbol raises a note by a half step?", "sharp", ["flat", "natural", "fermata"], "A sharp sign raises a note by a half step."),
+    F("Which marking tells players to get gradually louder?", "crescendo", ["diminuendo", "staccato", "legato"], "A crescendo tells players to get gradually louder."),
+    F("Which 11th-century monk developed the staff and the ut-re-mi syllables?", "Guido of Arezzo", ["Hildegard of Bingen", "Pope Gregory", "Pérotin"], "Guido of Arezzo developed staff notation and the ut-re-mi syllables in the 11th century."),
+    F("Which symbol over a note means hold it longer than written?", "fermata", ["tie", "slur", "accent"], "A fermata over a note tells the player to hold it longer than written."),
+  ]),
+];

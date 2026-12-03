@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('cliffs-of-moher', 'Cliffs of Moher', [
+    F("Which country are the Cliffs of Moher in?", "Ireland", ["Scotland", "Wales", "Iceland"], "The cliffs are in Ireland."),
+    F("Which Irish county are the cliffs in?", "County Clare", ["County Kerry", "County Cork", "County Galway"], "They are in County Clare."),
+    F("Which ocean do the cliffs face?", "Atlantic", ["Pacific", "Arctic", "Indian"], "They face the Atlantic."),
+    F("Which seabird with a colorful beak nests there?", "puffin", ["pelican", "toucan", "flamingo"], "The puffin nests there."),
+    F("Which Harry Potter film used the cliffs?", "Half-Blood Prince", ["Philosopher's Stone", "Goblet of Fire", "Deathly Hallows"], "They appear in Half-Blood Prince."),
+    F("Which tower stands on the cliffs' highest point?", "O'Brien's Tower", ["Martello Tower", "Clare Tower", "Moher Keep"], "O'Brien's Tower stands there."),
+  ]),
+  T('elbe', 'The Elbe', [
+    F("Which sea does the Elbe flow into?", "North Sea", ["Baltic Sea", "Black Sea", "Adriatic"], "The Elbe flows into the North Sea."),
+    F("Which country does the Elbe rise in?", "Czech Republic", ["Austria", "Poland", "Germany"], "It rises in the Czech Republic."),
+    F("Which port city sits on the Elbe?", "Hamburg", ["Bremen", "Rotterdam", "Kiel"], "Hamburg sits on the Elbe."),
+    F("Which Baroque city on the Elbe was bombed in 1945?", "Dresden", ["Leipzig", "Berlin", "Munich"], "Dresden was bombed in 1945."),
+    F("Where did US and Soviet troops meet in 1945?", "Torgau", ["Berlin", "Potsdam", "Dresden"], "They met at Torgau."),
+    F("Which Hamburg concert hall overlooks the Elbe?", "Elbphilharmonie", ["Gewandhaus", "Musikverein", "Konzerthaus"], "The Elbphilharmonie overlooks it."),
+  ]),
+  T('edinburgh', 'Edinburgh', [
+    F("Which country's capital is Edinburgh?", "Scotland", ["Ireland", "Wales", "England"], "Edinburgh is Scotland's capital."),
+    F("Which extinct volcano overlooks Edinburgh?", "Arthur's Seat", ["Ben Nevis", "Castle Rock", "Calton Hill"], "Arthur's Seat overlooks it."),
+    F("Which giant arts festival is in Edinburgh each August?", "the Fringe", ["Glastonbury", "Hay Festival", "Proms"], "Each August brings the Fringe."),
+    F("Which street links the castle to Holyrood?", "Royal Mile", ["Princes Street", "High Road", "Grand Way"], "The Royal Mile links them."),
+    F("Which loyal dog has a statue in Edinburgh?", "Greyfriars Bobby", ["Lassie", "Hachiko", "Balto"], "Greyfriars Bobby has a statue."),
+    F("What is Edinburgh's nickname?", "Auld Reekie", ["Granite City", "Dear Green Place", "Big Smoke"], "Its nickname is Auld Reekie."),
+  ]),
+  T('denali', 'Denali', [
+    F("Which US state is Denali in?", "Alaska", ["Washington", "Montana", "Colorado"], "Denali is in Alaska."),
+    F("What is Denali's rank among North American peaks?", "highest", ["second", "third", "lowest"], "It is the highest peak in North America."),
+    F("What was Denali's former official name?", "Mount McKinley", ["Mount Rainier", "Mount Logan", "Mount Whitney"], "It was called Mount McKinley."),
+    F("What does Denali mean in Koyukon?", "the high one", ["the cold one", "the white one", "the old one"], "Denali means the high one."),
+    F("About how tall is Denali?", "6,190 meters", ["4,190 meters", "8,190 meters", "3,190 meters"], "Denali is about 6,190 meters."),
+    F("What makes Denali's rise so dramatic?", "huge base-to-peak height", ["it's a volcano", "it's in a desert", "it's an island"], "It has a huge base-to-peak height."),
+  ]),
+  T('tierra-del-fuego', 'Tierra del Fuego', [
+    F("What does Tierra del Fuego mean?", "Land of Fire", ["Land of Ice", "Land of Wind", "Land of Gold"], "It means Land of Fire."),
+    F("Which two countries share Tierra del Fuego?", "Argentina and Chile", ["Chile and Peru", "Argentina and Uruguay", "Brazil and Chile"], "Argentina and Chile share it."),
+    F("Which explorer named it after seeing campfires?", "Magellan", ["Columbus", "Drake", "Cook"], "Magellan named it."),
+    F("Which city claims to be the world's southernmost?", "Ushuaia", ["Punta Arenas", "Río Grande", "Puerto Williams"], "Ushuaia claims the title."),
+    F("Which famous cape lies south of Tierra del Fuego?", "Cape Horn", ["Cape Town", "Cape Cod", "Cape Verde"], "Cape Horn lies to the south."),
+    F("Which channel did Darwin's ship sail through?", "Beagle Channel", ["Drake Passage", "Panama Canal", "Strait of Hormuz"], "Darwin sailed the Beagle Channel."),
+  ]),
+  T('lake-tanganyika', 'Lake Tanganyika', [
+    F("What is Lake Tanganyika's rank among Earth's longest freshwater lakes?", "longest", ["second", "third", "tenth"], "It is the world's longest freshwater lake."),
+    F("Which lake is the only deeper freshwater lake?", "Lake Baikal", ["Lake Superior", "Lake Victoria", "Lake Malawi"], "Only Lake Baikal is deeper."),
+    F("How many countries border Lake Tanganyika?", "four", ["two", "three", "six"], "It is bordered by four countries."),
+    F("Where did Stanley famously find Livingstone?", "Ujiji", ["Kigoma", "Zanzibar", "Kampala"], "He found him at Ujiji."),
+    F("Dr. Livingstone... what did Stanley supposedly add?", "I presume?", ["Found you!", "At last!", "Hello, sir"], "He said Dr. Livingstone, I presume?"),
+    F("Which colorful fish are famous from the lake?", "cichlids", ["goldfish", "guppies", "koi"], "Many colorful cichlids live there."),
+  ]),
+  T('extreme-places', 'The Northernmost and Southernmost Places', [
+    F("Which Norwegian town is among the northernmost?", "Longyearbyen", ["Tromsø", "Bergen", "Oslo"], "Longyearbyen is among the northernmost."),
+    F("Which vault in Svalbard stores seeds?", "Global Seed Vault", ["Doomsday Bank", "Arctic Ark", "Seed Bunker"], "The Global Seed Vault stores them."),
+    F("Which is the northernmost capital city?", "Reykjavík", ["Oslo", "Helsinki", "Nuuk"], "Reykjavík is the northernmost capital."),
+    F("Which is the southernmost capital city?", "Wellington", ["Canberra", "Buenos Aires", "Santiago"], "Wellington is the southernmost capital."),
+    F("Which point is the northernmost land on Earth?", "Kaffeklubben Island", ["Cape Columbia", "Svalbard", "North Pole"], "Kaffeklubben Island is the northernmost."),
+    F("Which US state has the northernmost point?", "Alaska", ["Maine", "Minnesota", "Washington"], "Alaska has the northernmost point."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('chopin', 'Frédéric Chopin', [
+    F("Which instrument did Chopin write almost all his music for?", "piano", ["violin", "organ", "guitar"], "Chopin wrote almost all his music for the piano."),
+    F("In which country was Chopin born?", "Poland", ["France", "Austria", "Russia"], "Chopin was born in Poland in 1810."),
+    F("In which city did Chopin spend most of his adult life?", "Paris", ["Vienna", "London", "Warsaw"], "Chopin spent most of his adult life in Paris."),
+    F("Which Polish dances did Chopin write many of?", "mazurkas", ["waltzes only", "jigs", "polkas"], "Chopin wrote dozens of mazurkas, rooted in Polish folk dance."),
+    F("Which French novelist was Chopin's partner?", "George Sand", ["Colette", "Madame de Staël", "George Eliot"], "The novelist George Sand was Chopin's partner for nine years."),
+    F("Where was Chopin's heart secretly taken after his death?", "Warsaw", ["Paris", "Kraków", "Vienna"], "Chopin's heart was smuggled to Warsaw and placed in a church pillar."),
+  ]),
+  T('led-zeppelin', 'Led Zeppelin', [
+    F("Which Led Zeppelin song is about a lady buying a staircase?", "Stairway to Heaven", ["Kashmir", "Whole Lotta Love", "Black Dog"], "Stairway to Heaven tells of a lady buying a stairway to heaven."),
+    F("Who was Led Zeppelin's lead singer?", "Robert Plant", ["Ozzy Osbourne", "Roger Daltrey", "Ian Gillan"], "Robert Plant was Led Zeppelin's lead singer."),
+    F("Which guitarist founded Led Zeppelin?", "Jimmy Page", ["Jeff Beck", "Eric Clapton", "Ritchie Blackmore"], "Jimmy Page founded Led Zeppelin."),
+    F("Which drummer's death in 1980 ended the band?", "John Bonham", ["Keith Moon", "Ginger Baker", "Bill Ward"], "The band broke up after drummer John Bonham died in 1980."),
+    F("A friend joked the band would go over like a lead what?", "balloon", ["weight", "pipe", "brick"], "A friend joked they'd go over like a lead balloon."),
+    F("Which album of theirs has no title on the cover?", "Led Zeppelin IV", ["Houses of the Holy", "Physical Graffiti", "Presence"], "Led Zeppelin IV has no title or band name on its cover."),
+  ]),
+  T('bagpipes', 'The Bagpipes', [
+    F("Which country is most famous for bagpipes?", "Scotland", ["Wales", "Norway", "Portugal"], "Scotland is most famous for its Great Highland bagpipe."),
+    F("What does a piper blow air into?", "a bag", ["a tube", "a drum", "a horn"], "A piper blows air into a bag that feeds the pipes."),
+    F("What are the long pipes that play one constant note called?", "drones", ["chanters", "reeds", "stocks"], "The drones play a constant note."),
+    F("What is the pipe with finger holes for the melody called?", "chanter", ["drone", "bellows", "blowstick"], "The melody is played on the chanter."),
+    F("Which Irish bagpipe is pumped with bellows under the arm?", "uilleann pipes", ["Highland pipes", "gaita", "musette"], "The Irish uilleann pipes are pumped with a bellows under the arm."),
+    F("Which Spanish region has its own bagpipe called the gaita?", "Galicia", ["Catalonia", "Andalusia", "Valencia"], "Galicia, in northwest Spain, has its own bagpipe, the gaita."),
+  ]),
+  T('country-music', 'Country Music', [
+    F("Which US city is called Music City for its country scene?", "Nashville", ["Memphis", "Austin", "Atlanta"], "Nashville is called Music City."),
+    F("Which country star wrote Jolene and 9 to 5?", "Dolly Parton", ["Loretta Lynn", "Reba McEntire", "Patsy Cline"], "Dolly Parton wrote Jolene and 9 to 5."),
+    F("Which singer was known as the Man in Black?", "Johnny Cash", ["Willie Nelson", "Hank Williams", "Merle Haggard"], "Johnny Cash was known as the Man in Black."),
+    F("Which 1927 recording sessions are called the big bang of country music?", "Bristol Sessions", ["Nashville Sessions", "Sun Sessions", "Texas Sessions"], "The 1927 Bristol Sessions are called the big bang of country music."),
+    F("Which instrument with a resonator is common in bluegrass?", "banjo", ["harp", "oboe", "trumpet"], "The banjo rings out in bluegrass."),
+    F("Which singer recorded At Folsom Prison live in 1968?", "Johnny Cash", ["Glen Campbell", "Kris Kristofferson", "Waylon Jennings"], "Johnny Cash recorded live at Folsom Prison in 1968."),
+  ]),
+  T('motown', 'Motown', [
+    F("In which city was Motown founded?", "Detroit", ["Chicago", "Memphis", "Philadelphia"], "Motown was founded in Detroit in 1959."),
+    F("Who founded Motown?", "Berry Gordy", ["Quincy Jones", "Ahmet Ertegun", "Sam Phillips"], "Berry Gordy founded Motown with an $800 loan."),
+    F("Which girl group sang Stop! In the Name of Love?", "The Supremes", ["The Ronettes", "The Shirelles", "Martha and the Vandellas"], "The Supremes sang Stop! In the Name of Love."),
+    F("What does Motown stand for?", "Motor Town", ["Motion Town", "Mother Town", "Modern Town"], "Motown is short for Motor Town, Detroit's nickname."),
+    F("What was Motown's studio nicknamed?", "Hitsville U.S.A.", ["Soul Factory", "Groove House", "Motor Studio"], "Motown's headquarters was nicknamed Hitsville U.S.A."),
+    F("What was the studio band behind many Motown hits called?", "The Funk Brothers", ["The Wrecking Crew", "Booker T. & the MGs", "The Swampers"], "The Funk Brothers played on more number-one hits than many famous acts."),
+  ]),
+  T('prince', 'Prince', [
+    F("Which Prince song and film features purple rain?", "Purple Rain", ["Little Red Corvette", "1999", "Kiss"], "Purple Rain is Prince's signature song and film."),
+    F("Which color is most associated with Prince?", "purple", ["gold", "red", "black"], "Prince is most associated with the color purple."),
+    F("From which US city was Prince?", "Minneapolis", ["Detroit", "Chicago", "Los Angeles"], "Prince came from Minneapolis."),
+    F("What did Prince change his name to in 1993?", "a symbol", ["Paisley", "Jamie Starr", "Purple One"], "In 1993 Prince changed his name to a symbol, the Love Symbol."),
+    F("What was Prince's studio complex in Minnesota called?", "Paisley Park", ["Purple Palace", "Electric Fortress", "Studio 1999"], "Paisley Park was Prince's studio complex and home."),
+    F("During which rainy 2007 event did Prince play Purple Rain?", "Super Bowl halftime", ["Grammy Awards", "Live 8", "Glastonbury"], "Prince played Purple Rain in actual rain at the 2007 Super Bowl halftime show."),
+  ]),
+  T('vinyl-record', 'The Vinyl Record', [
+    F("What does a record player use to read a record?", "a needle", ["a laser", "a magnet", "a lens"], "A record player uses a needle, or stylus, in the groove."),
+    F("At what speed in rpm does a full-length LP spin?", "33⅓", ["45", "78", "16"], "An LP spins at 33⅓ revolutions per minute."),
+    F("What does LP stand for?", "long-playing", ["low pitch", "large platter", "loud play"], "LP stands for long-playing."),
+    F("At what speed do 7-inch singles spin?", "45", ["33⅓", "78", "120"], "Seven-inch singles spin at 45 rpm."),
+    F("Which company introduced the LP in 1948?", "Columbia", ["RCA Victor", "Decca", "EMI"], "Columbia introduced the LP in 1948."),
+    F("Which material were 78 rpm records mostly made of?", "shellac", ["vinyl", "rubber", "wax"], "Old 78s were made of brittle shellac, a resin from insects."),
+  ]),
+];

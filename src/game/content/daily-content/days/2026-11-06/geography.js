@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('lake-baikal', 'Lake Baikal', [
+    F("In which country is Lake Baikal?", "Russia", ["Mongolia", "China", "Kazakhstan"], "Lake Baikal lies in Siberia, in Russia."),
+    F("What record does Lake Baikal hold?", "deepest lake", ["largest lake", "highest lake", "saltiest lake"], "Lake Baikal is the deepest lake in the world."),
+    F("About how much of Earth's unfrozen fresh surface water does Baikal hold?", "about 20 percent", ["about 2 percent", "about 50 percent", "about 75 percent"], "Baikal holds about 20 percent of the world's unfrozen fresh surface water."),
+    F("Which seal lives only in Lake Baikal?", "nerpa", ["harp seal", "monk seal", "ringed seal"], "The nerpa, or Baikal seal, lives nowhere else."),
+    F("How old is Lake Baikal thought to be?", "25 million years", ["10,000 years", "1 million years", "500 million years"], "Baikal is thought to be about 25 million years old, the oldest lake."),
+    F("Which railway runs along Baikal's southern shore?", "Trans-Siberian", ["Baikal–Amur", "Orient Express", "Turksib"], "The Trans-Siberian Railway runs along the lake's southern shore."),
+  ]),
+  T('volga', 'The Volga', [
+    F("In which country is the Volga River?", "Russia", ["Ukraine", "Poland", "Belarus"], "The Volga flows through Russia."),
+    F("What record does the Volga hold in Europe?", "longest river", ["deepest river", "widest river", "fastest river"], "The Volga is the longest river in Europe."),
+    F("Into which sea does the Volga flow?", "Caspian Sea", ["Black Sea", "Baltic Sea", "White Sea"], "The Volga flows into the Caspian Sea."),
+    F("Which city on the Volga was the site of a great WWII battle?", "Stalingrad", ["Moscow", "Kazan", "Samara"], "The Battle of Stalingrad was fought on the Volga."),
+    F("What is Stalingrad called today?", "Volgograd", ["Tsaritsyn", "Saratov", "Astrakhan"], "Stalingrad is now called Volgograd."),
+    F("Which famous 1870s painting by Ilya Repin shows men hauling a boat on the Volga?", "Barge Haulers", ["Boatmen's Song", "River Slaves", "The Towpath"], "Repin's Barge Haulers on the Volga shows men dragging a boat upstream."),
+  ]),
+  T('new-york-city', 'New York City', [
+    F("Which famous statue stands in New York Harbor?", "Statue of Liberty", ["Christ the Redeemer", "The Thinker", "David"], "The Statue of Liberty stands in New York Harbor."),
+    F("How many boroughs does New York City have?", "five", ["three", "four", "six"], "New York City has five boroughs."),
+    F("What is New York City's nickname?", "the Big Apple", ["the Windy City", "Sin City", "the Big Easy"], "New York City is nicknamed the Big Apple."),
+    F("Which large park lies in the middle of Manhattan?", "Central Park", ["Hyde Park", "Prospect Park", "Golden Gate Park"], "Central Park lies in the middle of Manhattan."),
+    F("What was New York called when it was Dutch?", "New Amsterdam", ["New Holland", "New Rotterdam", "Fort Orange"], "Before 1664, the city was New Amsterdam."),
+    F("Through which island did about 12 million immigrants pass?", "Ellis Island", ["Liberty Island", "Staten Island", "Roosevelt Island"], "About 12 million immigrants passed through Ellis Island."),
+  ]),
+  T('urals', 'The Urals', [
+    F("In which country are the Ural Mountains?", "Russia", ["Kazakhstan only", "Ukraine", "Mongolia"], "The Ural Mountains lie in Russia."),
+    F("Which two continents do the Urals traditionally divide?", "Europe and Asia", ["Asia and Africa", "Europe and Africa", "Asia and America"], "The Urals traditionally divide Europe and Asia."),
+    F("Which big city near the Urals was the site of the Romanovs' execution?", "Yekaterinburg", ["Perm", "Ufa", "Chelyabinsk"], "The Romanovs were executed in Yekaterinburg in 1918."),
+    F("What precious resources made the Urals famous?", "minerals and gems", ["oil only", "timber only", "fish"], "The Urals are famous for minerals and gems."),
+    F("Which green mineral from the Urals decorated Russian palaces?", "malachite", ["jade", "emerald", "turquoise"], "Ural malachite decorated palaces like the Winter Palace."),
+    F("Which mysterious 1959 hiking tragedy happened in the northern Urals?", "Dyatlov Pass incident", ["Tunguska event", "Kyshtym disaster", "Chelyabinsk event"], "Nine hikers died mysteriously in the Dyatlov Pass incident."),
+  ]),
+  T('bali', 'Bali', [
+    F("Which country is Bali part of?", "Indonesia", ["Malaysia", "Thailand", "Philippines"], "Bali is part of Indonesia."),
+    F("What is the main religion on Bali?", "Hinduism", ["Islam", "Buddhism", "Christianity"], "Most Balinese practice Hinduism, unlike most of Indonesia."),
+    F("What is Bali nicknamed?", "Island of the Gods", ["Pearl of the East", "Emerald Isle", "Spice Island"], "Bali is nicknamed the Island of the Gods."),
+    F("What kind of stepped farms cover Bali's hills?", "rice terraces", ["tea gardens", "coffee farms", "vineyards"], "Green rice terraces cover Bali's hills."),
+    F("What is Bali's day of silence called?", "Nyepi", ["Galungan", "Kuningan", "Saraswati"], "On Nyepi, Bali's day of silence, even the airport closes."),
+    F("What is Bali's traditional cooperative irrigation system called?", "subak", ["qanat", "karez", "dhoon"], "The subak system shares water between rice farmers."),
+  ]),
+  T('strait-of-malacca', 'The Strait of Malacca', [
+    F("Which two landmasses does the Strait of Malacca lie between?", "Malaysia and Sumatra", ["Java and Borneo", "Thailand and Vietnam", "India and Sri Lanka"], "The Strait of Malacca lies between Malaysia and Sumatra."),
+    F("Which two oceans does the strait link?", "Indian and Pacific", ["Atlantic and Indian", "Arctic and Pacific", "Atlantic and Pacific"], "The strait links the Indian and Pacific oceans."),
+    F("Which city-state lies at its southern end?", "Singapore", ["Brunei", "Hong Kong", "Macau"], "Singapore lies at the southern end."),
+    F("Which European power captured Malacca in 1511?", "Portugal", ["Netherlands", "Britain", "Spain"], "Portugal captured Malacca in 1511."),
+    F("What is the largest ship that can pass through called?", "Malaccamax", ["Panamax", "Suezmax", "Capesize"], "Malaccamax is the largest ship size that can pass through."),
+    F("Which Chinese admiral visited Malacca on voyages in the 1400s?", "Zheng He", ["Kublai Khan", "Marco Polo", "Ibn Battuta"], "Admiral Zheng He visited Malacca on his great voyages."),
+  ]),
+  T('former-countries', 'Countries That No Longer Exist', [
+    F("Which huge communist union broke up in 1991?", "Soviet Union", ["Yugoslavia", "Czechoslovakia", "East Germany"], "The Soviet Union broke up in 1991."),
+    F("Which country split peacefully into two in 1993?", "Czechoslovakia", ["Yugoslavia", "Sudan", "Korea"], "Czechoslovakia split into the Czech Republic and Slovakia in 1993."),
+    F("Which country reunited with West Germany in 1990?", "East Germany", ["Austria", "Prussia", "Poland"], "East Germany reunited with West Germany in 1990."),
+    F("What was Sri Lanka called until 1972?", "Ceylon", ["Serendip", "Lanka", "Taprobane"], "Sri Lanka was called Ceylon until 1972."),
+    F("Which kingdom, dissolved in 1947, once covered northern Germany and beyond?", "Prussia", ["Bavaria", "Saxony", "Hanover"], "Prussia was formally dissolved in 1947."),
+    F("Which short-lived union joined Egypt and Syria from 1958 to 1961?", "United Arab Republic", ["Arab Federation", "Gulf Union", "Levant Union"], "Egypt and Syria formed the United Arab Republic from 1958 to 1961."),
+  ]),
+];

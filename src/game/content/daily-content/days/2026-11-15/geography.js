@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('serengeti', 'The Serengeti', [
+    F("Which country is most of the Serengeti in?", "Tanzania", ["Kenya", "Uganda", "Rwanda"], "Most of the Serengeti is in Tanzania."),
+    F("Which animals make the Great Migration?", "wildebeest", ["elephants", "lions", "giraffes"], "Huge herds of wildebeest make the Great Migration."),
+    F("Which Kenyan reserve joins the Serengeti?", "Maasai Mara", ["Tsavo", "Amboseli", "Samburu"], "The Maasai Mara joins it."),
+    F("What does Serengeti mean in Maasai?", "endless plains", ["lion land", "big river", "red earth"], "Serengeti means endless plains."),
+    F("Which river do wildebeest cross, facing crocodiles?", "Mara River", ["Nile", "Zambezi", "Congo"], "They cross the Mara River."),
+    F("Which nearby crater is a giant wildlife bowl?", "Ngorongoro", ["Kilimanjaro", "Olduvai", "Natron"], "The Ngorongoro Crater is a wildlife bowl."),
+  ]),
+  T('st-lawrence', 'The St. Lawrence', [
+    F("Which country is the St. Lawrence River mainly in?", "Canada", ["USA", "Mexico", "Greenland"], "The river is mainly in Canada."),
+    F("Which lakes does the St. Lawrence drain?", "Great Lakes", ["Finger Lakes", "Lake Winnipeg", "Lake Superior only"], "It drains the Great Lakes."),
+    F("Which French city on the river is Canada's oldest?", "Quebec City", ["Montreal", "Ottawa", "Toronto"], "Quebec City is among the oldest."),
+    F("Which explorer sailed up the St. Lawrence in 1535?", "Jacques Cartier", ["Samuel de Champlain", "John Cabot", "Henry Hudson"], "Jacques Cartier sailed up it."),
+    F("Which shipping route lets big ships reach the Great Lakes?", "St. Lawrence Seaway", ["Erie Canal", "Panama Canal", "Rideau Canal"], "The St. Lawrence Seaway lets big ships through."),
+    F("Which white whales live in the St. Lawrence?", "belugas", ["orcas", "narwhals", "humpbacks"], "White belugas live in the river."),
+  ]),
+  T('singapore', 'Singapore', [
+    F("What kind of country is Singapore?", "city-state", ["kingdom", "federation", "colony"], "Singapore is a city-state."),
+    F("What does Singapore mean?", "Lion City", ["Tiger Town", "Island Port", "Golden Bay"], "Singapore means Lion City."),
+    F("What is Singapore's half-lion, half-fish symbol?", "Merlion", ["Dragon", "Garuda", "Naga"], "The Merlion is its symbol."),
+    F("Who founded modern Singapore in 1819?", "Stamford Raffles", ["James Cook", "Francis Light", "Lord Clive"], "Stamford Raffles founded it in 1819."),
+    F("From which country did Singapore separate in 1965?", "Malaysia", ["Indonesia", "Thailand", "Brunei"], "Singapore separated from Malaysia."),
+    F("Which hotel has three towers joined by a sky park?", "Marina Bay Sands", ["Raffles", "Burj Al Arab", "Shangri-La"], "Marina Bay Sands has the sky park."),
+  ]),
+  T('vesuvius', 'Mount Vesuvius', [
+    F("In which country is Mount Vesuvius?", "Italy", ["Greece", "Spain", "France"], "Mount Vesuvius is in Italy."),
+    F("Which Roman town did Vesuvius bury in 79 AD?", "Pompeii", ["Rome", "Ostia", "Capua"], "Vesuvius buried Pompeii."),
+    F("Which other town was buried with Pompeii?", "Herculaneum", ["Naples", "Sorrento", "Amalfi"], "Herculaneum was also buried."),
+    F("Which big city lies near Vesuvius?", "Naples", ["Milan", "Venice", "Florence"], "Naples lies near Vesuvius."),
+    F("Who wrote an eyewitness letter about the eruption?", "Pliny the Younger", ["Julius Caesar", "Virgil", "Cicero"], "Pliny the Younger wrote it."),
+    F("What type of eruption is named after Pliny?", "Plinian", ["Hawaiian", "Strombolian", "Vulcanian"], "Huge explosive blasts are called Plinian eruptions."),
+  ]),
+  T('borneo', 'Borneo', [
+    F("How does Borneo rank among the world's islands?", "third largest", ["largest", "tenth largest", "smallest"], "Borneo is the third largest island."),
+    F("Which tiny sultanate shares Borneo with Indonesia and Malaysia?", "Brunei", ["Oman", "Bahrain", "Qatar"], "Indonesia, Malaysia and Brunei share it."),
+    F("Which ape lives wild only on Borneo and Sumatra?", "orangutan", ["gorilla", "chimpanzee", "bonobo"], "The orangutan lives wild there."),
+    F("Which long-nosed monkey lives on Borneo?", "proboscis monkey", ["howler monkey", "mandrill", "macaque"], "The proboscis monkey lives on Borneo."),
+    F("Which giant flower smells of rotting meat?", "Rafflesia", ["Orchid", "Lotus", "Titan rose"], "Rafflesia smells of rotting meat."),
+    F("Which is Borneo's highest mountain?", "Mount Kinabalu", ["Mount Fuji", "Mount Apo", "Puncak Jaya"], "Mount Kinabalu is its highest."),
+  ]),
+  T('bering-strait', 'The Bering Strait', [
+    F("Which two continents does the Bering Strait separate?", "Asia and North America", ["Europe and Asia", "Africa and Asia", "North and South America"], "It separates Asia and North America."),
+    F("Which two countries face each other across the strait?", "Russia and USA", ["Canada and Russia", "China and USA", "Japan and USA"], "Across it, Russia and USA face each other."),
+    F("Which explorer is the strait named after?", "Vitus Bering", ["James Cook", "Henry Hudson", "Fernando Magellan"], "It is named after Vitus Bering."),
+    F("What land bridge once crossed the strait?", "Beringia", ["Pangaea", "Gondwana", "Atlantis"], "The land bridge was Beringia."),
+    F("Which two islands lie only 4 km apart in the strait?", "the Diomedes", ["the Aleutians", "the Kurils", "the Pribilofs"], "Big and Little Diomede, the Diomedes, lie 4 km apart."),
+    F("What line runs between the two Diomede islands?", "International Date Line", ["Equator", "Arctic Circle", "Prime Meridian"], "The International Date Line runs between them."),
+  ]),
+  T('ring-of-fire', 'The Ring of Fire', [
+    F("Which ocean does the Ring of Fire circle?", "Pacific", ["Atlantic", "Indian", "Arctic"], "This horseshoe of volcanoes circles the Pacific."),
+    F("About how many active volcanoes lie on the Ring of Fire?", "over 450", ["about 10", "about 50", "over 5,000"], "The ring holds over 450 active volcanoes."),
+    F("About what share of the world's earthquakes happen there?", "90 percent", ["10 percent", "30 percent", "50 percent"], "About 90 percent happen there."),
+    F("What causes the Ring of Fire?", "plate boundaries", ["meteors", "the Moon", "hot springs"], "It is caused by plate boundaries."),
+    F("Which Japanese volcano is on the Ring of Fire?", "Mount Fuji", ["Etna", "Vesuvius", "Kilimanjaro"], "Mount Fuji is on the Ring of Fire."),
+    F("Which US volcano erupted in 1980 on the Ring?", "Mount St. Helens", ["Mount Rainier", "Mauna Loa", "Mount Hood"], "Mount St. Helens erupted in 1980."),
+  ]),
+];

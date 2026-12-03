@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('giants-causeway', "The Giant's Causeway", [
+    F("Which part of the UK is the Giant's Causeway in?", "Northern Ireland", ["Scotland", "Wales", "Cornwall"], "The Causeway is in Northern Ireland."),
+    F("What shape are most Causeway columns?", "hexagonal", ["round", "square", "triangular"], "Most columns are hexagonal."),
+    F("What rock forms the columns?", "basalt", ["granite", "marble", "chalk"], "The columns are basalt."),
+    F("Which legendary giant supposedly built the Causeway?", "Finn McCool", ["Goliath", "Paul Bunyan", "Cú Chulainn"], "Legend says Finn McCool built it."),
+    F("About how many columns make up the Causeway?", "40,000", ["400", "4,000", "4 million"], "There are about 40,000 columns."),
+    F("Which Scottish island cave has matching columns?", "Fingal's Cave", ["Smoo Cave", "Wemyss Caves", "Cave of Gold"], "Fingal's Cave on Staffa has them too."),
+  ]),
+  T('loire', 'The Loire', [
+    F("Which country does the Loire flow through?", "France", ["Belgium", "Spain", "Switzerland"], "The Loire flows through France."),
+    F("What is the Loire's rank among French rivers by length?", "longest", ["second", "third", "shortest"], "It is France's longest river."),
+    F("What is the Loire Valley famous for?", "châteaux", ["skyscrapers", "glaciers", "volcanoes"], "The valley is famous for châteaux."),
+    F("Which château has a double-helix staircase?", "Chambord", ["Versailles", "Chenonceau", "Amboise"], "Chambord has a double-helix staircase."),
+    F("Which château spans the Cher river on arches?", "Chenonceau", ["Chambord", "Blois", "Villandry"], "Chenonceau spans the river."),
+    F("Which artist died at Amboise in the Loire Valley?", "Leonardo da Vinci", ["Michelangelo", "Raphael", "Titian"], "Leonardo da Vinci died there in 1519."),
+  ]),
+  T('kathmandu', 'Kathmandu', [
+    F("Which country's capital is Kathmandu?", "Nepal", ["Bhutan", "Tibet", "Bangladesh"], "Kathmandu is the capital of Nepal."),
+    F("Which stupa has painted eyes watching the city?", "Boudhanath", ["Shwedagon", "Borobudur", "Sanchi"], "Boudhanath's eyes watch the city."),
+    F("What is Swayambhunath's nickname?", "Monkey Temple", ["Tiger Temple", "Golden Temple", "Lotus Temple"], "It is called the Monkey Temple."),
+    F("Which living girl goddess lives in Kathmandu?", "the Kumari", ["the Devi", "the Rani", "the Lama"], "The goddess, the Kumari, lives there."),
+    F("Which 2015 disaster damaged Kathmandu's temples?", "an earthquake", ["a flood", "a fire", "a cyclone"], "In 2015 an earthquake damaged them."),
+    F("Which backpacker area of Kathmandu is famous?", "Thamel", ["Patan", "Bhaktapur", "Lalitpur"], "Thamel is the backpacker hub."),
+  ]),
+  T('western-ghats', 'The Western Ghats', [
+    F("Which country are the Western Ghats in?", "India", ["Sri Lanka", "Pakistan", "Nepal"], "The Western Ghats are in India."),
+    F("Which hill station in the Ghats is famous for tea?", "Munnar", ["Shimla", "Darjeeling", "Manali"], "Munnar is famous for tea."),
+    F("Which flower blooms in the Ghats only every 12 years?", "Neelakurinji", ["lotus", "orchid", "jasmine"], "Neelakurinji blooms every 12 years."),
+    F("Which monkey with a lion-like mane lives in the Ghats?", "lion-tailed macaque", ["langur", "rhesus macaque", "gibbon"], "The lion-tailed macaque lives there."),
+    F("Which monsoon do the Ghats block, soaking the coast?", "southwest monsoon", ["northeast monsoon", "winter monsoon", "dry monsoon"], "They block the southwest monsoon."),
+    F("What does Ghats mean?", "steps", ["peaks", "forests", "rivers"], "Ghats means steps."),
+  ]),
+  T('isle-of-skye', 'The Isle of Skye', [
+    F("Which country is the Isle of Skye in?", "Scotland", ["Ireland", "Wales", "Norway"], "Skye is in Scotland."),
+    F("Which rocky pinnacle is Skye's landmark?", "Old Man of Storr", ["Old Man of Hoy", "Ben Nevis", "Arthur's Seat"], "The Old Man of Storr is its landmark."),
+    F("Which clear pools are a Skye attraction?", "Fairy Pools", ["Mermaid Pools", "Blue Lagoon", "Crystal Lakes"], "The Fairy Pools draw visitors."),
+    F("Which song is about rowing Bonnie Prince Charlie over the sea?", "Skye Boat Song", ["Flower of Scotland", "Loch Lomond", "Auld Lang Syne"], "The Skye Boat Song tells it."),
+    F("Who helped Bonnie Prince Charlie escape to Skye?", "Flora MacDonald", ["Mary Queen of Scots", "Rob Roy", "Robert Burns"], "Flora MacDonald helped him."),
+    F("Which mountain range on Skye is jagged and black?", "Cuillin", ["Grampians", "Cairngorms", "Pennines"], "The Cuillin are black and jagged."),
+  ]),
+  T('lake-victoria', 'Lake Victoria', [
+    F("What is Lake Victoria's rank among Africa's lakes by area?", "largest", ["second", "third", "smallest"], "It is Africa's largest lake."),
+    F("Which three countries share Lake Victoria?", "Uganda, Kenya, Tanzania", ["Uganda, Rwanda, Kenya", "Kenya, Ethiopia, Sudan", "Tanzania, Zambia, Malawi"], "It is shared by Uganda, Kenya, Tanzania."),
+    F("Which great river flows out of Lake Victoria?", "White Nile", ["Congo", "Zambezi", "Niger"], "The White Nile flows out of it."),
+    F("Which British explorer named it in 1858?", "John Hanning Speke", ["David Livingstone", "Henry Stanley", "Richard Burton"], "John Hanning Speke named it."),
+    F("Which big invasive fish changed the lake?", "Nile perch", ["tilapia", "catfish", "carp"], "The Nile perch changed it."),
+    F("Which Ugandan town marks the Nile's source?", "Jinja", ["Kampala", "Entebbe", "Gulu"], "The source is at Jinja."),
+  ]),
+  T('highest-capitals', 'Highest Capital Cities', [
+    F("Which is the highest official national capital?", "Quito", ["Bogotá", "Lima", "Mexico City"], "Quito is the highest official capital."),
+    F("Which Bolivian city is Bolivia's constitutional capital?", "Sucre", ["Cochabamba", "Potosí", "Santa Cruz"], "Sucre is the constitutional capital."),
+    F("Which Colombian capital sits at 2,640 meters?", "Bogotá", ["Medellín", "Cali", "Cartagena"], "Bogotá sits at 2,640 meters."),
+    F("Which African capital is the highest?", "Addis Ababa", ["Nairobi", "Kigali", "Asmara"], "Addis Ababa is Africa's highest."),
+    F("Which Himalayan capital sits at about 2,300 meters?", "Thimphu", ["Kathmandu", "Lhasa", "Dhaka"], "Thimphu sits high in Bhutan."),
+    F("Which North American capital sits at about 2,240 meters?", "Mexico City", ["Guatemala City", "Denver", "San José"], "Mexico City sits at about 2,240 meters."),
+  ]),
+];

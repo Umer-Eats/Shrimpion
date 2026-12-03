@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('words-from-norse', 'Words from Norse', [
+    F("Which everyday word for the sky came into English from Old Norse?", "sky", ["air", "heaven", "cloud"], "English borrowed the word sky from Old Norse, where it meant cloud."),
+    F("Which pronoun, now standard, did English borrow from the Vikings?", "they", ["he", "she", "it"], "The pronoun they came into English from Old Norse."),
+    F("Which word for a wild rage comes from Viking warriors in bear shirts?", "berserk", ["frenzy", "amok", "rampage"], "The word berserk comes from Norse warriors who fought in bear shirts."),
+    F("Which word for a gathering of lawmakers survives in Iceland's parliament?", "thing", ["moot", "diet", "senate"], "The Old Norse thing was an assembly of free men."),
+    F("Which word for a small inlet or sea channel comes from Norse?", "fjord", ["firth", "loch", "sound"], "The word fjord comes from Old Norse, as does firth."),
+    F("Which Norse word for a plundering raid gave us a word for collecting by force?", "ransack", ["pillage", "loot", "sack"], "The word ransack comes from Old Norse rannsaka, to search a house."),
+  ]),
+  T('pangrams', 'Pangrams', [
+    F("What is a sentence that uses every letter of the alphabet called?", "pangram", ["anagram", "palindrome", "lipogram"], "A sentence using every letter of the alphabet is a pangram."),
+    F("Which animal jumps over the lazy dog in the famous pangram?", "fox", ["cat", "frog", "rabbit"], "The quick brown fox jumps over the lazy dog."),
+    F("Why was the fox pangram popular with typists?", "tests every key", ["it is short", "it rhymes", "it is funny"], "The sentence tests every key, so typists used it to check machines."),
+    F("What is a perfect pangram?", "each letter once", ["no vowels", "rhyming", "a palindrome too"], "A perfect pangram uses each letter once, with no repeats."),
+    F("What is writing that deliberately avoids a letter called?", "lipogram", ["pangram", "tautogram", "acrostic"], "A lipogram is writing that leaves out a certain letter."),
+    F("Which French novel was written entirely without the letter e?", "La Disparition", ["Les Misérables", "Zazie dans le métro", "L'Étranger"], "Georges Perec wrote La Disparition without a single letter e."),
+  ]),
+  T('words-greek-myth', 'Words from Greek Myth', [
+    F("Which word for a huge collection of maps comes from a Titan?", "atlas", ["globe", "chart", "almanac"], "The word atlas comes from the Titan who held up the sky."),
+    F("Which word for excessive self-love comes from a youth who loved his reflection?", "narcissism", ["vanity", "egotism", "pride"], "The word narcissism comes from Narcissus, who fell in love with his reflection."),
+    F("Which word for sudden fear comes from a Greek god of the wild?", "panic", ["terror", "dread", "alarm"], "The word panic comes from Pan, whose shout caused sudden fear."),
+    F("Which word for a long journey comes from Odysseus's adventures?", "odyssey", ["trek", "voyage", "quest"], "The word odyssey comes from the long wanderings of Odysseus."),
+    F("Which word for being tormented by something just out of reach comes from a myth?", "tantalize", ["torture", "tease", "taunt"], "The word tantalize comes from Tantalus, forever reaching for food and water."),
+    F("Which word for a repeated sound comes from a nymph who could only repeat others?", "echo", ["parrot", "mimic", "copy"], "The word echo comes from the nymph Echo, who could only repeat others."),
+  ]),
+  T('cyrillic', 'The Cyrillic Alphabet', [
+    F("Which language is the most widely written in Cyrillic?", "Russian", ["Polish", "Greek", "Romanian"], "Russian is the most widely used language written in Cyrillic."),
+    F("Which saint is the Cyrillic alphabet named after?", "Saint Cyril", ["Saint Peter", "Saint George", "Saint Nicholas"], "The Cyrillic alphabet honors Saint Cyril, a ninth-century missionary."),
+    F("Which alphabet did Cyrillic mostly grow out of?", "Greek", ["Latin", "Hebrew", "Arabic"], "Cyrillic grew mostly out of the Greek alphabet."),
+    F("How is the Russian letter that looks like a backward R said?", "ya", ["zh", "sh", "ef"], "The letter Я is pronounced ya."),
+    F("Which European Union country uses Cyrillic as its official script?", "Bulgaria", ["Greece", "Romania", "Croatia"], "Bulgaria is the EU country that writes in Cyrillic."),
+    F("Which earlier Slavic script did Cyril and Methodius actually create?", "Glagolitic", ["Runic", "Ogham", "Gothic"], "Cyril and Methodius created Glagolitic; Cyrillic came a little later."),
+  ]),
+  T('spoonerisms', 'Spoonerisms', [
+    F("What is swapping the first sounds of two words, like tease my ears for ease my tears, called?", "spoonerism", ["malapropism", "pun", "anagram"], "Swapping the first sounds of words is called a spoonerism."),
+    F("What was the profession of William Spooner, after whom spoonerisms are named?", "Oxford don", ["sailor", "actor", "judge"], "William Spooner was an Oxford don known for tangled speech."),
+    F("At which Oxford college did Spooner serve as warden?", "New College", ["Balliol", "Christ Church", "Magdalen"], "Spooner was warden of New College, Oxford."),
+    F("What spoonerism did Spooner supposedly make of our dear old Queen?", "our queer old dean", ["our dear old bean", "our clear old queen", "our near old dean"], "Spooner supposedly toasted our queer old dean."),
+    F("What spoonerism turns a well-oiled bicycle into what?", "a well-boiled icicle", ["a bell-oiled icicle", "a well-soiled bicycle", "a hell-oiled bicycle"], "A well-oiled bicycle becomes a well-boiled icicle."),
+    F("What was Spooner's other physical feature, which hurt his sight?", "albinism", ["a squint", "color blindness", "a glass eye"], "Spooner had albinism, which gave him poor eyesight."),
+  ]),
+  T('silent-letters', 'Silent Letters', [
+    F("In which of these words is the first letter silent?", "knife", ["kite", "kettle", "kitten"], "In knife, the first letter is silent."),
+    F("Which of these words has a silent b?", "doubt", ["bubble", "about", "rabbit"], "In doubt, the middle consonant is silent."),
+    F("Which of these words has a silent w?", "wrist", ["water", "swim", "wave"], "In wrist, the opening consonant makes no sound."),
+    F("Why did scholars add a silent consonant to debt and doubt?", "to match Latin", ["for rhyme", "by mistake", "to look fancy"], "Scholars added it to match Latin debitum and dubitare."),
+    F("Which word got its silent s from a false link to Latin insula?", "island", ["aisle", "isle", "islet"], "Scholars wrongly linked island to Latin insula and added a silent letter."),
+    F("Which military rank is pronounced just like kernel?", "colonel", ["captain", "corporal", "general"], "The rank of colonel is pronounced just like kernel, a leftover of an old spelling fight."),
+  ]),
+  T('scrabble', 'Scrabble', [
+    F("What do players make in Scrabble?", "words", ["sentences", "numbers", "pictures"], "In Scrabble, players make words from letter tiles."),
+    F("How many tiles does each player hold at a time?", "seven", ["five", "six", "nine"], "Each player holds seven tiles at a time."),
+    F("Which letters are worth 10 points in English Scrabble?", "Q and Z", ["X and J", "K and V", "Q and X"], "Q and Z are worth 10 points each."),
+    F("What is using all seven tiles in one turn called in the US?", "a bingo", ["a bonus", "a jackpot", "a sweep"], "Using all seven tiles in one turn is called a bingo."),
+    F("Who invented Scrabble, originally as Lexiko?", "Alfred Butts", ["Milton Bradley", "Charles Darrow", "James Brunot"], "The architect Alfred Butts invented the game, first called Lexiko."),
+    F("How did Butts decide the letter frequencies?", "counting in a newspaper", ["using a dictionary", "guessing", "a computer"], "Butts set the letter numbers by counting in a newspaper, including the New York Times."),
+  ]),
+];

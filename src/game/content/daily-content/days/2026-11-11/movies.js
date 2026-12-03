@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('shawshank', 'The Shawshank Redemption', [
+    F("Who wrote the novella behind The Shawshank Redemption?", "Stephen King", ["John Grisham", "Elmore Leonard", "Dean Koontz"], "Stephen King wrote the novella."),
+    F("Which actor played Andy Dufresne?", "Tim Robbins", ["Morgan Freeman", "Kevin Spacey", "Tom Hanks"], "Tim Robbins played Andy Dufresne."),
+    F("Which actor played Red and narrated the film?", "Morgan Freeman", ["Denzel Washington", "Samuel L. Jackson", "Danny Glover"], "Morgan Freeman played Red."),
+    F("What does Andy use to dig his escape tunnel?", "a rock hammer", ["a spoon", "a shovel", "a knife"], "Andy digs his tunnel with a rock hammer."),
+    F("Behind which poster does Andy hide the tunnel?", "Rita Hayworth", ["Marilyn Monroe", "Betty Grable", "Jane Russell"], "At first the poster shows Rita Hayworth."),
+    F("To which Mexican town does Andy escape?", "Zihuatanejo", ["Acapulco", "Cancún", "Tijuana"], "Andy escapes to Zihuatanejo."),
+  ]),
+  T('almodovar', 'Pedro Almodóvar', [
+    F("Which country is Pedro Almodóvar from?", "Spain", ["Mexico", "Argentina", "Portugal"], "Pedro Almodóvar is from Spain."),
+    F("Which Almodóvar film won the Oscar for Best Foreign Language Film in 2000?", "All About My Mother", ["Volver", "Talk to Her", "Pain and Glory"], "All About My Mother won the Oscar in 2000."),
+    F("Which actress starred in Almodóvar's Volver?", "Penélope Cruz", ["Salma Hayek", "Sofía Vergara", "Eva Mendes"], "Penélope Cruz starred in Volver."),
+    F("Which Spanish actor is Almodóvar's frequent star?", "Antonio Banderas", ["Javier Bardem", "Jorge Sanz", "Luis Tosar"], "Antonio Banderas often stars in his films."),
+    F("Which film won Almodóvar the Oscar for screenplay in 2003?", "Talk to Her", ["Volver", "Broken Embraces", "Julieta"], "Talk to Her won the screenplay Oscar."),
+    F("Which post-Franco Madrid cultural movement was Almodóvar part of?", "La Movida", ["Nouvelle Vague", "Dogme 95", "Neorealism"], "Almodóvar was part of La Movida."),
+  ]),
+  T('meryl-streep', 'Meryl Streep', [
+    F("How many Oscars has Meryl Streep won?", "three", ["one", "two", "five"], "Meryl Streep has won three Oscars."),
+    F("In which film does Streep play a fashion magazine editor?", "The Devil Wears Prada", ["Mamma Mia!", "Julie & Julia", "The Post"], "Streep plays an editor in The Devil Wears Prada."),
+    F("Which British prime minister did Streep play?", "Margaret Thatcher", ["Theresa May", "Indira Gandhi", "Golda Meir"], "Streep played Margaret Thatcher in The Iron Lady."),
+    F("Which ABBA musical film did Streep star in?", "Mamma Mia!", ["Chicago", "Les Misérables", "Grease"], "Streep starred in Mamma Mia!"),
+    F("Which famous chef did Streep play?", "Julia Child", ["Martha Stewart", "Nigella Lawson", "Delia Smith"], "Streep played Julia Child."),
+    F("Which record does Streep hold at the Oscars?", "most nominations", ["youngest winner", "oldest winner", "most hosting"], "Streep holds the record for most nominations for acting."),
+  ]),
+  T('ghostbusters', 'Ghostbusters', [
+    F("Who you gonna call?", "Ghostbusters", ["the police", "Scooby-Doo", "the Avengers"], "Who you gonna call? Ghostbusters!"),
+    F("Which giant marshmallow monster attacks New York?", "Stay Puft", ["Slimer", "Gozer", "Zuul"], "The Stay Puft Marshmallow Man attacks New York."),
+    F("Which green ghost slimes Peter Venkman?", "Slimer", ["Gozer", "Vigo", "Zuul"], "Slimer slimes Peter Venkman."),
+    F("Which actor played Peter Venkman?", "Bill Murray", ["Dan Aykroyd", "Harold Ramis", "Rick Moranis"], "Bill Murray played Peter Venkman."),
+    F("What must the Ghostbusters never do with their beams?", "cross the streams", ["turn them off", "aim up", "use them indoors"], "Egon warns never to cross the streams."),
+    F("What vehicle do the Ghostbusters drive?", "Ecto-1", ["the Mystery Machine", "KITT", "the DeLorean"], "The Ghostbusters drive Ecto-1."),
+  ]),
+  T('little-mermaid', 'The Little Mermaid', [
+    F("Who wrote the original The Little Mermaid?", "Hans Christian Andersen", ["the Brothers Grimm", "Charles Perrault", "Lewis Carroll"], "Hans Christian Andersen wrote the original."),
+    F("What is the mermaid called in Disney's film?", "Ariel", ["Belle", "Aurora", "Moana"], "Disney's mermaid is Ariel."),
+    F("Which sea witch takes Ariel's voice?", "Ursula", ["Maleficent", "Cruella", "Morgana"], "The sea witch Ursula takes Ariel's voice."),
+    F("Which crab sings Under the Sea?", "Sebastian", ["Flounder", "Scuttle", "Max"], "Sebastian the crab sings Under the Sea."),
+    F("What does Ariel call a fork?", "a dinglehopper", ["a snarfblatt", "a thingamabob", "a gizmo"], "Ariel calls a fork a dinglehopper."),
+    F("In which city does a famous Little Mermaid statue sit?", "Copenhagen", ["Oslo", "Stockholm", "Helsinki"], "A Little Mermaid statue sits in Copenhagen."),
+  ]),
+  T('parasite', 'Parasite', [
+    F("Which country made the film Parasite?", "South Korea", ["Japan", "China", "Taiwan"], "Parasite was made in South Korea."),
+    F("Who directed Parasite?", "Bong Joon Ho", ["Park Chan-wook", "Kim Ki-duk", "Lee Chang-dong"], "Bong Joon Ho directed Parasite."),
+    F("What was Parasite the first non-English film to win?", "Best Picture", ["Best Song", "Best Animation", "Best Actor"], "Parasite was the first non-English film to win Best Picture."),
+    F("Where does the poor Kim family live?", "a semi-basement", ["a penthouse", "a farm", "a boat"], "The Kims live in a semi-basement."),
+    F("What does the Kim family do to get jobs in the rich house?", "pretend to be strangers", ["steal keys", "sue them", "buy the house"], "They pretend to be strangers to get jobs."),
+    F("What noodle dish, ram-don, features in Parasite?", "jjapaguri", ["ramen", "udon", "pho"], "Ram-don is a jjapaguri topped with steak."),
+  ]),
+  T('imax', 'IMAX', [
+    F("What is IMAX known for?", "very large screens", ["silent films", "3D glasses only", "cheap tickets"], "IMAX is known for very large screens."),
+    F("Which country developed IMAX?", "Canada", ["USA", "Japan", "UK"], "IMAX was developed in Canada."),
+    F("At which world's fair did IMAX debut in 1970?", "Expo '70 in Osaka", ["Expo 67", "Paris 1889", "New York 1964"], "IMAX debuted at Expo '70 in Osaka."),
+    F("Which director shot Oppenheimer on IMAX film?", "Christopher Nolan", ["James Cameron", "Denis Villeneuve", "Steven Spielberg"], "Christopher Nolan shot Oppenheimer on IMAX film."),
+    F("What size of film does IMAX use?", "70mm", ["8mm", "16mm", "35mm"], "IMAX uses large 70mm film."),
+    F("What does the name IMAX stand for?", "Image Maximum", ["International Max", "Imagine More", "Image Matrix"], "IMAX stands for Image Maximum."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('okavango-delta', 'The Okavango Delta', [
+    F("In which country is the Okavango Delta?", "Botswana", ["Kenya", "Zambia", "Namibia"], "The Okavango Delta is in Botswana."),
+    F("What is unusual about where the Okavango River ends?", "it never reaches the sea", ["it ends in a lake", "it freezes", "it goes underground"], "Strangely, it never reaches the sea."),
+    F("Into which desert does the delta spread?", "Kalahari", ["Sahara", "Namib", "Gobi"], "The delta spreads into the Kalahari."),
+    F("What dugout canoes do locals pole through the delta?", "mokoro", ["dhow", "felucca", "kayak"], "Locals pole a mokoro through the delta."),
+    F("When does the delta flood most?", "dry season", ["rainy season", "spring", "never"], "Oddly, it floods most in the dry season."),
+    F("What status did the delta gain in 2014?", "World Heritage Site", ["national park", "nature reserve", "biosphere"], "It became the 1,000th World Heritage Site."),
+  ]),
+  T('seine', 'The Seine', [
+    F("Which capital city does the Seine flow through?", "Paris", ["London", "Brussels", "Lyon"], "The river Seine flows through the heart of Paris."),
+    F("Into which body of water does the Seine flow?", "English Channel", ["Mediterranean", "Bay of Biscay", "North Sea"], "The Seine flows into the English Channel."),
+    F("What are the green boxes of booksellers along the Seine called?", "bouquinistes", ["brocanteurs", "marchands", "libraires"], "The booksellers are bouquinistes."),
+    F("Which painter painted water lilies near the Seine at Giverny?", "Claude Monet", ["Vincent van Gogh", "Paul Cézanne", "Edgar Degas"], "Claude Monet painted at Giverny."),
+    F("Which port city stands at the Seine's mouth?", "Le Havre", ["Calais", "Brest", "Marseille"], "Le Havre stands at the mouth."),
+    F("Which event used the Seine for its opening ceremony in 2024?", "Paris Olympics", ["World Cup", "Tour de France", "Eurovision"], "The Paris Olympics opened on the Seine."),
+  ]),
+  T('mexico-city', 'Mexico City', [
+    F("Which city is the capital of Mexico?", "Mexico City", ["Guadalajara", "Monterrey", "Cancún"], "The capital of Mexico is Mexico City."),
+    F("Which Aztec city was Mexico City built on?", "Tenochtitlan", ["Teotihuacan", "Cusco", "Chichén Itzá"], "It was built on Tenochtitlan."),
+    F("What was Tenochtitlan built on?", "a lake", ["a mountain", "a desert", "an island in the sea"], "Tenochtitlan was built on a lake."),
+    F("Why is Mexico City slowly sinking?", "drained lake bed", ["earthquakes", "rising sea", "volcanoes"], "It sits on a drained lake bed."),
+    F("What is the huge main square called?", "Zócalo", ["Plaza Mayor", "Alameda", "Reforma"], "The main square is the Zócalo."),
+    F("Which canals with colorful boats are in Mexico City?", "Xochimilco", ["Venice", "Coyoacán", "Polanco"], "The colorful boats sail at Xochimilco."),
+  ]),
+  T('mont-blanc', 'Mont Blanc', [
+    F("What does Mont Blanc mean?", "White Mountain", ["High Mountain", "Snow Peak", "Cold Hill"], "Mont Blanc means White Mountain."),
+    F("Which mountain range is Mont Blanc in?", "Alps", ["Pyrenees", "Andes", "Carpathians"], "Mont Blanc is in the Alps."),
+    F("Which two countries share Mont Blanc's summit?", "France and Italy", ["France and Spain", "Italy and Austria", "Swiss and Germany"], "France and Italy share it."),
+    F("Which French town lies at its foot?", "Chamonix", ["Grenoble", "Annecy", "Lyon"], "Chamonix lies at its foot."),
+    F("In which year was Mont Blanc first climbed?", "1786", ["1686", "1886", "1953"], "Mont Blanc was first climbed in 1786."),
+    F("Which famous pen brand is named after the mountain?", "Montblanc", ["Parker", "Waterman", "Pelikan"], "The pen brand Montblanc is named after it."),
+  ]),
+  T('zanzibar', 'Zanzibar', [
+    F("Which country is Zanzibar part of?", "Tanzania", ["Kenya", "Mozambique", "Madagascar"], "Zanzibar is part of Tanzania."),
+    F("Which spice made Zanzibar famous?", "cloves", ["pepper", "saffron", "cinnamon"], "Zanzibar was famous for cloves."),
+    F("What is the old town of Zanzibar called?", "Stone Town", ["Old Town", "Medina", "Spice Town"], "The old town is Stone Town."),
+    F("Which rock singer was born in Zanzibar?", "Freddie Mercury", ["David Bowie", "Elton John", "Mick Jagger"], "Freddie Mercury was born in Zanzibar."),
+    F("What was the shortest war in history, in 1896?", "Anglo-Zanzibar War", ["Football War", "Six-Day War", "Pig War"], "The Anglo-Zanzibar War lasted under an hour."),
+    F("Which ocean surrounds Zanzibar?", "Indian Ocean", ["Atlantic", "Pacific", "Red Sea"], "Zanzibar lies in the Indian Ocean."),
+  ]),
+  T('dardanelles', 'The Dardanelles', [
+    F("Which country controls the Dardanelles?", "Turkey", ["Greece", "Bulgaria", "Cyprus"], "Turkey controls the Dardanelles."),
+    F("Which two seas does the Dardanelles link?", "Aegean and Marmara", ["Black and Caspian", "Red and Dead", "Adriatic and Ionian"], "It links the Aegean and Marmara."),
+    F("What was the Dardanelles called in ancient times?", "Hellespont", ["Bosporus", "Propontis", "Pontus"], "It was called the Hellespont."),
+    F("Which WWI campaign was fought near the Dardanelles?", "Gallipoli", ["Somme", "Verdun", "Ypres"], "The Gallipoli campaign was fought there."),
+    F("Which poet swam the Hellespont in 1810?", "Lord Byron", ["Percy Shelley", "John Keats", "Homer"], "Lord Byron swam the Hellespont."),
+    F("Which ancient city lies near the Dardanelles?", "Troy", ["Sparta", "Athens", "Carthage"], "The ruins of Troy lie nearby."),
+  ]),
+  T('disputed-territories', 'Disputed Territories', [
+    F("Which region is disputed by India and Pakistan?", "Kashmir", ["Tibet", "Punjab", "Bengal"], "Kashmir is disputed by India and Pakistan."),
+    F("Which islands do the UK and Argentina both claim?", "Falkland Islands", ["Canary Islands", "Azores", "Galápagos"], "Both claim the Falkland Islands."),
+    F("What do Argentines call the Falklands?", "Las Malvinas", ["Las Canarias", "Tierra del Fuego", "Las Islas"], "Argentines call them Las Malvinas."),
+    F("Which territory in North Africa is claimed by Morocco?", "Western Sahara", ["Libya", "Tunisia", "Mauritania"], "Morocco claims Western Sahara."),
+    F("Which tiny rock did Canada and Denmark once argue over?", "Hans Island", ["Ellesmere", "Baffin", "Rockall"], "They argued over Hans Island with flags and whisky."),
+    F("How was the Hans Island dispute settled in 2022?", "split in half", ["sold", "flooded", "a duel"], "In 2022 it was split in half."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('okeeffe', "Georgia O'Keeffe", [
+    F("What did Georgia O'Keeffe famously paint in giant close-up?", "flowers", ["trees", "faces", "ships"], "O'Keeffe painted huge close-up flowers."),
+    F("Which US state's desert inspired O'Keeffe's later work?", "New Mexico", ["Arizona", "Nevada", "Utah"], "She painted the deserts of New Mexico."),
+    F("What bleached objects did she paint against desert skies?", "animal skulls", ["seashells", "old boots", "bottles"], "She painted animal skulls in the sky."),
+    F("Which photographer married O'Keeffe?", "Alfred Stieglitz", ["Ansel Adams", "Man Ray", "Edward Weston"], "She married Alfred Stieglitz."),
+    F("What was the name of her New Mexico ranch?", "Ghost Ranch", ["Bone Ranch", "Red Hill", "Sky Farm"], "She lived at Ghost Ranch."),
+    F("Which O'Keeffe flower painting sold for a record $44 million?", "Jimson Weed", ["Red Poppy", "Black Iris", "Calla Lily"], "Her Jimson Weed set the record."),
+  ]),
+  T('empire-state', 'The Empire State Building', [
+    F("In which city is the Empire State Building?", "New York", ["Chicago", "Boston", "Philadelphia"], "It towers over New York."),
+    F("In which year did the Empire State Building open?", "1931", ["1911", "1921", "1951"], "It opened in 1931."),
+    F("About how long did construction take?", "about a year", ["five years", "ten years", "a month"], "It went up in about a year."),
+    F("Which giant ape climbed it in a 1933 film?", "King Kong", ["Mighty Joe", "Godzilla", "Bigfoot"], "King Kong climbed it in 1933."),
+    F("What was the top mast first designed to dock?", "airships", ["helicopters", "planes", "rockets"], "Its mast was meant to dock airships."),
+    F("What hit the building in fog in 1945?", "a bomber plane", ["a ship", "a crane", "lightning"], "In 1945, a bomber plane struck it."),
+  ]),
+  T('submarines', 'Submarines', [
+    F("Which American Civil War sub first sank a warship?", "H. L. Hunley", ["Turtle", "Nautilus", "Holland"], "The H. L. Hunley sank a warship in 1864."),
+    F("What device lets submariners see above water?", "periscope", ["telescope", "sonar", "radar"], "A periscope looks above the waves."),
+    F("What do subs use sound waves for?", "sonar", ["radio", "lights", "lasers"], "Subs navigate by sonar."),
+    F("Which tanks let a sub dive and surface?", "ballast tanks", ["fuel tanks", "air bags", "water wings"], "Filling ballast tanks makes it dive."),
+    F("What was the first nuclear sub called?", "USS Nautilus", ["USS Enterprise", "USS Hunley", "USS Seawolf"], "USS Nautilus was first, in 1954."),
+    F("Which Jules Verne captain commanded the Nautilus?", "Captain Nemo", ["Captain Ahab", "Captain Hook", "Captain Flint"], "Captain Nemo commanded it."),
+  ]),
+  T('magellan', 'Ferdinand Magellan', [
+    F("Which country was Magellan from?", "Portugal", ["Spain", "Italy", "France"], "Magellan was from Portugal."),
+    F("Which country sponsored Magellan's voyage?", "Spain", ["Portugal", "England", "Netherlands"], "Spain sponsored his voyage."),
+    F("Which ocean did Magellan name for its calm?", "Pacific", ["Atlantic", "Indian", "Arctic"], "He named it the Pacific."),
+    F("Where was Magellan killed in 1521?", "the Philippines", ["Brazil", "Chile", "Indonesia"], "He died in the Philippines."),
+    F("Who captained the last ship home after Magellan died?", "Juan Sebastián Elcano", ["Vasco da Gama", "Francis Drake", "Amerigo Vespucci"], "Juan Sebastián Elcano finished the trip."),
+    F("How many of Magellan's five ships made it home?", "one", ["none", "two", "five"], "Only one ship returned, the Victoria."),
+  ]),
+  T('camels', 'Camels', [
+    F("What does a camel's hump store?", "fat", ["water", "milk", "air"], "The hump stores fat, not water."),
+    F("How many humps does a Bactrian camel have?", "two", ["one", "three", "none"], "A Bactrian camel has two humps."),
+    F("How many humps does a dromedary have?", "one", ["two", "three", "none"], "A dromedary has one hump."),
+    F("How much water can a thirsty camel drink at once?", "over 100 liters", ["5 liters", "20 liters", "1 liter"], "A camel can drink over 100 liters."),
+    F("What protects camels' eyes from sand?", "long eyelashes", ["goggles", "fur hoods", "scales"], "Two rows of long eyelashes shield them."),
+    F("Which South American cousins are related to camels?", "llamas", ["tapirs", "capybaras", "deer"], "Andean llamas and alpacas are cousins."),
+  ]),
+  T('greek-monsters', 'Medusa and Greek Monsters', [
+    F("What happened to anyone who looked at Medusa?", "turned to stone", ["fell asleep", "went blind", "turned to gold"], "Anyone who looked was turned to stone."),
+    F("Which hero cut off Medusa's head?", "Perseus", ["Heracles", "Theseus", "Jason"], "Perseus cut off her head."),
+    F("What did Perseus use to look at Medusa safely?", "a mirrored shield", ["a helmet", "a blindfold", "a window"], "He watched her in a mirrored shield."),
+    F("Which winged horse sprang from Medusa's neck?", "Pegasus", ["Arion", "Bucephalus", "Sleipnir"], "Pegasus sprang from her neck."),
+    F("Which three-headed dog guards the underworld?", "Cerberus", ["Orthrus", "Ladon", "Typhon"], "Cerberus guards the underworld."),
+    F("Which monster had the head of a bull?", "Minotaur", ["Centaur", "Chimera", "Sphinx"], "The Minotaur was half bull."),
+  ]),
+  T('diamonds', 'Diamonds', [
+    F("Which element are diamonds made of?", "carbon", ["silicon", "iron", "quartz"], "Diamonds are pure carbon."),
+    F("What scale ranks diamond as the hardest mineral?", "Mohs scale", ["Richter scale", "Kelvin scale", "pH scale"], "On the Mohs scale, diamond scores 10."),
+    F("What unit measures a diamond's weight?", "carat", ["gram", "ounce", "karat"], "One carat equals 0.2 grams."),
+    F("Which giant diamond was found in South Africa in 1905?", "Cullinan", ["Hope", "Koh-i-Noor", "Regent"], "The Cullinan was found in 1905."),
+    F("Which famous blue diamond is said to be cursed?", "Hope Diamond", ["Cullinan", "Koh-i-Noor", "Orlov"], "The Hope Diamond is said to be cursed."),
+    F("Which country mined most diamonds before 1700?", "India", ["Brazil", "Russia", "Botswana"], "India mined nearly all of them."),
+  ]),
+];

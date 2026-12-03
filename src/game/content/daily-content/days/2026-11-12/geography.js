@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('norway-fjords', 'The Fjords of Norway', [
+    F("What carved Norway's fjords?", "glaciers", ["rivers", "volcanoes", "earthquakes"], "Ancient glaciers carved the fjords."),
+    F("What is a fjord?", "a long sea inlet", ["a mountain", "a lake", "a waterfall"], "A fjord is a long sea inlet between cliffs."),
+    F("Which is Norway's longest fjord?", "Sognefjord", ["Geirangerfjord", "Oslofjord", "Hardangerfjord"], "The Sognefjord is Norway's longest."),
+    F("Which fjord is famous for the Seven Sisters waterfall?", "Geirangerfjord", ["Sognefjord", "Lysefjord", "Nærøyfjord"], "The Seven Sisters falls into the Geirangerfjord."),
+    F("Which cliff juts 600 m above the Lysefjord?", "Preikestolen", ["Trolltunga", "Kjeragbolten", "Nordkapp"], "Preikestolen, Pulpit Rock, juts over the Lysefjord."),
+    F("Which rock tongue sticks out over a lake in Norway?", "Trolltunga", ["Preikestolen", "Galdhøpiggen", "Lofoten"], "Trolltunga, the troll's tongue, sticks out over a lake."),
+  ]),
+  T('tigris-euphrates', 'The Tigris and Euphrates', [
+    F("What ancient land lay between the Tigris and Euphrates?", "Mesopotamia", ["Egypt", "Persia", "Anatolia"], "Mesopotamia lay between the two rivers."),
+    F("What does Mesopotamia mean?", "between rivers", ["land of kings", "red earth", "desert land"], "Mesopotamia means between rivers."),
+    F("Which modern country holds most of the two rivers?", "Iraq", ["Egypt", "Iran", "Saudi Arabia"], "Most of both rivers flow through Iraq."),
+    F("In which country do both rivers rise?", "Turkey", ["Iraq", "Syria", "Iran"], "Both rivers rise in Turkey."),
+    F("What is the joined river called before the Gulf?", "Shatt al-Arab", ["Jordan", "Orontes", "Karun"], "They join to form the Shatt al-Arab."),
+    F("Which capital city stands on the Tigris?", "Baghdad", ["Damascus", "Tehran", "Amman"], "Baghdad stands on the Tigris."),
+  ]),
+  T('beijing', 'Beijing', [
+    F("Beijing is the capital of which country?", "China", ["Japan", "Korea", "Mongolia"], "Beijing is the capital of China."),
+    F("What does Beijing mean?", "northern capital", ["eastern city", "heavenly city", "red capital"], "Beijing means northern capital."),
+    F("Which vast palace complex is in Beijing?", "Forbidden City", ["Potala Palace", "Summer Palace", "Imperial Palace Tokyo"], "The Forbidden City is in Beijing."),
+    F("Which huge square lies in front of the Forbidden City?", "Tiananmen Square", ["Red Square", "Times Square", "Trafalgar Square"], "Tiananmen Square lies in front."),
+    F("Which roast dish is Beijing famous for?", "Peking duck", ["dim sum", "hot pot", "kung pao"], "Beijing is famous for Peking duck."),
+    F("Which round temple did emperors visit to pray for harvests?", "Temple of Heaven", ["Lama Temple", "Shaolin", "Big Wild Goose"], "Emperors prayed at the Temple of Heaven."),
+  ]),
+  T('namib-desert', 'The Namib Desert', [
+    F("Which country takes its name from the Namib Desert?", "Namibia", ["Botswana", "Angola", "Zambia"], "Namibia shares its name with the desert."),
+    F("What is special about the Namib's age?", "oldest desert", ["newest desert", "coldest desert", "wettest desert"], "The Namib may be the world's oldest desert."),
+    F("What color are the Namib's famous dunes?", "red-orange", ["white", "black", "grey"], "Its famous dunes are red-orange."),
+    F("Which clay pan with dead trees is in the Namib?", "Deadvlei", ["Etosha", "Okavango", "Makgadikgadi"], "Deadvlei has dead camel thorn trees."),
+    F("Which coast of the Namib is named for shipwrecks?", "Skeleton Coast", ["Gold Coast", "Ivory Coast", "Wild Coast"], "The Skeleton Coast is named for shipwrecks."),
+    F("How does the fog-basking beetle drink?", "from fog", ["from rivers", "from cactus", "from dew on sand"], "The beetle drinks water collected from fog."),
+  ]),
+  T('svalbard', 'Svalbard', [
+    F("Which country governs Svalbard?", "Norway", ["Russia", "Denmark", "Iceland"], "Svalbard is governed by Norway."),
+    F("Which predator outnumbers people on Svalbard?", "polar bears", ["wolves", "seals", "foxes"], "On Svalbard, polar bears outnumber people."),
+    F("What is stored in the Svalbard Global Vault?", "seeds", ["gold", "books", "oil"], "The Global Vault stores seeds."),
+    F("What is Svalbard's main town?", "Longyearbyen", ["Tromsø", "Bodø", "Nuuk"], "Longyearbyen is the main town."),
+    F("What can't you legally do in Longyearbyen, by a famous rule?", "be buried", ["drive", "fish", "sing"], "You can't be buried there, as bodies don't decay."),
+    F("What was mined on Svalbard for a century?", "coal", ["gold", "diamonds", "iron"], "Miners dug coal on Svalbard for a century."),
+  ]),
+  T('aral-sea', 'The Aral Sea', [
+    F("What has happened to the Aral Sea?", "it mostly dried up", ["it froze", "it doubled", "it turned pink"], "Since the 1960s, it mostly dried up."),
+    F("Which country shares the Aral Sea with Uzbekistan?", "Kazakhstan", ["Iran", "Russia", "Turkmenistan"], "Kazakhstan and Uzbekistan share it."),
+    F("What crop's irrigation drained the Aral Sea?", "cotton", ["rice", "wheat", "tea"], "Irrigation for cotton drained it."),
+    F("Which country built a dam to save the north Aral?", "Kazakhstan", ["Uzbekistan", "Russia", "China"], "Kazakhstan built the Kok-Aral Dam."),
+    F("What is the new desert on the old seabed called?", "Aralkum", ["Karakum", "Kyzylkum", "Gobi"], "The new desert is the Aralkum."),
+    F("What are left stranded in the sand at Moynaq?", "ships", ["trains", "planes", "whales"], "Rusting ships are stranded at Moynaq."),
+  ]),
+  T('prime-meridian', 'The Prime Meridian', [
+    F("What longitude is the Prime Meridian?", "0 degrees", ["90 degrees", "180 degrees", "45 degrees"], "The Prime Meridian is 0 degrees longitude."),
+    F("Which London area does the Prime Meridian pass through?", "Greenwich", ["Westminster", "Camden", "Soho"], "It passes through Greenwich."),
+    F("In which year was Greenwich chosen as the Prime Meridian?", "1884", ["1784", "1914", "1945"], "Greenwich was chosen in 1884."),
+    F("Which time standard is named after Greenwich?", "GMT", ["UTC only", "EST", "CET"], "GMT, Greenwich Mean Time, is named after it."),
+    F("Which country voted against Greenwich in 1884?", "San Domingo", ["France", "Brazil", "Germany"], "San Domingo voted against; France and Brazil abstained."),
+    F("Which line is opposite the Prime Meridian?", "the 180th meridian", ["the Equator", "Tropic of Cancer", "Arctic Circle"], "Opposite it lies the 180th meridian."),
+  ]),
+];

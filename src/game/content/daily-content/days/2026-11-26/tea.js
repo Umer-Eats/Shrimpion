@@ -1,0 +1,54 @@
+import { F, T } from '../../../helpers.js';
+import { lib } from '../lib.js';
+
+export default [
+  ...lib('tea', 'ceylon'),
+  T('rose-hip', 'Rose Hip Tea', [
+    F("What is a rose hip?", "the rose's fruit", ["the rose's root", "a thorn", "a petal"], "A rose hip is the rose's fruit."),
+    F("Which vitamin made rose hip syrup a wartime staple?", "vitamin C", ["vitamin A", "vitamin D", "vitamin K"], "Syrup was valued for vitamin C."),
+    F("Why did Britain collect rose hips in WWII?", "citrus shortages", ["for perfume", "for dye", "for medals"], "They were collected due to citrus shortages."),
+    F("What color is rose hip tea?", "red", ["green", "blue", "yellow"], "Rose hip tea is red."),
+    F("Which itchy prank used rose hip seeds?", "itching powder", ["sneezing powder", "stink bombs", "whoopee cushions"], "Their seed hairs made itching powder."),
+    F("Which tea is often blended with rose hip?", "hibiscus", ["matcha", "pu-erh", "Assam"], "It is often blended with hibiscus."),
+  ]),
+  T('honey-black', 'Honey Black Tea', [
+    F("Which island is famous for honey black tea?", "Taiwan", ["Java", "Sri Lanka", "Hainan"], "Honey black tea comes from Taiwan."),
+    F("Which insect bites the leaves to create the honey flavor?", "leafhopper", ["bee", "ant", "aphid"], "A leafhopper bites the leaves."),
+    F("Does honey black tea contain honey?", "no", ["yes", "a little", "only in Taiwan"], "Despite the name, it contains no honey."),
+    F("Which oolong is also made with bitten leaves?", "Oriental Beauty", ["Tieguanyin", "Dong Ding", "Da Hong Pao"], "Oriental Beauty is also bitten."),
+    F("Why must honey black tea farms avoid pesticides?", "to keep the insects", ["for flavor", "for color", "for law"], "Farms avoid them to keep the insects."),
+    F("Which Taiwanese county is known for Oriental Beauty?", "Hsinchu", ["Nantou", "Taipei", "Hualien"], "Hsinchu is known for it."),
+  ]),
+  T('brooke-bond', 'Brooke Bond', [
+    F("Which city did Brooke Bond start in?", "Manchester", ["London", "Glasgow", "Leeds"], "Brooke Bond started in Manchester."),
+    F("Who founded Brooke Bond?", "Arthur Brooke", ["John Bond", "Thomas Lipton", "Richard Twining"], "Arthur Brooke founded it."),
+    F("Was there a Mr. Bond?", "no", ["yes", "two", "his son"], "There was no Mr. Bond, just a nice ring."),
+    F("What collectibles came in Brooke Bond tea packs?", "picture cards", ["toys", "stamps", "coins"], "Packs came with picture cards."),
+    F("Which Brooke Bond brand is huge in India?", "Red Label", ["Yellow Label", "Gold Label", "Blue Label"], "Red Label is huge in India."),
+    F("Which company now owns Brooke Bond?", "Unilever", ["Tata", "Nestlé", "Associated British Foods"], "Unilever owns it."),
+  ]),
+  T('english-breakfast', 'English Breakfast Tea', [
+    F("Which type of tea is English Breakfast?", "black tea blend", ["green tea", "herbal tea", "oolong"], "It is a black tea blend."),
+    F("Which country may English Breakfast have been named in?", "Scotland", ["Ireland", "India", "USA"], "It may have been named in Scotland."),
+    F("Which three teas are common in the blend?", "Assam, Ceylon, Kenyan", ["Darjeeling, Matcha, Sencha", "Oolong, Pu-erh, White", "Rooibos, Mint, Chamomile"], "It often blends Assam, Ceylon, Kenyan."),
+    F("How is English Breakfast usually served?", "with milk", ["with lemon only", "iced", "with salt"], "It is usually served with milk."),
+    F("Which tea is stronger, Irish or English Breakfast?", "Irish Breakfast", ["English Breakfast", "same", "neither"], "Irish Breakfast is stronger."),
+    F("Which Chinese tea was in early English Breakfast blends?", "Keemun", ["Longjing", "Pu-erh", "Jasmine"], "Early blends used Keemun."),
+  ]),
+  T('kill-green', 'Kill-Green', [
+    F("What does the kill-green step stop?", "oxidation", ["growth", "drying", "rolling"], "Kill-green stops oxidation."),
+    F("Which tea type depends most on kill-green?", "green tea", ["black tea", "pu-erh only", "herbal tea"], "It defines green tea."),
+    F("How do Chinese makers usually kill green?", "pan-firing", ["freezing", "salting", "sun only"], "Chinese makers use pan-firing."),
+    F("How do Japanese makers usually kill green?", "steaming", ["pan-firing", "baking", "smoking"], "Japanese makers use steaming."),
+    F("What is the Chinese term for kill-green?", "shaqing", ["wulong", "gongfu", "maocha"], "The Chinese term is shaqing."),
+    F("What does kill-green destroy in the leaf?", "enzymes", ["caffeine", "water only", "color"], "It destroys enzymes."),
+  ]),
+  T('charleston-tea', 'Charleston Tea Garden', [
+    F("Which US state is the Charleston Tea Garden in?", "South Carolina", ["North Carolina", "Georgia", "Florida"], "It is in South Carolina."),
+    F("Which island is the tea garden on?", "Wadmalaw Island", ["Hilton Head", "Kiawah", "Sullivan's"], "It is on Wadmalaw Island."),
+    F("What is the tea garden's brand of tea?", "American Classic", ["Southern Gold", "Carolina Black", "Dixie Tea"], "Its brand is American Classic."),
+    F("Which company once owned the tea garden?", "Bigelow", ["Lipton", "Twinings", "Tetley"], "Bigelow once owned it."),
+    F("What machine harvests the garden's tea?", "the Green Giant", ["the Picker", "the Leaf Bot", "the Combine"], "A machine called the Green Giant harvests it."),
+    F("Which drink was served at the White House from this tea?", "iced tea", ["chai", "matcha", "bubble tea"], "Its tea became White House iced tea."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('bosch', 'Hieronymus Bosch', [
+    F("Which country was Hieronymus Bosch from?", "Netherlands", ["Belgium", "Germany", "France"], "Bosch was from the Netherlands."),
+    F("Which triptych by Bosch shows paradise, pleasure and hell?", "Earthly Delights", ["Last Judgment", "Ship of Fools", "Haywain"], "He painted The Garden of Earthly Delights."),
+    F("Which Madrid museum holds the Garden of Earthly Delights?", "Prado", ["Louvre", "Uffizi", "Rijksmuseum"], "It hangs in the Prado."),
+    F("What is a three-panel painting called?", "triptych", ["diptych", "fresco", "mural"], "A three-panel painting is a triptych."),
+    F("What kind of creatures fill Bosch's hell scenes?", "strange hybrids", ["angels", "horses", "saints"], "His hells teem with strange hybrids."),
+    F("Which town did Bosch take his name from?", "'s-Hertogenbosch", ["Amsterdam", "Utrecht", "Delft"], "He took it from 's-Hertogenbosch."),
+  ]),
+  T('alhambra', 'The Alhambra', [
+    F("Which Spanish city is the Alhambra in?", "Granada", ["Seville", "Córdoba", "Toledo"], "The Alhambra is in Granada."),
+    F("Which dynasty built most of the Alhambra?", "Nasrid", ["Umayyad", "Habsburg", "Abbasid"], "The Nasrid dynasty built it."),
+    F("What does Alhambra mean in Arabic?", "the red one", ["the castle", "the garden", "the hill"], "Alhambra means the red one."),
+    F("Which court has a fountain held up by stone lions?", "Court of the Lions", ["Court of Myrtles", "Court of Kings", "Court of Water"], "That is the Court of the Lions."),
+    F("Which summer palace gardens sit beside the Alhambra?", "Generalife", ["Alcázar", "Retiro", "Mezquita"], "The Generalife gardens sit beside it."),
+    F("Which Dutch artist was inspired by Alhambra tiles?", "M. C. Escher", ["Vermeer", "Mondrian", "Van Gogh"], "M. C. Escher was inspired by them."),
+  ]),
+  T('www', 'The World Wide Web', [
+    F("Who invented the World Wide Web?", "Tim Berners-Lee", ["Bill Gates", "Vint Cerf", "Steve Jobs"], "Tim Berners-Lee invented it."),
+    F("Where did Berners-Lee invent the web?", "CERN", ["MIT", "NASA", "Bell Labs"], "He invented it at CERN."),
+    F("In which year was the web proposed?", "1989", ["1969", "1979", "1999"], "It was proposed in 1989."),
+    F("Which language did Berners-Lee create to write web pages?", "HTML", ["Java", "Python", "C++"], "Pages are written in HTML."),
+    F("What was the first web browser called?", "WorldWideWeb", ["Mosaic", "Netscape", "Explorer"], "The first browser was WorldWideWeb."),
+    F("What was the first website's host address?", "info.cern.ch", ["www.web.com", "home.mit.edu", "first.net"], "The first site lives at info.cern.ch."),
+  ]),
+  T('endurance', "Shackleton's Endurance", [
+    F("Which continent did Shackleton try to cross?", "Antarctica", ["Greenland", "Arctic", "Siberia"], "He tried to cross Antarctica."),
+    F("What happened to the ship Endurance?", "crushed by ice", ["burned", "sank in a storm", "ran aground"], "It was crushed by ice."),
+    F("Which island did the crew reach in lifeboats?", "Elephant Island", ["South Georgia", "Falklands", "Deception Island"], "They reached Elephant Island."),
+    F("Which island did Shackleton sail to for help?", "South Georgia", ["Tasmania", "Elephant Island", "Tierra del Fuego"], "He sailed to South Georgia."),
+    F("How many of Endurance's crew died?", "none", ["half", "ten", "all but five"], "Remarkably, none died."),
+    F("In which year was the Endurance wreck found?", "2022", ["1998", "2010", "2016"], "The wreck was found in 2022."),
+  ]),
+  T('eagles', 'Eagles', [
+    F("Which eagle is the US national bird?", "bald eagle", ["golden eagle", "harpy eagle", "sea eagle"], "The US bird is the bald eagle."),
+    F("What did bald once mean in bald eagle?", "white", ["hairless", "brave", "old"], "Old English balde meant white."),
+    F("Which huge eagle lives in South American rainforests?", "harpy eagle", ["bald eagle", "martial eagle", "golden eagle"], "The harpy eagle lives there."),
+    F("Which eagle do Kazakh hunters train?", "golden eagle", ["bald eagle", "harpy eagle", "crowned eagle"], "Kazakh hunters train the golden eagle."),
+    F("What is an eagle's nest called?", "an eyrie", ["a roost", "a coop", "a burrow"], "An eagle's nest is an eyrie."),
+    F("What is a young eagle called?", "eaglet", ["chick", "cub", "kit"], "A young eagle is an eaglet."),
+  ]),
+  T('maize', 'Maize', [
+    F("Which country did maize come from?", "Mexico", ["Peru", "Brazil", "USA"], "Maize came from Mexico."),
+    F("Which wild grass is maize's ancestor?", "teosinte", ["wheat", "rice", "barley"], "Its ancestor is teosinte."),
+    F("What is maize called in the US?", "corn", ["grain", "wheat", "millet"], "Americans call it corn."),
+    F("Which Maya book says humans were made from maize?", "Popol Vuh", ["Codex Mendoza", "Chilam Balam", "Dresden Codex"], "The Popol Vuh says so."),
+    F("Which popped snack comes from maize?", "popcorn", ["pretzels", "crackers", "chips"], "Popped maize is popcorn."),
+    F("What are maize's silky threads for?", "catching pollen", ["shade", "water", "protection"], "The silks are for catching pollen."),
+  ]),
+  T('fireworks', 'Fireworks', [
+    F("Which country's alchemists first made firecrackers?", "China", ["India", "Japan", "Persia"], "They were invented in China."),
+    F("Which powder makes fireworks explode?", "black powder", ["flour", "baking soda", "salt"], "They are powered by black powder."),
+    F("Which family is called America's First Family of Fireworks?", "Grucci", ["Ferrari", "Medici", "Borgia"], "The Grucci family is famous."),
+    F("Which holiday has fireworks in the US?", "Fourth of July", ["Thanksgiving", "Easter", "Labor Day"], "The Fourth of July has fireworks."),
+    F("Which British night burns fireworks on November 5?", "Bonfire Night", ["Halloween", "Boxing Day", "May Day"], "November 5 is Bonfire Night."),
+    F("Which Handel piece was written for a fireworks show?", "Royal Fireworks", ["Water Music", "Messiah", "Zadok the Priest"], "He wrote Music for the Royal Fireworks."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('words-from-nahuatl', 'Words from Nahuatl', [
+    F("Which sweet treat's name comes from the Aztec language Nahuatl?", "chocolate", ["vanilla", "caramel", "toffee"], "The word chocolate comes from Nahuatl, the language of the Aztecs."),
+    F("Which red fruit used in salsa gets its name from Nahuatl tomatl?", "tomato", ["pepper", "cherry", "apple"], "The word tomato comes from the Nahuatl tomatl."),
+    F("Which green fruit's name comes from the Nahuatl ahuacatl?", "avocado", ["lime", "kiwi", "guava"], "The word avocado comes from the Nahuatl ahuacatl."),
+    F("Which spicy pepper's name comes from the Nahuatl chīlli?", "chili", ["jalapeño", "paprika", "habanero"], "The word chili comes from the Nahuatl chīlli."),
+    F("Which wild dog of the Americas gets its name from the Nahuatl coyotl?", "coyote", ["jackal", "dingo", "wolf"], "The word coyote comes from the Nahuatl coyotl."),
+    F("Which avocado dip's name means avocado sauce in Nahuatl?", "guacamole", ["pico de gallo", "mole", "salsa verde"], "The word guacamole comes from ahuacamolli, avocado sauce."),
+  ]),
+  T('oxymorons', 'Oxymorons', [
+    F("What is a phrase that combines contradictory words, like jumbo shrimp, called?", "oxymoron", ["pun", "simile", "palindrome"], "A phrase like jumbo shrimp is an oxymoron."),
+    F("What does oxymoron mean in Greek?", "sharp-dull", ["two-faced", "half-true", "wise fool"], "Oxymoron comes from Greek words meaning sharp-dull."),
+    F("Which oxymoron describes a noise with no sound?", "deafening silence", ["quiet roar", "loud whisper", "silent scream"], "A deafening silence is a classic oxymoron."),
+    F("In Romeo and Juliet, parting is such sweet what?", "sorrow", ["pain", "regret", "farewell"], "Juliet says parting is such sweet sorrow."),
+    F("Which word is itself an oxymoron, since a moron is dull?", "oxymoron", ["sophomore", "pandemonium", "paradox"], "The word oxymoron is itself one, since the Greek oxys means sharp and moros means dull."),
+    F("Which word for a second-year student is a hidden oxymoron, meaning wise fool?", "sophomore", ["freshman", "junior", "senior"], "The word sophomore comes from Greek for wise fool."),
+  ]),
+  T('month-names', 'Month Names', [
+    F("Which month is named after the two-faced Roman god of doorways?", "January", ["February", "March", "April"], "January is named after Janus, the two-faced god of doorways."),
+    F("Which month is named after Julius Caesar?", "July", ["June", "August", "March"], "July is named after Julius Caesar."),
+    F("Which month is named after the Roman god of war?", "March", ["May", "April", "June"], "March is named after Mars, the Roman god of war."),
+    F("What does the name October mean?", "eighth month", ["tenth month", "harvest month", "cold month"], "October means eighth month, from the old Roman calendar that began in March."),
+    F("Which emperor gave his name to August?", "Augustus", ["Nero", "Trajan", "Claudius"], "August is named after the emperor Augustus."),
+    F("Which Roman purification festival gave February its name?", "Februa", ["Lupercalia", "Saturnalia", "Floralia"], "The second month takes its name from Februa, a Roman festival of purification."),
+  ]),
+  T('runes', 'Runes', [
+    F("Which people carved runes?", "Germanic peoples", ["Romans", "Greeks", "Egyptians"], "Runes were the alphabet of the early Germanic peoples, including the Vikings."),
+    F("What is the runic alphabet called, after its first six letters?", "futhark", ["alphabet", "ogham", "abjad"], "The runic alphabet is called the futhark, after its first six letters."),
+    F("Why are runes mostly made of straight lines?", "easy to carve", ["easy to paint", "religious rules", "to look scary"], "Runes are angular because straight lines are easy to carve in wood and stone."),
+    F("Which country has the most runestones?", "Sweden", ["Norway", "Denmark", "Iceland"], "Sweden has the most runestones, around 2,500."),
+    F("Which Bluetooth logo combines the runes for H and B?", "Harald Bluetooth", ["Harald Hardrada", "Erik Bloodaxe", "Gorm the Old"], "The Bluetooth logo joins the runes for H and B, the initials of Harald Bluetooth."),
+    F("Which Danish runestones are called Denmark's birth certificate?", "Jelling stones", ["Kensington stones", "Rök stones", "Hunnestad stones"], "The Jelling stones, raised by Harald Bluetooth, are called Denmark's birth certificate."),
+  ]),
+  T('brand-names-words', 'Brand Names Turned Words', [
+    F("Which brand name became a word for a web search?", "google", ["yahoo", "bing", "ask"], "To google something began as a brand name."),
+    F("Which brand name is used for any adhesive bandage in the US?", "Band-Aid", ["Kleenex", "Q-tip", "Velcro"], "Many Americans call any adhesive bandage a Band-Aid."),
+    F("Which word for a moving stairway began as a trademark?", "escalator", ["elevator", "travelator", "lift"], "The word escalator was an Otis trademark until 1950."),
+    F("Which word for a ball-point pen is used in Britain, after its inventor?", "biro", ["bic", "parker", "quill"], "In Britain a ball-point pen is a biro, after László Bíró."),
+    F("Which brand of hook-and-loop fastener became a household word?", "Velcro", ["Ziploc", "Post-it", "Sellotape"], "The brand name Velcro joins the French velours and crochet."),
+    F("Which vacuum-flask brand name lost its US trademark in 1963?", "Thermos", ["Pyrex", "Tupperware", "Stanley"], "A US court ruled in 1963 that Thermos had become a generic word."),
+  ]),
+  T('homophones', 'Homophones', [
+    F("What are words that sound the same but have different meanings called?", "homophones", ["synonyms", "antonyms", "acronyms"], "Words like to, too and two are homophones."),
+    F("Which word for a male child sounds exactly like sun?", "son", ["sin", "soon", "sung"], "The words son and sun are homophones."),
+    F("Which word sounds like flower?", "flour", ["floor", "flow", "flier"], "The words flour and flower sound the same."),
+    F("Which word means to be allowed to, but sounds like the number before three?", "too", ["to", "two", "tow"], "The word too sounds just like two and to."),
+    F("Which word for a tiny insect sounds like a word meaning to run away?", "flea", ["fly", "gnat", "mite"], "The words flea and flee sound alike."),
+    F("Which mondegreen turned the line 'kiss the sky' into 'kiss this guy'?", "Purple Haze", ["Bad Moon Rising", "Tiny Dancer", "Blinded by the Light"], "Many listeners hear Purple Haze's 'kiss the sky' as 'kiss this guy'."),
+  ]),
+  T('rogets-thesaurus', "Roget's Thesaurus", [
+    F("What does a thesaurus list?", "synonyms", ["definitions", "rhymes", "dates"], "A thesaurus lists synonyms, words with similar meanings."),
+    F("What was Peter Mark Roget's profession?", "doctor", ["lawyer", "priest", "sailor"], "Peter Mark Roget was a doctor."),
+    F("In which year was Roget's Thesaurus first published?", "1852", ["1755", "1828", "1901"], "Roget's Thesaurus was first published in 1852."),
+    F("What does thesaurus mean in Greek?", "treasure", ["word list", "lexicon", "library"], "Thesaurus comes from the Greek for treasure or storehouse."),
+    F("How did Roget organize the words, instead of alphabetically?", "by ideas", ["by length", "by origin", "by sound"], "Roget organized words by ideas, in about a thousand categories."),
+    F("Which calculating device did Roget invent?", "log-log slide rule", ["adding machine", "difference engine", "abacus"], "Roget invented the log-log slide rule in 1814."),
+  ]),
+];

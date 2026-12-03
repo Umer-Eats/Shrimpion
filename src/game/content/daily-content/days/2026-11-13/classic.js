@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('terracotta-army', 'The Terracotta Army', [
+    F("In which country is the Terracotta Army?", "China", ["Japan", "Korea", "Mongolia"], "The Terracotta Army is in China."),
+    F("What is the Terracotta Army made of?", "clay", ["stone", "bronze", "wood"], "The soldiers are made of fired clay."),
+    F("Which emperor was buried with the Terracotta Army?", "Qin Shi Huang", ["Kublai Khan", "Wu Zetian", "Puyi"], "Qin Shi Huang was buried with the army."),
+    F("Who discovered the army in 1974?", "farmers digging a well", ["archaeologists", "soldiers", "tourists"], "In 1974, farmers digging a well found it."),
+    F("Near which city is the Terracotta Army?", "Xi'an", ["Beijing", "Shanghai", "Nanjing"], "The army lies near Xi'an."),
+    F("What is unusual about the soldiers' faces?", "each is different", ["all identical", "all masked", "all smiling"], "No two faces match; each is different by design."),
+  ]),
+  T('statue-of-liberty', 'The Statue of Liberty', [
+    F("Which country gave the Statue of Liberty to the USA?", "France", ["Britain", "Spain", "Italy"], "France gave the statue to the USA."),
+    F("What does the statue hold up in her right hand?", "a torch", ["a sword", "a book", "a flag"], "She holds up a torch."),
+    F("Who designed the statue?", "Frédéric Bartholdi", ["Gustave Eiffel", "Auguste Rodin", "Louis Sullivan"], "Frédéric Bartholdi designed the statue."),
+    F("Who designed the statue's inner iron frame?", "Gustave Eiffel", ["Frédéric Bartholdi", "Le Corbusier", "Alexander Calder"], "Gustave Eiffel designed the inner frame."),
+    F("Why is the statue green?", "copper turned green", ["green paint", "moss", "green stone"], "Its copper turned green over time."),
+    F("What date is written on her tablet?", "July 4, 1776", ["July 14, 1789", "Dec 25, 1800", "Jan 1, 1900"], "Her tablet reads July 4, 1776 in Roman numerals."),
+  ]),
+  T('railways', 'Railways', [
+    F("In which country did the first public steam railway open?", "England", ["USA", "Germany", "France"], "The first public steam railway opened in England."),
+    F("Which famous steam locomotive won the Rainhill Trials?", "Rocket", ["Flying Scotsman", "Mallard", "Puffing Billy"], "Stephenson's Rocket won the Rainhill Trials."),
+    F("Who is called the Father of Railways?", "George Stephenson", ["James Watt", "Isambard Brunel", "Richard Trevithick"], "George Stephenson is the Father of Railways."),
+    F("Which steam locomotive set the speed record in 1938?", "Mallard", ["Rocket", "Flying Scotsman", "Big Boy"], "Mallard set the steam record in 1938."),
+    F("What is Japan's famous high-speed train called?", "Shinkansen", ["TGV", "Maglev", "Eurostar"], "Japan's bullet train is the Shinkansen."),
+    F("What is the world's longest railway line?", "Trans-Siberian", ["Orient Express", "Canadian Pacific", "Indian Pacific"], "The Trans-Siberian is the longest line."),
+  ]),
+  T('joan-of-arc', 'Joan of Arc', [
+    F("Which country did Joan of Arc fight for?", "France", ["England", "Spain", "Scotland"], "Joan of Arc fought for France."),
+    F("Which city's siege did Joan help lift in 1429?", "Orléans", ["Paris", "Calais", "Reims"], "She helped lift the siege of Orléans."),
+    F("What was Joan's nickname?", "the Maid", ["the Iron Lady", "the Lionheart", "the Virgin Queen"], "Joan was called the Maid of Orléans."),
+    F("What did Joan say guided her?", "voices of saints", ["dreams of gold", "a map", "the stars"], "She said voices of saints guided her."),
+    F("How old was Joan when she was executed?", "about 19", ["about 30", "about 45", "about 12"], "Joan was executed at about 19."),
+    F("Which king was crowned at Reims thanks to Joan?", "Charles VII", ["Louis XIV", "Henry V", "Philip II"], "Charles VII was crowned at Reims."),
+  ]),
+  T('sea-turtles', 'Sea Turtles', [
+    F("Where do sea turtles lay their eggs?", "on beaches", ["in the sea", "in trees", "in caves"], "Sea turtles lay their eggs on beaches."),
+    F("Which is the largest sea turtle?", "leatherback", ["green turtle", "loggerhead", "hawksbill"], "The biggest is the leatherback."),
+    F("What do leatherbacks mostly eat?", "jellyfish", ["fish", "seaweed", "crabs"], "Leatherbacks mostly eat jellyfish."),
+    F("What decides if hatchlings are male or female?", "sand temperature", ["the moon", "the tide", "the parents"], "The sand temperature decides their sex."),
+    F("Which sea turtle is named for its beak-like mouth?", "hawksbill", ["leatherback", "loggerhead", "olive ridley"], "The hawksbill has a beak-like mouth."),
+    F("What is a mass nesting of olive ridley turtles called?", "arribada", ["fiesta", "flotilla", "stampede"], "A mass nesting is an arribada, Spanish for arrival."),
+  ]),
+  T('pasta', 'Pasta', [
+    F("Which country is most famous for pasta?", "Italy", ["France", "Greece", "Spain"], "Italy is most famous for pasta."),
+    F("What does al dente mean?", "to the tooth", ["with sauce", "very soft", "very hot"], "Al dente means to the tooth."),
+    F("Which pasta's name means little worms?", "vermicelli", ["linguine", "penne", "fusilli"], "Thin vermicelli means little worms."),
+    F("Which pasta is shaped like butterflies or bow ties?", "farfalle", ["orzo", "rigatoni", "ziti"], "Bow-tie farfalle means butterflies."),
+    F("Which pasta is shaped like rice grains?", "orzo", ["gnocchi", "penne", "tortellini"], "Rice-shaped orzo means barley."),
+    F("Which wheat is used for dried pasta?", "durum wheat", ["rye", "spelt", "oats"], "Dried pasta is made from durum wheat."),
+  ]),
+  T('calendar', 'The Calendar', [
+    F("Which calendar do most countries use today?", "Gregorian", ["Julian", "Mayan", "Chinese"], "Most countries use the Gregorian calendar."),
+    F("Which Roman leader introduced the Julian calendar?", "Julius Caesar", ["Augustus", "Nero", "Constantine"], "Julius Caesar introduced it."),
+    F("Which pope introduced the Gregorian calendar?", "Gregory XIII", ["Gregory I", "Leo X", "Pius IX"], "Pope Gregory XIII introduced it in 1582."),
+    F("How many days were skipped when Britain switched in 1752?", "eleven", ["two", "five", "thirty"], "Britain skipped eleven days in 1752."),
+    F("Which month was named after Julius Caesar?", "July", ["June", "March", "August"], "The month of July honors Julius Caesar."),
+    F("Which month was once the eighth, as its name shows?", "October", ["August", "September", "December"], "Octo means eight, so October was once the eighth month."),
+  ]),
+];

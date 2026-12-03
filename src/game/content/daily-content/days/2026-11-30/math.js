@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('euler-identity', "Euler's Identity", [
+    F("Which equation links e, i, pi, 1 and 0?", "Euler's identity", ["Pythagoras's theorem", "Fermat's theorem", "Bayes's rule"], "That is Euler's identity."),
+    F("What does e to the i pi equal?", "minus 1", ["0", "1", "pi"], "It equals minus 1."),
+    F("How many fundamental constants does it contain?", "five", ["three", "four", "seven"], "It contains five constants."),
+    F("Which physicist called it our jewel?", "Richard Feynman", ["Albert Einstein", "Stephen Hawking", "Niels Bohr"], "Richard Feynman called it our jewel."),
+    F("Which operation links all three: add, multiply, and what?", "exponentiation", ["division", "subtraction", "roots"], "It also uses exponentiation."),
+    F("What do mathematicians often vote it?", "most beautiful equation", ["hardest proof", "oldest formula", "shortest law"], "It is often voted most beautiful equation."),
+  ]),
+  T('lagrange', 'Joseph-Louis Lagrange', [
+    F("Which city was Lagrange born in?", "Turin", ["Paris", "Rome", "Milan"], "Lagrange was born in Turin."),
+    F("Which points in space are named after Lagrange?", "Lagrange points", ["Lagrange orbits", "Lagrange holes", "Lagrange rings"], "They are the Lagrange points."),
+    F("Which space telescope sits at a Lagrange point?", "James Webb", ["Hubble", "Kepler", "Spitzer"], "James Webb sits at L2."),
+    F("Which unit system did Lagrange help create in France?", "metric system", ["imperial system", "binary", "time zones"], "He helped create the metric system."),
+    F("How many Lagrange points does a two-body system have?", "five", ["two", "three", "seven"], "There are five Lagrange points."),
+    F("Where is Lagrange's name engraved in Paris?", "Eiffel Tower", ["Arc de Triomphe", "Louvre", "Panthéon only"], "It is on the Eiffel Tower."),
+  ]),
+  T('tao', 'Terence Tao', [
+    F("Which country is Terence Tao from?", "Australia", ["Canada", "UK", "Singapore"], "Tao is from Australia."),
+    F("At what age did Tao win an Olympiad gold medal?", "13", ["10", "16", "18"], "He won gold at 13."),
+    F("Which prize did Tao win in 2006?", "Fields Medal", ["Abel Prize", "Nobel Prize", "Wolf Prize"], "He won the Fields Medal."),
+    F("Which university does Tao teach at?", "UCLA", ["Harvard", "MIT", "Oxford"], "He teaches at UCLA."),
+    F("What did Tao prove about primes with Ben Green?", "arithmetic progressions", ["infinite twins", "no largest", "all odd"], "They proved primes contain arithmetic progressions."),
+    F("What is Tao often called?", "the Mozart of Math", ["the Einstein of Numbers", "the Prime King", "the Boy Genius"], "He is called the Mozart of Math."),
+  ]),
+  T('sleeping-beauty', 'The Sleeping Beauty Problem', [
+    F("What coin event decides how often Beauty wakes?", "a coin toss", ["a dice roll", "a card draw", "a spin"], "It depends on a coin toss."),
+    F("How many times is Beauty woken if tails?", "twice", ["once", "three times", "never"], "If tails, she is woken twice."),
+    F("What happens to her memory between wakings?", "it is erased", ["it improves", "she dreams", "nothing"], "Between wakings it is erased."),
+    F("What answer do thirders give for heads?", "one-third", ["one-half", "two-thirds", "zero"], "Thirders say one-third."),
+    F("What answer do halfers give for heads?", "one-half", ["one-third", "one-quarter", "one"], "Halfers say one-half."),
+    F("Which field argues most over this problem?", "philosophy", ["chemistry", "geology", "biology"], "It is argued most in philosophy."),
+  ]),
+  T('pi-history', 'Pi Approximations in History', [
+    F("Which fraction did Archimedes use for pi?", "22/7", ["3/1", "355/113", "16/5"], "He used 22/7."),
+    F("Which Chinese mathematician found 355/113 for pi?", "Zu Chongzhi", ["Liu Hui", "Sunzi", "Qin Jiushao"], "Zu Chongzhi found it."),
+    F("Which US state almost passed a law making pi 3.2?", "Indiana", ["Ohio", "Texas", "Kansas"], "Indiana almost did."),
+    F("Which Bible verse implies pi is 3?", "1 Kings", ["Genesis 1", "Exodus 3", "Psalm 23"], "A verse in 1 Kings implies it."),
+    F("Which Indian mathematician found fast pi series?", "Srinivasa Ramanujan", ["Brahmagupta", "Aryabhata", "Bhaskara"], "Srinivasa Ramanujan found them."),
+    F("Which day celebrates pi?", "March 14", ["January 31", "July 22", "October 3"], "Pi Day is March 14."),
+  ]),
+  T('soccer-ball', "The Soccer Ball's Geometry", [
+    F("How many panels did the classic Telstar ball have?", "32", ["20", "24", "36"], "The Telstar had 32 panels."),
+    F("Which shapes make the classic soccer ball?", "pentagons and hexagons", ["squares and triangles", "circles", "octagons"], "The ball stitches together pentagons and hexagons."),
+    F("How many pentagons are on the classic ball?", "12", ["10", "20", "6"], "It has 12 pentagons."),
+    F("How many hexagons are on the classic ball?", "20", ["12", "18", "24"], "It has 20 hexagons."),
+    F("What is the classic ball's shape called?", "truncated icosahedron", ["dodecahedron", "cube", "tetrahedron"], "It is a truncated icosahedron."),
+    F("Which carbon molecule has the same shape?", "buckminsterfullerene", ["graphene", "diamond", "benzene"], "C60, buckminsterfullerene, shares it."),
+  ]),
+  T('narcissistic-numbers', 'Narcissistic Numbers', [
+    F("Which number equals 1 cubed plus 5 cubed plus 3 cubed?", "153", ["135", "351", "315"], "That number is 153."),
+    F("What are numbers equal to sums of their digits' powers called?", "narcissistic", ["perfect", "happy", "lucky"], "They are called narcissistic."),
+    F("Which other name do they go by?", "Armstrong numbers", ["Lennon numbers", "Neil numbers", "Moon numbers"], "They are also Armstrong numbers."),
+    F("How many fish did the disciples catch in John 21?", "153", ["100", "144", "12"], "They caught 153 fish."),
+    F("Which is the next three-digit one after 153?", "370", ["371", "407", "250"], "Next comes 370."),
+    F("How many narcissistic numbers exist in base 10?", "88", ["10", "1,000", "infinite"], "There are exactly 88."),
+  ]),
+];

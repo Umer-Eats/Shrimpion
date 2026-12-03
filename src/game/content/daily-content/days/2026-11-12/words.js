@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('yiddish-words', 'Words from Yiddish', [
+    F("Which Yiddish word means a small amount, as in a little of something?", "smidgen", ["oodles", "heap", "slew"], "A smidgen, maybe from Yiddish, is a tiny amount."),
+    F("Which Yiddish word means to carry or drag something heavy?", "schlep", ["schmooze", "kvetch", "nosh"], "To schlep is to drag something heavy."),
+    F("Which Yiddish word means a snack?", "nosh", ["klutz", "glitch", "chutzpah"], "A quick snack is a nosh."),
+    F("Which Yiddish word means a clumsy person?", "klutz", ["mensch", "maven", "schmuck"], "A clumsy person is a klutz."),
+    F("Which Yiddish word means bold nerve?", "chutzpah", ["kvetch", "shtick", "spiel"], "Bold nerve is called chutzpah."),
+    F("Which Yiddish word means a truly good person?", "mensch", ["klutz", "nebbish", "schlemiel"], "A truly good person is a mensch."),
+  ]),
+  T('diacritics', 'Diacritics', [
+    F("What are marks like accents on letters called?", "diacritics", ["ligatures", "serifs", "glyphs"], "Accent marks on letters are diacritics."),
+    F("What is the wavy mark over the Spanish ñ called?", "tilde", ["cedilla", "umlaut", "caron"], "The wavy mark over ñ is a tilde."),
+    F("What is the hook under the French ç called?", "cedilla", ["tilde", "breve", "macron"], "The hook under ç is a cedilla."),
+    F("What are the two dots over German ü called?", "umlaut", ["acute", "grave", "circumflex"], "The two dots over ü are an umlaut."),
+    F("What is the little hat over French ê called?", "circumflex", ["tilde", "acute", "breve"], "The hat-shaped mark is a circumflex."),
+    F("What is the flat line over a long vowel, as in ā, called?", "macron", ["breve", "ogonek", "caron"], "The flat line over a long vowel is a macron."),
+  ]),
+  T('tolkien-languages', "Tolkien's Languages", [
+    F("Which author invented Elvish languages?", "J. R. R. Tolkien", ["C. S. Lewis", "George R. R. Martin", "Terry Pratchett"], "J. R. R. Tolkien invented Elvish languages."),
+    F("What was Tolkien's day job?", "language professor", ["banker", "doctor", "soldier"], "Tolkien worked as a language professor at Oxford."),
+    F("Which Elvish language was inspired by Finnish?", "Quenya", ["Sindarin", "Khuzdul", "Black Speech"], "Quenya was inspired by Finnish."),
+    F("Which Elvish language was inspired by Welsh?", "Sindarin", ["Quenya", "Adûnaic", "Westron"], "Sindarin was inspired by Welsh."),
+    F("What is the Elvish word for friend that opens Moria's doors?", "mellon", ["elen", "namárië", "mithril"], "Saying mellon, friend, opens the doors of Moria."),
+    F("What is the language of the Dwarves called?", "Khuzdul", ["Quenya", "Entish", "Rohirric"], "The Dwarves speak Khuzdul."),
+  ]),
+  T('linear-b', 'Linear B', [
+    F("Which ancient script was found on clay tablets on Crete?", "Linear B", ["cuneiform", "hieroglyphs", "runes"], "Tablets of Linear B were found on Crete."),
+    F("Which language did Linear B turn out to write?", "Greek", ["Latin", "Egyptian", "Hebrew"], "Linear B turned out to write an early Greek."),
+    F("Who deciphered Linear B in 1952?", "Michael Ventris", ["Arthur Evans", "Jean-François Champollion", "Howard Carter"], "Michael Ventris deciphered it in 1952."),
+    F("What was Ventris's job?", "architect", ["teacher", "soldier", "sailor"], "Ventris was an architect, not a scholar."),
+    F("Which older Cretan script is still undeciphered?", "Linear A", ["Linear C", "Ogham", "Runes"], "The older Linear A is still undeciphered."),
+    F("Who excavated Knossos and named Linear B?", "Arthur Evans", ["Heinrich Schliemann", "Howard Carter", "Leonard Woolley"], "Arthur Evans excavated Knossos and named the script."),
+  ]),
+  T('false-friends', 'False Friends', [
+    F("What are words that look alike in two languages but mean different things called?", "false friends", ["synonyms", "homophones", "cognates"], "Look-alike words with different meanings are false friends."),
+    F("What does Spanish embarazada really mean?", "pregnant", ["embarrassed", "angry", "lost"], "Spanish embarazada means pregnant."),
+    F("What does German Gift mean?", "poison", ["present", "talent", "money"], "German Gift means poison."),
+    F("What does French librairie mean?", "bookshop", ["library", "free", "freedom"], "French librairie means bookshop."),
+    F("What does Italian camera mean?", "room", ["camera", "chamber pot", "car"], "In Italian, camera means room."),
+    F("What does Swedish kock mean?", "cook", ["rooster", "clock", "coke"], "Swedish kock means cook."),
+  ]),
+  T('internet-slang', 'Internet Slang', [
+    F("What does LOL stand for?", "laughing out loud", ["lots of love", "lost online", "look out left"], "LOL stands for laughing out loud."),
+    F("What does BRB stand for?", "be right back", ["bring real bread", "big red button", "by request"], "BRB stands for be right back."),
+    F("What does FOMO stand for?", "fear of missing out", ["full of memes online", "find out more", "fan of music"], "FOMO is the fear of missing out."),
+    F("What is a meme originally named by Richard Dawkins in 1976?", "a cultural idea", ["a cat photo", "a joke site", "a font"], "Dawkins coined meme for a cultural idea that spreads."),
+    F("What does IRL mean?", "in real life", ["in red letters", "I really like", "in reply later"], "IRL means in real life."),
+    F("What is a person who posts to provoke others called?", "troll", ["lurker", "noob", "mod"], "A person posting to provoke is a troll."),
+  ]),
+  T('medical-terms', 'Medical Terms', [
+    F("What does the suffix -itis mean?", "inflammation", ["removal", "study", "fear"], "The suffix -itis means inflammation."),
+    F("What does the suffix -ectomy mean?", "surgical removal", ["inflammation", "pain", "growth"], "The suffix -ectomy means surgical removal."),
+    F("What is the medical name for the kneecap?", "patella", ["femur", "tibia", "fibula"], "The kneecap is the patella."),
+    F("What is the medical word for a nosebleed?", "epistaxis", ["rhinitis", "apnea", "syncope"], "A nosebleed is epistaxis."),
+    F("What is the medical word for fainting?", "syncope", ["vertigo", "edema", "angina"], "Fainting is called syncope."),
+    F("What is the medical word for a headache?", "cephalalgia", ["epistaxis", "syncope", "vertigo"], "A headache is called cephalalgia."),
+  ]),
+];

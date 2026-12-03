@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('monument-valley', 'Monument Valley', [
+    F("Which two US states does Monument Valley straddle?", "Arizona and Utah", ["Nevada and Utah", "Colorado and Utah", "Arizona and Nevada"], "It sits on the line between Arizona and Utah."),
+    F("Which Native nation manages Monument Valley?", "Navajo Nation", ["Hopi", "Apache", "Ute"], "The park is run by the Navajo Nation."),
+    F("Which film director made Monument Valley a Western icon?", "John Ford", ["Sergio Leone", "Howard Hawks", "Clint Eastwood"], "John Ford shot many Westerns there."),
+    F("What are the valley's tall flat-topped rocks called?", "buttes", ["fjords", "atolls", "drumlins"], "Its famous towers are sandstone buttes."),
+    F("What gives the valley's sandstone its red color?", "iron oxide", ["copper", "sulfur", "coal"], "Rusty iron oxide stains the sandstone red."),
+    F("Where does Forrest Gump stop running?", "Monument Valley", ["Grand Canyon", "Death Valley", "Yosemite"], "Forrest stops running on a road near Monument Valley."),
+  ]),
+  T('shannon', 'The Shannon', [
+    F("Which country's longest river is the Shannon?", "Ireland", ["Scotland", "Wales", "Iceland"], "The Shannon is the longest river in Ireland."),
+    F("Which pot-shaped pool is the Shannon's traditional source?", "Shannon Pot", ["Shannon Well", "Lough Ree", "Shannon Spring"], "Legend puts its source at the Shannon Pot."),
+    F("Which goddess gave the Shannon its name in legend?", "Sionnan", ["Brigid", "Danu", "Macha"], "Legend says Sionnan drowned seeking wisdom."),
+    F("Which city stands at the Shannon's estuary?", "Limerick", ["Galway", "Cork", "Sligo"], "Limerick sits where the Shannon widens to the sea."),
+    F("Which 1920s power plant dammed the Shannon?", "Ardnacrusha", ["Poolbeg", "Moneypoint", "Turlough"], "Ardnacrusha was a huge project for the young state."),
+    F("Which airport near the river pioneered duty-free shopping?", "Shannon Airport", ["Dublin Airport", "Knock Airport", "Cork Airport"], "The first duty-free shop opened at Shannon Airport in 1947."),
+  ]),
+  T('kyiv', 'Kyiv', [
+    F("Which river flows through Kyiv?", "Dnipro", ["Danube", "Volga", "Don"], "Kyiv lies on the Dnipro."),
+    F("Which golden-domed cathedral is Kyiv's oldest?", "Saint Sophia", ["Saint Basil", "Saint Isaac", "Saint Vitus"], "Saint Sophia dates to the 11th century."),
+    F("Which Kyiv monastery is known for its cave tombs?", "Pechersk Lavra", ["Kizhi", "Rila", "Meteora"], "The Pechersk Lavra has monks buried in caves."),
+    F("Which medieval state was centered on Kyiv?", "Kievan Rus'", ["Golden Horde", "Muscovy", "Lithuania"], "Kievan Rus' was ruled from the city."),
+    F("Which Kyiv square was the heart of the 2014 protests?", "Maidan", ["Red Square", "Wenceslas", "Taksim"], "The protests filled the Maidan."),
+    F("How deep is Arsenalna, among the world's deepest metro stations?", "105 meters", ["15 meters", "45 meters", "300 meters"], "Arsenalna lies 105 meters underground."),
+  ]),
+  T('karakoram', 'The Karakoram', [
+    F("Which is the highest Karakoram peak?", "K2", ["Everest", "Nanga Parbat", "Lhotse"], "The world's second-highest peak, K2, is here."),
+    F("What does Karakoram mean in Turkic?", "black gravel", ["white snow", "high wall", "cold wind"], "The name means black gravel."),
+    F("Which long glacier lies in the Karakoram?", "Siachen", ["Khumbu", "Aletsch", "Vatnajökull"], "The Siachen is one of the longest outside the poles."),
+    F("Which paved road crosses the Karakoram?", "Karakoram Highway", ["Silk Highway", "Hindu Kush Road", "Burma Road"], "The Karakoram Highway links Pakistan and China."),
+    F("Which pass is the highest on that Pakistan-China road?", "Khunjerab Pass", ["Khyber Pass", "Bolan Pass", "Nathu La"], "The road crests at the Khunjerab Pass."),
+    F("Which nickname does K2 carry among climbers?", "Savage Mountain", ["White Giant", "Iron Spire", "Sky Gate"], "Climbers call K2 the Savage Mountain."),
+  ]),
+  T('malta', 'Malta', [
+    F("Which sea surrounds Malta?", "Mediterranean", ["Adriatic", "Aegean", "Black Sea"], "Malta sits in the Mediterranean."),
+    F("Which knightly order ruled Malta from 1530?", "Knights Hospitaller", ["Knights Templar", "Teutonic Knights", "Livonian Order"], "The Knights Hospitaller ruled until Napoleon came."),
+    F("What is Malta's capital?", "Valletta", ["Mdina", "Sliema", "Rabat"], "The capital is Valletta."),
+    F("Which medal did the whole island receive in 1942?", "George Cross", ["Victoria Cross", "Iron Cross", "Purple Heart"], "Malta received the George Cross for its wartime siege."),
+    F("Which language family is Maltese part of?", "Semitic", ["Romance", "Germanic", "Slavic"], "Maltese is a Semitic language written in Latin letters."),
+    F("Which ancient stone temples in Malta predate Stonehenge?", "Ġgantija", ["Knossos", "Skara Brae", "Petra"], "The temples of Ġgantija are over 5,000 years old."),
+  ]),
+  T('bay-of-fundy', 'The Bay of Fundy', [
+    F("What is the Bay of Fundy famous for?", "highest tides", ["warmest water", "deepest trench", "biggest icebergs"], "It has the highest tides on Earth."),
+    F("Which country is the Bay of Fundy in?", "Canada", ["USA", "Iceland", "Norway"], "The bay lies in Canada."),
+    F("About how high can Fundy's tides rise?", "16 meters", ["2 meters", "6 meters", "40 meters"], "Its tides can reach 16 meters."),
+    F("Which province lines the bay's northern shore?", "New Brunswick", ["Quebec", "Ontario", "Newfoundland"], "New Brunswick faces Nova Scotia across the bay."),
+    F("Which flowerpot-shaped rocks can you walk around at low tide?", "Hopewell Rocks", ["Twelve Apostles", "Old Man of Hoy", "Giant's Causeway"], "At low tide, you can walk among the Hopewell Rocks."),
+    F("What is a river wave pushed upstream by the tide called?", "tidal bore", ["tsunami", "rip current", "seiche"], "Fundy's rivers see a tidal bore."),
+  ]),
+  T('isthmuses', 'Isthmuses and Canals', [
+    F("What is a narrow land strip joining two larger areas?", "isthmus", ["peninsula", "strait", "cape"], "Such a land bridge is an isthmus."),
+    F("Which Greek canal cuts across a narrow isthmus?", "Corinth Canal", ["Suez Canal", "Kiel Canal", "Volga Canal"], "The Corinth Canal opened in 1893."),
+    F("Which ancient Greek ship track crossed Corinth's isthmus?", "Diolkos", ["Agora", "Stoa", "Acropolis"], "Ships were dragged across on the Diolkos."),
+    F("Which isthmus did a famous canal cross in 1914?", "Panama", ["Suez", "Tehuantepec", "Kra"], "The 1914 canal crosses the Isthmus of Panama."),
+    F("Which isthmus joins Africa and Asia?", "Isthmus of Suez", ["Isthmus of Kra", "Isthmus of Darien", "Isthmus of Perekop"], "The Isthmus of Suez joins them."),
+    F("Which New Zealand city sits on a narrow isthmus?", "Auckland", ["Wellington", "Dunedin", "Nelson"], "Auckland sits between two harbors on an isthmus."),
+  ]),
+];

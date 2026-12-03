@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('pythagoras-proofs', 'Proofs of the Pythagorean Theorem', [
+    F("About how many known proofs does the Pythagorean theorem have?", "over 300", ["about 10", "exactly 3", "about 50"], "There are over 300 known proofs."),
+    F("Which US president published a proof of the theorem?", "James Garfield", ["Abraham Lincoln", "Thomas Jefferson", "Teddy Roosevelt"], "James Garfield published one in 1876."),
+    F("Which shape did Garfield's proof use?", "a trapezoid", ["a circle", "a hexagon", "a star"], "His proof used a trapezoid."),
+    F("Which 1940 book collected 370 proofs?", "Pythagorean Proposition", ["Euclid's Elements", "Principia", "Flatland"], "Elisha Loomis wrote The Pythagorean Proposition."),
+    F("Which Euclid book ends with the theorem's proof?", "Book I", ["Book V", "Book IX", "Book XIII"], "Euclid proves it at the end of Book I."),
+    F("Which Chinese text shows a proof with a dissected square?", "Zhoubi Suanjing", ["Art of War", "I Ching", "Analects"], "The Zhoubi Suanjing shows one."),
+  ]),
+  T('madhava', 'Madhava of Sangamagrama', [
+    F("Which Indian state was Madhava from?", "Kerala", ["Punjab", "Bengal", "Gujarat"], "Madhava lived in Kerala."),
+    F("Which kind of infinite sums did Madhava discover?", "series for sine and pi", ["prime lists", "magic squares", "decimal clocks"], "He found series for sine and pi."),
+    F("Which school of mathematics did Madhava found?", "Kerala school", ["Bengal school", "Delhi school", "Madras school"], "He founded the Kerala school."),
+    F("About how many years before Europe did he find these series?", "about 250", ["about 10", "about 1,000", "none"], "He was about 250 years ahead of Europe."),
+    F("Which series for pi now bears his name with Leibniz?", "Madhava-Leibniz", ["Euler-Gauss", "Newton-Wallis", "Archimedes-Zu"], "It is the Madhava-Leibniz series."),
+    F("In which century did Madhava live?", "14th century", ["4th century", "10th century", "18th century"], "He lived in the 14th century."),
+  ]),
+  T('claude-shannon', 'Claude Shannon', [
+    F("Which field is Claude Shannon called the father of?", "information theory", ["quantum physics", "chess theory", "radio waves"], "He fathered information theory."),
+    F("Which unit of information did Shannon popularize?", "the bit", ["the byte", "the pixel", "the hertz"], "Shannon popularized the bit."),
+    F("Which lab did Shannon work at?", "Bell Labs", ["Los Alamos", "Xerox PARC", "CERN"], "He worked at Bell Labs."),
+    F("Which mechanical mouse did Shannon build to solve mazes?", "Theseus", ["Mickey", "Jerry", "Stuart"], "His maze mouse was Theseus."),
+    F("What did Shannon ride through Bell Labs halls?", "a unicycle", ["a skateboard", "a pogo stick", "roller skates"], "He rode a unicycle while juggling."),
+    F("Which gadget did Shannon build that just turns itself off?", "the Ultimate Machine", ["the Useless Robot", "the Zero Box", "the Off Switch"], "He built the Ultimate Machine."),
+  ]),
+  T('monte-carlo-method', 'The Monte Carlo Method', [
+    F("What does the Monte Carlo method use to solve problems?", "random sampling", ["exact formulas", "guessing once", "drawing"], "It relies on random sampling."),
+    F("Which secret project first used Monte Carlo methods?", "Manhattan Project", ["Apollo", "Enigma", "Polaris"], "It was first used on the Manhattan Project."),
+    F("Which mathematician devised it while playing solitaire?", "Stanislaw Ulam", ["John Nash", "Alan Turing", "Paul Erdős"], "Stanislaw Ulam thought of it at solitaire."),
+    F("Who named the method after a casino?", "Nicholas Metropolis", ["Enrico Fermi", "Edward Teller", "Richard Feynman"], "Nicholas Metropolis named it."),
+    F("Why was it named after the Monaco casino?", "Ulam's uncle gambled", ["it was built there", "a bet was won", "the dice"], "Ulam's uncle gambled there."),
+    F("Which movie effect uses Monte Carlo for lighting?", "ray tracing", ["stop motion", "green screen", "rotoscoping"], "CGI lighting uses ray tracing."),
+  ]),
+  T('sexagesimal', 'Sexagesimal Time', [
+    F("Why are there 60 minutes in an hour?", "Babylonian base 60", ["Roman law", "a pope's rule", "the Moon"], "It comes from Babylonian base 60."),
+    F("Which ancient people counted in base 60?", "Babylonians", ["Romans", "Greeks", "Vikings"], "The Babylonians used base 60."),
+    F("Why is 60 handy for dividing?", "many divisors", ["it is prime", "it is odd", "it is small"], "Sixty has many divisors."),
+    F("How many degrees in a circle, also Babylonian?", "360", ["100", "60", "400"], "A circle has 360 degrees."),
+    F("Which revolution tried decimal time with 10-hour days?", "French Revolution", ["American Revolution", "Russian Revolution", "Industrial Revolution"], "The French Revolution tried 10-hour days."),
+    F("Which clay tablet shows Babylonian square root of 2?", "YBC 7289", ["Plimpton 322", "Rosetta", "Rhind"], "Tablet YBC 7289 shows root 2."),
+  ]),
+  T('ellipse', 'The Ellipse', [
+    F("What shape is an ellipse?", "a stretched circle", ["a square", "a triangle", "a line"], "An ellipse is a stretched circle."),
+    F("How many focus points does an ellipse have?", "two", ["one", "three", "none"], "An ellipse has two focus points."),
+    F("Who showed planets orbit in ellipses?", "Johannes Kepler", ["Galileo", "Copernicus", "Ptolemy"], "Johannes Kepler showed it."),
+    F("Where is the Sun in a planet's elliptical orbit?", "at one focus", ["at the center", "on the edge", "outside"], "The Sun sits at one focus."),
+    F("Which US Capitol room whispers carry across?", "Statuary Hall", ["Oval Office", "Senate", "Rotunda"], "Whispers carry in Statuary Hall."),
+    F("How can you draw an ellipse with string?", "two pins and a loop", ["one pin", "a ruler", "a compass"], "Use two pins and a loop."),
+  ]),
+  T('palindromic-numbers', 'Palindromic Numbers', [
+    F("What is a palindromic number?", "reads the same backward", ["a prime", "a square", "an even number"], "It reads the same backward."),
+    F("Which number is a palindrome: 121 or 123?", "121", ["123", "both", "neither"], "Only 121 reads the same both ways."),
+    F("What is 11 times 11?", "121", ["111", "1,111", "112"], "Eleven times eleven gives 121."),
+    F("What does 111,111,111 squared make?", "12345678987654321", ["111", "999", "100"], "It makes 12345678987654321."),
+    F("Which famous date in 2020 was a palindrome worldwide?", "02/02/2020", ["01/01/2020", "12/12/2020", "03/03/2030"], "The date 02/02/2020 read the same both ways."),
+    F("Which number is famously unproven to make a palindrome by reverse-adding?", "196", ["89", "10", "121"], "No one has made 196 into a palindrome."),
+  ]),
+];

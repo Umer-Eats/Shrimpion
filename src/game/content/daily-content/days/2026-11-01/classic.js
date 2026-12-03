@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('leonardo', 'Leonardo da Vinci', [
+    F("Which Leonardo da Vinci portrait in the Louvre is famous for its smile?", "Mona Lisa", ["Girl with a Pearl Earring", "The Birth of Venus", "Whistler's Mother"], "Leonardo da Vinci's Mona Lisa hangs in the Louvre in Paris."),
+    F("Which mural of a final meal did Leonardo paint on a wall in Milan?", "The Last Supper", ["The Last Judgment", "The School of Athens", "The Night Watch"], "Leonardo painted The Last Supper on the refectory wall of a Milan convent."),
+    F("What is Leonardo's drawing of a man inside a circle and a square called?", "Vitruvian Man", ["Anatomical Man", "Universal Man", "Proportion Study"], "Leonardo's Vitruvian Man shows the ideal body proportions described by the Roman architect Vitruvius."),
+    F("In which Tuscan town was Leonardo born in 1452?", "Vinci", ["Fiesole", "Siena", "Arezzo"], "Leonardo was born in 1452 near the Tuscan town of Vinci, which gave him his name."),
+    F("Which French king hosted Leonardo during his final years?", "Francis I", ["Louis XII", "Henry II", "Charles VIII"], "Leonardo spent his final years at Amboise as a guest of King Francis I of France."),
+    F("Which Leonardo notebook did Bill Gates buy in 1994?", "Codex Leicester", ["Codex Atlanticus", "Codex Arundel", "Codex Forster"], "Bill Gates bought Leonardo's Codex Leicester, full of notes on water, in 1994."),
+  ]),
+  T('seven-wonders', 'Seven Wonders of the Ancient World', [
+    F("Which of the Seven Wonders of the Ancient World is still standing?", "Great Pyramid of Giza", ["Lighthouse of Alexandria", "Colossus of Rhodes", "Temple of Artemis"], "The Great Pyramid of Giza is the only ancient wonder still standing."),
+    F("Which wonder was a giant bronze statue of the sun god Helios?", "Colossus of Rhodes", ["Statue of Zeus", "Colossus of Naxos", "Bronze Charioteer"], "The Colossus of Rhodes depicted the sun god Helios and was toppled by an earthquake within a century."),
+    F("Which wonder stood on the island of Pharos?", "Lighthouse of Alexandria", ["Temple of Artemis", "Colossus of Rhodes", "Hanging Gardens"], "The Lighthouse of Alexandria stood on Pharos, whose name became the word for lighthouse in several languages."),
+    F("Which sculptor made the gold-and-ivory Statue of Zeus at Olympia?", "Phidias", ["Praxiteles", "Myron", "Polykleitos"], "The sculptor Phidias made the gold-and-ivory Statue of Zeus at Olympia."),
+    F("Which wonder do some historians doubt existed, since no Babylonian text mentions it?", "Hanging Gardens", ["Temple of Artemis", "Statue of Zeus", "Ishtar Gate"], "No surviving Babylonian text mentions the Hanging Gardens, so some historians doubt they existed."),
+    F("The word mausoleum comes from the tomb of which Carian ruler?", "Mausolus", ["Croesus", "Artemisia", "Midas"], "The tomb of the Carian ruler Mausolus at Halicarnassus gave us the word mausoleum."),
+  ]),
+  T('roman-aqueducts', 'Roman Aqueducts', [
+    F("What did Roman aqueducts carry into cities?", "water", ["grain", "wine", "olive oil"], "Roman aqueducts carried water from distant springs into cities."),
+    F("What moved the water along most Roman aqueducts?", "gravity", ["pumps", "slaves", "windmills"], "Aqueduct channels sloped gently downhill so gravity could keep the flow moving."),
+    F("Which three-tiered aqueduct bridge stands near Nîmes in southern France?", "Pont du Gard", ["Pont Neuf", "Pont d'Avignon", "Millau Viaduct"], "The Pont du Gard near Nîmes carries an aqueduct across a river valley on three tiers of arches."),
+    F("Which Spanish city's Roman aqueduct is built of granite blocks without mortar?", "Segovia", ["Toledo", "Córdoba", "Salamanca"], "The Aqueduct of Segovia is built of granite blocks held together without any mortar."),
+    F("Which was the first aqueduct built for the city of Rome, in 312 BC?", "Aqua Appia", ["Aqua Claudia", "Aqua Marcia", "Aqua Virgo"], "Rome's first aqueduct, the Aqua Appia, was built in 312 BC."),
+    F("Which Roman water commissioner wrote a treatise on the city's aqueducts around AD 97?", "Frontinus", ["Vitruvius", "Agrippa", "Pliny"], "Sextus Julius Frontinus, Rome's water commissioner, wrote De aquaeductu around AD 97."),
+  ]),
+  T('black-death', 'The Black Death', [
+    F("Which disease caused the Black Death?", "bubonic plague", ["smallpox", "cholera", "typhus"], "The Black Death was a pandemic of bubonic plague."),
+    F("In which decade did the Black Death sweep across Europe?", "1340s", ["1240s", "1440s", "1540s"], "The Black Death swept across Europe in the late 1340s."),
+    F("Which bacterium causes plague?", "Yersinia pestis", ["Vibrio cholerae", "Bacillus anthracis", "Salmonella typhi"], "Plague is caused by the bacterium Yersinia pestis."),
+    F("Which insects spread plague between rats and people?", "fleas", ["mosquitoes", "ticks", "flies"], "Infected fleas carried plague bacteria from rats to people."),
+    F("What were groups who whipped themselves in public during the plague called?", "flagellants", ["anchorites", "Lollards", "Cathars"], "Bands of flagellants whipped themselves in public, hoping to end the plague."),
+    F("The siege of which Crimean port in 1346 is linked to plague reaching Europe?", "Caffa", ["Sevastopol", "Odessa", "Trebizond"], "Plague is thought to have reached Europe by ship from Caffa, a Crimean port besieged in 1346."),
+  ]),
+  T('blue-whales', 'Blue Whales', [
+    F("What is the largest animal known to have ever lived?", "blue whale", ["sperm whale", "whale shark", "Argentinosaurus"], "The blue whale is the largest animal known to have ever lived."),
+    F("Which tiny crustaceans do blue whales mainly eat?", "krill", ["crabs", "barnacles", "lobsters"], "Blue whales feed almost entirely on krill, swallowing tonnes of them a day."),
+    F("What do blue whales use instead of teeth to strain food from seawater?", "baleen", ["gill rakers", "tusks", "bristle fins"], "Blue whales strain krill from seawater through plates of baleen."),
+    F("About how long are the largest blue whales ever measured?", "about 30 meters", ["about 15 meters", "about 50 meters", "about 70 meters"], "The largest blue whales ever measured were about 30 meters long."),
+    F("Which blue whale subspecies of the Southern Hemisphere is the smallest?", "pygmy blue whale", ["dwarf blue whale", "minke blue whale", "Bryde's blue whale"], "The pygmy blue whale of the Southern Hemisphere is the smallest blue whale subspecies."),
+    F("In which year did the International Whaling Commission protect blue whales worldwide?", "1966", ["1946", "1972", "1986"], "The International Whaling Commission protected blue whales from commercial hunting worldwide in 1966."),
+  ]),
+  T('printing-press', 'The Printing Press', [
+    F("Who developed Europe's movable-type printing press around 1440?", "Johannes Gutenberg", ["William Caxton", "Aldus Manutius", "Peter Schoeffer"], "Johannes Gutenberg developed Europe's movable-type printing press around 1440."),
+    F("What was Gutenberg's most famous printed book?", "Bible", ["Quran", "Iliad", "Book of Hours"], "Gutenberg's most famous printed book is a Latin Bible finished around 1455."),
+    F("In which German city did Gutenberg set up his workshop?", "Mainz", ["Cologne", "Nuremberg", "Hamburg"], "Gutenberg set up his printing workshop in the German city of Mainz."),
+    F("Who brought the first printing press to England in 1476?", "William Caxton", ["Wynkyn de Worde", "Richard Pynson", "Thomas More"], "William Caxton set up England's first printing press at Westminster in 1476."),
+    F("Which Chinese inventor made movable type from baked clay around 1040?", "Bi Sheng", ["Cai Lun", "Shen Kuo", "Zhang Heng"], "Bi Sheng made movable type from baked clay in China around 1040."),
+    F("What are books printed in Europe before 1501 called?", "incunabula", ["codices", "folios", "palimpsests"], "Books printed in Europe before 1501 are called incunabula, from the Latin for cradle."),
+  ]),
+  T('greek-gods', 'Greek Gods', [
+    F("Who was king of the Greek gods?", "Zeus", ["Poseidon", "Hades", "Apollo"], "Zeus ruled the Greek gods from Mount Olympus."),
+    F("Which goddess of wisdom was the patron of Athens?", "Athena", ["Hera", "Artemis", "Aphrodite"], "Athena, goddess of wisdom and war, was the patron of Athens."),
+    F("Which messenger god wore winged sandals?", "Hermes", ["Ares", "Apollo", "Dionysus"], "Hermes, the messenger of the gods, wore winged sandals."),
+    F("Which god of fire and the forge crafted weapons for the gods?", "Hephaestus", ["Ares", "Prometheus", "Helios"], "Hephaestus, god of fire and the forge, crafted weapons for the gods."),
+    F("Which harvest goddess mourned each year for her daughter Persephone?", "Demeter", ["Hestia", "Rhea", "Gaia"], "Demeter, goddess of the harvest, mourned her daughter Persephone each winter."),
+    F("Which goddess of the hearth gave up her Olympian seat to Dionysus in some accounts?", "Hestia", ["Hebe", "Nike", "Iris"], "In some accounts Hestia, goddess of the hearth, gave up her seat among the Twelve Olympians to Dionysus."),
+  ]),
+];

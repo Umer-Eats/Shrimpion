@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('matrices', 'Matrices', [
+    F("What is a matrix in math?", "a grid of numbers", ["a circle", "a single number", "a line"], "A matrix is a grid of numbers."),
+    F("Which matrix leaves others unchanged when multiplied?", "identity matrix", ["zero matrix", "square matrix", "diagonal only"], "The identity matrix changes nothing."),
+    F("Which mathematician coined the word matrix?", "James Sylvester", ["Arthur Cayley", "Carl Gauss", "René Descartes"], "James Sylvester coined it."),
+    F("Does the order of matrix multiplication matter?", "yes, usually", ["never", "only for zeros", "only in 3D"], "Swapping order changes it: yes, usually."),
+    F("What number does a matrix's determinant give?", "a scale factor", ["a color", "a time", "a name"], "The determinant gives a scale factor."),
+    F("Which kind of graphics rely on matrices to rotate shapes?", "3D graphics", ["oil paintings", "photographs", "sketches"], "3D graphics rotate shapes with matrices."),
+  ]),
+  T('zu-chongzhi', 'Zu Chongzhi', [
+    F("Which country was Zu Chongzhi from?", "China", ["India", "Japan", "Persia"], "Zu Chongzhi was from China."),
+    F("Which fraction did Zu find for pi?", "355/113", ["22/7", "3/1", "16/5"], "His fraction for pi was 355/113."),
+    F("To how many decimals was Zu's pi correct?", "seven", ["two", "four", "twelve"], "His pi was right to seven places."),
+    F("For about how long did his pi record stand?", "900 years", ["90 years", "200 years", "2,000 years"], "The record stood about 900 years."),
+    F("What did Zu also reform?", "the calendar", ["the army", "the alphabet", "money"], "He also reformed the calendar."),
+    F("Which formula for sphere volume did Zu and his son find?", "Zu Geng's principle", ["Euler's law", "Newton's rule", "Pascal's law"], "They used Zu Geng's principle."),
+  ]),
+  T('halting-problem', 'The Halting Problem', [
+    F("What does the halting problem ask about a program?", "will it ever stop", ["is it fast", "is it short", "is it pretty"], "It asks: will it ever stop?"),
+    F("Who proved the halting problem unsolvable in 1936?", "Alan Turing", ["John von Neumann", "Kurt Gödel", "Ada Lovelace"], "Alan Turing proved it."),
+    F("What imaginary device did Turing use?", "Turing machine", ["Babbage engine", "abacus", "robot"], "He used a Turing machine."),
+    F("Can any program decide halting for all programs?", "no", ["yes", "only fast ones", "only on Sundays"], "The answer, proved by contradiction, is no."),
+    F("What proof style shows the problem can't be solved?", "contradiction", ["induction", "drawing", "measurement"], "It is a proof by contradiction."),
+    F("What is a problem no algorithm can solve called?", "undecidable", ["unsolved", "infinite", "irrational"], "Such a problem is undecidable."),
+  ]),
+  T('galton-board', 'The Galton Board', [
+    F("What drops through pegs on a Galton board?", "balls or beads", ["water", "sand only", "coins"], "Small balls or beads bounce through pegs."),
+    F("What shape do the balls form at the bottom?", "a bell curve", ["a straight line", "a square", "a spiral"], "They pile into a bell curve."),
+    F("Who invented the Galton board?", "Francis Galton", ["Blaise Pascal", "Carl Gauss", "Pierre Laplace"], "Francis Galton invented it."),
+    F("Which distribution does the bell curve show?", "normal distribution", ["uniform distribution", "flat distribution", "binary"], "It shows the normal distribution."),
+    F("Which triangle of numbers predicts the ball counts?", "Pascal's triangle", ["Sierpinski triangle", "Penrose triangle", "Bermuda triangle"], "Pascal's triangle predicts them."),
+    F("What is another name for the Galton board?", "bean machine", ["pinball", "pachinko", "plinko only"], "It is also called the bean machine."),
+  ]),
+  T('base-twelve', 'The Dozen and Base Twelve', [
+    F("How many items are in a dozen?", "12", ["10", "13", "20"], "A dozen has 12 items."),
+    F("What is a dozen dozens called?", "a gross", ["a score", "a ream", "a bakers"], "Twelve dozen is a gross."),
+    F("How many items in a baker's dozen?", "13", ["11", "12", "14"], "A baker's dozen is 13."),
+    F("Why is 12 handy for sharing?", "many divisors", ["it is prime", "it is odd", "it is big"], "Twelve has many divisors."),
+    F("What is base twelve called?", "duodecimal", ["decimal", "binary", "hexadecimal"], "Base twelve is duodecimal."),
+    F("Which hand-counting trick uses finger segments to reach 12?", "thumb counting", ["toe counting", "knuckle tapping", "palm clapping"], "Using thumb counting on finger segments reaches 12."),
+  ]),
+  T('polyhedra-art', 'Polyhedra in Art', [
+    F("Which Greek philosopher are the regular solids named after?", "Plato", ["Euclid", "Aristotle", "Pythagoras"], "Artists call them solids of Plato."),
+    F("Which Renaissance artist drew polyhedra for Luca Pacioli?", "Leonardo da Vinci", ["Michelangelo", "Raphael", "Titian"], "Leonardo da Vinci drew them."),
+    F("Which Dürer engraving shows a strange polyhedron?", "Melencolia I", ["Praying Hands", "Rhinoceros", "Knight, Death"], "Melencolia I shows a strange solid."),
+    F("Which Dutch artist loved polyhedra in his prints?", "M. C. Escher", ["Vermeer", "Van Gogh", "Rembrandt"], "M. C. Escher loved them."),
+    F("Which 20-faced solid is a classic dice shape?", "icosahedron", ["octahedron", "cube", "tetrahedron"], "A d20 is an icosahedron."),
+    F("Which Salvador Dalí painting shows a cross of cubes?", "Corpus Hypercubus", ["Persistence of Memory", "Swans", "Galatea"], "Corpus Hypercubus shows a hypercube cross."),
+  ]),
+  T('prime-factorization', 'Prime Factorization', [
+    F("What are the prime factors of 12?", "2, 2 and 3", ["3 and 4", "2 and 6", "1 and 12"], "Twelve is 2, 2 and 3 multiplied."),
+    F("Which theorem says each number has one prime factorization?", "fundamental theorem", ["Pythagorean theorem", "Fermat's theorem", "four color theorem"], "The fundamental theorem of arithmetic says so."),
+    F("Which tree diagram helps find prime factors?", "factor tree", ["family tree", "binary tree", "oak tree"], "Students use a factor tree."),
+    F("Why is factoring big numbers hard for computers?", "it takes too long", ["no memory", "they can't divide", "it is illegal"], "For huge numbers, it takes too long."),
+    F("Which encryption relies on hard factoring?", "RSA", ["Caesar", "Enigma", "Morse"], "RSA encryption relies on it."),
+    F("Which future computers could factor quickly?", "quantum computers", ["abacuses", "slide rules", "calculators"], "Future quantum computers might crack RSA."),
+  ]),
+];

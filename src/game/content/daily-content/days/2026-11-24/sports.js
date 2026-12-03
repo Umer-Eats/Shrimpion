@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('globetrotters', 'The Harlem Globetrotters', [
+    F("Which sport do the Harlem Globetrotters play?", "basketball", ["baseball", "football", "soccer"], "The Globetrotters play basketball."),
+    F("Which city were the Globetrotters actually founded in?", "Chicago", ["Harlem", "Boston", "Detroit"], "They were founded in Chicago."),
+    F("Which whistled tune is their theme?", "Sweet Georgia Brown", ["Take the A Train", "In the Mood", "Yankee Doodle"], "Their theme is Sweet Georgia Brown."),
+    F("Which team do the Globetrotters usually beat?", "Washington Generals", ["Chicago Bulls", "Boston Celtics", "LA Lakers"], "They usually beat the Washington Generals."),
+    F("Which Globetrotter was called the Clown Prince?", "Meadowlark Lemon", ["Curly Neal", "Wilt Chamberlain", "Goose Tatum"], "Meadowlark Lemon was the Clown Prince."),
+    F("Which NBA legend played for the Globetrotters first?", "Wilt Chamberlain", ["Michael Jordan", "Magic Johnson", "Larry Bird"], "Wilt Chamberlain played for them."),
+  ]),
+  T('lebron', 'LeBron James', [
+    F("Which Ohio city is LeBron James from?", "Akron", ["Cleveland", "Columbus", "Dayton"], "LeBron is from Akron."),
+    F("What is LeBron's nickname?", "King James", ["Black Mamba", "Air", "Magic"], "His nickname is King James."),
+    F("Which team did LeBron win a title with in 2016?", "Cavaliers", ["Heat", "Lakers", "Celtics"], "He won with the Cavaliers."),
+    F("Which NBA record did LeBron break in 2023?", "all-time scoring", ["most assists", "most rebounds", "most blocks"], "He broke the all-time scoring record."),
+    F("Whose scoring record did LeBron pass?", "Kareem Abdul-Jabbar", ["Michael Jordan", "Kobe Bryant", "Karl Malone"], "He passed Kareem Abdul-Jabbar."),
+    F("Which son of LeBron also plays in the NBA?", "Bronny", ["Bryce", "LeBron Jr. II", "Zhuri"], "His son Bronny plays too."),
+  ]),
+  T('hong-kong-sevens', 'The Hong Kong Sevens', [
+    F("Which sport is the Hong Kong Sevens?", "rugby", ["cricket", "soccer", "hockey"], "The Sevens are rugby."),
+    F("How many players per side in sevens?", "seven", ["eleven", "fifteen", "five"], "Each side has seven players."),
+    F("How long is each half of a sevens match?", "seven minutes", ["twenty minutes", "forty minutes", "two minutes"], "Each half is seven minutes."),
+    F("Which country has won the Hong Kong Sevens most?", "Fiji", ["New Zealand", "England", "Samoa"], "Fiji has won most often."),
+    F("Which stand is known for its rowdy costumed crowd?", "South Stand", ["North Stand", "East Stand", "Royal Box"], "The South Stand is the rowdiest."),
+    F("Which Olympics first included rugby sevens?", "Rio 2016", ["London 2012", "Tokyo 2020", "Beijing 2008"], "It debuted at Rio 2016."),
+  ]),
+  T('orienteering', 'Orienteering', [
+    F("What do orienteers navigate with?", "map and compass", ["GPS", "the stars", "phones"], "They use a map and compass."),
+    F("Which region did orienteering start in?", "Scandinavia", ["Alps", "Scotland", "Canada"], "It started in Scandinavia."),
+    F("What are orienteering checkpoints called?", "controls", ["gates", "bases", "flags"], "Checkpoints are called controls."),
+    F("What colors are orienteering markers?", "orange and white", ["red and blue", "black and yellow", "green"], "Markers are orange and white."),
+    F("Which winter version uses skis?", "ski orienteering", ["biathlon", "slalom", "cross-country"], "There is ski orienteering."),
+    F("What do orienteers punch at each control?", "a card", ["a ticket", "a bell", "a pole"], "They punch a card."),
+  ]),
+  T('lindsey-vonn', 'Lindsey Vonn', [
+    F("Which sport is Lindsey Vonn famous for?", "alpine skiing", ["snowboarding", "figure skating", "luge"], "Vonn is famous for alpine skiing."),
+    F("Which event did Vonn win Olympic gold in 2010?", "downhill", ["slalom", "giant slalom", "super-G"], "She won the downhill."),
+    F("Which US state is Vonn from?", "Minnesota", ["Colorado", "Utah", "Vermont"], "Vonn is from Minnesota."),
+    F("How many World Cup wins did Vonn have at first retirement?", "82", ["25", "50", "100"], "She had 82 wins."),
+    F("Which Swedish skier held the wins record Vonn chased?", "Ingemar Stenmark", ["Pernilla Wiberg", "Anja Pärson", "Marcel Hirscher"], "She chased Ingemar Stenmark."),
+    F("In which year did Vonn come back to racing?", "2024", ["2020", "2022", "2026"], "She came back in 2024."),
+  ]),
+  T('race-walking', 'Race Walking', [
+    F("What rule defines race walking?", "one foot on the ground", ["no running shoes", "hands on hips", "back straight only"], "Walkers keep one foot on the ground."),
+    F("What must the front leg be when it lands?", "straight", ["bent", "raised", "relaxed"], "The front leg must be straight."),
+    F("What do race walkers get for faults?", "red cards", ["yellow flags", "fines", "time added"], "Judges give red cards."),
+    F("What is the longest Olympic race walk distance once held?", "50 km", ["10 km", "20 km", "100 km"], "The longest was 50 km."),
+    F("Why do race walkers' hips sway?", "to lengthen stride", ["for balance only", "for style", "from fatigue"], "They sway to lengthen stride."),
+    F("Which mixed event replaced the 50 km walk?", "marathon relay", ["sprint relay", "team walk", "mixed mile"], "A mixed marathon relay replaced it."),
+  ]),
+  T('croquet', 'Croquet', [
+    F("What do croquet players hit balls through?", "hoops", ["goals", "rings", "nets"], "Balls go through hoops."),
+    F("What do croquet players hit with?", "a mallet", ["a bat", "a club", "a racket"], "Players use a mallet."),
+    F("Which story has flamingo croquet mallets?", "Alice in Wonderland", ["The Hobbit", "Peter Pan", "Narnia"], "Alice in Wonderland has them."),
+    F("What do Alice's croquet balls turn out to be?", "hedgehogs", ["eggs", "turtles", "mice"], "The balls are hedgehogs."),
+    F("Which country spread croquet in the 1860s?", "England", ["France", "Ireland", "India"], "England spread it."),
+    F("Which Wimbledon club began as a croquet club?", "All England Club", ["Queen's Club", "Hurlingham", "Roehampton"], "The All England Club began with croquet."),
+  ]),
+];

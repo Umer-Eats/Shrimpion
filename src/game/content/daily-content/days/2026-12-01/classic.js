@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('degas', 'Edgar Degas', [
+    F("Which subject did Edgar Degas paint most?", "ballet dancers", ["horses only", "sailors", "kings"], "Degas painted ballet dancers most."),
+    F("Which sculpture by Degas wears a real tutu?", "Little Dancer", ["The Thinker", "Ballerina", "Swan Girl"], "The Little Dancer wears a real tutu."),
+    F("Which art movement was Degas part of?", "Impressionism", ["Cubism", "Baroque", "Surrealism"], "Degas was part of Impressionism."),
+    F("What did Degas prefer to call himself?", "a realist", ["an impressionist", "a romantic", "a cubist"], "He preferred to be called a realist."),
+    F("Which medium did Degas use for many dancers?", "pastel", ["fresco", "watercolor", "ink"], "He used pastel."),
+    F("Which Paris theater did Degas paint backstage?", "Paris Opéra", ["Moulin Rouge", "Comédie-Française", "Odéon"], "He painted backstage at the Paris Opéra."),
+  ]),
+  T('chichen-itza', 'Chichén Itzá', [
+    F("Which country is Chichén Itzá in?", "Mexico", ["Guatemala", "Peru", "Belize"], "Chichén Itzá is in Mexico."),
+    F("Which civilization built Chichén Itzá?", "Maya", ["Aztec", "Inca", "Olmec"], "The Maya built it."),
+    F("What is the main pyramid called?", "El Castillo", ["Temple of the Sun", "Great Pyramid", "Tikal"], "The main pyramid is El Castillo."),
+    F("What shadow appears on the pyramid at the equinox?", "a serpent", ["a jaguar", "a bird", "a man"], "At the equinox a serpent appears."),
+    F("Which feathered serpent god is linked to the site?", "Kukulcán", ["Quetzal", "Tlaloc", "Itzamna"], "The god Kukulcán is linked to it."),
+    F("What sound does a clap make at El Castillo's steps?", "a bird chirp", ["thunder", "a drum", "a bell"], "A clap echoes like a bird chirp."),
+  ]),
+  T('zeppelins', 'Zeppelins', [
+    F("Which German count built the first zeppelins?", "Ferdinand von Zeppelin", ["Otto Lilienthal", "Karl Benz", "Gottlieb Daimler"], "Ferdinand von Zeppelin built them."),
+    F("Which gas filled the Hindenburg?", "hydrogen", ["helium", "nitrogen", "hot air"], "Highly flammable hydrogen filled the Hindenburg."),
+    F("Where did the Hindenburg burn in 1937?", "Lakehurst, New Jersey", ["London", "Berlin", "Chicago"], "It burned at Lakehurst, New Jersey."),
+    F("Which radio reporter cried Oh, the humanity?", "Herbert Morrison", ["Edward Murrow", "Walter Cronkite", "Orson Welles"], "Herbert Morrison cried it."),
+    F("What does a rigid airship have inside its skin?", "a metal frame", ["nothing", "water", "sand"], "It has a metal frame."),
+    F("Which rock band named itself after an airship?", "Led Zeppelin", ["Jefferson Airplane", "The Byrds", "Blimp"], "Led Zeppelin took the name."),
+  ]),
+  T('mughal', 'The Mughal Empire', [
+    F("Who founded the Mughal Empire?", "Babur", ["Akbar", "Humayun", "Aurangzeb"], "Babur founded it."),
+    F("Which emperor built a tomb for Mumtaz Mahal?", "Shah Jahan", ["Akbar", "Jahangir", "Babur"], "Shah Jahan built it."),
+    F("Which Mughal emperor was called the Great?", "Akbar", ["Babur", "Aurangzeb", "Humayun"], "Akbar was called the Great."),
+    F("Which Delhi fortress did the Mughals build?", "Red Fort", ["Amber Fort", "Golconda", "Mehrangarh"], "They built the Red Fort."),
+    F("Which famous throne did the Mughals lose to Persia?", "Peacock Throne", ["Lion Throne", "Golden Throne", "Sun Throne"], "They lost the Peacock Throne."),
+    F("Which famous diamond did the Mughals once own?", "Koh-i-Noor", ["Hope", "Cullinan", "Regent"], "They owned the Koh-i-Noor."),
+  ]),
+  T('horses', 'Horses', [
+    F("How is a horse's height measured?", "in hands", ["in feet", "in yards", "in spans"], "A horse is measured in hands."),
+    F("Can horses sleep standing up?", "yes", ["no", "only foals", "only in rain"], "Thanks to locking legs, yes."),
+    F("Which breed is famous for racing?", "Thoroughbred", ["Clydesdale", "Shetland", "Percheron"], "The Thoroughbred is famous for racing."),
+    F("Which giant draft horse pulls Budweiser wagons?", "Clydesdale", ["Shire", "Percheron", "Belgian"], "The Clydesdale pulls them."),
+    F("Which wild horse was never domesticated?", "Przewalski's horse", ["Mustang", "Brumby", "Arabian"], "Przewalski's horse is truly wild."),
+    F("What is a female horse called?", "a mare", ["a filly only", "a colt", "a stallion"], "An adult female is a mare."),
+  ]),
+  T('honey-badgers', 'Honey Badgers', [
+    F("What is the honey badger's other name?", "ratel", ["wolverine", "skunk", "civet"], "It is also called the ratel."),
+    F("Which continents do honey badgers live on?", "Africa and Asia", ["Europe and Asia", "Africa and Europe", "the Americas"], "They live in Africa and Asia."),
+    F("Which bird may lead honey badgers to beehives?", "honeyguide", ["hornbill", "weaver", "starling"], "The honeyguide may lead them."),
+    F("Why can honey badgers survive snake bites?", "venom resistance", ["thick fur", "luck", "fast healing"], "They have venom resistance."),
+    F("What is loose about the honey badger?", "its skin", ["its teeth", "its tail", "its ears"], "A grabbed badger twists inside its skin to bite back."),
+    F("Which family do honey badgers belong to?", "weasel family", ["bear family", "cat family", "dog family"], "They belong to the weasel family."),
+  ]),
+  T('origami', 'Origami', [
+    F("Which country is origami from?", "Japan", ["China", "Korea", "Vietnam"], "Origami is from Japan."),
+    F("What does origami mean?", "folding paper", ["paper art", "crane making", "cutting paper"], "Origami means folding paper."),
+    F("Which bird is the most famous origami model?", "crane", ["swan", "dove", "eagle"], "The most famous model is the crane."),
+    F("How many paper cranes grant a wish in legend?", "1,000", ["100", "10", "10,000"], "Folding 1,000 grants a wish."),
+    F("Which girl folded cranes after Hiroshima?", "Sadako Sasaki", ["Anne Frank", "Malala", "Hana Brady"], "Sadako Sasaki folded them."),
+    F("Which origami folding pattern is used in space solar panels?", "Miura fold", ["box pleat", "crane base", "squash fold"], "The Miura fold is used in space."),
+  ]),
+];

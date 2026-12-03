@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('six-nations', 'The Six Nations', [
+    F("Which sport is the Six Nations Championship?", "rugby union", ["football", "cricket", "hockey"], "The Six Nations is a rugby union contest."),
+    F("Which country joined in 2000 to make it six nations?", "Italy", ["Spain", "Georgia", "Romania"], "Italy joined in 2000."),
+    F("What is winning every match called?", "Grand Slam", ["Triple Crown", "Clean Sweep", "Golden Run"], "Winning every match is a Grand Slam."),
+    F("What do the home nations win for beating each other?", "Triple Crown", ["Calcutta Cup", "Grand Slam", "Wooden Spoon"], "Beating the other home nations wins the Triple Crown."),
+    F("Which trophy goes to the winner of England v Scotland?", "Calcutta Cup", ["Ashes", "Bledisloe Cup", "Webb Ellis Cup"], "England v Scotland is for the Calcutta Cup."),
+    F("What does the team that finishes last get?", "the Wooden Spoon", ["a medal", "a bye", "relegation"], "The last team gets the Wooden Spoon."),
+  ]),
+  T('jonah-lomu', 'Jonah Lomu', [
+    F("Which sport did Jonah Lomu play?", "rugby union", ["American football", "basketball", "rugby league only"], "Jonah Lomu played rugby union."),
+    F("Which country did Lomu play for?", "New Zealand", ["Australia", "Fiji", "Tonga"], "Lomu played for New Zealand."),
+    F("What is New Zealand's rugby team called?", "All Blacks", ["Wallabies", "Springboks", "Pumas"], "Lomu starred for the All Blacks."),
+    F("Which team did Lomu famously run over in 1995?", "England", ["France", "Wales", "Australia"], "Lomu ran over England in 1995."),
+    F("What position did Lomu play?", "wing", ["prop", "scrum-half", "hooker"], "Lomu played on the wing."),
+    F("Which kidney illness did Lomu battle?", "nephrotic syndrome", ["diabetes", "asthma", "gout"], "Lomu battled nephrotic syndrome."),
+  ]),
+  T('monaco-gp', 'The Monaco Grand Prix', [
+    F("Which sport is the Monaco Grand Prix?", "Formula One", ["cycling", "sailing", "tennis"], "The Monaco Grand Prix is a Formula One race."),
+    F("Where is the Monaco race held?", "city streets", ["an oval", "a desert", "an airfield"], "It is raced on city streets."),
+    F("Which famous hairpin bend is in Monaco?", "Fairmont hairpin", ["Eau Rouge", "Copse", "Parabolica"], "The slow Fairmont hairpin is in Monaco."),
+    F("Which driver won Monaco six times?", "Ayrton Senna", ["Michael Schumacher", "Lewis Hamilton", "Alain Prost"], "Ayrton Senna won Monaco six times."),
+    F("Which race passes through a tunnel by the harbor?", "Monaco", ["Silverstone", "Monza", "Spa"], "Monaco's race passes through a harbor tunnel."),
+    F("What three races form the Triple Crown of Motorsport?", "Monaco, Indy, Le Mans", ["Monza, Spa, Daytona", "Silverstone, Monza, Dakar", "Bathurst, Indy, Spa"], "Monaco, Indy, Le Mans make the Triple Crown."),
+  ]),
+  T('ski-jumping', 'Ski Jumping', [
+    F("Which season's Olympics include ski jumping?", "Winter", ["Summer", "Youth only", "Paralympic only"], "Ski jumping is in the Winter Olympics."),
+    F("What V-shape do jumpers make with their skis?", "V-style", ["X-style", "parallel", "A-frame"], "Jumpers fly in the V-style."),
+    F("Which country invented ski jumping?", "Norway", ["Austria", "Finland", "Switzerland"], "Ski jumping was invented in Norway."),
+    F("What is the very large hill used for record jumps called?", "ski flying", ["big air", "slalom", "mogul"], "The biggest hills are for ski flying."),
+    F("Which British jumper became famous as Eddie the Eagle?", "Michael Edwards", ["Steve Redgrave", "Jonathan Edwards", "Eddie Murphy"], "Eddie the Eagle is Michael Edwards."),
+    F("What is the landing stance with one foot forward called?", "telemark", ["christie", "snowplow", "slalom"], "Jumpers land in the telemark stance."),
+  ]),
+  T('flo-jo', 'Florence Griffith Joyner', [
+    F("What was Florence Griffith Joyner's nickname?", "Flo-Jo", ["Lightning", "Speedy", "Fly-Jo"], "She was nicknamed Flo-Jo."),
+    F("Which country did Flo-Jo run for?", "United States", ["Jamaica", "Canada", "UK"], "Flo-Jo ran for the United States."),
+    F("Which two sprint world records does Flo-Jo still hold?", "100m and 200m", ["400m and 800m", "relay only", "hurdles"], "She still holds the 100m and 200m records."),
+    F("At which Olympics did Flo-Jo win three golds?", "Seoul 1988", ["LA 1984", "Barcelona 1992", "Moscow 1980"], "Flo-Jo won three golds at Seoul 1988."),
+    F("What was Flo-Jo famous for besides speed?", "long painted nails", ["tattoos", "red hair", "sunglasses"], "She was famous for long painted nails."),
+    F("What is her 100m world record time?", "10.49 seconds", ["9.58 seconds", "10.99 seconds", "11.2 seconds"], "Her 100m record is 10.49 seconds."),
+  ]),
+  T('taekwondo', 'Taekwondo', [
+    F("Which country does taekwondo come from?", "Korea", ["Japan", "China", "Thailand"], "Taekwondo comes from Korea."),
+    F("Which part of the body is most used in taekwondo?", "feet", ["elbows", "knees", "head"], "Taekwondo mostly uses the feet."),
+    F("What does do mean in taekwondo?", "the way", ["the fist", "the foot", "the fight"], "The do means the way."),
+    F("What is the taekwondo uniform called?", "dobok", ["gi", "hakama", "kimono"], "The taekwondo uniform is a dobok."),
+    F("At which Olympics did taekwondo become an official sport?", "Sydney 2000", ["Seoul 1988", "Atlanta 1996", "Athens 2004"], "It became official at Sydney 2000."),
+    F("What do taekwondo fighters wear that scores hits electronically?", "sensor vests", ["helmets with lights", "smart gloves", "chips in shoes only"], "Fighters wear sensor vests that score hits."),
+  ]),
+  T('hurling', 'Hurling', [
+    F("Which country plays hurling as a national sport?", "Ireland", ["Scotland", "Wales", "England"], "Hurling is a national sport in Ireland."),
+    F("What is the hurling stick called?", "hurley", ["shinty", "crook", "mallet"], "The hurling stick is a hurley."),
+    F("What is the hurling ball called?", "sliotar", ["puck", "bola", "camogie"], "The ball is a sliotar."),
+    F("What is the women's version of hurling called?", "camogie", ["shinty", "lacrosse", "hurley"], "Women play camogie."),
+    F("Which Dublin stadium hosts the All-Ireland final?", "Croke Park", ["Aviva Stadium", "Thomond Park", "Semple Stadium"], "The final is held at Croke Park."),
+    F("How many points is a goal worth in hurling?", "three", ["one", "two", "five"], "A goal is worth three points."),
+  ]),
+];

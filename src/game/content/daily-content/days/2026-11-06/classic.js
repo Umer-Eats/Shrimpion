@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T('frida-kahlo', 'Frida Kahlo', [
+    F("Which country was Frida Kahlo from?", "Mexico", ["Spain", "Cuba", "Colombia"], "Frida Kahlo was from Mexico City."),
+    F("What kind of paintings is Kahlo most famous for?", "self-portraits", ["landscapes", "still lifes", "battle scenes"], "About a third of Kahlo's works are self-portraits."),
+    F("Which muralist was Kahlo's husband?", "Diego Rivera", ["José Orozco", "David Siqueiros", "Rufino Tamayo"], "Kahlo married the muralist Diego Rivera twice."),
+    F("What caused Kahlo lifelong pain at age 18?", "a bus accident", ["a fall from a horse", "polio only", "a fire"], "At 18, a bus accident left Kahlo with lifelong injuries."),
+    F("What is the name of Kahlo's family home, now a museum?", "La Casa Azul", ["La Casa Roja", "Casa Rivera", "El Jardín"], "Her family home, La Casa Azul, the Blue House, is now a museum."),
+    F("Which Russian revolutionary lived at Kahlo's house in 1937?", "Leon Trotsky", ["Vladimir Lenin", "Joseph Stalin", "Nikolai Bukharin"], "The exiled Leon Trotsky lived in the Blue House in 1937."),
+  ]),
+  T('taj-mahal', 'The Taj Mahal', [
+    F("In which country is the Taj Mahal?", "India", ["Pakistan", "Iran", "Bangladesh"], "The Taj Mahal stands in Agra, India."),
+    F("What kind of building is the Taj Mahal?", "a tomb", ["a palace", "a fort", "a temple"], "The Taj Mahal is a tomb, built in memory of a beloved wife."),
+    F("Which Mughal emperor built the Taj Mahal?", "Shah Jahan", ["Akbar", "Babur", "Aurangzeb"], "Shah Jahan built the Taj Mahal."),
+    F("For which wife was the Taj Mahal built?", "Mumtaz Mahal", ["Nur Jahan", "Jodha Bai", "Roshanara"], "It was built for his wife Mumtaz Mahal, who died in 1631."),
+    F("On which river's bank does the Taj Mahal stand?", "Yamuna", ["Ganges", "Indus", "Godavari"], "The Taj Mahal stands on the bank of the Yamuna."),
+    F("Which son imprisoned Shah Jahan, who could view the Taj from his cell?", "Aurangzeb", ["Dara Shikoh", "Shah Shuja", "Murad Bakhsh"], "His son Aurangzeb imprisoned the old emperor in Agra Fort, within view of the Taj."),
+  ]),
+  T('suez-canal', 'The Suez Canal', [
+    F("In which country is the Suez Canal?", "Egypt", ["Israel", "Sudan", "Jordan"], "The Suez Canal runs through Egypt."),
+    F("Which two seas does the Suez Canal connect?", "Mediterranean and Red", ["Red and Arabian", "Black and Mediterranean", "Red and Dead"], "The canal connects the Mediterranean and Red seas."),
+    F("In which year did the Suez Canal open?", "1869", ["1799", "1914", "1956"], "The Suez Canal opened in 1869."),
+    F("Which Frenchman led the Suez Canal's construction?", "Ferdinand de Lesseps", ["Gustave Eiffel", "Isambard Brunel", "Napoleon III"], "The French diplomat Ferdinand de Lesseps led the Suez project."),
+    F("Which Egyptian leader nationalized the canal in 1956?", "Gamal Abdel Nasser", ["Anwar Sadat", "King Farouk", "Hosni Mubarak"], "Gamal Abdel Nasser nationalized the canal in 1956, sparking the Suez Crisis."),
+    F("Which giant container ship blocked the canal for six days in 2021?", "Ever Given", ["Ever Green", "Maersk Alabama", "Costa Concordia"], "The Ever Given blocked the canal for six days in March 2021."),
+  ]),
+  T('mongol-empire', 'The Mongol Empire', [
+    F("Who founded the Mongol Empire?", "Genghis Khan", ["Kublai Khan", "Tamerlane", "Attila"], "Genghis Khan founded the Mongol Empire in 1206."),
+    F("What made the Mongol Empire special in history?", "largest land empire", ["oldest empire", "richest empire", "first empire"], "It became the largest land empire in history."),
+    F("Which grandson of Genghis founded China's Yuan dynasty?", "Kublai Khan", ["Ögedei", "Batu Khan", "Hulagu"], "Kublai Khan founded the Yuan dynasty in China."),
+    F("What was Genghis Khan's birth name?", "Temüjin", ["Jochi", "Tolui", "Subutai"], "The great conqueror was born Temüjin."),
+    F("What was the Mongols' horse relay mail system called?", "Yam", ["Pony Express", "Silk Post", "Khan Road"], "The Yam was a relay system of horse stations across the empire."),
+    F("Which city was sacked by Hulagu in 1258, ending the Abbasid caliphate?", "Baghdad", ["Damascus", "Cairo", "Samarkand"], "Hulagu's army sacked Baghdad in 1258."),
+  ]),
+  T('wolves', 'Wolves', [
+    F("What do wolves live and hunt in?", "packs", ["herds", "flocks", "colonies"], "Wolves live and hunt in packs."),
+    F("Which pet descends from wolves?", "dog", ["cat", "ferret", "rabbit"], "The dog was domesticated from wolves."),
+    F("What is the largest wild member of the canine family?", "gray wolf", ["coyote", "dingo", "African wild dog"], "The gray wolf is the largest wild canine."),
+    F("Why do wolves howl?", "to communicate", ["at the Moon", "from hunger", "to sleep"], "Wolves howl to communicate with their pack over long distances."),
+    F("Which US national park reintroduced wolves in 1995?", "Yellowstone", ["Yosemite", "Glacier", "Grand Canyon"], "Wolves were reintroduced to Yellowstone in 1995."),
+    F("What is the chain of effects from wolves returning to an ecosystem called?", "trophic cascade", ["food web", "domino effect", "eco loop"], "Wolves set off a trophic cascade, changing elk behavior and even rivers."),
+  ]),
+  T('pizza', 'Pizza', [
+    F("In which country did modern pizza originate?", "Italy", ["Greece", "USA", "France"], "Modern pizza originated in Italy."),
+    F("Which Italian city is the home of pizza?", "Naples", ["Rome", "Milan", "Venice"], "Naples is the home of pizza."),
+    F("Which pizza has tomato, mozzarella and basil, like the Italian flag?", "Margherita", ["Marinara", "Capricciosa", "Quattro Formaggi"], "The Margherita has tomato, mozzarella and basil, like the Italian flag."),
+    F("Which queen is the Margherita pizza said to be named after?", "Queen Margherita", ["Queen Victoria", "Queen Isabella", "Queen Elena"], "Legend says the pie honored Queen Margherita in 1889."),
+    F("Which US city is famous for deep-dish pizza?", "Chicago", ["New York", "Detroit", "Boston"], "Chicago is famous for deep-dish pizza."),
+    F("Which Neapolitan craft was listed by UNESCO in 2017?", "pizzaiuolo", ["pizzaiolo cart", "forno", "impasto"], "UNESCO listed the art of the Neapolitan pizzaiuolo in 2017."),
+  ]),
+  T('medieval-castles', 'Medieval Castles', [
+    F("What is the water-filled ditch around a castle called?", "moat", ["keep", "bailey", "rampart"], "A moat is the water-filled ditch around a castle."),
+    F("What is the main tower of a castle called?", "keep", ["moat", "barbican", "gatehouse"], "The main tower is the keep, the last line of defense."),
+    F("What is the gate that drops down from above called?", "portcullis", ["drawbridge", "postern", "merlon"], "A portcullis is a heavy grille that drops to block the gate."),
+    F("Which castle design used a mound and a courtyard?", "motte-and-bailey", ["concentric", "shell keep", "tower house"], "Early Norman castles used a motte-and-bailey design."),
+    F("What are the gaps in the top of castle walls called?", "crenels", ["arrow slits", "murder holes", "machicolations"], "The gaps in battlements are crenels, between solid merlons."),
+    F("Which Welsh castle, built by Edward I, is a near-perfect concentric design?", "Beaumaris", ["Caernarfon", "Conwy", "Harlech"], "Beaumaris, begun in 1295, is a near-perfect concentric castle."),
+  ]),
+];
