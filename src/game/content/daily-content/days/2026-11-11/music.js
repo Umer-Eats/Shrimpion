@@ -3,10 +3,10 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('debussy', 'Claude Debussy', [
     F("Which country was Claude Debussy from?", "France", ["Italy", "Germany", "Belgium"], "Claude Debussy was from France."),
-    F("Which dreamy Debussy piano piece is named after moonlight?", "Clair de Lune", ["Für Elise", "Moonlight Sonata", "Gymnopédie"], "Debussy's Clair de Lune means moonlight."),
-    F("Which art style is Debussy's music often linked to?", "Impressionism", ["Cubism", "Baroque", "Realism"], "Debussy's music is linked to Impressionism."),
-    F("Which piece describes the sea in three parts?", "La Mer", ["Images", "Nocturnes", "Jeux"], "Debussy's La Mer describes the sea."),
-    F("Which Debussy work is about a faun's afternoon?", "Prélude à l'après-midi", ["Pelléas", "Children's Corner", "Estampes"], "His Prélude à l'après-midi d'un faune is about a faun."),
+    F("Which dreamy Debussy piano piece is named after moonlight?", "Clair de Lune", ["Für Elise", "Moonlight Sonata", "Gymnopédie"], "Claude Debussy's Clair de Lune means moonlight."),
+    F("Which art style is Debussy's music often linked to?", "Impressionism", ["Cubism", "Baroque", "Realism"], "Claude Debussy's music is linked to Impressionism."),
+    F("Which piece describes the sea in three parts?", "La Mer", ["Images", "Nocturnes", "Jeux"], "Claude Debussy's La Mer describes the sea."),
+    F("Which Debussy work is about a faun's afternoon?", "Prélude à l'après-midi", ["Pelléas", "Children's Corner", "Estampes"], "Claude Debussy’s Prélude à l'après-midi d'un faune is about a faun."),
     F("Which Debussy piano suite was written for his daughter?", "Children's Corner", ["Suite bergamasque", "Estampes", "Images"], "Children's Corner was written for his daughter."),
   ]),
   T('beach-boys', 'The Beach Boys', [
@@ -29,8 +29,8 @@ export default [
     F("Which country is flamenco from?", "Spain", ["Mexico", "Portugal", "Argentina"], "Flamenco is from Spain."),
     F("Which Spanish region is flamenco's heartland?", "Andalusia", ["Catalonia", "Galicia", "Basque Country"], "Andalusia is flamenco's heartland."),
     F("Which people helped create flamenco?", "Romani", ["Basques", "Celts", "Moors only"], "Romani people helped create flamenco."),
-    F("What are the castanets of flamenco played with?", "the fingers", ["sticks", "feet", "mouth"], "Castanets are played with the fingers."),
-    F("What is the rhythmic hand clapping in flamenco called?", "palmas", ["olé", "zapateado", "jaleo"], "The hand clapping is called palmas."),
+    F("What are the castanets of flamenco played with?", "the fingers", ["sticks", "feet", "mouth"], "The castanets of flamenco played with are the fingers."),
+    F("What is the rhythmic hand clapping in flamenco called?", "palmas", ["olé", "zapateado", "jaleo"], "The rhythmic hand clapping in flamenco is called palmas."),
     F("Which guitarist made flamenco guitar world-famous?", "Paco de Lucía", ["Andrés Segovia", "Carlos Santana", "Django Reinhardt"], "Paco de Lucía made flamenco guitar famous."),
   ]),
   T('brit-awards', 'The Brit Awards', [
@@ -44,7 +44,7 @@ export default [
   T('stevie-wonder', 'Stevie Wonder', [
     F("Which instrument is Stevie Wonder famous for besides keys?", "harmonica", ["trumpet", "violin", "drums"], "Stevie Wonder plays harmonica."),
     F("Which record label signed Stevie Wonder at 11?", "Motown", ["Atlantic", "Stax", "Columbia"], "Motown signed Stevie Wonder at 11."),
-    F("Which 1972 Stevie Wonder hit warns about broken mirrors?", "Superstition", ["Sir Duke", "Isn't She Lovely", "Higher Ground"], "His hit Superstition warns about broken mirrors and ladders."),
+    F("Which 1972 Stevie Wonder hit warns about broken mirrors?", "Superstition", ["Sir Duke", "Isn't She Lovely", "Higher Ground"], "Stevie Wonder’s hit Superstition warns about broken mirrors and ladders."),
     F("Which Stevie Wonder song celebrates his baby daughter?", "Isn't She Lovely", ["My Cherie Amour", "Sir Duke", "I Just Called"], "Isn't She Lovely celebrates his daughter."),
     F("Whose birthday did Stevie campaign to make a holiday?", "Martin Luther King Jr.", ["Abraham Lincoln", "John F. Kennedy", "Malcolm X"], "Stevie campaigned for Martin Luther King Jr. Day."),
     F("How many Grammy Awards has Stevie Wonder won?", "25", ["5", "12", "40"], "Stevie Wonder has won 25 Grammys."),
@@ -52,7 +52,7 @@ export default [
   T('auto-tune', 'Auto-Tune', [
     F("What does Auto-Tune correct?", "pitch", ["tempo", "volume", "lyrics"], "Auto-Tune corrects pitch."),
     F("Which Cher song made Auto-Tune famous in 1998?", "Believe", ["Strong Enough", "If I Could Turn Back Time", "Gypsys"], "Cher's Believe made Auto-Tune famous."),
-    F("Which industry did Auto-Tune's inventor first work in?", "oil", ["film", "banking", "space"], "Its inventor first worked in the oil industry."),
+    F("Which industry did Auto-Tune's inventor first work in?", "oil", ["film", "banking", "space"], "Auto-Tune’s inventor first worked in the oil industry."),
     F("Who invented Auto-Tune?", "Andy Hildebrand", ["Robert Moog", "Ray Dolby", "Les Paul"], "Andy Hildebrand invented Auto-Tune."),
     F("Which rapper made heavy Auto-Tune his trademark?", "T-Pain", ["Eminem", "Jay-Z", "Nas"], "T-Pain made Auto-Tune his trademark."),
     F("Which effect sounds like a robotic voice?", "vocoder", ["reverb", "echo", "chorus"], "A vocoder makes a robotic voice."),

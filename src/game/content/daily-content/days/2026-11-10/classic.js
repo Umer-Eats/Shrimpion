@@ -2,7 +2,7 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('great-wave', "Hokusai's Great Wave", [
-    F("Which country is The Great Wave print from?", "Japan", ["China", "Korea", "Vietnam"], "The Great Wave is a print from Japan."),
+    F("Which country is The Great Wave print from?", "Japan", ["China", "Korea", "Vietnam"], "The Great Hokusai's Great Wave print is from Japan."),
     F("Which artist made The Great Wave off Kanagawa?", "Hokusai", ["Hiroshige", "Utamaro", "Sharaku"], "The print was made by Hokusai around 1831."),
     F("Which mountain appears small in the background of The Great Wave?", "Mount Fuji", ["Mount Aso", "Mount Tate", "Mount Ontake"], "A tiny Mount Fuji sits beneath the giant wave."),
     F("What printing method was used for The Great Wave?", "woodblock", ["etching", "lithograph", "screen print"], "Each copy was made from a carved woodblock."),
@@ -18,9 +18,9 @@ export default [
     F("Which sculptures taken to Britain are disputed today?", "Elgin Marbles", ["Lewis Chessmen", "Benin Bronzes", "Rosetta Stone"], "Greece wants back the Elgin Marbles."),
   ]),
   T('golden-gate', 'The Golden Gate Bridge', [
-    F("In which city is the Golden Gate Bridge?", "San Francisco", ["Los Angeles", "Seattle", "San Diego"], "The bridge stands in San Francisco."),
-    F("What color is the Golden Gate Bridge painted?", "International Orange", ["gold", "red", "silver"], "The bridge is painted International Orange."),
-    F("In which year did the Golden Gate Bridge open?", "1937", ["1907", "1927", "1957"], "The bridge opened in 1937."),
+    F("In which city is the Golden Gate Bridge?", "San Francisco", ["Los Angeles", "Seattle", "San Diego"], "The Golden Gate Bridge stands in San Francisco."),
+    F("What color is the Golden Gate Bridge painted?", "International Orange", ["gold", "red", "silver"], "The Golden Gate Bridge is painted International Orange."),
+    F("In which year did the Golden Gate Bridge open?", "1937", ["1907", "1927", "1957"], "The Golden Gate Bridge opened in 1937."),
     F("What kind of bridge is the Golden Gate?", "suspension", ["arch", "cantilever", "beam"], "The Golden Gate is a suspension bridge."),
     F("Which weather often hides the bridge?", "fog", ["snow", "dust", "smoke"], "Thick fog often hides the bridge."),
     F("What club did men saved by the safety net join?", "Halfway to Hell Club", ["Lucky Net", "Golden Catch", "Sky Club"], "Men saved by the net joined the Halfway to Hell Club."),

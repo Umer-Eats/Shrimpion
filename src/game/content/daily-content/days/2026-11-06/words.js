@@ -10,7 +10,7 @@ export default [
     F("Which word for a long, unbroken speech by one character comes from French?", "monologue", ["soliloquy", "dialogue", "tirade"], "The word monologue came into English from French."),
   ]),
   T('tongue-twisters', 'Tongue Twisters', [
-    F("Complete the tongue twister: She sells sea shells by the ___.", "seashore", ["seaside", "sea wall", "harbor"], "She sells sea shells by the seashore."),
+    F("Complete the tongue twister: She sells sea shells by the ___.", "seashore", ["seaside", "sea wall", "harbor"], "The tongue twister begins “She sells sea shells by the seashore.”"),
     F("What did Peter Piper pick a peck of?", "pickled peppers", ["purple plums", "pink peaches", "pickled pears"], "Peter Piper picked a peck of pickled peppers."),
     F("In the tongue twister, how much wood would a woodchuck chuck?", "as much as he could", ["a cord", "nothing", "a ton"], "A woodchuck would chuck as much as he could, if a woodchuck could chuck wood."),
     F("Which famous tongue twister repeats a red and yellow word pair?", "red lorry, yellow lorry", ["red leather, yellow feather", "red bed, yellow sled", "red rose, yellow hose"], "Try saying red lorry, yellow lorry quickly."),
@@ -37,8 +37,8 @@ export default [
     F("What is using a wrong word that sounds similar, often comically, called?", "malapropism", ["spoonerism", "oxymoron", "pun"], "A comic misuse of a similar-sounding word is a malapropism."),
     F("In which play does Mrs. Malaprop appear?", "The Rivals", ["She Stoops to Conquer", "The School for Scandal", "Hamlet"], "Mrs. Malaprop appears in Sheridan's The Rivals."),
     F("Who wrote The Rivals?", "Sheridan", ["Goldsmith", "Congreve", "Ben Jonson"], "Richard Brinsley Sheridan wrote The Rivals in 1775."),
-    F("Which French phrase gave Mrs. Malaprop her name?", "mal à propos", ["mal de mer", "malaise", "malheur"], "Her name comes from mal à propos, meaning inappropriate."),
-    F("Mrs. Malaprop says a headstrong man is like what on the banks of the Nile?", "an allegory", ["a hippopotamus", "a crocodile", "a pharaoh"], "She says he is as headstrong as an allegory on the banks of the Nile."),
+    F("Which French phrase gave Mrs. Malaprop her name?", "mal à propos", ["mal de mer", "malaise", "malheur"], "Mrs. Malaprop’s name comes from mal à propos, meaning inappropriate."),
+    F("Mrs. Malaprop says a headstrong man is like what on the banks of the Nile?", "an allegory", ["a hippopotamus", "a crocodile", "a pharaoh"], "Mrs. Malaprop says a headstrong man is as headstrong as an allegory on the banks of the Nile."),
     F("Which Shakespeare constable mangled words long before Mrs. Malaprop?", "Dogberry", ["Bottom", "Falstaff", "Malvolio"], "Constable Dogberry in Much Ado About Nothing is famous for mangled words."),
   ]),
   T('heteronyms', 'Heteronyms', [
@@ -52,9 +52,9 @@ export default [
   T('crosswords', 'Crosswords', [
     F("Which newspaper published the first crossword in 1913?", "New York World", ["New York Times", "The Times", "Chicago Tribune"], "The first crossword appeared in the New York World in 1913."),
     F("Who created the first crossword?", "Arthur Wynne", ["Will Shortz", "Margaret Farrar", "Lewis Carroll"], "The journalist Arthur Wynne created the first crossword."),
-    F("What was the first crossword originally called?", "word-cross", ["cross-word", "grid puzzle", "letter box"], "Wynne called it a word-cross before the name flipped."),
+    F("What was the first crossword originally called?", "word-cross", ["cross-word", "grid puzzle", "letter box"], "Arthur Wynne called his first crossword a word-cross before the name was reversed."),
     F("What kind of crossword uses wordplay clues, popular in Britain?", "cryptic", ["quick", "barred", "themed"], "British papers are famous for the cryptic crossword."),
     F("Who has edited the New York Times crossword since 1993?", "Will Shortz", ["Margaret Farrar", "Eugene Maleska", "Merl Reagle"], "Will Shortz has edited the New York Times crossword since 1993."),
-    F("Why did MI5 investigate the Daily Telegraph crossword in 1944?", "D-Day code names", ["spy messages", "Nazi symbols", "bank codes"], "Its answers included D-Day code names like Omaha and Overlord."),
+    F("Why did MI5 investigate the Daily Telegraph crossword in 1944?", "D-Day code names", ["spy messages", "Nazi symbols", "bank codes"], "The Daily Telegraph crossword’s answers included D-Day code names like Omaha and Overlord."),
   ]),
 ];

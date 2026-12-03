@@ -13,8 +13,8 @@ export default [
   ]),
   T('descartes', 'René Descartes', [
     F("What is Descartes's famous phrase, I think, therefore I am, in Latin?", "Cogito, ergo sum", ["Veni, vidi, vici", "Carpe diem", "Ad astra"], "Descartes wrote Cogito, ergo sum: I think, therefore I am."),
-    F("Which coordinate system is named after Descartes?", "Cartesian", ["polar", "spherical", "Euclidean"], "The Cartesian coordinate system is named after Descartes."),
-    F("What nationality was Descartes?", "French", ["Dutch", "Swiss", "Italian"], "Descartes was a French philosopher and mathematician."),
+    F("Which coordinate system is named after Descartes?", "Cartesian", ["polar", "spherical", "Euclidean"], "The Cartesian coordinate system is named after René Descartes."),
+    F("What nationality was Descartes?", "French", ["Dutch", "Swiss", "Italian"], "René Descartes was a French philosopher and mathematician."),
     F("Which insect on his ceiling is said to have inspired coordinates?", "a fly", ["a spider", "a bee", "a moth"], "Legend says watching a fly on the ceiling inspired his coordinates."),
     F("For which queen did Descartes move to Stockholm?", "Christina of Sweden", ["Elizabeth I", "Catherine the Great", "Anne of Austria"], "Descartes moved to Stockholm to tutor Queen Christina of Sweden."),
     F("What early-morning duty may have hastened Descartes's death in 1650?", "5 a.m. lessons", ["night watch", "cold baths", "mass at dawn"], "Teaching the queen at 5 a.m. lessons in winter may have hastened his death."),
@@ -45,7 +45,7 @@ export default [
   ]),
   T('mersenne-primes', 'Mersenne Primes', [
     F("A Mersenne prime is one less than a power of which number?", "2", ["3", "10", "e"], "A Mersenne prime has the form 2 to the n, minus one."),
-    F("Which French monk studied these primes in the 1600s?", "Marin Mersenne", ["Blaise Pascal", "Pierre de Fermat", "René Descartes"], "Marin Mersenne, a French monk, studied these primes."),
+    F("Which French monk studied these primes in the 1600s?", "Marin Mersenne", ["Blaise Pascal", "Pierre de Fermat", "René Descartes"], "Marin Mersenne, a French monk, studied these Mersenne Primes."),
     F("What is the smallest Mersenne prime?", "3", ["1", "2", "7"], "The smallest Mersenne prime is 3, which is 2² − 1."),
     F("What kind of record are big Mersenne primes usually?", "largest known primes", ["fastest primes", "oldest primes", "even primes"], "Most of the largest known primes are Mersenne primes."),
     F("Which volunteer computing project hunts for them?", "GIMPS", ["SETI@home", "Folding@home", "BOINC Primes"], "The GIMPS project has found many record Mersenne primes."),

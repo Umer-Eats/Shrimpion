@@ -3,11 +3,11 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('verdi', 'Giuseppe Verdi', [
     F("Which country was Verdi from?", "Italy", ["Austria", "France", "Spain"], "Giuseppe Verdi was from Italy."),
-    F("What kind of music is Verdi best known for?", "opera", ["symphonies", "ballet", "jazz"], "Verdi is best known for opera."),
+    F("What kind of music is Verdi best known for?", "opera", ["symphonies", "ballet", "jazz"], "Giuseppe Verdi is best known for opera."),
     F("Which Verdi opera is set in ancient Egypt?", "Aida", ["Rigoletto", "Otello", "Nabucco"], "Aida is set in ancient Egypt."),
     F("Which famous drinking song is from La Traviata?", "Brindisi", ["La donna è mobile", "Nessun dorma", "Va, pensiero"], "La Traviata's famous drinking song is the Brindisi."),
     F("Which Verdi chorus of Hebrew slaves became an Italian anthem?", "Va, pensiero", ["Dies irae", "Libiamo", "Anvil Chorus"], "The slaves' chorus Va, pensiero from Nabucco became a patriotic anthem."),
-    F("Which king did the slogan Viva VERDI secretly hail?", "Victor Emmanuel", ["Umberto", "Charles Albert", "Ferdinand II"], "Viva VERDI secretly hailed Victor Emmanuel, King of Italy."),
+    F("Which king did the slogan Viva VERDI secretly hail?", "Victor Emmanuel", ["Umberto", "Charles Albert", "Ferdinand II"], "Viva Giuseppe Verdi secretly hailed Victor Emmanuel, King of Italy."),
   ]),
   T('nirvana', 'Nirvana', [
     F("Who was Nirvana's lead singer?", "Kurt Cobain", ["Eddie Vedder", "Chris Cornell", "Layne Staley"], "Kurt Cobain was Nirvana's lead singer."),
@@ -35,11 +35,11 @@ export default [
   ]),
   T('abbey-road-studios', 'Abbey Road Studios', [
     F("In which city is Abbey Road Studios?", "London", ["Liverpool", "Manchester", "Dublin"], "Abbey Road Studios is in London."),
-    F("Which band recorded most of its music there?", "The Beatles", ["The Rolling Stones", "Queen", "The Who"], "The Beatles recorded most of their music there."),
+    F("Which band recorded most of its music there?", "The Beatles", ["The Rolling Stones", "Queen", "The Who"], "The Beatles recorded most of their music at Abbey Road Studios."),
     F("What do fans recreate on the street outside?", "the zebra crossing photo", ["a concert", "a parade", "a sit-in"], "Fans recreate the zebra crossing photo from the Abbey Road cover."),
-    F("Which company founded the studios in 1931?", "EMI", ["Decca", "RCA", "Columbia"], "EMI founded the studios in 1931."),
-    F("Which composer opened the studios by recording with the London Symphony?", "Edward Elgar", ["Ralph Vaughan Williams", "Gustav Holst", "Benjamin Britten"], "Edward Elgar conducted at the studios' opening in 1931."),
-    F("What was the studio called before 1970?", "EMI Studios", ["Abbey Studios", "Parlophone House", "St John's Wood Studios"], "It was called EMI Studios until the Beatles album made Abbey Road famous."),
+    F("Which company founded the studios in 1931?", "EMI", ["Decca", "RCA", "Columbia"], "EMI founded the Abbey Road Studios in 1931."),
+    F("Which composer opened the studios by recording with the London Symphony?", "Edward Elgar", ["Ralph Vaughan Williams", "Gustav Holst", "Benjamin Britten"], "Edward Elgar conducted at the Abbey Road Studios' opening in 1931."),
+    F("What was the studio called before 1970?", "EMI Studios", ["Abbey Studios", "Parlophone House", "St John's Wood Studios"], "Abbey Road Studios was called EMI Studios until the Beatles album made Abbey Road famous."),
   ]),
   T('edith-piaf', 'Édith Piaf', [
     F("Which country was Édith Piaf from?", "France", ["Belgium", "Canada", "Switzerland"], "Édith Piaf was from France."),

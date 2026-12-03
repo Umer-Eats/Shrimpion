@@ -2,7 +2,7 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('salvador-dali', 'Salvador Dalí', [
-    F("Which art movement is Salvador Dalí famous for?", "Surrealism", ["Cubism", "Impressionism", "Pop Art"], "Dalí was a leading figure of Surrealism."),
+    F("Which art movement is Salvador Dalí famous for?", "Surrealism", ["Cubism", "Impressionism", "Pop Art"], "Salvador Dalí was a leading figure of Surrealism."),
     F("What melts in Dalí's The Persistence of Memory?", "clocks", ["candles", "faces", "ice"], "Soft, melting clocks drape over branches in The Persistence of Memory."),
     F("What famous facial feature did Dalí have?", "an upturned mustache", ["a long beard", "a monocle", "a scar"], "Dalí was known for an upturned mustache."),
     F("Which country was Dalí from?", "Spain", ["France", "Italy", "Mexico"], "Salvador Dalí was from Spain."),
@@ -19,7 +19,7 @@ export default [
   ]),
   T('brooklyn-bridge', 'The Brooklyn Bridge', [
     F("Which city is the Brooklyn Bridge in?", "New York", ["Boston", "Chicago", "Philadelphia"], "The Brooklyn Bridge is in New York."),
-    F("Which river does the Brooklyn Bridge cross?", "East River", ["Hudson River", "Harlem River", "Potomac"], "The bridge crosses the East River."),
+    F("Which river does the Brooklyn Bridge cross?", "East River", ["Hudson River", "Harlem River", "Potomac"], "The Brooklyn Bridge crosses the East River."),
     F("What kind of bridge is the Brooklyn Bridge?", "suspension bridge", ["arch bridge", "beam bridge", "drawbridge"], "The Brooklyn Bridge is a suspension bridge."),
     F("In which year did the Brooklyn Bridge open?", "1883", ["1850", "1900", "1931"], "The Brooklyn Bridge opened in 1883."),
     F("Who took over building the bridge after her husband fell ill?", "Emily Roebling", ["Clara Barton", "Edith Wharton", "Nellie Bly"], "Emily Roebling oversaw the work after her husband fell ill."),
@@ -43,9 +43,9 @@ export default [
   ]),
   T('labors-of-hercules', 'The Labors of Hercules', [
     F("How many labors did Hercules perform?", "twelve", ["seven", "ten", "nine"], "Hercules performed twelve labors."),
-    F("Which lion did Hercules kill in his first labor?", "Nemean lion", ["Cretan lion", "Lion of Thebes", "Golden lion"], "His first labor was to kill the Nemean lion."),
+    F("Which lion did Hercules kill in his first labor?", "Nemean lion", ["Cretan lion", "Lion of Thebes", "Golden lion"], "Hercules’ first labor was to kill the Nemean lion."),
     F("Which many-headed serpent did Hercules fight?", "Hydra", ["Medusa", "Cerberus", "Typhon"], "Hercules fought the many-headed Hydra."),
-    F("Which three-headed dog did Hercules bring up from the underworld?", "Cerberus", ["Orthrus", "Ladon", "Argos"], "His last labor was to fetch Cerberus."),
+    F("Which three-headed dog did Hercules bring up from the underworld?", "Cerberus", ["Orthrus", "Ladon", "Argos"], "Hercules’ last labor was to fetch Cerberus."),
     F("How did Hercules clean the huge Augean stables in one day?", "rerouted two rivers", ["used a broom", "burned them", "hired help"], "Hercules rerouted two rivers through the stables."),
     F("Which king set Hercules his labors?", "Eurystheus", ["Minos", "Priam", "Agamemnon"], "King Eurystheus set Hercules his labors."),
   ]),

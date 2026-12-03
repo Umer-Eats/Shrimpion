@@ -15,7 +15,7 @@ export default [
     F("Which lake behind Glen Canyon Dam lies on the Colorado?", "Lake Powell", ["Lake Tahoe", "Lake Mead", "Great Salt Lake"], "Lake Powell lies behind Glen Canyon Dam."),
     F("Which famous horseshoe-shaped bend is on the Colorado?", "Horseshoe Bend", ["Hairpin Turn", "Snake Loop", "Ox Bow"], "Horseshoe Bend is in Arizona."),
     F("Which one-armed explorer ran the river in 1869?", "John Wesley Powell", ["Lewis and Clark", "Zebulon Pike", "John Frémont"], "John Wesley Powell ran the river in 1869."),
-    F("Why does the Colorado often not reach the sea?", "used up for water", ["frozen", "blocked by sand", "goes underground"], "The river is so used up for water it often dries before the sea."),
+    F("Why does the Colorado often not reach the sea?", "used up for water", ["frozen", "blocked by sand", "goes underground"], "The Colorado River is so used up for water that it often runs dry before reaching the sea."),
   ]),
   T('mumbai', 'Mumbai', [
     F("In which country is Mumbai?", "India", ["Pakistan", "Bangladesh", "Sri Lanka"], "Mumbai is in India."),
@@ -30,7 +30,7 @@ export default [
     F("Which long walking trail runs along the Appalachians?", "Appalachian Trail", ["Pacific Crest Trail", "Continental Divide", "Oregon Trail"], "The Appalachian Trail runs along the mountains."),
     F("About how long is the Appalachian Trail?", "about 2,200 miles", ["about 200 miles", "about 800 miles", "about 5,000 miles"], "The trail is about 2,200 miles long."),
     F("Which national park in the Appalachians is the most visited in the US?", "Great Smoky Mountains", ["Yellowstone", "Grand Canyon", "Yosemite"], "Great Smoky Mountains is the most visited."),
-    F("Which mountains in Scotland were once joined to the Appalachians?", "Caledonian mountains", ["the Alps", "the Pyrenees", "the Urals"], "They were once one range with the Caledonian mountains of Scotland."),
+    F("Which mountains in Scotland were once joined to the Appalachians?", "Caledonian mountains", ["the Alps", "the Pyrenees", "the Urals"], "The Appalachians were once one range with the Caledonian mountains of Scotland."),
     F("Which instrument is closely tied to Appalachian folk music?", "dulcimer", ["sitar", "bagpipes", "accordion"], "The Appalachian dulcimer is a folk instrument."),
   ]),
   T('sri-lanka', 'Sri Lanka', [
@@ -50,10 +50,10 @@ export default [
     F("Which famous Swedish warship sank in 1628 and was raised in 1961?", "Vasa", ["Mary Rose", "Kronan", "Victory"], "The Vasa sank in 1628 and was raised in 1961."),
   ]),
   T('former-soviet', 'Former Soviet Republics', [
-    F("How many republics made up the Soviet Union at its end?", "15", ["10", "12", "20"], "The Soviet Union had 15 republics."),
+    F("How many republics made up the Soviet Union at its end?", "15", ["10", "12", "20"], "The Soviet Union had 15 Former Soviet Republics."),
     F("Which is the largest former Soviet republic?", "Russia", ["Ukraine", "Kazakhstan", "Belarus"], "Russia is the largest former Soviet republic."),
     F("Which former Soviet republic is the largest landlocked country?", "Kazakhstan", ["Mongolia", "Uzbekistan", "Belarus"], "Kazakhstan is the largest landlocked country."),
-    F("Which former Soviet republic lies in the Caucasus between the Black and Caspian Seas, alongside Armenia and Azerbaijan?", "Georgia", ["Moldova", "Turkmenistan", "Tajikistan"], "Georgia lies in the Caucasus."),
+    F("Which former Soviet republic lies in the Caucasus between the Black and Caspian Seas, alongside Armenia and Azerbaijan?", "Georgia", ["Moldova", "Turkmenistan", "Tajikistan"], "Georgia lies in the Caucasus between the Black and Caspian Seas, alongside Armenia and Azerbaijan."),
     F("Which former Soviet republic's capital is Tashkent?", "Uzbekistan", ["Kyrgyzstan", "Tajikistan", "Turkmenistan"], "Tashkent is the capital of Uzbekistan."),
     F("Which former Soviet republic is landlocked between Ukraine and Romania?", "Moldova", ["Belarus", "Armenia", "Latvia"], "Moldova lies between Ukraine and Romania."),
   ]),

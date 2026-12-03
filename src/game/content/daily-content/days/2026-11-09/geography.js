@@ -4,10 +4,10 @@ export default [
   T('iguazu-falls', 'Iguazu Falls', [
     F("Which two countries share Iguazu Falls?", "Argentina and Brazil", ["Peru and Chile", "Brazil and Paraguay", "Bolivia and Peru"], "Iguazu Falls lies between Argentina and Brazil."),
     F("On which continent is Iguazu Falls?", "South America", ["Africa", "Asia", "North America"], "Iguazu Falls is in South America."),
-    F("What is the largest horseshoe-shaped drop at Iguazu called?", "Devil's Throat", ["Angel's Leap", "Lion's Mouth", "Giant's Step"], "The largest drop is called the Devil's Throat."),
+    F("What is the largest horseshoe-shaped drop at Iguazu called?", "Devil's Throat", ["Angel's Leap", "Lion's Mouth", "Giant's Step"], "The largest horseshoe-shaped drop at Iguazu is called Devil's Throat."),
     F("About how many separate waterfalls make up Iguazu?", "about 275", ["about 10", "about 50", "about 1,000"], "Iguazu is made up of about 275 separate waterfalls."),
     F("What did Eleanor Roosevelt reportedly say on seeing Iguazu?", "Poor Niagara", ["How grand", "My goodness", "Wonderful"], "Eleanor Roosevelt reportedly said Poor Niagara."),
-    F("What does Iguazu mean in the Guaraní language?", "big water", ["white smoke", "loud river", "falling sky"], "Iguazu means big water in Guaraní."),
+    F("What does Iguazu mean in the Guaraní language?", "big water", ["white smoke", "loud river", "falling sky"], "Iguazu means big water in the Guaraní language."),
   ]),
   T('indus', 'The Indus', [
     F("Which country does most of the Indus River flow through?", "Pakistan", ["India", "Afghanistan", "Iran"], "Most of the Indus flows through Pakistan."),
@@ -15,7 +15,7 @@ export default [
     F("Which ancient Indus city had a Great Bath?", "Mohenjo-daro", ["Babylon", "Ur", "Knossos"], "Mohenjo-daro had a Great Bath."),
     F("Which country's name comes from the Indus?", "India", ["Indonesia", "Iran", "Iraq"], "The name India comes from the Indus."),
     F("Into which sea does the Indus flow?", "Arabian Sea", ["Bay of Bengal", "Red Sea", "Caspian Sea"], "The Indus flows into the Arabian Sea."),
-    F("Which rare dolphin lives in the Indus?", "Indus river dolphin", ["boto", "Irrawaddy dolphin", "vaquita"], "The nearly blind Indus river dolphin lives there."),
+    F("Which rare dolphin lives in the Indus?", "Indus river dolphin", ["boto", "Irrawaddy dolphin", "vaquita"], "The nearly blind Indus river dolphin lives in the Indus River."),
   ]),
   T('jerusalem', 'Jerusalem', [
     F("Which faith holds Jerusalem holy along with Judaism and Islam?", "Christianity", ["Hinduism", "Buddhism", "Shinto"], "Judaism, Christianity and Islam all hold Jerusalem holy."),
@@ -45,7 +45,7 @@ export default [
     F("Which strait connects the Black Sea to the Mediterranean?", "Bosporus", ["Gibraltar", "Hormuz", "Malacca"], "The Bosporus connects the Black Sea to the Mediterranean."),
     F("Which big city sits on the Bosporus?", "Istanbul", ["Athens", "Odessa", "Sofia"], "Istanbul sits on the Bosporus."),
     F("Which peninsula juts into the Black Sea from the north?", "Crimea", ["Balkans", "Peloponnese", "Jutland"], "Crimea juts into the Black Sea."),
-    F("What is unusual about the Black Sea's deep water?", "no oxygen", ["it is fresh", "it is hot", "it is pink"], "Its deep water has no oxygen."),
+    F("What is unusual about the Black Sea's deep water?", "no oxygen", ["it is fresh", "it is hot", "it is pink"], "The Black Sea’s deep water has no oxygen."),
     F("Why are ancient shipwrecks well preserved in the Black Sea?", "no oxygen at depth", ["cold ice", "salt crystals", "thick mud"], "Wrecks survive because there is no oxygen at depth."),
     F("Which river is the largest flowing into the Black Sea?", "Danube", ["Dnieper", "Don", "Volga"], "The Danube is the largest river flowing in."),
   ]),

@@ -21,7 +21,7 @@ export default [
     F("Which writing material comes from a reed?", "papyrus", ["parchment", "vellum", "paper"], "Egyptian papyrus comes from a reed."),
     F("Which material is made from animal skin?", "parchment", ["papyrus", "paper", "bamboo"], "Animal skin makes parchment."),
     F("Which bark did early Chinese paper use?", "mulberry", ["oak", "birch", "pine"], "Early paper used mulberry bark."),
-    F("What is a fine calfskin parchment called?", "vellum", ["papyrus", "rag paper", "leather"], "Fine calfskin is vellum."),
+    F("What is a fine calfskin parchment called?", "vellum", ["papyrus", "rag paper", "leather"], "A fine calfskin parchment is called vellum."),
     F("Which bird feathers made the best quills?", "goose", ["eagle", "crow", "pigeon"], "The best quills came from goose feathers."),
     F("Which Asian writing surface came before paper in China?", "bamboo slips", ["clay tablets", "wax tablets", "silk only"], "Before paper, the Chinese wrote on bamboo slips."),
   ]),
@@ -31,7 +31,7 @@ export default [
     F("Which symbol marks a footnote after the asterisk?", "dagger", ["caret", "bullet", "tilde"], "After the asterisk comes the dagger."),
     F("What is the @ sign called in Italian?", "snail", ["monkey", "elephant", "worm"], "Italians call @ the snail."),
     F("What is the @ sign called in Dutch?", "monkey tail", ["elephant ear", "snail", "cat"], "The Dutch call it monkey tail."),
-    F("What does ampersand come from?", "and per se and", ["and percent", "ampere sign", "and-pass"], "It comes from and per se and."),
+    F("What does ampersand come from?", "and per se and", ["and percent", "ampere sign", "and-pass"], "The word ampersand comes from the phrase and per se and."),
   ]),
   T('holiday-words', 'Holiday Words', [
     F("What does holiday originally come from?", "holy day", ["happy day", "half day", "high day"], "Holiday comes from holy day."),

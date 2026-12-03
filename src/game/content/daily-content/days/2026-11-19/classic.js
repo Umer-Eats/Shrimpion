@@ -2,19 +2,19 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('okeeffe', "Georgia O'Keeffe", [
-    F("What did Georgia O'Keeffe famously paint in giant close-up?", "flowers", ["trees", "faces", "ships"], "O'Keeffe painted huge close-up flowers."),
-    F("Which US state's desert inspired O'Keeffe's later work?", "New Mexico", ["Arizona", "Nevada", "Utah"], "She painted the deserts of New Mexico."),
-    F("What bleached objects did she paint against desert skies?", "animal skulls", ["seashells", "old boots", "bottles"], "She painted animal skulls in the sky."),
-    F("Which photographer married O'Keeffe?", "Alfred Stieglitz", ["Ansel Adams", "Man Ray", "Edward Weston"], "She married Alfred Stieglitz."),
-    F("What was the name of her New Mexico ranch?", "Ghost Ranch", ["Bone Ranch", "Red Hill", "Sky Farm"], "She lived at Ghost Ranch."),
-    F("Which O'Keeffe flower painting sold for a record $44 million?", "Jimson Weed", ["Red Poppy", "Black Iris", "Calla Lily"], "Her Jimson Weed set the record."),
+    F("What did Georgia O'Keeffe famously paint in giant close-up?", "flowers", ["trees", "faces", "ships"], "O'Georgia O'Keeffe painted huge close-up flowers."),
+    F("Which US state's desert inspired O'Keeffe's later work?", "New Mexico", ["Arizona", "Nevada", "Utah"], "Georgia O'Keeffe painted the deserts of New Mexico."),
+    F("What bleached objects did she paint against desert skies?", "animal skulls", ["seashells", "old boots", "bottles"], "Georgia O'Keeffe painted animal skulls in the sky."),
+    F("Which photographer married O'Keeffe?", "Alfred Stieglitz", ["Ansel Adams", "Man Ray", "Edward Weston"], "Georgia O'Keeffe married Alfred Stieglitz."),
+    F("What was the name of her New Mexico ranch?", "Ghost Ranch", ["Bone Ranch", "Red Hill", "Sky Farm"], "Georgia O'Keeffe lived at Ghost Ranch."),
+    F("Which O'Keeffe flower painting sold for a record $44 million?", "Jimson Weed", ["Red Poppy", "Black Iris", "Calla Lily"], "Georgia O'Keeffe’s Jimson Weed set the record."),
   ]),
   T('empire-state', 'The Empire State Building', [
-    F("In which city is the Empire State Building?", "New York", ["Chicago", "Boston", "Philadelphia"], "It towers over New York."),
-    F("In which year did the Empire State Building open?", "1931", ["1911", "1921", "1951"], "It opened in 1931."),
-    F("About how long did construction take?", "about a year", ["five years", "ten years", "a month"], "It went up in about a year."),
+    F("In which city is the Empire State Building?", "New York", ["Chicago", "Boston", "Philadelphia"], "The Empire State Building towers over New York."),
+    F("In which year did the Empire State Building open?", "1931", ["1911", "1921", "1951"], "The Empire State Building opened in 1931."),
+    F("About how long did construction take?", "about a year", ["five years", "ten years", "a month"], "The Empire State Building went up in about a year."),
     F("Which giant ape climbed it in a 1933 film?", "King Kong", ["Mighty Joe", "Godzilla", "Bigfoot"], "King Kong climbed it in 1933."),
-    F("What was the top mast first designed to dock?", "airships", ["helicopters", "planes", "rockets"], "Its mast was meant to dock airships."),
+    F("What was the top mast first designed to dock?", "airships", ["helicopters", "planes", "rockets"], "The Empire State Building’s mast was meant to dock airships."),
     F("What hit the building in fog in 1945?", "a bomber plane", ["a ship", "a crane", "lightning"], "In 1945, a bomber plane struck it."),
   ]),
   T('submarines', 'Submarines', [
@@ -26,10 +26,10 @@ export default [
     F("Which Jules Verne captain commanded the Nautilus?", "Captain Nemo", ["Captain Ahab", "Captain Hook", "Captain Flint"], "Captain Nemo commanded it."),
   ]),
   T('magellan', 'Ferdinand Magellan', [
-    F("Which country was Magellan from?", "Portugal", ["Spain", "Italy", "France"], "Magellan was from Portugal."),
+    F("Which country was Magellan from?", "Portugal", ["Spain", "Italy", "France"], "Ferdinand Magellan was from Portugal."),
     F("Which country sponsored Magellan's voyage?", "Spain", ["Portugal", "England", "Netherlands"], "Spain sponsored his voyage."),
-    F("Which ocean did Magellan name for its calm?", "Pacific", ["Atlantic", "Indian", "Arctic"], "He named it the Pacific."),
-    F("Where was Magellan killed in 1521?", "the Philippines", ["Brazil", "Chile", "Indonesia"], "He died in the Philippines."),
+    F("Which ocean did Magellan name for its calm?", "Pacific", ["Atlantic", "Indian", "Arctic"], "Ferdinand Magellan named it the Pacific."),
+    F("Where was Magellan killed in 1521?", "the Philippines", ["Brazil", "Chile", "Indonesia"], "Ferdinand Magellan died in the Philippines."),
     F("Who captained the last ship home after Magellan died?", "Juan Sebastián Elcano", ["Vasco da Gama", "Francis Drake", "Amerigo Vespucci"], "Juan Sebastián Elcano finished the trip."),
     F("How many of Magellan's five ships made it home?", "one", ["none", "two", "five"], "Only one ship returned, the Victoria."),
   ]),
@@ -44,7 +44,7 @@ export default [
   T('greek-monsters', 'Medusa and Greek Monsters', [
     F("What happened to anyone who looked at Medusa?", "turned to stone", ["fell asleep", "went blind", "turned to gold"], "Anyone who looked was turned to stone."),
     F("Which hero cut off Medusa's head?", "Perseus", ["Heracles", "Theseus", "Jason"], "Perseus cut off her head."),
-    F("What did Perseus use to look at Medusa safely?", "a mirrored shield", ["a helmet", "a blindfold", "a window"], "He watched her in a mirrored shield."),
+    F("What did Perseus use to look at Medusa safely?", "a mirrored shield", ["a helmet", "a blindfold", "a window"], "Perseus watched her in a mirrored shield."),
     F("Which winged horse sprang from Medusa's neck?", "Pegasus", ["Arion", "Bucephalus", "Sleipnir"], "Pegasus sprang from her neck."),
     F("Which three-headed dog guards the underworld?", "Cerberus", ["Orthrus", "Ladon", "Typhon"], "Cerberus guards the underworld."),
     F("Which monster had the head of a bull?", "Minotaur", ["Centaur", "Chimera", "Sphinx"], "The Minotaur was half bull."),

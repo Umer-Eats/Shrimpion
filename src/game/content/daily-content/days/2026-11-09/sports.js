@@ -11,10 +11,10 @@ export default [
   ]),
   T('sachin-tendulkar', 'Sachin Tendulkar', [
     F("Which sport did Sachin Tendulkar play?", "cricket", ["hockey", "football", "tennis"], "Sachin Tendulkar played cricket."),
-    F("Which country did Tendulkar play for?", "India", ["Pakistan", "Sri Lanka", "England"], "Tendulkar played for India."),
-    F("How many international centuries did Tendulkar score?", "100", ["50", "75", "150"], "Tendulkar scored 100 international centuries."),
+    F("Which country did Tendulkar play for?", "India", ["Pakistan", "Sri Lanka", "England"], "Sachin Tendulkar played for India."),
+    F("How many international centuries did Tendulkar score?", "100", ["50", "75", "150"], "Sachin Tendulkar scored 100 international centuries."),
     F("What is Tendulkar's nickname?", "Little Master", ["Big Show", "The Wall", "Run Machine"], "Tendulkar is nicknamed the Little Master."),
-    F("In which year did Tendulkar win the World Cup?", "2011", ["2003", "2007", "2015"], "Tendulkar won the World Cup in 2011."),
+    F("In which year did Tendulkar win the World Cup?", "2011", ["2003", "2007", "2015"], "Sachin Tendulkar won the World Cup in 2011."),
     F("Who was the first man to score a double century in a one-day international?", "Sachin Tendulkar", ["Virender Sehwag", "Rohit Sharma", "Chris Gayle"], "Sachin Tendulkar scored the first ODI double century in 2010."),
   ]),
   T('le-mans', 'Le Mans 24 Hours', [
@@ -26,8 +26,8 @@ export default [
     F("What was the old Le Mans start where drivers ran to their cars called?", "Le Mans start", ["rolling start", "grid start", "flying start"], "In the old Le Mans start, drivers ran across the track."),
   ]),
   T('rock-climbing', 'Rock Climbing', [
-    F("What is climbing short walls without ropes called?", "bouldering", ["abseiling", "rappelling", "scrambling"], "Climbing short walls without ropes is bouldering."),
-    F("At which Olympics did sport climbing debut?", "Tokyo 2020", ["London 2012", "Rio 2016", "Beijing 2008"], "Sport climbing debuted at Tokyo 2020."),
+    F("What is climbing short walls without ropes called?", "bouldering", ["abseiling", "rappelling", "scrambling"], "Rock Climbing short walls without ropes is called bouldering."),
+    F("At which Olympics did sport climbing debut?", "Tokyo 2020", ["London 2012", "Rio 2016", "Beijing 2008"], "Sport Rock Climbing debuted at Tokyo 2020."),
     F("Which giant granite wall in Yosemite is famous with climbers?", "El Capitan", ["Half Dome", "Devils Tower", "Matterhorn"], "El Capitan is famous with climbers."),
     F("Who climbed El Capitan without ropes in 2017?", "Alex Honnold", ["Tommy Caldwell", "Lynn Hill", "Chris Sharma"], "Alex Honnold climbed El Capitan without ropes."),
     F("Which film shows Honnold's ropeless climb?", "Free Solo", ["The Dawn Wall", "Meru", "Touching the Void"], "Free Solo shows Honnold's climb."),
@@ -36,9 +36,9 @@ export default [
   T('billie-jean-king', 'Billie Jean King', [
     F("Which sport did Billie Jean King play?", "tennis", ["golf", "squash", "badminton"], "Billie Jean King played tennis."),
     F("What was King's famous 1973 match called?", "Battle of the Sexes", ["Game of the Century", "Clash of Titans", "Fight Night"], "King won the Battle of the Sexes in 1973."),
-    F("Whom did King beat in the Battle of the Sexes?", "Bobby Riggs", ["Jimmy Connors", "Arthur Ashe", "Rod Laver"], "King beat Bobby Riggs."),
-    F("How many Wimbledon titles did King win in all events?", "20", ["6", "12", "30"], "King won 20 Wimbledon titles across all events."),
-    F("Which women's tour did King help found?", "WTA", ["ATP", "ITF", "LPGA"], "King helped found the WTA."),
+    F("Whom did King beat in the Battle of the Sexes?", "Bobby Riggs", ["Jimmy Connors", "Arthur Ashe", "Rod Laver"], "Billie Jean King beat Bobby Riggs."),
+    F("How many Wimbledon titles did King win in all events?", "20", ["6", "12", "30"], "Billie Jean King won 20 Wimbledon titles across all events."),
+    F("Which women's tour did King help found?", "WTA", ["ATP", "ITF", "LPGA"], "Billie Jean King helped found the WTA."),
     F("What is the women's team competition named after her?", "Billie Jean King Cup", ["Fed Cup", "Davis Cup", "Wightman Cup"], "The Fed Cup was renamed the Billie Jean King Cup."),
   ]),
   T('decathlon', 'Decathlon', [

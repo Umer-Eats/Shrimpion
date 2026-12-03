@@ -4,18 +4,18 @@ export default [
   T('andy-warhol', 'Andy Warhol', [
     F("Which art movement is Andy Warhol famous for?", "Pop Art", ["Cubism", "Surrealism", "Dada"], "Andy Warhol was the leading figure of Pop Art."),
     F("Which canned food did Warhol paint in 32 versions?", "Campbell's Soup", ["Heinz Beans", "Spam", "Del Monte Peaches"], "Warhol painted 32 cans of Campbell's Soup."),
-    F("Which film star did Warhol famously print in bright colors?", "Marilyn Monroe", ["Audrey Hepburn", "Grace Kelly", "Doris Day"], "Warhol printed Marilyn Monroe in bright colors."),
+    F("Which film star did Warhol famously print in bright colors?", "Marilyn Monroe", ["Audrey Hepburn", "Grace Kelly", "Doris Day"], "Andy Warhol printed Marilyn Monroe in bright colors."),
     F("What was Warhol's New York studio called?", "the Factory", ["the Studio", "the Loft", "the Warehouse"], "Warhol worked at a studio called the Factory."),
     F("Everyone will be famous for how many minutes, Warhol said?", "15", ["5", "30", "60"], "Warhol said everyone will be world-famous for 15 minutes."),
-    F("Which printing method did Warhol use for his portraits?", "silkscreen", ["woodcut", "etching", "lithography"], "Warhol used silkscreen printing to mass-produce images."),
+    F("Which printing method did Warhol use for his portraits?", "silkscreen", ["woodcut", "etching", "lithography"], "Andy Warhol used silkscreen printing to mass-produce images."),
   ]),
   T('hagia-sophia', 'Hagia Sophia', [
     F("In which city is Hagia Sophia?", "Istanbul", ["Athens", "Rome", "Cairo"], "Hagia Sophia stands in Istanbul."),
     F("What does Hagia Sophia mean in Greek?", "Holy Wisdom", ["Great Church", "Golden Dome", "Holy Light"], "Hagia Sophia means Holy Wisdom."),
-    F("Which emperor built Hagia Sophia in 537?", "Justinian", ["Constantine", "Theodosius", "Augustus"], "Emperor Justinian built it in 537."),
-    F("What did Hagia Sophia become after the Ottomans took the city in 1453?", "a mosque", ["a palace", "a fortress", "a library"], "In 1453, it was turned into a mosque."),
-    F("What did Hagia Sophia become in 1935?", "a museum", ["a school", "a palace", "a hospital"], "In 1935, it became a museum."),
-    F("What is its most famous architectural feature?", "the huge dome", ["the bell tower", "the spire", "the moat"], "Its walls hold up the huge dome that seems to float."),
+    F("Which emperor built Hagia Sophia in 537?", "Justinian", ["Constantine", "Theodosius", "Augustus"], "Byzantine Emperor Justinian built the current Hagia Sophia, completed in 537."),
+    F("What did Hagia Sophia become after the Ottomans took the city in 1453?", "a mosque", ["a palace", "a fortress", "a library"], "After the Ottomans took Constantinople in 1453, they converted Hagia Sophia into a mosque."),
+    F("What did Hagia Sophia become in 1935?", "a museum", ["a school", "a palace", "a hospital"], "Hagia Sophia became a museum in 1935."),
+    F("What is its most famous architectural feature?", "the huge dome", ["the bell tower", "the spire", "the moat"], "Hagia Sophia’s walls hold up the huge dome that seems to float."),
   ]),
   T('hoover-dam', 'The Hoover Dam', [
     F("Which river does the Hoover Dam hold back?", "Colorado River", ["Mississippi", "Columbia River", "Rio Grande"], "The Hoover Dam holds back the Colorado River."),
@@ -23,7 +23,7 @@ export default [
     F("Which reservoir did the dam create?", "Lake Mead", ["Lake Powell", "Lake Tahoe", "Lake Havasu"], "The dam created Lake Mead."),
     F("In which year was the Hoover Dam completed?", "1936", ["1916", "1956", "1976"], "The Hoover Dam was completed in 1936."),
     F("Which president is the dam named after?", "Herbert Hoover", ["Franklin Roosevelt", "Calvin Coolidge", "Woodrow Wilson"], "The dam is named after Herbert Hoover."),
-    F("What style decorates the Hoover Dam?", "Art Deco", ["Gothic", "Baroque", "Brutalist"], "The dam is decorated in Art Deco style."),
+    F("What style decorates the Hoover Dam?", "Art Deco", ["Gothic", "Baroque", "Brutalist"], "The Hoover Dam is decorated in Art Deco style."),
   ]),
   T('the-maya', 'The Maya', [
     F("In which region did the Maya live?", "Central America", ["South America", "North Africa", "Southeast Asia"], "The Maya lived in Central America and Mexico."),
@@ -36,9 +36,9 @@ export default [
   T('hummingbirds', 'Hummingbirds', [
     F("Which way can hummingbirds fly that other birds can't?", "backward", ["upside down only", "underwater", "sideways only"], "Hummingbirds can fly backward."),
     F("What do hummingbirds mainly drink?", "nectar", ["water only", "milk", "sap"], "Hummingbirds mainly drink nectar."),
-    F("What is the smallest bird in the world?", "bee hummingbird", ["wren", "sparrow", "kinglet"], "The bee hummingbird is the smallest bird."),
+    F("What is the smallest bird in the world?", "bee hummingbird", ["wren", "sparrow", "kinglet"], "The smallest bird in the world is bee hummingbird."),
     F("On which island does the bee hummingbird live?", "Cuba", ["Jamaica", "Hawaii", "Madagascar"], "The bee hummingbird lives in Cuba."),
-    F("Why do hummingbirds hum?", "fast wingbeats", ["they sing", "their throats", "their tails"], "Their fast wingbeats make the hum."),
+    F("Why do hummingbirds hum?", "fast wingbeats", ["they sing", "their throats", "their tails"], "Hummingbirds’ fast wingbeats make the hum."),
     F("What deep sleep-like state do hummingbirds enter at night?", "torpor", ["hibernation", "coma", "trance"], "At night they drop into torpor to save energy."),
   ]),
   T('dragons-myth', 'Dragons in Myth', [
@@ -55,6 +55,6 @@ export default [
     F("In which country was the diamond mined?", "India", ["South Africa", "Brazil", "Russia"], "The Hope Diamond was mined in India."),
     F("What is the Hope Diamond said to carry?", "a curse", ["a blessing", "a map", "a message"], "Legend says it carries a curse."),
     F("How did jeweler Harry Winston send the diamond to the Smithsonian?", "by regular mail", ["by armored car", "by plane", "in person"], "Harry Winston sent it by regular mail in 1958."),
-    F("What color does the diamond glow under ultraviolet light?", "red", ["green", "blue", "white"], "Under ultraviolet light, it glows red."),
+    F("What color does the diamond glow under ultraviolet light?", "red", ["green", "blue", "white"], "The Hope Diamond glows red after exposure to ultraviolet light."),
   ]),
 ];

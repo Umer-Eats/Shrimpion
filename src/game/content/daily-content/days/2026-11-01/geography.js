@@ -43,9 +43,9 @@ export default [
   ]),
   T('strait-of-gibraltar', 'The Strait of Gibraltar', [
     F("Which two continents does the Strait of Gibraltar divide?", "Europe and Africa", ["Europe and Asia", "Africa and Asia", "Asia and America"], "The Strait of Gibraltar divides Europe and Africa."),
-    F("Which sea does the Strait of Gibraltar connect to the Atlantic?", "Mediterranean Sea", ["Red Sea", "Black Sea", "North Sea"], "The strait links the Mediterranean Sea with the Atlantic Ocean."),
+    F("Which sea does the Strait of Gibraltar connect to the Atlantic?", "Mediterranean Sea", ["Red Sea", "Black Sea", "North Sea"], "The Strait of Gibraltar links the Mediterranean Sea with the Atlantic Ocean."),
     F("What did the ancient Greeks call the two headlands at the strait?", "Pillars of Hercules", ["Gates of Hades", "Horns of Atlas", "Teeth of Poseidon"], "The two headlands at the strait were known as the Pillars of Hercules."),
-    F("About how wide is the strait at its narrowest?", "14 kilometers", ["4 kilometers", "40 kilometers", "90 kilometers"], "At its narrowest the strait is about 14 kilometers wide."),
+    F("About how wide is the strait at its narrowest?", "14 kilometers", ["4 kilometers", "40 kilometers", "90 kilometers"], "The Strait of Gibraltar is about 14 kilometers wide at its narrowest point."),
     F("Gibraltar is named after which commander who landed there in 711?", "Tariq ibn Ziyad", ["Musa ibn Nusayr", "Abd al-Rahman", "Saladin"], "Gibraltar comes from Jabal Tariq, the mountain of Tariq ibn Ziyad, who landed there in 711."),
     F("Which Spanish city lies on the African shore of the strait?", "Ceuta", ["Tangier", "Tetouan", "Tarifa"], "Ceuta is a Spanish city on the African shore of the strait, facing Gibraltar."),
   ]),

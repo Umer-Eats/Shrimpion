@@ -54,7 +54,7 @@ export default {
       F('Which Grand Slam tournament is played on grass?', 'Wimbledon', ['French Open', 'US Open', 'Australian Open'],
         'Wimbledon is the only Grand Slam tournament played on grass.'),
       F('What is a tied score of 40–40 called?', 'deuce', ['advantage', 'let', 'tiebreak'],
-        'When a game is tied at 40–40, it’s called deuce.'),
+        "A tied tennis score of 40–40 is called deuce."),
       F('Which fruit is traditionally eaten with cream at Wimbledon?', 'strawberries', ['raspberries', 'peaches', 'cherries'],
         'Fans at Wimbledon eat strawberries and cream, a tradition dating back to 1877.'),
       F('By what other name is the French Open known?', 'Roland-Garros', ['Le Mans', 'Monte Carlo', 'Stade de France'],

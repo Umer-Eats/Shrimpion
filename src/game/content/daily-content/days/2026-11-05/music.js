@@ -3,7 +3,7 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('tchaikovsky', 'Pyotr Tchaikovsky', [
     F("Which Tchaikovsky ballet is a Christmas favorite?", "The Nutcracker", ["Giselle", "Coppélia", "The Firebird"], "The Nutcracker is a Christmas favorite."),
-    F("Which country was Tchaikovsky from?", "Russia", ["Poland", "Ukraine", "Austria"], "Tchaikovsky was from Russia."),
+    F("Which country was Tchaikovsky from?", "Russia", ["Poland", "Ukraine", "Austria"], "Pyotr Tchaikovsky was from Russia."),
     F("Which Tchaikovsky ballet features a princess turned into a swan?", "Swan Lake", ["Sleeping Beauty", "Giselle", "La Sylphide"], "In Swan Lake, Odette is turned into a swan."),
     F("Which overture ends with cannon fire?", "1812 Overture", ["Romeo and Juliet", "Capriccio Italien", "Marche Slave"], "The 1812 Overture ends with cannon fire and bells."),
     F("Which wealthy widow supported Tchaikovsky for 13 years without meeting him?", "Nadezhda von Meck", ["Catherine the Great", "Anna Pavlova", "Countess Tolstoy"], "Nadezhda von Meck supported him for 13 years, writing over a thousand letters."),

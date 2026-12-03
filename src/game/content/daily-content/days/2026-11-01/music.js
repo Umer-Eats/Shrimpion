@@ -11,7 +11,7 @@ export default [
   ]),
   T('queen', 'Queen', [
     F("Who was Queen's lead singer?", "Freddie Mercury", ["Roger Taylor", "Brian May", "John Deacon"], "Freddie Mercury was the flamboyant lead singer of Queen."),
-    F("Which 1975 single mixes ballad, opera and hard rock in about six minutes?", "Bohemian Rhapsody", ["We Are the Champions", "Killer Queen", "Somebody to Love"], "Bohemian Rhapsody mixes ballad, opera and hard rock in about six minutes."),
+    F("Which 1975 single mixes ballad, opera and hard rock in about six minutes?", "Bohemian Rhapsody", ["We Are the Champions", "Killer Queen", "Somebody to Love"], "The 1975 single Bohemian Rhapsody mixes ballad, opera and hard rock in about six minutes."),
     F("Which Queen song is built on a stomp-stomp-clap rhythm?", "We Will Rock You", ["Radio Ga Ga", "Under Pressure", "Another One Bites the Dust"], "We Will Rock You is built on a stomp-stomp-clap rhythm that whole stadiums join in."),
     F("Which Queen guitarist built his Red Special guitar with his father?", "Brian May", ["Roger Taylor", "John Deacon", "Mick Ronson"], "Brian May built his Red Special guitar with his father, partly from an old fireplace."),
     F("In which subject does Brian May hold a doctorate?", "astrophysics", ["chemistry", "geology", "mathematics"], "Brian May earned his PhD in astrophysics in 2007, decades after starting it."),
@@ -36,7 +36,7 @@ export default [
   T('woodstock', 'Woodstock', [
     F("In which year was the Woodstock festival held?", "1969", ["1967", "1971", "1973"], "The Woodstock festival took place in August 1969."),
     F("In which US state was Woodstock held?", "New York", ["New Jersey", "Pennsylvania", "Vermont"], "Woodstock was held on a dairy farm in Bethel, New York."),
-    F("Whose dairy farm hosted Woodstock?", "Max Yasgur", ["Michael Lang", "Artie Kornfeld", "Bill Graham"], "The festival took place on Max Yasgur's dairy farm."),
+    F("Whose dairy farm hosted Woodstock?", "Max Yasgur", ["Michael Lang", "Artie Kornfeld", "Bill Graham"], "The Woodstock festival took place on Max Yasgur’s dairy farm."),
     F("Who closed Woodstock with a searing Star-Spangled Banner?", "Jimi Hendrix", ["Carlos Santana", "Pete Townshend", "Jerry Garcia"], "Jimi Hendrix closed Woodstock on Monday morning with a searing Star-Spangled Banner."),
     F("Which singer-songwriter wrote the song Woodstock without attending?", "Joni Mitchell", ["Joan Baez", "Janis Joplin", "Judy Collins"], "Joni Mitchell wrote the song Woodstock after following the festival on TV instead of attending."),
     F("Which folk singer opened Woodstock, improvising the song Freedom?", "Richie Havens", ["Arlo Guthrie", "Country Joe McDonald", "Melanie"], "Richie Havens opened Woodstock and improvised the song Freedom to fill time."),

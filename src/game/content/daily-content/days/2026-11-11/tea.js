@@ -14,7 +14,7 @@ export default [
   T('chun-mee', 'Chun Mee', [
     F("What kind of tea is Chun Mee?", "green tea", ["black tea", "white tea", "oolong"], "Chun Mee is a green tea."),
     F("What does Chun Mee mean?", "precious eyebrows", ["spring rain", "golden needle", "jade leaf"], "Chun Mee means precious eyebrows."),
-    F("Why is it called precious eyebrows?", "curved leaf shape", ["its color", "its taste", "its smell"], "Its curved leaf shape looks like eyebrows."),
+    F("Why is it called precious eyebrows?", "curved leaf shape", ["its color", "its taste", "its smell"], "Chun Mee’s curved leaf shape looks like eyebrows."),
     F("Which country makes Chun Mee?", "China", ["Japan", "India", "Kenya"], "Chun Mee is made in China."),
     F("Which province mainly makes Chun Mee?", "Jiangxi", ["Yunnan", "Fujian", "Sichuan"], "Jiangxi province mainly makes Chun Mee."),
     F("Which part of the world imports much Chun Mee?", "North Africa", ["Scandinavia", "South America", "Australia"], "North Africa imports much Chun Mee."),
@@ -22,10 +22,10 @@ export default [
   T('lu-tong', "Lu Tong's Seven Bowls", [
     F("Who was Lu Tong?", "a Chinese poet", ["a Japanese monk", "an Indian king", "a British trader"], "Lu Tong was a Chinese poet."),
     F("In which dynasty did Lu Tong live?", "Tang", ["Song", "Ming", "Qing"], "Lu Tong lived in the Tang dynasty."),
-    F("How many bowls of tea does Lu Tong's poem describe?", "seven", ["three", "five", "ten"], "His poem describes seven bowls."),
+    F("How many bowls of tea does Lu Tong's poem describe?", "seven", ["three", "five", "ten"], "Lu Tong's Seven Bowls’ poem describes seven bowls."),
     F("What does the seventh bowl make him feel?", "a breeze under his arms", ["sleepy", "hungry", "sad"], "The seventh bowl makes a breeze under his arms."),
     F("What does the third bowl do to the poet?", "searches his mind", ["makes him dance", "cures his cold", "makes him sing"], "The third bowl searches his mind for words."),
-    F("What is Lu Tong's poem often called in English?", "Seven Bowls of Tea", ["Ode to Tea", "The Tea Song", "Bowl Poem"], "It is often called Seven Bowls of Tea."),
+    F("What is Lu Tong's poem often called in English?", "Seven Bowls of Tea", ["Ode to Tea", "The Tea Song", "Bowl Poem"], "Lu Tong's Seven Bowls is often called Seven Bowls of Tea."),
   ]),
   T('ochazuke', 'Ochazuke', [
     F("What is ochazuke?", "tea poured over rice", ["tea cake", "tea noodles", "tea soup only"], "Ochazuke is tea poured over rice."),

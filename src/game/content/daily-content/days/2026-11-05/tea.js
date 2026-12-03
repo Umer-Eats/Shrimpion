@@ -5,7 +5,7 @@ export default [
   ...lib('tea', 'silverneedle'),
   T('honeybush', 'Honeybush', [
     F("In which country does honeybush grow?", "South Africa", ["Australia", "Chile", "Kenya"], "Honeybush grows in South Africa."),
-    F("Why is honeybush called honeybush?", "honey-scented flowers", ["bees live in it", "it is sticky", "it is golden"], "It is named for its honey-scented flowers."),
+    F("Why is honeybush called honeybush?", "honey-scented flowers", ["bees live in it", "it is sticky", "it is golden"], "Honeybush is named for its honey-scented flowers."),
     F("Does honeybush contain caffeine?", "no", ["yes, lots", "yes, a little", "only when brewed long"], "Honeybush has no caffeine, so it suits bedtime."),
     F("Which plant genus is honeybush?", "Cyclopia", ["Aspalathus", "Camellia", "Ilex"], "Honeybush belongs to the genus Cyclopia."),
     F("Which nearby South African herbal tea is honeybush often compared with?", "rooibos", ["mate", "chamomile", "hibiscus"], "Honeybush is often compared with rooibos."),
@@ -21,9 +21,9 @@ export default [
   ]),
   T('murata-juko', 'Murata Jukō', [
     F("Murata Jukō is called the founder of which tradition?", "the tea ceremony", ["haiku", "bonsai", "Noh theater"], "Murata Jukō is called the founder of the tea ceremony."),
-    F("Which simple aesthetic did Jukō bring to tea?", "wabi", ["kawaii", "iki", "bling"], "Jukō brought the aesthetic of wabi to tea."),
-    F("Which Zen master did Jukō study with?", "Ikkyū", ["Dōgen", "Eisai", "Hakuin"], "Jukō studied Zen with the eccentric monk Ikkyū."),
-    F("In which century did Jukō live?", "15th", ["12th", "17th", "19th"], "Jukō lived in the 15th century."),
+    F("Which simple aesthetic did Jukō bring to tea?", "wabi", ["kawaii", "iki", "bling"], "Murata Jukō brought the aesthetic of wabi to tea."),
+    F("Which Zen master did Jukō study with?", "Ikkyū", ["Dōgen", "Eisai", "Hakuin"], "Murata Jukō studied Zen with the eccentric monk Ikkyū."),
+    F("In which century did Jukō live?", "15th", ["12th", "17th", "19th"], "Murata Jukō lived in the 15th century."),
     F("Which shogun did Jukō serve as tea master?", "Ashikaga Yoshimasa", ["Tokugawa Ieyasu", "Oda Nobunaga", "Minamoto Yoritomo"], "Jukō served as tea master to Ashikaga Yoshimasa."),
     F("How big was Jukō's ideal tearoom, in tatami mats?", "four and a half", ["two", "eight", "twelve"], "Jukō favored a tearoom of four and a half tatami mats."),
   ]),
@@ -31,8 +31,8 @@ export default [
     F("What color is Kashmiri noon chai?", "pink", ["green", "black", "blue"], "Kashmiri noon chai is famous for its pink color."),
     F("What does noon mean in Kashmiri?", "salt", ["midday", "milk", "pink"], "Noon means salt in Kashmiri."),
     F("Which ingredient helps turn the tea pink?", "baking soda", ["beetroot", "rose water", "food dye"], "A pinch of baking soda helps turn the tea pink."),
-    F("What is noon chai also called?", "sheer chai", ["masala chai", "kahwa", "teh tarik"], "Noon chai is also called sheer chai."),
-    F("What kind of pot is noon chai traditionally brewed in?", "samovar", ["kettle", "teapot", "yixing pot"], "Noon chai is traditionally brewed in a samovar."),
+    F("What is noon chai also called?", "sheer chai", ["masala chai", "kahwa", "teh tarik"], "Noon Kashmiri Noon Chai also is called sheer chai."),
+    F("What kind of pot is noon chai traditionally brewed in?", "samovar", ["kettle", "teapot", "yixing pot"], "Noon Kashmiri Noon Chai is traditionally brewed in a samovar."),
     F("Which other Kashmiri drink is green tea with saffron and almonds?", "kahwa", ["sulaimani", "lassi", "sherbet"], "The other famous brew, kahwa, is green tea with saffron and almonds."),
   ]),
   T('commutation-act', 'The Commutation Act', [

@@ -12,7 +12,7 @@ export default [
   T('colosseum', 'The Colosseum', [
     F("In which city is the Colosseum?", "Rome", ["Athens", "Naples", "Florence"], "The Colosseum stands in the heart of Rome."),
     F("Which fighters performed in the Colosseum?", "gladiators", ["samurai", "knights", "jousters"], "Crowds watched gladiators fight in the Colosseum."),
-    F("What was the Colosseum's original name?", "Flavian Amphitheatre", ["Circus Maximus", "Theatre of Pompey", "Nero's Arena"], "Its original name was the Flavian Amphitheatre, after the dynasty that built it."),
+    F("What was the Colosseum's original name?", "Flavian Amphitheatre", ["Circus Maximus", "Theatre of Pompey", "Nero's Arena"], "The Colosseum’s original name was the Flavian Amphitheatre, after the dynasty that built it."),
     F("About how many spectators could the Colosseum hold?", "50,000", ["5,000", "15,000", "250,000"], "The Colosseum held around 50,000 spectators."),
     F("What was the huge retractable awning over the seats called?", "velarium", ["tegula", "velum maximum", "pergola"], "Sailors rigged the velarium, a vast awning, to shade spectators."),
     F("What is the maze of tunnels under the arena floor called?", "hypogeum", ["catacomb", "cryptoporticus", "vomitorium"], "Animals and fighters waited in the hypogeum, a maze of tunnels under the floor."),
@@ -29,7 +29,7 @@ export default [
     F("On which date was Julius Caesar assassinated?", "the Ides of March", ["the Kalends of April", "New Year's Day", "the Nones of May"], "Caesar was stabbed to death on the Ides of March, 44 BC."),
     F("Which close friend was among Caesar's assassins?", "Brutus", ["Mark Antony", "Pompey", "Crassus"], "Caesar's friend Brutus was among the senators who stabbed him."),
     F("Which river did Caesar cross in 49 BC, starting a civil war?", "Rubicon", ["Tiber", "Po", "Rhine"], "By crossing the Rubicon with his army, Caesar started a civil war."),
-    F("Which Egyptian queen had a child with Caesar?", "Cleopatra", ["Nefertiti", "Hatshepsut", "Berenice"], "Cleopatra had a son with Caesar, called Caesarion."),
+    F("Which Egyptian queen had a child with Caesar?", "Cleopatra", ["Nefertiti", "Hatshepsut", "Berenice"], "Cleopatra had a son with Julius Caesar, called Caesarion."),
     F("Which three-word Latin phrase did Caesar use to report a quick victory?", "Veni, vidi, vici", ["Alea iacta est", "Et tu, Brute", "Carpe diem"], "After a swift win in 47 BC, Caesar reported Veni, vidi, vici: I came, I saw, I conquered."),
     F("Which calendar, the basis of ours, did Caesar introduce?", "Julian calendar", ["Gregorian calendar", "Roman lunar calendar", "Augustan calendar"], "Caesar introduced the Julian calendar in 46 BC, with a 365-day year and leap years."),
   ]),

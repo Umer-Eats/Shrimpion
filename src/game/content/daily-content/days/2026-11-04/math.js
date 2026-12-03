@@ -13,10 +13,10 @@ export default [
   ]),
   T('emmy-noether', 'Emmy Noether', [
     F("In which country was Emmy Noether born?", "Germany", ["Austria", "Hungary", "Poland"], "Emmy Noether was born in Germany in 1882."),
-    F("Which branch of math did Noether transform?", "abstract algebra", ["geometry", "statistics", "calculus"], "Noether transformed abstract algebra."),
-    F("Noether's theorem links symmetries in physics to what?", "conservation laws", ["black holes", "light speed", "gravity waves"], "Noether's theorem links symmetries to conservation laws."),
+    F("Which branch of math did Noether transform?", "abstract algebra", ["geometry", "statistics", "calculus"], "Emmy Noether transformed abstract algebra."),
+    F("Noether's theorem links symmetries in physics to what?", "conservation laws", ["black holes", "light speed", "gravity waves"], "Emmy Noether's theorem links symmetries to conservation laws."),
     F("Which physicist called her a creative mathematical genius?", "Albert Einstein", ["Niels Bohr", "Max Planck", "Werner Heisenberg"], "Albert Einstein called her a creative mathematical genius."),
-    F("At which university did Noether teach for years without pay?", "Göttingen", ["Berlin", "Munich", "Heidelberg"], "Noether lectured at Göttingen for years without pay."),
+    F("At which university did Noether teach for years without pay?", "Göttingen", ["Berlin", "Munich", "Heidelberg"], "Emmy Noether lectured at Göttingen for years without pay."),
     F("To which US college did Noether flee in 1933?", "Bryn Mawr", ["Princeton", "Harvard", "Vassar"], "Noether fled the Nazis in 1933 and taught at Bryn Mawr."),
   ]),
   T('fractals', 'Fractals', [
@@ -39,7 +39,7 @@ export default [
     F("How many colors are enough to color any map so neighbors differ?", "four", ["three", "five", "six"], "Any flat map can be colored with four colors so no neighbors match."),
     F("In which year was the four color theorem proved?", "1976", ["1852", "1931", "1999"], "The four color theorem was proved in 1976."),
     F("What helped prove the theorem, causing controversy?", "a computer", ["a calculator", "a slide rule", "an abacus"], "The 1976 proof relied on a computer checking many cases."),
-    F("Who first posed the problem in 1852 while coloring a map of England?", "Francis Guthrie", ["Augustus De Morgan", "Arthur Cayley", "Lewis Carroll"], "Francis Guthrie posed it while coloring the counties of England."),
+    F("Who first posed the problem in 1852 while coloring a map of England?", "Francis Guthrie", ["Augustus De Morgan", "Arthur Cayley", "Lewis Carroll"], "Francis Guthrie first posed the four-color problem in 1852 while coloring a map of England’s counties."),
     F("Which two mathematicians proved the theorem?", "Appel and Haken", ["Hardy and Littlewood", "Erdős and Rényi", "Cayley and Sylvester"], "The proof by Appel and Haken was completed at the University of Illinois."),
     F("What does the Illinois postmark celebrate?", "Four colors suffice", ["Math is beautiful", "Proof complete", "We did it"], "Illinois franked mail with the words Four colors suffice."),
   ]),

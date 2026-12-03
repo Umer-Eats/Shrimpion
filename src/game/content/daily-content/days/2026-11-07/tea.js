@@ -23,7 +23,7 @@ export default [
     F("In which city did Thomas Garway sell tea?", "London", ["Bristol", "Edinburgh", "Dublin"], "Thomas Garway sold tea in London."),
     F("In which year did Garway first advertise tea for sale?", "1657", ["1557", "1757", "1857"], "Garway first advertised tea in 1657."),
     F("What kind of shop did Garway run?", "coffee house", ["pub", "grocery", "pharmacy"], "Garway ran a coffee house."),
-    F("What did Garway's poster claim tea could cure?", "many illnesses", ["nothing", "only colds", "only headaches"], "His poster claimed tea cured many illnesses."),
+    F("What did Garway's poster claim tea could cure?", "many illnesses", ["nothing", "only colds", "only headaches"], "Thomas Garway's Coffee House's poster claimed tea cured many illnesses."),
     F("Which famous London coffee house became an insurance market?", "Lloyd's", ["Garraway's", "Twinings", "Button's"], "Lloyd's coffee house became an insurance market."),
     F("Which London street was Garway's coffee house near?", "Exchange Alley", ["Fleet Street", "Downing Street", "Baker Street"], "Garway's coffee house stood in Exchange Alley."),
   ]),
@@ -37,7 +37,7 @@ export default [
   ]),
   T('tea-caddies', 'Tea Caddies', [
     F("What is a tea caddy used for?", "storing tea", ["boiling water", "pouring tea", "drinking tea"], "A tea caddy is used for storing tea."),
-    F("Why did many tea caddies have locks?", "tea was expensive", ["to hide letters", "for safety", "for decoration"], "Because tea was expensive, many caddies had locks."),
+    F("Why did many tea caddies have locks?", "tea was expensive", ["to hide letters", "for safety", "for decoration"], "Because tea was expensive, many Tea Caddies had locks."),
     F("From which Malay word does caddy come?", "kati", ["teh", "cawan", "daun"], "The word caddy comes from kati, a Malay weight."),
     F("Who kept the key to the tea caddy in a grand house?", "the lady of the house", ["the butler", "the cook", "the maid"], "In grand houses, the lady of the house kept the key."),
     F("Why did many caddies have two compartments?", "green and black tea", ["sugar and salt", "hot and cold", "old and new"], "Two compartments held green and black tea."),

@@ -12,7 +12,7 @@ export default [
   T('scorsese', 'Martin Scorsese', [
     F("In which city was Martin Scorsese born?", "New York City", ["Chicago", "Boston", "Philadelphia"], "Martin Scorsese was born in New York City in 1942."),
     F("Which actor starred in Taxi Driver and Raging Bull?", "Robert De Niro", ["Al Pacino", "Harvey Keitel", "Joe Pesci"], "Robert De Niro starred in Taxi Driver and Raging Bull."),
-    F("Which Scorsese film finally won him Best Director in 2007?", "The Departed", ["Goodfellas", "Gangs of New York", "The Aviator"], "The Departed finally won Scorsese the Oscar for Best Director."),
+    F("Which Scorsese film finally won him Best Director in 2007?", "The Departed", ["Goodfellas", "Gangs of New York", "The Aviator"], "The Departed finally won Scorsese the Oscar for Best Director in 2007."),
     F("Which famous line does De Niro say to a mirror in Taxi Driver?", "You talkin' to me?", ["Are you looking at me?", "Say hello to my little friend", "Go ahead, make my day"], "Travis Bickle asks You talkin' to me? while staring into a mirror."),
     F("Which boxer is the subject of Raging Bull?", "Jake LaMotta", ["Rocky Graziano", "Rocky Marciano", "Sugar Ray Robinson"], "Raging Bull tells the story of the boxer Jake LaMotta."),
     F("Which longtime editor has cut nearly all of Scorsese's films?", "Thelma Schoonmaker", ["Walter Murch", "Dede Allen", "Verna Fields"], "Thelma Schoonmaker has edited nearly every Scorsese film since Raging Bull."),
@@ -51,7 +51,7 @@ export default [
   ]),
   T('technicolor', 'Technicolor', [
     F("What did Technicolor bring to films?", "color", ["sound", "3D", "widescreen"], "The process made Hollywood films burst into vivid color."),
-    F("Which 1939 film switches from sepia to Technicolor when Dorothy reaches Oz?", "The Wizard of Oz", ["Snow White", "Fantasia", "Gone with the Wind"], "The Wizard of Oz bursts into Technicolor when Dorothy opens the door to Oz."),
+    F("Which 1939 film switches from sepia to Technicolor when Dorothy reaches Oz?", "The Wizard of Oz", ["Snow White", "Fantasia", "Gone with the Wind"], "In the 1939 film The Wizard of Oz, the picture shifts from sepia to Technicolor as Dorothy enters Oz."),
     F("Which three colors did the classic three-strip Technicolor process record?", "red, green and blue", ["red, yellow and blue", "cyan, magenta and yellow", "black, white and red"], "The three-strip camera recorded red, green and blue on separate films."),
     F("Which Disney short was the first film in three-strip Technicolor?", "Flowers and Trees", ["Steamboat Willie", "The Three Little Pigs", "The Skeleton Dance"], "Disney's 1932 short Flowers and Trees was the first in three-strip Technicolor."),
     F("Which university gave the Tech in Technicolor its name?", "MIT", ["Caltech", "Stanford", "Georgia Tech"], "The Tech in Technicolor honors MIT, where two founders studied."),

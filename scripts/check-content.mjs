@@ -12,6 +12,8 @@ const warn = (msg) => {
 };
 
 const normalize = (text) => text.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const startsWithUnintroducedPronoun = (sentence) =>
+  /^(?:(?:in|on|at|after|before|during|by|from|for|to)\s+)?(?:he|she|it|they|his|her|its|their)(?![\p{L}\p{N}])/iu.test(sentence.trim());
 // Rotating categories (Tea, Math, Science, Literature) reuse topics across dates, so count each topic once.
 const ROTATING = new Set(['tea', 'math', 'science', 'literature']);
 const MIN_ROTATION_GAP_DAYS = 7;
@@ -25,6 +27,7 @@ for (const t of topics) {
   topicIds.add(t.key);
   if (t.facts.length !== 6) warn(`${t.key}: expected 6 facts, got ${t.facts.length}`);
   for (const f of t.facts) {
+    if (startsWithUnintroducedPronoun(f.f)) warn(`${f.id}: name the subject in the teaching sentence`);
     for (const [label, text, seen] of [['fact', f.f, facts], ['question', f.q, questions]]) {
       const key = normalize(text);
       if (!key) warn(`${f.id}: empty ${label}`);
@@ -83,6 +86,7 @@ for (const [date, lesson] of Object.entries(PROMPT_STUDY)) {
   const answers = new Set();
   for (const [index, { question, answer, sentence }] of lesson.cards.entries()) {
     const id = `${date} prompt study card ${index + 1}`;
+    if (startsWithUnintroducedPronoun(sentence)) warn(`${id}: name the subject in the teaching sentence`);
     for (const [label, text, seen] of [['sentence', sentence, facts], ['question', question, questions]]) {
       const key = normalize(text);
       if (!key) warn(`${id}: empty ${label}`);

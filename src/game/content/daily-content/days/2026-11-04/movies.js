@@ -3,7 +3,7 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('singin-in-the-rain', "Singin' in the Rain", [
     F("Who sings and dances with an umbrella in Singin' in the Rain?", "Gene Kelly", ["Fred Astaire", "Donald O'Connor", "Frank Sinatra"], "Gene Kelly sings and dances with an umbrella in the title number."),
-    F("Which change in Hollywood is the film about?", "silent films to sound", ["black and white to color", "studios to TV", "film to digital"], "The film is about Hollywood's shift from silent films to sound."),
+    F("Which change in Hollywood is the film about?", "silent films to sound", ["black and white to color", "studios to TV", "film to digital"], "Singin’ in the Rain is about Hollywood’s shift from silent films to sound."),
     F("Which actress played Kathy Selden?", "Debbie Reynolds", ["Judy Garland", "Cyd Charisse", "Doris Day"], "Debbie Reynolds played Kathy Selden at just 19."),
     F("Which song has Donald O'Connor running up walls?", "Make 'Em Laugh", ["Good Morning", "Moses Supposes", "Broadway Melody"], "Donald O'Connor runs up walls in Make 'Em Laugh."),
     F("Whose squeaky voice is the problem in the film?", "Lina Lamont", ["Kathy Selden", "Zelda Zanders", "Dora Bailey"], "Lina Lamont's squeaky voice is useless for talking pictures."),
@@ -12,7 +12,7 @@ export default [
   T('christopher-nolan', 'Christopher Nolan', [
     F("Which Nolan film is set in dreams within dreams?", "Inception", ["Interstellar", "Tenet", "Memento"], "Inception is set in dreams within dreams."),
     F("Which Nolan film follows astronauts through a wormhole?", "Interstellar", ["Gravity", "Sunshine", "Arrival"], "Interstellar follows astronauts through a wormhole near Saturn."),
-    F("Which 2023 Nolan film won Best Picture?", "Oppenheimer", ["Dunkirk", "Tenet", "Barbie"], "Oppenheimer won Best Picture and Best Director for Nolan."),
+    F("Which 2023 Nolan film won Best Picture?", "Oppenheimer", ["Dunkirk", "Tenet", "Barbie"], "The 2023 film Oppenheimer won Best Picture and Best Director for Christopher Nolan."),
     F("Which Nolan film is told largely in reverse order?", "Memento", ["Insomnia", "Following", "The Prestige"], "Memento is told largely in reverse to mirror its hero's memory loss."),
     F("Which film format does Nolan champion for its huge, sharp image?", "IMAX", ["Cinerama", "VistaVision", "Super 8"], "Nolan shoots much of his work on IMAX film cameras."),
     F("Which Nolan film is set during a 1940 evacuation?", "Dunkirk", ["Darkest Hour", "1917", "Atonement"], "Dunkirk tells of the 1940 evacuation from France."),
@@ -30,7 +30,7 @@ export default [
     F("What is Indiana Jones's job?", "archaeologist", ["geologist", "pilot", "detective"], "Indiana Jones is an archaeologist and professor."),
     F("Which animal is Indiana Jones afraid of?", "snakes", ["spiders", "rats", "bats"], "Indy hates snakes, as he declares in the Well of Souls."),
     F("Which biblical artifact is sought in Raiders of the Lost Ark?", "Ark of the Covenant", ["Holy Grail", "Spear of Destiny", "Ten Commandments"], "Raiders of the Lost Ark is a race for the Ark of the Covenant."),
-    F("Which actor played Indy's father in The Last Crusade?", "Sean Connery", ["Peter O'Toole", "Michael Caine", "Roger Moore"], "Sean Connery played Indy's father, Henry Jones Sr."),
+    F("Which actor played Indy's father in The Last Crusade?", "Sean Connery", ["Peter O'Toole", "Michael Caine", "Roger Moore"], "Sean Connery played Indy's father, Henry Indiana Jones Sr."),
     F("What is Indiana's real first name?", "Henry", ["James", "Walter", "Robert"], "Indiana is a nickname taken from the family dog; his real name is Henry."),
   ]),
   T('mcu', 'The Marvel Cinematic Universe', [
@@ -39,7 +39,7 @@ export default [
     F("Which purple villain collects the Infinity Stones?", "Thanos", ["Loki", "Ultron", "Kang"], "Thanos collects the Infinity Stones to wipe out half of all life."),
     F("Which hidden African nation does Black Panther rule?", "Wakanda", ["Genovia", "Latveria", "Zamunda"], "Black Panther rules the hidden nation of Wakanda."),
     F("Which actor plays Iron Man?", "Robert Downey Jr.", ["Chris Evans", "Chris Hemsworth", "Mark Ruffalo"], "Robert Downey Jr. plays Tony Stark, Iron Man."),
-    F("Which Marvel legend made cameo appearances in most MCU films until 2019?", "Stan Lee", ["Jack Kirby", "Steve Ditko", "Kevin Feige"], "Stan Lee made cameo appearances in most MCU films."),
+    F("Which Marvel legend made cameo appearances in most MCU films until 2019?", "Stan Lee", ["Jack Kirby", "Steve Ditko", "Kevin Feige"], "Stan Lee made cameo appearances in most MCU films until 2019."),
   ]),
   T('godzilla', 'Godzilla', [
     F("In which country was Godzilla created?", "Japan", ["USA", "South Korea", "China"], "Godzilla was created in Japan in 1954."),

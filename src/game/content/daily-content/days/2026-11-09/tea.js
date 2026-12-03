@@ -24,7 +24,7 @@ export default [
     F("About how many cups of tea could Johnson drink at once?", "about 25", ["about 2", "about 5", "about 100"], "Johnson could drink about 25 cups at once."),
     F("What did Johnson call himself?", "a hardened tea drinker", ["a coffee hater", "a gin lover", "a water man"], "Johnson called himself a hardened tea drinker."),
     F("Whose attack on tea did Johnson answer?", "Jonas Hanway", ["Samuel Pepys", "John Wesley", "Daniel Defoe"], "Johnson answered Jonas Hanway's attack on tea."),
-    F("Which friend wrote a famous biography of Johnson?", "James Boswell", ["Oliver Goldsmith", "Edmund Burke", "David Garrick"], "James Boswell wrote his biography."),
+    F("Which friend wrote a famous biography of Johnson?", "James Boswell", ["Oliver Goldsmith", "Edmund Burke", "David Garrick"], "James Boswell wrote a famous biography of Johnson."),
     F("What did Johnson say a man tired of London is tired of?", "life", ["tea", "work", "love"], "Johnson said a man tired of London is tired of life."),
   ]),
   T('tea-eggs', 'Tea Eggs', [
@@ -37,16 +37,16 @@ export default [
   ]),
   T('meissen', 'Meissen Porcelain', [
     F("In which country is Meissen?", "Germany", ["Austria", "France", "Italy"], "Meissen is in Germany."),
-    F("What was special about Meissen porcelain in 1710?", "first in Europe", ["cheapest", "largest", "oldest in the world"], "Meissen's porcelain was the first in Europe."),
+    F("What was special about Meissen porcelain in 1710?", "first in Europe", ["cheapest", "largest", "oldest in the world"], "Meissen's Meissen Porcelain was the first in Europe."),
     F("Which alchemist helped discover the porcelain secret?", "Johann Böttger", ["Paracelsus", "Isaac Newton", "Nicolas Flamel"], "Johann Böttger helped discover the secret."),
-    F("What is Meissen's famous mark?", "crossed swords", ["a crown", "a lion", "an eagle"], "Meissen's mark is crossed swords."),
+    F("What is Meissen's famous mark?", "crossed swords", ["a crown", "a lion", "an eagle"], "Meissen's famous mark is crossed swords."),
     F("Which ruler kept Böttger locked up to make gold?", "Augustus the Strong", ["Frederick the Great", "Peter the Great", "Charles V"], "Augustus the Strong locked Böttger up."),
     F("Which blue onion pattern is a Meissen classic?", "Zwiebelmuster", ["Willow", "Delft", "Imari"], "The Zwiebelmuster, or onion pattern, is a Meissen classic."),
   ]),
   T('azerbaijani-tea', 'Azerbaijani Tea', [
     F("What kind of glass is Azerbaijani tea served in?", "pear-shaped glass", ["mug", "teacup", "bowl"], "Azerbaijani tea is served in a pear-shaped glass."),
     F("What is often eaten with Azerbaijani tea instead of sugar in it?", "jam", ["bread", "cheese", "olives"], "People eat jam alongside their tea."),
-    F("What is the Azerbaijani tea house called?", "chaykhana", ["dacha", "kafe", "samovar"], "A tea house is a chaykhana."),
+    F("What is the Azerbaijani tea house called?", "chaykhana", ["dacha", "kafe", "samovar"], "The Azerbaijani tea house is called chaykhana."),
     F("Which region of Azerbaijan grows tea?", "Lankaran", ["Baku", "Ganja", "Shaki"], "Tea grows in the Lankaran region."),
     F("Which sea does Lankaran lie on?", "Caspian Sea", ["Black Sea", "Aral Sea", "Red Sea"], "Lankaran lies on the Caspian Sea."),
     F("What does serving tea mean in an Azerbaijani matchmaking visit?", "an answer", ["a greeting", "goodbye", "a gift"], "Sweet tea means yes; plain tea means no, as an answer."),

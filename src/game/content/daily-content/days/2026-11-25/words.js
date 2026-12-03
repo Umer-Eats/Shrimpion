@@ -22,8 +22,8 @@ export default [
     F("What is # often called in the US?", "pound sign", ["hash", "grid", "tic-tac"], "Americans call it the pound sign."),
     F("Who proposed the hashtag on Twitter in 2007?", "Chris Messina", ["Jack Dorsey", "Mark Zuckerberg", "Elon Musk"], "Chris Messina proposed it."),
     F("What is # called in music?", "sharp", ["flat", "natural", "rest"], "In music, # resembles a sharp."),
-    F("What is the technical name for #?", "octothorpe", ["asterisk", "ampersand", "pilcrow"], "Its technical name is octothorpe."),
-    F("Which Latin abbreviation for pound weight became #?", "lb", ["oz", "kg", "st"], "It grew from a crossed lb."),
+    F("What is the technical name for #?", "octothorpe", ["asterisk", "ampersand", "pilcrow"], "The Hashtag’s technical name is octothorpe."),
+    F("Which Latin abbreviation for pound weight became #?", "lb", ["oz", "kg", "st"], "The Hashtag grew from a crossed lb."),
   ]),
   T('cursive', 'Penmanship and Cursive', [
     F("What is joined-up handwriting called?", "cursive", ["print", "block", "italic"], "Joined writing is cursive."),
@@ -31,7 +31,7 @@ export default [
     F("Which US penmanship method dominated schools?", "Palmer Method", ["Spencer Method", "Zaner Method", "Bloom Method"], "The Palmer Method dominated."),
     F("Which signature is the biggest on the Declaration?", "John Hancock", ["Thomas Jefferson", "Ben Franklin", "John Adams"], "John Hancock signed biggest."),
     F("What is beautiful handwriting called?", "calligraphy", ["typography", "lithography", "cartography"], "Beautiful writing is calligraphy."),
-    F("What is the study of handwriting for personality?", "graphology", ["phrenology", "palmistry", "numerology"], "It is called graphology."),
+    F("What is the study of handwriting for personality?", "graphology", ["phrenology", "palmistry", "numerology"], "Penmanship and Cursive is called graphology."),
   ]),
   T('time-words', 'Time Words', [
     F("Which day is named after the Norse god Thor?", "Thursday", ["Tuesday", "Friday", "Wednesday"], "Thor gave us Thursday."),
@@ -55,6 +55,6 @@ export default [
     F("Which bird is reborn from its ashes?", "phoenix", ["roc", "thunderbird", "harpy"], "The phoenix is reborn."),
     F("Which serpent's gaze can kill?", "basilisk", ["hydra", "wyvern", "naga"], "The basilisk's gaze kills."),
     F("Which word for a goblin-like trickster is from Scandinavian folklore?", "troll", ["ogre", "imp", "elf"], "A troll comes from Scandinavia."),
-    F("Which nine-headed serpent did Hercules fight?", "Hydra", ["Medusa", "Cerberus", "Typhon"], "He fought the Hydra."),
+    F("Which nine-headed serpent did Hercules fight?", "Hydra", ["Medusa", "Cerberus", "Typhon"], "Mythical Creature Names fought the Hydra."),
   ]),
 ];

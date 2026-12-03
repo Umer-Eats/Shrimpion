@@ -47,7 +47,7 @@ export default [
     F("Ibn al-Haytham is best known for his work on what?", "optics", ["medicine", "astronomy", "algebra"], "Ibn al-Haytham is best known for his work on optics, the science of light and vision."),
     F("In which city did Ibn al-Haytham do much of his work under the Fatimids?", "Cairo", ["Baghdad", "Damascus", "Córdoba"], "Ibn al-Haytham did much of his work in Cairo under the Fatimid caliphate."),
     F("Ibn al-Haytham argued that we see because light does what?", "enters the eye", ["leaves the eye", "bends in air", "stops in the brain"], "Ibn al-Haytham argued that vision happens when light enters the eye, not when the eye sends out rays."),
-    F("Which darkened-room device did he use to show that light travels in straight lines?", "camera obscura", ["magic lantern", "periscope", "kaleidoscope"], "He used the camera obscura to show that light travels in straight lines."),
+    F("Which darkened-room device did he use to show that light travels in straight lines?", "camera obscura", ["magic lantern", "periscope", "kaleidoscope"], "Ibn al-Haytham used the camera obscura to show that light travels in straight lines."),
     F("In which modern country was Ibn al-Haytham born, around 965?", "Iraq", ["Egypt", "Iran", "Syria"], "Ibn al-Haytham was born in Basra, in modern Iraq, around 965."),
     F("By which Latinized name did medieval Europeans know Ibn al-Haytham?", "Alhazen", ["Avicenna", "Averroes", "Rhazes"], "Medieval Europeans knew Ibn al-Haytham as Alhazen."),
   ]),

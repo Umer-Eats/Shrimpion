@@ -11,10 +11,10 @@ export default [
   ]),
   T('michael-jordan', 'Michael Jordan', [
     F("For which team did Michael Jordan win six titles?", "Chicago Bulls", ["Boston Celtics", "Los Angeles Lakers", "Detroit Pistons"], "Michael Jordan won six titles with the Chicago Bulls."),
-    F("Which number did Jordan famously wear?", "23", ["33", "32", "45"], "Jordan famously wore number 23."),
+    F("Which number did Jordan famously wear?", "23", ["33", "32", "45"], "Michael Jordan famously wore number 23."),
     F("Which brand of shoes did Nike create for Jordan?", "Air Jordan", ["Air Max", "Air Force 1", "Cortez"], "Nike's Air Jordan line launched in 1985."),
-    F("Which other sport did Jordan briefly play professionally in 1994?", "baseball", ["golf", "football", "tennis"], "Jordan briefly played minor-league baseball in 1994."),
-    F("Which 1996 film paired Jordan with Bugs Bunny?", "Space Jam", ["Like Mike", "Air Bud", "Eddie"], "Jordan starred alongside Bugs Bunny in Space Jam."),
+    F("Which other sport did Jordan briefly play professionally in 1994?", "baseball", ["golf", "football", "tennis"], "Michael Jordan briefly played minor-league baseball in 1994."),
+    F("Which 1996 film paired Jordan with Bugs Bunny?", "Space Jam", ["Like Mike", "Air Bud", "Eddie"], "Michael Jordan starred alongside Bugs Bunny in the 1996 film Space Jam."),
     F("At which university did Jordan hit the title-winning shot as a freshman in 1982?", "North Carolina", ["Duke", "Kentucky", "Georgetown"], "As a freshman at North Carolina, Jordan hit the winning shot in the 1982 final."),
   ]),
   T('the-masters', 'The Masters', [
@@ -36,10 +36,10 @@ export default [
   T('jesse-owens', 'Jesse Owens', [
     F("At which Olympics did Jesse Owens win four gold medals?", "1936 Berlin", ["1932 Los Angeles", "1948 London", "1928 Amsterdam"], "Jesse Owens won four gold medals at the 1936 Berlin Olympics."),
     F("Which sport was Jesse Owens a star in?", "track and field", ["swimming", "boxing", "basketball"], "Jesse Owens was a star of track and field."),
-    F("Which dictator hoped the 1936 Games would show racial superiority?", "Adolf Hitler", ["Benito Mussolini", "Joseph Stalin", "Francisco Franco"], "Owens's wins undercut Adolf Hitler's racist propaganda."),
+    F("Which dictator hoped the 1936 Games would show racial superiority?", "Adolf Hitler", ["Benito Mussolini", "Joseph Stalin", "Francisco Franco"], "Jesse Owens’s wins at the 1936 Olympics undercut Adolf Hitler’s racist propaganda about racial superiority."),
     F("Which German long jumper befriended Owens and gave him advice?", "Luz Long", ["Carl Diem", "Max Schmeling", "Rudolf Harbig"], "The German long jumper Luz Long befriended Owens during the Games."),
     F("At which 1935 meet did Owens set three world records in 45 minutes?", "Big Ten Championships", ["AAU Championships", "Penn Relays", "NCAA Championships"], "At the 1935 Big Ten Championships, Owens set three world records in about 45 minutes."),
-    F("For which university did Owens compete?", "Ohio State", ["Michigan", "Illinois", "Wisconsin"], "Owens competed for Ohio State, nicknamed the Buckeye Bullet."),
+    F("For which university did Owens compete?", "Ohio State", ["Michigan", "Illinois", "Wisconsin"], "Jesse Owens competed for Ohio State, nicknamed the Buckeye Bullet."),
   ]),
   T('gymnastics', 'Gymnastics', [
     F("Which piece of apparatus is only 10 centimeters wide?", "balance beam", ["vault", "uneven bars", "floor"], "The balance beam is just 10 centimeters wide."),

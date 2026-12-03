@@ -3,7 +3,7 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('wagner', 'Richard Wagner', [
     F("Which country was Richard Wagner from?", "Germany", ["Austria", "Italy", "France"], "Richard Wagner was from Germany."),
-    F("What kind of music is Wagner famous for?", "opera", ["jazz", "ballet", "folk"], "Wagner is famous for opera."),
+    F("What kind of music is Wagner famous for?", "opera", ["jazz", "ballet", "folk"], "Richard Wagner is famous for opera."),
     F("Which piece is heard in Apocalypse Now's helicopter scene?", "Ride of the Valkyries", ["Bridal Chorus", "Tristan Prelude", "Pilgrims' Chorus"], "Ride of the Valkyries plays in Apocalypse Now."),
     F("Which Wagner tune is played at many weddings?", "Bridal Chorus", ["Wedding March", "Ode to Joy", "Canon in D"], "Wagner's Bridal Chorus is played at weddings."),
     F("How many operas make up The Ring cycle?", "four", ["two", "three", "five"], "The Ring cycle has four operas."),
@@ -22,7 +22,7 @@ export default [
     F("Which country is the tabla from?", "India", ["China", "Japan", "Egypt"], "The tabla is from India."),
     F("Which tabla master, Ustad Zakir Hussain, played with which fusion band?", "Shakti", ["Weather Report", "Santana", "Yes"], "Zakir Hussain played in the fusion band Shakti."),
     F("What are the spoken drum syllables called?", "bols", ["tals", "ragas", "swaras"], "Tabla players speak drum syllables called bols."),
-    F("What is the black spot on the tabla's head called?", "syahi", ["bindi", "chakra", "mandala"], "The black spot is called the syahi."),
+    F("What is the black spot on the tabla's head called?", "syahi", ["bindi", "chakra", "mandala"], "The black spot on the tabla's head is called syahi."),
     F("Which stringed instrument does the tabla often accompany?", "sitar", ["violin", "harp", "banjo"], "The tabla often accompanies the sitar."),
   ]),
   T('salsa', 'Salsa', [
@@ -30,7 +30,7 @@ export default [
     F("In which city did salsa music take shape in the 1960s?", "New York", ["Havana", "Miami", "San Juan"], "Salsa took shape in New York."),
     F("Which island's son music is the root of salsa?", "Cuba", ["Jamaica", "Haiti", "Trinidad"], "Cuban son is the root of salsa."),
     F("Who was called the Queen of Salsa?", "Celia Cruz", ["Gloria Estefan", "La Lupe", "Shakira"], "Celia Cruz was the Queen of Salsa."),
-    F("What was Celia Cruz's famous catchphrase?", "¡Azúcar!", ["¡Olé!", "¡Fuego!", "¡Vamos!"], "Celia Cruz's catchphrase was ¡Azúcar!"),
+    F("What was Celia Cruz's famous catchphrase?", "¡Azúcar!", ["¡Olé!", "¡Fuego!", "¡Vamos!"], "Celia Cruz's famous catchphrase was ¡Azúcar!."),
     F("Which record label made salsa famous?", "Fania Records", ["Motown", "Sun Records", "Blue Note"], "Fania Records made salsa famous."),
   ]),
   T('coachella', 'Coachella', [
@@ -46,8 +46,8 @@ export default [
     F("What was Billie Holiday's nickname?", "Lady Day", ["First Lady of Song", "Queen of Soul", "Empress"], "Billie Holiday was Lady Day."),
     F("Which song by Holiday protested lynching?", "Strange Fruit", ["God Bless the Child", "Summertime", "Lover Man"], "Strange Fruit protested lynching."),
     F("Which saxophonist gave Holiday her nickname?", "Lester Young", ["Charlie Parker", "John Coltrane", "Coleman Hawkins"], "Lester Young gave her the nickname."),
-    F("What flower did Holiday often wear in her hair?", "gardenia", ["rose", "lily", "orchid"], "Holiday often wore a gardenia."),
-    F("What was Billie Holiday's birth name?", "Eleanora Fagan", ["Eleanor Holiday", "Billie Fagan", "Sadie Harris"], "She was born Eleanora Fagan."),
+    F("What flower did Holiday often wear in her hair?", "gardenia", ["rose", "lily", "orchid"], "Billie Holiday often wore a gardenia."),
+    F("What was Billie Holiday's birth name?", "Eleanora Fagan", ["Eleanor Holiday", "Billie Fagan", "Sadie Harris"], "Billie Holiday was born Eleanora Fagan."),
   ]),
   T('synthesizers', 'Synthesizers', [
     F("What does a synthesizer make sounds with?", "electronics", ["strings", "pipes", "drums"], "A synthesizer makes sounds with electronics."),

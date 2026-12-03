@@ -45,10 +45,10 @@ export default [
   ]),
   T('hertz', 'Heinrich Hertz', [
     F("Which country was Heinrich Hertz from?", "Germany", ["Austria", "France", "Denmark"], "Heinrich Hertz was from Germany."),
-    F("What did Hertz prove existed in 1887?", "radio waves", ["X-rays", "atoms", "electrons"], "Hertz proved radio waves existed."),
-    F("What unit is named after Hertz?", "frequency", ["power", "force", "energy"], "The hertz is the unit of frequency."),
-    F("What does one hertz mean?", "one cycle per second", ["one meter", "one volt", "one watt"], "One hertz means one cycle per second."),
+    F("What did Hertz prove existed in 1887?", "radio waves", ["X-rays", "atoms", "electrons"], "Heinrich Hertz proved radio waves existed."),
+    F("What unit is named after Hertz?", "frequency", ["power", "force", "energy"], "The Heinrich Hertz is the unit of frequency."),
+    F("What does one hertz mean?", "one cycle per second", ["one meter", "one volt", "one watt"], "One Heinrich Hertz means one cycle per second."),
     F("What did Hertz say his discovery was useful for?", "nothing", ["radio", "TV", "phones"], "Hertz said it was of no use, really, nothing."),
-    F("Which effect where light knocks out electrons did Hertz notice?", "photoelectric effect", ["Doppler effect", "greenhouse effect", "Hall effect"], "Hertz first noticed the photoelectric effect."),
+    F("Which effect where light knocks out electrons did Hertz notice?", "photoelectric effect", ["Doppler effect", "greenhouse effect", "Hall effect"], "Heinrich Hertz first noticed the photoelectric effect."),
   ]),
 ];

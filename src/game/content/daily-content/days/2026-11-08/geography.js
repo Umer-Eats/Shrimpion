@@ -39,7 +39,7 @@ export default [
     F("Which striped marsupial from Tasmania is thought extinct?", "thylacine", ["numbat", "quoll", "bilby"], "The striped thylacine is thought extinct."),
     F("What is Tasmania's capital?", "Hobart", ["Launceston", "Darwin", "Perth"], "Hobart is Tasmania's capital."),
     F("Which Dutch explorer reached Tasmania in 1642?", "Abel Tasman", ["Willem Janszoon", "Dirk Hartog", "James Cook"], "Abel Tasman reached Tasmania in 1642."),
-    F("What was Tasmania called before 1856?", "Van Diemen's Land", ["New Holland", "Tasman Isle", "Southern Land"], "It was called Van Diemen's Land before 1856."),
+    F("What was Tasmania called before 1856?", "Van Diemen's Land", ["New Holland", "Tasman Isle", "Southern Land"], "Tasmania was called Van Diemen's Land before 1856."),
   ]),
   T('english-channel', 'The English Channel', [
     F("Which two countries does the English Channel separate?", "England and France", ["England and Ireland", "France and Spain", "England and Belgium"], "The Channel separates England and France."),

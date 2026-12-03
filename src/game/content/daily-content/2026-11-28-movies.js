@@ -31,7 +31,7 @@ export default [
     F("What is the name of the kingdom ruled by Lord Farquaad?", "Duloc", ["Far Far Away", "Corona", "Arendelle"], "Duloc is ruled by Lord Farquaad in the first film."),
     F("Who voices Donkey in the original English-language film?", "Eddie Murphy", ["Chris Rock", "Mike Myers", "John Lithgow"], "Eddie Murphy provides Donkey's voice."),
     F("What food does Shrek use to explain that ogres have layers?", "onions", ["cakes", "parfaits", "cabbages"], "Shrek compares ogres to onions while explaining that both have layers."),
-    F("Who wrote the picture book on which the first Shrek film is based?", "William Steig", ["Roald Dahl", "Maurice Sendak", "Chris Van Allsburg"], "The movie was adapted from a picture book by William Steig."),
+    F("Who wrote the picture book on which the first Shrek film is based?", "William Steig", ["Roald Dahl", "Maurice Sendak", "Chris Van Allsburg"], "The movie Shrek was adapted from a picture book by William Steig."),
   ]),
   T('et', 'E.T. the Extra-Terrestrial', [
     F("Who directed E.T. the Extra-Terrestrial?", "Steven Spielberg", ["Robert Zemeckis", "George Lucas", "James Cameron"], "Steven Spielberg directed the story of a stranded visitor from another planet."),

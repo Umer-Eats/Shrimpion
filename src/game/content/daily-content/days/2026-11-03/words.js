@@ -51,7 +51,7 @@ export default [
   ]),
   T('noah-webster', 'Noah Webster', [
     F("Noah Webster is famous for writing what?", "a dictionary", ["a constitution", "a novel", "an encyclopedia"], "Noah Webster is famous for compiling a dictionary of American English."),
-    F("Webster changed colour to which American spelling?", "color", ["colur", "culler", "colr"], "Webster dropped the u, so colour became color."),
+    F("Webster changed colour to which American spelling?", "color", ["colur", "culler", "colr"], "Noah Webster dropped the u, so colour became color."),
     F("In which year did Webster publish his great American dictionary?", "1828", ["1755", "1776", "1900"], "Webster published An American Dictionary of the English Language in 1828."),
     F("Which schoolbook by Webster was nicknamed the Blue-Backed Speller?", "American Spelling Book", ["New England Primer", "McGuffey Reader", "Common Sense"], "Webster's American Spelling Book, the Blue-Backed Speller, taught generations to read."),
     F("Which company bought the rights to Webster's dictionary after his death?", "Merriam", ["Oxford", "Collins", "Random House"], "George and Charles Merriam bought the rights after Webster died in 1843."),

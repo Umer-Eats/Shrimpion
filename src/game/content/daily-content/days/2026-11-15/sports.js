@@ -3,7 +3,7 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('davis-cup', 'The Davis Cup', [
     F("Which sport is the Davis Cup in?", "tennis", ["golf", "sailing", "cricket"], "The Davis Cup is a men's tennis team event."),
-    F("Who founded the Davis Cup?", "Dwight Davis", ["Arthur Ashe", "Billie Jean King", "Fred Perry"], "Dwight Davis founded it."),
+    F("Who founded the Davis Cup?", "Dwight Davis", ["Arthur Ashe", "Billie Jean King", "Fred Perry"], "Dwight Davis founded the Davis Cup."),
     F("In which year was the first Davis Cup held?", "1900", ["1850", "1920", "1950"], "The first Davis Cup was in 1900."),
     F("Which two nations played in the first final?", "USA and Britain", ["France and Spain", "Australia and Britain", "USA and France"], "The USA and Britain played the first final."),
     F("Which women's event is like the Davis Cup?", "Billie Jean King Cup", ["Fed Cup Classic", "Wightman Cup", "Hopman Cup"], "The women's equivalent is the Billie Jean King Cup."),
@@ -11,18 +11,18 @@ export default [
   ]),
   T('eddy-merckx', 'Eddy Merckx', [
     F("Which sport did Eddy Merckx dominate?", "cycling", ["running", "swimming", "tennis"], "Eddy Merckx dominated cycling."),
-    F("Which country is Merckx from?", "Belgium", ["France", "Netherlands", "Italy"], "Merckx is from Belgium."),
-    F("What was Merckx's nickname?", "The Cannibal", ["The Badger", "The Pirate", "The King"], "He was called The Cannibal."),
-    F("How many Tours de France did Merckx win?", "five", ["three", "seven", "ten"], "Merckx won five Tours."),
+    F("Which country is Merckx from?", "Belgium", ["France", "Netherlands", "Italy"], "Eddy Merckx is from Belgium."),
+    F("What was Merckx's nickname?", "The Cannibal", ["The Badger", "The Pirate", "The King"], "Eddy Merckx was called The Cannibal."),
+    F("How many Tours de France did Merckx win?", "five", ["three", "seven", "ten"], "Eddy Merckx won five Tours de France."),
     F("What jersey goes to the Tour de France leader?", "yellow", ["green", "polka dot", "white"], "The leader wears yellow."),
-    F("Which record did Merckx set in 1972 in Mexico City?", "the Hour record", ["the Mile record", "the sprint record", "the climb record"], "He set the Hour record in 1972."),
+    F("Which record did Merckx set in 1972 in Mexico City?", "the Hour record", ["the Mile record", "the sprint record", "the climb record"], "Eddy Merckx set the Hour record in 1972."),
   ]),
   T('boat-race', 'The Oxford and Cambridge Boat Race', [
     F("Which two universities race in the Boat Race?", "Oxford and Cambridge", ["Harvard and Yale", "Eton and Harrow", "Durham and York"], "Oxford and Cambridge race."),
     F("On which river is the Boat Race held?", "Thames", ["Cam", "Isis", "Severn"], "The race is on the Thames."),
     F("How many rowers are in each boat, plus a cox?", "eight", ["four", "six", "ten"], "Each boat has eight rowers."),
     F("What does the cox do?", "steers and shouts", ["rows hardest", "bails water", "keeps time on a drum"], "The cox steers and shouts commands."),
-    F("In which year was the first Boat Race held?", "1829", ["1729", "1899", "1929"], "The first race was in 1829."),
+    F("In which year was the first Boat Race held?", "1829", ["1729", "1899", "1929"], "The first Boat Race was held in 1829."),
     F("What color are Cambridge's blades?", "light blue", ["dark blue", "red", "green"], "Cambridge row in light blue."),
   ]),
   T('luge', 'Luge', [
@@ -36,10 +36,10 @@ export default [
   T('steffi-graf', 'Steffi Graf', [
     F("Which country did Steffi Graf play for?", "Germany", ["Austria", "Switzerland", "Sweden"], "Steffi Graf played for Germany."),
     F("What did Graf win in 1988 that no one else has?", "Golden Slam", ["Triple Crown", "Davis Cup", "Super Bowl"], "In 1988 she won the Golden Slam."),
-    F("How many Grand Slam singles titles did Graf win?", "22", ["12", "18", "24"], "Graf won 22 Grand Slam singles titles."),
-    F("Which tennis star did Graf marry?", "Andre Agassi", ["Pete Sampras", "Boris Becker", "Michael Chang"], "Graf married Andre Agassi."),
+    F("How many Grand Slam singles titles did Graf win?", "22", ["12", "18", "24"], "Steffi Graf won 22 Grand Slam singles titles."),
+    F("Which tennis star did Graf marry?", "Andre Agassi", ["Pete Sampras", "Boris Becker", "Michael Chang"], "Steffi Graf married Andre Agassi."),
     F("What was Graf's strongest shot?", "forehand", ["backhand", "lob", "drop shot"], "Graf's strongest shot was her forehand."),
-    F("What nickname did Graf's forehand earn her?", "Fräulein Forehand", ["Queen Steffi", "Iron Lady", "The Rocket"], "She was nicknamed Fräulein Forehand."),
+    F("What nickname did Graf's forehand earn her?", "Fräulein Forehand", ["Queen Steffi", "Iron Lady", "The Rocket"], "Steffi Graf was nicknamed Fräulein Forehand."),
   ]),
   T('pole-vault', 'The Pole Vault', [
     F("What do pole vaulters use to clear the bar?", "a pole", ["a rope", "a trampoline", "a ladder"], "Vaulters use a pole to clear the bar."),
@@ -52,7 +52,7 @@ export default [
   T('sepak-takraw', 'Sepak Takraw', [
     F("Which region is sepak takraw most popular in?", "Southeast Asia", ["South America", "Europe", "Africa"], "Sepak takraw is most popular in Southeast Asia."),
     F("Which body parts can players NOT use?", "hands", ["feet", "head", "knees"], "Players cannot use their hands."),
-    F("What sport is sepak takraw like, but with feet?", "volleyball", ["basketball", "tennis", "football"], "It is like volleyball played with feet."),
+    F("What sport is sepak takraw like, but with feet?", "volleyball", ["basketball", "tennis", "football"], "Sepak takraw is like volleyball played with feet."),
     F("What was the traditional ball made from?", "rattan", ["leather", "rubber", "plastic"], "The traditional ball was woven rattan."),
     F("How many players are on a sepak takraw side?", "three", ["two", "five", "six"], "Each side has three players."),
     F("What does sepak mean in Malay?", "kick", ["ball", "jump", "net"], "In Malay, sepak means kick."),

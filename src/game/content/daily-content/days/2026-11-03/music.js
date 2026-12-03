@@ -2,19 +2,19 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('vivaldi', 'Antonio Vivaldi', [
-    F("Which set of four violin concertos is Vivaldi's most famous work?", "The Four Seasons", ["The Planets", "Water Music", "The Nutcracker"], "Vivaldi's most famous work is The Four Seasons."),
+    F("Which set of four violin concertos is Vivaldi's most famous work?", "The Four Seasons", ["The Planets", "Water Music", "The Nutcracker"], "Antonio Vivaldi's most famous work is The Four Seasons."),
     F("In which city was Vivaldi born?", "Venice", ["Rome", "Naples", "Milan"], "Vivaldi was born in Venice in 1678."),
     F("Which instrument did Vivaldi play?", "violin", ["harpsichord", "flute", "cello"], "Vivaldi was a virtuoso on the violin."),
-    F("What was Vivaldi's nickname, after his hair?", "the Red Priest", ["the Fox", "the Flame", "the Copper Abbot"], "Ordained as a priest, he was nicknamed the Red Priest for his red hair."),
+    F("What was Vivaldi's nickname, after his hair?", "the Red Priest", ["the Fox", "the Flame", "the Copper Abbot"], "Antonio Vivaldi was an ordained priest whose red hair earned him the nickname the Red Priest."),
     F("At which Venetian orphanage did Vivaldi teach music?", "Ospedale della Pietà", ["Scuola Grande", "La Fenice", "San Marco"], "Vivaldi taught the girls of the Ospedale della Pietà, an orphanage."),
-    F("In which city did Vivaldi die poor in 1741?", "Vienna", ["Venice", "Prague", "Paris"], "Vivaldi died poor in Vienna in 1741."),
+    F("In which city did Vivaldi die poor in 1741?", "Vienna", ["Venice", "Prague", "Paris"], "Antonio Vivaldi died poor in Vienna in 1741."),
   ]),
   T('abba', 'ABBA', [
     F("From which country is ABBA?", "Sweden", ["Norway", "Denmark", "Finland"], "ABBA is from Sweden."),
     F("With which song did ABBA win Eurovision in 1974?", "Waterloo", ["Dancing Queen", "Mamma Mia", "SOS"], "ABBA won Eurovision in 1974 with Waterloo."),
     F("How was the name ABBA formed?", "members' initials", ["a Swedish word", "a fish brand", "a city name"], "The name comes from the members' initials: Agnetha, Björn, Benny and Anni-Frid."),
     F("Which stage musical is built around ABBA songs?", "Mamma Mia!", ["Chess", "Waterloo!", "Thank You for the Music"], "The musical Mamma Mia! is built around ABBA songs."),
-    F("Which 2022 virtual concert features digital ABBA avatars?", "ABBA Voyage", ["ABBA Gold", "ABBA Live", "ABBAtars"], "ABBA Voyage features digital avatars of the band in London."),
+    F("Which 2022 virtual concert features digital ABBA avatars?", "ABBA Voyage", ["ABBA Gold", "ABBA Live", "ABBAtars"], "ABBA Voyage opened in London in 2022, featuring digital avatars of the band."),
     F("Which canned fish company shared the ABBA name in Sweden?", "Abba Seafood", ["Ikea Fish", "Bonnier Fisk", "Göteborg Can"], "The band had to ask the canned fish company Abba Seafood for permission to use the name."),
   ]),
   T('ukulele', 'The Ukulele', [
@@ -31,7 +31,7 @@ export default [
     F("Which Marley song tells listeners not to worry about a thing?", "Three Little Birds", ["One Love", "Jamming", "Redemption Song"], "Three Little Birds promises that every little thing gonna be all right."),
     F("Which spiritual movement did Marley follow?", "Rastafari", ["Sufism", "Santería", "Vodou"], "Marley was a devoted follower of Rastafari."),
     F("Which earlier fast Jamaican style led to reggae?", "ska", ["calypso", "salsa", "zouk"], "Reggae grew out of ska and rocksteady."),
-    F("In 1978, Marley joined the hands of which two rival politicians on stage?", "Manley and Seaga", ["Bustamante and Manley", "Patterson and Golding", "Seaga and Golding"], "At the One Love Peace Concert, Marley joined the hands of rivals Manley and Seaga, Jamaica's two party leaders."),
+    F("In 1978, Marley joined the hands of which two rival politicians on stage?", "Manley and Seaga", ["Bustamante and Manley", "Patterson and Golding", "Seaga and Golding"], "At the 1978 One Love Peace Concert, Bob Marley joined the hands of Jamaica’s rival party leaders Manley and Seaga."),
   ]),
   T('eurovision', 'The Eurovision Song Contest', [
     F("What kind of contest is Eurovision?", "song contest", ["dance contest", "talent show", "film festival"], "Eurovision is an international song contest."),
@@ -43,9 +43,9 @@ export default [
   ]),
   T('whitney-houston', 'Whitney Houston', [
     F("Which Dolly Parton song did Whitney Houston turn into a huge hit?", "I Will Always Love You", ["Jolene", "9 to 5", "Islands in the Stream"], "Whitney's version of I Will Always Love You was a huge hit in 1992."),
-    F("In which 1992 film did Houston star with Kevin Costner?", "The Bodyguard", ["Waiting to Exhale", "The Preacher's Wife", "Sparkle"], "Houston starred with Kevin Costner in The Bodyguard."),
+    F("In which 1992 film did Houston star with Kevin Costner?", "The Bodyguard", ["Waiting to Exhale", "The Preacher's Wife", "Sparkle"], "Whitney Houston starred with Kevin Costner in the 1992 film The Bodyguard."),
     F("What was Whitney Houston's nickname?", "The Voice", ["The Diva", "Queen of Soul", "The Songbird"], "Whitney Houston was nicknamed The Voice."),
-    F("Which singer was Whitney's mother?", "Cissy Houston", ["Dionne Warwick", "Aretha Franklin", "Gladys Knight"], "Her mother, Cissy Houston, was a gospel and soul singer."),
+    F("Which singer was Whitney's mother?", "Cissy Houston", ["Dionne Warwick", "Aretha Franklin", "Gladys Knight"], "Whitney Houston’s mother, Cissy Houston, was a gospel and soul singer."),
     F("Whose 1991 Super Bowl performance of the national anthem became a chart hit?", "Whitney Houston", ["Mariah Carey", "Diana Ross", "Beyoncé"], "Whitney Houston's 1991 Super Bowl anthem became a chart hit."),
     F("How many consecutive US number-one singles did Houston score, a record?", "seven", ["four", "five", "nine"], "Houston scored seven consecutive US number-one singles, a record."),
   ]),

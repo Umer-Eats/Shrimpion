@@ -151,7 +151,7 @@ export default [
   ]),
   V('houkui', 'Taiping Houkui', 'green', 'China', 'Anhui', [
     F('Houkui means what?', 'Monkey Chief', ['Tiger Claw', 'Cloud Dragon', 'River King'],
-      'Houkui means “Monkey Chief”.'),
+      "Taiping Houkui means “Monkey Chief”."),
     F('Taiping Houkui’s long leaves are pressed flat between what?', 'mesh screens', ['hot stones', 'wooden boards', 'steel rollers'],
       'Taiping Houkui’s long leaves are pressed flat between mesh screens.'),
     F('Taiping Houkui won a gold medal at a world’s fair in which year?', '1915', ['1851', '1889', '1937'],

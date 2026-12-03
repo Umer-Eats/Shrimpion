@@ -8,7 +8,7 @@ export default [
     F("Chamomile looks most like which small flower?", "daisy", ["rose", "tulip", "lily"], "Chamomile's white petals and yellow center look like a small daisy."),
     F("What is chamomile tea best known for helping with?", "sleep", ["energy", "focus", "appetite"], "Chamomile tea is a traditional bedtime drink, popular as an aid to sleep."),
     F("What does the name chamomile mean in Greek?", "earth apple", ["sun flower", "white star", "sleep herb"], "Chamomile comes from Greek words meaning earth apple, after its apple-like scent."),
-    F("Which Beatrix Potter rabbit is given chamomile tea after a fright?", "Peter Rabbit", ["Benjamin Bunny", "Flopsy", "Cottontail"], "After his adventure, Peter Rabbit is put to bed with a dose of chamomile tea."),
+    F("Which Beatrix Potter rabbit is given chamomile tea after a fright?", "Peter Rabbit", ["Benjamin Bunny", "Flopsy", "Cottontail"], "After chamomile’s adventure, Peter Rabbit is put to bed with a dose of chamomile tea."),
     F("Which blue oil gives chamomile essential oil its color?", "chamazulene", ["azulene blue", "bisabolol", "apigenin"], "Chamomile oil gets its deep blue color from chamazulene."),
   ]),
   T('shincha', 'Shincha', [

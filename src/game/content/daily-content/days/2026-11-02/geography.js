@@ -38,7 +38,7 @@ export default [
     F("Which European country is Greenland part of?", "Denmark", ["Norway", "Iceland", "Sweden"], "Greenland is an autonomous territory within the Kingdom of Denmark."),
     F("What is the capital of Greenland?", "Nuuk", ["Reykjavik", "Ilulissat", "Tórshavn"], "Nuuk is the capital of Greenland."),
     F("About how much of the island is covered by its ice sheet?", "about 80 percent", ["about 30 percent", "about 50 percent", "all of it"], "An ice sheet covers about 80 percent of the island."),
-    F("Which Viking reportedly gave Greenland its appealing name to attract settlers?", "Erik the Red", ["Leif Erikson", "Ingólfr Arnarson", "Bjarni Herjólfsson"], "Erik the Red reportedly named it Greenland to attract settlers."),
+    F("Which Viking reportedly gave Greenland its appealing name to attract settlers?", "Erik the Red", ["Leif Erikson", "Ingólfr Arnarson", "Bjarni Herjólfsson"], "Erik the Red reportedly gave Greenland its appealing name to attract settlers."),
     F("What do Greenlanders call their island in their own language?", "Kalaallit Nunaat", ["Inuit Nuna", "Sermersuaq", "Qaanaaq"], "In Greenlandic, the island is called Kalaallit Nunaat, land of the Greenlanders."),
   ]),
   T('dead-sea', 'The Dead Sea', [

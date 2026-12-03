@@ -11,7 +11,7 @@ export default [
   ]),
   T('serena-williams', 'Serena Williams', [
     F("Which sport did Serena Williams play?", "tennis", ["golf", "volleyball", "badminton"], "Serena Williams is one of the greatest players in tennis history."),
-    F("What is the name of Serena's older sister, also a tennis champion?", "Venus", ["Diana", "Athena", "Victoria"], "Her older sister Venus is also a multiple Grand Slam champion."),
+    F("What is the name of Serena's older sister, also a tennis champion?", "Venus", ["Diana", "Athena", "Victoria"], "Serena Williams’ older sister Venus is also a multiple Grand Slam champion."),
     F("How many Grand Slam singles titles did Serena win?", "23", ["18", "20", "24"], "Serena won 23 Grand Slam singles titles, the most in the Open Era."),
     F("In which Los Angeles area city did Serena learn to play on public courts?", "Compton", ["Malibu", "Pasadena", "Santa Monica"], "Serena and Venus learned the game on public courts in Compton, California."),
     F("Holding all four major titles at once in 2002–03 was nicknamed what?", "the Serena Slam", ["the Golden Slam", "the Williams Sweep", "the Calendar Slam"], "Holding all four major titles at once in 2002–03 was nicknamed the Serena Slam."),
@@ -43,7 +43,7 @@ export default [
   ]),
   T('swimming', 'Competitive Swimming', [
     F("Which is usually the fastest swimming stroke?", "freestyle", ["butterfly", "backstroke", "breaststroke"], "Swimmers almost always choose front crawl in freestyle races, the fastest stroke."),
-    F("How long is an Olympic swimming pool?", "50 meters", ["25 meters", "100 meters", "75 meters"], "An Olympic swimming pool is 50 meters long."),
+    F("How long is an Olympic swimming pool?", "50 meters", ["25 meters", "100 meters", "75 meters"], "An Olympic Competitive Swimming pool is 50 meters long."),
     F("Which American swimmer won eight gold medals at the 2008 Beijing Olympics?", "Michael Phelps", ["Mark Spitz", "Ryan Lochte", "Ian Thorpe"], "Michael Phelps won eight gold medals at the 2008 Beijing Olympics."),
     F("Which stroke was developed from breaststroke in the 1930s?", "butterfly", ["backstroke", "sidestroke", "front crawl"], "The butterfly stroke grew out of breaststroke in the 1930s."),
     F("In a medley relay, which stroke is swum first?", "backstroke", ["butterfly", "breaststroke", "freestyle"], "A medley relay opens with backstroke, because it starts in the water."),

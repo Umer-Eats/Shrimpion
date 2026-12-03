@@ -22,7 +22,7 @@ export default [
     F("Who created Esperanto?", "L. L. Zamenhof", ["J. R. R. Tolkien", "Noah Webster", "Ludwig Wittgenstein"], "L. L. Zamenhof created Esperanto."),
     F("In which year was Esperanto first published?", "1887", ["1787", "1937", "1967"], "Esperanto was first published in 1887."),
     F("What does Esperanto mean?", "one who hopes", ["world speech", "new tongue", "peace"], "Esperanto means one who hopes."),
-    F("What was Zamenhof's goal for Esperanto?", "a shared second language", ["replace English", "secret code", "a religion"], "He wanted a shared second language for all."),
+    F("What was Zamenhof's goal for Esperanto?", "a shared second language", ["replace English", "secret code", "a religion"], "Esperanto wanted a shared second language for all."),
     F("What color is the Esperanto flag's star?", "green", ["red", "blue", "gold"], "The Esperanto flag has a green star."),
   ]),
   T('phoenician-alphabet', 'The Phoenician Alphabet', [
@@ -44,7 +44,7 @@ export default [
   T('emoji', 'Emoji', [
     F("In which country were emoji invented?", "Japan", ["USA", "China", "Korea"], "Emoji were invented in Japan."),
     F("What does emoji mean in Japanese?", "picture character", ["happy face", "small icon", "feeling word"], "Emoji means picture character."),
-    F("Who designed the first popular emoji set in 1999?", "Shigetaka Kurita", ["Steve Jobs", "Hideo Kojima", "Satoshi Tajiri"], "Shigetaka Kurita designed the first popular set."),
+    F("Who designed the first popular emoji set in 1999?", "Shigetaka Kurita", ["Steve Jobs", "Hideo Kojima", "Satoshi Tajiri"], "Shigetaka Kurita designed the first popular emoji set in 1999."),
     F("Which emoji did Oxford Dictionaries name Word of the Year in 2015?", "Face with Tears of Joy", ["Red Heart", "Thumbs Up", "Smiling Face"], "Face with Tears of Joy was the 2015 Word of the Year."),
     F("Which museum added the first emoji to its collection?", "MoMA", ["the Louvre", "the Tate", "the Met"], "MoMA added the first emoji set in 2016."),
     F("Which group approves new emoji?", "Unicode Consortium", ["Apple", "Google", "the UN"], "The Unicode Consortium approves new emoji."),
@@ -55,6 +55,6 @@ export default [
     F("What does alibi mean in Latin?", "elsewhere", ["innocent", "witness", "proof"], "Alibi is Latin for elsewhere."),
     F("What does subpoena mean?", "under penalty", ["by order", "in court", "under oath"], "Subpoena means under penalty."),
     F("What does affidavit mean?", "he has sworn", ["he has signed", "he has paid", "he has seen"], "Affidavit means he has sworn."),
-    F("What does the phrase in loco parentis mean?", "in place of a parent", ["in the courtroom", "in good faith", "in the act"], "In loco parentis means in place of a parent."),
+    F("What does the phrase in loco parentis mean?", "in place of a parent", ["in the courtroom", "in good faith", "in the act"], "The phrase in loco parentis means in place of a parent."),
   ]),
 ];

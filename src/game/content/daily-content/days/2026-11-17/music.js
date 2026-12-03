@@ -3,11 +3,11 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('duke-ellington', 'Duke Ellington', [
     F("Which kind of music did Duke Ellington lead a band in?", "jazz", ["opera", "country", "blues rock"], "Duke Ellington led a jazz big band."),
-    F("Which Harlem nightclub made Ellington's band famous?", "Cotton Club", ["Apollo", "Savoy", "Birdland"], "They became stars at the Cotton Club."),
+    F("Which Harlem nightclub made Ellington's band famous?", "Cotton Club", ["Apollo", "Savoy", "Birdland"], "Duke Ellington became stars at the Cotton Club."),
     F("Which Ellington theme says to take a train?", "Take the A Train", ["Mood Indigo", "Caravan", "Satin Doll"], "Take the A Train became his theme."),
     F("Who wrote Take the A Train for Ellington's band?", "Billy Strayhorn", ["Johnny Hodges", "Count Basie", "Cab Calloway"], "Billy Strayhorn wrote it."),
-    F("Which instrument did Ellington play?", "piano", ["trumpet", "saxophone", "drums"], "Ellington played piano."),
-    F("Which Ellington song says it don't mean a thing?", "It Don't Mean a Thing", ["Sophisticated Lady", "In a Sentimental Mood", "Solitude"], "It Don't Mean a Thing has that swing."),
+    F("Which instrument did Ellington play?", "piano", ["trumpet", "saxophone", "drums"], "Duke Ellington played piano."),
+    F("Which Ellington song says it don't mean a thing?", "It Don't Mean a Thing", ["Sophisticated Lady", "In a Sentimental Mood", "Solitude"], "The Duke Ellington song It Don't Mean a Thing includes the line “if it ain't got that swing.”"),
   ]),
   T('the-police', 'The Police', [
     F("Who was the singer and bassist of The Police?", "Sting", ["Bono", "Phil Collins", "Peter Gabriel"], "Sting sang and played bass."),
@@ -15,15 +15,15 @@ export default [
     F("Which Police song sends an SOS to the world?", "Message in a Bottle", ["Roxanne", "Walking on the Moon", "So Lonely"], "Message in a Bottle sends an SOS."),
     F("Which Police hit is often mistaken for a love song?", "Every Breath You Take", ["Roxanne", "King of Pain", "Spirits"], "Every Breath You Take is about obsession."),
     F("Which Police drummer later scored films?", "Stewart Copeland", ["Andy Summers", "Phil Collins", "Ringo Starr"], "Stewart Copeland became a film composer."),
-    F("Which genre did The Police mix with rock?", "reggae", ["jazz", "country", "polka"], "They mixed rock with reggae."),
+    F("Which genre did The Police mix with rock?", "reggae", ["jazz", "country", "polka"], "The Police mixed rock with reggae."),
   ]),
   T('erhu', 'The Erhu', [
     F("Which country is the erhu from?", "China", ["Japan", "India", "Vietnam"], "The erhu is from China."),
     F("How many strings does an erhu have?", "two", ["one", "four", "six"], "An erhu has two strings."),
-    F("How is the erhu played?", "with a bow", ["by plucking", "by striking", "by blowing"], "It is played with a bow."),
+    F("How is the erhu played?", "with a bow", ["by plucking", "by striking", "by blowing"], "The Erhu is played with a bow."),
     F("Where does the erhu's bow hair sit?", "between the strings", ["above the strings", "under the body", "on the neck"], "The hair passes between the strings."),
     F("What skin covers the erhu's sound box?", "python skin", ["cow skin", "goat skin", "paper"], "Traditionally, python skin covers it."),
-    F("What English nickname does the erhu have?", "Chinese violin", ["Chinese guitar", "Chinese harp", "Chinese flute"], "It is called the Chinese violin."),
+    F("What English nickname does the erhu have?", "Chinese violin", ["Chinese guitar", "Chinese harp", "Chinese flute"], "The Erhu is called the Chinese violin."),
   ]),
   T('tango', 'Tango', [
     F("Which city is tango most linked to?", "Buenos Aires", ["Madrid", "Havana", "Lisbon"], "Tango was born in Buenos Aires."),
@@ -42,11 +42,11 @@ export default [
     F("Which Sun song is often called the first rock and roll record?", "Rocket 88", ["Hound Dog", "Blue Suede Shoes", "Tutti Frutti"], "Many call Rocket 88 the first."),
   ]),
   T('janis-joplin', 'Janis Joplin', [
-    F("Which US state was Janis Joplin from?", "Texas", ["California", "Ohio", "Georgia"], "Joplin was from Texas."),
+    F("Which US state was Janis Joplin from?", "Texas", ["California", "Ohio", "Georgia"], "Janis Joplin was from Texas."),
     F("Which Kris Kristofferson song became Joplin's only number one?", "Me and Bobby McGee", ["Piece of My Heart", "Cry Baby", "Ball and Chain"], "Me and Bobby McGee went to number one."),
-    F("Which 1969 festival did Joplin play?", "Woodstock", ["Glastonbury", "Coachella", "Live Aid"], "Joplin played Woodstock."),
-    F("Which song asks the Lord for a Mercedes Benz?", "Mercedes Benz", ["Cry Baby", "Summertime", "Move Over"], "Joplin sang Mercedes Benz a cappella."),
-    F("At what age did Joplin die?", "27", ["24", "30", "33"], "She died at 27."),
+    F("Which 1969 festival did Joplin play?", "Woodstock", ["Glastonbury", "Coachella", "Live Aid"], "Janis Joplin played Woodstock."),
+    F("Which song asks the Lord for a Mercedes Benz?", "Mercedes Benz", ["Cry Baby", "Summertime", "Move Over"], "Janis Joplin sang Mercedes Benz a cappella."),
+    F("At what age did Joplin die?", "27", ["24", "30", "33"], "Janis Joplin died at 27."),
     F("Which band backed Joplin early on?", "Big Brother", ["The Doors", "Jefferson Airplane", "The Band"], "Big Brother and the Holding Company backed her."),
   ]),
   T('leitmotif', 'The Leitmotif', [

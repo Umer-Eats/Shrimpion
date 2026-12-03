@@ -20,14 +20,14 @@ export default [
   T('indo-european', 'The Indo-European Family', [
     F("Which huge language family includes English and Hindi?", "Indo-European", ["Afro-Asiatic", "Uralic", "Sino-Tibetan"], "English and Hindi are Indo-European."),
     F("Which British judge noticed Sanskrit's link to Greek and Latin in 1786?", "William Jones", ["Samuel Johnson", "Max Müller", "Jacob Grimm"], "William Jones noticed the link."),
-    F("What is the reconstructed ancestor language called?", "Proto-Indo-European", ["Old Sanskrit", "Ur-Latin", "Babylonian"], "The ancestor is Proto-Indo-European."),
+    F("What is the reconstructed ancestor language called?", "Proto-Indo-European", ["Old Sanskrit", "Ur-Latin", "Babylonian"], "The reconstructed ancestor language is called Proto-Indo-European."),
     F("Which ancient Indian language is a key member?", "Sanskrit", ["Tamil", "Telugu", "Pali only"], "Sanskrit is a key member."),
     F("Which European language is NOT Indo-European?", "Basque", ["Greek", "Welsh", "Polish"], "Basque is unrelated to its neighbors."),
     F("Latin pater is a cousin of which English family word?", "father", ["mother", "brother", "son"], "Latin pater and English father are cousins."),
   ]),
   T('grimms-law', "Grimm's Law", [
     F("Which famous fairy-tale brother described Grimm's Law?", "Jacob Grimm", ["Wilhelm Grimm", "Hans Andersen", "Charles Perrault"], "Jacob Grimm described it."),
-    F("Which language family's sound shifts does Grimm's Law explain?", "Germanic", ["Romance", "Slavic", "Celtic"], "It explains Germanic sound shifts."),
+    F("Which language family's sound shifts does Grimm's Law explain?", "Germanic", ["Romance", "Slavic", "Celtic"], "Grimm's Law explains Germanic sound shifts."),
     F("Latin p often became which sound in English?", "f", ["b", "t", "k"], "So p became an f sound."),
     F("Latin pisces matches which English word?", "fish", ["pig", "peace", "pie"], "Pisces and fish show the shift."),
     F("Latin tres matches which English word?", "three", ["two", "thirst", "trust"], "Tres and three show t to th."),
@@ -44,10 +44,10 @@ export default [
   T('hebrew-revival', 'Hebrew Revival', [
     F("Which language was revived as an everyday tongue in modern times?", "Hebrew", ["Latin", "Sanskrit", "Coptic"], "Hebrew was revived for daily life."),
     F("Who is called the father of modern Hebrew?", "Eliezer Ben-Yehuda", ["Theodor Herzl", "David Ben-Gurion", "Chaim Weizmann"], "Eliezer Ben-Yehuda revived it."),
-    F("What did Ben-Yehuda do at home to revive Hebrew?", "spoke only Hebrew", ["banned books", "sang daily", "wrote poems"], "His family spoke only Hebrew."),
-    F("What did Ben-Yehuda compile for new words?", "a dictionary", ["a bible", "a map", "a song"], "He compiled a dictionary."),
+    F("What did Ben-Yehuda do at home to revive Hebrew?", "spoke only Hebrew", ["banned books", "sang daily", "wrote poems"], "Hebrew Revival’s family spoke only Hebrew."),
+    F("What did Ben-Yehuda compile for new words?", "a dictionary", ["a bible", "a map", "a song"], "Hebrew Revival compiled a dictionary."),
     F("Which direction is Hebrew written?", "right to left", ["left to right", "top to bottom", "in circles"], "Hebrew is written right to left."),
-    F("Which country uses modern Hebrew as an official language?", "Israel", ["Jordan", "Egypt", "Lebanon"], "It is an official language of Israel."),
+    F("Which country uses modern Hebrew as an official language?", "Israel", ["Jordan", "Egypt", "Lebanon"], "Hebrew Revival is an official language of Israel."),
   ]),
   T('sports-words', 'Sports Word Origins', [
     F("Which tennis score may come from French for egg?", "love", ["deuce", "ace", "let"], "Zero is love, perhaps from l'oeuf."),

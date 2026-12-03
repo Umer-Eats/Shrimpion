@@ -45,9 +45,9 @@ export default [
   ]),
   T('cavendish', 'Henry Cavendish', [
     F("Which gas did Henry Cavendish discover in 1766?", "hydrogen", ["oxygen", "nitrogen", "helium"], "Henry Cavendish discovered hydrogen in 1766."),
-    F("What did Cavendish call hydrogen?", "inflammable air", ["fire air", "light air", "dead air"], "Cavendish called hydrogen inflammable air."),
-    F("What did Cavendish famously weigh in 1798?", "the Earth", ["the Moon", "the Sun", "air"], "Cavendish weighed the Earth in 1798."),
-    F("What was Cavendish famously like?", "very shy", ["very loud", "very rich only", "very tall"], "Cavendish was very shy and avoided women and strangers."),
+    F("What did Cavendish call hydrogen?", "inflammable air", ["fire air", "light air", "dead air"], "Henry Cavendish called hydrogen inflammable air."),
+    F("What did Cavendish famously weigh in 1798?", "the Earth", ["the Moon", "the Sun", "air"], "Henry Cavendish weighed the Earth in 1798."),
+    F("What was Cavendish famously like?", "very shy", ["very loud", "very rich only", "very tall"], "Henry Cavendish was very shy and avoided women and strangers."),
     F("Which famous Cambridge lab is named after him?", "Cavendish Laboratory", ["Clarendon Laboratory", "Mond Laboratory", "Royal Institution"], "The Cavendish Laboratory at Cambridge is named after his family."),
     F("Which instrument did Cavendish use to weigh the Earth?", "torsion balance", ["pendulum", "barometer", "spring scale"], "Cavendish used a torsion balance to measure Earth's density."),
   ]),

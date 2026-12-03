@@ -26,7 +26,7 @@ export default [
     F("Roughly how many grammatical cases does Hungarian have?", "18", ["4", "8", "40"], "Hungarian has about 18 cases."),
   ]),
   T('norman-english', 'The Norman Conquest and English', [
-    F("Which language did the Norman rulers speak?", "Norman French", ["Latin", "Old Norse", "Breton"], "They spoke Norman French."),
+    F("Which language did the Norman rulers speak?", "Norman French", ["Latin", "Old Norse", "Breton"], "The Norman Conquest and English spoke Norman French."),
     F("Which English word for the meat of a cow came from French?", "beef", ["cow", "ox", "calf"], "The farm animal stayed English, but beef is French."),
     F("Which French-derived word names the meat of a pig?", "pork", ["swine", "hog", "boar"], "French gave us pork."),
     F("Which Norman survey of England was finished in 1086?", "Domesday Book", ["Magna Carta", "Pipe Roll", "Anglo-Saxon Chronicle"], "The Domesday Book surveyed England."),
@@ -35,8 +35,8 @@ export default [
   ]),
   T('reduplication', 'Reduplication', [
     F("What is repeating a word or part of it, as in bye-bye, called?", "reduplication", ["alliteration", "rhyme", "echoism"], "Doubling words is reduplication."),
-    F("Which word means a messy jumble, like hodge-podge?", "mishmash", ["fiddle", "riddle", "bungle"], "A jumble is a mishmash."),
-    F("Which word means to dither indecisively?", "shilly-shally", ["hurry-scurry", "hocus-pocus", "tip-top"], "To dither is to shilly-shally."),
+    F("Which word means a messy jumble, like hodge-podge?", "mishmash", ["fiddle", "riddle", "bungle"], "The word mishmash means a messy jumble, like hodge-podge."),
+    F("Which word means to dither indecisively?", "shilly-shally", ["hurry-scurry", "hocus-pocus", "tip-top"], "The word shilly-shally means to dither indecisively."),
     F("Which rule makes us say tick-tock, not tock-tick?", "vowel order", ["spelling", "rhythm", "length"], "A vowel order rule puts i before o."),
     F("Which Malay language uses reduplication for plurals?", "Indonesian", ["Thai", "Japanese", "Hindi"], "In Indonesian, orang-orang means people."),
     F("Which reduplicated word names a magician's nonsense?", "hocus-pocus", ["hanky-panky", "helter-skelter", "hurly-burly"], "A magician says hocus-pocus."),
@@ -44,7 +44,7 @@ export default [
   T('hawaiian', 'Hawaiian', [
     F("How many letters are in the Hawaiian alphabet?", "13", ["8", "21", "26"], "The Hawaiian alphabet has 13 letters."),
     F("What does the Hawaiian word wiki mean?", "quick", ["know", "page", "help"], "Wiki means quick in Hawaiian."),
-    F("Which Hawaiian word means both hello and love?", "aloha", ["mahalo", "ohana", "lanai"], "Hello and love are both aloha."),
+    F("Which Hawaiian word means both hello and love?", "aloha", ["mahalo", "ohana", "lanai"], "An aloha means both hello and love."),
     F("Which Hawaiian word means thank you?", "mahalo", ["aloha", "pono", "keiki"], "To say thanks, use mahalo."),
     F("Which Hawaiian word means family?", "ohana", ["kai", "lei", "hale"], "Family is ohana, as in Lilo & Stitch."),
     F("Which mark shows a glottal stop in Hawaiian?", "ʻokina", ["kahakō", "umlaut", "tilde"], "The ʻokina marks a glottal stop."),

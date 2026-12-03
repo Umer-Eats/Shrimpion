@@ -322,7 +322,7 @@ const TOPICS = [
   ]),
   T('matter', 'States of Matter', [
     F('At what temperature in Celsius does water boil at sea level?', '100', ['90', '120', '212'], 'At sea level, water boils at 100 °C.'),
-    F('What is it called when a gas turns into a liquid?', 'condensation', ['evaporation', 'sublimation', 'melting'], 'When a gas turns into a liquid, it is called condensation.'),
+    F('What is it called when a gas turns into a liquid?', 'condensation', ['evaporation', 'sublimation', 'melting'], "The change from a gas to a liquid is called condensation."),
     F('Ice, water and steam are the same substance in different what?', 'states', ['elements', 'atoms', 'colors'], 'Ice, water and steam are the same substance in different states.'),
     F('What is it called when a solid turns straight into a gas?', 'sublimation', ['condensation', 'freezing', 'melting'], 'When a solid turns straight into a gas, it is called sublimation.'),
     F('What is the state of matter found in lightning and stars?', 'plasma', ['gel', 'foam', 'crystal'], 'Lightning and stars are made of plasma.'),

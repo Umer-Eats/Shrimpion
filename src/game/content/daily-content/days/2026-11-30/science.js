@@ -7,10 +7,10 @@ export default [
   T('sinkholes', 'Sinkholes', [
     F("Which rock most often dissolves to form sinkholes?", "limestone", ["granite", "basalt", "slate"], "Most sinkholes form in limestone."),
     F("Which US state is most famous for sinkholes?", "Florida", ["Arizona", "Maine", "Ohio"], "Florida is most famous for them."),
-    F("What is a water-filled sinkhole in Mexico called?", "cenote", ["lagoon", "fjord", "oasis"], "It is a cenote."),
+    F("What is a water-filled sinkhole in Mexico called?", "cenote", ["lagoon", "fjord", "oasis"], "Sinkholes is a cenote."),
     F("Which huge sinkhole in Belize is a dive site?", "Great Blue Hole", ["Devil's Pit", "Dean's Hole", "Big Dip"], "The Great Blue Hole is a dive site."),
     F("Which car museum lost Corvettes to a sinkhole?", "National Corvette Museum", ["Petersen Museum", "Ford Museum", "Porsche Museum"], "The National Corvette Museum did."),
-    F("What is a landscape full of sinkholes called?", "karst", ["tundra", "steppe", "savanna"], "It is called karst."),
+    F("What is a landscape full of sinkholes called?", "karst", ["tundra", "steppe", "savanna"], "Sinkholes is called karst."),
   ]),
   T('hibernation', 'Hibernation', [
     F("What drops sharply during hibernation?", "body temperature", ["weight only", "hair", "eyesight"], "In hibernation, body temperature drops sharply."),
@@ -21,12 +21,12 @@ export default [
     F("Which tiny animal survives freezing as a tun?", "tardigrade", ["ant", "spider", "snail"], "The tardigrade survives as a tun."),
   ]),
   T('annie-jump-cannon', 'Annie Jump Cannon', [
-    F("Which university's observatory did Annie Jump Cannon work at?", "Harvard", ["Yale", "Princeton", "Columbia"], "Cannon worked at Harvard."),
-    F("What did Cannon classify?", "stars", ["fossils", "plants", "rocks"], "She classified stars."),
-    F("Which star class order did Cannon create?", "OBAFGKM", ["ABCDEFG", "XYZW", "MKGFABO"], "She created OBAFGKM."),
+    F("Which university's observatory did Annie Jump Cannon work at?", "Harvard", ["Yale", "Princeton", "Columbia"], "Annie Jump Cannon worked at Harvard."),
+    F("What did Cannon classify?", "stars", ["fossils", "plants", "rocks"], "Annie Jump Cannon classified stars."),
+    F("Which star class order did Cannon create?", "OBAFGKM", ["ABCDEFG", "XYZW", "MKGFABO"], "Annie Jump Cannon created OBAFGKM."),
     F("Which mnemonic helps remember OBAFGKM?", "Oh Be A Fine Girl", ["Old Big Apples", "Only Bright Stars", "Our Best Astronomers"], "Students say Oh Be A Fine Girl."),
-    F("About how many stars did Cannon classify?", "350,000", ["3,500", "35,000", "3.5 million"], "She classified about 350,000."),
-    F("What were Cannon and her colleagues called?", "Harvard Computers", ["Star Girls", "Sky Clerks", "Telescope Team"], "They were called the Harvard Computers."),
+    F("About how many stars did Cannon classify?", "350,000", ["3,500", "35,000", "3.5 million"], "Annie Jump Cannon classified about 350,000."),
+    F("What were Cannon and her colleagues called?", "Harvard Computers", ["Star Girls", "Sky Clerks", "Telescope Team"], "Annie Jump Cannon and her colleagues were called the Harvard Computers."),
   ]),
   T('bioluminescence', 'Bioluminescence', [
     F("Which insect glows to attract mates?", "firefly", ["moth", "bee", "beetle only"], "The firefly glows to attract mates."),
@@ -37,11 +37,11 @@ export default [
     F("Which color is most common in sea bioluminescence?", "blue", ["red", "yellow", "white"], "The most common is blue."),
   ]),
   T('boltzmann', 'Ludwig Boltzmann', [
-    F("Which country was Ludwig Boltzmann from?", "Austria", ["Germany", "Switzerland", "Hungary"], "Boltzmann was from Austria."),
-    F("Which constant is named after Boltzmann?", "Boltzmann constant", ["Planck constant", "Avogadro constant", "Gas constant"], "The Boltzmann constant honors him."),
-    F("Which quantity's equation is on Boltzmann's tomb?", "entropy", ["energy", "mass", "charge"], "His tomb shows the entropy equation."),
-    F("Which field did Boltzmann found?", "statistical mechanics", ["quantum optics", "relativity", "geology"], "He founded statistical mechanics."),
-    F("Which tiny things did Boltzmann's opponents doubt?", "atoms", ["cells", "germs", "stars"], "They doubted atoms."),
-    F("Which city has Boltzmann's grave?", "Vienna", ["Graz", "Munich", "Prague"], "His grave is in Vienna."),
+    F("Which country was Ludwig Boltzmann from?", "Austria", ["Germany", "Switzerland", "Hungary"], "Ludwig Boltzmann was from Austria."),
+    F("Which constant is named after Boltzmann?", "Boltzmann constant", ["Planck constant", "Avogadro constant", "Gas constant"], "The Ludwig Boltzmann constant honors him."),
+    F("Which quantity's equation is on Boltzmann's tomb?", "entropy", ["energy", "mass", "charge"], "Ludwig Boltzmann’s tomb shows the entropy equation."),
+    F("Which field did Boltzmann found?", "statistical mechanics", ["quantum optics", "relativity", "geology"], "Ludwig Boltzmann founded statistical mechanics."),
+    F("Which tiny things did Boltzmann's opponents doubt?", "atoms", ["cells", "germs", "stars"], "Ludwig Boltzmann’s opponents doubted atoms."),
+    F("Which city has Boltzmann's grave?", "Vienna", ["Graz", "Munich", "Prague"], "Ludwig Boltzmann’s grave is in Vienna."),
   ]),
 ];

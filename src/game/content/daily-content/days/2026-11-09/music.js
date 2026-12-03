@@ -3,11 +3,11 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('schubert', 'Franz Schubert', [
     F("Which country was Franz Schubert from?", "Austria", ["Germany", "Italy", "Hungary"], "Franz Schubert was from Austria."),
-    F("What kind of piece is Schubert best known for?", "songs", ["operas", "ballets", "film scores"], "Schubert wrote over 600 songs."),
-    F("Which Schubert symphony was left incomplete?", "Unfinished Symphony", ["Great Symphony", "Tragic Symphony", "Little Symphony"], "His Unfinished Symphony has only two movements."),
-    F("Which fish gives its name to a Schubert quintet?", "trout", ["salmon", "carp", "pike"], "His Trout Quintet is named after a song about a trout."),
-    F("At what age did Schubert die?", "31", ["21", "41", "51"], "Schubert died at 31."),
-    F("What were Schubert's evenings of music with friends called?", "Schubertiades", ["salons", "soirées", "concerts"], "His friends held Schubertiades to hear his music."),
+    F("What kind of piece is Schubert best known for?", "songs", ["operas", "ballets", "film scores"], "Franz Schubert wrote over 600 songs."),
+    F("Which Schubert symphony was left incomplete?", "Unfinished Symphony", ["Great Symphony", "Tragic Symphony", "Little Symphony"], "Franz Schubert’s Unfinished Symphony has only two movements."),
+    F("Which fish gives its name to a Schubert quintet?", "trout", ["salmon", "carp", "pike"], "Franz Schubert’s Trout Quintet is named after a song about a trout."),
+    F("At what age did Schubert die?", "31", ["21", "41", "51"], "Franz Schubert died at 31."),
+    F("What were Schubert's evenings of music with friends called?", "Schubertiades", ["salons", "soirées", "concerts"], "Franz Schubert’s friends held Schubertiades to hear his music."),
   ]),
   T('u2', 'U2', [
     F("Which country is U2 from?", "Ireland", ["England", "Scotland", "USA"], "U2 is from Ireland."),
@@ -27,15 +27,15 @@ export default [
   ]),
   T('heavy-metal', 'Heavy Metal', [
     F("Which English city is called the birthplace of heavy metal?", "Birmingham", ["London", "Liverpool", "Manchester"], "Birmingham is called the birthplace of heavy metal."),
-    F("Which band is often called the first heavy metal band?", "Black Sabbath", ["Led Zeppelin", "Deep Purple", "Iron Maiden"], "Black Sabbath is often called the first metal band."),
+    F("Which band is often called the first heavy metal band?", "Black Sabbath", ["Led Zeppelin", "Deep Purple", "Iron Maiden"], "Black Sabbath is often called the first Heavy Metal band."),
     F("Who was Black Sabbath's singer?", "Ozzy Osbourne", ["Rob Halford", "Bruce Dickinson", "Ronnie James Dio"], "Ozzy Osbourne was Black Sabbath's singer."),
-    F("What is Iron Maiden's zombie mascot called?", "Eddie", ["Vic", "Snaggletooth", "Chester"], "Iron Maiden's mascot is Eddie."),
+    F("What is Iron Maiden's zombie mascot called?", "Eddie", ["Vic", "Snaggletooth", "Chester"], "Iron Maiden's zombie mascot is called Eddie."),
     F("Which Metallica album has a black cover?", "the Black Album", ["Master of Puppets", "Load", "Kill 'Em All"], "Metallica's self-titled record is known as the Black Album."),
     F("What is the hand sign of metal fans called?", "devil horns", ["peace sign", "thumbs up", "shaka"], "Metal fans raise devil horns."),
   ]),
   T('carnegie-hall', 'Carnegie Hall', [
     F("In which city is Carnegie Hall?", "New York", ["Boston", "Chicago", "Philadelphia"], "Carnegie Hall is in New York."),
-    F("Which businessman paid for Carnegie Hall?", "Andrew Carnegie", ["John D. Rockefeller", "J. P. Morgan", "Henry Ford"], "Andrew Carnegie paid for the hall."),
+    F("Which businessman paid for Carnegie Hall?", "Andrew Carnegie", ["John D. Rockefeller", "J. P. Morgan", "Henry Ford"], "Andrew Carnegie paid for the Carnegie Hall."),
     F("In which year did Carnegie Hall open?", "1891", ["1851", "1931", "1961"], "Carnegie Hall opened in 1891."),
     F("Which Russian composer conducted on opening night?", "Tchaikovsky", ["Rachmaninoff", "Stravinsky", "Mussorgsky"], "Tchaikovsky conducted on opening night."),
     F("How do you get to Carnegie Hall, says the old joke?", "practice", ["take the subway", "walk", "ask a cop"], "The old joke's punchline is just: practice."),
@@ -45,9 +45,9 @@ export default [
     F("What was Frank Sinatra's nickname?", "Ol' Blue Eyes", ["the King", "the Boss", "Satchmo"], "Frank Sinatra was nicknamed Ol' Blue Eyes."),
     F("Which Sinatra song ends a life with I did it my way?", "My Way", ["New York, New York", "Fly Me to the Moon", "That's Life"], "My Way ends I did it my way."),
     F("What was Sinatra's group of entertainer friends called?", "the Rat Pack", ["the Crew", "the Gang", "the Club"], "Sinatra led the Rat Pack."),
-    F("Which film won Sinatra an Oscar in 1954?", "From Here to Eternity", ["Ocean's 11", "Guys and Dolls", "High Society"], "From Here to Eternity won him an Oscar."),
-    F("In which New Jersey city was Sinatra born?", "Hoboken", ["Newark", "Trenton", "Jersey City"], "Sinatra was born in Hoboken."),
-    F("Which song did Sinatra sing about a city that never sleeps?", "New York, New York", ["My Kind of Town", "Chicago", "Summer Wind"], "In New York, New York, the city never sleeps."),
+    F("Which film won Sinatra an Oscar in 1954?", "From Here to Eternity", ["Ocean's 11", "Guys and Dolls", "High Society"], "From Here to Eternity won him an Oscar in 1954."),
+    F("In which New Jersey city was Sinatra born?", "Hoboken", ["Newark", "Trenton", "Jersey City"], "Frank Sinatra was born in Hoboken."),
+    F("Which song did Sinatra sing about a city that never sleeps?", "New York, New York", ["My Kind of Town", "Chicago", "Summer Wind"], "Frank Sinatra sang New York, New York about a city that never sleeps."),
   ]),
   T('electric-guitar', 'The Electric Guitar', [
     F("What does an electric guitar need to be heard loudly?", "an amplifier", ["a drum", "a microphone only", "a horn"], "An electric guitar needs an amplifier."),

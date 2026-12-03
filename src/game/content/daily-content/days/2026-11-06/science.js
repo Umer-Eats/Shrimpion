@@ -31,7 +31,7 @@ export default [
     F("What does the immune system protect us from?", "germs", ["sunlight", "noise", "heat"], "The immune system protects us from germs."),
     F("Which blood cells fight infection?", "white blood cells", ["red blood cells", "platelets", "plasma"], "Your white blood cells fight infection."),
     F("What proteins attack specific germs?", "antibodies", ["hormones", "enzymes", "vitamins"], "Your antibodies attack specific germs."),
-    F("Who developed the first vaccine, against smallpox, in 1796?", "Edward Jenner", ["Louis Pasteur", "Robert Koch", "Jonas Salk"], "Edward Jenner developed the first vaccine in 1796."),
+    F("Who developed the first vaccine, against smallpox, in 1796?", "Edward Jenner", ["Louis Pasteur", "Robert Koch", "Jonas Salk"], "Edward Jenner developed the first vaccine, against smallpox, in 1796."),
     F("Which disease did Jenner use to protect against smallpox?", "cowpox", ["chickenpox", "measles", "flu"], "Jenner used cowpox to protect against smallpox."),
     F("What Latin word for cow gives us the word vaccine?", "vacca", ["bos", "taurus", "vitulus"], "The word vaccine comes from the Latin vacca, cow."),
   ]),
@@ -44,11 +44,11 @@ export default [
     F("What is a wave that travels up a river with the incoming tide called?", "tidal bore", ["tsunami", "rip current", "seiche"], "A tidal bore surges up a river with the incoming tide."),
   ]),
   T('priestley', 'Joseph Priestley', [
-    F("Which gas did Priestley famously isolate in 1774?", "oxygen", ["nitrogen", "hydrogen", "helium"], "Priestley isolated oxygen in 1774."),
-    F("What did Priestley call oxygen?", "dephlogisticated air", ["fire air", "vital air", "pure air"], "Priestley called oxygen dephlogisticated air."),
+    F("Which gas did Priestley famously isolate in 1774?", "oxygen", ["nitrogen", "hydrogen", "helium"], "Joseph Priestley isolated oxygen in 1774."),
+    F("What did Priestley call oxygen?", "dephlogisticated air", ["fire air", "vital air", "pure air"], "Joseph Priestley called oxygen dephlogisticated air."),
     F("Which fizzy drink did Priestley invent?", "soda water", ["lemonade", "ginger beer", "cola"], "Priestley invented soda water in 1767."),
     F("Which material did Priestley name for rubbing out pencil marks?", "rubber", ["eraser", "gum", "latex"], "Priestley named rubber for its use rubbing out pencil marks."),
-    F("To which country did Priestley flee in 1794?", "United States", ["France", "Canada", "Netherlands"], "Priestley fled to the United States in 1794."),
+    F("To which country did Priestley flee in 1794?", "United States", ["France", "Canada", "Netherlands"], "Joseph Priestley fled to the United States in 1794."),
     F("What happened to Priestley's Birmingham home in 1791?", "a mob burned it", ["a flood", "an earthquake", "a fire from lab work"], "During the 1791 riots, a mob burned it down."),
   ]),
 ];

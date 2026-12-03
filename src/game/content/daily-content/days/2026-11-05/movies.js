@@ -6,7 +6,7 @@ export default [
     F("In which country is The Sound of Music set?", "Austria", ["Switzerland", "Germany", "Italy"], "The Sound of Music is set in Austria."),
     F("In which city was most of the film shot?", "Salzburg", ["Vienna", "Innsbruck", "Munich"], "Most of the film was shot in and around Salzburg."),
     F("Which song teaches the musical scale?", "Do-Re-Mi", ["Edelweiss", "My Favorite Things", "Climb Ev'ry Mountain"], "Maria teaches the children the scale with Do-Re-Mi."),
-    F("How many von Trapp children are in the film?", "seven", ["five", "six", "eight"], "The film has seven von Trapp children."),
+    F("How many von Trapp children are in the film?", "seven", ["five", "six", "eight"], "The Sound of Music features seven von Trapp children."),
     F("Which song, written for the musical, is often mistaken for an Austrian anthem?", "Edelweiss", ["Do-Re-Mi", "Sixteen Going on Seventeen", "So Long, Farewell"], "Edelweiss was written for the musical but is often mistaken for an Austrian folk song."),
   ]),
   T('tarantino', 'Quentin Tarantino', [
@@ -18,10 +18,10 @@ export default [
     F("Which fictional cigarette brand appears in many of his films?", "Red Apple", ["Big Kahuna", "Morley", "Jack Rabbit"], "The fictional Red Apple cigarettes appear in many of his films."),
   ]),
   T('humphrey-bogart', 'Humphrey Bogart', [
-    F("Which film has Bogart running a nightclub in Morocco?", "Casablanca", ["The Maltese Falcon", "Key Largo", "Sabrina"], "Bogart plays a nightclub owner in Casablanca."),
+    F("Which film has Bogart running a nightclub in Morocco?", "Casablanca", ["The Maltese Falcon", "Key Largo", "Sabrina"], "Humphrey Bogart plays a nightclub owner in Casablanca."),
     F("Which actress did Bogart marry after meeting on To Have and Have Not?", "Lauren Bacall", ["Ingrid Bergman", "Katharine Hepburn", "Bette Davis"], "Bogart married Lauren Bacall after they met making To Have and Have Not."),
     F("For which film did Bogart win his only Oscar?", "The African Queen", ["Casablanca", "The Caine Mutiny", "Sabrina"], "Bogart won his only Oscar for The African Queen."),
-    F("Which detective did Bogart play in The Maltese Falcon?", "Sam Spade", ["Philip Marlowe", "Mike Hammer", "Nick Charles"], "Bogart played Sam Spade in The Maltese Falcon."),
+    F("Which detective did Bogart play in The Maltese Falcon?", "Sam Spade", ["Philip Marlowe", "Mike Hammer", "Nick Charles"], "Humphrey Bogart played Sam Spade in The Maltese Falcon."),
     F("What did the American Film Institute name Bogart in 1999?", "greatest male star", ["best villain", "best dancer", "best director"], "The AFI named Bogart the greatest male star of classic Hollywood."),
     F("Which unstable captain did Bogart play in The Caine Mutiny?", "Captain Queeg", ["Captain Ahab", "Captain Bligh", "Captain Blood"], "Bogart played the unstable Captain Queeg, rolling steel balls in his hand."),
   ]),
@@ -43,7 +43,7 @@ export default [
   ]),
   T('king-kong', 'King Kong', [
     F("What kind of giant animal is King Kong?", "ape", ["lizard", "bear", "gorilla-dog"], "King Kong is a giant ape."),
-    F("Which building does Kong climb in the 1933 film?", "Empire State Building", ["Chrysler Building", "Eiffel Tower", "Statue of Liberty"], "Kong climbs the Empire State Building."),
+    F("Which building does Kong climb in the 1933 film?", "Empire State Building", ["Chrysler Building", "Eiffel Tower", "Statue of Liberty"], "Kong climbs Empire State Building in the 1933 film."),
     F("On which island is Kong found?", "Skull Island", ["Monster Island", "Isla Nublar", "Lost Island"], "Kong is found on Skull Island."),
     F("Which actress screamed as Ann Darrow in the 1933 original?", "Fay Wray", ["Jessica Lange", "Naomi Watts", "Mae West"], "Fay Wray played Ann Darrow in 1933."),
     F("What is the famous last line? It was beauty killed the what?", "beast", ["ape", "monster", "king"], "The last line is It was beauty killed the beast."),

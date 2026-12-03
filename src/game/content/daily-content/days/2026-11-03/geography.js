@@ -29,7 +29,7 @@ export default [
     F("In which country is most of the Atacama Desert?", "Chile", ["Peru", "Argentina", "Bolivia"], "Most of the Atacama Desert lies in northern Chile."),
     F("What is the Atacama famous for being?", "driest", ["hottest", "largest", "coldest"], "The Atacama is the driest nonpolar desert on Earth."),
     F("Which mountains block rain from reaching the Atacama?", "Andes", ["Alps", "Rockies", "Urals"], "The Andes block rain from the east."),
-    F("Why do astronomers build telescopes in the Atacama?", "clear skies", ["cheap land", "warm nights", "low gravity"], "Its high, dry air gives clear skies ideal for telescopes."),
+    F("Why do astronomers build telescopes in the Atacama?", "clear skies", ["cheap land", "warm nights", "low gravity"], "The Atacama Desert’s high, dry air gives clear skies ideal for telescopes."),
     F("Which space agency tests Mars rovers in the Atacama?", "NASA", ["Roscosmos", "ISRO", "CNSA"], "NASA tests Mars rovers in the Atacama because it's so like Mars."),
     F("What rare event makes the Atacama bloom with flowers?", "desierto florido", ["El Niño frost", "summer snow", "aurora"], "After rare rains, the Atacama bursts into flower in the desierto florido."),
   ]),
@@ -42,7 +42,7 @@ export default [
     F("Which king united the Hawaiian Islands in 1810?", "Kamehameha I", ["Kalākaua", "Liholiho", "Kaumualiʻi"], "Kamehameha I united the Hawaiian Islands in 1810."),
   ]),
   T('bosphorus-strait', 'The Bosphorus', [
-    F("Which two seas does the Bosphorus connect?", "Black Sea and Marmara", ["Red Sea and Med", "Caspian and Black Sea", "Aegean and Adriatic"], "The strait links the Black Sea and Marmara, the small inland sea south of Istanbul."),
+    F("Which two seas does the Bosphorus connect?", "Black Sea and Marmara", ["Red Sea and Med", "Caspian and Black Sea", "Aegean and Adriatic"], "The Bosphorus links the Black Sea and Marmara, the small inland sea south of Istanbul."),
     F("Which continents does the Bosphorus separate?", "Europe and Asia", ["Africa and Europe", "Asia and Africa", "Europe and Oceania"], "The Bosphorus is part of the boundary between Europe and Asia."),
     F("What does Bosphorus mean in Greek?", "ox ford", ["sea gate", "golden water", "narrow path"], "Bosphorus means ox ford, from the myth of Io swimming across as a cow."),
     F("Which ancient Persian king built a bridge of boats across it?", "Darius I", ["Xerxes", "Cyrus", "Cambyses"], "Darius I crossed the strait on a bridge of boats around 513 BC."),
@@ -51,7 +51,7 @@ export default [
   ]),
   T('capital-cities', 'Capital Cities', [
     F("What is the capital of Canada?", "Ottawa", ["Toronto", "Montreal", "Vancouver"], "The capital of Canada is Ottawa, not Toronto."),
-    F("Which purpose-built city became Australia's capital in 1913?", "Canberra", ["Sydney", "Melbourne", "Perth"], "Canberra was purpose-built as Australia's capital."),
+    F("Which purpose-built city became Australia's capital in 1913?", "Canberra", ["Sydney", "Melbourne", "Perth"], "The purpose-built city of Canberra was officially named as Australia’s capital in 1913."),
     F("Which country moved its capital from Rio de Janeiro to a new city in 1960?", "Brazil", ["Argentina", "Peru", "Colombia"], "Brazil moved its capital to Brasília in 1960."),
     F("What is the highest capital city in the world?", "La Paz", ["Quito", "Bogotá", "Thimphu"], "La Paz in Bolivia is the highest seat of government in the world."),
     F("Which country has three capital cities?", "South Africa", ["Bolivia", "Netherlands", "Malaysia"], "South Africa has three capitals: Pretoria, Cape Town and Bloemfontein."),

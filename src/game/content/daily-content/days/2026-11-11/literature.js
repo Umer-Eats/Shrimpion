@@ -5,7 +5,7 @@ export default [
   ...lib('literature', 'littlewomen'),
   T('thousand-and-one-nights', 'One Thousand and One Nights', [
     F("Who tells the stories in One Thousand and One Nights?", "Scheherazade", ["Aladdin", "Sinbad", "Shahryar"], "Scheherazade tells the stories."),
-    F("Why does Scheherazade tell stories every night?", "to stay alive", ["for gold", "to sleep", "for fun"], "She tells stories to stay alive."),
+    F("Why does Scheherazade tell stories every night?", "to stay alive", ["for gold", "to sleep", "for fun"], "Scheherazade tells stories to stay alive."),
     F("Which sailor makes seven voyages in the Nights?", "Sinbad", ["Aladdin", "Ali Baba", "Hassan"], "Sinbad the Sailor makes seven voyages."),
     F("Who says Open Sesame?", "Ali Baba", ["Aladdin", "Sinbad", "Scheherazade"], "Ali Baba says Open Sesame."),
     F("How many thieves are in the Ali Baba story?", "forty", ["seven", "twelve", "a hundred"], "Ali Baba faces forty thieves."),
@@ -28,11 +28,11 @@ export default [
     F("Which prize did Shaw win for the film of Pygmalion?", "Oscar", ["Tony", "Emmy", "BAFTA"], "Shaw won an Oscar for the screenplay."),
   ]),
   T('percy-shelley', 'Percy Bysshe Shelley', [
-    F("Which country was Percy Shelley from?", "England", ["Scotland", "Ireland", "Wales"], "Percy Shelley was from England."),
+    F("Which country was Percy Shelley from?", "England", ["Scotland", "Ireland", "Wales"], "Percy Percy Bysshe Shelley was from England."),
     F("Which poem describes a ruined statue of a king of kings?", "Ozymandias", ["To a Skylark", "Mont Blanc", "Adonais"], "Ozymandias describes a ruined statue."),
     F("Which famous novelist was Shelley's wife?", "Mary Shelley", ["Jane Austen", "Emily Brontë", "George Eliot"], "Mary Shelley was his wife."),
-    F("Which wind did Shelley write an ode to?", "the West Wind", ["the North Wind", "the East Wind", "the Sea Breeze"], "Shelley wrote Ode to the West Wind."),
-    F("How did Shelley die in 1822?", "drowned", ["in a duel", "of fever", "in a fall"], "Shelley drowned in a boating accident."),
+    F("Which wind did Shelley write an ode to?", "the West Wind", ["the North Wind", "the East Wind", "the Sea Breeze"], "Percy Bysshe Shelley wrote Ode to the West Wind."),
+    F("How did Shelley die in 1822?", "drowned", ["in a duel", "of fever", "in a fall"], "Percy Bysshe Shelley drowned in a boating accident."),
     F("Which poet friend attended Shelley's beach cremation?", "Lord Byron", ["John Keats", "William Wordsworth", "Robert Southey"], "Lord Byron attended his cremation."),
   ]),
   T('war-of-the-worlds', 'The War of the Worlds', [
@@ -47,7 +47,7 @@ export default [
     F("Which animal tells the story of Black Beauty?", "a horse", ["a dog", "a cat", "a donkey"], "Black Beauty is told by a horse."),
     F("Who wrote Black Beauty?", "Anna Sewell", ["Beatrix Potter", "Enid Blyton", "Louisa May Alcott"], "Anna Sewell wrote Black Beauty."),
     F("In which year was Black Beauty published?", "1877", ["1827", "1907", "1937"], "Black Beauty was published in 1877."),
-    F("What was Sewell's aim in writing Black Beauty?", "kindness to horses", ["teaching riding", "racing tips", "farming"], "She wanted to teach kindness to horses."),
+    F("What was Sewell's aim in writing Black Beauty?", "kindness to horses", ["teaching riding", "racing tips", "farming"], "Black Beauty wanted to teach kindness to horses."),
     F("What cruel strap did the book help end?", "the bearing rein", ["the bridle", "the saddle", "the stirrup"], "The book helped end the bearing rein."),
     F("What is Black Beauty's white mark on his forehead called?", "a star", ["a blaze", "a stripe", "a snip"], "Black Beauty has a star of white on his forehead."),
   ]),

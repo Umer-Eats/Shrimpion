@@ -35,11 +35,11 @@ export default [
   ]),
   T('nadia-comaneci', 'Nadia Comăneci', [
     F("Which country did Nadia Comăneci represent?", "Romania", ["Hungary", "Russia", "Bulgaria"], "Nadia Comăneci represented Romania."),
-    F("At which Olympics did Comăneci become famous?", "1976 Montreal", ["1972 Munich", "1980 Moscow", "1984 Los Angeles"], "Comăneci became famous at the 1976 Montreal Olympics."),
-    F("How old was Comăneci at the 1976 Olympics?", "14", ["12", "16", "18"], "Comăneci was just 14 at the 1976 Olympics."),
-    F("How many perfect 10s did she score at the 1976 Games?", "seven", ["one", "three", "ten"], "She scored seven perfect 10s at the 1976 Games."),
-    F("Which famous coach trained Comăneci?", "Béla Károlyi", ["Márta Károlyi", "Valeri Liukin", "Mihai Brestyan"], "Béla Károlyi coached Comăneci."),
-    F("Which American gymnast did Comăneci marry?", "Bart Conner", ["Kurt Thomas", "Peter Vidmar", "Mitch Gaylord"], "Comăneci married the American gymnast Bart Conner in 1996."),
+    F("At which Olympics did Comăneci become famous?", "1976 Montreal", ["1972 Munich", "1980 Moscow", "1984 Los Angeles"], "Nadia Comăneci became famous at the 1976 Montreal Olympics."),
+    F("How old was Comăneci at the 1976 Olympics?", "14", ["12", "16", "18"], "Nadia Comăneci was just 14 at the 1976 Olympics."),
+    F("How many perfect 10s did she score at the 1976 Games?", "seven", ["one", "three", "ten"], "Nadia Comăneci scored seven perfect 10s at the 1976 Games."),
+    F("Which famous coach trained Comăneci?", "Béla Károlyi", ["Márta Károlyi", "Valeri Liukin", "Mihai Brestyan"], "Béla Károlyi coached Nadia Comăneci."),
+    F("Which American gymnast did Comăneci marry?", "Bart Conner", ["Kurt Thomas", "Peter Vidmar", "Mitch Gaylord"], "Nadia Comăneci married the American gymnast Bart Conner in 1996."),
   ]),
   T('archery', 'Archery', [
     F("What does an archer shoot?", "arrows", ["darts", "spears", "bullets"], "An archer shoots arrows."),

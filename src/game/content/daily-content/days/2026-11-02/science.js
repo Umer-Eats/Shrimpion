@@ -46,7 +46,7 @@ export default [
   T('robert-hooke', 'Robert Hooke', [
     F("Which tiny units of life did Robert Hooke name?", "cells", ["atoms", "genes", "germs"], "Hooke named cells after the small rooms of monks, seeing them in cork."),
     F("What material was Hooke looking at when he saw cells?", "cork", ["leaf", "skin", "bread"], "Hooke saw the cells in a thin slice of cork."),
-    F("What was Hooke's famous 1665 book of microscope drawings called?", "Micrographia", ["Principia", "Opticks", "Sidereus Nuncius"], "His 1665 book Micrographia was full of detailed microscope drawings."),
+    F("What was Hooke's famous 1665 book of microscope drawings called?", "Micrographia", ["Principia", "Opticks", "Sidereus Nuncius"], "Robert Hooke’s 1665 book Micrographia was full of detailed microscope drawings."),
     F("Hooke's law describes how what stretches?", "a spring", ["a rubber band only", "a rope", "a muscle"], "Hooke's law says that how far a spring stretches is proportional to the force."),
     F("Which famous scientist was Hooke's bitter rival?", "Isaac Newton", ["Robert Boyle", "Edmond Halley", "Christopher Wren"], "Hooke quarreled bitterly with Isaac Newton over light and gravity."),
     F("Which giant insect drawing in Micrographia shocked readers?", "flea", ["ant", "fly", "louse"], "A huge fold-out drawing of a flea astonished Micrographia's readers."),

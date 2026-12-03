@@ -15,7 +15,7 @@ export default [
     F("Which Spielberg company's logo shows a bike flying across the moon?", "Amblin Entertainment", ["Lucasfilm", "Bad Robot", "Imagine Entertainment"], "Amblin Entertainment's logo shows the boy's bike flying across the moon from E.T."),
     F("Which 1971 TV movie about a menacing truck was Spielberg's breakthrough?", "Duel", ["Convoy", "Killdozer", "Road Rage"], "Spielberg's TV movie Duel, about a motorist hunted by a truck, launched his career in 1971."),
     F("Which 1974 film starring Goldie Hawn was Spielberg's first theatrical feature?", "The Sugarland Express", ["Badlands", "Thieves Like Us", "Night Moves"], "The Sugarland Express, starring Goldie Hawn, was Spielberg's first theatrical feature in 1974."),
-    F("Which 2022 film is Spielberg's semi-autobiographical story of his childhood?", "The Fabelmans", ["Belfast", "Armageddon Time", "Roma"], "The Fabelmans is Spielberg's semi-autobiographical film about a boy who falls in love with movies."),
+    F("Which 2022 film is Spielberg's semi-autobiographical story of his childhood?", "The Fabelmans", ["Belfast", "Armageddon Time", "Roma"], "The 2022 film The Fabelmans is Spielberg's semi-autobiographical film about a boy who falls in love with movies."),
   ]),
   T('chaplin', 'Charlie Chaplin', [
     F("What was Charlie Chaplin's bowler-hatted character called?", "the Tramp", ["the Kid", "the Clown", "the Dandy"], "Chaplin's most famous character was the Tramp, with a bowler hat, cane and baggy trousers."),

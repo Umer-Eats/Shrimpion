@@ -11,8 +11,8 @@ export default [
   ]),
   T('diacritics', 'Diacritics', [
     F("What are marks like accents on letters called?", "diacritics", ["ligatures", "serifs", "glyphs"], "Accent marks on letters are diacritics."),
-    F("What is the wavy mark over the Spanish ñ called?", "tilde", ["cedilla", "umlaut", "caron"], "The wavy mark over ñ is a tilde."),
-    F("What is the hook under the French ç called?", "cedilla", ["tilde", "breve", "macron"], "The hook under ç is a cedilla."),
+    F("What is the wavy mark over the Spanish ñ called?", "tilde", ["cedilla", "umlaut", "caron"], "The wavy mark over the Spanish ñ is called tilde."),
+    F("What is the hook under the French ç called?", "cedilla", ["tilde", "breve", "macron"], "The hook under the French ç is called cedilla."),
     F("What are the two dots over German ü called?", "umlaut", ["acute", "grave", "circumflex"], "The two dots over ü are an umlaut."),
     F("What is the little hat over French ê called?", "circumflex", ["tilde", "acute", "breve"], "The hat-shaped mark is a circumflex."),
     F("What is the flat line over a long vowel, as in ā, called?", "macron", ["breve", "ogonek", "caron"], "The flat line over a long vowel is a macron."),
@@ -35,7 +35,7 @@ export default [
   ]),
   T('false-friends', 'False Friends', [
     F("What are words that look alike in two languages but mean different things called?", "false friends", ["synonyms", "homophones", "cognates"], "Look-alike words with different meanings are false friends."),
-    F("What does Spanish embarazada really mean?", "pregnant", ["embarrassed", "angry", "lost"], "Spanish embarazada means pregnant."),
+    F("What does Spanish embarazada really mean?", "pregnant", ["embarrassed", "angry", "lost"], "Spanish embarazada really means pregnant."),
     F("What does German Gift mean?", "poison", ["present", "talent", "money"], "German Gift means poison."),
     F("What does French librairie mean?", "bookshop", ["library", "free", "freedom"], "French librairie means bookshop."),
     F("What does Italian camera mean?", "room", ["camera", "chamber pot", "car"], "In Italian, camera means room."),

@@ -2,11 +2,11 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('rachmaninoff', 'Sergei Rachmaninoff', [
-    F("Which country was Rachmaninoff from?", "Russia", ["Poland", "Austria", "Hungary"], "Rachmaninoff was from Russia."),
-    F("Which instrument did Rachmaninoff play brilliantly?", "piano", ["violin", "cello", "organ"], "He was a brilliant pianist who played piano."),
-    F("Which Rachmaninoff piano concerto is a famous showpiece?", "Second", ["First", "Fifth", "Seventh"], "His Second Piano Concerto is a famous showpiece."),
-    F("Which work is based on a theme by Paganini?", "Rhapsody on a Theme", ["Vocalise", "The Bells", "Isle of the Dead"], "His Rhapsody on a Theme of Paganini uses it."),
-    F("What was unusual about Rachmaninoff's hands?", "very large", ["very small", "six fingers", "missing a thumb"], "His hands were very large."),
+    F("Which country was Rachmaninoff from?", "Russia", ["Poland", "Austria", "Hungary"], "Sergei Rachmaninoff was from Russia."),
+    F("Which instrument did Rachmaninoff play brilliantly?", "piano", ["violin", "cello", "organ"], "Sergei Rachmaninoff was a brilliant pianist who played piano."),
+    F("Which Rachmaninoff piano concerto is a famous showpiece?", "Second", ["First", "Fifth", "Seventh"], "Sergei Rachmaninoff’s Second Piano Concerto is a famous showpiece."),
+    F("Which work is based on a theme by Paganini?", "Rhapsody on a Theme", ["Vocalise", "The Bells", "Isle of the Dead"], "Sergei Rachmaninoff’s Rhapsody on a Theme of Paganini uses it."),
+    F("What was unusual about Rachmaninoff's hands?", "very large", ["very small", "six fingers", "missing a thumb"], "Sergei Rachmaninoff’s hands were very large."),
     F("Which film features Rachmaninoff's Third Concerto?", "Shine", ["Amadeus", "Whiplash", "La La Land"], "The film Shine features his Third."),
   ]),
   T('metallica', 'Metallica', [
@@ -21,9 +21,9 @@ export default [
     F("What family of instruments is the French horn in?", "brass", ["woodwind", "strings", "percussion"], "The French horn is brass."),
     F("Where does a horn player put their hand?", "in the bell", ["on the keys", "on a string", "on the mouthpiece"], "The player puts a hand in the bell."),
     F("What were early horns used for?", "hunting", ["fishing", "farming", "battle only"], "Early horns were used for hunting."),
-    F("About how long is the coiled tubing of a horn?", "4 meters", ["1 meter", "10 meters", "50 cm"], "Its tubing is about 4 meters long."),
+    F("About how long is the coiled tubing of a horn?", "4 meters", ["1 meter", "10 meters", "50 cm"], "The French Horn’s tubing is about 4 meters long."),
     F("Which Peter and the Wolf character does the horn play?", "the wolf", ["the cat", "the bird", "Peter"], "The horns play the wolf."),
-    F("Which composer wrote four famous horn concertos?", "Mozart", ["Bach", "Chopin", "Liszt"], "Mozart wrote four horn concertos."),
+    F("Which composer wrote four famous horn concertos?", "Mozart", ["Bach", "Chopin", "Liszt"], "Mozart wrote four famous horn concertos."),
   ]),
   T('ska', 'Ska', [
     F("Which country is ska from?", "Jamaica", ["Cuba", "Trinidad", "USA"], "Ska is from Jamaica."),
@@ -42,11 +42,11 @@ export default [
     F("Which singer recorded a famous live album there in 1962?", "James Brown", ["Ray Charles", "Sam Cooke", "Otis Redding"], "James Brown's Live at the Apollo was recorded in 1962."),
   ]),
   T('jimi-hendrix', 'Jimi Hendrix', [
-    F("Which instrument did Jimi Hendrix play?", "electric guitar", ["drums", "piano", "bass"], "Hendrix played electric guitar."),
-    F("Which hand did Hendrix play guitar with?", "left", ["right", "both", "neither"], "Hendrix played left-handed."),
-    F("Which festival did Hendrix close in 1969?", "Woodstock", ["Glastonbury", "Monterey", "Isle of Wight"], "Hendrix closed Woodstock."),
-    F("Which anthem did Hendrix famously play at Woodstock?", "The Star-Spangled Banner", ["America", "God Save the Queen", "Dixie"], "He played The Star-Spangled Banner."),
-    F("What did Hendrix do to his guitar at Monterey in 1967?", "set it on fire", ["signed it", "painted it", "threw it in a lake"], "He set it on fire."),
+    F("Which instrument did Jimi Hendrix play?", "electric guitar", ["drums", "piano", "bass"], "Jimi Hendrix played electric guitar."),
+    F("Which hand did Hendrix play guitar with?", "left", ["right", "both", "neither"], "Jimi Hendrix played left-handed."),
+    F("Which festival did Hendrix close in 1969?", "Woodstock", ["Glastonbury", "Monterey", "Isle of Wight"], "Jimi Hendrix closed Woodstock."),
+    F("Which anthem did Hendrix famously play at Woodstock?", "The Star-Spangled Banner", ["America", "God Save the Queen", "Dixie"], "Jimi Hendrix played The Star-Spangled Banner."),
+    F("What did Hendrix do to his guitar at Monterey in 1967?", "set it on fire", ["signed it", "painted it", "threw it in a lake"], "Jimi Hendrix set it on fire."),
     F("Which Bob Dylan song did Hendrix make his own?", "All Along the Watchtower", ["Like a Rolling Stone", "Blowin' in the Wind", "Mr. Tambourine Man"], "Hendrix made All Along the Watchtower his own."),
   ]),
   T('jukebox', 'The Jukebox', [
@@ -55,6 +55,6 @@ export default [
     F("Which company made the classic bubble jukeboxes?", "Wurlitzer", ["Sony", "RCA", "Philips"], "Wurlitzer made the classic jukeboxes."),
     F("Where were jukeboxes popular?", "diners and bars", ["churches", "libraries", "schools"], "Jukeboxes were popular in diners and bars."),
     F("What was a juke joint?", "a music bar", ["a prison", "a dance shoe", "a car part"], "A juke joint was a music bar, often in the South."),
-    F("Which decade was the jukebox's golden age?", "1940s", ["1900s", "1970s", "1990s"], "Its golden age was the 1940s."),
+    F("Which decade was the jukebox's golden age?", "1940s", ["1900s", "1970s", "1990s"], "The Jukebox’s golden age was the 1940s."),
   ]),
 ];

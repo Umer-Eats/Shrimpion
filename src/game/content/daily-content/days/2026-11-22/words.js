@@ -18,7 +18,7 @@ export default [
     F("Which highest-scoring Scrabble letters include Z?", "Q and Z", ["X and J", "K and V", "W and Y"], "Q and Z score 10 points."),
   ]),
   T('endangered-languages', 'Endangered Languages', [
-    F("About how many languages are spoken in the world?", "about 7,000", ["about 700", "about 70,000", "about 200"], "There are about 7,000 languages."),
+    F("About how many languages are spoken in the world?", "about 7,000", ["about 700", "about 70,000", "about 200"], "The world has about 7,000 living languages, many of them endangered."),
     F("About what share may vanish by 2100?", "half", ["a tenth", "all", "none"], "Experts fear half may vanish."),
     F("Which language was revived in Cornwall after dying out?", "Cornish", ["Manx only", "Norn", "Pictish"], "Cornish was revived."),
     F("Which Isle of Man language was revived from recordings?", "Manx", ["Cornish", "Breton", "Norn"], "Manx was revived."),
@@ -34,16 +34,16 @@ export default [
     F("Which Pygmalion professor studies accents?", "Henry Higgins", ["Doctor Dolittle", "Professor Plum", "Doctor Watson"], "Henry Higgins studies accents."),
   ]),
   T('body-idioms', 'Body-Part Idioms', [
-    F("What does cost an arm and a leg mean?", "very expensive", ["very painful", "very cheap", "very hard"], "It means very expensive."),
+    F("What does cost an arm and a leg mean?", "very expensive", ["very painful", "very cheap", "very hard"], "Body-Part Idioms means very expensive."),
     F("Which idiom means to be nervous before a show?", "cold feet", ["butterflies", "itchy palms", "stiff neck"], "Nerves can give you cold feet."),
     F("What does break a leg mean to an actor?", "good luck", ["fall down", "quit", "be careful"], "Actors say it for good luck."),
-    F("What does pulling someone's leg mean?", "joking with them", ["helping them", "tripping them", "hurrying them"], "It means joking with them."),
+    F("What does pulling someone's leg mean?", "joking with them", ["helping them", "tripping them", "hurrying them"], "Body-Part Idioms means joking with them."),
     F("What does see eye to eye mean?", "agree", ["argue", "stare", "spy"], "To see eye to eye is to agree."),
     F("Which body part do you keep a stiff one of to stay brave?", "upper lip", ["back", "neck", "jaw"], "Brave Britons keep a stiff upper lip."),
   ]),
   T('tok-pisin', 'Tok Pisin and Creoles', [
     F("Which country speaks Tok Pisin?", "Papua New Guinea", ["Fiji", "Samoa", "Vanuatu"], "Tok Pisin is spoken in Papua New Guinea."),
-    F("What does Tok Pisin mean?", "talk pidgin", ["true talk", "big talk", "island talk"], "Its name means talk pidgin."),
+    F("What does Tok Pisin mean?", "talk pidgin", ["true talk", "big talk", "island talk"], "Tok Pisin and Creoles’ name means talk pidgin."),
     F("What is a pidgin that becomes a mother tongue called?", "a creole", ["a dialect", "a jargon", "a code"], "A native pidgin becomes a creole."),
     F("Which creole is spoken widely in Haiti?", "Haitian Creole", ["Papiamento", "Bislama", "Krio"], "Haiti speaks Haitian Creole."),
     F("Which Caribbean creole mixes Spanish, Portuguese and Dutch?", "Papiamento", ["Patois", "Gullah", "Sranan"], "Papiamento is spoken in Aruba."),

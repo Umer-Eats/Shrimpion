@@ -14,8 +14,8 @@ export default [
   T('eratosthenes', 'Eratosthenes', [
     F("What did Eratosthenes famously measure around 240 BC?", "Earth's circumference", ["the Moon's distance", "the speed of light", "the Sun's size"], "Around 240 BC, Eratosthenes measured Earth's circumference with remarkable accuracy."),
     F("Which famous library did Eratosthenes run?", "Library of Alexandria", ["Library of Pergamum", "Library of Nineveh", "House of Wisdom"], "Eratosthenes was chief librarian of the Library of Alexandria."),
-    F("Which simple algorithm by Eratosthenes finds prime numbers?", "the sieve", ["the ladder", "the wheel", "the net"], "His prime-finding method, the sieve, crosses out multiples to leave only primes."),
-    F("To measure the Earth, he compared shadows in Alexandria and which southern town?", "Syene", ["Memphis", "Thebes", "Meroë"], "He compared shadows at noon in Alexandria and Syene, today's Aswan."),
+    F("Which simple algorithm by Eratosthenes finds prime numbers?", "the sieve", ["the ladder", "the wheel", "the net"], "Eratosthenes’ prime-finding method, the sieve, crosses out multiples to leave only primes."),
+    F("To measure the Earth, he compared shadows in Alexandria and which southern town?", "Syene", ["Memphis", "Thebes", "Meroë"], "Eratosthenes compared shadows at noon in Alexandria and Syene, today's Aswan."),
     F("Which field did Eratosthenes help found and give its name?", "geography", ["astronomy", "cartography", "geology"], "Eratosthenes coined the word geography and wrote one of the first books on it."),
     F("Which nickname, meaning second-best, did rivals give Eratosthenes?", "Beta", ["Deuteros", "Omega", "Secundus"], "Rivals nicknamed him Beta, saying he was second-best at everything."),
   ]),

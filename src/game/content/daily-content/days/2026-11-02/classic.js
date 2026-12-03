@@ -5,8 +5,8 @@ export default [
     F("Which Van Gogh painting shows a swirling night sky over a village?", "The Starry Night", ["Café Terrace at Night", "The Night Watch", "Impression, Sunrise"], "Vincent van Gogh painted The Starry Night in 1889 from the window of an asylum room."),
     F("Which yellow flowers did Van Gogh paint in a famous series?", "sunflowers", ["tulips", "daffodils", "marigolds"], "Van Gogh painted a series of sunflowers to decorate his friend Gauguin's room."),
     F("What was Van Gogh's nationality?", "Dutch", ["Belgian", "French", "German"], "Vincent van Gogh was a Dutch painter who did much of his greatest work in France."),
-    F("Which brother supported Van Gogh and received hundreds of his letters?", "Theo", ["Willem", "Cor", "Paul"], "His brother Theo, an art dealer, supported Vincent and received hundreds of his letters."),
-    F("In which southern French town did Van Gogh paint The Yellow House?", "Arles", ["Nice", "Avignon", "Marseille"], "Van Gogh rented the Yellow House in Arles in 1888 and hoped to found an artists' colony there."),
+    F("Which brother supported Van Gogh and received hundreds of his letters?", "Theo", ["Willem", "Cor", "Paul"], "Vincent van Gogh’s brother Theo, an art dealer, supported Vincent and received hundreds of his letters."),
+    F("In which southern French town did Van Gogh paint The Yellow House?", "Arles", ["Nice", "Avignon", "Marseille"], "Vincent van Gogh rented and painted the Yellow House in Arles in 1888, hoping to found an artists’ colony in the town."),
     F("About how many paintings did Van Gogh sell in his lifetime, by most accounts?", "one", ["none", "a dozen", "about fifty"], "By most accounts Van Gogh sold just one painting in his lifetime, The Red Vineyard."),
   ]),
   T('great-wall', 'The Great Wall of China', [
@@ -20,7 +20,7 @@ export default [
   T('wright-brothers', 'The Wright Brothers', [
     F("What were the first names of the Wright brothers?", "Orville and Wilbur", ["Orville and Walter", "William and Wilbur", "Oscar and Wilbur"], "Orville and Wilbur Wright made the first powered, controlled airplane flights."),
     F("In which year did the Wright brothers first fly?", "1903", ["1893", "1910", "1927"], "The Wright brothers made their first powered flights on 17 December 1903."),
-    F("Near which North Carolina town did they make their first flights?", "Kitty Hawk", ["Wilmington", "Raleigh", "Asheville"], "They made their first flights at Kill Devil Hills near Kitty Hawk, North Carolina."),
+    F("Near which North Carolina town did they make their first flights?", "Kitty Hawk", ["Wilmington", "Raleigh", "Asheville"], "The Wright Brothers made their first flights at Kill Devil Hills near Kitty Hawk, North Carolina."),
     F("What business did the Wright brothers run in Dayton, Ohio?", "bicycle shop", ["printing press", "hardware store", "clock repair"], "The Wrights funded their experiments by running a bicycle shop in Dayton, Ohio."),
     F("About how long did the first powered flight last?", "12 seconds", ["3 seconds", "59 seconds", "2 minutes"], "Orville's first powered flight lasted about 12 seconds and covered 120 feet."),
     F("What technique of twisting the wingtips did the Wrights use to steer?", "wing warping", ["aileron flaps", "tail rudders only", "weight shifting"], "The Wrights steered by wing warping, twisting the wingtips like a bird."),

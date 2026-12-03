@@ -31,14 +31,14 @@ export default [
     F("Which huge glacier in Argentina is famous for calving?", "Perito Moreno", ["Vatnajökull", "Aletsch", "Hubbard"], "The Perito Moreno Glacier is famous for calving."),
     F("Which Welsh community settled in Patagonia in 1865?", "Welsh settlers", ["Irish settlers", "German settlers", "Italian settlers"], "Welsh settlers arrived in Patagonia in 1865."),
     F("Which flightless bird runs across Patagonia?", "rhea", ["emu", "ostrich", "kiwi"], "The rhea runs across Patagonia."),
-    F("Who is said to have named Patagonia?", "Ferdinand Magellan", ["Christopher Columbus", "Amerigo Vespucci", "Francis Drake"], "Ferdinand Magellan is said to have named it."),
+    F("Who is said to have named Patagonia?", "Ferdinand Magellan", ["Christopher Columbus", "Amerigo Vespucci", "Francis Drake"], "Ferdinand Magellan is said to have given Patagonia its name."),
   ]),
   T('faroe-islands', 'The Faroe Islands', [
     F("Which country do the Faroe Islands belong to?", "Denmark", ["Norway", "Iceland", "UK"], "The Faroe Islands belong to Denmark."),
     F("In which ocean are the Faroe Islands?", "North Atlantic", ["Pacific", "Indian", "Arctic"], "The Faroes are in the North Atlantic."),
     F("Which animal outnumbers people on the Faroes?", "sheep", ["cows", "goats", "horses"], "On the Faroes, sheep outnumber people."),
     F("What does Faroe Islands mean?", "Sheep Islands", ["Far Islands", "Fire Islands", "Fish Islands"], "Faroe Islands means Sheep Islands."),
-    F("What is the capital of the Faroe Islands?", "Tórshavn", ["Reykjavík", "Nuuk", "Bergen"], "Tórshavn is the capital."),
+    F("What is the capital of the Faroe Islands?", "Tórshavn", ["Reykjavík", "Nuuk", "Bergen"], "The capital of the Faroe Islands is Tórshavn."),
     F("Which lake seems to hover above the ocean on the Faroes?", "Sørvágsvatn", ["Loch Ness", "Lake Mývatn", "Thingvallavatn"], "Lake Sørvágsvatn seems to hover over the sea."),
   ]),
   T('mediterranean', 'The Mediterranean', [
@@ -46,8 +46,8 @@ export default [
     F("What does Mediterranean mean in Latin?", "middle of the land", ["blue sea", "warm water", "great sea"], "Mediterranean means middle of the land."),
     F("Which is the largest island in the Mediterranean?", "Sicily", ["Sardinia", "Crete", "Cyprus"], "The biggest Mediterranean island is Sicily, ahead of Sardinia."),
     F("Which canal links the Mediterranean to the Red Sea?", "Suez Canal", ["Panama Canal", "Corinth Canal", "Kiel Canal"], "The Suez Canal links it to the Red Sea."),
-    F("What did the Romans call the Mediterranean?", "Mare Nostrum", ["Mare Magnum", "Mare Album", "Mare Medium"], "The Romans called it Mare Nostrum, our sea."),
-    F("In which geologic age did the Mediterranean nearly dry up?", "Messinian", ["Jurassic", "Cambrian", "Pleistocene"], "It nearly dried up in the Messinian age, about 6 million years ago."),
+    F("What did the Romans call the Mediterranean?", "Mare Nostrum", ["Mare Magnum", "Mare Album", "Mare Medium"], "The Romans called the Mediterranean Mare Nostrum, meaning our sea."),
+    F("In which geologic age did the Mediterranean nearly dry up?", "Messinian", ["Jurassic", "Cambrian", "Pleistocene"], "The Mediterranean nearly dried up in the Messinian age, about 6 million years ago."),
   ]),
   T('enclaves', 'Enclaves and Exclaves', [
     F("What is a country entirely surrounded by one other country called?", "an enclave", ["an island", "a colony", "a province"], "A country inside another is an enclave."),

@@ -25,7 +25,7 @@ export default [
     F("What small, hot remnant will the Sun leave behind?", "white dwarf", ["neutron star", "pulsar", "quasar"], "The Sun will leave a white dwarf."),
     F("What do the biggest stars collapse into?", "black holes", ["planets", "moons", "comets"], "The biggest stars collapse into black holes."),
     F("What is a fast-spinning neutron star that beams radio waves?", "pulsar", ["quasar", "nova", "magnetar"], "A pulsar is a spinning neutron star."),
-    F("Who discovered the first pulsar in 1967?", "Jocelyn Bell Burnell", ["Vera Rubin", "Henrietta Leavitt", "Cecilia Payne"], "Jocelyn Bell Burnell discovered the first pulsar."),
+    F("Who discovered the first pulsar in 1967?", "Jocelyn Bell Burnell", ["Vera Rubin", "Henrietta Leavitt", "Cecilia Payne"], "Jocelyn Bell Burnell discovered the first pulsar in 1967."),
   ]),
   T('teeth', 'Teeth', [
     F("What is the hardest substance in the body?", "tooth enamel", ["bone", "nail", "cartilage"], "Your tooth enamel is the hardest substance in the body."),
@@ -44,11 +44,11 @@ export default [
     F("What bumps on legume roots hold the bacteria?", "nodules", ["tubers", "bulbs", "spores"], "The bacteria live in root nodules."),
   ]),
   T('lord-kelvin', 'Lord Kelvin', [
-    F("What temperature scale is named after Lord Kelvin?", "Kelvin", ["Celsius", "Fahrenheit", "Rankine"], "The Kelvin scale is named after him."),
-    F("Where does the Kelvin scale start?", "absolute zero", ["freezing water", "boiling water", "room temperature"], "Zero on the Kelvin scale is absolute zero."),
+    F("What temperature scale is named after Lord Kelvin?", "Kelvin", ["Celsius", "Fahrenheit", "Rankine"], "The Lord Kelvin scale is named after him."),
+    F("Where does the Kelvin scale start?", "absolute zero", ["freezing water", "boiling water", "room temperature"], "Zero on the Lord Kelvin scale is absolute zero."),
     F("What was Lord Kelvin's real name?", "William Thomson", ["William Kelvin", "James Watt", "John Kelvin"], "Lord Kelvin's real name was William Thomson."),
     F("Which country was Lord Kelvin from?", "Britain", ["France", "Germany", "USA"], "Lord Kelvin was from Britain."),
-    F("Which undersea cable did Kelvin help lay?", "transatlantic telegraph", ["Channel Tunnel", "Suez Canal", "Panama Canal"], "Kelvin helped lay the transatlantic telegraph cable."),
+    F("Which undersea cable did Kelvin help lay?", "transatlantic telegraph", ["Channel Tunnel", "Suez Canal", "Panama Canal"], "Lord Kelvin helped lay the transatlantic telegraph cable."),
     F("Which Glasgow river is the title Kelvin named after?", "River Kelvin", ["River Clyde", "River Tay", "River Forth"], "The title comes from the River Kelvin in Glasgow."),
   ]),
 ];

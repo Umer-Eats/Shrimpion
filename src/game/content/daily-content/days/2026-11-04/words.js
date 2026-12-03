@@ -10,7 +10,7 @@ export default [
     F("Which avocado dip's name means avocado sauce in Nahuatl?", "guacamole", ["pico de gallo", "mole", "salsa verde"], "The word guacamole comes from ahuacamolli, avocado sauce."),
   ]),
   T('oxymorons', 'Oxymorons', [
-    F("What is a phrase that combines contradictory words, like jumbo shrimp, called?", "oxymoron", ["pun", "simile", "palindrome"], "A phrase like jumbo shrimp is an oxymoron."),
+    F("What is a phrase that combines contradictory words, like jumbo shrimp, called?", "oxymoron", ["pun", "simile", "palindrome"], "A phrase that combines contradictory words, like jumbo shrimp, is called oxymoron."),
     F("What does oxymoron mean in Greek?", "sharp-dull", ["two-faced", "half-true", "wise fool"], "Oxymoron comes from Greek words meaning sharp-dull."),
     F("Which oxymoron describes a noise with no sound?", "deafening silence", ["quiet roar", "loud whisper", "silent scream"], "A deafening silence is a classic oxymoron."),
     F("In Romeo and Juliet, parting is such sweet what?", "sorrow", ["pain", "regret", "farewell"], "Juliet says parting is such sweet sorrow."),
@@ -51,9 +51,9 @@ export default [
   ]),
   T('rogets-thesaurus', "Roget's Thesaurus", [
     F("What does a thesaurus list?", "synonyms", ["definitions", "rhymes", "dates"], "A thesaurus lists synonyms, words with similar meanings."),
-    F("What was Peter Mark Roget's profession?", "doctor", ["lawyer", "priest", "sailor"], "Peter Mark Roget was a doctor."),
+    F("What was Peter Mark Roget's profession?", "doctor", ["lawyer", "priest", "sailor"], "Peter Mark Roget's profession was doctor."),
     F("In which year was Roget's Thesaurus first published?", "1852", ["1755", "1828", "1901"], "Roget's Thesaurus was first published in 1852."),
-    F("What does thesaurus mean in Greek?", "treasure", ["word list", "lexicon", "library"], "Thesaurus comes from the Greek for treasure or storehouse."),
+    F("What does thesaurus mean in Greek?", "treasure", ["word list", "lexicon", "library"], "Roget's Thesaurus comes from the Greek for treasure or storehouse."),
     F("How did Roget organize the words, instead of alphabetically?", "by ideas", ["by length", "by origin", "by sound"], "Roget organized words by ideas, in about a thousand categories."),
     F("Which calculating device did Roget invent?", "log-log slide rule", ["adding machine", "difference engine", "abacus"], "Roget invented the log-log slide rule in 1814."),
   ]),

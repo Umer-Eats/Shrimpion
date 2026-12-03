@@ -13,9 +13,9 @@ export default [
     F("Which sport did Wayne Gretzky play?", "ice hockey", ["basketball", "soccer", "baseball"], "Wayne Gretzky is often called the greatest player in ice hockey history."),
     F("What is Gretzky's nickname?", "The Great One", ["The Rocket", "Mr. Hockey", "Super Mario"], "Gretzky is nicknamed The Great One."),
     F("Which number did Gretzky wear, now retired across the whole NHL?", "99", ["9", "66", "87"], "Gretzky's number 99 is retired across the entire NHL."),
-    F("For which team did Gretzky win four Stanley Cups?", "Edmonton Oilers", ["Los Angeles Kings", "New York Rangers", "St. Louis Blues"], "Gretzky won four Stanley Cups with the Edmonton Oilers."),
-    F("What was Gretzky's 1988 trade to Los Angeles nicknamed?", "The Trade", ["The Deal", "The Betrayal", "The Swap"], "His 1988 move to Los Angeles is simply called The Trade."),
-    F("How many goals did Gretzky score in one season, a record, in 1981–82?", "92", ["76", "87", "99"], "Gretzky scored 92 goals in the 1981–82 season."),
+    F("For which team did Gretzky win four Stanley Cups?", "Edmonton Oilers", ["Los Angeles Kings", "New York Rangers", "St. Louis Blues"], "Wayne Gretzky won four Stanley Cups with the Edmonton Oilers."),
+    F("What was Gretzky's 1988 trade to Los Angeles nicknamed?", "The Trade", ["The Deal", "The Betrayal", "The Swap"], "Wayne Gretzky’s 1988 move to Los Angeles is simply called The Trade."),
+    F("How many goals did Gretzky score in one season, a record, in 1981–82?", "92", ["76", "87", "99"], "Wayne Gretzky scored 92 goals in the 1981–82 season."),
   ]),
   T('kentucky-derby', 'The Kentucky Derby', [
     F("What sport is the Kentucky Derby?", "horse racing", ["car racing", "rowing", "golf"], "The Kentucky Derby is America's most famous event in horse racing."),
@@ -35,10 +35,10 @@ export default [
   ]),
   T('simone-biles', 'Simone Biles', [
     F("Which sport does Simone Biles compete in?", "gymnastics", ["diving", "figure skating", "track"], "Simone Biles is a star of gymnastics."),
-    F("Which country does Biles represent?", "United States", ["Canada", "Russia", "China"], "Biles represents the United States."),
+    F("Which country does Biles represent?", "United States", ["Canada", "Russia", "China"], "Simone Biles represents the United States."),
     F("What do gymnasts call skills named after Biles?", "the Biles", ["the Simone", "the Twister", "the American"], "Several skills are named the Biles after her."),
     F("At which 2016 Olympics did Biles win four golds?", "Rio de Janeiro", ["London", "Tokyo", "Beijing"], "Biles won four golds at the 2016 Rio de Janeiro Olympics."),
-    F("What term did Biles use for losing her sense of position in the air in 2021?", "the twisties", ["the spins", "the jitters", "the drops"], "Biles withdrew from events in Tokyo with the twisties, losing her air sense."),
+    F("What term did Biles use for losing her sense of position in the air in 2021?", "the twisties", ["the spins", "the jitters", "the drops"], "At the Tokyo Olympics in 2021, Simone Biles withdrew from events after getting the twisties and losing her sense of position in the air."),
     F("How tall is Biles?", "about 142 cm", ["about 160 cm", "about 175 cm", "about 130 cm"], "Biles stands about 142 cm tall, or 4 feet 8 inches."),
   ]),
   T('fencing', 'Fencing', [
@@ -47,7 +47,7 @@ export default [
     F("Which weapon lets fencers hit the whole body?", "épée", ["foil", "sabre", "rapier"], "With the épée, the whole body is a valid target."),
     F("What do fencers say to acknowledge a hit?", "touché", ["en garde", "allez", "prêt"], "Fencers say touché, French for touched, to admit a hit."),
     F("What is the forward-lunging attack in fencing called?", "lunge", ["parry", "riposte", "feint"], "A fencer attacks with a lunge, pushing off the back leg."),
-    F("Which Hungarian sabre fencer won six Olympic golds from 1932 to 1960?", "Aladár Gerevich", ["Rudolf Kárpáti", "Pál Kovács", "Edoardo Mangiarotti"], "Aladár Gerevich won six Olympic golds across 28 years."),
+    F("Which Hungarian sabre fencer won six Olympic golds from 1932 to 1960?", "Aladár Gerevich", ["Rudolf Kárpáti", "Pál Kovács", "Edoardo Mangiarotti"], "Hungarian sabre fencer Aladár Gerevich won six straight team golds at the Olympics from 1932 to 1960."),
   ]),
   T('polo', 'Polo', [
     F("What do polo players ride?", "horses", ["camels", "bikes", "elephants"], "Polo is played on horses."),

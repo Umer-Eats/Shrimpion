@@ -2,7 +2,7 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('copa-america', 'The Copa América', [
-    F("Which continent's football championship is the Copa América?", "South America", ["Europe", "Africa", "Asia"], "It is South America's football championship."),
+    F("Which continent's football championship is the Copa América?", "South America", ["Europe", "Africa", "Asia"], "The Copa América is South America's football championship."),
     F("When was the first Copa América held?", "1916", ["1930", "1950", "1966"], "The first Copa América was held in 1916."),
     F("Which country has won the most Copa Américas?", "Argentina", ["Brazil", "Uruguay", "Chile"], "Argentina has won the most titles."),
     F("Which star finally won his first Copa with Argentina in 2021?", "Lionel Messi", ["Diego Maradona", "Sergio Agüero", "Ángel Di María"], "Lionel Messi won in 2021."),
@@ -10,12 +10,12 @@ export default [
     F("Which country hosted the 2024 Copa América?", "USA", ["Brazil", "Mexico", "Argentina"], "The 2024 edition was held in the USA."),
   ]),
   T('johan-cruyff', 'Johan Cruyff', [
-    F("Which country did Johan Cruyff play for?", "Netherlands", ["Belgium", "Germany", "Spain"], "Cruyff played for the Netherlands."),
-    F("Which famous move is named after Cruyff?", "Cruyff Turn", ["Rabona", "Bicycle Kick", "Rainbow Flick"], "The Cruyff Turn is named after him."),
-    F("Which style of play is Cruyff linked to?", "Total Football", ["Catenaccio", "Long Ball", "Park the Bus"], "Cruyff is linked to Total Football."),
-    F("Which Dutch club did Cruyff star for?", "Ajax", ["PSV", "Feyenoord", "AZ"], "Cruyff starred for Ajax."),
-    F("Which Spanish club did Cruyff later coach?", "Barcelona", ["Real Madrid", "Sevilla", "Valencia"], "Cruyff coached Barcelona."),
-    F("Which shirt number did Cruyff famously wear?", "14", ["9", "10", "7"], "Cruyff famously wore 14."),
+    F("Which country did Johan Cruyff play for?", "Netherlands", ["Belgium", "Germany", "Spain"], "Johan Cruyff played for the Netherlands."),
+    F("Which famous move is named after Cruyff?", "Cruyff Turn", ["Rabona", "Bicycle Kick", "Rainbow Flick"], "The Johan Cruyff Turn is named after him."),
+    F("Which style of play is Cruyff linked to?", "Total Football", ["Catenaccio", "Long Ball", "Park the Bus"], "Johan Cruyff is linked to Total Football."),
+    F("Which Dutch club did Cruyff star for?", "Ajax", ["PSV", "Feyenoord", "AZ"], "Johan Cruyff starred for Ajax."),
+    F("Which Spanish club did Cruyff later coach?", "Barcelona", ["Real Madrid", "Sevilla", "Valencia"], "Johan Cruyff coached Barcelona."),
+    F("Which shirt number did Cruyff famously wear?", "14", ["9", "10", "7"], "Johan Cruyff famously wore 14."),
   ]),
   T('iditarod', 'The Iditarod', [
     F("What kind of race is the Iditarod?", "sled dog race", ["car race", "horse race", "ski race"], "The Iditarod is a sled dog race."),
@@ -35,18 +35,18 @@ export default [
   ]),
   T('rafael-nadal', 'Rafael Nadal', [
     F("Which country is Rafael Nadal from?", "Spain", ["Argentina", "Italy", "Portugal"], "Rafael Nadal is from Spain."),
-    F("Which surface is Nadal called the King of?", "clay", ["grass", "hard court", "carpet"], "Nadal is called the King of clay."),
-    F("How many French Open titles did Nadal win?", "14", ["7", "10", "20"], "Nadal won 14 French Open titles."),
+    F("Which surface is Nadal called the King of?", "clay", ["grass", "hard court", "carpet"], "Rafael Nadal is called the King of clay."),
+    F("How many French Open titles did Nadal win?", "14", ["7", "10", "20"], "Rafael Nadal won 14 French Open titles."),
     F("Which hand does Nadal play tennis with?", "left", ["right", "both", "neither"], "Nadal plays with his left hand."),
-    F("Which Spanish island is Nadal from?", "Mallorca", ["Ibiza", "Tenerife", "Menorca"], "Nadal is from Mallorca."),
-    F("Which great rival did Nadal beat in the 2008 Wimbledon final?", "Roger Federer", ["Novak Djokovic", "Andy Murray", "Andy Roddick"], "Nadal beat Roger Federer in 2008."),
+    F("Which Spanish island is Nadal from?", "Mallorca", ["Ibiza", "Tenerife", "Menorca"], "Rafael Nadal is from Mallorca."),
+    F("Which great rival did Nadal beat in the 2008 Wimbledon final?", "Roger Federer", ["Novak Djokovic", "Andy Murray", "Andy Roddick"], "Rafael Nadal beat Roger Federer in 2008."),
   ]),
   T('karate', 'Karate', [
     F("Which country does karate come from?", "Japan", ["China", "Korea", "Thailand"], "Karate comes from Japan."),
     F("What does karate mean?", "empty hand", ["strong fist", "fast foot", "quiet mind"], "Karate means empty hand."),
     F("Which Japanese island is karate's birthplace?", "Okinawa", ["Hokkaido", "Kyushu", "Honshu"], "Karate was born on Okinawa."),
     F("What color belt is the highest common rank?", "black", ["red", "white", "brown"], "The highest common rank is the black belt."),
-    F("What is a set sequence of karate moves called?", "kata", ["kumite", "dojo", "gi"], "A set sequence is a kata."),
+    F("What is a set sequence of karate moves called?", "kata", ["kumite", "dojo", "gi"], "A set sequence of karate moves is called kata."),
     F("At which Olympics did karate debut?", "Tokyo 2020", ["Beijing 2008", "London 2012", "Paris 2024"], "Karate debuted at Tokyo 2020."),
   ]),
   T('netball', 'Netball', [

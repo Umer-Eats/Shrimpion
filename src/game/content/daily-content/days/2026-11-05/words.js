@@ -12,7 +12,7 @@ export default [
   T('pangrams', 'Pangrams', [
     F("What is a sentence that uses every letter of the alphabet called?", "pangram", ["anagram", "palindrome", "lipogram"], "A sentence using every letter of the alphabet is a pangram."),
     F("Which animal jumps over the lazy dog in the famous pangram?", "fox", ["cat", "frog", "rabbit"], "The quick brown fox jumps over the lazy dog."),
-    F("Why was the fox pangram popular with typists?", "tests every key", ["it is short", "it rhymes", "it is funny"], "The sentence tests every key, so typists used it to check machines."),
+    F("Why was the fox pangram popular with typists?", "tests every key", ["it is short", "it rhymes", "it is funny"], "The quick brown fox pangram was useful to typists because it tests every key for the letters of the alphabet."),
     F("What is a perfect pangram?", "each letter once", ["no vowels", "rhyming", "a palindrome too"], "A perfect pangram uses each letter once, with no repeats."),
     F("What is writing that deliberately avoids a letter called?", "lipogram", ["pangram", "tautogram", "acrostic"], "A lipogram is writing that leaves out a certain letter."),
     F("Which French novel was written entirely without the letter e?", "La Disparition", ["Les Misérables", "Zazie dans le métro", "L'Étranger"], "Georges Perec wrote La Disparition without a single letter e."),

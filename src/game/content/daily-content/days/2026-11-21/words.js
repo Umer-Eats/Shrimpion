@@ -23,7 +23,7 @@ export default [
     F("Who deciphered hieroglyphs in 1822?", "Champollion", ["Thomas Young", "Howard Carter", "Napoleon"], "Jean-François Champollion did it."),
     F("Which ancient script was written with wedges on clay?", "cuneiform", ["hieroglyphs", "Linear B", "runes"], "Wedge script is cuneiform."),
     F("Which Mycenaean script was decoded by Michael Ventris?", "Linear B", ["Linear A", "Rongorongo", "Indus script"], "Michael Ventris decoded Linear B."),
-    F("Which language did Jesus most likely speak?", "Aramaic", ["Latin", "Greek", "Arabic"], "He most likely spoke Aramaic."),
+    F("Which language did Jesus most likely speak?", "Aramaic", ["Latin", "Greek", "Arabic"], "Dead Languages most likely spoke Aramaic."),
   ]),
   T('pig-latin', 'Pig Latin and Language Games', [
     F("What does hello become in Pig Latin?", "ellohay", ["hellopig", "olleh", "hellay"], "In Pig Latin, hello becomes ellohay."),
@@ -38,7 +38,7 @@ export default [
     F("What does crocodile tears mean?", "fake sadness", ["real grief", "happiness", "anger"], "Crocodile tears show fake sadness."),
     F("What does a white elephant mean?", "a costly useless thing", ["a rare animal", "a gift of luck", "a big secret"], "A white elephant is a costly useless thing."),
     F("Which idiom means to suspect a trick?", "smell a rat", ["hold your horses", "rat race", "drowned rat"], "To suspect something is to smell a rat."),
-    F("What does the elephant in the room mean?", "an ignored problem", ["a big guest", "a mess", "a surprise"], "It is an obvious but an ignored problem."),
+    F("What does the elephant in the room mean?", "an ignored problem", ["a big guest", "a mess", "a surprise"], "Animal Idioms is an obvious but an ignored problem."),
     F("Which idiom means to wait patiently?", "hold your horses", ["dark horse", "horse around", "high horse"], "Wait a moment: hold your horses."),
   ]),
   T('tagalog', 'Tagalog', [

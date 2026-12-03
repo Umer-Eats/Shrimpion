@@ -4,8 +4,8 @@ export default [
   T('victoria-falls', 'Victoria Falls', [
     F("Which river plunges over Victoria Falls?", "Zambezi", ["Nile", "Congo", "Limpopo"], "The Zambezi River plunges over Victoria Falls."),
     F("Which two countries share Victoria Falls?", "Zambia and Zimbabwe", ["Kenya and Tanzania", "Malawi and Mozambique", "Angola and Namibia"], "Victoria Falls lies on the border of Zambia and Zimbabwe."),
-    F("What does the local name Mosi-oa-Tunya mean?", "the smoke that thunders", ["the white water", "the great drop", "the river's end"], "Its local name, Mosi-oa-Tunya, means the smoke that thunders."),
-    F("Which Scottish explorer named the falls after Queen Victoria?", "David Livingstone", ["Mungo Park", "Richard Burton", "John Speke"], "David Livingstone named the falls in 1855."),
+    F("What does the local name Mosi-oa-Tunya mean?", "the smoke that thunders", ["the white water", "the great drop", "the river's end"], "Victoria Falls’ local name, Mosi-oa-Tunya, means the smoke that thunders."),
+    F("Which Scottish explorer named the falls after Queen Victoria?", "David Livingstone", ["Mungo Park", "Richard Burton", "John Speke"], "David Livingstone named the Victoria Falls in 1855."),
     F("What is the natural rock pool at the edge of the falls called?", "Devil's Pool", ["Angel's Bath", "Lion's Basin", "Rainbow Pool"], "Brave visitors swim in Devil's Pool at the very lip of the falls."),
     F("What does the spray from the falls make visible at night under a full moon?", "a moonbow", ["an aurora", "a halo", "fireflies"], "On full-moon nights, the spray creates a moonbow."),
   ]),

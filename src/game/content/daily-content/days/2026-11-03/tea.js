@@ -39,7 +39,7 @@ export default [
     F("Why did tea smuggling boom in 18th-century Britain?", "high taxes", ["bad weather", "low demand", "no ships"], "Because of high taxes, smuggled tea was far cheaper."),
     F("From which countries was much smuggled tea brought?", "Netherlands and France", ["Spain and Italy", "Russia and Sweden", "Ireland and Scotland"], "Smugglers ran tea in from the Netherlands and France."),
     F("Which act of 1784 cut tea tax and ended mass smuggling?", "Commutation Act", ["Tea Act", "Navigation Act", "Corn Law"], "The Commutation Act of 1784 slashed the tea tax."),
-    F("Which prime minister passed the 1784 tax cut?", "William Pitt the Younger", ["Lord North", "Robert Walpole", "Lord Bute"], "William Pitt the Younger cut the tea tax from 119 to 12.5 percent."),
+    F("Which prime minister passed the 1784 tax cut?", "William Pitt the Younger", ["Lord North", "Robert Walpole", "Lord Bute"], "In 1784, Prime Minister William Pitt the Younger cut the tea tax from 119 to 12.5 percent."),
     F("What was cheap fake tea made from ash leaves and sheep dung called?", "smouch", ["slop", "dross", "bitty"], "Fraudsters sold smouch, fake tea made from ash leaves and worse."),
     F("Which Kent and Sussex gang was notorious for smuggling tea?", "Hawkhurst Gang", ["Kray Gang", "Peaky Blinders", "Sabini Gang"], "The Hawkhurst Gang was notorious for smuggling tea."),
   ]),

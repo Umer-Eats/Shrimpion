@@ -26,7 +26,7 @@ export default [
     F("Which Spanish region has its own bagpipe called the gaita?", "Galicia", ["Catalonia", "Andalusia", "Valencia"], "Galicia, in northwest Spain, has its own bagpipe, the gaita."),
   ]),
   T('country-music', 'Country Music', [
-    F("Which US city is called Music City for its country scene?", "Nashville", ["Memphis", "Austin", "Atlanta"], "Nashville is called Music City."),
+    F("Which US city is called Music City for its country scene?", "Nashville", ["Memphis", "Austin", "Atlanta"], "Nashville is called Country Music City."),
     F("Which country star wrote Jolene and 9 to 5?", "Dolly Parton", ["Loretta Lynn", "Reba McEntire", "Patsy Cline"], "Dolly Parton wrote Jolene and 9 to 5."),
     F("Which singer was known as the Man in Black?", "Johnny Cash", ["Willie Nelson", "Hank Williams", "Merle Haggard"], "Johnny Cash was known as the Man in Black."),
     F("Which 1927 recording sessions are called the big bang of country music?", "Bristol Sessions", ["Nashville Sessions", "Sun Sessions", "Texas Sessions"], "The 1927 Bristol Sessions are called the big bang of country music."),

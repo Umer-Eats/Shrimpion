@@ -2,10 +2,10 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('monument-valley', 'Monument Valley', [
-    F("Which two US states does Monument Valley straddle?", "Arizona and Utah", ["Nevada and Utah", "Colorado and Utah", "Arizona and Nevada"], "It sits on the line between Arizona and Utah."),
+    F("Which two US states does Monument Valley straddle?", "Arizona and Utah", ["Nevada and Utah", "Colorado and Utah", "Arizona and Nevada"], "Monument Valley sits on the line between Arizona and Utah."),
     F("Which Native nation manages Monument Valley?", "Navajo Nation", ["Hopi", "Apache", "Ute"], "The park is run by the Navajo Nation."),
-    F("Which film director made Monument Valley a Western icon?", "John Ford", ["Sergio Leone", "Howard Hawks", "Clint Eastwood"], "John Ford shot many Westerns there."),
-    F("What are the valley's tall flat-topped rocks called?", "buttes", ["fjords", "atolls", "drumlins"], "Its famous towers are sandstone buttes."),
+    F("Which film director made Monument Valley a Western icon?", "John Ford", ["Sergio Leone", "Howard Hawks", "Clint Eastwood"], "Director John Ford made Monument Valley an icon of the Western by filming many of his movies in the area."),
+    F("What are the valley's tall flat-topped rocks called?", "buttes", ["fjords", "atolls", "drumlins"], "Monument Valley’s famous towers are sandstone buttes."),
     F("What gives the valley's sandstone its red color?", "iron oxide", ["copper", "sulfur", "coal"], "Rusty iron oxide stains the sandstone red."),
     F("Where does Forrest Gump stop running?", "Monument Valley", ["Grand Canyon", "Death Valley", "Yosemite"], "Forrest stops running on a road near Monument Valley."),
   ]),
@@ -36,15 +36,15 @@ export default [
   T('malta', 'Malta', [
     F("Which sea surrounds Malta?", "Mediterranean", ["Adriatic", "Aegean", "Black Sea"], "Malta sits in the Mediterranean."),
     F("Which knightly order ruled Malta from 1530?", "Knights Hospitaller", ["Knights Templar", "Teutonic Knights", "Livonian Order"], "The Knights Hospitaller ruled until Napoleon came."),
-    F("What is Malta's capital?", "Valletta", ["Mdina", "Sliema", "Rabat"], "The capital is Valletta."),
+    F("What is Malta's capital?", "Valletta", ["Mdina", "Sliema", "Rabat"], "Malta's capital is Valletta."),
     F("Which medal did the whole island receive in 1942?", "George Cross", ["Victoria Cross", "Iron Cross", "Purple Heart"], "Malta received the George Cross for its wartime siege."),
     F("Which language family is Maltese part of?", "Semitic", ["Romance", "Germanic", "Slavic"], "Maltese is a Semitic language written in Latin letters."),
     F("Which ancient stone temples in Malta predate Stonehenge?", "Ġgantija", ["Knossos", "Skara Brae", "Petra"], "The temples of Ġgantija are over 5,000 years old."),
   ]),
   T('bay-of-fundy', 'The Bay of Fundy', [
-    F("What is the Bay of Fundy famous for?", "highest tides", ["warmest water", "deepest trench", "biggest icebergs"], "It has the highest tides on Earth."),
+    F("What is the Bay of Fundy famous for?", "highest tides", ["warmest water", "deepest trench", "biggest icebergs"], "The Bay of Fundy has the highest tides on Earth."),
     F("Which country is the Bay of Fundy in?", "Canada", ["USA", "Iceland", "Norway"], "The bay lies in Canada."),
-    F("About how high can Fundy's tides rise?", "16 meters", ["2 meters", "6 meters", "40 meters"], "Its tides can reach 16 meters."),
+    F("About how high can Fundy's tides rise?", "16 meters", ["2 meters", "6 meters", "40 meters"], "The Bay of Fundy’s tides can reach 16 meters."),
     F("Which province lines the bay's northern shore?", "New Brunswick", ["Quebec", "Ontario", "Newfoundland"], "New Brunswick faces Nova Scotia across the bay."),
     F("Which flowerpot-shaped rocks can you walk around at low tide?", "Hopewell Rocks", ["Twelve Apostles", "Old Man of Hoy", "Giant's Causeway"], "At low tide, you can walk among the Hopewell Rocks."),
     F("What is a river wave pushed upstream by the tide called?", "tidal bore", ["tsunami", "rip current", "seiche"], "Fundy's rivers see a tidal bore."),

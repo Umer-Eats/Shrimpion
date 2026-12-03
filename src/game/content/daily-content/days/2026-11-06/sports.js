@@ -11,11 +11,11 @@ export default [
   ]),
   T('lionel-messi', 'Lionel Messi', [
     F("Which country does Lionel Messi play for?", "Argentina", ["Spain", "Brazil", "Uruguay"], "Lionel Messi plays for Argentina."),
-    F("Which club did Messi join as a boy?", "Barcelona", ["Real Madrid", "River Plate", "Boca Juniors"], "Messi joined Barcelona as a boy."),
-    F("In which year did Messi win the World Cup?", "2022", ["2014", "2018", "2010"], "Messi won the World Cup in 2022 in Qatar."),
-    F("What was Messi's first contract with Barcelona reportedly written on?", "a napkin", ["a receipt", "a menu", "a ticket"], "His first Barcelona deal was reportedly written on a napkin in 2000."),
-    F("In which Argentine city was Messi born?", "Rosario", ["Buenos Aires", "Córdoba", "Mendoza"], "Messi was born in Rosario in 1987."),
-    F("Which US club did Messi join in 2023?", "Inter Miami", ["LA Galaxy", "New York City FC", "Atlanta United"], "Messi joined Inter Miami in 2023."),
+    F("Which club did Messi join as a boy?", "Barcelona", ["Real Madrid", "River Plate", "Boca Juniors"], "Lionel Messi joined Barcelona as a boy."),
+    F("In which year did Messi win the World Cup?", "2022", ["2014", "2018", "2010"], "Lionel Messi won the World Cup in 2022 in Qatar."),
+    F("What was Messi's first contract with Barcelona reportedly written on?", "a napkin", ["a receipt", "a menu", "a ticket"], "Lionel Messi’s first Barcelona deal was reportedly written on a napkin in 2000."),
+    F("In which Argentine city was Messi born?", "Rosario", ["Buenos Aires", "Córdoba", "Mendoza"], "Lionel Messi was born in Rosario in 1987."),
+    F("Which US club did Messi join in 2023?", "Inter Miami", ["LA Galaxy", "New York City FC", "Atlanta United"], "Lionel Messi joined Inter Miami in 2023."),
   ]),
   T('boston-marathon', 'The Boston Marathon', [
     F("Since which year has the Boston Marathon been run?", "1897", ["1920", "1950", "1870"], "The Boston Marathon has been run every year since 1897."),
@@ -36,10 +36,10 @@ export default [
   T('jackie-robinson', 'Jackie Robinson', [
     F("Which sport did Jackie Robinson play?", "baseball", ["basketball", "football", "boxing"], "Jackie Robinson played baseball."),
     F("What barrier did Robinson break in 1947?", "the color line", ["the sound barrier", "the age limit", "the salary cap"], "In 1947 Robinson broke the color line in Major League Baseball."),
-    F("For which team did Robinson play?", "Brooklyn Dodgers", ["New York Yankees", "Boston Red Sox", "Chicago Cubs"], "Robinson played for the Brooklyn Dodgers."),
+    F("For which team did Robinson play?", "Brooklyn Dodgers", ["New York Yankees", "Boston Red Sox", "Chicago Cubs"], "Jackie Robinson played for the Brooklyn Dodgers."),
     F("Which number did Robinson wear, now retired by every team?", "42", ["24", "7", "23"], "Robinson's number 42 is retired by every MLB team."),
-    F("Which executive signed Robinson?", "Branch Rickey", ["Walter O'Malley", "Leo Durocher", "Bill Veeck"], "The Dodgers executive Branch Rickey signed Robinson."),
-    F("At which university did Robinson letter in four sports?", "UCLA", ["USC", "Stanford", "Berkeley"], "Robinson lettered in four sports at UCLA."),
+    F("Which executive signed Robinson?", "Branch Rickey", ["Walter O'Malley", "Leo Durocher", "Bill Veeck"], "The Dodgers executive Branch Rickey signed Jackie Robinson."),
+    F("At which university did Robinson letter in four sports?", "UCLA", ["USC", "Stanford", "Berkeley"], "Jackie Robinson lettered in four sports at UCLA."),
   ]),
   T('rowing', 'Rowing', [
     F("What do rowers sit facing?", "backward", ["forward", "sideways", "upward"], "Rowers sit facing backward, toward the stern."),

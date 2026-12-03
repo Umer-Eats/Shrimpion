@@ -19,9 +19,9 @@ export default [
   ]),
   T('klingon', 'Klingon and Invented Languages', [
     F("Which TV franchise features Klingon?", "Star Trek", ["Star Wars", "Doctor Who", "Babylon 5"], "Klingon comes from Star Trek."),
-    F("Who designed the Klingon language?", "Marc Okrand", ["Gene Roddenberry", "J. R. R. Tolkien", "David Peterson"], "Marc Okrand designed Klingon."),
+    F("Who designed the Klingon language?", "Marc Okrand", ["Gene Roddenberry", "J. R. R. Tolkien", "David Peterson"], "Marc Okrand designed the Klingon language."),
     F("Which language did David Peterson create for Game of Thrones horse lords?", "Dothraki", ["Valyrian", "Elvish", "Na'vi"], "David Peterson created Dothraki for the show."),
-    F("Which language did Paul Frommer invent for Avatar?", "Na'vi", ["Klingon", "Huttese", "Simlish"], "In Avatar, they speak Na'vi."),
+    F("Which language did Paul Frommer invent for Avatar?", "Na'vi", ["Klingon", "Huttese", "Simlish"], "Paul Frommer invented Na'vi for the film Avatar."),
     F("Which language do The Sims speak?", "Simlish", ["Minionese", "Gibberish", "Sindarin"], "The Sims speak Simlish."),
     F("Which classic play has been translated into Klingon?", "Hamlet", ["Macbeth", "Othello", "King Lear"], "Shakespeare's Hamlet has been translated into Klingon."),
   ]),

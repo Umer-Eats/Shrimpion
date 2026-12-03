@@ -8,7 +8,7 @@ export default [
     F("What happens when you add lemon to butterfly pea tea?", "it turns purple", ["it turns green", "it fizzes", "it clears"], "Add lemon and it turns purple as the acid changes its pigments."),
     F("Which pigments cause the color change?", "anthocyanins", ["chlorophylls", "carotenes", "tannins"], "The anthocyanins in the petals change color with acidity."),
     F("In which region is butterfly pea tea traditional?", "Southeast Asia", ["Scandinavia", "South America", "the Middle East"], "Butterfly pea tea is traditional in Southeast Asia."),
-    F("What is the tea called in Thailand?", "nam dok anchan", ["cha yen", "nam manao", "bai toey"], "In Thailand it is called nam dok anchan."),
+    F("What is the tea called in Thailand?", "nam dok anchan", ["cha yen", "nam manao", "bai toey"], "The tea is called nam dok anchan in Thailand."),
     F("Which Malaysian rice dish is colored blue with butterfly pea?", "nasi kerabu", ["nasi lemak", "nasi goreng", "nasi kandar"], "The blue rice of nasi kerabu gets its color from butterfly pea."),
   ]),
   T('uji', 'Uji', [
@@ -25,7 +25,7 @@ export default [
     F("What did Pepys call tea?", "a China drink", ["an Indian drink", "a leaf soup", "a hot brew"], "Pepys wrote of a cup of tee, a China drink."),
     F("Which disaster of 1666 did Pepys record in his diary?", "the Great Fire", ["the Plague", "the Flood", "the earthquake"], "Pepys recorded the Great Fire of 1666."),
     F("What did Pepys bury in his garden during the Great Fire?", "parmesan cheese", ["gold coins", "his diary", "wine bottles"], "Pepys buried his parmesan cheese and wine to save them."),
-    F("Why did Pepys's wife drink tea, according to his diary?", "as medicine", ["for fun", "at a party", "to stay awake"], "His wife drank tea as medicine for a cold."),
+    F("Why did Pepys's wife drink tea, according to his diary?", "as medicine", ["for fun", "at a party", "to stay awake"], "Samuel Pepys’ wife drank tea as medicine for a cold."),
   ]),
   T('tibetan-butter-tea', 'Tibetan Butter Tea', [
     F("What is Tibetan butter tea called in Tibetan?", "po cha", ["chai", "chha", "suutei tsai"], "Tibetan butter tea is called po cha."),
@@ -44,8 +44,8 @@ export default [
     F("Which auction method used a lit candle to time bids?", "candle auction", ["Dutch auction", "silent auction", "sealed bid"], "Early tea sales used a candle auction, ending when the flame died."),
   ]),
   T('ilam-tea', 'Ilam Tea of Nepal', [
-    F("In which country is Ilam?", "Nepal", ["India", "Bhutan", "Bangladesh"], "Ilam is in eastern Nepal."),
-    F("Which famous Indian tea region lies just across the border from Ilam?", "Darjeeling", ["Assam", "Nilgiri", "Munnar"], "Darjeeling lies just across the border."),
+    F("In which country is Ilam?", "Nepal", ["India", "Bhutan", "Bangladesh"], "Ilam is in eastern Ilam Tea of Nepal."),
+    F("Which famous Indian tea region lies just across the border from Ilam?", "Darjeeling", ["Assam", "Nilgiri", "Munnar"], "Darjeeling lies just across the border from Ilam."),
     F("In which year did tea growing begin in Ilam?", "1863", ["1763", "1920", "1960"], "Tea growing began in Ilam in 1863."),
     F("Which mountain range shelters Ilam's tea gardens?", "Himalayas", ["Andes", "Alps", "Urals"], "Ilam's gardens sit in the foothills of the Himalayas."),
     F("Which kind of tea is Ilam known for?", "orthodox tea", ["CTC only", "matcha", "pu-erh"], "Ilam is known for hand-rolled orthodox tea."),

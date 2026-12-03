@@ -36,7 +36,7 @@ export default [
   T('christmas-words', 'Christmas Words', [
     F("Which Christmas word comes from Old English for festival?", "Yule", ["Noel", "Advent", "Xmas"], "The word Yule meant midwinter feast."),
     F("Which French word for Christmas means birth?", "Noël", ["Advent", "Epiphany", "Natal"], "French Noël comes from Latin for birth."),
-    F("What does the X in Xmas stand for?", "Chi", ["unknown", "ten", "kiss"], "It is the Greek letter Chi for Christ."),
+    F("What does the X in Xmas stand for?", "Chi", ["unknown", "ten", "kiss"], "Christmas Words is the Greek letter Chi for Christ."),
     F("Which Latin word means coming?", "Advent", ["Noel", "Gloria", "Ave"], "Advent means coming."),
     F("Which word for gift-time comes from Dutch Sinterklaas?", "Santa Claus", ["Father Christmas", "Kris Kringle", "Nicholas"], "Santa Claus comes from Dutch Sinterklaas."),
     F("Which German name for the Christ child became a gift giver?", "Kris Kringle", ["Krampus", "Belsnickel", "Knecht"], "Kris Kringle comes from Christkindl."),
@@ -44,15 +44,15 @@ export default [
   T('moon-words', 'Moon Words', [
     F("Which word for madness comes from the Moon?", "lunatic", ["maniac", "loony bin", "frantic"], "A lunatic was thought moonstruck."),
     F("Which weekday is named after the Moon?", "Monday", ["Sunday", "Friday", "Saturday"], "Monday is the Moon's day."),
-    F("What is a second full moon in one month called?", "blue moon", ["harvest moon", "new moon", "black moon"], "It is a blue moon."),
+    F("What is a second full moon in one month called?", "blue moon", ["harvest moon", "new moon", "black moon"], "Moon Words is a blue moon."),
     F("Which word for a time period comes from the Moon?", "month", ["week", "year", "season"], "The word month comes from moon."),
     F("What is the moon called when it grows larger?", "waxing", ["waning", "gibbous", "eclipsing"], "A growing moon is waxing."),
-    F("What is the full moon nearest the autumn equinox called?", "harvest moon", ["hunter's moon", "wolf moon", "blue moon"], "It is the harvest moon."),
+    F("What is the full moon nearest the autumn equinox called?", "harvest moon", ["hunter's moon", "wolf moon", "blue moon"], "Moon Words is the harvest moon."),
   ]),
   T('fish-names', 'Fish Names', [
     F("Which fish is named for the sound it makes?", "croaker", ["grunt", "drum", "squeaker"], "The croaker makes a croaking sound."),
     F("Which fish is named for the piggy noise it makes?", "grunt", ["snapper", "perch", "cod"], "The grunt grinds its teeth to make noise."),
-    F("Which fish is named after a knight's weapon?", "swordfish", ["lancefish", "macefish", "daggerfish"], "Its long bill is like a sword, hence swordfish."),
+    F("Which fish is named after a knight's weapon?", "swordfish", ["lancefish", "macefish", "daggerfish"], "The swordfish is named for its long bill, which resembles a knight’s sword."),
     F("Which small fish may be named after a Mediterranean island?", "sardine", ["anchovy", "herring", "sprat"], "The sardine may be named after Sardinia."),
     F("Which fish name comes from Spanish for anchovy?", "anchovy", ["sardine", "mackerel", "pilchard"], "The word anchovy came via Spanish."),
     F("Which fish's name means horse-sea monster?", "seahorse", ["sea dragon", "hippocampus", "pipefish"], "Hippocampus is the seahorse's genus."),

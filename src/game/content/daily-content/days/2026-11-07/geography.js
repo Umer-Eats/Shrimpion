@@ -4,17 +4,17 @@ export default [
   T('dolomites', 'The Dolomites', [
     F("In which country are the Dolomites?", "Italy", ["Austria", "Switzerland", "France"], "The Dolomites are in northern Italy."),
     F("Which mountain range are the Dolomites part of?", "Alps", ["Pyrenees", "Apennines", "Carpathians"], "The Dolomites are part of the Alps."),
-    F("What mineral are the Dolomites named after?", "dolomite", ["marble", "granite", "basalt"], "They are named after the mineral dolomite."),
+    F("What mineral are the Dolomites named after?", "dolomite", ["marble", "granite", "basalt"], "The Dolomites are named after the mineral dolomite."),
     F("Who was the mineral dolomite named after?", "Déodat de Dolomieu", ["Horace de Saussure", "Alexander von Humboldt", "Louis Agassiz"], "French geologist Déodat de Dolomieu studied the rock."),
-    F("What is the pink glow on the peaks at sunset called?", "enrosadira", ["alpenglow only", "rosatura", "sunfire"], "The pink sunset glow is called enrosadira."),
+    F("What is the pink glow on the peaks at sunset called?", "enrosadira", ["alpenglow only", "rosatura", "sunfire"], "The pink glow on the peaks at sunset is called enrosadira."),
     F("What are the WWI mountain paths with iron cables called?", "via ferrata", ["via appia", "via sacra", "via dolorosa"], "Climbers use the iron paths called via ferrata."),
   ]),
   T('thames', 'The Thames', [
     F("Which city does the Thames flow through?", "London", ["Paris", "Dublin", "Edinburgh"], "The River Thames winds through the heart of London."),
     F("Into which sea does the Thames flow?", "North Sea", ["Irish Sea", "Celtic Sea", "Baltic Sea"], "The Thames flows into the North Sea."),
     F("Which barrier protects London from Thames floods?", "Thames Barrier", ["Thames Dam", "London Wall", "Tower Gate"], "The Thames Barrier protects London from floods."),
-    F("What was the smelly summer of 1858 called?", "the Great Stink", ["the Big Smell", "the Foul Summer", "the Long Stench"], "The summer of 1858 was the Great Stink."),
-    F("Which engineer built London's sewers after the Great Stink?", "Joseph Bazalgette", ["Isambard Brunel", "Thomas Telford", "John Rennie"], "Joseph Bazalgette built London's sewers."),
+    F("What was the smelly summer of 1858 called?", "the Great Stink", ["the Big Smell", "the Foul Summer", "the Long Stench"], "The smelly summer of 1858 is called the Great Stink."),
+    F("Which engineer built London's sewers after the Great Stink?", "Joseph Bazalgette", ["Isambard Brunel", "Thomas Telford", "John Rennie"], "Joseph Bazalgette built London's sewers after the Great Stink."),
     F("What were the fairs held on the frozen Thames called?", "frost fairs", ["ice markets", "winter fairs", "snow festivals"], "When the Thames froze, people held frost fairs on it."),
   ]),
   T('tokyo', 'Tokyo', [
@@ -30,8 +30,8 @@ export default [
     F("Which country is mostly covered by the Kalahari?", "Botswana", ["Kenya", "Egypt", "Morocco"], "The Kalahari covers most of Botswana."),
     F("Which people have lived in the Kalahari for thousands of years?", "San", ["Maasai", "Zulu", "Tuareg"], "The San people have lived in the Kalahari for thousands of years."),
     F("Which famous swampy delta lies on the Kalahari's edge?", "Okavango Delta", ["Nile Delta", "Niger Delta", "Zambezi Delta"], "The Okavango Delta floods into the Kalahari."),
-    F("What is a group of meerkats, common in the Kalahari, called?", "mob", ["pack", "herd", "pride"], "A group of meerkats is called a mob."),
-    F("What gives the Kalahari's sand its red color?", "iron oxide", ["copper", "clay", "algae"], "Its red sands get their color from iron oxide."),
+    F("What is a group of meerkats, common in the Kalahari, called?", "mob", ["pack", "herd", "pride"], "A group of meerkats, common in the Kalahari, is called mob."),
+    F("What gives the Kalahari's sand its red color?", "iron oxide", ["copper", "clay", "algae"], "The Kalahari’s red sands get their color from iron oxide."),
   ]),
   T('crete', 'Crete', [
     F("Which country is Crete part of?", "Greece", ["Italy", "Turkey", "Cyprus"], "Crete is part of Greece."),

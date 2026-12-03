@@ -2,12 +2,12 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('stravinsky', 'Igor Stravinsky', [
-    F("Which country was Igor Stravinsky born in?", "Russia", ["Poland", "Germany", "Austria"], "Stravinsky was born in Russia."),
+    F("Which country was Igor Stravinsky born in?", "Russia", ["Poland", "Germany", "Austria"], "Igor Stravinsky born was in Russia."),
     F("Which Stravinsky ballet caused a riot in Paris in 1913?", "The Rite of Spring", ["Swan Lake", "Giselle", "Coppélia"], "The Rite of Spring caused a riot in 1913."),
-    F("Which Stravinsky ballet features a magical glowing bird?", "The Firebird", ["Petrushka", "Apollo", "Orpheus"], "The Firebird features a magical bird."),
+    F("Which Stravinsky ballet features a magical glowing bird?", "The Firebird", ["Petrushka", "Apollo", "Orpheus"], "The Firebird features a magical glowing bird."),
     F("Which Stravinsky ballet is about a puppet who comes to life?", "Petrushka", ["Pulcinella", "Jeu de cartes", "Agon"], "Petrushka is about a puppet."),
     F("Which impresario's Ballets Russes staged Stravinsky's ballets?", "Sergei Diaghilev", ["George Balanchine", "Vaslav Nijinsky", "Marius Petipa"], "Sergei Diaghilev staged them."),
-    F("Which Disney film used The Rite of Spring for dinosaurs?", "Fantasia", ["Dumbo", "Bambi", "Pinocchio"], "Disney's Fantasia used it for dinosaurs."),
+    F("Which Disney film used The Rite of Spring for dinosaurs?", "Fantasia", ["Dumbo", "Bambi", "Pinocchio"], "Disney’s Fantasia used The Rite of Spring to score a sequence about dinosaurs."),
   ]),
   T('the-who', 'The Who', [
     F("Which country are The Who from?", "England", ["USA", "Ireland", "Australia"], "The Who are from England."),
@@ -22,7 +22,7 @@ export default [
     F("What were the first steelpans made from?", "oil drums", ["car doors", "pots", "cans"], "The first steelpans were made from oil drums."),
     F("What is a steelpan band called?", "steel band", ["brass band", "pipe band", "jazz band"], "A steelpan group is a steel band."),
     F("Which festival features steelpan competitions?", "Carnival", ["Diwali", "Halloween", "Easter"], "Carnival features steelpan competitions."),
-    F("What is the big Trinidad steelpan competition called?", "Panorama", ["Calypso Cup", "Soca Fest", "Drum Off"], "The big competition is Panorama."),
+    F("What is the big Trinidad steelpan competition called?", "Panorama", ["Calypso Cup", "Soca Fest", "Drum Off"], "The big Trinidad steelpan competition is called Panorama."),
     F("In which century was the steelpan invented?", "20th century", ["18th century", "19th century", "21st century"], "The steelpan was invented in the 20th century."),
   ]),
   T('gospel', 'Gospel', [
@@ -35,7 +35,7 @@ export default [
   ]),
   T('royal-albert-hall', 'The Royal Albert Hall', [
     F("In which city is the Royal Albert Hall?", "London", ["Edinburgh", "Manchester", "Bath"], "The Royal Albert Hall is in London."),
-    F("Who is the hall named after?", "Prince Albert", ["King Albert", "Albert Einstein", "Albert Finney"], "It is named after Prince Albert."),
+    F("Who is the hall named after?", "Prince Albert", ["King Albert", "Albert Einstein", "Albert Finney"], "The Royal Albert Hall is named after Prince Albert."),
     F("Which summer concert series is held at the hall?", "The Proms", ["Glastonbury", "Live Aid", "The Brits"], "The Proms is held there each summer."),
     F("What shape is the Royal Albert Hall?", "oval", ["square", "triangle", "star"], "The hall is oval."),
     F("In which year did the hall open?", "1871", ["1801", "1851", "1921"], "The hall opened in 1871."),
@@ -44,7 +44,7 @@ export default [
   T('ray-charles', 'Ray Charles', [
     F("Which instrument did Ray Charles play?", "piano", ["violin", "trumpet", "drums"], "Ray Charles played piano."),
     F("At what age did Ray Charles go blind?", "seven", ["one", "twenty", "forty"], "Ray Charles went blind by age seven."),
-    F("Which song about a US state did Ray Charles make famous?", "Georgia on My Mind", ["New York, New York", "Sweet Home Alabama", "California Dreamin'"], "He made Georgia on My Mind famous."),
+    F("Which song about a US state did Ray Charles make famous?", "Georgia on My Mind", ["New York, New York", "Sweet Home Alabama", "California Dreamin'"], "Ray Charles made Georgia on My Mind famous."),
     F("Which Ray Charles song tells someone to hit the road?", "Hit the Road Jack", ["What'd I Say", "I Got a Woman", "Unchain My Heart"], "Hit the Road Jack tells Jack to go."),
     F("Which actor won an Oscar playing Ray Charles?", "Jamie Foxx", ["Will Smith", "Denzel Washington", "Don Cheadle"], "Jamie Foxx won an Oscar playing him."),
     F("What was Ray Charles's nickname?", "The Genius", ["The King", "The Boss", "The Voice"], "Ray Charles was called The Genius."),

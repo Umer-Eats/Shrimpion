@@ -2,25 +2,25 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('pollock', 'Jackson Pollock', [
-    F("What painting technique made Jackson Pollock famous?", "drip painting", ["pointillism", "fresco", "tempera"], "Pollock became famous for drip painting."),
-    F("Where did Pollock lay his canvases to paint?", "on the floor", ["on easels", "on walls", "on ceilings"], "He laid canvases on the floor."),
-    F("Which art movement was Pollock a leader of?", "Abstract Expressionism", ["Pop Art", "Cubism", "Surrealism"], "He led Abstract Expressionism."),
+    F("What painting technique made Jackson Pollock famous?", "drip painting", ["pointillism", "fresco", "tempera"], "Jackson Pollock became famous for drip painting."),
+    F("Where did Pollock lay his canvases to paint?", "on the floor", ["on easels", "on walls", "on ceilings"], "Jackson Pollock laid canvases on the floor."),
+    F("Which art movement was Pollock a leader of?", "Abstract Expressionism", ["Pop Art", "Cubism", "Surrealism"], "Jackson Pollock led Abstract Expressionism."),
     F("What nickname did Time magazine give Pollock?", "Jack the Dripper", ["Splash King", "Paint Thrower", "Mr. Drip"], "Time called him Jack the Dripper."),
-    F("Which painter was Pollock married to?", "Lee Krasner", ["Frida Kahlo", "Helen Frankenthaler", "Elaine de Kooning"], "He married Lee Krasner."),
-    F("Which kind of paint did Pollock often use?", "house paint", ["watercolor", "egg tempera", "pastel"], "He often used enamel house paint."),
+    F("Which painter was Pollock married to?", "Lee Krasner", ["Frida Kahlo", "Helen Frankenthaler", "Elaine de Kooning"], "Jackson Pollock married Lee Krasner."),
+    F("Which kind of paint did Pollock often use?", "house paint", ["watercolor", "egg tempera", "pastel"], "Jackson Pollock often used enamel house paint."),
   ]),
   T('sydney-opera-house', 'Sydney Opera House', [
     F("Which country is the Sydney Opera House in?", "Australia", ["New Zealand", "UK", "USA"], "The Opera House stands in Australia."),
     F("Which Danish architect designed it?", "Jørn Utzon", ["Frank Gehry", "Le Corbusier", "Norman Foster"], "Jørn Utzon designed it."),
     F("What do the roof shells look like?", "sails", ["waves only", "leaves", "clouds"], "The roof shells look like sails."),
     F("What fruit solved the roof geometry puzzle?", "an orange", ["an apple", "a melon", "a lemon"], "The shells are slices of a sphere, like peeling an orange."),
-    F("In which year did it open?", "1973", ["1953", "1963", "1983"], "It opened in 1973."),
+    F("In which year did it open?", "1973", ["1953", "1963", "1983"], "Sydney Opera House opened in 1973."),
     F("How many roof tiles cover the shells?", "over a million", ["about 10,000", "about 100", "about 50,000"], "The shells wear over a million tiles."),
   ]),
   T('light-bulb', 'The Light Bulb', [
     F("Which American is most linked to the light bulb?", "Thomas Edison", ["Nikola Tesla", "Benjamin Franklin", "Alexander Bell"], "Thomas Edison is most linked to it."),
     F("Which British inventor made a bulb at the same time?", "Joseph Swan", ["Michael Faraday", "James Watt", "Humphry Davy"], "Joseph Swan made one too."),
-    F("What material did Edison's long-lasting filament use?", "carbonized bamboo", ["gold wire", "glass thread", "steel"], "He used carbonized bamboo."),
+    F("What material did Edison's long-lasting filament use?", "carbonized bamboo", ["gold wire", "glass thread", "steel"], "Thomas Edison used carbonized bamboo."),
     F("Which metal filament replaced carbon?", "tungsten", ["copper", "silver", "iron"], "Filaments of tungsten replaced carbon."),
     F("Which California bulb has glowed since 1901?", "Centennial Light", ["Eternal Flame", "Liberty Lamp", "Edison Star"], "The Centennial Light has burned since 1901."),
     F("Which modern bulbs use semiconductors?", "LED", ["halogen", "neon", "incandescent"], "LED bulbs use semiconductors."),
@@ -30,7 +30,7 @@ export default [
     F("Which English queen faced the Armada?", "Elizabeth I", ["Mary I", "Victoria", "Anne"], "Elizabeth I faced it."),
     F("Which Spanish king sent the Armada?", "Philip II", ["Charles V", "Ferdinand", "Philip IV"], "Philip II sent it."),
     F("Which English captain was said to finish his bowls game first?", "Francis Drake", ["Walter Raleigh", "John Hawkins", "Martin Frobisher"], "Francis Drake finished his game."),
-    F("What did the English send burning into the Armada?", "fireships", ["cannons", "arrows", "barrels"], "They sent fireships into the fleet."),
+    F("What did the English send burning into the Armada?", "fireships", ["cannons", "arrows", "barrels"], "The Spanish Armada sent fireships into the fleet."),
     F("What wrecked many Spanish ships afterward?", "storms", ["icebergs", "pirates", "whales"], "Fierce storms wrecked many ships."),
   ]),
   T('tigers', 'Tigers', [

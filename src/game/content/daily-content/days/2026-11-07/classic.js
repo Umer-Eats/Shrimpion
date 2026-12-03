@@ -20,10 +20,10 @@ export default [
   T('thomas-edison', 'Thomas Edison', [
     F("Which everyday invention is Thomas Edison most famous for improving?", "light bulb", ["telephone", "radio", "airplane"], "Edison is most famous for a long-lasting light bulb."),
     F("Which machine for recording sound did Edison invent in 1877?", "phonograph", ["gramophone", "radio", "telegraph"], "Edison invented the phonograph in 1877."),
-    F("Where was Edison's New Jersey lab, which gave him his nickname?", "Menlo Park", ["Silicon Valley", "Edison Hall", "Newark"], "His lab gave him the nickname the Wizard of Menlo Park."),
+    F("Where was Edison's New Jersey lab, which gave him his nickname?", "Menlo Park", ["Silicon Valley", "Edison Hall", "Newark"], "Thomas Edison’s lab gave him the nickname the Wizard of Menlo Park."),
     F("Which kind of current did Edison champion against Tesla's AC?", "direct current", ["alternating current", "static", "pulse current"], "Edison championed direct current in the War of the Currents."),
-    F("About how many US patents did Edison hold?", "over 1,000", ["about 50", "about 200", "over 5,000"], "Edison held over 1,000 US patents."),
-    F("Which nursery rhyme did Edison first record on the phonograph?", "Mary Had a Little Lamb", ["Humpty Dumpty", "Jack and Jill", "Baa, Baa, Black Sheep"], "On his first phonograph recording, Edison recited Mary Had a Little Lamb."),
+    F("About how many US patents did Edison hold?", "over 1,000", ["about 50", "about 200", "over 5,000"], "Thomas Edison held over 1,000 US patents."),
+    F("Which nursery rhyme did Edison first record on the phonograph?", "Mary Had a Little Lamb", ["Humpty Dumpty", "Jack and Jill", "Baa, Baa, Black Sheep"], "On Thomas Edison’s first phonograph recording, Edison recited Mary Had a Little Lamb."),
   ]),
   T('french-revolution', 'The French Revolution', [
     F("In which year did the French Revolution begin?", "1789", ["1776", "1815", "1848"], "The French Revolution began in 1789."),

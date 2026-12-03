@@ -11,14 +11,14 @@ export default [
   ]),
   T('ampersand-at', 'The Ampersand and @', [
     F("What is the & symbol called?", "ampersand", ["asterisk", "at sign", "tilde"], "The & symbol is called an ampersand."),
-    F("Which Latin word for and does the ampersand's shape come from?", "et", ["ad", "in", "est"], "It fuses the Latin word et."),
+    F("Which Latin word for and does the ampersand's shape come from?", "et", ["ad", "in", "est"], "The Ampersand and @ fuses the Latin word et."),
     F("Which phrase gave the ampersand its name?", "and per se and", ["and so on", "and also", "and then"], "Children recited and per se and at the end of the alphabet."),
     F("Who first put the @ sign in an email address in 1971?", "Ray Tomlinson", ["Tim Berners-Lee", "Vint Cerf", "Bill Gates"], "Ray Tomlinson first used @ in an email address in 1971."),
     F("What do Italians call the @ sign, after a snail?", "chiocciola", ["lumaca", "spirale", "riccio"], "Italians call @ the chiocciola, the snail."),
     F("Which museum added the @ sign to its design collection in 2010?", "MoMA", ["the Louvre", "the Tate", "the Prado"], "In 2010, MoMA added @ to its design collection."),
   ]),
   T('nato-alphabet', 'The NATO Phonetic Alphabet', [
-    F("Which word stands for A in the NATO alphabet?", "Alfa", ["Apple", "Able", "Alpha One"], "In the NATO alphabet, A is Alfa."),
+    F("Which word stands for A in the NATO alphabet?", "Alfa", ["Apple", "Able", "Alpha One"], "Alfa stands for A in the NATO alphabet."),
     F("Which word stands for B?", "Bravo", ["Baker", "Boy", "Beta"], "In the NATO alphabet, B is Bravo."),
     F("Which word stands for Z?", "Zulu", ["Zebra", "Zero", "Zeta"], "In the NATO alphabet, Z is Zulu."),
     F("Which word stands for the letter X?", "X-ray", ["Xylophone", "Xerox", "Xenon"], "In the NATO alphabet, X is X-ray."),
@@ -44,7 +44,7 @@ export default [
   T('surnames', 'Surnames', [
     F("What is the most common surname in England?", "Smith", ["Jones", "Brown", "Taylor"], "Smith is England's most common surname."),
     F("Which job did the surname Smith come from?", "metalworker", ["farmer", "baker", "weaver"], "A smith was a metalworker."),
-    F("What does the prefix Mac mean in Scottish names?", "son of", ["king of", "house of", "from"], "In Scottish names, Mac means son of."),
+    F("What does the prefix Mac mean in Scottish names?", "son of", ["king of", "house of", "from"], "The prefix Mac means son of in Scottish names."),
     F("What does the Irish prefix O' mean?", "descendant of", ["son of", "daughter of", "from"], "The Irish O' means grandson or descendant of."),
     F("Which job does the surname Cooper come from?", "barrel maker", ["chicken keeper", "potter", "roofer"], "A cooper was a barrel maker."),
     F("Which job did the surname Fletcher come from?", "arrow maker", ["butcher", "fisherman", "tailor"], "A fletcher was an arrow maker."),

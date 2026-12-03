@@ -12,7 +12,7 @@ export default [
   T('wellerisms', 'Wellerisms and Sayings', [
     F("Which Dickens character gave Wellerisms their name?", "Sam Weller", ["Mr. Pickwick", "Fagin", "Scrooge"], "Sam Weller gave them their name."),
     F("Which Dickens novel features Sam Weller?", "The Pickwick Papers", ["Oliver Twist", "Bleak House", "Hard Times"], "Sam Weller is in The Pickwick Papers."),
-    F("What pattern does a Wellerism follow?", "as X said", ["if X then Y", "once upon a time", "the end"], "It follows as X said."),
+    F("What pattern does a Wellerism follow?", "as X said", ["if X then Y", "once upon a time", "the end"], "A Wellerism can use the pattern as X said after a quoted expression."),
     F("What is a short wise saying called?", "aphorism", ["anecdote", "limerick", "parable"], "A wise saying is an aphorism."),
     F("What is a saying that contradicts itself called?", "paradox", ["proverb", "pun", "simile"], "A self-contradiction is a paradox."),
     F("What is an overused, tired saying called?", "cliché", ["motto", "maxim", "slogan"], "A tired saying is a cliché."),

@@ -9,7 +9,7 @@ export default [
     F("Which peoples made a strong yaupon drink called black drink?", "Native Americans", ["Vikings", "Romans", "Mongols"], "Native Americans made a strong yaupon brew called black drink."),
     F("Where does yaupon grow wild?", "the southeastern US", ["Alaska", "Scotland", "Mongolia"], "Yaupon grows wild in the southeastern US."),
     F("What unfortunate scientific name did yaupon get?", "Ilex vomitoria", ["Ilex tea", "Ilex bitter", "Ilex poison"], "Yaupon was named Ilex vomitoria."),
-    F("Which South American drink comes from a holly relative?", "yerba mate", ["rooibos", "chicha", "guaraná"], "The drink yerba mate comes from a holly relative."),
+    F("Which South American drink comes from a holly relative?", "yerba mate", ["rooibos", "chicha", "guaraná"], "The drink yerba mate comes from a Yaupon Holly relative."),
   ]),
   T('kagoshima', 'Kagoshima', [
     F("In which country is Kagoshima?", "Japan", ["China", "Korea", "Taiwan"], "Kagoshima is in Japan."),
@@ -33,12 +33,12 @@ export default [
     F("What is the famous laphet salad called?", "laphet thoke", ["som tam", "larb", "gado-gado"], "The famous salad is laphet thoke."),
     F("What crunchy items are mixed into laphet salad?", "fried beans and nuts", ["croutons", "chips", "puffed rice only"], "Laphet salad has fried beans and nuts."),
     F("When was laphet traditionally offered?", "as a peace offering", ["at funerals only", "at breakfast", "never"], "Laphet was traditionally offered as a peace offering."),
-    F("In which compartmented lacquer dish is laphet served?", "a lacquer tray", ["a teapot", "a gourd", "a basket"], "It is served in a lacquer tray with compartments."),
+    F("In which compartmented lacquer dish is laphet served?", "a lacquer tray", ["a teapot", "a gourd", "a basket"], "Laphet is served in a lacquer tray with compartments."),
   ]),
   T('willow-pattern', 'The Willow Pattern', [
     F("What color is the classic Willow pattern?", "blue and white", ["red and gold", "green and yellow", "black and white"], "The classic Willow pattern is blue and white."),
     F("What type of tableware shows the Willow pattern?", "china plates", ["glass cups", "steel pans", "wood bowls"], "The pattern appears on china plates."),
-    F("Which country's style did the Willow pattern imitate?", "China", ["Japan", "India", "Persia"], "It imitates porcelain from China."),
+    F("Which country's style did the Willow pattern imitate?", "China", ["Japan", "India", "Persia"], "The Willow Pattern imitates porcelain from China."),
     F("In which country was the Willow pattern actually designed?", "England", ["China", "Japan", "Netherlands"], "The pattern was designed in England."),
     F("What do the two lovers become at the end of the Willow legend?", "doves", ["trees", "stars", "fish"], "The lovers become doves."),
     F("Which English potter is credited with the pattern around 1790?", "Thomas Minton", ["Josiah Wedgwood", "Josiah Spode", "John Doulton"], "Thomas Minton is credited with the pattern."),

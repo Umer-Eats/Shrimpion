@@ -11,10 +11,10 @@ export default [
   ]),
   T('shakespeare-insults', 'Shakespearean Insults', [
     F("Which play has the insult Thou art a boil?", "King Lear", ["Hamlet", "Othello", "Macbeth"], "That insult comes from King Lear."),
-    F("Which phrase means a coward in Shakespeare?", "lily-livered", ["green-eyed", "hot-headed", "cold-hearted"], "A coward is lily-livered."),
+    F("Which phrase means a coward in Shakespeare?", "lily-livered", ["green-eyed", "hot-headed", "cold-hearted"], "A lily-livered means a coward in Shakespeare."),
     F("Which insult means a fool's head of wood?", "blockhead", ["airhead", "egghead", "bonehead"], "Shakespeare used blockhead."),
     F("Which play calls jealousy the green-eyed monster?", "Othello", ["Hamlet", "Macbeth", "King Lear"], "The phrase is from Othello."),
-    F("Which insult means a sneaky small dog?", "cur", ["mutt", "hound", "pup"], "A sneaky dog is a cur."),
+    F("Which insult means a sneaky small dog?", "cur", ["mutt", "hound", "pup"], "A cur means a sneaky small dog."),
     F("What does Shakespeare call a foolish person in As You Like It?", "a motley fool", ["a jester", "a dunce", "a clown"], "Jaques meets a motley fool."),
   ]),
   T('text-abbreviations', 'Text Abbreviations', [
@@ -26,12 +26,12 @@ export default [
     F("Which word was used in Morse code era for laughing?", "HI HI", ["LOL", "HAHA", "XD"], "Telegraphers sent HI HI."),
   ]),
   T('calligraphy', 'Calligraphy', [
-    F("What does calligraphy mean in Greek?", "beautiful writing", ["fast writing", "ink drawing", "art letters"], "It means beautiful writing."),
-    F("Which tool do Chinese calligraphers use?", "brush", ["quill", "pencil", "chisel"], "They use a brush."),
+    F("What does calligraphy mean in Greek?", "beautiful writing", ["fast writing", "ink drawing", "art letters"], "Calligraphy means beautiful writing."),
+    F("Which tool do Chinese calligraphers use?", "brush", ["quill", "pencil", "chisel"], "Chinese calligraphers use a brush."),
     F("Which Islamic calligraphy style is angular?", "Kufic", ["Naskh", "Thuluth", "Diwani"], "The angular style is Kufic."),
     F("What is the Japanese calligraphy art called?", "shodō", ["ikebana", "origami", "kintsugi"], "Japanese calligraphy is shodō."),
     F("Which pen tip style gives thick and thin strokes?", "broad nib", ["ballpoint", "felt tip", "rollerball"], "A broad nib gives them."),
-    F("Which class did Steve Jobs credit for Mac fonts?", "calligraphy class", ["art class", "design class", "math class"], "He credited a calligraphy class."),
+    F("Which class did Steve Jobs credit for Mac fonts?", "calligraphy class", ["art class", "design class", "math class"], "Calligraphy credited a calligraphy class."),
   ]),
   T('measurement-words', 'Measurement Words', [
     F("Which length unit came from a forearm?", "cubit", ["foot", "yard", "span"], "The cubit came from a forearm."),

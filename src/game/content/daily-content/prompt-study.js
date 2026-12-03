@@ -62,7 +62,7 @@ export const PROMPT_STUDY = {
     card('Which woodworking tool pares away shavings to flatten a board?', 'hand plane', 'A hand plane skims thin shavings off a board with a blade set into its sole.'),
     card('Which tool uses a sharpened blade with a handle to cut a mortise by hand?', 'chisel', 'A woodworking chisel can cut the walls of a mortise when struck with a mallet.'),
     card('Which tool cuts rough curves with a thin blade stretched in a U-shaped frame?', 'coping saw', 'A coping saw uses a slim blade held in a frame to follow curves in wood.'),
-    card('Which two-handled tool is pulled toward the worker to remove bark or shape green wood?', 'drawknife', 'A drawknife is pulled toward the worker by handles at both ends of its blade.'),
+    card('Which two-handled tool is pulled toward the worker to remove bark or shape green wood?', 'drawknife', 'To remove bark or shape green wood with a drawknife, the worker pulls the blade by its two handles.'),
     card('Which small two-handled plane shapes the curves of chair legs or wheel spokes?', 'spokeshave', 'A spokeshave uses a short sole and two handles to follow a curved surface.'),
     card('Which tool has a blade set crosswise to its handle for hewing timber?', 'adze', 'The blade of an adze sits crosswise to the handle so it can scoop wood from a timber surface.'),
   ]),
@@ -80,7 +80,7 @@ export const PROMPT_STUDY = {
     card('Which Japanese tea combines green tea leaves with roasted rice?', 'genmaicha', 'The roasted rice in genmaicha gives the blended green tea a toasty fragrance.'),
     card('Which Chinese green tea is also called Dragon Well?', 'Longjing', 'The flat, pan-fired leaves of Longjing are associated with the area around Hangzhou.'),
     card('Which Japanese green tea is known for being shaded before harvest and for its umami?', 'gyokuro', 'Growers shade leaves for gyokuro before picking them, producing a tea prized for its savory taste.'),
-    card('Which green tea from the Lake Tai region has a name meaning “green snail spring”?', 'Biluochun', 'The tightly curled leaves of Biluochun help give this Chinese green tea its name.'),
+    card('Which green tea from the Lake Tai region has a name meaning "green snail spring"?', 'Biluochun', 'The name Biluochun means “green snail spring” and refers to the tightly curled leaves of this green tea from the Lake Tai region.'),
   ]),
   '2026-11-11': topic('geography', 'Straits and the Waters They Join', [
     card('Which strait links the Atlantic with the Mediterranean?', 'Strait of Gibraltar', 'The Strait of Gibraltar links the Atlantic and Mediterranean between Spain and Morocco.'),
@@ -191,7 +191,7 @@ export const PROMPT_STUDY = {
     card('Which nocturnal lemur taps on wood and uses a thin finger to pull out grubs?', 'aye-aye', 'Madagascar’s aye-aye taps on wood and then uses an elongated finger to extract some of its prey.'),
     card('Which catlike Malagasy carnivore is the island’s largest native carnivorous mammal?', 'fossa', 'The fossa is Madagascar’s largest native carnivorous mammal and can hunt lemurs in trees.'),
     card('Which large black-and-white lemur is known for a loud, songlike call?', 'indri', 'The indri of eastern Madagascar uses loud calls that can carry across the forest.'),
-    card('Which small Malagasy mammal has black and yellow defensive quills?', 'lowland streaked tenrec', 'The lowland streaked tenrec can rub specialized quills together to create sounds.'),
+    card('Which small Malagasy mammal has black and yellow defensive quills?', 'lowland streaked tenrec', 'The black-and-yellow lowland streaked tenrec of Madagascar has defensive quills and can make sounds by rubbing specialized quills together.'),
     card('Which Malagasy rodent is also known as the votsotsa?', 'Malagasy giant jumping rat', 'The Malagasy giant jumping rat, also known as the votsotsa, lives in dry forests of western Madagascar.'),
   ]),
   '2026-11-25': topic('sports', 'Olympic Team Sports and Their Formats', [
@@ -237,7 +237,7 @@ export const PROMPT_STUDY = {
   '2026-11-30': topic('tea', 'Black Teas Named for Places', [
     card('Which black tea from northeastern India is known for a robust, malty flavor?', 'Assam', 'Assam tea is named for the northeastern Indian state where its leaves are grown.'),
     card('Which black tea from the Himalayan foothills can develop a muscatel aroma?', 'Darjeeling', 'Darjeeling is a tea-growing region in India known in part for muscatel notes in its second-flush black teas.'),
-    card('Which tea name uses the former name of Sri Lanka?', 'Ceylon', 'The name Ceylon still appears on teas made from leaves grown in Sri Lanka.'),
+    card('Which tea name uses the former name of Sri Lanka?', 'Ceylon', 'The former name of Sri Lanka, Ceylon, still appears on teas grown there.'),
     card('Which South Indian black tea is named for the Blue Mountains?', 'Nilgiri', 'Black tea from the Nilgiri hills grows in the highlands of southern India.'),
     card('Which Chinese black tea is named for Qimen County in Anhui?', 'Keemun', 'Keemun is an older English spelling of Qimen, the Anhui county associated with this black tea.'),
     card('Which Kenyan black tea-growing area shares its name with a town west of the Rift Valley?', 'Kericho', 'The highlands around Kericho are a major tea-growing area in western Kenya.'),

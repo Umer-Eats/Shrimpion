@@ -30,7 +30,7 @@ export default [
     F("Which ancient language also uses Devanagari?", "Sanskrit", ["Latin", "Greek", "Aramaic"], "Sanskrit also uses Devanagari."),
     F("What runs along the top of Devanagari letters?", "a horizontal line", ["dots", "accents", "a wave"], "Letters hang from a horizontal line along the top."),
     F("In which direction is Devanagari written?", "left to right", ["right to left", "top to bottom", "in columns"], "Devanagari is written left to right."),
-    F("What is the top line in Devanagari called?", "shirorekha", ["matra", "halant", "bindu"], "The top line is called the shirorekha."),
+    F("What is the top line in Devanagari called?", "shirorekha", ["matra", "halant", "bindu"], "The top line in Devanagari is called shirorekha."),
     F("Which language of Nepal is written in Devanagari?", "Nepali", ["Tibetan", "Dzongkha", "Sinhala"], "Nepali is written in Devanagari."),
   ]),
   T('words-changed-meaning', 'Words That Changed Meaning', [
@@ -45,7 +45,7 @@ export default [
     F("What is a kenning?", "a poetic compound phrase", ["a rhyme", "a song", "a riddle"], "A kenning is a poetic compound phrase."),
     F("In Old English poetry, what is the whale-road?", "the sea", ["the sky", "a river", "a beach"], "The whale-road is the sea."),
     F("Which famous Old English poem uses many kennings?", "Beowulf", ["The Canterbury Tales", "Paradise Lost", "The Odyssey"], "Beowulf uses many kennings."),
-    F("What is a bone-house in a kenning?", "a body", ["a grave", "a castle", "a cave"], "A bone-house is a body."),
+    F("What is a bone-house in a kenning?", "a body", ["a grave", "a castle", "a cave"], "A bone-house in a kenning is a body."),
     F("What is a sky-candle?", "the sun", ["a star", "a comet", "lightning"], "A sky-candle is the sun."),
     F("Which language's poetry is most famous for kennings?", "Old Norse", ["Latin", "Greek", "French"], "Old Norse poetry is famous for kennings."),
   ]),
@@ -53,8 +53,8 @@ export default [
     F("What does carpe diem mean?", "seize the day", ["love conquers all", "I came, I saw", "know thyself"], "Carpe diem means seize the day."),
     F("Who said veni, vidi, vici?", "Julius Caesar", ["Augustus", "Nero", "Cicero"], "Julius Caesar said veni, vidi, vici."),
     F("What does E pluribus unum mean?", "out of many, one", ["in God we trust", "liberty forever", "united we stand"], "E pluribus unum means out of many, one."),
-    F("Which country's motto is E pluribus unum?", "United States", ["Canada", "France", "Italy"], "It is a motto of the United States."),
+    F("Which country's motto is E pluribus unum?", "United States", ["Canada", "France", "Italy"], "Latin Mottos is a motto of the United States."),
     F("What does semper fidelis mean?", "always faithful", ["always ready", "always first", "always brave"], "Semper fidelis means always faithful."),
-    F("Which group uses the motto semper fidelis?", "US Marine Corps", ["US Army", "Royal Navy", "French Foreign Legion"], "The US Marine Corps uses semper fidelis."),
+    F("Which group uses the motto semper fidelis?", "US Marine Corps", ["US Army", "Royal Navy", "French Foreign Legion"], "US Marine Corps uses the motto semper fidelis."),
   ]),
 ];

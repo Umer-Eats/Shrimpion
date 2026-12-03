@@ -2,10 +2,10 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('picasso', 'Pablo Picasso', [
-    F("Which art style did Picasso co-found with Georges Braque?", "Cubism", ["Impressionism", "Fauvism", "Pop Art"], "Picasso and Georges Braque co-founded Cubism around 1907."),
+    F("Which art style did Picasso co-found with Georges Braque?", "Cubism", ["Impressionism", "Fauvism", "Pop Art"], "Pablo Picasso and Georges Braque co-founded Cubism around 1907."),
     F("In which country was Picasso born?", "Spain", ["France", "Italy", "Portugal"], "Pablo Picasso was born in Málaga, Spain, in 1881."),
     F("Which huge painting protests the bombing of a Basque town in 1937?", "Guernica", ["Les Demoiselles d'Avignon", "The Old Guitarist", "Three Musicians"], "Picasso painted Guernica after the bombing of the Basque town in 1937."),
-    F("What was the main color of Picasso's paintings from 1901 to 1904?", "blue", ["red", "green", "yellow"], "In his Blue Period, from 1901 to 1904, Picasso painted mostly in shades of blue."),
+    F("What was the main color of Picasso's paintings from 1901 to 1904?", "blue", ["red", "green", "yellow"], "In Pablo Picasso’s Blue Period, from 1901 to 1904, Picasso painted mostly in shades of blue."),
     F("Which African art form strongly influenced Picasso's 1907 breakthrough?", "masks", ["textiles", "pottery", "jewelry"], "African and Iberian masks strongly influenced his 1907 breakthrough painting."),
     F("Which famous painting was Picasso questioned about stealing in 1911?", "Mona Lisa", ["The Night Watch", "Venus de Milo", "Liberty Leading the People"], "Police questioned Picasso when the Mona Lisa was stolen from the Louvre in 1911."),
   ]),

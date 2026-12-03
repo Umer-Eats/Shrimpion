@@ -2,7 +2,7 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('womens-world-cup', "The Women's World Cup", [
-    F("In which year was the first Women's World Cup held?", "1991", ["1971", "1981", "2001"], "The first was held in 1991."),
+    F("In which year was the first Women's World Cup held?", "1991", ["1971", "1981", "2001"], "The first Women's World Cup was held in 1991."),
     F("Which country hosted the first Women's World Cup?", "China", ["USA", "Sweden", "Germany"], "China hosted the first one."),
     F("Which country has won the most Women's World Cups?", "USA", ["Germany", "Norway", "Japan"], "The USA has won the most Women's World Cups."),
     F("Which country won the 2023 Women's World Cup?", "Spain", ["England", "USA", "Sweden"], "Spain won in 2023."),
@@ -11,11 +11,11 @@ export default [
   ]),
   T('mia-hamm', 'Mia Hamm', [
     F("Which sport did Mia Hamm play?", "soccer", ["basketball", "tennis", "softball"], "Mia Hamm played soccer."),
-    F("Which country did Hamm play for?", "USA", ["Canada", "England", "Norway"], "Hamm played for the USA."),
-    F("How many Women's World Cups did Hamm win?", "two", ["one", "three", "four"], "Hamm won two World Cups."),
-    F("How many Olympic golds did Hamm win?", "two", ["one", "three", "none"], "Hamm won two Olympic golds."),
-    F("Which famous 1999 final did Hamm's team win on penalties?", "against China", ["against Brazil", "against Norway", "against Germany"], "They won the 1999 final against China."),
-    F("Which NBA star did Hamm famously compete with in an ad?", "Michael Jordan", ["Kobe Bryant", "Shaquille O'Neal", "LeBron James"], "She competed with Michael Jordan in an ad."),
+    F("Which country did Hamm play for?", "USA", ["Canada", "England", "Norway"], "Mia Hamm played for the USA."),
+    F("How many Women's World Cups did Hamm win?", "two", ["one", "three", "four"], "Mia Hamm won two Women's World Cups."),
+    F("How many Olympic golds did Hamm win?", "two", ["one", "three", "none"], "Mia Hamm won two Olympic golds."),
+    F("Which famous 1999 final did Hamm's team win on penalties?", "against China", ["against Brazil", "against Norway", "against Germany"], "Mia Hamm won the 1999 final against China."),
+    F("Which NBA star did Hamm famously compete with in an ad?", "Michael Jordan", ["Kobe Bryant", "Shaquille O'Neal", "LeBron James"], "Mia Hamm competed with Michael Jordan in an ad."),
   ]),
   T('open-championship', 'The Open Championship', [
     F("Which sport is The Open Championship in?", "golf", ["tennis", "cricket", "snooker"], "The Open is a golf major."),
@@ -34,12 +34,12 @@ export default [
     F("What is a kitesurfing jump with spin called?", "a rotation", ["a hang ten", "a barrel", "a cutback"], "A spinning jump is a rotation."),
   ]),
   T('ayrton-senna', 'Ayrton Senna', [
-    F("Which country was Ayrton Senna from?", "Brazil", ["Argentina", "Portugal", "Spain"], "Senna was from Brazil."),
-    F("Which sport did Senna race in?", "Formula One", ["IndyCar", "rally", "MotoGP"], "Senna raced in Formula One."),
-    F("How many F1 world titles did Senna win?", "three", ["one", "five", "seven"], "Senna won three world titles."),
+    F("Which country was Ayrton Senna from?", "Brazil", ["Argentina", "Portugal", "Spain"], "Ayrton Senna was from Brazil."),
+    F("Which sport did Senna race in?", "Formula One", ["IndyCar", "rally", "MotoGP"], "Ayrton Senna raced in Formula One."),
+    F("How many F1 world titles did Senna win?", "three", ["one", "five", "seven"], "Ayrton Senna won three F1 world titles."),
     F("Who was Senna's great rival?", "Alain Prost", ["Nigel Mansell", "Nelson Piquet", "Michael Schumacher"], "Alain Prost was his great rival."),
-    F("Which team did Senna win titles with?", "McLaren", ["Ferrari", "Williams", "Lotus"], "Senna won titles with McLaren."),
-    F("At which Italian circuit did Senna die in 1994?", "Imola", ["Monza", "Mugello", "Misano"], "Senna died at Imola in 1994."),
+    F("Which team did Senna win titles with?", "McLaren", ["Ferrari", "Williams", "Lotus"], "Ayrton Senna won titles with McLaren."),
+    F("At which Italian circuit did Senna die in 1994?", "Imola", ["Monza", "Mugello", "Misano"], "Ayrton Senna died at Imola in 1994."),
   ]),
   T('long-jump', 'The Long Jump', [
     F("Into what do long jumpers land?", "a sand pit", ["water", "a mat", "grass"], "Long jumpers land in a sand pit."),
@@ -52,8 +52,8 @@ export default [
   T('pickleball', 'Pickleball', [
     F("Which country invented pickleball?", "USA", ["Canada", "UK", "Australia"], "Pickleball was invented in the USA."),
     F("In which year was pickleball invented?", "1965", ["1925", "1985", "2005"], "Pickleball was invented in 1965."),
-    F("What kind of ball is used in pickleball?", "plastic with holes", ["felt-covered rubber", "feathered cork", "solid leather"], "It uses a ball of plastic with holes."),
-    F("What is the no-volley zone near the net called?", "the kitchen", ["the pit", "the box", "the moat"], "The no-volley zone is the kitchen."),
+    F("What kind of ball is used in pickleball?", "plastic with holes", ["felt-covered rubber", "feathered cork", "solid leather"], "Pickleball uses a ball of plastic with holes."),
+    F("What is the no-volley zone near the net called?", "the kitchen", ["the pit", "the box", "the moat"], "The no-volley zone near the net is called the kitchen."),
     F("What do players hit the ball with?", "paddles", ["rackets", "bats", "hands"], "Players hit with paddles."),
     F("Which US state named pickleball its official sport?", "Washington", ["Florida", "Texas", "Arizona"], "Washington named it the official sport."),
   ]),

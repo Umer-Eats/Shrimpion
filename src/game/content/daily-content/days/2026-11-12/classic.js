@@ -3,19 +3,19 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('edvard-munch', 'Edvard Munch', [
     F("Which country was Edvard Munch from?", "Norway", ["Sweden", "Denmark", "Finland"], "Edvard Munch came from Norway."),
-    F("Which Munch painting shows a figure screaming on a bridge?", "The Scream", ["The Kiss", "Madonna", "Vampire"], "His painting The Scream shows a figure on a bridge."),
-    F("What color is the sky in The Scream?", "blood red", ["pale blue", "pure white", "deep green"], "Munch painted a blood red sky in The Scream."),
-    F("Which art movement is Munch seen as a pioneer of?", "Expressionism", ["Cubism", "Pop Art", "Rococo"], "Munch is seen as a pioneer of Expressionism."),
+    F("Which Munch painting shows a figure screaming on a bridge?", "The Scream", ["The Kiss", "Madonna", "Vampire"], "Edvard Munch’s painting The Scream shows a figure on a bridge."),
+    F("What color is the sky in The Scream?", "blood red", ["pale blue", "pure white", "deep green"], "Edvard Munch painted a blood red sky in The Scream."),
+    F("Which art movement is Munch seen as a pioneer of?", "Expressionism", ["Cubism", "Pop Art", "Rococo"], "Edvard Munch is seen as a pioneer of Expressionism."),
     F("How many versions of The Scream did Munch make?", "four", ["one", "two", "ten"], "Munch made four versions of The Scream in paint and pastel."),
     F("In which Oslo museum are many Munch works kept?", "MUNCH", ["Nasjonalmuseet", "Astrup Fearnley", "Vigeland"], "Many of his works are kept at the MUNCH museum in Oslo."),
   ]),
   T('notre-dame', 'Notre-Dame de Paris', [
-    F("In which city is Notre-Dame cathedral?", "Paris", ["Lyon", "Rome", "Brussels"], "Notre-Dame cathedral stands in Paris."),
+    F("In which city is Notre-Dame cathedral?", "Paris", ["Lyon", "Rome", "Brussels"], "Notre-Dame cathedral stands in Notre-Dame de Paris."),
     F("What does Notre-Dame mean?", "Our Lady", ["Holy Church", "Great Bell", "High Tower"], "Notre-Dame means Our Lady."),
     F("On which island does Notre-Dame stand?", "Île de la Cité", ["Île Saint-Louis", "Corsica", "Île aux Cygnes"], "Notre-Dame stands on the Île de la Cité."),
     F("Which Victor Hugo hero rings Notre-Dame's bells?", "Quasimodo", ["Jean Valjean", "Javert", "Frollo"], "In Hugo's novel, Quasimodo rings the bells."),
     F("What badly damaged Notre-Dame in 2019?", "a fire", ["an earthquake", "a flood", "a bomb"], "In 2019 a fire destroyed its spire and roof."),
-    F("What are the stone creatures that drain water from the roof called?", "gargoyles", ["chimeras", "griffins", "cherubs"], "Its gargoyles drain rainwater from the roof."),
+    F("What are the stone creatures that drain water from the roof called?", "gargoyles", ["chimeras", "griffins", "cherubs"], "Notre-Dame de Paris’ gargoyles drain rainwater from the roof."),
   ]),
   T('channel-tunnel', 'The Channel Tunnel', [
     F("Which two countries does the Channel Tunnel link?", "England and France", ["France and Spain", "England and Ireland", "France and Belgium"], "The tunnel links England and France."),
@@ -23,7 +23,7 @@ export default [
     F("What is the Channel Tunnel's nickname?", "Chunnel", ["Tubey", "Big Dig", "Underway"], "People nicknamed it the Chunnel."),
     F("Which high-speed train runs through the tunnel to Paris?", "Eurostar", ["TGV only", "Thalys", "ICE"], "The Eurostar runs through it to Paris and Brussels."),
     F("Which English town is near the tunnel's entrance?", "Folkestone", ["Dover", "Brighton", "Hastings"], "The English portal is near Folkestone."),
-    F("What record does the tunnel hold?", "longest undersea section", ["deepest tunnel", "oldest tunnel", "widest tunnel"], "It has the world's longest undersea section of any tunnel."),
+    F("What record does the tunnel hold?", "longest undersea section", ["deepest tunnel", "oldest tunnel", "widest tunnel"], "The Channel Tunnel has the world's longest undersea section of any tunnel."),
   ]),
   T('ottoman-empire', 'The Ottoman Empire', [
     F("Which modern country was the heart of the Ottoman Empire?", "Turkey", ["Greece", "Iran", "Egypt"], "Modern Turkey was its heart."),
@@ -50,7 +50,7 @@ export default [
     F("Which ancient people are credited with the first raised bread?", "Egyptians", ["Romans", "Greeks", "Vikings"], "Ancient Egyptians are credited with the first raised bread."),
   ]),
   T('postage-stamps', 'Postage Stamps', [
-    F("What was the world's first postage stamp called?", "Penny Black", ["Blue Mauritius", "Red Penny", "Inverted Jenny"], "The first stamp was the Penny Black."),
+    F("What was the world's first postage stamp called?", "Penny Black", ["Blue Mauritius", "Red Penny", "Inverted Jenny"], "The world's first postage stamp is called Penny Black."),
     F("In which country was the first stamp issued?", "Britain", ["France", "USA", "Germany"], "The first stamp was issued in Britain."),
     F("Whose head was on the first stamp?", "Queen Victoria", ["King George III", "Queen Elizabeth I", "Prince Albert"], "The Penny Black showed Queen Victoria."),
     F("What is stamp collecting called?", "philately", ["numismatics", "vexillology", "cartography"], "Stamp collecting is called philately."),

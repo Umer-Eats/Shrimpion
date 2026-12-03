@@ -29,7 +29,7 @@ export default [
     F("What are Chinese characters used in Japanese called?", "kanji", ["hangul", "pinyin", "romaji"], "Japanese borrows Chinese characters, called kanji."),
     F("Which curvy Japanese script is used for grammar and native words?", "hiragana", ["katakana", "kanji", "romaji"], "The curvy hiragana script is used for grammar."),
     F("Which angular script is used for foreign words?", "katakana", ["hiragana", "kanji", "kana"], "The angular katakana script is used for foreign words."),
-    F("What is Japanese written in Latin letters called?", "romaji", ["kanji", "kana", "pinyin"], "Japanese in Latin letters is called romaji."),
+    F("What is Japanese written in Latin letters called?", "romaji", ["kanji", "kana", "pinyin"], "Japanese written in Latin letters is called romaji."),
     F("What is the art of Japanese calligraphy called?", "shodo", ["origami", "ikebana", "sumie"], "The art of Japanese calligraphy is shodo."),
     F("Which court lady used hiragana to write a famous early novel?", "Murasaki Shikibu", ["Sei Shonagon", "Ono no Komachi", "Izumi Shikibu"], "Lady Murasaki Shikibu wrote The Tale of Genji."),
   ]),

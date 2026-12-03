@@ -14,7 +14,7 @@ export default [
     F("Which Greek philosopher wrote a famous book on rhetoric?", "Aristotle", ["Socrates", "Homer", "Pythagoras"], "Aristotle wrote a famous book on it."),
     F("What is an appeal to emotion called?", "pathos", ["logos", "ethos", "kairos"], "An appeal to emotion is pathos."),
     F("What is an appeal to logic called?", "logos", ["pathos", "ethos", "mythos"], "An appeal to logic is logos."),
-    F("What is an appeal to the speaker's character called?", "ethos", ["pathos", "logos", "chaos"], "An appeal to character is ethos."),
+    F("What is an appeal to the speaker's character called?", "ethos", ["pathos", "logos", "chaos"], "An appeal to the speaker's character is called ethos."),
     F("What is a question asked for effect, not an answer, called?", "rhetorical question", ["trick question", "leading question", "open question"], "A question for effect is a rhetorical question."),
   ]),
   T('sanskrit', 'Sanskrit', [
@@ -27,7 +27,7 @@ export default [
   ]),
   T('great-vowel-shift', 'The Great Vowel Shift', [
     F("Which language went through the Great Vowel Shift?", "English", ["French", "German", "Spanish"], "English went through the Great Vowel Shift."),
-    F("When did the Great Vowel Shift mostly happen?", "1400 to 1700", ["800 to 900", "1900 to 2000", "500 to 600"], "It mostly happened from 1400 to 1700."),
+    F("When did the Great Vowel Shift mostly happen?", "1400 to 1700", ["800 to 900", "1900 to 2000", "500 to 600"], "The Great Vowel Shift mostly happened from 1400 to 1700."),
     F("Which sounds changed in the shift?", "long vowels", ["consonants", "short vowels", "tones"], "The long vowels changed."),
     F("How did Chaucer's word mouse sound?", "like moose", ["like mice", "like mass", "like moss"], "Chaucer's mouse sounded like moose."),
     F("Why is English spelling odd for vowels?", "spelling froze first", ["typos", "French rule", "printing errors"], "English spelling froze first, then sounds moved."),
@@ -44,8 +44,8 @@ export default [
   T('australian-english', 'Australian English', [
     F("What do Australians call the afternoon?", "arvo", ["avo", "brekkie", "barbie"], "Australians call the afternoon arvo."),
     F("What do Australians call a barbecue?", "barbie", ["arvo", "esky", "ute"], "Australians call a barbecue a barbie."),
-    F("What is an Australian cool box called?", "esky", ["ute", "brekkie", "swag"], "A cool box is an esky."),
-    F("What is a pickup truck called in Australia?", "ute", ["esky", "servo", "dunny"], "A pickup is a ute."),
+    F("What is an Australian cool box called?", "esky", ["ute", "brekkie", "swag"], "An Australian cool box is called esky."),
+    F("What is a pickup truck called in Australia?", "ute", ["esky", "servo", "dunny"], "A pickup truck is called ute in Australia."),
     F("What do Australians call a gas station?", "servo", ["bottle-o", "maccas", "ute"], "A gas station is a servo."),
     F("What does Aussie slang no worries mean?", "it's fine", ["hurry up", "go away", "be careful"], "No worries means it's fine."),
   ]),

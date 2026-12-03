@@ -40,7 +40,7 @@ export default [
     F("In which year did Bruce learn of the wild tea?", "1823", ["1750", "1858", "1901"], "Bruce learned of the wild tea in 1823."),
     F("Which local people showed Bruce the tea plants?", "Singpho", ["Gurkha", "Naga", "Bodo"], "The Singpho people showed Bruce the wild tea plants."),
     F("Which variety of the tea plant grows wild in Assam?", "assamica", ["sinensis", "japonica", "taliensis"], "Wild Assam tea is Camellia sinensis var. assamica."),
-    F("Which brother of Robert continued his work after his death?", "Charles Bruce", ["James Bruce", "William Bruce", "Thomas Bruce"], "His brother Charles Bruce carried the work forward."),
+    F("Which brother of Robert continued his work after his death?", "Charles Bruce", ["James Bruce", "William Bruce", "Thomas Bruce"], "Robert Bruce’s brother Charles Bruce carried the work forward."),
     F("Which company was formed in 1839 to grow tea in Assam?", "Assam Company", ["East India Company", "Darjeeling Company", "Ceylon Company"], "The Assam Company, founded in 1839, was the first to grow tea commercially in India."),
   ]),
   T('kangra-tea', 'Kangra Tea', [
