@@ -58,6 +58,7 @@ export default function Home() {
           {done && <span className="done-badge">✓ {done.points}/{MAX_DIVE_POINTS}</span>}
         </div>
         <div className="home-links">
+          <Link className="btn btn-small" to="/archive?study">Study for Krillion</Link>
           <Link className="btn btn-small" to="/faq">How to play</Link>
           <Link className="btn btn-small" to="/unlimited">
             Unlimited ∞

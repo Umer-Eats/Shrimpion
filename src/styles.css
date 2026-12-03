@@ -2155,6 +2155,23 @@ input:focus {
 .archive-review {
   padding: 16px;
 }
+.archive-study-picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.archive-study-picker select {
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--edge-strong);
+  padding: 6px 8px;
+  font: inherit;
+}
+.archive-questions summary {
+  cursor: pointer;
+}
 .archive-review-head {
   display: flex;
   align-items: baseline;

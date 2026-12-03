@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import PageShell from './PageShell.jsx';
 import ArchiveReview, { ArchiveDate } from './ArchiveReview.jsx';
+import PromptStudy from './PromptStudy.jsx';
 import { pastDays, dayNumber, prettyDate, todayKey } from '../game/daily.js';
 import { hasDailyPlan } from '../game/plan.js';
 import { CATEGORIES, categoryName } from '../game/content/index.js';
@@ -15,11 +16,13 @@ export default function Archive() {
   const history = useProgress((s) => s.history);
   const runs = useProgress((s) => s.runs);
   const reviewId = params.get('review');
+  const studyDate = params.get('study');
   // braces matter: newer browsers return a Promise from scrollTo, and React would call it as the cleanup
   useEffect(() => {
     window.scrollTo(0, 0);
-  }, [reviewId]);
+  }, [reviewId, studyDate]);
   if (reviewId) return <ArchiveReview key={reviewId} record={Object.hasOwn(history, reviewId) ? history[reviewId] : null} />;
+  if (studyDate !== null) return <PromptStudy date={studyDate} />;
 
   const ascents = Object.values(history).filter((record) => record.mode === 'daily')
     .sort((a, b) => (b.at || Date.parse(b.date)) - (a.at || Date.parse(a.date)) || b.date.localeCompare(a.date));
@@ -28,6 +31,7 @@ export default function Archive() {
 
   return (
     <PageShell v={3} kicker="⟲ The logbook" title="Archive" intro="Review your finished ascents or play a past daily ascent for practice.">
+      <div><Link className="btn btn-ghost" to="/archive?study">Study for Krillion</Link></div>
       <section className="archive-section" aria-labelledby="your-ascents">
         <h2 id="your-ascents">Your ascents</h2>
         {ascents.length ? (

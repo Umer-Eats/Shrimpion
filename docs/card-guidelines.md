@@ -14,7 +14,19 @@ Pick themes a curious person would be glad to learn about:
 - science topics and their history
 - niche themes that are fun to know (deep-sea creatures, dead languages, lost cities)
 
-The theme lists from the Krillion daily game (krilliongame.com/krillion-answers) are a good model. They use broad, recognizable families like "a strait", "one of the Seven Wonders", "a dead language", "a Best Picture winner" or "a former Soviet republic". The obvious member is easy and the deep cut is a real find.
+## Prepare players for Krillion prompts
+
+Shrimpion should help players recall several valid answers to a broad prompt, including an uncommon answer they can confidently explain. Use past [Krillion Daily Dives](https://krillion.io/archive) and the [November prompt archive](https://hints4today.com/krillion-archive/november-2026/) to find recurring prompt patterns. Write original Shrimpion lessons and questions, and verify the examples against reliable sources for the subject.
+
+When planning each new day, include topics that build this skill across the category packs. Alternate between broad families and families with a clear condition, such as a location, time period, award, physical trait, or spelling pattern. Keep the existing topic and fact uniqueness rules across dates.
+
+| Prompt pattern | What the cards can teach |
+| --- | --- |
+| Name a member of a broad group | In Geography, pair each capital city with its country. In Classic, pair each obscure kitchen tool with its use. |
+| Name an example that meets a condition | In Science, pair animal names with native ranges or distinguishing traits. In Words, pair unfamiliar words with meanings and the spelling pattern that groups them. |
+| Recall a credit, result, or milestone | In Movies, pair adaptations with their source books. In Music, pair tracks with artists and albums. In Sports, pair athletes with events and results. |
+
+For these topics, use the six cards to teach different valid examples, starting with familiar ones and ending with harder-to-recall examples. Include what makes each example fit in the teaching sentence. Write each quiz question with a clue that selects a single example, such as the country attached to a capital or the author attached to a source novel. A player who remembers the answer and the qualifying fact should be able to use both on a differently worded prompt.
 
 ## What a topic must not be
 

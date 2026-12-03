@@ -1,6 +1,7 @@
 // Validates trivia content: run with `npm run check:content`.
 import { ALL_TOPICS, CATEGORIES, CATEGORY_PACKS, DAILY_TOPICS_BY_DATE } from '../src/game/content/index.js';
 import { DAILY_CONTENT } from '../src/game/content/daily-content/index.js';
+import { PROMPT_STUDY } from '../src/game/content/daily-content/prompt-study.js';
 import { dailyPlan, LAST_LEGACY_DATE, TOPICS_PER_DIVE } from '../src/game/plan.js';
 import { addDays, EPOCH } from '../src/game/daily.js';
 
@@ -66,6 +67,34 @@ for (const [date, packs] of Object.entries(DAILY_CONTENT)) {
 const topicDates = new Map();
 const dates = [...Object.keys(DAILY_CONTENT), LAST_LEGACY_DATE].sort();
 const end = dates.at(-1);
+const studyDates = Object.keys(PROMPT_STUDY).sort();
+const studyTitles = new Set();
+for (let date = EPOCH; date <= studyDates.at(-1); date = addDays(date, 1)) {
+  const lesson = PROMPT_STUDY[date];
+  if (!lesson) warn(`${date}: missing prompt study lesson`);
+}
+for (const [date, lesson] of Object.entries(PROMPT_STUDY)) {
+  if (!dates.includes(date)) warn(`${date}: prompt study needs a daily ascent date`);
+  if (!CATEGORY_PACKS.some(({ id }) => id === lesson.category)) warn(`${date}: invalid prompt study category`);
+  const title = normalize(lesson.title);
+  if (!title || studyTitles.has(title)) warn(`${date}: missing or repeated prompt study title`);
+  studyTitles.add(title);
+  if (lesson.cards.length !== 6) warn(`${date}: prompt study needs six cards`);
+  const answers = new Set();
+  for (const [index, { question, answer, sentence }] of lesson.cards.entries()) {
+    const id = `${date} prompt study card ${index + 1}`;
+    for (const [label, text, seen] of [['sentence', sentence, facts], ['question', question, questions]]) {
+      const key = normalize(text);
+      if (!key) warn(`${id}: empty ${label}`);
+      if (seen.has(key)) warn(`${id}: ${label} repeats ${seen.get(key)}`);
+      seen.set(key, id);
+    }
+    const answerKey = normalize(answer);
+    if (!answerKey || answers.has(answerKey)) warn(`${id}: missing or repeated answer`);
+    answers.add(answerKey);
+    if (sentence.split(answer).length !== 2) warn(`${id}: answer must appear once in the sentence`);
+  }
+}
 for (let date = EPOCH; date <= end; date = addDays(date, 1)) {
   for (const { id } of CATEGORIES) {
     const plan = dailyPlan(date, id);
@@ -113,5 +142,5 @@ for (const cat of ROTATING) {
   console.log(`${cat}: ${days.size} topics across the schedule, closest repeat ${minGap} days apart.`);
 }
 
-console.log(`${topics.length} topics, ${facts.size} distinct facts, ${questions.size} distinct questions, ${dates.length} non-repeating daily ascents, ${problems} problem(s).`);
+console.log(`${topics.length} topics, ${studyDates.length} prompt study lessons, ${facts.size} distinct facts, ${questions.size} distinct questions, ${dates.length} non-repeating daily ascents, ${problems} problem(s).`);
 process.exit(problems ? 1 : 0);
