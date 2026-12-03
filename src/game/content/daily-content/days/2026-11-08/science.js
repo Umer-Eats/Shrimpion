@@ -8,7 +8,7 @@ export default [
     F("Do most superconductors need to be hot or cold?", "very cold", ["very hot", "room temperature", "boiling"], "Most superconductors need to be very cold."),
     F("What do superconductors do to magnets above them?", "levitate them", ["melt them", "attract them", "freeze them"], "Place magnets above a superconductor and it can levitate them."),
     F("Which hospital scanner uses superconducting magnets?", "MRI", ["X-ray", "CT", "ultrasound"], "MRI scanners use superconducting magnets."),
-    F("Who discovered superconductivity in 1911?", "Heike Kamerlingh Onnes", ["Albert Einstein", "Marie Curie", "Niels Bohr"], "Heike Kamerlingh Onnes discovered it in 1911."),
+    F("Who discovered superconductivity in 1911?", "Heike Kamerlingh Onnes", ["Albert Einstein", "Marie Curie", "Niels Bohr"], "Heike Kamerlingh Onnes discovered superconductivity in 1911."),
     F("What is the expulsion of magnetic fields by a superconductor called?", "Meissner effect", ["Hall effect", "Doppler effect", "Peltier effect"], "The Meissner effect pushes out magnetic fields."),
   ]),
   T('human-evolution', 'Human Evolution', [

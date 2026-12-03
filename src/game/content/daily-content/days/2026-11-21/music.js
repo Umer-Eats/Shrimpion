@@ -12,7 +12,7 @@ export default [
   T('oasis-britpop', 'Oasis and Britpop', [
     F("Which brothers led Oasis?", "Liam and Noel Gallagher", ["Ray and Dave Davies", "Tom and Ed", "Jim and William Reid"], "Liam and Noel Gallagher led Oasis."),
     F("Which English city are Oasis from?", "Manchester", ["London", "Liverpool", "Leeds"], "Oasis are from Manchester."),
-    F("Which Oasis song says maybe you're gonna be the one that saves me?", "Wonderwall", ["Don't Look Back in Anger", "Champagne Supernova", "Live Forever"], "Wonderwall has that line."),
+    F("Which Oasis song says maybe you're gonna be the one that saves me?", "Wonderwall", ["Don't Look Back in Anger", "Champagne Supernova", "Live Forever"], "The Oasis song Wonderwall includes the line maybe you're gonna be the one that saves me."),
     F("Which band was Oasis's Britpop rival?", "Blur", ["Pulp", "Suede", "Radiohead"], "Oasis and Britpop’s rivals were Blur."),
     F("Which 1996 venue hosted Oasis for 250,000 fans?", "Knebworth", ["Wembley", "Glastonbury", "Hyde Park"], "Oasis played two shows at Knebworth in 1996 for around 250,000 fans in total."),
     F("In which year did Oasis reunite for a world tour?", "2025", ["2015", "2020", "2010"], "Oasis reunited in 2025."),

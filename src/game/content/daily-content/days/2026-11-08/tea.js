@@ -44,7 +44,7 @@ export default [
     F("Which English potter is credited with the pattern around 1790?", "Thomas Minton", ["Josiah Wedgwood", "Josiah Spode", "John Doulton"], "English potter Thomas Minton is often credited with helping develop the Willow pattern around 1790."),
   ]),
   T('georgian-tea', 'Georgian Tea', [
-    F("In which country is Georgia, famous for tea?", "Georgia, the country", ["the US state", "Russia", "Turkey"], "Georgia, the country, grew tea in the Caucasus."),
+    F("Which Georgia grows tea near the Black Sea?", "Georgia, the country", ["the US state", "Russia", "Turkey"], "Georgia, the country in the Caucasus, has cultivated tea near the Black Sea."),
     F("Which empire's market did Georgian tea mostly supply?", "Soviet Union", ["British Empire", "Ottoman Empire", "Chinese Empire"], "Georgian tea mostly supplied the Soviet Union."),
     F("Which Chinese tea master helped start Georgian tea in the 1890s?", "Lau Jin Jao", ["Lu Yu", "Robert Fortune", "Zheng He"], "Lau Jin Jao helped start Georgian tea."),
     F("Which sea coast does Georgian tea grow near?", "Black Sea", ["Caspian Sea", "Red Sea", "Baltic Sea"], "Georgian tea grows near the Black Sea."),

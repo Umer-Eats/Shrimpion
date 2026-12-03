@@ -24,7 +24,7 @@ export default [
   T('jabberwocky', 'Jabberwocky', [
     F("Which book contains the poem Jabberwocky?", "Looking-Glass", ["Wonderland", "Snark", "Sylvie and Bruno"], "Jabberwocky appears in Through the Looking-Glass."),
     F("Which word from Jabberwocky blends chuckle and snort?", "chortle", ["galumph", "frabjous", "burble"], "Carroll coined chortle in the poem."),
-    F("What weapon slays the Jabberwock?", "vorpal sword", ["golden axe", "magic spear", "silver bow"], "The hero uses a vorpal sword."),
+    F("What weapon slays the Jabberwock?", "vorpal sword", ["golden axe", "magic spear", "silver bow"], "In Lewis Carroll's poem Jabberwocky, the hero slays the Jabberwock with a vorpal sword."),
     F("Which egghead explains the poem to Alice?", "Humpty Dumpty", ["the Cheshire Cat", "the White Knight", "the Red Queen"], "In Through the Looking-Glass, Humpty Dumpty explains some invented words in Jabberwocky to Alice."),
     F("What did Carroll call words like slithy?", "portmanteau", ["acronym", "palindrome", "spoonerism"], "Carroll called them portmanteau words."),
     F("Which word means wildly happy in the poem?", "frabjous", ["mimsy", "slithy", "uffish"], "O frabjous day! means a happy day."),

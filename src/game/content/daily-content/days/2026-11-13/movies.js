@@ -30,7 +30,7 @@ export default [
     F("What does Maverick fly?", "fighter jets", ["helicopters", "airliners", "spaceships"], "Maverick flies fighter jets."),
     F("What is Val Kilmer's character called?", "Iceman", ["Goose", "Viper", "Jester"], "Val Kilmer plays Iceman."),
     F("Who is Maverick's best friend and radar officer?", "Goose", ["Iceman", "Rooster", "Hangman"], "Goose is Maverick's best friend."),
-    F("Which song by Kenny Loggins opens Top Gun?", "Danger Zone", ["Footloose", "Highway to Hell", "Take My Breath Away"], "Danger Zone opens the film."),
+    F("Which song by Kenny Loggins opens Top Gun?", "Danger Zone", ["Footloose", "Highway to Hell", "Take My Breath Away"], "Kenny Loggins's song Danger Zone plays in the opening sequence of Top Gun."),
     F("Which 2022 sequel followed Top Gun?", "Top Gun: Maverick", ["Top Gun 2", "Iceman Returns", "Danger Zone"], "Top Gun: Maverick followed in 2022."),
   ]),
   T('fantasia', 'Fantasia', [

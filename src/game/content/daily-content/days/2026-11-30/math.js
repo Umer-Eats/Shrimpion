@@ -5,7 +5,7 @@ export default [
     F("Which equation links e, i, pi, 1 and 0?", "Euler's identity", ["Pythagoras's theorem", "Fermat's theorem", "Bayes's rule"], "The equation e^(iπ) + 1 = 0 links e, i, and π and is known as Euler's identity."),
     F("What does e to the i pi equal?", "minus 1", ["0", "1", "pi"], "Euler's Identity equals minus 1."),
     F("How many fundamental constants does it contain?", "five", ["three", "four", "seven"], "Euler's Identity contains five constants."),
-    F("Which physicist called it our jewel?", "Richard Feynman", ["Albert Einstein", "Stephen Hawking", "Niels Bohr"], "Richard Feynman called it our jewel."),
+    F("Which physicist called it our jewel?", "Richard Feynman", ["Albert Einstein", "Stephen Hawking", "Niels Bohr"], "Richard Feynman called Euler's identity our jewel."),
     F("Which operation links all three: add, multiply, and what?", "exponentiation", ["division", "subtraction", "roots"], "Euler's Identity also uses exponentiation."),
     F("What do mathematicians often vote it?", "most beautiful equation", ["hardest proof", "oldest formula", "shortest law"], "Euler's Identity is often voted most beautiful equation."),
   ]),

@@ -9,7 +9,7 @@ export default [
     F("Which curve has most data within one standard deviation?", "bell curve", ["flat line", "spiral", "zigzag"], "In a bell curve, about 68% lie within one."),
     F("Who coined the term standard deviation in 1894?", "Karl Pearson", ["Carl Gauss", "Francis Galton", "Florence Nightingale"], "Karl Pearson coined the term standard deviation in 1894."),
     F("What is the square of the standard deviation called?", "variance", ["median", "mode", "range"], "The square of the standard deviation is called the variance."),
-    F("What business method aims for very few defects, named after sigma?", "Six Sigma", ["Lean", "Kaizen", "Agile"], "The method is called Six Sigma."),
+    F("What business method aims for very few defects, named after sigma?", "Six Sigma", ["Lean", "Kaizen", "Agile"], "The business method Six Sigma takes its name from the statistical symbol sigma and aims to reduce defects."),
   ]),
   T('kovalevskaya', 'Sofia Kovalevskaya', [
     F("Which country was Sofia Kovalevskaya from?", "Russia", ["Poland", "Sweden", "Germany"], "Sofia Kovalevskaya was from Russia."),

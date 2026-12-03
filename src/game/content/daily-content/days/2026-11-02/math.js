@@ -17,7 +17,7 @@ export default [
     F("Which simple algorithm by Eratosthenes finds prime numbers?", "the sieve", ["the ladder", "the wheel", "the net"], "Eratosthenes’ prime-finding method, the sieve, crosses out multiples to leave only primes."),
     F("To measure the Earth, he compared shadows in Alexandria and which southern town?", "Syene", ["Memphis", "Thebes", "Meroë"], "Eratosthenes compared shadows at noon in Alexandria and Syene, today's Aswan."),
     F("Which field did Eratosthenes help found and give its name?", "geography", ["astronomy", "cartography", "geology"], "Eratosthenes coined the word geography and wrote one of the first books on it."),
-    F("Which nickname, meaning second-best, did rivals give Eratosthenes?", "Beta", ["Deuteros", "Omega", "Secundus"], "Rivals nicknamed him Beta, saying he was second-best at everything."),
+    F("Which nickname, meaning second-best, did rivals give Eratosthenes?", "Beta", ["Deuteros", "Omega", "Secundus"], "Rivals nicknamed Eratosthenes Beta, the second Greek letter, suggesting he was second-best at everything."),
   ]),
   T('zeno', "Zeno's Paradoxes", [
     F("Which fast Greek hero can never catch a tortoise in Zeno's paradox?", "Achilles", ["Hercules", "Perseus", "Hermes"], "In Zeno's paradox, swift Achilles can never catch a tortoise with a head start."),
@@ -46,7 +46,7 @@ export default [
   T('konigsberg-bridges', 'The Seven Bridges of Königsberg', [
     F("How many bridges were in the famous Königsberg puzzle?", "seven", ["five", "six", "nine"], "The puzzle asked whether you could cross all seven bridges exactly once."),
     F("Was it possible to cross every bridge exactly once?", "no", ["yes", "only on foot", "only in winter"], "Euler showed that the answer to whether a walk could use each of Königsberg’s seven bridges exactly once was no, helping found graph theory."),
-    F("Which branch of math did the Königsberg solution found?", "graph theory", ["set theory", "game theory", "number theory"], "The solution founded graph theory, the math of points and connections."),
+    F("Which branch of math did the Königsberg solution found?", "graph theory", ["set theory", "game theory", "number theory"], "Euler's solution to the Königsberg bridge problem laid the foundations of graph theory, the mathematics of points and connections."),
     F("What is Königsberg called today?", "Kaliningrad", ["Gdańsk", "Riga", "Vilnius"], "Königsberg is today the Russian city of Kaliningrad."),
     F("Which river flows through the city, around its islands?", "Pregel", ["Vistula", "Oder", "Neman"], "The Pregel river divided Königsberg into four land masses joined by bridges."),
     F("A walk using every edge exactly once is named after whom?", "Euler", ["Hamilton", "Gauss", "Kant"], "A path using every edge exactly once is called an Euler path."),

@@ -13,7 +13,7 @@ export default [
     F("What are the moai?", "giant stone statues", ["wooden totems", "cave paintings", "stone temples"], "The moai are giant stone statues."),
     F("Which ocean is Easter Island in?", "Pacific", ["Atlantic", "Indian", "Southern"], "Easter Island lies in the Pacific."),
     F("Which country does Easter Island belong to?", "Chile", ["Peru", "New Zealand", "France"], "The Moai of Easter Island belongs to Chile."),
-    F("What is the island's native name?", "Rapa Nui", ["Tahiti", "Aotearoa", "Hawaiki"], "The island's native name is Rapa Nui."),
+    F("What is the island's native name?", "Rapa Nui", ["Tahiti", "Aotearoa", "Hawaiki"], "Easter Island is also known by its Indigenous name Rapa Nui."),
     F("Which way do most moai face?", "inland", ["out to sea", "north", "upward"], "Most face inland, toward villages."),
     F("How do some experts think the moai were moved?", "walked with ropes", ["rolled on logs", "floated", "carried by giants"], "Some researchers propose that the moai were moved upright: they may have been walked with ropes by rocking them side to side."),
   ]),

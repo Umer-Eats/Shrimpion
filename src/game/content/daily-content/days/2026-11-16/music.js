@@ -13,7 +13,7 @@ export default [
     F("Which country are Radiohead from?", "England", ["Ireland", "USA", "Scotland"], "Radiohead are from England."),
     F("Who is Radiohead's singer?", "Thom Yorke", ["Chris Martin", "Damon Albarn", "Liam Gallagher"], "Thom Yorke is Radiohead's singer."),
     F("Which 1997 Radiohead album is often called a masterpiece?", "OK Computer", ["The Bends", "Kid A", "Pablo Honey"], "The 1997 album OK Computer is often called a masterpiece."),
-    F("Which early Radiohead hit has the line I'm a weirdo?", "Creep", ["Karma Police", "Paranoid Android", "No Surprises"], "Creep has that line."),
+    F("Which early Radiohead hit has the line I'm a weirdo?", "Creep", ["Karma Police", "Paranoid Android", "No Surprises"], "Radiohead's early hit Creep includes the line I'm a weirdo."),
     F("Which English city did Radiohead form near?", "Oxford", ["Manchester", "Liverpool", "Bristol"], "Radiohead formed near Oxford."),
     F("How did Radiohead release In Rainbows in 2007?", "pay what you want", ["on vinyl only", "for free on radio", "in secret"], "In 2007, Radiohead released In Rainbows online with an option to pay what you want."),
   ]),

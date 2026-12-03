@@ -7,7 +7,7 @@ export default [
     F("Which war is the Iliad about?", "the Trojan War", ["the Persian Wars", "the Peloponnesian War", "the Punic Wars"], "The Iliad tells of a few weeks in the final year of the Trojan War."),
     F("Which hero's anger is the subject of the Iliad?", "Achilles", ["Odysseus", "Ajax", "Diomedes"], "The Iliad opens by singing of the rage of Achilles."),
     F("Which Trojan prince does Achilles kill?", "Hector", ["Paris", "Aeneas", "Priam"], "Achilles kills Hector and drags his body behind his chariot."),
-    F("Whose abduction by Paris started the Trojan War?", "Helen", ["Andromache", "Cassandra", "Briseis"], "The war began when Paris took Helen from Sparta to Troy."),
+    F("Whose abduction by Paris started the Trojan War?", "Helen", ["Andromache", "Cassandra", "Briseis"], "In Greek myth, the Trojan War began after Paris took Helen from Sparta to Troy."),
     F("Which close friend's death drives Achilles back into battle?", "Patroclus", ["Nestor", "Menelaus", "Phoenix"], "The death of Patroclus drives Achilles back into battle."),
     F("Which German businessman excavated the site of Troy in the 1870s?", "Heinrich Schliemann", ["Arthur Evans", "Howard Carter", "Carl Blegen"], "Heinrich Schliemann excavated Hisarlik in Turkey, believing it was Troy."),
   ]),
@@ -17,7 +17,7 @@ export default [
     F("Who is Tom's friend, the son of the town drunk?", "Huckleberry Finn", ["Joe Harper", "Sid Sawyer", "Ben Rogers"], "Tom's friend Huckleberry Finn is the son of the town drunk."),
     F("In which fictional Missouri town is the novel set?", "St. Petersburg", ["Hannibal", "Springfield", "Jackson"], "Tom lives in St. Petersburg, a fictional town on the Mississippi."),
     F("Which villain do Tom and Huck see commit murder in a graveyard?", "Injun Joe", ["Muff Potter", "Pap Finn", "the Duke"], "Tom and Huck witness Injun Joe commit murder in a graveyard."),
-    F("Which real town was the model for the novel's setting?", "Hannibal", ["Natchez", "Cairo", "St. Louis"], "Twain modeled the town on Hannibal, Missouri, where he grew up."),
+    F("Which real town was the model for the novel's setting?", "Hannibal", ["Natchez", "Cairo", "St. Louis"], "Mark Twain modeled the town in The Adventures of Tom Sawyer on Hannibal, Missouri, where he grew up."),
   ]),
   T('king-lear', 'King Lear', [
     F("Who wrote King Lear?", "Shakespeare", ["Marlowe", "Jonson", "Kyd"], "Shakespeare wrote King Lear around 1606."),

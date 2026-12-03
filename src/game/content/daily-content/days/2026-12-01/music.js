@@ -12,7 +12,7 @@ export default [
   T('carpenters', 'The Carpenters', [
     F("How are Karen and Richard Carpenter related?", "brother and sister", ["husband and wife", "cousins", "twins"], "The Carpenters were brother and sister."),
     F("Which instrument did Karen Carpenter first play on stage?", "drums", ["guitar", "piano", "bass"], "Karen Carpenter of the Carpenters started out on stage playing drums."),
-    F("Which song begins Why do birds suddenly appear?", "Close to You", ["Superstar", "Yesterday Once More", "Top of the World"], "That line opens Close to You."),
+    F("Which song begins Why do birds suddenly appear?", "Close to You", ["Superstar", "Yesterday Once More", "Top of the World"], "The Carpenters' Close to You opens with a question about birds suddenly appearing."),
     F("Who wrote Close to You?", "Bacharach and David", ["Lennon and McCartney", "Simon and Garfunkel", "Goffin and King"], "Bacharach and David wrote Close to You."),
     F("Which illness took Karen Carpenter's life?", "anorexia", ["cancer", "pneumonia", "diabetes"], "Karen Carpenter’s death raised anorexia awareness."),
     F("Which hit is about remembering old radio songs?", "Yesterday Once More", ["Close to You", "Superstar", "Rainy Days"], "The Carpenters’ hit Yesterday Once More looks back nostalgically at songs heard on the radio."),
@@ -21,8 +21,8 @@ export default [
     F("Which European instrument descends from the oud?", "lute", ["violin", "harp", "banjo"], "The lute descends from the oud."),
     F("What does oud mean in Arabic?", "wood", ["song", "string", "voice"], "Oud means wood."),
     F("Which feature does the oud lack that guitars have?", "frets", ["strings", "a body", "a neck"], "The Oud has no frets, so notes can slide."),
-    F("What is an oud pick traditionally called?", "risha", ["plectra", "mizrab", "tabla"], "The pick is a risha, once a feather."),
-    F("What shape is the oud's body?", "pear", ["box", "circle", "star"], "The body is pear-shaped."),
+    F("What is an oud pick traditionally called?", "risha", ["plectra", "mizrab", "tabla"], "The pick used to play an oud is called a risha and was traditionally made from a feather."),
+    F("What shape is the oud's body?", "pear", ["box", "circle", "star"], "The body of an oud is pear-shaped."),
     F("Which famous Iraqi oud player is called the prince?", "Naseer Shamma", ["Ravi Shankar", "Rabih Abou-Khalil", "Fairuz"], "Naseer Shamma is an oud master."),
   ]),
   T('mariachi', 'Mariachi', [
@@ -39,7 +39,7 @@ export default [
     F("Which march ends the concert with clapping?", "Radetzky March", ["Blue Danube", "Pomp and Circumstance", "Wedding March"], "The audience claps along to the Radetzky March."),
     F("Which hall hosts the concert?", "Musikverein", ["Staatsoper", "Konzerthaus", "Burgtheater"], "Vienna's New Year's Concert takes place in the Musikverein."),
     F("Which waltz is always played as an encore?", "The Blue Danube", ["Emperor Waltz", "Tales from Vienna", "Wine Women Song"], "The Blue Danube comes in the encore."),
-    F("What decorates the hall every year?", "flowers", ["candles", "flags", "balloons"], "The hall is filled with flowers."),
+    F("What decorates the hall every year?", "flowers", ["candles", "flags", "balloons"], "The hall of Vienna's Musikverein is decorated with flowers for the annual Vienna New Year's Concert."),
   ]),
   T('marvin-gaye', 'Marvin Gaye', [
     F("Which label was Marvin Gaye signed to?", "Motown", ["Stax", "Atlantic", "Chess"], "Marvin Gaye recorded for Motown."),

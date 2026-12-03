@@ -15,7 +15,7 @@ export default [
     F("Which French city on the river is Canada's oldest?", "Quebec City", ["Montreal", "Ottawa", "Toronto"], "Quebec City is among the oldest."),
     F("Which explorer sailed up the St. Lawrence in 1535?", "Jacques Cartier", ["Samuel de Champlain", "John Cabot", "Henry Hudson"], "French explorer Jacques Cartier sailed up the St. Lawrence River in 1535."),
     F("Which shipping route lets big ships reach the Great Lakes?", "St. Lawrence Seaway", ["Erie Canal", "Panama Canal", "Rideau Canal"], "The St. Lawrence Seaway lets big ships through."),
-    F("Which white whales live in the St. Lawrence?", "belugas", ["orcas", "narwhals", "humpbacks"], "White belugas live in the river."),
+    F("Which white whales live in the St. Lawrence?", "belugas", ["orcas", "narwhals", "humpbacks"], "White belugas live in Canada's St. Lawrence River estuary."),
   ]),
   T('singapore', 'Singapore', [
     F("What kind of country is Singapore?", "city-state", ["kingdom", "federation", "colony"], "Singapore is a city-state."),

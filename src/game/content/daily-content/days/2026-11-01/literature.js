@@ -5,7 +5,7 @@ export default [
   ...lib('literature', 'mobydick'),
   T('odyssey', 'The Odyssey', [
     F("Which Greek poet is credited with the Odyssey?", "Homer", ["Hesiod", "Virgil", "Sophocles"], "The Odyssey is credited to the Greek poet Homer."),
-    F("Who is the hero of the Odyssey?", "Odysseus", ["Achilles", "Agamemnon", "Aeneas"], "The epic follows Odysseus on his ten-year journey home after the Trojan War."),
+    F("Who is the hero of the Odyssey?", "Odysseus", ["Achilles", "Agamemnon", "Aeneas"], "The Odyssey follows Odysseus on his ten-year journey home after the Trojan War."),
     F("Which island kingdom is the hero trying to reach?", "Ithaca", ["Crete", "Sparta", "Troy"], "Odysseus is trying to sail home to his island kingdom of Ithaca."),
     F("Who is the hero's faithful wife, who unweaves a shroud each night?", "Penelope", ["Helen", "Circe", "Calypso"], "Odysseus’ wife Penelope keeps her suitors waiting by unweaving a burial shroud each night."),
     F("Which one-eyed giant does the hero blind to escape his cave?", "Polyphemus", ["Argus", "Typhon", "Antaeus"], "Odysseus blinds the Cyclops Polyphemus to escape from his cave."),

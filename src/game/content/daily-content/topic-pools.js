@@ -100,6 +100,10 @@ export function buildTopicPools({ elements, planets, quakes, movies, baseball, s
 
   const soccerTopics = soccer.map(([date, home, away, homeGoals, awayGoals, tournament, city, country], index) => {
     const subject = `${home} vs. ${away} in ${date.slice(0, 4)} (fixture ${index + 1})`;
+    const venue = `in ${city} on ${date}`;
+    const venueSubject = `fixture ${index + 1} ${venue}`;
+    // If the host is already in the matchup, identify the match by venue and date.
+    const hostSubject = subject.includes(country) ? venueSubject : `${subject} ${venue}`;
     const teamGoals = (team, goals) => stat(subject, `goal total for ${team}`, `${goals} goals`,
       [0, 1, 2, 3, 4, 5, 6, 7].map((n) => `${n} goals`));
     return topic(`soccer-${index + 1}`, `${home} vs. ${away}`, [
@@ -108,14 +112,15 @@ export function buildTopicPools({ elements, planets, quakes, movies, baseball, s
       stat(subject, 'match date', date, soccer.map((row) => row[0])),
       teamGoals(home, homeGoals),
       teamGoals(away, awayGoals),
-      fact(`Which country hosted ${subject}?`, country, soccer.map((row) => row[7]),
-        (a) => `Fixture ${index + 1}, played on ${date} at the venue in ${city}, was hosted by ${a}.`),
+      fact(`Which country hosted ${hostSubject}?`, country, soccer.map((row) => row[7]),
+        (a) => `${a} hosted ${hostSubject}.`),
     ]);
   });
 
   const trackTopics = tracks.filter((row) => row[1] !== 'Three Dog Night').map(([song, artist, date, rank, previous, peak, weeks], index) => {
     const subject = `“${song}” in the Billboard Hot 100 snapshot`;
-    const position = (label, n) => stat(subject, label, `No. ${n}`,
+    const datedSubject = `${subject} dated ${date}`;
+    const position = (label, n) => stat(datedSubject, label, `No. ${n}`,
       [n % 100 + 1, (n + 20) % 100 + 1, (n + 40) % 100 + 1].map((v) => `No. ${v}`));
     return topic(`track-${index + 1}`, song, [
       stat(subject, 'credited artist', artist, tracks.map((row) => row[1])),
@@ -123,7 +128,7 @@ export function buildTopicPools({ elements, planets, quakes, movies, baseball, s
       stat(subject, 'date of the chart issue used here', date, tracks.map((row) => row[2])),
       position('chart position the prior week', previous),
       position('peak chart position as of that issue', peak),
-      stat(subject, 'cumulative chart run as of that issue', `${weeks} weeks`, numbers(weeks).map((n) => `${n} weeks`)),
+      stat(datedSubject, 'cumulative chart run as of that issue', `${weeks} weeks`, numbers(weeks).map((n) => `${n} weeks`)),
     ]);
   });
 

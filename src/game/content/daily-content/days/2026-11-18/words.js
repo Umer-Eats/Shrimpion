@@ -51,7 +51,7 @@ export default [
   ]),
   T('cooking-terms', 'Cooking Terms', [
     F("What does al dente mean for pasta?", "firm to the bite", ["very soft", "overcooked", "cold"], "Pasta al dente is firm to the bite."),
-    F("What is briefly boiling then chilling vegetables called?", "blanching", ["braising", "basting", "brining"], "That is blanching."),
+    F("What is briefly boiling then chilling vegetables called?", "blanching", ["braising", "basting", "brining"], "Briefly boiling vegetables and then chilling them in ice water is a cooking technique called blanching."),
     F("Which French term means everything in its place?", "mise en place", ["à la carte", "sous vide", "bon appétit"], "Chefs prep with mise en place."),
     F("What is cooking food sealed in a bag in warm water?", "sous vide", ["en papillote", "flambé", "confit"], "The bag method is sous vide."),
     F("What is setting alcohol alight in a pan called?", "flambé", ["sauté", "julienne", "glaze"], "Lighting the pan is flambé."),

@@ -6,8 +6,8 @@ export default [
     F("In which year was the first Rugby World Cup?", "1987", ["1960", "1975", "1995"], "The first Rugby World Cup was held in 1987."),
     F("What is the Rugby World Cup trophy called?", "Webb Ellis Cup", ["Calcutta Cup", "Bledisloe Cup", "Six Nations Trophy"], "The winners lift the Webb Ellis Cup."),
     F("Which team performs the haka before matches?", "New Zealand", ["Australia", "Fiji", "Samoa"], "New Zealand's All Blacks perform the haka."),
-    F("Which country won the 1995 World Cup, with Mandela presenting the trophy?", "South Africa", ["New Zealand", "England", "Australia"], "South Africa won in 1995, with Nelson Mandela presenting the trophy."),
-    F("Which school gave rugby its name?", "Rugby School", ["Eton College", "Harrow School", "Winchester College"], "The sport is named after Rugby School in England."),
+    F("Which country won the 1995 World Cup, with Mandela presenting the trophy?", "South Africa", ["New Zealand", "England", "Australia"], "South Africa won the Rugby World Cup in 1995, with President Nelson Mandela presenting the trophy."),
+    F("Which school gave rugby its name?", "Rugby School", ["Eton College", "Harrow School", "Winchester College"], "The sport of rugby takes its name from Rugby School in England."),
   ]),
   T('cristiano-ronaldo', 'Cristiano Ronaldo', [
     F("Which country does Cristiano Ronaldo play for?", "Portugal", ["Spain", "Brazil", "Italy"], "Cristiano Ronaldo plays for Portugal."),

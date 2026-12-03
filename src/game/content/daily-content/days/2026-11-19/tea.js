@@ -46,7 +46,7 @@ export default [
   T('libyan-tea', 'Libyan Tea', [
     F("What tops a glass of Libyan tea?", "thick foam", ["cream", "ice", "lemon"], "Libyan tea is topped with thick foam."),
     F("How is Libyan tea poured to make foam?", "between two pots", ["through a straw", "over ice", "with a whisk"], "Libyan tea is poured back and forth between two pots."),
-    F("Which nut is sometimes floated in Libyan tea?", "peanuts", ["walnuts", "pecans", "cashews"], "Some float peanuts in the tea."),
+    F("Which nut is sometimes floated in Libyan tea?", "peanuts", ["walnuts", "pecans", "cashews"], "In Libya, some people serve tea with peanuts floating in the cup."),
     F("Which tea is usually used?", "black tea", ["matcha", "white tea", "rooibos"], "Libyan tea uses black tea."),
     F("Which herb flavors the second Libyan tea?", "mint", ["basil", "rosemary", "sage"], "The second glass often has mint."),
     F("Which almond-topped Libyan tea is served at weddings?", "shai bil looz", ["shai bil nana", "karak", "masala"], "Almond tea is shai bil looz."),

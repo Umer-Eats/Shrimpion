@@ -28,7 +28,7 @@ export default [
   T('calypso', 'Calypso', [
     F("Which island nation is calypso from?", "Trinidad and Tobago", ["Jamaica", "Cuba", "Barbados"], "Calypso comes from Trinidad and Tobago."),
     F("Which festival is calypso tied to?", "Carnival", ["Diwali", "Oktoberfest", "Easter"], "Calypso is tied to Carnival."),
-    F("Which singer's Banana Boat Song made calypso huge?", "Harry Belafonte", ["Bob Marley", "Lord Kitchener", "Mighty Sparrow"], "Harry Belafonte made it huge."),
+    F("Which singer's Banana Boat Song made calypso huge?", "Harry Belafonte", ["Bob Marley", "Lord Kitchener", "Mighty Sparrow"], "Harry Belafonte helped popularize calypso internationally with his recording of the Banana Boat Song."),
     F("Which steel instrument from Trinidad plays calypso?", "steelpan", ["marimba", "kalimba", "glockenspiel"], "The steelpan plays calypso."),
     F("What were steelpans first made from?", "oil drums", ["car doors", "pots", "bells"], "Early Trinidadian steelpans were made from metal containers, including discarded oil drums."),
     F("Which faster style grew from calypso in the 1970s?", "soca", ["ska", "reggae", "zouk"], "The faster style is soca."),

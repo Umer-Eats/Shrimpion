@@ -19,7 +19,7 @@ export default [
   ]),
   T('boat-race', 'The Oxford and Cambridge Boat Race', [
     F("Which two universities race in the Boat Race?", "Oxford and Cambridge", ["Harvard and Yale", "Eton and Harrow", "Durham and York"], "Oxford and Cambridge race."),
-    F("On which river is the Boat Race held?", "Thames", ["Cam", "Isis", "Severn"], "The race is on the Thames."),
+    F("On which river is the Boat Race held?", "Thames", ["Cam", "Isis", "Severn"], "The Oxford–Cambridge Boat Race takes place on the Thames in London."),
     F("How many rowers are in each boat, plus a cox?", "eight", ["four", "six", "ten"], "Each boat has eight rowers."),
     F("What does the cox do?", "steers and shouts", ["rows hardest", "bails water", "keeps time on a drum"], "The cox steers and shouts commands."),
     F("In which year was the first Boat Race held?", "1829", ["1729", "1899", "1929"], "The first Boat Race was held in 1829."),

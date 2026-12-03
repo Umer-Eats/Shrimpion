@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jascellparts", "Cell Structures and Their Jobs", "cell structure", [
+    ["nucleus","houses most of a typical animal cell's DNA","The nucleus"],
+    ["mitochondrion","produces much of a eukaryotic cell's ATP through respiration","A mitochondrion"],
+    ["ribosome","reads messenger RNA to assemble a protein","A ribosome"],
+    ["chloroplast","carries out photosynthesis in plants and many algae","A chloroplast"],
+    ["Golgi apparatus","modifies and sorts proteins for shipment inside or outside a cell","The Golgi apparatus"],
+    ["lysosome","uses digestive enzymes to break down materials inside many animal cells","A lysosome"],
+  ]),
+  family("jaastronomyorbits", "Motions Used to Describe Planets", "astronomy term", [
+    ["rotation","describes a planet spinning around its own axis","The term rotation"],
+    ["revolution","describes a planet completing an orbit around a star","The term revolution"],
+    ["precession","describes a gradual change in the direction of a spinning body's axis","The term precession"],
+    ["retrograde motion","can describe a planet apparently moving backward against background stars","The term retrograde motion"],
+    ["tidal locking","describes a situation in which the same side of a moon keeps facing its planet","The term tidal locking"],
+    ["orbital resonance","describes a regular relationship between orbital periods that strengthens repeated gravitational effects","The term orbital resonance"],
+  ]),
+  family("jaeclipseshadows", "Kinds of Eclipses and Shadow Regions", "astronomy term", [
+    ["total solar eclipse","occurs for observers whose view of the Sun's bright surface is completely blocked by the Moon","A total solar eclipse"],
+    ["annular solar eclipse","leaves a bright ring when the Moon appears too small to cover the Sun's face","An annular solar eclipse"],
+    ["total lunar eclipse","occurs when the entire Moon enters Earth's darkest shadow","A total lunar eclipse"],
+    ["penumbral lunar eclipse","occurs when the Moon crosses Earth's outer shadow without entering its dark central shadow","A penumbral lunar eclipse"],
+    ["umbra","is the shadow region from which the light source is completely blocked","The umbra"],
+    ["antumbra","is the region beyond the darkest shadow from which an intervening object appears inside a bright ring","The antumbra"],
+  ]),
+  family("jarockforms", "Rocks and How They Form", "rock", [
+    ["granite","forms underground when magma cools slowly and grows visible crystals","The rock granite"],
+    ["basalt","commonly forms when low-silica lava cools at or near the surface","The rock basalt"],
+    ["sandstone","forms when layers of sand grains are compacted and cemented together","The rock sandstone"],
+    ["limestone","consists mostly of calcium carbonate and often forms from marine sediments","The rock limestone"],
+    ["marble","forms when limestone is recrystallized by heat and pressure","The rock marble"],
+    ["gneiss","commonly shows alternating light and dark mineral bands after high-grade metamorphism","The rock gneiss"],
+  ]),
+  family("jamechanicalforces", "Forces and How They Act", "force", [
+    ["gravity","pulls objects with mass toward one another","The force of gravity"],
+    ["friction","resists relative motion between surfaces in contact","The force of friction"],
+    ["buoyancy","acts upward on an object surrounded by a fluid","The force of buoyancy"],
+    ["drag","opposes relative motion through a fluid such as air or water","The force of drag"],
+    ["tension","pulls along a stretched rope or cable","The force of tension"],
+    ["normal force","acts perpendicular to a contact surface","A normal force"],
+  ]),
+  family("jaecologicalroles", "Roles in an Ecosystem", "ecological role", [
+    ["producer","makes organic matter from inorganic substances, often using sunlight","A producer"],
+    ["herbivore","gets most of its food by eating plant material","A herbivore"],
+    ["carnivore","gets most of its food by eating animals","A carnivore"],
+    ["omnivore","eats both plant and animal material","An omnivore"],
+    ["scavenger","feeds on dead animals without having killed them","A scavenger"],
+    ["decomposer","breaks down dead organic matter into simpler substances","A decomposer"],
+  ]),
+  family("jafieldinstruments", "Instruments Used in Weather Observations", "instrument", [
+    ["barometer","measures atmospheric pressure","A barometer"],
+    ["anemometer","measures wind speed","An anemometer"],
+    ["wind vane","shows the direction from which the wind blows","A wind vane"],
+    ["hygrometer","measures humidity in the air","A hygrometer"],
+    ["rain gauge","collects precipitation so its depth can be measured","A rain gauge"],
+    ["ceilometer","uses an optical signal to estimate the height of the cloud base","A ceilometer"],
+  ]),
+];

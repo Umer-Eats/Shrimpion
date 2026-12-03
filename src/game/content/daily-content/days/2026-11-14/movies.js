@@ -52,7 +52,7 @@ export default [
   T('golden-globes', 'The Golden Globes', [
     F("What do the Golden Globes honor?", "film and TV", ["books", "music only", "sport"], "The Golden Globes honor film and TV."),
     F("In which city are the Golden Globes held?", "Beverly Hills", ["New York", "London", "Cannes"], "The Golden Globes are held in Beverly Hills."),
-    F("What shape is the Golden Globe trophy?", "a globe", ["a star", "a statue", "a cup"], "The trophy is a globe on a stand."),
+    F("What shape is the Golden Globe trophy?", "a globe", ["a star", "a statue", "a cup"], "The Golden Globe trophy is shaped like a globe on a stand."),
     F("How are Globe film awards split, unlike the Oscars?", "drama and comedy", ["old and new", "short and long", "color and black"], "Films are split into drama and comedy."),
     F("In which year were the first Golden Globes held?", "1944", ["1924", "1964", "1984"], "The first Golden Globes were held in 1944."),
     F("Which hotel hosts the Golden Globes?", "Beverly Hilton", ["Ritz", "Plaza", "Savoy"], "The Beverly Hilton hotel has often hosted the Golden Globes ceremony."),

@@ -21,7 +21,7 @@ export default [
     F("Which tsar founded Saint Petersburg in 1703?", "Peter the Great", ["Ivan the Terrible", "Nicholas II", "Alexander I"], "Peter the Great founded Saint Petersburg in 1703."),
     F("What was Saint Petersburg called in Soviet times?", "Leningrad", ["Stalingrad", "Petrograd", "Kaliningrad"], "Saint Petersburg is called Leningrad in Soviet times."),
     F("Which giant art museum is in the Winter Palace?", "Hermitage", ["Louvre", "Prado", "Uffizi"], "The Hermitage fills the Winter Palace."),
-    F("Which river flows through Saint Petersburg?", "Neva", ["Volga", "Don", "Dnieper"], "The Neva runs through the city."),
+    F("Which river flows through Saint Petersburg?", "Neva", ["Volga", "Don", "Dnieper"], "The Neva runs through Saint Petersburg in Russia."),
     F("What are summer nights there called, when it barely gets dark?", "White Nights", ["Polar Days", "Silver Nights", "Long Dusk"], "Saint Petersburg are the White Nights."),
     F("For about how long was the city besieged in WWII?", "872 days", ["90 days", "300 days", "five years"], "The siege lasted about 872 days."),
   ]),
@@ -38,7 +38,7 @@ export default [
     F("Which famous emperor was born on Corsica?", "Napoleon", ["Caesar", "Charlemagne", "Augustus"], "Ajaccio on Corsica was the birthplace of Napoleon."),
     F("Which Italian republic ruled Corsica before France?", "Genoa", ["Venice", "Pisa", "Florence"], "Genoa ruled Corsica before 1768."),
     F("What is the capital of Corsica?", "Ajaccio", ["Bastia", "Calvi", "Corte"], "The capital of Corsica is Ajaccio."),
-    F("Which famous tough hiking trail crosses Corsica?", "GR20", ["GR10", "Camino", "Haute Route"], "The GR20 crosses the island."),
+    F("Which famous tough hiking trail crosses Corsica?", "GR20", ["GR10", "Camino", "Haute Route"], "The GR20 hiking trail crosses the mountains of Corsica."),
     F("What is Corsica's nickname?", "Island of Beauty", ["Island of Fire", "Green Isle", "Pearl of the Sea"], "Corsica is called the Island of Beauty."),
   ]),
   T('adriatic', 'The Adriatic', [

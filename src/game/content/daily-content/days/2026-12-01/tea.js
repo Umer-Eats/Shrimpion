@@ -33,7 +33,7 @@ export default [
     F("Which country is Jeju Island part of?", "South Korea", ["Japan", "China", "Taiwan"], "Jeju belongs to South Korea."),
     F("Which big tea company has plantations on Jeju?", "Osulloc", ["Lipton", "Ito En", "Twinings"], "Osulloc grows tea on Jeju."),
     F("What kind of soil helps Jeju tea grow?", "volcanic", ["sandy", "clay", "peat"], "Jeju has volcanic soil."),
-    F("Which volcano dominates Jeju?", "Hallasan", ["Fuji", "Baekdu", "Taal"], "Hallasan towers over the island."),
+    F("Which volcano dominates Jeju?", "Hallasan", ["Fuji", "Baekdu", "Taal"], "Hallasan is the volcano that towers over South Korea's Jeju Island."),
     F("Which tea type is most grown on Jeju?", "green tea", ["black tea", "white tea", "pu-erh"], "Jeju mostly grows green tea."),
     F("Which Jeju citrus is mixed into teas?", "hallabong", ["yuzu", "lemon", "kumquat"], "Jeju's hallabong flavors teas."),
   ]),

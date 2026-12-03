@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jafilmcamera", "Camera Techniques and Their Effects", "cinematography technique", [
+    ["Dutch angle","tilts the horizon diagonally to create an off-balance frame","A Dutch angle"],
+    ["rack focus","shifts sharpness between subjects at different depths during a shot","A rack focus"],
+    ["tracking shot","moves the camera through space alongside or behind a subject","A tracking shot"],
+    ["deep focus","keeps foreground and background subjects sharp at the same time","A deep focus setup"],
+    ["whip pan","moves the camera sideways so quickly that the image blurs","A whip pan"],
+    ["split diopter","uses a partial lens attachment to keep separate near and far planes sharp","A split diopter"],
+  ]),
+  family("jafilmmystery", "Mysteries and Their Investigators", "film", [
+    ["Knives Out","introduces detective Benoit Blanc in a case involving a novelist's family"],
+    ["Rear Window","follows a photographer who suspects a neighbor of murder"],
+    ["Chinatown","follows private investigator Jake Gittes in a case involving Los Angeles water rights"],
+    ["Gosford Park","sets a murder mystery at a country house during a shooting party"],
+    ["In the Heat of the Night","features detective Virgil Tibbs investigating a murder in Mississippi"],
+    ["Mystery Train","interweaves stories involving visitors to a hotel in Memphis"],
+  ]),
+  family("jafilmwar", "War Films and Their Viewpoints", "film", [
+    ["Empire of the Sun","follows a British boy interned in a Japanese camp during World War II","Empire of the Sun"],
+    ["Das Boot","follows the crew of a German submarine during World War II"],
+    ["Grave of the Fireflies","follows siblings Seita and Setsuko in wartime Japan"],
+    ["Paths of Glory","follows a French officer defending soldiers accused of cowardice in World War I"],
+    ["The Battle of Algiers","depicts an urban independence struggle against French colonial rule"],
+    ["Army of Shadows","follows members of the French Resistance under German occupation"],
+  ]),
+  family("jafilmjourneys", "Films Built Around Road Trips", "film", [
+    ["Thelma & Louise","follows two women whose weekend drive turns into a flight from the law"],
+    ["Little Miss Sunshine","follows a family taking its daughter to a pageant in a yellow van"],
+    ["Easy Rider","follows two motorcyclists traveling through the United States"],
+    ["Paper Moon","follows a con man and a young girl traveling through the Depression-era Midwest","Paper Moon"],
+    ["The Straight Story","follows a man crossing part of the Midwest on a lawn mower to see his brother"],
+    ["The Motorcycle Diaries","follows a young Ernesto Guevara and Alberto Granado across South America"],
+  ]),
+  family("jafilmfood", "Films Set Around Kitchens and Meals", "film", [
+    ["Ratatouille","follows a rat named Remy who wants to cook in Paris"],
+    ["Julie & Julia","intercuts Julia Child's life with a blogger's attempt to cook through her cookbook"],
+    ["Chef","follows a cook who starts a food truck after leaving a restaurant"],
+    ["Tampopo","follows a Japanese widow trying to improve her ramen shop"],
+    ["Big Night","follows two brothers preparing a banquet to save their Italian restaurant"],
+    ["Babette’s Feast","follows a French cook who prepares a banquet for a small Danish community"],
+  ]),
+  family("jafilmspace", "Space Films and Their Central Conflicts", "film", [
+    ["Alien","follows the crew of the Nostromo after they investigate a signal"],
+    ["Contact","follows radio astronomer Ellie Arroway after a signal arrives from Vega"],
+    ["Moon","follows a worker named Sam Bell at a lunar mining base"],
+    ["Sunshine","sends the Icarus II crew on a mission to reignite a dying Sun"],
+    ["Silent Running","follows a botanist protecting forests aboard a spacecraft"],
+    ["Dark Star","follows a ship crew dealing with an intelligent bomb that refuses to stand down"],
+  ]),
+  family("jafilmperformances", "Films About Putting on a Show", "film", [
+    ["Singin’ in the Rain","follows film performers adapting to synchronized sound"],
+    ["Waiting for Guffman","follows a small-town theatrical production directed by Corky St. Clair"],
+    ["Best in Show","follows handlers competing at a fictional dog show"],
+    ["Noises Off","follows a theatrical company attempting to perform a farce despite backstage chaos"],
+    ["The Band Wagon","features Fred Astaire as a dancer trying to revive his stage career"],
+    ["Opening Night","follows an actress named Myrtle Gordon struggling to perform after a fan's death"],
+  ]),
+];

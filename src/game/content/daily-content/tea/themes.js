@@ -85,7 +85,7 @@ export default [
     F('About how many chests of tea were thrown overboard in Boston?', '342', ['42', '1,200', '5,000'],
       'Protesters threw 342 chests of tea overboard in Boston.'),
     F('From which Boston wharf were the tea ships unloaded into the harbor?', 'Griffin’s Wharf', ['Long Wharf', 'Rowes Wharf', 'Central Wharf'],
-      'The tea ships were tied up at Griffin’s Wharf when their tea was dumped.'),
+      'During the Boston Tea Party, the ships carrying the tea were tied up at Griffin’s Wharf when the cargo was dumped into Boston Harbor.'),
   ]),
   T('eastindia', 'The East India Company', [
     F('The East India Company was a trading company from which country?', 'England', ['Portugal', 'France', 'Spain'],
@@ -127,7 +127,7 @@ export default [
     F('Which 1869 shortcut helped steamships end the clipper era?', 'Suez Canal', ['Panama Canal', 'Kiel Canal', 'Corinth Canal'],
       'The Suez Canal opened in 1869 and helped steamships end the clipper era.'),
     F('Which ship narrowly won the Great Tea Race of 1866?', 'Taeping', ['Cutty Sark', 'Thermopylae', 'Flying Cloud'],
-      'Taeping narrowly won the Great Tea Race of 1866, docking only minutes ahead of Ariadne.'),
+      'Taeping narrowly won the Great Tea Race of 1866, docking just ahead of the tea clipper Ariel.'),
   ]),
 
   /* ---------- culture ---------- */
@@ -189,7 +189,7 @@ export default [
   ]),
   T('minttea', 'Moroccan Mint Tea', [
     F('Moroccan mint tea is made with green tea, sugar and fresh what?', 'mint', ['lemon', 'ginger', 'basil'],
-      'Morocco’s famous tea is green tea brewed with sugar and fresh mint.'),
+      'Moroccan Mint Tea combines green tea, sugar and fresh mint.'),
     F('Moroccan mint tea is poured from a height to make what?', 'foam', ['steam', 'ice', 'bubbles of oil'],
       'Moroccan mint tea is poured from a height to make foam on top.'),
     F('Which pellet-rolled Chinese green tea is used for Moroccan mint tea?', 'gunpowder', ['sencha', 'Longjing', 'jasmine'],
@@ -199,7 +199,7 @@ export default [
     F('Moroccan mint tea is jokingly nicknamed what kind of “whiskey”?', 'Berber', ['Sahara', 'Atlas', 'Casablanca'],
       'Moroccan mint tea is jokingly nicknamed Berber whiskey.'),
     F('A North African saying describes how many glasses of mint tea a guest should drink?', 'three', ['one', 'five', 'seven'],
-      'A North African saying offers three glasses of tea: gentle as life, strong as love, bitter as death.'),
+      'A North African saying describes three glasses of mint tea offered to a guest, each with a different strength and flavor.'),
   ]),
   T('samovar', 'Russian Tea and the Samovar', [
     F('Which metal urn is used to heat water for tea in Russia?', 'samovar', ['caldron', 'tureen', 'decanter'],
@@ -337,7 +337,7 @@ export default [
     F('Which tea type is partly oxidized, between green and black?', 'oolong', ['white', 'yellow', 'matcha'],
       'Partly oxidized oolong sits between green and black tea.'),
     F('Which is the least processed type of tea, simply withered and dried?', 'white', ['yellow', 'dark', 'oolong'],
-      'The least processed type is white tea, simply withered and dried.'),
+      'Among the main tea classes, white tea is minimally processed, typically by withering and drying the leaves.'),
     F('Which is the rarest of China’s six tea classes?', 'yellow', ['green', 'black', 'dark'],
       'The rarest of China’s six tea classes is yellow tea.'),
     F('Hei cha, the post-fermented class that includes pu-erh, is called what in English?', 'dark tea', ['brick tea', 'red tea', 'blue tea'],

@@ -16,7 +16,7 @@ export default [
     F("Which organization led the eradication?", "WHO", ["UNICEF", "Red Cross", "NASA"], "The WHO coordinated the international campaign that eradicated smallpox."),
     F("Which country had the last natural case?", "Somalia", ["India", "Ethiopia", "Brazil"], "The last natural case was in Somalia."),
     F("What was the vaccination strategy called?", "ring vaccination", ["mass injection", "herd shot", "spot dosing"], "Smallpox Eradication used ring vaccination."),
-    F("Which tool made vaccinating fast?", "bifurcated needle", ["syringe", "nasal spray", "pill"], "A bifurcated needle made it fast."),
+    F("Which tool made vaccinating fast?", "bifurcated needle", ["syringe", "nasal spray", "pill"], "The bifurcated needle made smallpox vaccination faster during the eradication campaign."),
     F("Who was the last person to die of smallpox, in 1978?", "Janet Parker", ["Ali Maow Maalin", "Rahima Banu", "Mary Mallon"], "Janet Parker became the last known person to die of smallpox in 1978 after a laboratory-associated infection."),
   ]),
   T('sputnik', 'Sputnik', [

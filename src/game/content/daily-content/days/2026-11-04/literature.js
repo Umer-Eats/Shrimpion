@@ -14,10 +14,10 @@ export default [
   T('ulysses-joyce', "James Joyce's Ulysses", [
     F("In which city is Ulysses set?", "Dublin", ["London", "Paris", "Belfast"], "James Joyce's Ulysses is set in Dublin."),
     F("Over how much time does Ulysses take place?", "one day", ["one week", "one year", "a lifetime"], "James Joyce's Ulysses takes place over one day, 16 June 1904."),
-    F("What is the annual celebration of Ulysses on June 16 called?", "Bloomsday", ["Joyce Day", "Dublin Day", "Leopold Day"], "Fans celebrate Bloomsday every 16 June."),
-    F("Who is the main character of Ulysses?", "Leopold Bloom", ["Stephen Dedalus", "Buck Mulligan", "Blazes Boylan"], "Leopold Bloom is the novel's main character."),
+    F("What is the annual celebration of Ulysses on June 16 called?", "Bloomsday", ["Joyce Day", "Dublin Day", "Leopold Day"], "Fans of James Joyce's Ulysses celebrate Bloomsday every June 16."),
+    F("Who is the main character of Ulysses?", "Leopold Bloom", ["Stephen Dedalus", "Buck Mulligan", "Blazes Boylan"], "Leopold Bloom is the main character of James Joyce's novel Ulysses."),
     F("Which Greek epic does Ulysses mirror?", "the Odyssey", ["the Iliad", "the Aeneid", "Medea"], "James Joyce's Ulysses mirrors the Odyssey."),
-    F("What is the final word of Ulysses?", "Yes", ["No", "Home", "Love"], "Molly Bloom's monologue ends with the word Yes."),
+    F("What is the final word of Ulysses?", "Yes", ["No", "Home", "Love"], "James Joyce's Ulysses ends Molly Bloom's monologue with the word Yes."),
   ]),
   T('midsummer', "A Midsummer Night's Dream", [
     F("Who wrote A Midsummer Night's Dream?", "Shakespeare", ["Marlowe", "Jonson", "Spenser"], "Shakespeare wrote A Midsummer Night's Dream."),

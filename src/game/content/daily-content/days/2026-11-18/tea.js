@@ -13,7 +13,7 @@ export default [
   ]),
   T('moonlight-white', 'Moonlight White', [
     F("Which Chinese province makes Moonlight White tea?", "Yunnan", ["Fujian", "Zhejiang", "Anhui"], "Moonlight White comes from Yunnan."),
-    F("What are the leaves' two colors?", "black and white", ["red and gold", "green and blue", "brown and pink"], "The leaves are black and white."),
+    F("What are the leaves' two colors?", "black and white", ["red and gold", "green and blue", "brown and pink"], "Moonlight White tea leaves often look black and white because the dark leaf surface contrasts with the pale down underneath."),
     F("Where is Moonlight White said to be dried?", "by moonlight", ["over fire", "in sun", "in ovens"], "Legend says it is dried by moonlight."),
     F("Which tea plant variety is used for it?", "Yunnan big leaf", ["Assam", "small leaf", "Darjeeling"], "Moonlight White uses Yunnan big leaf plants."),
     F("Which tea type is Moonlight White often classed as?", "white tea", ["oolong", "green", "pu-erh"], "Moonlight White is usually called a white tea."),

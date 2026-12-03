@@ -21,7 +21,7 @@ export default [
     F("What sport is the Kentucky Derby?", "horse racing", ["car racing", "rowing", "golf"], "The Kentucky Derby is America's most famous event in horse racing."),
     F("In which city is the Kentucky Derby run?", "Louisville", ["Lexington", "Frankfort", "Bowling Green"], "The Derby is run at Churchill Downs in Louisville."),
     F("The Derby is nicknamed the Most Exciting Two what in Sports?", "Minutes", ["Hours", "Miles", "Laps"], "The Derby is nicknamed the Most Exciting Two Minutes in Sports."),
-    F("What flowers are draped over the Derby winner?", "roses", ["lilies", "tulips", "daisies"], "The winner is draped with a blanket of roses."),
+    F("What flowers are draped over the Derby winner?", "roses", ["lilies", "tulips", "daisies"], "The winning horse at the Kentucky Derby is draped with a blanket of roses."),
     F("What is the mint drink of the Derby?", "mint julep", ["mojito", "Tom Collins", "sidecar"], "The mint julep is the traditional drink of the Derby."),
     F("Which horse set the Derby record time in 1973?", "Secretariat", ["Seattle Slew", "Affirmed", "Citation"], "Secretariat set the Derby record in 1973 on his way to the Triple Crown."),
   ]),

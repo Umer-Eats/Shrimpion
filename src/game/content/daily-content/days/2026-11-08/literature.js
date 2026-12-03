@@ -44,10 +44,10 @@ export default [
     F("What anthropologist was Le Guin's father?", "Alfred Kroeber", ["Franz Boas", "Margaret Mead", "Claude Lévi-Strauss"], "Ursula K. Le Guin’s father was the anthropologist Alfred Kroeber."),
   ]),
   T('dr-seuss', 'Dr. Seuss', [
-    F("Which Dr. Seuss character wears a striped hat?", "the Cat in the Hat", ["the Grinch", "the Lorax", "Horton"], "In the book, the Cat in the Hat wears a striped hat."),
-    F("Which green character steals Christmas?", "the Grinch", ["the Lorax", "Sam-I-Am", "Thing One"], "In the story, the Grinch steals Christmas."),
+    F("Which Dr. Seuss character wears a striped hat?", "the Cat in the Hat", ["the Grinch", "the Lorax", "Horton"], "In the Dr. Seuss story, the Cat in the Hat wears a tall red-and-white striped hat."),
+    F("Which green character steals Christmas?", "the Grinch", ["the Lorax", "Sam-I-Am", "Thing One"], "Dr. Seuss's green character the Grinch steals Christmas presents and decorations from Whoville."),
     F("Which food does Sam-I-Am offer?", "green eggs and ham", ["red fish", "pancakes", "blue cheese"], "Sam-I-Am offers green eggs and ham."),
-    F("Who speaks for the trees?", "the Lorax", ["the Grinch", "Horton", "Yertle"], "In the book, the Lorax speaks for the trees."),
+    F("Who speaks for the trees?", "the Lorax", ["the Grinch", "Horton", "Yertle"], "In Dr. Seuss's book, the Lorax speaks for the trees."),
     F("What was Dr. Seuss's real name?", "Theodor Geisel", ["Ted Seuss", "Samuel Clemens", "Charles Dodgson"], "Dr. Seuss was Theodor Geisel."),
     F("How many different words is Green Eggs and Ham limited to?", "50", ["25", "100", "250"], "Green Eggs and Ham uses just 50 different words."),
   ]),

@@ -39,7 +39,7 @@ export default [
     F("Which band's video was the first shown on MTV?", "the Buggles", ["Duran Duran", "Queen", "Blondie"], "The first MTV video was by the Buggles."),
     F("Which phrase was MTV's famous early slogan?", "I want my MTV", ["Turn it up", "Music for all", "Watch and listen"], "MTV’s slogan was I want my MTV!"),
     F("What is MTV's famous awards show?", "VMAs", ["Grammys", "Brits", "AMAs"], "MTV hosts the VMAs."),
-    F("What is the VMA trophy shaped like?", "an astronaut", ["a guitar", "a TV", "a microphone"], "The trophy is an astronaut, the Moonman."),
+    F("What is the VMA trophy shaped like?", "an astronaut", ["a guitar", "a TV", "a microphone"], "The MTV Video Music Awards trophy depicts an astronaut traditionally known as the Moonman."),
   ]),
   T('johnny-cash', 'Johnny Cash', [
     F("What was Johnny Cash's nickname?", "The Man in Black", ["The King", "The Boss", "The Outlaw"], "Cash was called The Man in Black."),

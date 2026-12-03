@@ -21,7 +21,7 @@ const LEGACY_CONTENT = {
 
 // Tea joined on November 28, 2026 with its own topics for every date, Archive included.
 // The original-draw day uses Tea's own pool, so those topics are kept clear of its neighbours.
-const DATES = Object.keys(LEGACY_CONTENT);
+const DATES = [...new Set([...Object.keys(LEGACY_CONTENT), ...Object.keys(DAYS)])].sort();
 // Dates with a hand-written lineup (days/) skip the rotation, and its topics count as used on that date
 // so the rotation keeps clear of them on nearby dates.
 const rotating = (cat, statics) => {
@@ -38,8 +38,8 @@ const LITERATURE = literatureSchedule(...rotating('literature', LITERATURE_STATI
 // From November 1, 2026 every date gets hand-written topics (docs/card-guidelines.md); a category's
 // file in days/<date>/ replaces the older generated lineup for that date.
 export const DAILY_CONTENT = Object.fromEntries(
-  Object.entries(LEGACY_CONTENT).map(([date, packs]) => [
+  DATES.map((date) => [
     date,
-    { ...packs, tea: TEA[date], math: MATH[date], science: SCIENCE[date], literature: LITERATURE[date], ...DAYS[date] },
+    { ...LEGACY_CONTENT[date], tea: TEA[date], math: MATH[date], science: SCIENCE[date], literature: LITERATURE[date], ...DAYS[date] },
   ]),
 );

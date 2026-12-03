@@ -23,7 +23,7 @@ export default [
     F("Who wrote Waiting for Godot?", "Samuel Beckett", ["Harold Pinter", "Eugène Ionesco", "Jean Genet"], "Samuel Beckett wrote Waiting for Godot."),
     F("Does Godot ever arrive?", "no", ["yes, at the end", "yes, in act one", "only as a voice"], "Waiting for Godot never arrives, and the answer is no."),
     F("What are the two main tramps called?", "Vladimir and Estragon", ["Pozzo and Lucky", "Hamm and Clov", "Nagg and Nell"], "The two tramps are Vladimir and Estragon."),
-    F("In which language did Beckett first write the play?", "French", ["English", "Irish", "German"], "Beckett first wrote the play in French."),
+    F("In which language did Beckett first write the play?", "French", ["English", "Irish", "German"], "Samuel Beckett first wrote Waiting for Godot in French."),
     F("Which type of theater is Godot famous for?", "Theatre of the Absurd", ["kitchen-sink drama", "melodrama", "farce"], "Godot is a landmark of the Theatre of the Absurd."),
     F("Which prison staged a famous 1957 performance of Godot?", "San Quentin", ["Alcatraz", "Sing Sing", "Folsom"], "Inmates at San Quentin saw Godot in 1957 and understood it at once."),
   ]),
@@ -45,7 +45,7 @@ export default [
   ]),
   T('wind-in-the-willows', 'The Wind in the Willows', [
     F("Who wrote The Wind in the Willows?", "Kenneth Grahame", ["A. A. Milne", "Beatrix Potter", "Roald Dahl"], "Kenneth Grahame wrote The Wind in the Willows."),
-    F("Which animal loves boating on the river?", "Ratty", ["Mole", "Badger", "Toad"], "Ratty, a water vole, loves boating on the river."),
+    F("Which animal loves boating on the river?", "Ratty", ["Mole", "Badger", "Toad"], "Ratty is the water vole who loves boating in The Wind in the Willows."),
     F("Which reckless animal is obsessed with motor cars?", "Toad", ["Mole", "Ratty", "Badger"], "Mr. Toad is obsessed with motor cars."),
     F("What is the name of Toad's grand house?", "Toad Hall", ["Toad Manor", "Toad Castle", "Toad Lodge"], "Toad lives at Toad Hall."),
     F("Which animals take over Toad Hall?", "weasels and stoats", ["foxes", "rats", "ferrets only"], "The weasels and stoats take over Toad Hall."),

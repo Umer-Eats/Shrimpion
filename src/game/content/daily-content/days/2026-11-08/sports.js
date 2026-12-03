@@ -22,7 +22,7 @@ export default [
     F("What does the winner traditionally drink?", "milk", ["champagne", "water", "lemonade"], "The Indy 500 winner traditionally drinks milk."),
     F("What is the Indianapolis track nicknamed?", "the Brickyard", ["the Oval", "the Speedbowl", "the Ring"], "The track is nicknamed the Brickyard."),
     F("What do winners kiss at the finish line?", "the yard of bricks", ["the trophy", "the flag", "the car"], "Winners kiss the yard of bricks at the finish line."),
-    F("On which holiday weekend is the race held?", "Memorial Day", ["Labor Day", "Independence Day", "Thanksgiving"], "The race is held on Memorial Day weekend."),
+    F("On which holiday weekend is the race held?", "Memorial Day", ["Labor Day", "Independence Day", "Thanksgiving"], "The Indianapolis 500 is traditionally held on Memorial Day weekend."),
     F("What is the trophy covered in winners' faces called?", "Borg-Warner Trophy", ["Stanley Cup", "Vince Lombardi Trophy", "Harley J. Earl Trophy"], "Winners' faces are added to the Borg-Warner Trophy."),
   ]),
   T('snowboarding', 'Snowboarding', [

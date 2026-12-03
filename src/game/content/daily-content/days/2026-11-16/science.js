@@ -24,7 +24,7 @@ export default [
     F("In which year was the Higgs boson found?", "2012", ["1992", "2002", "2022"], "The Higgs Boson was found in 2012."),
     F("What does the Higgs field give particles?", "mass", ["color", "charge", "spin"], "The Higgs field gives particles mass."),
     F("Which British physicist predicted the boson?", "Peter Higgs", ["Paul Dirac", "Stephen Hawking", "Roger Penrose"], "British physicist Peter Higgs was among the scientists whose work predicted the particle now called the Higgs boson."),
-    F("What nickname did the Higgs boson get in the press?", "the God particle", ["the ghost particle", "the tiny dot", "the gold bit"], "The press called it the God particle."),
+    F("What nickname did the Higgs boson get in the press?", "the God particle", ["the ghost particle", "the tiny dot", "the gold bit"], "The press took up the nickname the God particle for the Higgs boson."),
     F("Where is the Large Hadron Collider?", "near Geneva", ["near Paris", "near Berlin", "near London"], "The Higgs Boson lies near Geneva."),
   ]),
   T('pavlovs-dogs', "Pavlov's Dogs", [

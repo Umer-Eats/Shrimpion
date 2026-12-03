@@ -22,7 +22,7 @@ export default [
     F("What was Vaughan the first Black woman to do at NACA?", "supervise a team", ["fly a plane", "design a rocket", "walk in space"], "Dorothy Vaughan was first to supervise a team."),
     F("Which programming language did Vaughan teach herself?", "FORTRAN", ["COBOL", "BASIC", "Python"], "Dorothy Vaughan taught herself FORTRAN."),
     F("Which film featured Dorothy Vaughan?", "Hidden Figures", ["Apollo 13", "First Man", "The Right Stuff"], "The film Hidden Figures depicts Dorothy Vaughan’s work as a mathematician and programmer at NASA."),
-    F("Who played Vaughan in the film?", "Octavia Spencer", ["Viola Davis", "Taraji P. Henson", "Janelle Monáe"], "Octavia Spencer played Dorothy Vaughan in the film."),
+    F("Who played Vaughan in the film?", "Octavia Spencer", ["Viola Davis", "Taraji P. Henson", "Janelle Monáe"], "Octavia Spencer played mathematician Dorothy Vaughan in Hidden Figures."),
     F("What was Vaughan's segregated unit called?", "West Area Computing", ["East Wing", "South Lab", "Unit Nine"], "Dorothy Vaughan's segregated unit was called West Area Computing."),
   ]),
   T('secretary-problem', 'The Secretary Problem', [

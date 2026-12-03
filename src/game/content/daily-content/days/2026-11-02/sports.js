@@ -13,7 +13,7 @@ export default [
     F("Which sport did Serena Williams play?", "tennis", ["golf", "volleyball", "badminton"], "Serena Williams is one of the greatest players in tennis history."),
     F("What is the name of Serena's older sister, also a tennis champion?", "Venus", ["Diana", "Athena", "Victoria"], "Serena Williams’ older sister Venus is also a multiple Grand Slam champion."),
     F("How many Grand Slam singles titles did Serena win?", "23", ["18", "20", "24"], "Serena won 23 Grand Slam singles titles, the most in the Open Era."),
-    F("In which Los Angeles area city did Serena learn to play on public courts?", "Compton", ["Malibu", "Pasadena", "Santa Monica"], "Serena and Venus learned the game on public courts in Compton, California."),
+    F("In which Los Angeles area city did Serena learn to play on public courts?", "Compton", ["Malibu", "Pasadena", "Santa Monica"], "Serena and Venus Williams learned to play tennis on public courts in Compton, California."),
     F("Holding all four major titles at once in 2002–03 was nicknamed what?", "the Serena Slam", ["the Golden Slam", "the Williams Sweep", "the Calendar Slam"], "Holding all four major titles at once in 2002–03 was nicknamed the Serena Slam."),
     F("At which 2017 tournament did Serena win while about eight weeks pregnant?", "Australian Open", ["Wimbledon", "US Open", "French Open"], "Serena won the 2017 Australian Open while about eight weeks pregnant."),
   ]),
@@ -28,7 +28,7 @@ export default [
   T('formula-one', 'Formula One', [
     F("Which Italian team is the oldest and most successful in Formula One?", "Ferrari", ["Lamborghini", "Maserati", "Alfa Romeo"], "The Italian team Ferrari has raced in every Formula One season since the first in 1950."),
     F("Which tiny country hosts a famous street race on its harbor?", "Monaco", ["Andorra", "Liechtenstein", "San Marino"], "The Monaco Grand Prix winds through the streets around the harbor."),
-    F("What does a waved checkered flag mean?", "end of the race", ["start of the race", "danger ahead", "pit stop"], "A waved checkered flag signals the end of the race."),
+    F("What does a waved checkered flag mean?", "end of the race", ["start of the race", "danger ahead", "pit stop"], "In Formula One, a waved checkered flag signals the end of the race."),
     F("Which German driver won five straight titles with Ferrari from 2000 to 2004?", "Michael Schumacher", ["Sebastian Vettel", "Nico Rosberg", "Niki Lauda"], "Michael Schumacher won five straight titles with Ferrari from 2000 to 2004."),
     F("Which Brazilian driver, killed at Imola in 1994, won three titles?", "Ayrton Senna", ["Nelson Piquet", "Emerson Fittipaldi", "Rubens Barrichello"], "The three-time champion Ayrton Senna was killed at Imola in 1994."),
     F("Which English circuit hosted the first World Championship race in 1950?", "Silverstone", ["Brands Hatch", "Donington Park", "Goodwood"], "The first World Championship race was held at Silverstone in May 1950."),

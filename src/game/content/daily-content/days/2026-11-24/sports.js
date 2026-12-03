@@ -30,7 +30,7 @@ export default [
     F("Which region did orienteering start in?", "Scandinavia", ["Alps", "Scotland", "Canada"], "Orienteers started in Scandinavia."),
     F("What are orienteering checkpoints called?", "controls", ["gates", "bases", "flags"], "Checkpoints are called controls."),
     F("What colors are orienteering markers?", "orange and white", ["red and blue", "black and yellow", "green"], "Markers are orange and white."),
-    F("Which winter version uses skis?", "ski orienteering", ["biathlon", "slalom", "cross-country"], "A winter form of the sport is ski orienteering."),
+    F("Which winter version uses skis?", "ski orienteering", ["biathlon", "slalom", "cross-country"], "The winter discipline ski orienteering combines cross-country skiing with navigation between checkpoints."),
     F("What do orienteers punch at each control?", "a card", ["a ticket", "a bell", "a pole"], "Orienteers punch a card."),
   ]),
   T('lindsey-vonn', 'Lindsey Vonn', [

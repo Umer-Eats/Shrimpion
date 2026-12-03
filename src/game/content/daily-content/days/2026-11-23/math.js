@@ -39,7 +39,7 @@ export default [
     F("What is the most moves needed to solve any Rubik's Cube?", "20", ["5", "50", "100"], "Any cube can be solved in 20 moves."),
     F("What is 20 called in cube circles?", "God's number", ["the magic number", "the limit", "Rubik's number"], "For the standard Rubik’s Cube, 20 is called God's number because every position can be solved in at most that many face turns."),
     F("About how many positions can a Rubik's Cube have?", "43 quintillion", ["43 million", "43 billion", "43 thousand"], "The Rubik's Cube has about 43 quintillion positions."),
-    F("What was Rubik's original name for the cube?", "Magic Cube", ["Puzzle Box", "Color Cube", "Twist Block"], "Ernő Rubik first called it the Magic Cube."),
+    F("What was Rubik's original name for the cube?", "Magic Cube", ["Puzzle Box", "Color Cube", "Twist Block"], "Ernő Rubik originally called his twisting puzzle the Magic Cube."),
   ]),
   T('hyperbolic-crochet', 'Hyperbolic Crochet', [
     F("Which mathematician first crocheted hyperbolic planes?", "Daina Taimiņa", ["Emmy Noether", "Ada Lovelace", "Sofia Kovalevskaya"], "Mathematician Daina Taimiņa pioneered crocheted models of hyperbolic planes."),

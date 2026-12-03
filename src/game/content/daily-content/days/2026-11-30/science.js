@@ -34,7 +34,7 @@ export default [
     F("Which deep-sea fish uses a glowing lure?", "anglerfish", ["tuna", "cod", "salmon"], "The anglerfish uses a glowing lure."),
     F("Which plankton make waves glow blue at night?", "dinoflagellates", ["krill", "copepods", "diatoms"], "Glowing waves come from dinoflagellates."),
     F("Which New Zealand caves are lit by glowing larvae?", "Waitomo Caves", ["Jenolan Caves", "Mammoth Cave", "Blue Grotto"], "The Waitomo Caves glow."),
-    F("Which color is most common in sea bioluminescence?", "blue", ["red", "yellow", "white"], "The most common is blue."),
+    F("Which color is most common in sea bioluminescence?", "blue", ["red", "yellow", "white"], "The most common color of marine bioluminescence is blue."),
   ]),
   T('boltzmann', 'Ludwig Boltzmann', [
     F("Which country was Ludwig Boltzmann from?", "Austria", ["Germany", "Switzerland", "Hungary"], "Ludwig Boltzmann was from Austria."),

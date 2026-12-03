@@ -3,8 +3,8 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('great-barrier-reef', 'The Great Barrier Reef', [
     F("Off which country's coast is the Great Barrier Reef?", "Australia", ["New Zealand", "Indonesia", "Fiji"], "The Great Barrier Reef lies off the coast of Australia."),
-    F("What tiny animals build the reef?", "corals", ["sponges", "clams", "starfish"], "The reef is built by billions of tiny corals."),
-    F("Which Australian state does the reef run along?", "Queensland", ["New South Wales", "Western Australia", "Victoria"], "The reef runs along the coast of Queensland."),
+    F("What tiny animals build the reef?", "corals", ["sponges", "clams", "starfish"], "The Great Barrier Reef is built by billions of tiny corals."),
+    F("Which Australian state does the reef run along?", "Queensland", ["New South Wales", "Western Australia", "Victoria"], "The Great Barrier Reef runs along the coast of Queensland in Australia."),
     F("What happens when stressed corals expel their algae and turn white?", "bleaching", ["fading", "freezing", "molting"], "Corals turn white in bleaching when warm water makes them expel their algae."),
     F("Which explorer's ship Endeavour ran aground on the reef in 1770?", "James Cook", ["Abel Tasman", "Matthew Flinders", "William Dampier"], "James Cook's Endeavour ran aground on the reef in 1770."),
     F("Which heart-shaped reef was spotted by a pilot in 1975?", "Heart Reef", ["Love Reef", "Valentine Shoal", "Cupid Cay"], "A pilot spotted the heart-shaped Heart Reef in 1975."),
@@ -14,7 +14,7 @@ export default [
     F("In which religion is the Ganges sacred?", "Hinduism", ["Buddhism", "Sikhism", "Jainism"], "The Ganges is sacred in Hinduism and worshipped as the goddess Ganga."),
     F("Which holy city on the Ganges is famous for its bathing steps, or ghats?", "Varanasi", ["Delhi", "Agra", "Jaipur"], "Pilgrims bathe on the ghats of Varanasi."),
     F("Into which bay does the Ganges flow?", "Bay of Bengal", ["Arabian Sea", "Gulf of Mannar", "Andaman Sea"], "The Ganges flows into the Bay of Bengal."),
-    F("Which huge mangrove delta at the river's mouth is home to tigers?", "Sundarbans", ["Rann of Kutch", "Western Ghats", "Kaziranga"], "The Sundarbans, at the river's mouth, is the world's largest mangrove forest."),
+    F("Which huge mangrove delta at the river's mouth is home to tigers?", "Sundarbans", ["Rann of Kutch", "Western Ghats", "Kaziranga"], "The Sundarbans, in the delta of the Ganges, Brahmaputra and Meghna rivers, is a vast mangrove forest and home to Bengal tigers."),
     F("From which glacier does the Ganges rise?", "Gangotri", ["Siachen", "Zemu", "Baltoro"], "The Ganges rises at the Gangotri glacier in the Himalayas."),
   ]),
   T('rome', 'Rome', [

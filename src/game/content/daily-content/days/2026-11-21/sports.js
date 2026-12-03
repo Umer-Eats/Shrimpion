@@ -42,7 +42,7 @@ export default [
     F("Who was his great Kenyan rival on the track?", "Paul Tergat", ["Eliud Kipchoge", "David Rudisha", "Kenenisa Bekele"], "Paul Tergat was his rival."),
   ]),
   T('steeplechase', 'The Steeplechase', [
-    F("What is the standard Olympic steeplechase distance?", "3,000 m", ["1,500 m", "5,000 m", "10,000 m"], "The race is 3,000 m."),
+    F("What is the standard Olympic steeplechase distance?", "3,000 m", ["1,500 m", "5,000 m", "10,000 m"], "The Olympic steeplechase is a 3,000 m race with barriers and water jumps."),
     F("Where did steeplechase get its name?", "church steeples", ["a horse", "a castle", "a farmer"], "Riders once raced toward church steeples."),
     F("Which country has dominated men's Olympic steeplechase?", "Kenya", ["Ethiopia", "Morocco", "USA"], "Kenya has long been a dominant country in the men’s Olympic steeplechase."),
     F("How many water jumps are in each lap?", "one", ["two", "three", "none"], "Each lap has one water jump."),

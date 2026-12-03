@@ -3,7 +3,7 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('van-eyck', 'Jan van Eyck', [
     F("Which region was Jan van Eyck from?", "Flanders", ["Tuscany", "Bavaria", "Brittany"], "Van Eyck worked in Flanders."),
-    F("Which painting shows a couple with a mirror and a dog?", "Arnolfini Portrait", ["The Night Watch", "Girl with a Pearl Earring", "The Ambassadors"], "That is the Arnolfini Portrait."),
+    F("Which painting shows a couple with a mirror and a dog?", "Arnolfini Portrait", ["The Night Watch", "Girl with a Pearl Earring", "The Ambassadors"], "Jan van Eyck's Arnolfini Portrait shows a couple with a small dog and a mirror behind them."),
     F("Which huge altarpiece did van Eyck help paint?", "Ghent Altarpiece", ["Isenheim Altarpiece", "Maestà", "Portinari Altarpiece"], "Jan van Eyck helped paint the Ghent Altarpiece."),
     F("Which paint medium did van Eyck master?", "oil paint", ["tempera", "fresco", "watercolor"], "Jan van Eyck mastered oil paint."),
     F("What did van Eyck write above the Arnolfini mirror?", "Jan van Eyck was here", ["God sees all", "Made in Bruges", "Love is eternal"], "The wall reads Jan van Eyck was here in Latin."),
@@ -14,7 +14,7 @@ export default [
     F("Which New York museum did Wright design?", "Guggenheim", ["MoMA", "the Met", "Whitney"], "Frank Lloyd Wright designed the Guggenheim."),
     F("What shape is the Guggenheim's main ramp?", "a spiral", ["a square", "a zigzag", "a straight line"], "Inside the museum, a spiral ramp winds up."),
     F("Which low, flat house style did Wright create?", "Prairie style", ["Art Deco", "Brutalism", "Gothic Revival"], "Frank Lloyd Wright created the Prairie style."),
-    F("What did Wright call his home and school in Wisconsin?", "Taliesin", ["Monticello", "Graceland", "Biltmore"], "Frank Lloyd Wright called it Taliesin."),
+    F("What did Wright call his home and school in Wisconsin?", "Taliesin", ["Monticello", "Graceland", "Biltmore"], "Frank Lloyd Wright named his Wisconsin home and architectural school Taliesin."),
     F("Which Tokyo hotel by Wright survived the 1923 quake?", "Imperial Hotel", ["Park Hyatt", "Okura", "Peninsula"], "Frank Lloyd Wright’s Imperial Hotel in Tokyo survived the 1923 Great Kantō earthquake."),
   ]),
   T('typewriter', 'The Typewriter', [

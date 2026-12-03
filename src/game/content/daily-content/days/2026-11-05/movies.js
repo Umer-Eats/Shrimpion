@@ -4,7 +4,7 @@ export default [
   T('sound-of-music', 'The Sound of Music', [
     F("Which actress played Maria in The Sound of Music?", "Julie Andrews", ["Audrey Hepburn", "Natalie Wood", "Shirley Jones"], "Julie Andrews played Maria in The Sound of Music."),
     F("In which country is The Sound of Music set?", "Austria", ["Switzerland", "Germany", "Italy"], "The Sound of Music is set in Austria."),
-    F("In which city was most of the film shot?", "Salzburg", ["Vienna", "Innsbruck", "Munich"], "Most of the film was shot in and around Salzburg."),
+    F("In which city was most of the film shot?", "Salzburg", ["Vienna", "Innsbruck", "Munich"], "Most of the outdoor scenes in The Sound of Music were filmed in and around Salzburg."),
     F("Which song teaches the musical scale?", "Do-Re-Mi", ["Edelweiss", "My Favorite Things", "Climb Ev'ry Mountain"], "Maria teaches the children the scale with Do-Re-Mi."),
     F("How many von Trapp children are in the film?", "seven", ["five", "six", "eight"], "The Sound of Music features seven von Trapp children."),
     F("Which song, written for the musical, is often mistaken for an Austrian anthem?", "Edelweiss", ["Do-Re-Mi", "Sixteen Going on Seventeen", "So Long, Farewell"], "Edelweiss was written for the musical but is often mistaken for an Austrian folk song."),
@@ -35,7 +35,7 @@ export default [
   ]),
   T('harry-potter-film', 'Harry Potter on Film', [
     F("Which actor played Harry Potter?", "Daniel Radcliffe", ["Rupert Grint", "Tom Felton", "Elijah Wood"], "Daniel Radcliffe played Harry Potter in all eight films."),
-    F("How many Harry Potter films are there?", "eight", ["six", "seven", "nine"], "The series ran to eight films, splitting the last book in two."),
+    F("How many Harry Potter films are there?", "eight", ["six", "seven", "nine"], "The main Harry Potter film series ran to eight films, splitting the last book into two adaptations."),
     F("Which actor played Severus Snape?", "Alan Rickman", ["Gary Oldman", "Ralph Fiennes", "Jason Isaacs"], "Alan Rickman played Severus Snape."),
     F("Which Oxford college hall inspired the Great Hall?", "Christ Church", ["Balliol", "Magdalen", "Trinity"], "The hall of Christ Church, Oxford, inspired the Great Hall."),
     F("Which Scottish viaduct does the Hogwarts Express cross?", "Glenfinnan Viaduct", ["Forth Bridge", "Ribblehead Viaduct", "Tay Bridge"], "The Hogwarts Express crosses the Glenfinnan Viaduct."),
@@ -46,7 +46,7 @@ export default [
     F("Which building does Kong climb in the 1933 film?", "Empire State Building", ["Chrysler Building", "Eiffel Tower", "Statue of Liberty"], "Kong climbs Empire State Building in the 1933 film."),
     F("On which island is Kong found?", "Skull Island", ["Monster Island", "Isla Nublar", "Lost Island"], "Kong is found on Skull Island."),
     F("Which actress screamed as Ann Darrow in the 1933 original?", "Fay Wray", ["Jessica Lange", "Naomi Watts", "Mae West"], "Fay Wray played Ann Darrow in 1933."),
-    F("What is the famous last line? It was beauty killed the what?", "beast", ["ape", "monster", "king"], "The last line is It was beauty killed the beast."),
+    F("What is the famous last line? It was beauty killed the what?", "beast", ["ape", "monster", "king"], "The last line of the 1933 film King Kong says beauty killed the beast."),
     F("Which animator brought the 1933 Kong to life in stop motion?", "Willis O'Brien", ["Ray Harryhausen", "Phil Tippett", "Merian Cooper"], "Willis O'Brien animated the 1933 Kong frame by frame."),
   ]),
   T('stop-motion', 'Stop-Motion Animation', [

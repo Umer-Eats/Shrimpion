@@ -13,7 +13,7 @@ export default [
     F("Which play has the insult Thou art a boil?", "King Lear", ["Hamlet", "Othello", "Macbeth"], "That insult comes from King Lear."),
     F("Which phrase means a coward in Shakespeare?", "lily-livered", ["green-eyed", "hot-headed", "cold-hearted"], "A lily-livered means a coward in Shakespeare."),
     F("Which insult means a fool's head of wood?", "blockhead", ["airhead", "egghead", "bonehead"], "Shakespeare used blockhead."),
-    F("Which play calls jealousy the green-eyed monster?", "Othello", ["Hamlet", "Macbeth", "King Lear"], "The phrase is from Othello."),
+    F("Which play calls jealousy the green-eyed monster?", "Othello", ["Hamlet", "Macbeth", "King Lear"], "In Shakespeare's Othello, Iago warns that jealousy is the green-eyed monster."),
     F("Which insult means a sneaky small dog?", "cur", ["mutt", "hound", "pup"], "A cur means a sneaky small dog."),
     F("What does Shakespeare call a foolish person in As You Like It?", "a motley fool", ["a jester", "a dunce", "a clown"], "Jaques meets a motley fool."),
   ]),

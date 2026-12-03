@@ -53,7 +53,7 @@ export default [
     F("Which African country has three capital cities?", "South Africa", ["Nigeria", "Kenya", "Egypt"], "South Africa has three Countries With Two Capitals."),
     F("Which city is Bolivia's seat of government?", "La Paz", ["Sucre", "Santa Cruz", "Cochabamba"], "Bolivia's government sits in La Paz."),
     F("Which city is Bolivia's constitutional capital?", "Sucre", ["La Paz", "Potosí", "Oruro"], "The constitutional capital is Sucre."),
-    F("Which city is the Netherlands' capital, though government sits elsewhere?", "Amsterdam", ["The Hague", "Rotterdam", "Utrecht"], "The capital is Amsterdam."),
+    F("Which city is the Netherlands' capital, though government sits elsewhere?", "Amsterdam", ["The Hague", "Rotterdam", "Utrecht"], "The capital of the Netherlands is Amsterdam, while the national government sits in The Hague."),
     F("Where does the Dutch government sit?", "The Hague", ["Amsterdam", "Utrecht", "Leiden"], "Government sits in The Hague."),
     F("Which South African city is the legislative capital?", "Cape Town", ["Pretoria", "Bloemfontein", "Durban"], "Parliament sits in Cape Town."),
   ]),

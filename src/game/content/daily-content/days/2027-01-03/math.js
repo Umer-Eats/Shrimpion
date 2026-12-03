@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jamathnumbertypes", "Number Categories and Their Definitions", "category", [
+    ["even integer","is an integer divisible by two","An even integer"],
+    ["prime number","is a positive integer greater than one with exactly two positive divisors","A prime number"],
+    ["composite number","is a positive integer greater than one with more than two positive divisors","A composite number"],
+    ["rational number","can be written as a ratio of two integers with nonzero denominator","A rational number"],
+    ["irrational number","is real but cannot be represented as a ratio of integers","An irrational number"],
+    ["algebraic number","is a root of some nonzero polynomial with integer coefficients","An algebraic number"],
+  ]),
+  family("jamathtrig", "Trigonometric Ratios in a Right Triangle", "ratio", [
+    ["sine","divides the side opposite an acute angle by the hypotenuse","The sine"],
+    ["cosine","divides the side adjacent to an acute angle by the hypotenuse","The cosine"],
+    ["tangent","divides the opposite side by the adjacent side","The tangent"],
+    ["secant","divides the hypotenuse by the adjacent side","The secant"],
+    ["cosecant","divides the hypotenuse by the opposite side","The cosecant"],
+    ["cotangent","divides the adjacent side by the opposite side","The cotangent"],
+  ]),
+  family("jamathproofs", "Proof Techniques and What They Assume", "proof technique", [
+    ["direct proof","uses the premises to derive the conclusion without supposing it is false","A direct proof"],
+    ["contraposition","proves an implication by showing that failure of the conclusion rules out the premise","Proof by contraposition"],
+    ["contradiction","assumes that a claim is false and derives an impossibility","Proof by contradiction"],
+    ["induction","checks a starting case and shows how one true case leads to the next","Proof by induction"],
+    ["counterexample","disproves a universal statement by giving one case in which it fails","A counterexample"],
+    ["exhaustion","can establish a finite claim by checking every possible case","Proof by exhaustion"],
+  ]),
+  family("jamathdatadisplays", "Graphs for Different Kinds of Data", "graph", [
+    ["histogram","groups numerical observations into adjacent intervals to show a distribution","A histogram"],
+    ["bar chart","uses separate bars to compare categories","A bar chart"],
+    ["scatterplot","plots paired numerical values to reveal possible relationships","A scatterplot"],
+    ["box plot","summarizes a distribution with a box for the middle half of values","A box plot"],
+    ["pie chart","divides a circle into sectors representing parts of a whole","A pie chart"],
+    ["line graph","connects successive measurements to show how a quantity changes over time","A line graph"],
+  ]),
+  family("jamathgeometrypositions", "Geometry Lines and Their Relationships", "geometric line", [
+    ["radius","runs from the center of a circle to a point on its circumference","A radius"],
+    ["diameter","joins two points on a circle and passes through its center","A diameter"],
+    ["chord","joins two points on a circle without needing to pass through its center","A chord"],
+    ["tangent line","touches a circle at one point and is perpendicular to the radius there","A tangent line"],
+    ["secant line","crosses a circle at two points and extends beyond both","A secant line"],
+    ["perpendicular bisector","crosses a segment at its midpoint at a right angle","A perpendicular bisector"],
+  ]),
+  family("jamathoptimization", "Optimization Concepts and Their Uses", "optimization term", [
+    ["objective function","names the quantity a solver is trying to maximize or minimize","An objective function"],
+    ["constraint","specifies a condition that any allowed solution must satisfy","A constraint"],
+    ["feasible region","contains the points that satisfy all of the constraints","A feasible region"],
+    ["global optimum","is at least as good as every other feasible point for a given objective","A global optimum"],
+    ["local optimum","is at least as good as feasible points sufficiently close to it","A local optimum"],
+    ["saddle point","can have directions of both increase and decrease in a differentiable objective","A saddle point"],
+  ]),
+  family("jamathintegerrelations", "Useful Relationships Between Integers", "integer concept", [
+    ["positive divisor","divides an integer with no remainder","A positive divisor"],
+    ["common multiple","is divisible by each of two or more given integers","A common multiple"],
+    ["greatest common divisor","is the largest positive integer dividing both given integers","The greatest common divisor"],
+    ["least common multiple","is the smallest positive value divisible by both given positive integers","The least common multiple"],
+    ["coprime pair","has a greatest common divisor of one","A coprime pair"],
+    ["quotient","is the integer part of a division in the division algorithm, separately from the remainder","The quotient"],
+  ]),
+];

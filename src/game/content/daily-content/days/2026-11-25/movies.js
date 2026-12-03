@@ -51,10 +51,10 @@ export default [
   ]),
   T('christmas-movies', 'Christmas Movies', [
     F("Which film features an angel named Clarence?", "It's a Wonderful Life", ["Miracle on 34th Street", "Elf", "Home Alone"], "Clarence is in It's a Wonderful Life."),
-    F("Which film has a boy defending his house from burglars?", "Home Alone", ["Elf", "The Grinch", "Polar Express"], "That is Home Alone."),
+    F("Which film has a boy defending his house from burglars?", "Home Alone", ["Elf", "The Grinch", "Polar Express"], "In Home Alone, Kevin McCallister defends his house from burglars after his family leaves for vacation without him."),
     F("Which film features Buddy raised by elves?", "Elf", ["The Santa Clause", "Jingle All the Way", "Arthur Christmas"], "Elf features Buddy raised by elves."),
-    F("Which film is set in Nakatomi Plaza on Christmas Eve?", "Die Hard", ["Lethal Weapon", "Speed", "Gremlins"], "That is Die Hard."),
+    F("Which film is set in Nakatomi Plaza on Christmas Eve?", "Die Hard", ["Lethal Weapon", "Speed", "Gremlins"], "Die Hard takes place at Los Angeles's Nakatomi Plaza on Christmas Eve."),
     F("Which film asks if Santa is real in court?", "Miracle on 34th Street", ["The Santa Clause", "Elf", "Klaus"], "Miracle on 34th Street does."),
-    F("Which film has a kid wanting a Red Ryder BB gun?", "A Christmas Story", ["Home Alone", "Elf", "Polar Express"], "That is A Christmas Story."),
+    F("Which film has a kid wanting a Red Ryder BB gun?", "A Christmas Story", ["Home Alone", "Elf", "Polar Express"], "In A Christmas Story, Ralphie Parker hopes to get a Red Ryder BB gun for Christmas."),
   ]),
 ];

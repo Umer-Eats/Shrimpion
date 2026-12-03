@@ -12,7 +12,7 @@ export default [
   T('chichen-itza', 'Chichén Itzá', [
     F("Which country is Chichén Itzá in?", "Mexico", ["Guatemala", "Peru", "Belize"], "Chichén Itzá is in Mexico."),
     F("Which civilization built Chichén Itzá?", "Maya", ["Aztec", "Inca", "Olmec"], "The Maya built the city of Chichén Itzá on the Yucatán Peninsula."),
-    F("What is the main pyramid called?", "El Castillo", ["Temple of the Sun", "Great Pyramid", "Tikal"], "The main pyramid is El Castillo."),
+    F("What is the main pyramid called?", "El Castillo", ["Temple of the Sun", "Great Pyramid", "Tikal"], "The main pyramid at Chichén Itzá is called El Castillo."),
     F("What shadow appears on the pyramid at the equinox?", "a serpent", ["a jaguar", "a bird", "a man"], "At the equinox a serpent appears."),
     F("Which feathered serpent god is linked to the site?", "Kukulcán", ["Quetzal", "Tlaloc", "Itzamna"], "At Chichén Itzá, the main pyramid is associated with Kukulcán, the Maya feathered serpent deity."),
     F("What sound does a clap make at El Castillo's steps?", "a bird chirp", ["thunder", "a drum", "a bell"], "A clap echoes like a bird chirp."),
@@ -52,7 +52,7 @@ export default [
   T('origami', 'Origami', [
     F("Which country is origami from?", "Japan", ["China", "Korea", "Vietnam"], "Origami is from Japan."),
     F("What does origami mean?", "folding paper", ["paper art", "crane making", "cutting paper"], "Origami means folding paper."),
-    F("Which bird is the most famous origami model?", "crane", ["swan", "dove", "eagle"], "The most famous model is the crane."),
+    F("Which bird is the most famous origami model?", "crane", ["swan", "dove", "eagle"], "The crane is one of the most famous traditional origami models."),
     F("How many paper cranes grant a wish in legend?", "1,000", ["100", "10", "10,000"], "Folding 1,000 grants a wish."),
     F("Which girl folded cranes after Hiroshima?", "Sadako Sasaki", ["Anne Frank", "Malala", "Hana Brady"], "Sadako Sasaki folded paper cranes while ill with leukemia after surviving the Hiroshima bombing."),
     F("Which origami folding pattern is used in space solar panels?", "Miura fold", ["box pleat", "crane base", "squash fold"], "The Miura fold is used in space."),

@@ -14,7 +14,7 @@ export default [
   T('plate-tectonics', 'Plate Tectonics', [
     F("What are the giant moving slabs of Earth's outer shell called?", "tectonic plates", ["fault blocks", "continental shelves", "magma sheets"], "Earth's outer shell is broken into giant slabs called tectonic plates."),
     F("What forms where two plates pull apart beneath the ocean?", "mid-ocean ridge", ["deep-sea trench", "volcanic arc", "atoll"], "Where plates pull apart beneath the ocean, new crust forms at a mid-ocean ridge."),
-    F("What is it called when one plate dives beneath another?", "subduction", ["accretion", "erosion", "convection"], "When one plate dives beneath another, the process is called subduction."),
+    F("What is it called when one plate dives beneath another?", "subduction", ["accretion", "erosion", "convection"], "When one tectonic plate dives beneath another, the process is called subduction."),
     F("Which California fault marks where the Pacific and North American plates slide past each other?", "San Andreas Fault", ["New Madrid Fault", "Wasatch Fault", "Ramapo Fault"], "The San Andreas Fault in California marks where the Pacific and North American plates slide past each other."),
     F("About how fast do most tectonic plates move?", "a few centimeters a year", ["a few meters a year", "a few kilometers a year", "a millimeter a century"], "Most plates move a few centimeters a year, about as fast as fingernails grow."),
     F("Whose 1950s maps revealed a rift valley running along the Mid-Atlantic Ridge?", "Marie Tharp", ["Rachel Carson", "Inge Lehmann", "Mary Anning"], "Marie Tharp's maps of the Atlantic seafloor revealed a rift valley running along the Mid-Atlantic Ridge."),

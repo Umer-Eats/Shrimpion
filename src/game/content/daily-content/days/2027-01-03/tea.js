@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jagreenstyles", "Japanese Green Tea Styles", "Japanese green tea", [
+    ["Matcha","is finely milled from tencha and whisked into water","Matcha"],
+    ["Sencha","is typically steamed, rolled into needle-like leaves, and steeped","Sencha"],
+    ["Gyokuro","is shade-grown before harvest and is typically brewed with relatively cool water","Gyokuro"],
+    ["Bancha","is commonly made from coarser, later-season leaves than standard sencha","Bancha"],
+    ["Hojicha","gets toasted aromas from roasting processed green tea leaves or stems","Hojicha"],
+    ["Genmaicha","blends green tea with roasted rice","Genmaicha"],
+  ]),
+  family("jateatermsphysical", "What Tea Tasters Observe", "tea-tasting term", [
+    ["liquor","refers to the liquid obtained after the tea leaves are brewed","The term liquor"],
+    ["body","describes how light or full brewed tea feels in the mouth","The term body"],
+    ["astringency","describes a drying or puckering sensation in the mouth","The term astringency"],
+    ["finish","describes the sensations that linger after swallowing the tea","The term finish"],
+    ["briskness","describes the lively and refreshing quality of some black teas","The term briskness"],
+    ["wet leaf","refers to the infused leaves inspected after brewing","The term wet leaf"],
+  ]),
+  family("jablackteastyles", "Black Teas and Their Home Regions", "black tea", [
+    ["Darjeeling","comes from the Himalayan foothills of West Bengal in northeastern India","Darjeeling tea"],
+    ["Assam","comes from the northeastern Indian state that includes the Brahmaputra Valley","Assam tea"],
+    ["Keemun","comes from Qimen County in Anhui, China","Keemun tea"],
+    ["Ceylon","comes from Sri Lanka and retains an older name for the island","Ceylon tea"],
+    ["Rize","is associated with tea production on Turkey's eastern Black Sea coast","Rize tea"],
+    ["Nilgiri","comes from the Blue Mountains of southern India","Nilgiri tea"],
+  ]),
+  family("jaoolongstyles", "Oolong Teas and Their Origins", "oolong tea", [
+    ["Tieguanyin","is associated with Anxi County in Fujian, China","Tieguanyin"],
+    ["Da Hong Pao","belongs to the rock-tea tradition of the Wuyi Mountains in Fujian","Da Hong Pao"],
+    ["Dong Ding","takes its name from a mountain near Lugu in Taiwan","Dong Ding"],
+    ["Alishan","takes its name from a high mountain tea region in Taiwan","Alishan oolong"],
+    ["Baozhong","is often lightly oxidized and made in long, twisted strips around Pinglin, Taiwan","Baozhong"],
+    ["Oriental Beauty","uses leaves nibbled by tea green leafhoppers to help develop a honey-like aroma","Oriental Beauty"],
+  ]),
+  family("jainfusiontraditions", "Tea Drinks Served Around the World", "tea drink", [
+    ["Masala chai","simmers tea with a mixture of spices and commonly milk","Masala chai"],
+    ["Teh tarik","gets its frothy top by pouring sweet milk tea back and forth between vessels","Teh tarik"],
+    ["Hong Kong milk tea","strains strong black tea before combining it with milk","Hong Kong milk tea"],
+    ["Moroccan mint tea","combines green tea with fresh mint and sugar","Moroccan mint tea"],
+    ["Thai iced tea","is popularly served over ice with sweetened milk","Thai iced tea"],
+    ["Butter tea","traditionally blends strong tea with butter and salt in Tibet","Butter tea"],
+  ]),
+  family("jateaformandgrade", "Leaf Material and Tea Grades", "tea grade or leaf material", [
+    ["whole leaf","consists primarily of intact processed tea leaves","The designation whole leaf"],
+    ["broken leaf","consists of tea-leaf pieces smaller than the intact grade","The designation broken leaf"],
+    ["fannings","contains tea particles finer than broken leaf but coarser than dust","The grade called fannings"],
+    ["dust","consists of the finest particles separated when tea is graded","The grade called dust"],
+    ["tips","consists of young leaf buds used in some fine tea grades","The material known as tea tips"],
+    ["stems","makes up much of the material used in the Japanese tea kukicha","The material known as tea stems"],
+  ]),
+  family("jateabotanicals", "Plants Brewed as Tea Alternatives", "plant", [
+    ["rooibos","is native to South Africa and is used for an infusion with reddish color","The plant rooibos"],
+    ["honeybush","is a South African plant used for an infusion with a sweet, honey-like aroma","The plant honeybush"],
+    ["yerba mate","is a South American holly brewed traditionally in a gourd","The plant yerba mate"],
+    ["guayusa","is an Amazonian holly traditionally brewed in Ecuador","The plant guayusa"],
+    ["lemongrass","makes a lemon-scented infusion from its leaves or stalks","The plant lemongrass"],
+    ["linden","has flowers traditionally steeped to make a fragrant infusion","The plant linden"],
+  ]),
+];

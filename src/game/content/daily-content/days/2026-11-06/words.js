@@ -14,7 +14,7 @@ export default [
     F("What did Peter Piper pick a peck of?", "pickled peppers", ["purple plums", "pink peaches", "pickled pears"], "Peter Piper picked a peck of pickled peppers."),
     F("In the tongue twister, how much wood would a woodchuck chuck?", "as much as he could", ["a cord", "nothing", "a ton"], "A woodchuck would chuck as much as he could, if a woodchuck could chuck wood."),
     F("Which famous tongue twister repeats a red and yellow word pair?", "red lorry, yellow lorry", ["red leather, yellow feather", "red bed, yellow sled", "red rose, yellow hose"], "Try saying red lorry, yellow lorry quickly."),
-    F("Who is said to have inspired She sells sea shells?", "Mary Anning", ["Mary Shelley", "Ada Lovelace", "Beatrix Potter"], "The fossil hunter Mary Anning, who sold shells, is said to have inspired the line."),
+    F("Who is said to have inspired She sells sea shells?", "Mary Anning", ["Mary Shelley", "Ada Lovelace", "Beatrix Potter"], "The fossil hunter Mary Anning, who sold fossils and shells, is sometimes said to have inspired the tongue twister She sells sea shells."),
     F("Which German tongue twister is about Fischers Fritz catching fresh fish?", "Fischers Fritz", ["Blaukraut", "Zwischen zwei Zwetschgen", "Der Cottbusser"], "Fischers Fritz fischt frische Fische is a classic German twister."),
   ]),
   T('nautical-idioms', 'Nautical Idioms', [

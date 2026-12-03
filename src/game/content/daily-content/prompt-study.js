@@ -1,3 +1,5 @@
+import { WINTER_STUDY } from './winter-study.js';
+
 const card = (question, answer, sentence) => ({ question, answer, sentence });
 const topic = (category, title, cards) => ({ category, title, cards });
 
@@ -258,4 +260,5 @@ export const PROMPT_STUDY = {
     card('Which Australian bird is named with two o’s and two r’s and is famous for a laughing call?', 'kookaburra', "The Australian bird name kookaburra has a double o and a double r, and the laughing species is known for a call that sounds like laughter."),
     card('Which Saharan antelope with spiral horns has two consecutive d’s in its name?', 'addax', "The name of the Saharan antelope with spiral horns, addax, contains two consecutive d’s."),
   ]),
+  ...WINTER_STUDY,
 };

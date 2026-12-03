@@ -31,7 +31,7 @@ export default [
     F("Which part of the eye controls how much light enters?", "iris", ["lens", "retina", "cornea"], "The iris controls how much light enters the eye."),
     F("What is the black hole in the center of the eye?", "pupil", ["iris", "lens", "sclera"], "The pupil is the opening in the center of the eye."),
     F("Which cells in the retina detect color?", "cones", ["rods", "neurons", "pixels"], "In the retina, cones detect color."),
-    F("Which cells help us see in dim light?", "rods", ["cones", "lenses", "irises"], "In dim light, rods do most of the work."),
+    F("Which cells help us see in dim light?", "rods", ["cones", "lenses", "irises"], "The rods in the retina let the eye detect light when conditions are too dim for normal color vision."),
     F("What is the spot where the optic nerve leaves the eye called?", "blind spot", ["macula", "fovea", "sclera"], "Where the optic nerve leaves the eye there is a blind spot."),
     F("Which animal has the most complex color vision, with up to 16 types of photoreceptors?", "mantis shrimp", ["eagle", "octopus", "chameleon"], "The mantis shrimp has up to 16 types of photoreceptors."),
   ]),

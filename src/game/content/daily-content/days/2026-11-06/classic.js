@@ -29,7 +29,7 @@ export default [
     F("Who founded the Mongol Empire?", "Genghis Khan", ["Kublai Khan", "Tamerlane", "Attila"], "Genghis Khan founded the Mongol Empire in 1206."),
     F("What made the Mongol Empire special in history?", "largest land empire", ["oldest empire", "richest empire", "first empire"], "The Mongol Empire became the largest land empire in history."),
     F("Which grandson of Genghis founded China's Yuan dynasty?", "Kublai Khan", ["Ögedei", "Batu Khan", "Hulagu"], "Kublai Khan founded the Yuan dynasty in China."),
-    F("What was Genghis Khan's birth name?", "Temüjin", ["Jochi", "Tolui", "Subutai"], "The great conqueror was born Temüjin."),
+    F("What was Genghis Khan's birth name?", "Temüjin", ["Jochi", "Tolui", "Subutai"], "The Mongol conqueror Genghis Khan was born Temüjin."),
     F("What was the Mongols' horse relay mail system called?", "Yam", ["Pony Express", "Silk Post", "Khan Road"], "The Yam was a relay system of horse stations across the empire."),
     F("Which city was sacked by Hulagu in 1258, ending the Abbasid caliphate?", "Baghdad", ["Damascus", "Cairo", "Samarkand"], "Hulagu's army sacked Baghdad in 1258."),
   ]),
@@ -51,7 +51,7 @@ export default [
   ]),
   T('medieval-castles', 'Medieval Castles', [
     F("What is the water-filled ditch around a castle called?", "moat", ["keep", "bailey", "rampart"], "A moat is the water-filled ditch around a castle."),
-    F("What is the main tower of a castle called?", "keep", ["moat", "barbican", "gatehouse"], "The main tower is the keep, the last line of defense."),
+    F("What is the main tower of a castle called?", "keep", ["moat", "barbican", "gatehouse"], "A castle's main tower, called the keep, was often its last line of defense."),
     F("What is the gate that drops down from above called?", "portcullis", ["drawbridge", "postern", "merlon"], "A portcullis is a heavy grille that drops to block the gate."),
     F("Which castle design used a mound and a courtyard?", "motte-and-bailey", ["concentric", "shell keep", "tower house"], "Early Norman Medieval Castles used a motte-and-bailey design."),
     F("What are the gaps in the top of castle walls called?", "crenels", ["arrow slits", "murder holes", "machicolations"], "The gaps in battlements are crenels, between solid merlons."),

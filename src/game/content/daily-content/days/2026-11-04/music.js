@@ -21,7 +21,7 @@ export default [
     F("Which country is most famous for bagpipes?", "Scotland", ["Wales", "Norway", "Portugal"], "Scotland is most famous for its Great Highland bagpipe."),
     F("What does a piper blow air into?", "a bag", ["a tube", "a drum", "a horn"], "A piper blows air into a bag that feeds the pipes."),
     F("What are the long pipes that play one constant note called?", "drones", ["chanters", "reeds", "stocks"], "The drones play a constant note."),
-    F("What is the pipe with finger holes for the melody called?", "chanter", ["drone", "bellows", "blowstick"], "The melody is played on the chanter."),
+    F("What is the pipe with finger holes for the melody called?", "chanter", ["drone", "bellows", "blowstick"], "On a bagpipe, the finger holes of the chanter let the player change notes to play the melody."),
     F("Which Irish bagpipe is pumped with bellows under the arm?", "uilleann pipes", ["Highland pipes", "gaita", "musette"], "The Irish uilleann pipes are pumped with a bellows under the arm."),
     F("Which Spanish region has its own bagpipe called the gaita?", "Galicia", ["Catalonia", "Andalusia", "Valencia"], "Galicia, in northwest Spain, has its own bagpipe, the gaita."),
   ]),

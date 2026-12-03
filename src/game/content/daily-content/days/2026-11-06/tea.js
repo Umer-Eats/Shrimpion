@@ -8,7 +8,7 @@ export default [
     F("What happens when you add lemon to butterfly pea tea?", "it turns purple", ["it turns green", "it fizzes", "it clears"], "Add lemon and it turns purple as the acid changes its pigments."),
     F("Which pigments cause the color change?", "anthocyanins", ["chlorophylls", "carotenes", "tannins"], "The anthocyanins in the petals change color with acidity."),
     F("In which region is butterfly pea tea traditional?", "Southeast Asia", ["Scandinavia", "South America", "the Middle East"], "Butterfly pea tea is traditional in Southeast Asia."),
-    F("What is the tea called in Thailand?", "nam dok anchan", ["cha yen", "nam manao", "bai toey"], "The tea is called nam dok anchan in Thailand."),
+    F("What is the tea called in Thailand?", "nam dok anchan", ["cha yen", "nam manao", "bai toey"], "In Thailand, butterfly pea flower tea is called nam dok anchan."),
     F("Which Malaysian rice dish is colored blue with butterfly pea?", "nasi kerabu", ["nasi lemak", "nasi goreng", "nasi kandar"], "The blue rice of nasi kerabu gets its color from butterfly pea."),
   ]),
   T('uji', 'Uji', [

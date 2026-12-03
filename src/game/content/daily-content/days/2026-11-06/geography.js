@@ -7,7 +7,7 @@ export default [
     F("About how much of Earth's unfrozen fresh surface water does Baikal hold?", "about 20 percent", ["about 2 percent", "about 50 percent", "about 75 percent"], "Baikal holds about 20 percent of the world's unfrozen fresh surface water."),
     F("Which seal lives only in Lake Baikal?", "nerpa", ["harp seal", "monk seal", "ringed seal"], "The nerpa, or Baikal seal, is found naturally only in Lake Baikal."),
     F("How old is Lake Baikal thought to be?", "25 million years", ["10,000 years", "1 million years", "500 million years"], "Baikal is thought to be about 25 million years old, the oldest lake."),
-    F("Which railway runs along Baikal's southern shore?", "Trans-Siberian", ["Baikal–Amur", "Orient Express", "Turksib"], "The Trans-Siberian Railway runs along the lake's southern shore."),
+    F("Which railway runs along Baikal's southern shore?", "Trans-Siberian", ["Baikal–Amur", "Orient Express", "Turksib"], "The Trans-Siberian Railway runs along Lake Baikal's southern shore."),
   ]),
   T('volga', 'The Volga', [
     F("In which country is the Volga River?", "Russia", ["Ukraine", "Poland", "Belarus"], "The Volga flows through Russia."),
@@ -22,7 +22,7 @@ export default [
     F("How many boroughs does New York City have?", "five", ["three", "four", "six"], "New York City has five boroughs."),
     F("What is New York City's nickname?", "the Big Apple", ["the Windy City", "Sin City", "the Big Easy"], "New York City is nicknamed the Big Apple."),
     F("Which large park lies in the middle of Manhattan?", "Central Park", ["Hyde Park", "Prospect Park", "Golden Gate Park"], "Central Park lies in the middle of Manhattan."),
-    F("What was New York called when it was Dutch?", "New Amsterdam", ["New Holland", "New Rotterdam", "Fort Orange"], "Before 1664, the city was New Amsterdam."),
+    F("What was New York called when it was Dutch?", "New Amsterdam", ["New Holland", "New Rotterdam", "Fort Orange"], "Before the English took control in 1664, the Dutch settlement that became New York City was called New Amsterdam."),
     F("Through which island did about 12 million immigrants pass?", "Ellis Island", ["Liberty Island", "Staten Island", "Roosevelt Island"], "About 12 million immigrants passed through Ellis Island."),
   ]),
   T('urals', 'The Urals', [

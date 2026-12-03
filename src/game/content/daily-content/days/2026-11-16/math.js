@@ -17,7 +17,7 @@ export default [
     F("What did Cantor show about infinities?", "some are bigger", ["all are equal", "none exist", "they are small"], "Georg Cantor showed some are bigger than others."),
     F("Which Hebrew letter did Cantor use for infinite sizes?", "aleph", ["beth", "gimel", "shin"], "Georg Cantor used aleph for infinite sizes."),
     F("Which proof shows real numbers can't be listed?", "diagonal argument", ["pigeonhole proof", "induction", "contradiction table"], "Georg Cantor’s diagonal argument proves that the real numbers cannot all be arranged in a list."),
-    F("Which mathematician called Cantor's work a paradise?", "David Hilbert", ["Kurt Gödel", "Henri Poincaré", "Leopold Kronecker"], "David Hilbert called it Cantor's paradise."),
+    F("Which mathematician called Cantor's work a paradise?", "David Hilbert", ["Kurt Gödel", "Henri Poincaré", "Leopold Kronecker"], "David Hilbert described the mathematical world opened up by set theory as Cantor's paradise."),
   ]),
   T('traveling-salesman', 'The Traveling Salesman Problem', [
     F("What does the traveling salesman problem seek?", "the shortest route", ["the cheapest hotel", "the fastest car", "the best map"], "The Traveling Salesman Problem seeks the shortest route through all cities."),

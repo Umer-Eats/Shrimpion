@@ -38,7 +38,7 @@ export default [
   T('philip-k-dick', 'Philip K. Dick', [
     F("Which genre did Philip K. Dick write?", "science fiction", ["romance", "westerns", "poetry"], "Philip K. Dick wrote science fiction."),
     F("Which film came from Do Androids Dream of Electric Sheep?", "Blade Runner", ["Total Recall", "Minority Report", "The Matrix"], "Do Androids Dream of Electric Sheep? became Blade Runner."),
-    F("Which side wins WWII in The Man in the High Castle?", "the Axis", ["the Allies", "no one", "the Soviets"], "In The Man in the High Castle, the Axis wins the war."),
+    F("Which side wins WWII in The Man in the High Castle?", "the Axis", ["the Allies", "no one", "the Soviets"], "In Philip K. Dick's The Man in the High Castle, the Axis powers win World War II."),
     F("Which Tom Cruise film about stopping crimes before they happen came from Dick?", "Minority Report", ["Total Recall", "Oblivion", "Edge of Tomorrow"], "Minority Report came from a Philip K. Dick story."),
     F("Which Arnold Schwarzenegger film about fake memories came from Dick?", "Total Recall", ["The Running Man", "Predator", "Commando"], "Total Recall came from a Philip K. Dick story."),
     F("What do the androids in Blade Runner's source novel lack?", "empathy", ["strength", "speech", "memory"], "Philip K. Dick's androids lack empathy."),

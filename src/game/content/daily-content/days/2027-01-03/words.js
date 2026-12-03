@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jawritingtools", "Writing Marks Across Languages", "mark", [
+    ["acute accent","can mark stress in Spanish, as on the final vowel in café","The acute accent"],
+    ["grave accent","appears on the first accented e of French words such as père","The grave accent"],
+    ["cedilla","marks a soft c in French words such as garçon","The cedilla"],
+    ["tilde","forms part of the Spanish letter ñ","The tilde"],
+    ["macron","can mark a long vowel in written Māori","The macron"],
+    ["háček","appears above consonants such as č in Czech","The háček"],
+  ]),
+  family("jametawords", "Words People Use to Discuss Words", "term", [
+    ["etymology","describes the history and origins of a word","The term etymology"],
+    ["lexicon","refers to the stock of words used by a language or speaker","The term lexicon"],
+    ["register","describes language choices associated with a situation, such as formal or casual speech","The term register"],
+    ["dialect","refers to a language variety with characteristic pronunciation, vocabulary, or grammar","The term dialect"],
+    ["idiolect","refers to the language habits of an individual","The term idiolect"],
+    ["endonym","means a name used locally for a place or group rather than a name assigned from outside","The term endonym"],
+  ]),
+  family("jagamewords", "Letter Patterns Used in Word Puzzles", "term", [
+    ["anagram","rearranges letters to make another word, as in listen and silent","An anagram"],
+    ["palindrome","reads the same in either direction when spacing and punctuation are ignored","A palindrome"],
+    ["pangram","contains every letter of an alphabet","A pangram"],
+    ["lipogram","omits a specified letter throughout a piece of writing","A lipogram"],
+    ["acrostic","uses successive lines' first letters to spell a word or message","An acrostic"],
+    ["rebus","uses pictures or symbols as clues to words or sounds","A rebus"],
+  ]),
+  family("japhoneticproduction", "Speech Sounds by Place of Articulation", "sound class", [
+    ["bilabial","uses both lips, as for English p and b","A bilabial sound"],
+    ["labiodental","uses the lower lip and upper teeth, as for English f","A labiodental sound"],
+    ["dental","uses the tongue against the teeth, as in many languages' t sounds","A dental sound"],
+    ["alveolar","uses the tongue near the ridge behind the upper teeth, as for English d","An alveolar sound"],
+    ["palatal","uses the tongue near the hard palate, as for the English y in yes","A palatal sound"],
+    ["velar","uses the back of the tongue near the soft palate, as for English k","A velar sound"],
+  ]),
+  family("jaretoponyms", "Names That Refer to Communities", "term", [
+    ["demonym","means a word for a resident or native, as Londoner does","The term demonym"],
+    ["toponym","means the name of a place","The term toponym"],
+    ["exonym","means an outsider's name for a place, such as Munich for München in English","The term exonym"],
+    ["ethnonym","means the name of an ethnic group","The term ethnonym"],
+    ["hydronym","means the name of a body of water","The term hydronym"],
+    ["oronym","can mean the name of a mountain or hill","The term oronym"],
+  ]),
+  family("jawordambiguity", "Terms for Meaning and Ambiguity", "term", [
+    ["literal meaning","refers to the ordinary direct interpretation of an expression","The term literal meaning"],
+    ["connotation","refers to a word's associations beyond its direct reference","The term connotation"],
+    ["polysemy","describes a single word having several related senses","The term polysemy"],
+    ["ambiguity","describes an expression open to more than one interpretation","The term ambiguity"],
+    ["contronym","refers to a word with two opposing senses, such as cleave","The term contronym"],
+    ["euphemism","refers to a milder expression substituted for an unpleasant one","The term euphemism"],
+  ]),
+  family("jabooktypes", "What Different Reference Books Do", "reference work", [
+    ["dictionary","provides meanings and often pronunciations for headwords","A dictionary"],
+    ["thesaurus","groups words by similarity or meaning to help a reader choose alternatives","A thesaurus"],
+    ["atlas","presents a collection of maps in book form","An atlas"],
+    ["almanac","presents reference facts or forecasts associated with a calendar year","An almanac"],
+    ["gazetteer","lists and describes geographic places by name","A gazetteer"],
+    ["concordance","lists the occurrences of words in a particular text or collection","A concordance"],
+  ]),
+];

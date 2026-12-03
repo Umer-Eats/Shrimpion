@@ -49,6 +49,6 @@ export default [
     F("Which two Irish tea brands are rivals?", "Barry's and Lyons", ["Tetley and Twinings", "Lipton and Yorkshire", "PG and Typhoo"], "Barry's and Lyons are rivals."),
     F("Which tea makes up most Irish breakfast blends?", "Assam", ["Darjeeling", "Sencha", "Keemun"], "Assam dominates the blends."),
     F("What do Irish people say instead of let's have tea?", "put the kettle on", ["brew it up", "steep a pot", "tea time"], "Irish Tea Culture say put the kettle on."),
-    F("What does Irish wet the tea mean?", "make a pot of tea", ["spill tea", "add milk", "drink cold tea"], "To wet the tea is to make a pot of tea."),
+    F("What does Irish wet the tea mean?", "make a pot of tea", ["spill tea", "add milk", "drink cold tea"], "The Irish expression wet the tea means to make a pot of tea."),
   ]),
 ];

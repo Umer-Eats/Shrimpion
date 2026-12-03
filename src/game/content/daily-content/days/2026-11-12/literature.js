@@ -48,7 +48,7 @@ export default [
     F("Who owns the chocolate factory?", "Willy Wonka", ["Mr. Bucket", "Mr. Slugworth", "Augustus Gloop"], "Willy Wonka owns the factory."),
     F("What does Charlie find to win a factory tour?", "a Golden Ticket", ["a silver coin", "a map", "a key"], "Charlie finds a Golden Ticket."),
     F("Which small workers run the factory?", "Oompa-Loompas", ["elves", "gnomes", "Minions"], "Oompa-Loompas run the factory."),
-    F("Which greedy boy falls into the chocolate river?", "Augustus Gloop", ["Mike Teavee", "Veruca Salt", "Grandpa Joe"], "Augustus Gloop falls into the river."),
+    F("Which greedy boy falls into the chocolate river?", "Augustus Gloop", ["Mike Teavee", "Veruca Salt", "Grandpa Joe"], "In Charlie and the Chocolate Factory, Augustus Gloop falls into Willy Wonka's chocolate river."),
     F("What does Violet Beauregarde turn into?", "a blueberry", ["a gumball", "a lemon", "a cherry"], "Violet turns into a blueberry."),
   ]),
 ];

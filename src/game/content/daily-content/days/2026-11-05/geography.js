@@ -21,8 +21,8 @@ export default [
     F("Which river flows through London?", "Thames", ["Seine", "Severn", "Mersey"], "The Thames flows through London."),
     F("What is London's famous clock tower bell called?", "Big Ben", ["Great Tom", "Big Tom", "Old Bell"], "Big Ben is the great bell in the Elizabeth Tower."),
     F("Which ancient fortress on the Thames guards the Crown Jewels?", "Tower of London", ["Windsor Castle", "Hampton Court", "Westminster Abbey"], "The Crown Jewels are kept in the Tower of London."),
-    F("What was London called by the Romans?", "Londinium", ["Lutetia", "Eboracum", "Camulodunum"], "The Romans founded the city as Londinium around 47 AD."),
-    F("Which disaster destroyed much of London in 1666?", "Great Fire", ["Great Plague", "Great Flood", "Great Storm"], "The Great Fire of 1666 destroyed much of the city."),
+    F("What was London called by the Romans?", "Londinium", ["Lutetia", "Eboracum", "Camulodunum"], "The Romans founded London as Londinium around 47 AD."),
+    F("Which disaster destroyed much of London in 1666?", "Great Fire", ["Great Plague", "Great Flood", "Great Storm"], "The Great Fire of 1666 destroyed much of London."),
     F("What is the London Underground's nickname?", "the Tube", ["the Metro", "the Subway", "the Pipe"], "Londoners call the Underground the Tube."),
   ]),
   T('gobi-desert', 'The Gobi Desert', [

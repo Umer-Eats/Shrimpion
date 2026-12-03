@@ -3,9 +3,9 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('gone-with-the-wind', 'Gone with the Wind', [
     F("During which war is Gone with the Wind set?", "American Civil War", ["War of 1812", "First World War", "Mexican War"], "Gone with the Wind is set during the American Civil War."),
-    F("Who is the heroine of Gone with the Wind?", "Scarlett O'Hara", ["Melanie Wilkes", "Blanche DuBois", "Jo March"], "Scarlett O'Hara is the headstrong heroine of the story."),
+    F("Who is the heroine of Gone with the Wind?", "Scarlett O'Hara", ["Melanie Wilkes", "Blanche DuBois", "Jo March"], "Scarlett O'Hara is the headstrong heroine of Gone with the Wind."),
     F("What is the name of Scarlett's family plantation?", "Tara", ["Twelve Oaks", "Belle Reve", "Manderley"], "Scarlett's family plantation is called Tara."),
-    F("Which Southern city burns in the film?", "Atlanta", ["Richmond", "Savannah", "Charleston"], "The burning of Atlanta is one of the film's great set pieces."),
+    F("Which Southern city burns in the film?", "Atlanta", ["Richmond", "Savannah", "Charleston"], "Gone with the Wind depicts the burning of Atlanta in one of its major scenes."),
     F("Who became the first Black actor to win an Oscar for this film?", "Hattie McDaniel", ["Butterfly McQueen", "Ethel Waters", "Dorothy Dandridge"], "Hattie McDaniel won Best Supporting Actress in 1940, the first Black Oscar winner."),
     F("Which British actress won the role of Scarlett after a two-year search?", "Vivien Leigh", ["Bette Davis", "Olivia de Havilland", "Joan Fontaine"], "Vivien Leigh won the role after a two-year search involving over a thousand actresses."),
   ]),

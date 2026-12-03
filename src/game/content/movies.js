@@ -98,7 +98,7 @@ export default {
       F('In the film, dinosaur DNA comes from mosquitoes trapped in what?', 'amber', ['ice', 'tar', 'volcanic rock'],
         'In “Jurassic Park”, dinosaur DNA comes from mosquitoes preserved in amber.'),
       F('Which animal’s DNA filled the gaps in the dinosaur genome?', 'frog', ['lizard', 'bird', 'crocodile'],
-        'The park’s scientists filled gaps in the dinosaur DNA with frog DNA.'),
+        'In Jurassic Park, scientists at the theme park filled gaps in the dinosaur DNA with frog DNA.'),
       F('The T. rex roar starts with a recording of which animal?', 'baby elephant', ['lion cub', 'humpback whale', 'grizzly bear'],
         'The T. rex roar blends a baby elephant with a tiger and an alligator.'),
       F('Some velociraptor sounds came from recordings of which mating animals?', 'tortoises', ['seals', 'penguins', 'geese'],

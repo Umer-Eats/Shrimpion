@@ -14,7 +14,7 @@ export default [
     F("On which hill does the Parthenon stand?", "Acropolis", ["Palatine", "Olympus", "Capitoline"], "The Parthenon stands on the Acropolis."),
     F("Which goddess was the Parthenon built for?", "Athena", ["Hera", "Aphrodite", "Artemis"], "The Parthenon was built for the goddess Athena."),
     F("Which style of column does the Parthenon use?", "Doric", ["Ionic", "Corinthian", "Tuscan"], "The Parthenon uses Doric columns."),
-    F("Which statesman led the building of the Parthenon?", "Pericles", ["Solon", "Themistocles", "Cleisthenes"], "The statesman Pericles led the project."),
+    F("Which statesman led the building of the Parthenon?", "Pericles", ["Solon", "Themistocles", "Cleisthenes"], "The Athenian statesman Pericles led the building program that included construction of the Parthenon."),
     F("Which sculptures taken to Britain are disputed today?", "Elgin Marbles", ["Lewis Chessmen", "Benin Bronzes", "Rosetta Stone"], "Greece wants back the Elgin Marbles."),
   ]),
   T('golden-gate', 'The Golden Gate Bridge', [
@@ -22,7 +22,7 @@ export default [
     F("What color is the Golden Gate Bridge painted?", "International Orange", ["gold", "red", "silver"], "The Golden Gate Bridge is painted International Orange."),
     F("In which year did the Golden Gate Bridge open?", "1937", ["1907", "1927", "1957"], "The Golden Gate Bridge opened in 1937."),
     F("What kind of bridge is the Golden Gate?", "suspension", ["arch", "cantilever", "beam"], "The Golden Gate is a suspension bridge."),
-    F("Which weather often hides the bridge?", "fog", ["snow", "dust", "smoke"], "Thick fog often hides the bridge."),
+    F("Which weather often hides the bridge?", "fog", ["snow", "dust", "smoke"], "Thick fog often hides the Golden Gate Bridge over the entrance to San Francisco Bay."),
     F("What club did men saved by the safety net join?", "Halfway to Hell Club", ["Lucky Net", "Golden Catch", "Sky Club"], "Men saved by the net joined the Halfway to Hell Club."),
   ]),
   T('inca-empire', 'The Inca Empire', [

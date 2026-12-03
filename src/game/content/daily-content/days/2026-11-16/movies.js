@@ -46,8 +46,8 @@ export default [
     F("Which film features his famous fighting skeletons?", "Jason and the Argonauts", ["Clash of the Titans", "Sinbad", "King Kong"], "Jason and the Argonauts features skeletons."),
     F("Which Greek monster with snakes for hair did he animate?", "Medusa", ["Hydra", "Cyclops", "Minotaur"], "Ray Harryhausen animated Medusa."),
     F("Which 1933 film inspired Harryhausen as a boy?", "King Kong", ["Frankenstein", "Dracula", "Metropolis"], "Seeing the 1933 film King Kong as a boy inspired Ray Harryhausen to pursue stop-motion effects."),
-    F("What was his trademark name for his process?", "Dynamation", ["Animagic", "Claymation", "Supermarionation"], "Ray Harryhausen called it Dynamation."),
-    F("Which giant sea creature attacks in Clash of the Titans?", "the Kraken", ["Leviathan", "Scylla", "Charybdis"], "In that film, the Kraken rises from the sea."),
+    F("What was his trademark name for his process?", "Dynamation", ["Animagic", "Claymation", "Supermarionation"], "Ray Harryhausen named his process for combining stop-motion models with live action Dynamation."),
+    F("Which giant sea creature attacks in Clash of the Titans?", "the Kraken", ["Leviathan", "Scylla", "Charybdis"], "In Clash of the Titans, the Kraken rises from the sea to attack the city of Joppa."),
   ]),
   T('sundance', 'The Sundance Film Festival', [
     F("What kind of films does Sundance celebrate?", "independent films", ["blockbusters", "cartoons only", "silent films"], "Sundance celebrates independent films."),

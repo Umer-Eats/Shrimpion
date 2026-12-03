@@ -9,7 +9,7 @@ export default [
     F("From which burning city does Aeneas flee?", "Troy", ["Carthage", "Athens", "Sparta"], "Aeneas flees burning Troy."),
     F("Which queen of Carthage loves Aeneas?", "Dido", ["Helen", "Cleopatra", "Penelope"], "Queen Dido loves Aeneas."),
     F("Whose ancestor does Aeneas become?", "the Romans", ["the Greeks", "the Egyptians", "the Persians"], "Aeneas becomes ancestor of the Romans."),
-    F("Which emperor did Virgil write the Aeneid for?", "Augustus", ["Nero", "Julius Caesar", "Trajan"], "Virgil wrote it for Augustus."),
+    F("Which emperor did Virgil write the Aeneid for?", "Augustus", ["Nero", "Julius Caesar", "Trajan"], "Virgil wrote the Aeneid during the reign of the Roman emperor Augustus."),
   ]),
   T('brothers-karamazov', 'The Brothers Karamazov', [
     F("Who wrote The Brothers Karamazov?", "Fyodor Dostoevsky", ["Leo Tolstoy", "Anton Chekhov", "Ivan Turgenev"], "Fyodor Dostoevsky wrote The Brothers Karamazov."),

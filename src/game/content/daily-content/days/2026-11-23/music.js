@@ -10,7 +10,7 @@ export default [
     F("Which epic opera did Berlioz write about Troy?", "Les Troyens", ["Aida", "Nabucco", "Norma"], "Hector Berlioz wrote Les Troyens."),
   ]),
   T('bee-gees', 'Bee Gees', [
-    F("How many Gibb brothers were in the Bee Gees?", "three", ["two", "four", "five"], "The group was formed by three Gibb brothers."),
+    F("How many Gibb brothers were in the Bee Gees?", "three", ["two", "four", "five"], "The Bee Gees were formed by three Gibb brothers named Barry, Robin and Maurice."),
     F("Which film soundtrack made the Bee Gees disco kings?", "Saturday Night Fever", ["Grease", "Footloose", "Fame"], "The Bee Gees’ songs on the Saturday Night Fever soundtrack helped establish the group as disco stars."),
     F("Which Bee Gees song plays during CPR training?", "Stayin' Alive", ["Night Fever", "Jive Talkin'", "Tragedy"], "Stayin' Alive has the right beat for CPR."),
     F("Which singing style made Barry Gibb famous?", "falsetto", ["growl", "yodel", "baritone"], "Barry Gibb's falsetto was famous."),
@@ -43,7 +43,7 @@ export default [
   ]),
   T('amy-winehouse', 'Amy Winehouse', [
     F("Which city was Amy Winehouse from?", "London", ["Manchester", "Liverpool", "Dublin"], "Amy Winehouse was from London."),
-    F("Which song says They tried to make me go?", "Rehab", ["Valerie", "Back to Black", "Tears Dry"], "That line opens Rehab."),
+    F("Which song says They tried to make me go?", "Rehab", ["Valerie", "Back to Black", "Tears Dry"], "Amy Winehouse opens Rehab by describing how people tried to send her to treatment."),
     F("Which album won Winehouse five Grammys?", "Back to Black", ["Frank", "Lioness", "Rehab"], "Back to Black won five Grammys."),
     F("Which hairstyle was Winehouse's trademark?", "beehive", ["mohawk", "pixie", "bob"], "Amy Winehouse’s trademark was a beehive."),
     F("Which producer made Back to Black with her?", "Mark Ronson", ["Pharrell", "Timbaland", "Rick Rubin"], "Mark Ronson produced several tracks on Amy Winehouse’s Back to Black, including the title track."),
@@ -54,7 +54,7 @@ export default [
     F("What was the tritone nicknamed in the Middle Ages?", "devil in music", ["angel's chord", "king's step", "monk's sigh"], "The Tritone was called the devil in music."),
     F("Which TV theme opens with a tritone?", "The Simpsons", ["Friends", "Seinfeld", "Cheers"], "The Simpsons theme opens with one."),
     F("Which West Side Story song starts with a tritone?", "Maria", ["Tonight", "America", "Somewhere"], "Maria starts with one."),
-    F("Which metal band's first song uses a tritone?", "Black Sabbath", ["Metallica", "Iron Maiden", "Slayer"], "The song Black Sabbath opens the band’s debut album with a guitar riff built around a tritone."),
+    F("Which metal band's first song uses a tritone?", "Black Sabbath", ["Metallica", "Iron Maiden", "Slayer"], "The title track Black Sabbath opens the English metal band's self-titled debut album with a guitar riff built around a tritone."),
     F("What is half an octave called?", "a tritone", ["a fifth", "a fourth", "a third"], "Half an octave is a tritone."),
   ]),
 ];

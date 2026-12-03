@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jafilmrobots", "Film Robots and Their Stories", "film robot", [
+    ["R2-D2","carries the Death Star plans in the original Star Wars"],
+    ["WALL-E","compacts abandoned trash on Earth before following EVE"],
+    ["T-800","is sent back in the first Terminator film to kill Sarah Connor","The T-800 played by Arnold Schwarzenegger"],
+    ["The Iron Giant","befriends Hogarth Hughes in a film directed by Brad Bird"],
+    ["Gort","accompanies the alien Klaatu in The Day the Earth Stood Still"],
+    ["Robby","serves Dr. Morbius on Altair IV in Forbidden Planet","Robby the Robot"],
+  ]),
+  family("jafilmmountain", "Films of Expeditions and Survival", "film", [
+    ["Apollo 13","depicts the struggle to get an American lunar mission crew safely home after an onboard explosion"],
+    ["Alive","recounts the survival ordeal following a plane crash in the Andes"],
+    ["The Impossible","follows a family separated during the Indian Ocean tsunami"],
+    ["Adrift","depicts sailors facing the aftermath of a Pacific hurricane"],
+    ["Touching the Void","reconstructs Joe Simpson and Simon Yates's climb of Siula Grande"],
+    ["Meru","documents an attempt to climb the Shark's Fin route in the Indian Himalayas"],
+  ]),
+  family("jafilmnoir", "Noir Plots and Their Mysteries", "film", [
+    ["The Maltese Falcon","follows private detective Sam Spade in a search for a valuable statuette"],
+    ["Double Indemnity","follows an insurance salesman drawn into a murder scheme"],
+    ["The Big Sleep","features Humphrey Bogart as private detective Philip Marlowe"],
+    ["Out of the Past","follows a gas station owner drawn back into his past as a detective"],
+    ["Laura","follows a detective investigating the apparent murder of an advertising executive"],
+    ["The Third Man","follows Holly Martins as he investigates Harry Lime in postwar Vienna"],
+  ]),
+  family("jafilmfolklore", "Screen Adventures With Folklore Figures", "film", [
+    ["Clash of the Titans","follows Perseus in a fantasy about saving Andromeda"],
+    ["Jason and the Argonauts","follows the quest for the Golden Fleece with effects by Ray Harryhausen"],
+    ["Song of the Sea","draws on Irish selkie folklore in the story of Ben and Saoirse"],
+    ["Wolfwalkers","uses Irish wolf folklore in a story set around Kilkenny"],
+    ["The Green Knight","adapts the medieval story of Sir Gawain and an unsettling challenger"],
+    ["The Red Turtle","tells a wordless story of a castaway and a mysterious sea creature"],
+  ]),
+  family("jafilmmanhattan", "Movie Stories Set in New York", "film", [
+    ["Taxi Driver","follows a New York cab driver named Travis Bickle"],
+    ["When Harry Met Sally","features a famous diner scene at Katz's Delicatessen"],
+    ["Ghostbusters","follows paranormal investigators working out of a New York firehouse"],
+    ["Moonstruck","follows a Brooklyn widow named Loretta Castorini"],
+    ["Dog Day Afternoon","follows a Brooklyn bank robbery that turns into a hostage crisis"],
+    ["Pelham One Two Three","centers its plot on the hijacking of a New York subway train","The Taking of Pelham One Two Three"],
+  ]),
+  family("jafilmchildren", "Animated Films With Unusual Companions", "film", [
+    ["Howl’s Moving Castle","follows Sophie as she travels with a wizard and a fire demon"],
+    ["Kiki’s Delivery Service","follows a young witch accompanied by a black cat named Jiji"],
+    ["The Secret of Kells","follows Brendan and a forest spirit named Aisling"],
+    ["Ernest & Celestine","pairs a bear with a mouse who wants to draw"],
+    ["The Boy and the World","follows a Brazilian boy searching for his father in a wordlessly told adventure"],
+    ["Mary and Max","pairs an Australian girl with a New Yorker through a pen-pal friendship"],
+  ]),
+  family("jafilmmusicstories", "Music Dramas and Their Central Performers", "film", [
+    ["Amadeus","depicts Mozart through the eyes of fellow composer Antonio Salieri"],
+    ["Whiplash","follows a jazz drummer pushed by an intimidating instructor"],
+    ["The Piano","follows a mute pianist and her daughter in nineteenth-century New Zealand"],
+    ["School of Rock","features Jack Black as a substitute teacher who starts a rock band with his pupils"],
+    ["Billy Elliot","follows a boy from a mining town who wants to dance ballet"],
+    ["Tár","features Cate Blanchett as a fictional orchestra conductor"],
+  ]),
+];

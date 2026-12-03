@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jafoodorigins", "Foods and the Traditions Behind Them", "food", [
+    ["poutine","combines fries, cheese curds, and gravy in a dish associated with Québec","A serving of poutine"],
+    ["ceviche","uses citrus juice to marinate seafood in a dish strongly associated with Peru","The dish ceviche"],
+    ["okonomiyaki","is a Japanese savory pancake commonly made with cabbage","The dish okonomiyaki"],
+    ["injera","is a sour, spongy flatbread commonly served with stews in Ethiopia and Eritrea","The bread injera"],
+    ["feijoada","is a bean-and-meat stew strongly associated with Brazil","The dish feijoada"],
+    ["fesenjan","is a Persian stew made with ground walnuts and pomegranate","The dish fesenjan"],
+  ]),
+  family("jaglasscraft", "Craft Methods for Decorative Glass", "glassworking method", [
+    ["glassblowing","forms hollow vessels by inflating hot glass through a tube","The process of glassblowing"],
+    ["kiln fusing","joins pieces of glass by heating them until they bond","The process of kiln fusing"],
+    ["slumping","shapes heated glass by letting it sag into or over a mold","The process of slumping"],
+    ["lampworking","uses a focused flame to soften rods or tubes of glass","The process of lampworking"],
+    ["flameworked beadmaking","wraps molten glass around a metal mandrel to make a pierced ornament","The process of flameworked beadmaking"],
+    ["pâte de verre","fires a paste of finely crushed glass in a mold","The technique pâte de verre"],
+  ]),
+  family("jafarmcraft", "Agricultural Methods That Shape Land", "farming method", [
+    ["terracing","creates level steps on sloping land to slow runoff","The practice of terracing"],
+    ["crop rotation","changes the crop grown in a field across seasons","The practice of crop rotation"],
+    ["intercropping","grows two or more crops together in the same field","The practice of intercropping"],
+    ["contour plowing","follows the elevation lines of a slope to reduce erosion","The practice of contour plowing"],
+    ["windbreak planting","uses rows of trees or shrubs to reduce the speed of wind across a field","The practice of windbreak planting"],
+    ["alley cropping","grows field crops in the spaces between rows of woody plants","The practice of alley cropping"],
+  ]),
+  family("jaharborparts", "Harbor Structures and Waterfront Work", "waterfront structure", [
+    ["breakwater","reduces wave action in the waters it shelters","A breakwater"],
+    ["lighthouse","marks a coast or hazard with a light visible to mariners","A lighthouse"],
+    ["dry dock","can be drained to expose a ship's hull for repairs","A dry dock"],
+    ["slipway","is an inclined ramp used to launch or haul out a vessel","A slipway"],
+    ["caisson","can be floated into place to close some dry docks","A caisson"],
+    ["mooring dolphin","is a freestanding waterfront structure to which a vessel can tie up","A mooring dolphin"],
+  ]),
+  family("jafibercrafts", "Textile Methods and Their Structures", "textile technique", [
+    ["weaving","interlaces lengthwise and crosswise threads","The technique of weaving"],
+    ["knitting","makes fabric from interlocking loops commonly held on needles","The technique of knitting"],
+    ["felting","mats animal fibers together without interlacing threads","The technique of felting"],
+    ["tatting","makes a knotted lace of rings and chains, often with a small shuttle","The technique of tatting"],
+    ["tablet weaving","uses turning cards to control warp threads in a narrow band","The technique of tablet weaving"],
+    ["sprang","interlinks stretched warp threads without adding a separate weft","The technique of sprang"],
+  ]),
+  family("japortraits", "Artists Known for Self-Portraits", "artist", [
+    ["Albrecht Dürer","painted his frontal, fur-collared self-portrait dated 1500"],
+    ["Élisabeth Vigée Le Brun","painted a self-portrait with her daughter Julie in a close embrace"],
+    ["Judith Leyster","depicted herself at an easel painting a violin player"],
+    ["Artemisia Gentileschi","painted herself as the personification of Painting, holding a brush and palette"],
+    ["Sofonisba Anguissola","depicted herself playing a keyboard instrument in a Renaissance self-portrait"],
+    ["Lovis Corinth","painted a self-portrait beside a skeleton in an artist's studio"],
+  ]),
+  family("jahistoricalinstruments", "Navigation Before Satellite Positioning", "navigation instrument", [
+    ["sextant","measures angular separation, such as the height of a star above the horizon","A sextant"],
+    ["compass rose","shows directions radiating from a point on a map or chart","A compass rose"],
+    ["lead line","uses a weight on a marked rope to measure water depth","A lead line"],
+    ["chip log","helped estimate a ship's speed from the length of line paid out over a timed interval","A chip log"],
+    ["cross-staff","measured the altitude of a celestial body using a sliding crosspiece","A cross-staff"],
+    ["backstaff","let a navigator estimate solar altitude without facing into the Sun","A backstaff"],
+  ]),
+];

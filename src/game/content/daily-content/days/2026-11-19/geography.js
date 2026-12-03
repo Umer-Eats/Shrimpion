@@ -14,7 +14,7 @@ export default [
     F("Into which ocean does the Mackenzie empty?", "Arctic Ocean", ["Pacific Ocean", "Atlantic Ocean", "Hudson Bay"], "The Mackenzie empties into the Arctic Ocean."),
     F("Which explorer followed it in 1789?", "Alexander Mackenzie", ["Henry Hudson", "John Franklin", "David Thompson"], "In 1789, explorer Alexander Mackenzie followed the river that now bears his surname to the Arctic Ocean."),
     F("Which great lake does it flow out of?", "Great Slave Lake", ["Lake Superior", "Lake Winnipeg", "Great Bear Lake"], "The Mackenzie drains Great Slave Lake."),
-    F("What did Mackenzie reportedly call it in disappointment?", "River of Disappointment", ["River of Sorrow", "Cold River", "Long River"], "Alexander Mackenzie called it the River of Disappointment."),
+    F("What did Mackenzie reportedly call it in disappointment?", "River of Disappointment", ["River of Sorrow", "Cold River", "Long River"], "Alexander Mackenzie reportedly called the river now named for him the River of Disappointment after finding that it flowed into the Arctic Ocean."),
     F("Which territory does it mostly flow through?", "Northwest Territories", ["Yukon", "Nunavut", "Alberta"], "The Mackenzie crosses the Northwest Territories."),
   ]),
   T('marrakech', 'Marrakech', [

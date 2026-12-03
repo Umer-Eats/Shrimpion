@@ -6,7 +6,7 @@ export default [
   T('bayes-theorem', "Bayes' Theorem", [
     F("What does Bayes' theorem help update?", "probabilities", ["angles", "areas", "speeds"], "Bayes' theorem updates probabilities with new evidence."),
     F("Who was Thomas Bayes?", "an English minister", ["a French king", "a German doctor", "an Italian painter"], "Thomas Bayes was an English minister and mathematician."),
-    F("Who published Bayes' work after his death in 1763?", "Richard Price", ["Isaac Newton", "Pierre Laplace", "Adam Smith"], "Bayes' Theorem’s friend Richard Price published the work in 1763."),
+    F("Who published Bayes' work after his death in 1763?", "Richard Price", ["Isaac Newton", "Pierre Laplace", "Adam Smith"], "Thomas Bayes's friend Richard Price presented Bayes's work on probability for publication in 1763 after Bayes died."),
     F("Which French mathematician developed Bayes' idea further?", "Pierre-Simon Laplace", ["René Descartes", "Blaise Pascal", "Joseph Fourier"], "Pierre-Simon Laplace developed the idea further."),
     F("Which everyday tech uses Bayes' theorem to sort email?", "spam filters", ["calculators", "printers", "keyboards"], "Many spam filters use Bayes' theorem."),
     F("What is the starting belief in Bayes' theorem called?", "the prior", ["the posterior", "the mean", "the median"], "Your starting belief is the prior, updated into the posterior."),
@@ -40,7 +40,7 @@ export default [
     F("Which of Euclid's postulates does it change?", "the parallel postulate", ["the first", "the circle postulate", "the angle postulate"], "Non-Euclidean Geometry changes the parallel postulate."),
     F("On which surface do triangles have angles adding to more than 180°?", "a sphere", ["a plane", "a cube", "a cylinder"], "On a sphere, triangle angles add to more than 180°."),
     F("Which Russian mathematician published hyperbolic geometry in 1829?", "Nikolai Lobachevsky", ["Andrey Markov", "Pafnuty Chebyshev", "Sofia Kovalevskaya"], "Nikolai Lobachevsky published hyperbolic Non-Euclidean Geometry in 1829."),
-    F("Which Hungarian also discovered it, while his father warned him off?", "János Bolyai", ["Paul Erdős", "Farkas Bolyai", "John von Neumann"], "János Bolyai discovered it though his father warned him off."),
+    F("Which Hungarian also discovered it, while his father warned him off?", "János Bolyai", ["Paul Erdős", "Farkas Bolyai", "John von Neumann"], "The Hungarian mathematician János Bolyai independently developed non-Euclidean geometry despite his father's warning to give up the problem."),
     F("Which theory of Einstein's uses curved space?", "general relativity", ["special relativity", "quantum theory", "string theory"], "Einstein's general relativity describes gravity as curved spacetime."),
   ]),
   T('triangular-numbers', 'Triangular Numbers', [

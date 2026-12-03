@@ -3,7 +3,7 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('strauss-ii', 'Johann Strauss II', [
     F("Which dance is Johann Strauss II famous for?", "waltz", ["tango", "polka only", "minuet"], "Strauss II made the waltz the rage of Vienna."),
-    F("Which famous waltz is named after a river?", "The Blue Danube", ["The Moldau", "The Rhine", "The Volga"], "The Blue Danube is named after the river."),
+    F("Which famous waltz is named after a river?", "The Blue Danube", ["The Moldau", "The Rhine", "The Volga"], "Johann Strauss II's waltz The Blue Danube takes its name from the Danube River."),
     F("In which city did Strauss live?", "Vienna", ["Salzburg", "Prague", "Berlin"], "Strauss lived in Vienna."),
     F("Which Strauss operetta is about a masked ball prank?", "Die Fledermaus", ["The Merry Widow", "The Gypsy Baron", "Carmen"], "Die Fledermaus is about a masked ball prank."),
     F("Which New Year's concert plays Strauss music every year?", "Vienna Philharmonic", ["Berlin Philharmonic", "London Symphony", "BBC Proms"], "The Vienna Philharmonic plays Strauss every New Year."),
@@ -35,10 +35,10 @@ export default [
   ]),
   T('vienna-state-opera', 'The Vienna State Opera', [
     F("In which city is the Vienna State Opera?", "Vienna", ["Salzburg", "Munich", "Prague"], "The State Opera is in Vienna."),
-    F("Which opera opened the house in 1869?", "Don Giovanni", ["Carmen", "Aida", "The Magic Flute"], "Mozart's Don Giovanni opened the house in 1869."),
+    F("Which opera opened the house in 1869?", "Don Giovanni", ["Carmen", "Aida", "The Magic Flute"], "Mozart's Don Giovanni was the opening performance of the Vienna State Opera building in 1869."),
     F("Which composer was director there from 1897?", "Gustav Mahler", ["Richard Strauss", "Brahms", "Bruckner"], "Gustav Mahler was director from 1897."),
     F("Which grand annual dance is held in the opera house?", "Opera Ball", ["New Year Ball", "Vienna Waltz", "Emperor's Ball"], "The Vienna Opera Ball is held each year."),
-    F("Which disaster badly damaged the opera house in 1945?", "a bombing", ["a flood", "an earthquake", "a riot"], "The house was badly damaged by a bombing in 1945."),
+    F("Which disaster badly damaged the opera house in 1945?", "a bombing", ["a flood", "an earthquake", "a riot"], "The Vienna State Opera building was badly damaged by a bombing in 1945."),
     F("Which cheap tickets let people watch on foot?", "standing room", ["balcony", "orchestra", "box seats"], "Cheap standing room tickets let people watch on foot."),
   ]),
   T('ella-fitzgerald', 'Ella Fitzgerald', [

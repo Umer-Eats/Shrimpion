@@ -22,7 +22,7 @@ export default [
     F("Which river does the Brooklyn Bridge cross?", "East River", ["Hudson River", "Harlem River", "Potomac"], "The Brooklyn Bridge crosses the East River."),
     F("What kind of bridge is the Brooklyn Bridge?", "suspension bridge", ["arch bridge", "beam bridge", "drawbridge"], "The Brooklyn Bridge is a suspension bridge."),
     F("In which year did the Brooklyn Bridge open?", "1883", ["1850", "1900", "1931"], "The Brooklyn Bridge opened in 1883."),
-    F("Who took over building the bridge after her husband fell ill?", "Emily Roebling", ["Clara Barton", "Edith Wharton", "Nellie Bly"], "Emily Roebling oversaw the work after her husband fell ill."),
+    F("Who took over building the bridge after her husband fell ill?", "Emily Roebling", ["Clara Barton", "Edith Wharton", "Nellie Bly"], "Emily Roebling helped oversee construction of the Brooklyn Bridge after her husband, chief engineer Washington Roebling, fell ill."),
     F("Which circus animals crossed the bridge to prove it was safe?", "elephants", ["horses", "camels", "lions"], "P. T. Barnum marched 21 elephants across to prove it was safe."),
   ]),
   T('napoleon', 'Napoleon Bonaparte', [

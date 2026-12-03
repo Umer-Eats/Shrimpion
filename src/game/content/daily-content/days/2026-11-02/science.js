@@ -24,7 +24,7 @@ export default [
     F("Who first saw Saturn's rings through a telescope in 1610, without knowing what they were?", "Galileo", ["Kepler", "Newton", "Huygens"], "In 1610, Galileo was the first to observe Saturn’s rings through a telescope, though he could not recognize what they were."),
     F("Which Dutch scientist first described the rings correctly in 1659?", "Christiaan Huygens", ["Antonie van Leeuwenhoek", "Willebrord Snell", "Hugo Grotius"], "Christiaan Huygens first described Saturn's ring correctly in 1659."),
     F("What is the largest gap in Saturn's rings called?", "Cassini Division", ["Huygens Gap", "Encke Gap", "Keeler Gap"], "The Cassini Division is the largest gap in Saturn's rings."),
-    F("About how thick are Saturn's main rings in most places?", "about 10 meters", ["about 10 kilometers", "about 1,000 kilometers", "about 1 centimeter"], "The main rings are only about 10 meters thick in most places."),
+    F("About how thick are Saturn's main rings in most places?", "about 10 meters", ["about 10 kilometers", "about 1,000 kilometers", "about 1 centimeter"], "Saturn's main rings are only about 10 meters thick in most places."),
     F("Which spacecraft ended its mission by diving into Saturn in 2017?", "Cassini", ["Voyager 1", "Pioneer 11", "Juno"], "The Cassini probe ended its mission by diving into Saturn in 2017."),
   ]),
   T('blood-circulation', 'Blood and Circulation', [

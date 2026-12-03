@@ -31,9 +31,9 @@ export default [
     F("Which ancient civilization made the Rhind Papyrus?", "Egypt", ["Babylon", "Greece", "China"], "The Rhind Papyrus comes from ancient Egypt."),
     F("What subject is the Rhind Papyrus about?", "math", ["medicine", "poetry", "law"], "The Rhind Papyrus is a collection of math problems."),
     F("Which museum holds most of the Rhind Papyrus?", "British Museum", ["Louvre", "Egyptian Museum", "Met Museum"], "Most of the Rhind Papyrus is in the British Museum."),
-    F("Which scribe copied the papyrus around 1550 BC?", "Ahmes", ["Imhotep", "Thoth", "Ptahhotep"], "The scribe Ahmes copied it around 1550 BC."),
+    F("Which scribe copied the papyrus around 1550 BC?", "Ahmes", ["Imhotep", "Thoth", "Ptahhotep"], "The scribe Ahmes copied the mathematical text known as the Rhind Papyrus around 1550 BC."),
     F("What kind of fractions did Egyptians mostly use?", "unit fractions", ["decimals", "percentages", "mixed fractions"], "Egyptians wrote fractions as sums of unit fractions, like 1/2 + 1/4."),
-    F("Who bought the papyrus in Luxor in 1858?", "Alexander Rhind", ["Howard Carter", "Flinders Petrie", "Henry Salt"], "The Scottish lawyer Alexander Rhind bought it in Luxor in 1858."),
+    F("Who bought the papyrus in Luxor in 1858?", "Alexander Rhind", ["Howard Carter", "Flinders Petrie", "Henry Salt"], "The Scottish lawyer Alexander Rhind bought the Rhind Papyrus in Luxor in 1858."),
   ]),
   T('topology', 'Topology', [
     F("In topology, a coffee mug is the same as which object?", "a donut", ["a ball", "a cube", "a spoon"], "In topology, a coffee mug and a donut are the same shape, each with one hole."),

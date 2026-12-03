@@ -53,7 +53,7 @@ export default [
     F("What does Magna Carta mean?", "Great Charter", ["Royal Law", "Grand Treaty", "Free Letter"], "Magna Carta is Latin for Great Charter."),
     F("Which English king agreed to the Magna Carta?", "King John", ["Henry II", "Richard I", "Edward I"], "King John agreed to the Magna Carta under pressure from rebel barons."),
     F("In which year was the Magna Carta sealed?", "1215", ["1066", "1314", "1492"], "The Magna Carta was sealed in 1215."),
-    F("At which meadow by the Thames was it sealed?", "Runnymede", ["Hampton Court", "Windsor Great Park", "Greenwich"], "The charter was sealed at Runnymede, a meadow by the Thames."),
+    F("At which meadow by the Thames was it sealed?", "Runnymede", ["Hampton Court", "Windsor Great Park", "Greenwich"], "Magna Carta was sealed at Runnymede, a meadow by the Thames."),
     F("Which group of nobles forced the king to agree?", "barons", ["bishops", "knights", "merchants"], "Rebel barons forced the king to accept the charter's limits on his power."),
     F("Which pope declared the charter void just weeks later?", "Innocent III", ["Gregory IX", "Honorius III", "Boniface VIII"], "Pope Innocent III annulled the charter just ten weeks after it was sealed."),
   ]),

@@ -43,9 +43,9 @@ export default [
   ]),
   T('godzilla', 'Godzilla', [
     F("In which country was Godzilla created?", "Japan", ["USA", "South Korea", "China"], "Godzilla was created in Japan in 1954."),
-    F("What woke and mutated Godzilla in the original film?", "nuclear tests", ["an earthquake", "a meteor", "a volcano"], "The 1954 film blamed nuclear tests for awakening the monster."),
+    F("What woke and mutated Godzilla in the original film?", "nuclear tests", ["an earthquake", "a meteor", "a volcano"], "The original 1954 Godzilla film blamed nuclear tests for awakening the monster."),
     F("Which studio created Godzilla?", "Toho", ["Daiei", "Shochiku", "Nikkatsu"], "The Toho studio created Godzilla in 1954."),
-    F("What is Godzilla's name in Japanese?", "Gojira", ["Kaiju", "Mothra", "Ghidorah"], "In Japanese, the monster is called Gojira."),
+    F("What is Godzilla's name in Japanese?", "Gojira", ["Kaiju", "Mothra", "Ghidorah"], "The movie monster Godzilla is called Gojira in Japanese."),
     F("How was Godzilla mostly brought to life in the early films?", "a man in a suit", ["clay models", "puppets on strings", "a robot"], "Early Godzilla was played by a man in a suit stomping through miniature sets."),
     F("Which 2023 Japanese Godzilla film won an Oscar for visual effects?", "Godzilla Minus One", ["Shin Godzilla", "Godzilla vs. Kong", "Godzilla 2000"], "The 2023 Japanese film Godzilla Minus One won the Oscar for Best Visual Effects."),
   ]),

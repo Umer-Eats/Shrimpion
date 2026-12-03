@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jacombinedevents", "Events That Combine Athletic Skills", "multi-event competition", [
+    ["decathlon","combines ten track-and-field events, typically over two days","A decathlon"],
+    ["heptathlon","combines seven track-and-field events","A heptathlon"],
+    ["triathlon","usually combines swimming, cycling, and running in that order","A triathlon"],
+    ["duathlon","usually consists of a run followed by a bike leg and a second run","A duathlon"],
+    ["aquathlon","combines swimming and running without a bicycle leg","An aquathlon"],
+    ["modern pentathlon","was created for the Olympics as a multi-event test inspired by military skills","The modern pentathlon"],
+  ]),
+  family("jasoccersignals", "Soccer Restarts and Their Triggers", "soccer restart", [
+    ["throw-in","follows the ball completely crossing a touchline","A throw-in"],
+    ["goal kick","normally follows an attacker last touching the ball before it crosses the goal line without scoring","A goal kick"],
+    ["corner kick","normally follows a defender last touching the ball before it crosses the goal line without scoring","A corner kick"],
+    ["kickoff","begins a half or restarts play after a goal","A kickoff"],
+    ["penalty kick","is awarded when a defending player commits a direct-free-kick offense in their own penalty area","A penalty kick"],
+    ["dropped ball","can restart play after the referee stops it for an outside interference","A dropped ball"],
+  ]),
+  family("jacricketplayers", "Cricket Roles and Where They Stand", "cricket role", [
+    ["bowler","delivers the ball toward the batter's wicket","The bowler"],
+    ["wicketkeeper","stands behind the wicket and wears special gloves","The wicketkeeper"],
+    ["non-striker","waits near the bowler's end while the other batter receives the delivery","The non-striker"],
+    ["slip fielder","stands beside the wicketkeeper to catch edges from the bat","A slip fielder"],
+    ["square-leg umpire","stands to the side of the batting crease and judges some run-outs and stumpings","The square-leg umpire"],
+    ["tailender","bats near the end of the order, often because bowling is the player's main skill","A tailender"],
+  ]),
+  family("jagymnastapparatus", "Gymnastics Apparatus and Their Events", "gymnastics apparatus", [
+    ["balance beam","requires gymnasts to perform acrobatics on a narrow raised surface","The balance beam"],
+    ["still rings","tests strength holds on two suspended circles","The still rings apparatus"],
+    ["pommel horse","requires circling swings around two handles","The pommel horse"],
+    ["uneven bars","uses rails at different heights for swinging and releases","The uneven bars apparatus"],
+    ["parallel bars","uses two rails at the same height for swings and support holds","The parallel bars apparatus"],
+    ["vault table","is struck with the hands after a run and springboard takeoff","The vault table"],
+  ]),
+  family("jatargetsports", "Target Sports and Their Distinct Gear", "target sport", [
+    ["archery","uses a bow to propel arrows toward a target","The sport of archery"],
+    ["darts","uses small hand-thrown projectiles aimed at a marked circular board","The sport of darts"],
+    ["pétanque","uses metal balls thrown from a circle toward a small target ball","The sport of pétanque"],
+    ["bocce","uses bowls rolled or thrown toward a target called the pallino","The sport of bocce"],
+    ["croquet","uses a mallet to send a ball through a series of hoops","The sport of croquet"],
+    ["shuffleboard","uses a cue to slide weighted discs into scoring zones","The sport of shuffleboard"],
+  ]),
+  family("jamartialtools", "Sporting Traditions and Forms", "combat sport", [
+    ["judo","includes contest-winning throws or pins and grew out of Japanese jujutsu","The sport of judo"],
+    ["taekwondo","is a Korean martial art especially associated with fast kicks","The sport of taekwondo"],
+    ["fencing","uses foil, épée, or sabre in Olympic contests","The sport of fencing"],
+    ["sumo","is usually won by forcing an opponent out of a ring or making them touch down","The sport of sumo"],
+    ["Greco-Roman wrestling","prohibits attacks below the waist and the active use of the legs to execute holds"],
+    ["Muay Thai","allows strikes with elbows and knees as part of a Thai combat tradition"],
+  ]),
+  family("jacyclingraces", "Track Cycling Races and How They Work", "track cycling event", [
+    ["keirin","has riders follow a pacer before racing in a short sprint","The keirin"],
+    ["scratch race","uses a mass start and awards the win to the first rider to finish","A scratch race"],
+    ["points race","awards points during intermediate sprints and for gaining laps","A points race"],
+    ["elimination race","periodically removes the last rider at the line","An elimination race"],
+    ["madison","has pairs of riders take turns racing and often exchange with a hand sling","The madison"],
+    ["individual pursuit","starts two riders on opposite sides of the velodrome for a timed race","An individual pursuit"],
+  ]),
+];

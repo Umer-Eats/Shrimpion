@@ -45,7 +45,7 @@ export default [
     F("Which continent is the Ross Ice Shelf on?", "Antarctica", ["Greenland", "Arctic", "Iceland"], "The Ross Ice Shelf is in Antarctica."),
     F("About how big is the Ross Ice Shelf?", "the size of France", ["the size of Malta", "the size of Russia", "the size of Texas"], "The Ross Ice Shelf is about the size of France."),
     F("Which British explorer is it named after?", "James Clark Ross", ["Robert Scott", "James Cook", "John Ross"], "The Ross Ice Shelf honors James Clark Ross."),
-    F("What did Ross call the shelf's cliff edge?", "the Barrier", ["the Wall", "the Edge", "the Gate"], "James Clark Ross called it the Barrier."),
+    F("What did Ross call the shelf's cliff edge?", "the Barrier", ["the Wall", "the Edge", "the Gate"], "James Clark Ross called the cliff face of what is now the Ross Ice Shelf the Barrier."),
     F("Which active volcano stands near the shelf?", "Mount Erebus", ["Mount Terror", "Mount Fuji", "Mount Etna"], "Mount Erebus stands nearby."),
     F("Which explorers set off across the shelf for the Pole?", "Scott and Amundsen", ["Shackleton and Byrd", "Cook and Ross", "Hillary and Fuchs"], "Scott and Amundsen crossed the Ross Ice Shelf on their expeditions to the South Pole."),
   ]),

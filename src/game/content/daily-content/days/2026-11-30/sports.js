@@ -11,7 +11,7 @@ export default [
   ]),
   T('james-naismith', 'James Naismith', [
     F("Which country was James Naismith from?", "Canada", ["USA", "Scotland", "Ireland"], "James Naismith was from Canada."),
-    F("Which city did Naismith invent basketball in?", "Springfield", ["Boston", "Chicago", "Toronto"], "James Naismith invented it in Springfield."),
+    F("Which city did Naismith invent basketball in?", "Springfield", ["Boston", "Chicago", "Toronto"], "James Naismith invented basketball in Springfield, Massachusetts."),
     F("In which year was basketball invented?", "1891", ["1871", "1911", "1931"], "James Naismith was invented in 1891."),
     F("Which childhood game inspired basketball?", "duck on a rock", ["tag", "marbles", "hopscotch"], "James Naismith was inspired by duck on a rock."),
     F("Which college did Naismith coach at with a losing record?", "Kansas", ["Duke", "Kentucky", "UCLA"], "James Naismith coached Kansas."),
@@ -31,7 +31,7 @@ export default [
     F("What frozen features do ice climbers often climb?", "frozen waterfalls", ["icebergs", "glaciers only", "snowmen"], "Ice climbers often climb frozen waterfalls."),
     F("Which screws protect ice climbers?", "ice screws", ["bolts", "nails", "cams"], "Ice climbers are protected by ice screws."),
     F("Which Olympic Games showcased ice climbing in 2014?", "Sochi", ["Vancouver", "PyeongChang", "Beijing"], "Ice climbing was showcased at the Sochi Winter Olympics in 2014."),
-    F("What is climbing mixed rock and ice called?", "mixed climbing", ["bouldering", "trad climbing", "free soloing"], "That is mixed climbing."),
+    F("What is climbing mixed rock and ice called?", "mixed climbing", ["bouldering", "trad climbing", "free soloing"], "The discipline of mixed climbing combines climbing rock and ice on the same route."),
   ]),
   T('allyson-felix', 'Allyson Felix', [
     F("Which sport does Allyson Felix compete in?", "sprinting", ["swimming", "gymnastics", "tennis"], "Allyson Felix competes in sprinting."),

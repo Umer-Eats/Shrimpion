@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jaseavoyagebooks", "Novels and Their Voyagers", "novel", [
+    ["Treasure Island","follows Jim Hawkins on a voyage aboard the Hispaniola"],
+    ["Robinson Crusoe","follows a shipwreck survivor who meets a man he names Friday"],
+    ["Moby-Dick","is narrated by Ishmael, who sails aboard the Pequod"],
+    ["The Sea-Wolf","follows Humphrey van Weyden aboard a schooner commanded by Wolf Larsen"],
+    ["Lord Jim","centers on a sailor haunted by abandoning the Patna"],
+    ["Captains Courageous","follows Harvey Cheyne after he falls from an ocean liner and is rescued by fishermen"],
+  ]),
+  family("jadystopiabooks", "Dystopias and Their Signatures", "novel", [
+    ["Nineteen Eighty-Four","follows Winston Smith under the surveillance of Big Brother"],
+    ["Brave New World","depicts a society that distributes a drug called soma to promote contentment"],
+    ["Fahrenheit 451","follows a fireman named Guy Montag in a society that burns books"],
+    ["We","uses diary entries by D-503, a citizen of the One State"],
+    ["The Handmaid’s Tale","is narrated by Offred under the regime of Gilead"],
+    ["The Giver","follows Jonas as he receives memories withheld from his community"],
+  ]),
+  family("jaadventurebooks", "Adventures and Their Guides", "book", [
+    ["The Hobbit","sends Bilbo Baggins on a quest with Thorin and his companions"],
+    ["The Phantom Tollbooth","follows Milo, who travels with a watchdog named Tock"],
+    ["The Neverending Story","follows Bastian as he reads about a world called Fantastica"],
+    ["The Princess Bride","presents the adventures of Buttercup and Westley, supposedly abridged by William Goldman"],
+    ["The Last Unicorn","follows a unicorn who seeks others of her kind with the magician Schmendrick"],
+    ["A Wrinkle in Time","follows Meg Murry on a journey guided by Mrs. Whatsit and her companions"],
+  ]),
+  family("jatitlesplaces", "Literary Places and Titles", "work", [
+    ["Wuthering Heights","takes its title from the Yorkshire farmhouse associated with Heathcliff"],
+    ["Middlemarch","takes its title from a fictional English town where Dorothea Brooke lives"],
+    ["Mansfield Park","takes its title from the country estate where Fanny Price is raised"],
+    ["Cold Mountain","takes its title from the North Carolina mountain toward which the soldier Inman travels"],
+    ["Northanger Abbey","takes its title from the estate where Catherine Morland imagines a Gothic mystery","Northanger Abbey"],
+    ["Dubliners","takes its title from the residents of Ireland's capital and ends with The Dead"],
+  ]),
+  family("jaliteraryanimals", "Animal Protagonists and Their Worlds", "book", [
+    ["Charlotte's Web","follows a pig named Wilbur and a spider who writes words to save him"],
+    ["Watership Down","follows rabbits led by Hazel as they search for a new warren"],
+    ["The Wind in the Willows","follows Mole, Rat, Badger, and the car-loving Mr. Toad"],
+    ["Bambi","follows a young roe deer growing up in a forest in Felix Salten's original novel"],
+    ["The Incredible Journey","follows two dogs and a cat traveling through Canada"],
+    ["Tarka the Otter","follows an otter living along the rivers of North Devon"],
+  ]),
+  family("jashakespeareplaces", "Shakespearean Settings", "play", [
+    ["Hamlet","sets its main action at Elsinore in Denmark"],
+    ["Macbeth","follows a Scottish nobleman encouraged by three witches"],
+    ["Julius Caesar","dramatizes the conspiracy against its title character in ancient Rome"],
+    ["The Tempest","places the magician Prospero on an island with Ariel and Caliban"],
+    ["Cymbeline","sends the disguised princess Imogen to Wales, where she meets two young men who are her brothers"],
+    ["Much Ado About Nothing","sets the story of Beatrice and Benedick in Messina"],
+  ]),
+  family("jafictionaldouble", "Fictional Double Lives", "book", [
+    ["The Scarlet Pimpernel","follows an English aristocrat who secretly rescues people from revolutionary France"],
+    ["Prince and the Pauper","switches the lives of Edward Tudor and a boy named Tom Canty","The Prince and the Pauper"],
+    ["The Man in the Iron Mask","is a title associated with the final part of Dumas's story about the imprisoned twin of Louis XIV"],
+    ["The Invisible Man","follows a scientist called Griffin who conceals his appearance beneath clothing and bandages"],
+    ["The Talented Mr. Ripley","follows Tom Ripley as he assumes Dickie Greenleaf's identity"],
+    ["The Prisoner of Zenda","has Rudolf Rassendyll impersonate the king of Ruritania"],
+  ]),
+];

@@ -13,7 +13,7 @@ export default [
   ]),
   T('honey-black', 'Honey Black Tea', [
     F("Which island is famous for honey black tea?", "Taiwan", ["Java", "Sri Lanka", "Hainan"], "Honey black tea comes from Taiwan."),
-    F("Which insect bites the leaves to create the honey flavor?", "leafhopper", ["bee", "ant", "aphid"], "A leafhopper bites the leaves."),
+    F("Which insect bites the leaves to create the honey flavor?", "leafhopper", ["bee", "ant", "aphid"], "Honey Black Tea gets its distinctive aroma from tea leaves nibbled by a leafhopper."),
     F("Does honey black tea contain honey?", "no", ["yes", "a little", "only in Taiwan"], "Despite the honey aroma that gives this black tea its name, honey black tea contains no added honey."),
     F("Which oolong is also made with bitten leaves?", "Oriental Beauty", ["Tieguanyin", "Dong Ding", "Da Hong Pao"], "Oriental Beauty is also bitten."),
     F("Why must honey black tea farms avoid pesticides?", "to keep the insects", ["for flavor", "for color", "for law"], "Farms avoid them to keep the insects."),

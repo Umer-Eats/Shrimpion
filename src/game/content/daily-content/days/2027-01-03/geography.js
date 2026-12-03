@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jaafricacapitals", "African Capitals Away From the Coast", "capital", [
+    ["Addis Ababa","serves as Ethiopia's capital and hosts the African Union headquarters"],
+    ["Nairobi","serves as Kenya's capital and borders a national park"],
+    ["Kigali","serves as Rwanda's capital in the country's central hills"],
+    ["Gaborone","serves as Botswana's capital near the South African border"],
+    ["Windhoek","serves as Namibia's capital in its central highlands"],
+    ["Lilongwe","serves as Malawi's capital west of Lake Malawi"],
+  ]),
+  family("janarrowwaters", "Waterways That Separate Nearby Lands", "waterway", [
+    ["English Channel","separates southern England from northern France","The English Channel"],
+    ["Strait of Messina","separates Sicily from the toe of mainland Italy","The Strait of Messina"],
+    ["Øresund","separates Copenhagen's island of Zealand from southern Sweden","The Øresund"],
+    ["Strait of Hormuz","lies between Iran and Oman's Musandam Peninsula","The Strait of Hormuz"],
+    ["Bass Strait","separates Tasmania from mainland Australia","Bass Strait"],
+    ["Magellan Strait","separates mainland South America from much of the Tierra del Fuego archipelago","The Magellan Strait"],
+  ]),
+  family("jadeserts", "Deserts and Regional Clues", "desert", [
+    ["Sahara","contains the Erg Chebbi dunes of southeastern Morocco","The Sahara"],
+    ["Gobi","extends across southern Mongolia and northern China","The Gobi"],
+    ["Atacama","lies along the Pacific side of northern Chile","The Atacama"],
+    ["Namib","follows the Atlantic coast of southwestern Africa","The Namib"],
+    ["Taklamakan","occupies part of the Tarim Basin in western China","The Taklamakan"],
+    ["Dasht-e Kavir","is a large salt desert on Iran's central plateau","The Dasht-e Kavir"],
+  ]),
+  family("jaamericanranges", "Mountain Ranges of the Americas", "range", [
+    ["Rocky Mountains","extends from western Canada into the southwestern United States","The mountain chain called the Rocky Mountains"],
+    ["Appalachians","includes the Blue Ridge and extends from eastern Canada into the southeastern United States","The mountain chain called the Appalachians"],
+    ["Sierra Nevada","includes Mount Whitney and much of Yosemite National Park","The Sierra Nevada"],
+    ["Cascade Range","includes Mount St. Helens and extends into southwestern Canada","The Cascade Range"],
+    ["Brooks Range","lies south of Alaska's Arctic coastal plain","The Brooks Range"],
+    ["Cordillera Blanca","includes Huascarán, Peru's highest mountain","The Cordillera Blanca"],
+  ]),
+  family("jariftvalleylakes", "East African Lakes and Their Basins", "lake", [
+    ["Lake Victoria","lies between the main branches of the East African Rift"],
+    ["Lake Tanganyika","forms part of the western branch of the East African Rift"],
+    ["Lake Turkana","lies mostly in Kenya and extends into Ethiopia"],
+    ["Lake Albert","lies on the border of Uganda and the Democratic Republic of the Congo"],
+    ["Lake Kivu","lies between Rwanda and the Democratic Republic of the Congo"],
+    ["Lake Natron","is a very alkaline lake in northern Tanzania near Kenya"],
+  ]),
+  family("jasouthamericanports", "South American Waterfront Cities", "port city", [
+    ["Lima","is Peru's capital and is served by the adjoining port of Callao"],
+    ["Valparaíso","is a Chilean Pacific port northwest of Santiago"],
+    ["Montevideo","is Uruguay's capital on the Río de la Plata"],
+    ["Guayaquil","is Ecuador's major port on the Guayas River"],
+    ["Rosario","is a major inland Argentine port on the Paraná River"],
+    ["Manaus","stands on the Rio Negro near its meeting with the Solimões"],
+  ]),
+  family("japeninsulas", "Peninsulas and the Waters Around Them", "peninsula", [
+    ["Iberian Peninsula","contains most of Spain and Portugal","The Iberian Peninsula"],
+    ["Italian Peninsula","extends into the Mediterranean between the Adriatic and Tyrrhenian seas","The Italian Peninsula"],
+    ["Yucatán Peninsula","separates the Gulf of Mexico from part of the Caribbean Sea","The Yucatán Peninsula"],
+    ["Korean Peninsula","lies between the Yellow Sea and the Sea of Japan","The Korean Peninsula"],
+    ["Kamchatka Peninsula","separates the Sea of Okhotsk from the open North Pacific","The Kamchatka Peninsula"],
+    ["Chukchi Peninsula","reaches toward Alaska across the Bering Strait","The Chukchi Peninsula"],
+  ]),
+];

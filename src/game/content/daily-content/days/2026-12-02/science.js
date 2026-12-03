@@ -7,7 +7,7 @@ export default [
   ...lib('science', 'leavitt'),
   ...lib('science', 'boyle'),
   T('mercury-planet', 'Mercury the Planet', [
-    F("Which planet is closest to the Sun?", "Mercury", ["Venus", "Mars", "Earth"], "The closest planet is Mercury."),
+    F("Which planet is closest to the Sun?", "Mercury", ["Venus", "Mars", "Earth"], "The planet closest to the Sun is Mercury."),
     F("How many Earth days is a year on Mercury?", "88", ["30", "365", "225"], "A Mercury year lasts 88 days."),
     F("Does Mercury have any moons?", "none", ["one", "two", "dozens"], "Mercury has none."),
     F("Which NASA probe orbited Mercury from 2011?", "MESSENGER", ["Voyager", "Cassini", "Juno"], "NASA’s MESSENGER probe entered orbit around Mercury in 2011."),

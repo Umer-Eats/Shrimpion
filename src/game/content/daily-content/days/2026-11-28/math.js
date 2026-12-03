@@ -20,7 +20,7 @@ export default [
   T('nash', 'John Nash', [
     F("Which concept in game theory is named after John Nash?", "Nash equilibrium", ["Nash paradox", "Nash ratio", "Nash limit"], "John Nash is the Nash equilibrium."),
     F("Which film told Nash's life story?", "A Beautiful Mind", ["Good Will Hunting", "The Imitation Game", "Pi"], "A Beautiful Mind is a film based on the life of mathematician John Nash."),
-    F("Who played Nash in the film?", "Russell Crowe", ["Matt Damon", "Tom Hanks", "Sean Penn"], "Russell Crowe played John Nash in the film."),
+    F("Who played Nash in the film?", "Russell Crowe", ["Matt Damon", "Tom Hanks", "Sean Penn"], "Russell Crowe played mathematician John Nash in A Beautiful Mind."),
     F("Which Nobel did Nash win in 1994?", "Economics", ["Physics", "Peace", "Chemistry"], "John Nash shared the 1994 Nobel in Economics."),
     F("Which other top math prize did Nash win in 2015?", "Abel Prize", ["Fields Medal", "Wolf Prize", "Turing Award"], "In 2015, John Nash won the Abel Prize."),
     F("Which university was Nash linked to most?", "Princeton", ["Harvard", "MIT", "Yale"], "John Nash was linked to Princeton."),

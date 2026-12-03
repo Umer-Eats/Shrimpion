@@ -48,7 +48,7 @@ export default [
     F("Who created Maus?", "Art Spiegelman", ["Alan Moore", "Neil Gaiman", "Marjane Satrapi"], "Art Spiegelman created Maus."),
     F("Which animals represent Jews in Maus?", "mice", ["cats", "pigs", "dogs"], "Jews are drawn as mice."),
     F("Which animals represent Nazis in Maus?", "cats", ["mice", "frogs", "dogs"], "Nazis are drawn as cats."),
-    F("Whose story does Maus tell?", "the author's father", ["a soldier", "a king", "a spy"], "Maus tells the author's father's survival."),
+    F("Whose story does Maus tell?", "the author's father", ["a soldier", "a king", "a spy"], "Maus recounts how Vladek Spiegelman, the author's father, survived the Holocaust."),
     F("Which prize did Maus win in 1992?", "Pulitzer Prize", ["Booker Prize", "Nobel Prize", "Hugo Award"], "In 1992, Maus won a special Pulitzer Prize."),
   ]),
 ];

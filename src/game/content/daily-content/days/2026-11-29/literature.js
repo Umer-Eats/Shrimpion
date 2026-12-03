@@ -33,7 +33,7 @@ export default [
     F("Which Christmas carol did Rossetti write?", "In the Bleak Midwinter", ["Silent Night", "O Holy Night", "Away in a Manger"], "Christina Rossetti wrote In the Bleak Midwinter."),
     F("Which art movement was Rossetti's brother part of?", "Pre-Raphaelites", ["Impressionists", "Cubists", "Fauves"], "Christina Rossetti’s brother was among the Pre-Raphaelites."),
     F("What was her brother's name?", "Dante Gabriel", ["William Morris", "John Millais", "Edward Burne-Jones"], "Christina Rossetti’s brother was Dante Gabriel Rossetti."),
-    F("Which poem by Rossetti begins Remember me when I am gone away?", "Remember", ["Echo", "Song", "Uphill"], "That poem is Remember."),
+    F("Which poem by Christina Rossetti asks the reader to think of her after she is gone?", "Remember", ["Echo", "Song", "Uphill"], "Christina Rossetti opens her poem Remember by asking the reader to think of her after she is gone."),
     F("Which city was Rossetti from?", "London", ["Florence", "Paris", "Edinburgh"], "Christina Rossetti was from London."),
   ]),
   T('hunchback', 'The Hunchback of Notre-Dame', [

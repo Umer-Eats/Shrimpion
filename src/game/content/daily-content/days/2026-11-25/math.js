@@ -10,7 +10,7 @@ export default [
     F("Which famous engineer did Playfair work for?", "James Watt", ["Thomas Telford", "Isambard Brunel", "John Smeaton"], "William Playfair's Charts worked for James Watt."),
   ]),
   T('chinese-remainder', 'The Chinese Remainder Theorem', [
-    F("Which ancient Chinese mathematician posed the problem?", "Sunzi", ["Confucius", "Liu Hui", "Zu Chongzhi"], "Sunzi posed the problem."),
+    F("Which ancient Chinese mathematician posed the problem?", "Sunzi", ["Confucius", "Liu Hui", "Zu Chongzhi"], "The Chinese mathematician Sunzi recorded a remainder problem that illustrates the Chinese Remainder Theorem."),
     F("What does the theorem find from remainders?", "an unknown number", ["a square root", "an angle", "a prime"], "The Chinese Remainder Theorem finds an unknown number."),
     F("Which army trick is said to use the theorem?", "counting soldiers", ["sending messages", "building walls", "aiming arrows"], "Generals used it for counting soldiers."),
     F("What is the smallest number leaving remainders 2, 3, 2 by 3, 5, 7?", "23", ["13", "33", "53"], "The smallest positive integer leaving remainders 2, 3, and 2 when divided by 3, 5, and 7, respectively, is 23."),

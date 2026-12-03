@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jafigurelanguage", "Common Figures of Speech", "figure of speech", [
+    ["simile","makes an explicit comparison with words such as like or as","A simile"],
+    ["metaphor","describes one thing in terms of another without an explicit comparison word","A metaphor"],
+    ["personification","gives human traits to a nonhuman thing","The device of personification"],
+    ["hyperbole","deliberately exaggerates for emphasis","An instance of hyperbole"],
+    ["metonymy","substitutes a closely associated term, as when the crown means a monarch","The device metonymy"],
+    ["synecdoche","uses a part to stand for the whole, or the whole for a part","The device synecdoche"],
+  ]),
+  family("japunctmarks", "Punctuation and Editorial Uses", "punctuation mark", [
+    ["apostrophe","can indicate omitted letters in a contraction","An apostrophe"],
+    ["hyphen","can join words that act together as a compound adjective","A hyphen"],
+    ["ellipsis","shows an omission in a quotation with a series of dots","An ellipsis"],
+    ["colon","can introduce a list after a complete clause","A colon"],
+    ["semicolon","can link closely related independent clauses without a conjunction","A semicolon"],
+    ["square brackets","can show that an editor added words inside a quotation","A pair of square brackets"],
+  ]),
+  family("jagramstructure", "Types of Word Parts", "grammatical unit", [
+    ["prefix","is attached before a word base to modify its meaning","A prefix"],
+    ["suffix","is attached after a base, as in hopeful","A suffix"],
+    ["root","carries the central lexical meaning of a word and lacks a smaller lexical base","A root"],
+    ["stem","is the form to which an inflection is attached","A stem"],
+    ["infix","is inserted inside a word base rather than at either end","An infix"],
+    ["circumfix","has two parts placed around a base","A circumfix"],
+  ]),
+  family("jasoundunits", "Units Used to Describe Speech", "linguistics term", [
+    ["phoneme","means a sound category that can distinguish one word from another","The term phoneme"],
+    ["allophone","means a variant pronunciation of a single contrastive sound category","The term allophone"],
+    ["morpheme","means the smallest unit carrying meaning or a grammatical function","The term morpheme"],
+    ["syllable","means a speech unit commonly organized around one vocalic nucleus","The term syllable"],
+    ["diphthong","means a vowel sound that glides between two vowel qualities","The term diphthong"],
+    ["schwa","means the unstressed vowel often heard at the beginning of about","The term schwa"],
+  ]),
+  family("jaenglishsources", "English Words With Geographic Names", "word", [
+    ["denim","is often traced to a French fabric name referring to Nîmes","The word denim"],
+    ["hamburger","ultimately refers to the German city of Hamburg","The word hamburger"],
+    ["marathon","comes from the name of a place in Greece associated with an ancient battle","The word marathon"],
+    ["tuxedo","comes from the name of a New York community where the garment became fashionable","The word tuxedo"],
+    ["limousine","comes from Limousin, a region of France","The word limousine"],
+    ["damask","comes from Damascus, a city associated with the figured fabric","The word damask"],
+  ]),
+  family("japairsofwords", "How Words Can Be Paired", "word relationship", [
+    ["synonym","describes a word that has nearly the same meaning as another","The term synonym"],
+    ["antonym","describes a word with a meaning opposite to another","The term antonym"],
+    ["homophone","describes a word with the same pronunciation as another, such as flour and flower","The term homophone"],
+    ["homograph","describes a word spelled the same as another with a different meaning","The term homograph"],
+    ["hyponym","describes a more specific word, such as rose in relation to flower","The term hyponym"],
+    ["hypernym","describes a broader word, such as animal in relation to cat","The term hypernym"],
+  ]),
+  family("jawordformation", "Ways English Forms or Borrows Words", "word-making process", [
+    ["compounding","joins existing words or bases as in toothbrush","The process of compounding"],
+    ["clipping","shortens a longer word as in laboratory becoming lab","The process of clipping"],
+    ["blending","combines parts of existing words as in breakfast and lunch becoming brunch","The process of blending"],
+    ["conversion","changes a word's grammatical use without adding an ending, as with the verb email","The process of conversion"],
+    ["borrowing","adopts a word from another language, as English did with karaoke","The process of borrowing"],
+    ["back-formation","creates a new word by removing what seems to be an affix, as in editor becoming edit","The process of back-formation"],
+  ]),
+];

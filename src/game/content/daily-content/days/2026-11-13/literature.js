@@ -24,7 +24,7 @@ export default [
     F("Which heroine disguises herself as a man?", "Viola", ["Olivia", "Maria", "Rosalind"], "Viola disguises herself as Cesario."),
     F("In which land is Twelfth Night set?", "Illyria", ["Verona", "Arden", "Athens"], "Twelfth Night is set in Illyria."),
     F("Which steward wears yellow cross-gartered stockings?", "Malvolio", ["Sir Toby", "Feste", "Orsino"], "Malvolio wears yellow stockings."),
-    F("Which famous line begins If music be the food of love?", "play on", ["sing on", "go on", "dance on"], "The line runs If music be the food of love, play on."),
+    F("Which famous line begins If music be the food of love?", "play on", ["sing on", "go on", "dance on"], "Duke Orsino opens Shakespeare's Twelfth Night with the line If music be the food of love, play on."),
     F("What is the play's subtitle?", "What You Will", ["As You Like It", "Much Ado", "The Shrew"], "The subtitle is What You Will."),
   ]),
   T('robert-burns', 'Robert Burns', [

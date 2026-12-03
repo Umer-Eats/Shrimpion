@@ -12,7 +12,7 @@ export default [
   T('simon-garfunkel', 'Simon & Garfunkel', [
     F("Which song begins Hello darkness, my old friend?", "The Sound of Silence", ["Mrs. Robinson", "The Boxer", "America"], "Simon & Garfunkel opens The Sound of Silence."),
     F("Which film used Mrs. Robinson?", "The Graduate", ["Easy Rider", "Midnight Cowboy", "Harold and Maude"], "Mrs. Robinson was in The Graduate."),
-    F("Which song promises I will lay me down?", "Bridge over Troubled", ["The Boxer", "Cecilia", "Scarborough Fair"], "That line is from Bridge over Troubled Water."),
+    F("Which song promises I will lay me down?", "Bridge over Troubled", ["The Boxer", "Cecilia", "Scarborough Fair"], "Simon & Garfunkel's Bridge over Troubled Water uses the image of a bridge to promise support."),
     F("Which herbs are listed in Scarborough Fair?", "parsley, sage, rosemary", ["basil, mint, dill", "salt, pepper, thyme", "chives, oregano, bay"], "Simon & Garfunkel lists parsley, sage, rosemary and thyme."),
     F("Where did the duo reunite for a huge 1981 concert?", "Central Park", ["Madison Square Garden", "Woodstock", "Hyde Park"], "Simon & Garfunkel reunited for a large outdoor concert in Central Park in 1981."),
     F("Which duo name did they first record under?", "Tom & Jerry", ["Paul & Art", "Simon Says", "The Brothers"], "Simon & Garfunkel first recorded as Tom & Jerry."),
@@ -55,6 +55,6 @@ export default [
     F("About how many people have absolute pitch?", "1 in 10,000", ["1 in 10", "1 in 100", "half"], "An often-cited estimate suggests that about 1 in 10,000 people have absolute pitch, though estimates vary by population."),
     F("Which language speakers have absolute pitch more often?", "tonal languages", ["Germanic languages", "sign languages", "Latin languages"], "Speakers of tonal languages have it more."),
     F("Which child prodigy amazed listeners with perfect pitch?", "Mozart", ["Beethoven", "Haydn", "Handel"], "As a child, Wolfgang Amadeus Mozart amazed listeners with his ability to identify notes by ear, a skill known as perfect pitch."),
-    F("What is the skill of naming notes from a reference called?", "relative pitch", ["perfect pitch", "solfège", "transposing"], "That is relative pitch."),
+    F("What is the skill of naming notes from a reference called?", "relative pitch", ["perfect pitch", "solfège", "transposing"], "Musicians use relative pitch to identify one note by comparing it with a known reference note."),
   ]),
 ];

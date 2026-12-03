@@ -12,15 +12,15 @@ export default [
   T('rolling-stones', 'The Rolling Stones', [
     F("Who is the lead singer of the Rolling Stones?", "Mick Jagger", ["Keith Richards", "Ronnie Wood", "Charlie Watts"], "Mick Jagger has fronted the Rolling Stones since 1962."),
     F("Which 1965 Stones hit has the refrain I can't get no?", "Satisfaction", ["Paint It Black", "Start Me Up", "Brown Sugar"], "The Rolling Stones’ 1965 hit Satisfaction has the refrain “I can’t get no” and a riff Keith Richards said he wrote in his sleep."),
-    F("Which blues musician's song gave the band its name?", "Muddy Waters", ["B.B. King", "Howlin' Wolf", "John Lee Hooker"], "The band took its name from a Muddy Waters song, Rollin' Stone."),
+    F("Which blues musician's song gave the band its name?", "Muddy Waters", ["B.B. King", "Howlin' Wolf", "John Lee Hooker"], "The Rolling Stones took their name from the Muddy Waters song Rollin' Stone."),
     F("What is the band's famous lips-and-tongue logo often called?", "Hot Lips", ["Big Mouth", "The Lick", "Tongue Out"], "The famous lips-and-tongue logo is often called Hot Lips."),
     F("Which drummer played with the band from 1963 until his death in 2021?", "Charlie Watts", ["Bill Wyman", "Brian Jones", "Ringo Starr"], "Charlie Watts drummed for the Stones from 1963 until his death in 2021."),
-    F("Which Stones founder drowned in his swimming pool in 1969?", "Brian Jones", ["Ian Stewart", "Mick Taylor", "Bill Wyman"], "The band's founder Brian Jones drowned in his swimming pool in 1969."),
+    F("Which Stones founder drowned in his swimming pool in 1969?", "Brian Jones", ["Ian Stewart", "Mick Taylor", "Bill Wyman"], "Rolling Stones founder Brian Jones drowned in his swimming pool in 1969."),
   ]),
   T('cello', 'The Cello', [
     F("How is a cello usually played?", "with a bow", ["with sticks", "by blowing", "with keys"], "A cello is usually played with a bow drawn across its strings."),
     F("How many strings does a cello have?", "four", ["five", "six", "three"], "A cello has four strings, tuned C, G, D and A."),
-    F("What is the metal spike at the bottom of a cello that rests on the floor called?", "endpin", ["bridge", "scroll", "tailpiece"], "The cellist rests the instrument on its endpin."),
+    F("What is the metal spike at the bottom of a cello that rests on the floor called?", "endpin", ["bridge", "scroll", "tailpiece"], "The cello rests on its endpin, a metal spike that reaches the floor."),
     F("Which Baroque composer wrote six famous suites for unaccompanied cello?", "Bach", ["Vivaldi", "Handel", "Telemann"], "Bach's six suites for unaccompanied cello are cornerstones of the repertoire."),
     F("Which Spanish cellist rediscovered Bach's cello suites as a teenager?", "Pablo Casals", ["Andrés Segovia", "Mstislav Rostropovich", "Gaspar Cassadó"], "Pablo Casals found the cello suites in a Barcelona shop as a teenager."),
     F("What is the cello's full Italian name?", "violoncello", ["viola da gamba", "violone", "basso continuo"], "Cello is short for violoncello, meaning little violone."),

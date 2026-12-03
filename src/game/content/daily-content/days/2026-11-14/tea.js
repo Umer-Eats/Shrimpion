@@ -47,7 +47,7 @@ export default [
     F("What is qaimaq?", "thick clotted cream", ["a spice", "a teapot", "a cake"], "Qaimaq is thick clotted cream."),
     F("Which country is famous for qaimaq chai?", "Afghanistan", ["Japan", "Peru", "Norway"], "Afghanistan is famous for qaimaq chai."),
     F("What color does qaimaq chai turn?", "pink", ["green", "blue", "black"], "Qaimaq chai turns pink."),
-    F("What makes the tea turn pink?", "baking soda", ["food dye", "beetroot", "roses"], "A pinch of baking soda makes it pink."),
+    F("What makes the tea turn pink?", "baking soda", ["food dye", "beetroot", "roses"], "A pinch of baking soda helps give Afghan pink milk tea its characteristic color."),
     F("Which Afghan sweet is often eaten with tea?", "sugared almonds", ["chocolate", "gummy bears", "toffee"], "With tea, people eat sugared almonds."),
     F("What is a teahouse called in Afghanistan?", "chaikhana", ["dhaba", "kissaten", "café"], "In Afghanistan a teahouse is a chaikhana."),
   ]),

@@ -11,7 +11,7 @@ export default [
   ]),
   T('indus', 'The Indus', [
     F("Which country does most of the Indus River flow through?", "Pakistan", ["India", "Afghanistan", "Iran"], "Most of the Indus flows through Pakistan."),
-    F("Which ancient civilization grew along the Indus?", "Indus Valley", ["Mesopotamian", "Egyptian", "Minoan"], "The Indus Valley civilization grew along the river."),
+    F("Which ancient civilization grew along the Indus?", "Indus Valley", ["Mesopotamian", "Egyptian", "Minoan"], "The Indus Valley civilization grew along the Indus River and its tributaries."),
     F("Which ancient Indus city had a Great Bath?", "Mohenjo-daro", ["Babylon", "Ur", "Knossos"], "Mohenjo-daro had a Great Bath."),
     F("Which country's name comes from the Indus?", "India", ["Indonesia", "Iran", "Iraq"], "The name India comes from the Indus."),
     F("Into which sea does the Indus flow?", "Arabian Sea", ["Bay of Bengal", "Red Sea", "Caspian Sea"], "The Indus flows into the Arabian Sea."),
@@ -38,7 +38,7 @@ export default [
     F("What is the capital of Cyprus?", "Nicosia", ["Limassol", "Larnaca", "Paphos"], "Nicosia is the capital of Cyprus."),
     F("Which goddess was said to be born from the sea near Cyprus?", "Aphrodite", ["Athena", "Hera", "Artemis"], "Aphrodite was said to rise from the sea near Paphos."),
     F("Which metal is named after Cyprus?", "copper", ["tin", "iron", "silver"], "The word copper comes from the Latin name for Cyprus."),
-    F("What is the UN buffer zone dividing Cyprus called?", "the Green Line", ["the Red Line", "the Blue Zone", "the Iron Wall"], "The island is divided by the Green Line."),
+    F("What is the UN buffer zone dividing Cyprus called?", "the Green Line", ["the Red Line", "the Blue Zone", "the Iron Wall"], "The United Nations buffer zone dividing Cyprus is known as the Green Line."),
     F("Which squeaky grilling cheese comes from Cyprus?", "halloumi", ["feta", "paneer", "mozzarella"], "The squeaky grilling cheese halloumi comes from Cyprus."),
   ]),
   T('black-sea', 'The Black Sea', [

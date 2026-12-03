@@ -10,10 +10,10 @@ export default [
     F("What is unusual about the soldiers' faces?", "each is different", ["all identical", "all masked", "all smiling"], "No two faces match; each is different by design."),
   ]),
   T('statue-of-liberty', 'The Statue of Liberty', [
-    F("Which country gave the Statue of Liberty to the USA?", "France", ["Britain", "Spain", "Italy"], "France gave the statue to the USA."),
+    F("Which country gave the Statue of Liberty to the USA?", "France", ["Britain", "Spain", "Italy"], "France gave the Statue of Liberty to the United States."),
     F("What does the statue hold up in her right hand?", "a torch", ["a sword", "a book", "a flag"], "The Statue of Liberty holds up a torch."),
-    F("Who designed the statue?", "Frédéric Bartholdi", ["Gustave Eiffel", "Auguste Rodin", "Louis Sullivan"], "Frédéric Bartholdi designed the statue."),
-    F("Who designed the statue's inner iron frame?", "Gustave Eiffel", ["Frédéric Bartholdi", "Le Corbusier", "Alexander Calder"], "Gustave Eiffel designed the statue's inner iron frame."),
+    F("Who designed the statue?", "Frédéric Bartholdi", ["Gustave Eiffel", "Auguste Rodin", "Louis Sullivan"], "Frédéric Bartholdi designed the Statue of Liberty."),
+    F("Who designed the statue's inner iron frame?", "Gustave Eiffel", ["Frédéric Bartholdi", "Le Corbusier", "Alexander Calder"], "Gustave Eiffel designed the inner iron framework of the Statue of Liberty."),
     F("Why is the statue green?", "copper turned green", ["green paint", "moss", "green stone"], "The Statue of Liberty’s copper turned green over time."),
     F("What date is written on her tablet?", "July 4, 1776", ["July 14, 1789", "Dec 25, 1800", "Jan 1, 1900"], "The Statue of Liberty’s tablet reads July 4, 1776 in Roman numerals."),
   ]),

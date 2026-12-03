@@ -31,7 +31,7 @@ export default [
     F("What is Mongolian milk tea called?", "suutei tsai", ["po cha", "chai", "noon chai"], "Mongolian milk tea is called suutei tsai."),
     F("Is Mongolian milk tea sweet or salty?", "salty", ["sweet", "sour", "spicy"], "Mongolian milk tea is salty."),
     F("What form of compressed tea is often used?", "brick tea", ["loose leaf", "tea bags", "powder"], "Mongolian salty milk tea is often made from compressed brick tea."),
-    F("What traditional home is the tea served in?", "ger", ["igloo", "tipi", "hut"], "The tea is served in a ger, or yurt."),
+    F("What traditional home is the tea served in?", "ger", ["igloo", "tipi", "hut"], "Mongolian milk tea is traditionally served to guests in a ger, a portable home also called a yurt."),
     F("What do people sometimes add to make the tea a meal?", "dumplings and millet", ["chocolate", "fruit", "ice"], "People add dumplings and millet to make a meal."),
     F("Which milk besides cow's is used in the tea?", "yak or camel", ["goat only", "sheep only", "horse only"], "Herders also use yak or camel milk."),
   ]),
@@ -49,6 +49,6 @@ export default [
     F("Malawi was the first African country to do what?", "grow tea commercially", ["export to China", "brew iced tea", "ban tea"], "Malawi was the first African country to grow tea commercially."),
     F("In which decade did commercial tea growing start in Malawi?", "1890s", ["1790s", "1950s", "1990s"], "Commercial tea growing started in Malawi in the 1890s."),
     F("Which Malawi district is the center of tea growing?", "Mulanje", ["Lilongwe", "Mzuzu", "Zomba"], "Mulanje district is the center of tea growing."),
-    F("What tea plant variety do Malawi breeders develop?", "clones", ["hybrids only", "wild bushes", "imported seeds"], "Malawi breeders develop tea clones for the region."),
+    F("What tea plant variety do Malawi breeders develop?", "clones", ["hybrids only", "wild bushes", "imported seeds"], "Malawi's tea breeders develop tea clones, which let growers reproduce plants with useful traits."),
   ]),
 ];

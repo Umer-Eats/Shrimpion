@@ -12,7 +12,7 @@ export default [
   T('john-hughes', 'John Hughes', [
     F("Which city were most John Hughes films set near?", "Chicago", ["Los Angeles", "New York", "Detroit"], "John Hughes’ films were set near Chicago."),
     F("Which Hughes film has Macaulay Culkin alone at Christmas?", "Home Alone", ["Uncle Buck", "Curly Sue", "Baby's Day Out"], "John Hughes wrote Home Alone."),
-    F("Which Hughes film features a forgotten birthday?", "Sixteen Candles", ["Pretty in Pink", "Weird Science", "Some Kind of Wonderful"], "That is Sixteen Candles."),
+    F("Which Hughes film features a forgotten birthday?", "Sixteen Candles", ["Pretty in Pink", "Weird Science", "Some Kind of Wonderful"], "John Hughes's Sixteen Candles follows a teenager whose family forgets her birthday."),
     F("Which actress starred in three Hughes films?", "Molly Ringwald", ["Ally Sheedy", "Demi Moore", "Winona Ryder"], "Molly Ringwald starred in three."),
     F("Which Hughes comedy stars Steve Martin and John Candy?", "Planes, Trains", ["Uncle Buck", "The Great Outdoors", "Spaceballs"], "Steve Martin and John Candy star in Planes, Trains and Automobiles."),
     F("Which family vacation film series did Hughes write?", "National Lampoon's", ["Griswold Trips", "Family Road", "Wally World"], "John Hughes wrote National Lampoon's Vacation."),

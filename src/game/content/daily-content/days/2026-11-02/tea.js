@@ -31,7 +31,7 @@ export default [
     F("What does teh tarik mean in Malay?", "pulled tea", ["sweet tea", "milk tea", "hot tea"], "Teh tarik means pulled tea in Malay."),
     F("Which country names teh tarik as its national drink?", "Malaysia", ["Indonesia", "Thailand", "Singapore"], "Teh tarik is widely seen as Malaysia's national drink."),
     F("Teh tarik is black tea mixed with which kind of milk?", "condensed milk", ["coconut milk", "oat milk", "goat's milk"], "Teh tarik mixes strong black tea with condensed milk."),
-    F("Why is teh tarik poured back and forth between cups?", "to cool and froth it", ["to sweeten it", "to strain it", "to color it"], "Pouring it back and forth is done to cool and froth it."),
+    F("Why is teh tarik poured back and forth between cups?", "to cool and froth it", ["to sweeten it", "to strain it", "to color it"], "Teh tarik is poured back and forth between cups to cool and froth it."),
     F("Which community's mamak stalls made teh tarik popular?", "Indian Muslim", ["Peranakan", "Hakka", "Javanese"], "Indian Muslim mamak stalls popularized teh tarik across Malaysia."),
     F("What is teh tarik made with ginger called?", "teh halia", ["teh o", "teh peng", "teh c"], "Teh tarik with ginger is called teh halia."),
   ]),

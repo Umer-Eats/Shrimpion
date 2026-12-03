@@ -22,7 +22,7 @@ export default [
   T('aristophanes', 'Aristophanes', [
     F("What kind of plays did Aristophanes write?", "comedies", ["tragedies", "histories", "operas"], "Aristophanes wrote comedies."),
     F("Which city's politics did Aristophanes mock?", "Athens", ["Sparta", "Corinth", "Thebes"], "Aristophanes mocked the leaders of Athens."),
-    F("In Lysistrata, how do women stop the war?", "a sex strike", ["a hunger strike", "a battle", "a vote"], "Aristophanes stop the war with a sex strike."),
+    F("In Lysistrata, how do women stop the war?", "a sex strike", ["a hunger strike", "a battle", "a vote"], "The women in Aristophanes's Lysistrata use a sex strike to press the men to end the Peloponnesian War."),
     F("Which Aristophanes play has a chorus of birds building a city?", "The Birds", ["The Wasps", "The Frogs", "The Clouds"], "In The Birds they build Cloudcuckooland."),
     F("Which philosopher is mocked in The Clouds?", "Socrates", ["Plato", "Aristotle", "Pythagoras"], "The Clouds mocks Socrates."),
     F("Which play sends Dionysus to the underworld for a poet?", "The Frogs", ["The Birds", "The Knights", "Peace"], "In The Frogs, Dionysus fetches a poet."),

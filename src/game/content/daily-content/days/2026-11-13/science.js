@@ -38,7 +38,7 @@ export default [
   T('nylon', 'Nylon', [
     F("What kind of material is nylon?", "synthetic fiber", ["natural fiber", "metal", "glass"], "Nylon is a synthetic fiber."),
     F("Which company invented nylon?", "DuPont", ["Bayer", "3M", "Dow"], "DuPont invented nylon."),
-    F("Who led the team that invented nylon?", "Wallace Carothers", ["Leo Baekeland", "Charles Goodyear", "Roy Plunkett"], "Wallace Carothers led the team."),
+    F("Who led the team that invented nylon?", "Wallace Carothers", ["Leo Baekeland", "Charles Goodyear", "Roy Plunkett"], "Wallace Carothers led the research team at DuPont that developed nylon."),
     F("Which clothing item made nylon famous in 1940?", "stockings", ["coats", "hats", "shoes"], "In 1940, nylon stockings caused a craze."),
     F("Which material did nylon replace in WWII parachutes?", "silk", ["cotton", "wool", "linen"], "Nylon replaced silk in parachutes."),
     F("What was the first nylon product sold in 1938?", "a toothbrush", ["a rope", "a tent", "a sock"], "One of the first nylon products sold commercially in 1938 was a toothbrush with synthetic bristles."),

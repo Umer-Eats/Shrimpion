@@ -44,17 +44,17 @@ export default [
   T('photo-finishes', 'Photo Finishes', [
     F("What camera type is used in photo finishes?", "slit camera", ["pinhole", "polaroid", "fisheye"], "A slit camera captures one line."),
     F("What does a photo finish picture show across?", "time", ["distance", "speed", "color"], "Photo Finishes’ width shows time, not space."),
-    F("What part of a runner counts at the finish?", "the torso", ["the head", "the foot", "the hand"], "Photo Finishes counts when the torso crosses the line."),
+    F("What part of a runner counts in a photo finish?", "the torso", ["the head", "the foot", "the hand"], "In a running photo finish, the torso determines the result when it reaches the finish line."),
     F("What is a race too close to call called?", "dead heat", ["draw", "tie-up", "split"], "If a photo finish shows that competitors tied, the race ends in a dead heat."),
     F("Which sport first used photo finishes?", "horse racing", ["cycling", "rowing", "athletics"], "One of the first uses of the photo finish was in horse racing, to determine which horse crossed the line first."),
     F("To how small a time can photo finishes separate runners?", "a thousandth", ["a second", "a tenth", "a minute"], "Photo finishes can split a thousandth of a second."),
   ]),
   T('underwater-rugby', 'Underwater Rugby', [
     F("Which country did underwater rugby begin in?", "Germany", ["New Zealand", "England", "France"], "Underwater rugby began in Germany."),
-    F("What is the ball in underwater rugby filled with?", "saltwater", ["air", "sand", "foam"], "The ball is filled with saltwater so it sinks."),
+    F("What is the ball in underwater rugby filled with?", "saltwater", ["air", "sand", "foam"], "The ball in underwater rugby is filled with saltwater so it sinks."),
     F("Where are the goals in underwater rugby?", "on the pool floor", ["at the surface", "above water", "on the walls"], "The goals sit on the pool floor."),
     F("What do players wear on their feet?", "fins", ["boots", "socks", "nothing"], "Players wear fins."),
-    F("What are the goals shaped like?", "baskets", ["nets", "hoops", "boxes"], "The goals are metal baskets."),
+    F("What are the goals shaped like?", "baskets", ["nets", "hoops", "boxes"], "The goals in underwater rugby are metal baskets placed on the pool floor."),
     F("How many players per team are underwater at once?", "six", ["four", "eleven", "fifteen"], "Each team has six in the water at once."),
   ]),
 ];

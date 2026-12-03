@@ -20,7 +20,7 @@ export default [
   T('day-lewis', 'Daniel Day-Lewis', [
     F("How many Best Actor Oscars has Daniel Day-Lewis won?", "three", ["one", "two", "four"], "Daniel Day-Lewis has won three Best Actor Oscars."),
     F("Which president did Day-Lewis play in 2012?", "Abraham Lincoln", ["George Washington", "Thomas Jefferson", "JFK"], "Daniel Day-Lewis played President Abraham Lincoln in Steven Spielberg’s 2012 film Lincoln."),
-    F("Which oil-man film says I drink your milkshake?", "There Will Be Blood", ["Giant", "Chinatown", "No Country"], "The line comes from There Will Be Blood."),
+    F("Which oil-man film says I drink your milkshake?", "There Will Be Blood", ["Giant", "Chinatown", "No Country"], "The oilman Daniel Plainview says I drink your milkshake in There Will Be Blood."),
     F("Which acting method is Day-Lewis known for?", "method acting", ["improv", "mime", "puppetry"], "Daniel Day-Lewis is known for method acting."),
     F("Which film had him paint and write with only his left foot?", "My Left Foot", ["The Boxer", "In the Name of the Father", "Phantom Thread"], "In My Left Foot, Daniel Day-Lewis plays Christy Brown, who learns to paint and write with his left foot."),
     F("Which fashion designer did he play in Phantom Thread?", "Reynolds Woodcock", ["Christian Dior", "Coco Chanel", "Yves Saint Laurent"], "Daniel Day-Lewis played Reynolds Woodcock."),
@@ -47,7 +47,7 @@ export default [
     F("Which actor played the reporter Joe?", "Gregory Peck", ["Cary Grant", "James Stewart", "William Holden"], "Gregory Peck played the reporter Joe."),
     F("Which Roman stone face bites liars' hands in the film?", "Mouth of Truth", ["Trevi Fountain", "Spanish Steps", "Colosseum"], "Roman Holiday visit the Mouth of Truth."),
     F("What vehicle do they ride through Rome?", "a Vespa", ["a horse", "a bus", "a bicycle"], "Roman Holiday ride a Vespa."),
-    F("Which blacklisted writer secretly wrote Roman Holiday?", "Dalton Trumbo", ["Ring Lardner", "Ben Hecht", "Billy Wilder"], "Dalton Trumbo wrote it under another name."),
+    F("Which blacklisted writer secretly wrote Roman Holiday?", "Dalton Trumbo", ["Ring Lardner", "Ben Hecht", "Billy Wilder"], "Dalton Trumbo was blacklisted when he wrote the story for Roman Holiday, which was initially credited to a front."),
   ]),
   T('movie-trailers', 'Movie Trailers', [
     F("Why are they called trailers?", "shown after the film", ["shown on trucks", "followed actors", "very long"], "Movie Trailers were first shown after the film, trailing it."),

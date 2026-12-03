@@ -152,7 +152,7 @@ const BOOKS = [
     ['What color do the handmaids wear in The Handmaid’s Tale?', 'red', ['blue', 'green', 'white'], 'In The Handmaid’s Tale, the handmaids wear red.']],
   ['animalfarm', 'Animal Farm', 'George Orwell', 1945, ['pig who seizes power in', 'Napoleon'], null,
     ['Which hardworking horse is sent away in Animal Farm?', 'Boxer', ['Clover', 'Mollie', 'Benjamin'], 'In Animal Farm, the hardworking horse Boxer is sent away.'],
-    ['What was the farm called before the animals took over in Animal Farm?', 'Manor Farm', ['Sunnybrook Farm', 'Willow Farm', 'Green Acres'], 'Before the revolt in Animal Farm, it was called Manor Farm.'],
+    ['What was the farm called before the animals took over in Animal Farm?', 'Manor Farm', ['Sunnybrook Farm', 'Willow Farm', 'Green Acres'], 'In Animal Farm by George Orwell, the property is called Manor Farm before the animals revolt.'],
     ['Which pig is chased off the farm by dogs in Animal Farm?', 'Snowball', ['Squealer', 'Old Major', 'Minimus'], 'In Animal Farm, Snowball is chased off the farm by dogs.']],
   ['scarlet', 'A Study in Scarlet', 'Arthur Conan Doyle', 1887, ['detective in', 'Sherlock Holmes'], 'Scotland',
     ['Who narrates A Study in Scarlet?', 'Dr. John Watson', ['Inspector Lestrade', 'Mrs. Hudson', 'Mycroft'], 'A Study in Scarlet is narrated by Dr. John Watson.'],

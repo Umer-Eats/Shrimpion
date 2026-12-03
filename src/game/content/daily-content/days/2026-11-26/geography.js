@@ -12,7 +12,7 @@ export default [
   T('irrawaddy', 'The Irrawaddy', [
     F("Which country does the Irrawaddy flow through?", "Myanmar", ["Thailand", "Laos", "Cambodia"], "The Irrawaddy flows through Myanmar."),
     F("Which dolphin is named after the river?", "Irrawaddy dolphin", ["river dolphin", "pink dolphin", "Ganges dolphin"], "The Irrawaddy dolphin takes its name from Myanmar’s Irrawaddy River."),
-    F("Which ancient city of temples sits on the river?", "Bagan", ["Angkor", "Ayutthaya", "Luang Prabang"], "Bagan sits on the river."),
+    F("Which ancient city of temples sits on the river?", "Bagan", ["Angkor", "Ayutthaya", "Luang Prabang"], "The temple city of Bagan stands beside the Irrawaddy River in Myanmar."),
     F("Which old royal city on the river did Kipling write about?", "Mandalay", ["Yangon", "Naypyidaw", "Pegu"], "Kipling wrote about Mandalay."),
     F("Which sea does the Irrawaddy empty into?", "Andaman Sea", ["South China Sea", "Red Sea", "Java Sea"], "The Irrawaddy empties into the Andaman Sea."),
     F("How do fishermen work with Irrawaddy dolphins?", "dolphins herd fish", ["dolphins pull boats", "dolphins guard nets", "they don't"], "The dolphins herd fish into nets."),

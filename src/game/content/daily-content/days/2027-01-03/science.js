@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jaheatchanges", "How Substances Change State", "phase change", [
+    ["melting","turns a solid into a liquid","The process of melting"],
+    ["freezing","turns a liquid into a solid","The process of freezing"],
+    ["evaporation","turns liquid at a surface into vapor without requiring the whole liquid to boil","The process of evaporation"],
+    ["condensation","turns gas into liquid, as when water droplets form on a cold surface","The process of condensation"],
+    ["sublimation","takes a substance directly from solid to gas, as happens with dry ice","The process of sublimation"],
+    ["deposition","takes a substance directly from gas to solid, as happens when frost forms","The process of deposition"],
+  ]),
+  family("jaopticalphenomena", "What Light Does at Boundaries", "optical process", [
+    ["reflection","sends light back from a surface rather than transmitting it onward","The process of reflection"],
+    ["refraction","bends a light ray when its speed changes at a boundary","The process of refraction"],
+    ["dispersion","separates light by wavelength, as a prism separates white light into colors","The process of dispersion"],
+    ["diffraction","causes light to spread when it passes through a narrow opening","The process of diffraction"],
+    ["interference","produces a pattern when light waves combine and reinforce or cancel one another","The process of interference"],
+    ["scattering","redirects light in many directions and helps make the daytime sky blue","The process of scattering"],
+  ]),
+  family("jabirdfield", "Bird Adaptations and What They Do", "adaptation", [
+    ["webbed feet","help a duck push water backward while swimming","A duck's webbed feet"],
+    ["zygodactyl toes","place two toes forward and two backward to improve grip in many climbing birds","The arrangement of zygodactyl toes"],
+    ["hooked bill","helps many raptors tear food into pieces","A hooked bill"],
+    ["lamellae","help flamingos strain food particles from water","The lamellae in a flamingo's bill"],
+    ["pectinate claw","has comb-like teeth used in grooming by certain birds","A pectinate claw"],
+    ["uropygial gland","produces an oily secretion that many birds spread over their feathers","A bird's uropygial gland"],
+  ]),
+  family("jaecosystempartners", "Ways Species Interact", "ecological relationship", [
+    ["mutualism","benefits both species involved","An example of mutualism"],
+    ["commensalism","benefits one species while the other is neither noticeably helped nor harmed","An example of commensalism"],
+    ["parasitism","benefits an organism at a host's expense without necessarily killing the host","An example of parasitism"],
+    ["predation","occurs when one organism kills another for food","An example of predation"],
+    ["competition","occurs when organisms need the same limited resource","An example of competition"],
+    ["amensalism","harms one species without measurably affecting the other","An example of amensalism"],
+  ]),
+  family("jalunarmissions", "Robotic Lunar Missions and Milestones", "lunar mission", [
+    ["Luna 2","became the first human-built object to reach the Moon when it impacted the surface in 1959"],
+    ["Luna 3","sent back the first photographs of the Moon's far side"],
+    ["Luna 9","made the first successful soft landing on the Moon"],
+    ["Luna 16","returned a sample from the Moon to Earth without carrying a crew"],
+    ["Surveyor 1","became the first American spacecraft to make a successful soft landing on the Moon"],
+    ["Chang'e 4","made the first soft landing on the Moon's far side"],
+  ]),
+  family("japlantstructures", "Plant Tissues and Their Roles", "plant tissue", [
+    ["xylem","moves water and minerals from roots through a vascular plant","The tissue xylem"],
+    ["phloem","carries sugars from their sources to other parts of a vascular plant","The tissue phloem"],
+    ["epidermis","forms the outer covering of many young plant organs","The tissue epidermis"],
+    ["vascular cambium","produces new water- and food-conducting tissue during secondary growth","The vascular cambium"],
+    ["collenchyma","provides flexible support in many growing plant stems","The tissue collenchyma"],
+    ["sclerenchyma","provides rigid support through cells with thickened secondary walls","The tissue sclerenchyma"],
+  ]),
+  family("jasensormeasurements", "Physics Instruments and What They Measure", "instrument", [
+    ["ammeter","measures electric current through part of a circuit","An ammeter"],
+    ["voltmeter","measures electric potential difference between two points","A voltmeter"],
+    ["spectrometer","measures the distribution of radiation by wavelength or another spectral property","A spectrometer"],
+    ["calorimeter","measures heat transferred in a process","A calorimeter"],
+    ["interferometer","compares wave phases or path lengths using patterns formed by overlapping waves","An interferometer"],
+    ["accelerometer","measures acceleration rather than steady speed","An accelerometer"],
+  ]),
+];

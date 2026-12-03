@@ -16,7 +16,7 @@ export default [
     F("What is done to kabusecha bushes for a week or two before harvest?", "shaded", ["pruned", "flooded", "smoked"], "Kabusecha bushes are shaded for a week or two before harvest."),
     F("Kabusecha falls between which two teas in shading time and flavor?", "sencha and gyokuro", ["matcha and hojicha", "bancha and kukicha", "genmaicha and sencha"], "Kabusecha falls between sencha and gyokuro in shading time and flavor."),
     F("What does kabuse mean in Japanese?", "covered", ["steamed", "rolled", "young"], "Kabuse means covered, describing the shade cloth over the bushes."),
-    F("Shading boosts which amino acid behind tea's savory umami taste?", "L-theanine", ["L-tyrosine", "glutamine", "caffeine"], "Shading boosts L-theanine, the amino acid behind the tea's savory umami."),
+    F("Shading boosts which amino acid behind tea's savory umami taste?", "L-theanine", ["L-tyrosine", "glutamine", "caffeine"], "Shading the leaves used for kabusecha helps preserve L-theanine, an amino acid that contributes to the tea's savory umami flavor."),
     F("Which Japanese prefecture, home of Ise tea, produces the most kabusecha?", "Mie", ["Shizuoka", "Kagoshima", "Kyoto"], "Mie Prefecture, home of Ise tea, is Japan's leading producer of kabusecha."),
   ]),
   T('sen-no-rikyu', 'Sen no Rikyū', [

@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jagraphmoves", "Graph Transformations and What They Preserve", "graph transformation", [
+    ["translation","moves every point the same distance in the same direction","A translation"],
+    ["rotation","turns every point around a fixed center by the same angle","A rotation"],
+    ["reflection","mirrors points across a line while preserving distances","A reflection"],
+    ["dilation","multiplies distances from a center by a constant factor","A dilation"],
+    ["shear","moves points parallel to a fixed line by amounts that depend on their distance from that line","A shear"],
+    ["projection","maps points onto a lower-dimensional line or plane","A projection"],
+  ]),
+  family("jamathfunctiontypes", "Function Families by Their Equations", "function family", [
+    ["constant function","assigns the same output to every input in its domain","A constant function"],
+    ["linear function","has the form y = mx + b in elementary algebra","A linear function"],
+    ["quadratic function","has a highest variable power of two and a parabolic graph","A quadratic function"],
+    ["reciprocal function","has the basic rule y = 1/x and is undefined at zero","A reciprocal function"],
+    ["exponential function","puts the variable in the exponent, as in y = 2 raised to x","An exponential function"],
+    ["logarithmic function","returns the exponent needed to produce the input from a fixed base","A logarithmic function"],
+  ]),
+  family("jamathaverage", "Statistics That Summarize a Dataset", "statistic", [
+    ["arithmetic mean","divides a sum of values by the number of values","The arithmetic mean"],
+    ["median","uses the central value or average of the central pair after sorting a dataset","The median"],
+    ["mode","identifies a value that occurs most often","The mode"],
+    ["range","subtracts the smallest value from the largest value","The range"],
+    ["interquartile range","measures the width of the middle half of ordered data","The interquartile range"],
+    ["geometric mean","takes the nth root of the product of n positive values","The geometric mean"],
+  ]),
+  family("jamathangle", "Angles by Their Openings and Relationships", "angle", [
+    ["acute angle","measures more than zero but less than ninety degrees","An acute angle"],
+    ["right angle","measures exactly ninety degrees","A right angle"],
+    ["obtuse angle","measures more than ninety but less than one hundred eighty degrees","An obtuse angle"],
+    ["straight angle","measures one hundred eighty degrees","A straight angle"],
+    ["reflex angle","measures more than one hundred eighty but less than three hundred sixty degrees","A reflex angle"],
+    ["full angle","measures three hundred sixty degrees and represents one complete turn","A full angle"],
+  ]),
+  family("jamathconics", "Conic Sections and Their Geometry", "curve", [
+    ["circle","has every point at the same distance from a fixed center","A circle"],
+    ["ellipse","has a constant sum of distances from two fixed foci","An ellipse"],
+    ["parabola","consists of points equidistant from a focus and a directrix","A parabola"],
+    ["hyperbola","has a constant absolute difference of distances from two fixed foci","A hyperbola"],
+    ["intersecting lines","can occur when a plane cuts both halves of a double cone through the apex","A pair of intersecting lines"],
+    ["single point","can result when a cutting plane touches a double cone only at its apex","A single point"],
+  ]),
+  family("jamathsequences", "Sequences Defined by Their Patterns", "sequence", [
+    ["arithmetic sequence","adds a fixed difference to get from one term to the next","An arithmetic sequence"],
+    ["geometric sequence","multiplies each term by a fixed ratio to produce the next","A geometric sequence"],
+    ["Fibonacci sequence","adds the previous two terms to obtain the next after its initial terms","The Fibonacci sequence"],
+    ["triangular sequence","counts dots in triangles with row lengths from one up to the row number","The triangular sequence"],
+    ["square sequence","lists the squares of successive nonnegative integers","The square sequence"],
+    ["look-and-say sequence","forms the next term by reading runs of identical digits aloud","A look-and-say sequence"],
+  ]),
+  family("jamathsolidfeatures", "Solids Recognized by Their Cross Sections", "solid", [
+    ["sphere","has circular plane cross sections whenever the plane cuts through its interior","A sphere"],
+    ["cylinder","can be formed by extending a circle along a perpendicular axis","A circular cylinder"],
+    ["cone","narrows from a circular base to a single apex","A circular cone"],
+    ["triangular prism","has two triangular faces joined by three parallelograms","A triangular prism"],
+    ["square pyramid","has a square base and four triangular faces meeting at a point","A square pyramid"],
+    ["torus","resembles a doughnut and can be swept out by rotating a circle around an external axis","A torus"],
+  ]),
+];

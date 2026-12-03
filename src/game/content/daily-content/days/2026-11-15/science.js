@@ -15,7 +15,7 @@ export default [
     F("Which disease is treated with insulin?", "diabetes", ["asthma", "flu", "malaria"], "Insulin treats diabetes."),
     F("In which pancreas cells is insulin made?", "islets of Langerhans", ["red blood cells", "neurons", "hair cells"], "Insulin is made in the islets of Langerhans."),
     F("What does insulin control in the blood?", "sugar", ["salt", "iron", "oxygen"], "Insulin controls blood sugar."),
-    F("Which two scientists discovered insulin in 1921?", "Banting and Best", ["Watson and Crick", "Curie and Becquerel", "Lister and Koch"], "Banting and Best discovered it in 1921."),
+    F("Which two scientists discovered insulin in 1921?", "Banting and Best", ["Watson and Crick", "Curie and Becquerel", "Lister and Koch"], "Banting and Best helped discover insulin in 1921."),
     F("In which country was insulin discovered?", "Canada", ["USA", "UK", "Germany"], "Insulin was discovered in Canada."),
     F("For how much did the discoverers sell the patent?", "one dollar", ["a million", "nothing", "a thousand"], "Insulin sold the patent for one dollar each."),
   ]),

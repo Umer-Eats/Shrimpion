@@ -39,7 +39,7 @@ export default [
     F("What does the Haber process make?", "ammonia", ["sugar", "steel", "plastic"], "The Haber Process makes ammonia."),
     F("Which two gases does it combine?", "nitrogen and hydrogen", ["oxygen and carbon", "helium and neon", "chlorine and sodium"], "The Haber Process combines nitrogen and hydrogen."),
     F("What is ammonia mainly used for?", "fertilizer", ["fuel", "paint", "glass"], "Ammonia is used for fertilizer."),
-    F("Which German chemist invented the process?", "Fritz Haber", ["Carl Bosch", "Robert Bunsen", "Otto Hahn"], "Fritz Haber invented the process."),
+    F("Which German chemist invented the process?", "Fritz Haber", ["Carl Bosch", "Robert Bunsen", "Otto Hahn"], "The German chemist Fritz Haber developed the ammonia synthesis method that became the Haber process."),
     F("About how many people does Haber fertilizer help feed?", "half of humanity", ["a tenth", "a million", "everyone"], "The Haber Process helps feed half of humanity."),
     F("Which dark weapon did Haber also develop?", "poison gas", ["the tank", "the bomb", "the rifle"], "Fritz Haber also developed poison gas."),
   ]),

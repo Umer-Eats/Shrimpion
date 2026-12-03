@@ -45,7 +45,7 @@ export default [
     F("Which sea animal may have inspired mermaid sightings?", "manatee", ["seal", "dolphin", "octopus"], "The manatee is one marine animal that may have inspired historical mermaid sightings."),
     F("Which explorer reported seeing mermaids in 1493?", "Christopher Columbus", ["Vasco da Gama", "Magellan", "Marco Polo"], "In 1493, Christopher Columbus recorded seeing creatures he described as mermaids, probably manatees."),
     F("Who wrote The Little Mermaid?", "Hans Christian Andersen", ["the Brothers Grimm", "Charles Perrault", "Aesop"], "Hans Christian Andersen wrote The Little Mermaid."),
-    F("Which city has a Little Mermaid statue?", "Copenhagen", ["Oslo", "Stockholm", "Helsinki"], "Copenhagen has the statue."),
+    F("Which city has a Little Mermaid statue?", "Copenhagen", ["Oslo", "Stockholm", "Helsinki"], "The Little Mermaid statue sits on the waterfront in Copenhagen."),
     F("Which Greek creatures lured sailors with song?", "Sirens", ["Harpies", "Gorgons", "Nymphs"], "The Sirens lured sailors."),
     F("Which giant Norse sea monster sank ships?", "Kraken", ["Leviathan", "Jörmungandr", "Nessie"], "The Kraken sank ships."),
   ]),

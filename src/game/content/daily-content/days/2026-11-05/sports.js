@@ -19,11 +19,11 @@ export default [
   ]),
   T('americas-cup', "The America's Cup", [
     F("What kind of race is the America's Cup?", "sailing", ["rowing", "swimming", "powerboat"], "The America's Cup is the most famous trophy in sailing."),
-    F("What was the name of the yacht that first won the Cup in 1851?", "America", ["Britannia", "Endeavour", "Columbia"], "The yacht America first won the trophy in 1851, giving the Cup its name."),
+    F("What was the name of the yacht that first won the Cup in 1851?", "America", ["Britannia", "Endeavour", "Columbia"], "The yacht America won the 1851 race around the Isle of Wight and gave its name to the sailing trophy."),
     F("Which country ended the US winning streak in 1983?", "Australia", ["New Zealand", "Britain", "Italy"], "Australia II ended the US streak in 1983."),
     F("How long did the US hold the Cup before 1983?", "132 years", ["50 years", "75 years", "200 years"], "The United States held the America’s Cup for 132 years before losing it in 1983."),
     F("What special keel helped Australia II win?", "a winged keel", ["a twin keel", "no keel", "a lifting keel"], "Australia II's secret weapon was a winged keel."),
-    F("What is the America's Cup trophy nicknamed?", "the Auld Mug", ["the Silver Bowl", "the Old Jug", "the Big Pot"], "Sailors nickname the trophy the Auld Mug."),
+    F("What is the America's Cup trophy nicknamed?", "the Auld Mug", ["the Silver Bowl", "the Old Jug", "the Big Pot"], "Sailors nickname the America's Cup sailing trophy the Auld Mug."),
   ]),
   T('surfing', 'Surfing', [
     F("Where did surfing begin?", "Polynesia", ["California", "Australia", "Portugal"], "Surfing began in Polynesia and flourished in Hawaii."),

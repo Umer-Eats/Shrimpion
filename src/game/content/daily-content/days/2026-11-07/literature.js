@@ -7,7 +7,7 @@ export default [
     F("Who wrote Paradise Lost?", "John Milton", ["John Donne", "Edmund Spenser", "Andrew Marvell"], "John Milton wrote Paradise Lost."),
     F("Which Bible story does Paradise Lost retell?", "Adam and Eve", ["Noah's Ark", "Moses", "David and Goliath"], "Paradise Lost retells the story of Adam and Eve."),
     F("Which fallen angel is the poem's most famous character?", "Satan", ["Michael", "Gabriel", "Raphael"], "The fallen angel Satan is the most famous character."),
-    F("What disability did Milton have while writing it?", "blindness", ["deafness", "a lost arm", "a stutter"], "Due to blindness, Milton dictated the poem."),
+    F("What disability did Milton have while writing it?", "blindness", ["deafness", "a lost arm", "a stutter"], "John Milton dictated Paradise Lost because of his blindness."),
     F("What does Satan say is better than serving in Heaven?", "to reign in Hell", ["to rule Earth", "to sleep", "to fly"], "Satan says it is better to reign in Hell than serve in Heaven."),
     F("What is the poem's verse form, unrhymed lines of ten syllables, called?", "blank verse", ["free verse", "couplets", "sonnets"], "Paradise Lost is written in blank verse."),
   ]),

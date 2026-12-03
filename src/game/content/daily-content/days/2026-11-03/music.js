@@ -15,7 +15,7 @@ export default [
     F("How was the name ABBA formed?", "members' initials", ["a Swedish word", "a fish brand", "a city name"], "ABBA comes from the members' initials: Agnetha, Björn, Benny and Anni-Frid."),
     F("Which stage musical is built around ABBA songs?", "Mamma Mia!", ["Chess", "Waterloo!", "Thank You for the Music"], "The musical Mamma Mia! is built around ABBA songs."),
     F("Which 2022 virtual concert features digital ABBA avatars?", "ABBA Voyage", ["ABBA Gold", "ABBA Live", "ABBAtars"], "ABBA Voyage opened in London in 2022, featuring digital avatars of the band."),
-    F("Which canned fish company shared the ABBA name in Sweden?", "Abba Seafood", ["Ikea Fish", "Bonnier Fisk", "Göteborg Can"], "The band had to ask the canned fish company Abba Seafood for permission to use the name."),
+    F("Which canned fish company shared the ABBA name in Sweden?", "Abba Seafood", ["Ikea Fish", "Bonnier Fisk", "Göteborg Can"], "The Swedish pop group ABBA sought permission to use its name from Abba Seafood, a Swedish canned fish company."),
   ]),
   T('ukulele', 'The Ukulele', [
     F("How many strings does a standard ukulele have?", "four", ["three", "five", "six"], "A standard ukulele has four strings."),

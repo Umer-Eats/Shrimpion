@@ -5,7 +5,7 @@ export default [
   ...lib('literature', 'warpeace'),
   T('canterbury-tales', 'The Canterbury Tales', [
     F("Who wrote The Canterbury Tales?", "Geoffrey Chaucer", ["William Langland", "John Gower", "Thomas Malory"], "Geoffrey Chaucer wrote The Canterbury Tales."),
-    F("Where are the pilgrims traveling to?", "Canterbury", ["London", "Rome", "York"], "The pilgrims are traveling to the shrine at Canterbury."),
+    F("Where are Chaucer's pilgrims traveling to?", "Canterbury", ["London", "Rome", "York"], "Chaucer's pilgrims travel to the shrine of Thomas Becket at Canterbury."),
     F("What do the pilgrims do to pass the time?", "tell stories", ["sing songs", "play chess", "pray"], "The pilgrims tell stories in a contest."),
     F("Which pilgrim has had five husbands?", "the Wife of Bath", ["the Prioress", "the Nun", "the Miller"], "Chaucer's pilgrim the Wife of Bath has had five husbands."),
     F("In which inn do the pilgrims gather?", "the Tabard", ["the George", "the Swan", "the White Hart"], "The pilgrims gather at the Tabard Inn in Southwark."),
@@ -21,7 +21,7 @@ export default [
   ]),
   T('the-tempest', 'The Tempest', [
     F("Who wrote The Tempest?", "Shakespeare", ["Marlowe", "Webster", "Jonson"], "Shakespeare wrote The Tempest."),
-    F("Which magician rules the island?", "Prospero", ["Merlin", "Oberon", "Faustus"], "The magician Prospero rules the island."),
+    F("Which magician rules the island?", "Prospero", ["Merlin", "Oberon", "Faustus"], "In Shakespeare's The Tempest, the magician Prospero rules the island where the shipwrecked passengers come ashore."),
     F("Who is Prospero's daughter?", "Miranda", ["Juliet", "Viola", "Rosalind"], "Prospero's daughter is Miranda."),
     F("Which spirit serves Prospero?", "Ariel", ["Puck", "Caliban", "Banquo"], "The spirit Ariel serves Prospero."),
     F("Which line about a brave new world comes from The Tempest?", "O brave new world", ["All the world's a stage", "To be or not to be", "Now is the winter"], "Miranda says O brave new world, that has such people in't!"),
@@ -46,7 +46,7 @@ export default [
   T('winnie-the-pooh', 'Winnie-the-Pooh', [
     F("Who wrote Winnie-the-Pooh?", "A. A. Milne", ["Kenneth Grahame", "Beatrix Potter", "Lewis Carroll"], "A. A. Milne wrote Winnie-the-Pooh."),
     F("What does Pooh love to eat?", "honey", ["jam", "berries", "cake"], "Winnie-the-Pooh loves honey."),
-    F("What is the boy in the stories called?", "Christopher Robin", ["Peter", "Tom", "Robin Hood"], "The boy in the stories is Christopher Robin."),
+    F("What is the boy in the stories called?", "Christopher Robin", ["Peter", "Tom", "Robin Hood"], "The boy who visits the Hundred Acre Wood in the Winnie-the-Pooh stories is Christopher Robin."),
     F("Which gloomy donkey loses his tail?", "Eeyore", ["Piglet", "Tigger", "Rabbit"], "The gloomy donkey Eeyore loses his tail."),
     F("Which forest do the characters live in?", "Hundred Acre Wood", ["Sherwood Forest", "Wild Wood", "Dark Wood"], "The characters live in the Hundred Acre Wood."),
     F("Which Canadian bear at London Zoo inspired Pooh's name?", "Winnipeg", ["Toronto", "Calgary", "Ottawa"], "Pooh was named after Winnipeg, a black bear at London Zoo."),

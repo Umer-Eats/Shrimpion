@@ -14,7 +14,7 @@ export default [
     F("Which sport do many Beach Boys songs celebrate?", "surfing", ["skiing", "golf", "tennis"], "Many of their songs celebrate surfing."),
     F("Which Beach Boys album from 1966 is a classic?", "Pet Sounds", ["Surfin' Safari", "Smiley Smile", "Holland"], "Pet Sounds is a classic 1966 album."),
     F("Which Beach Boys song is a pocket symphony?", "Good Vibrations", ["Surfin' USA", "Kokomo", "Barbara Ann"], "The Beach Boys song Good Vibrations was called a pocket symphony."),
-    F("Who was the Beach Boys' musical genius?", "Brian Wilson", ["Mike Love", "Al Jardine", "Bruce Johnston"], "Brian Wilson was the band's musical genius."),
+    F("Who was the Beach Boys' musical genius?", "Brian Wilson", ["Mike Love", "Al Jardine", "Bruce Johnston"], "Brian Wilson was the Beach Boys' principal songwriter and producer during their early years."),
     F("Which electronic instrument features in Good Vibrations?", "Electro-Theremin", ["Moog", "Mellotron", "Clavinet"], "An Electro-Theremin features in Good Vibrations."),
   ]),
   T('oboe', 'The Oboe', [

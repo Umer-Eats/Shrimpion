@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jateawareworld", "Tea Vessels Around the World", "tea vessel", [
+    ["gaiwan","uses a bowl, lid, and saucer to steep and decant tea","A gaiwan"],
+    ["kyusu","often has a side handle and is used to brew Japanese loose-leaf tea","A kyusu"],
+    ["samovar","holds hot water for diluting tea concentrate in Russian tea service","A samovar"],
+    ["çaydanlık","stacks a kettle of water below a pot of strong tea in Turkish tea service","A çaydanlık"],
+    ["yixing pot","uses unglazed clay from a pottery tradition in Jiangsu, China","A yixing pot"],
+    ["tetsubin","is a Japanese cast-iron kettle traditionally used to heat water","A tetsubin"],
+  ]),
+  family("jasteepingtools", "Tools Used to Prepare Tea", "tool", [
+    ["infuser basket","keeps loose leaves together as they expand in hot water","An infuser basket"],
+    ["tea strainer","catches loose leaves as brewed tea is poured into a cup","A tea strainer"],
+    ["fairness pitcher","receives an entire steep before the tea is divided into cups","A fairness pitcher"],
+    ["tea tray","catches water and spills during gongfu tea service","A tea tray"],
+    ["tea caddy","stores dry tea leaves before brewing","A tea caddy"],
+    ["kettle","heats the water that will be poured over tea leaves","A kettle"],
+  ]),
+  family("jajapaneseimplements", "Japanese Matcha Implements", "Japanese tea implement", [
+    ["chasen","whisks powdered matcha with hot water","A chasen"],
+    ["chashaku","scoops a small measure of powdered matcha","A chashaku"],
+    ["chawan","holds the matcha while it is whisked and drunk","A chawan"],
+    ["natsume","stores powdered matcha for thin tea in Japanese tea ceremony","A natsume"],
+    ["hishaku","ladles hot or cold water during Japanese tea ceremony","A hishaku"],
+    ["chakin","wipes the tea bowl during Japanese tea ceremony","A chakin"],
+  ]),
+  family("jateaprocess", "From Fresh Leaf to Dry Tea", "tea-processing step", [
+    ["plucking","removes leaves and buds from the tea plant for processing","The step called plucking"],
+    ["withering","reduces the moisture in freshly picked tea leaves before later processing","The step called withering"],
+    ["rolling","shapes tea leaves and can break their cells to release juices","The step called rolling"],
+    ["fixation","uses heat to inactivate the enzymes that drive tea-leaf oxidation","The step called fixation"],
+    ["drying","removes much of the remaining moisture after tea leaves are processed","The step called drying"],
+    ["sorting","separates finished tea leaves into fractions by size or quality","The step called sorting"],
+  ]),
+  family("jainfusionparts", "Plant Parts Used in Herbal Infusions", "plant part", [
+    ["hibiscus calyx","provides the deep red color and tart taste of roselle tea","The hibiscus calyx"],
+    ["chamomile flower","is traditionally infused whole or as a dried flower head","The chamomile flower"],
+    ["ginger rhizome","is sliced to make a warming, spicy infusion","The ginger rhizome"],
+    ["peppermint leaf","adds a cooling menthol aroma to a herbal infusion","The peppermint leaf"],
+    ["fennel fruit","is commonly sold as a seed and gives an infusion an anise-like aroma","The fennel fruit"],
+    ["Cinnamon bark","adds a sweet, woody aroma when simmered in water","Cinnamon bark"],
+  ]),
+  family("jacompressedshapes", "Shapes of Compressed Tea", "compressed-tea shape", [
+    ["cake","is pressed into a broad, flat disc","A tea cake"],
+    ["brick","is pressed into a roughly rectangular block","A tea brick"],
+    ["tuo cha","traditionally has a rounded top and a hollow underneath like a nest","A tuo cha"],
+    ["mini tuo","is made as a small nest-shaped portion for individual brewing","A mini tuo"],
+    ["mushroom tuo","is pressed with a wide rounded cap above a narrower stem","A mushroom tuo"],
+    ["Bamboo tube tea","takes its cylindrical shape from the vessel used to pack or roast it","Bamboo tube tea"],
+  ]),
+  family("jateaflavoradd", "Familiar Aromas in Flavored Tea", "flavoring", [
+    ["Jasmine","scents some green teas when fresh blossoms are layered with the leaves","Jasmine"],
+    ["Bergamot","gives Earl Grey its characteristic citrus aroma","Bergamot"],
+    ["Roasted rice","adds toasted grain notes to genmaicha","Roasted rice"],
+    ["Lotus","scents some Vietnamese teas using fragrant parts of the flower","Lotus"],
+    ["smoke","gives traditional smoked Lapsang Souchong a wood-fire aroma","Smoke"],
+    ["Osmanthus","adds an apricot-like floral aroma to some oolong teas","Osmanthus"],
+  ]),
+];

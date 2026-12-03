@@ -23,7 +23,7 @@ export default [
     F("What is Maverick's call sign partner called?", "Goose", ["Iceman", "Viper", "Hollywood"], "Tom Cruise’s partner was Goose."),
     F("Which skyscraper did Cruise climb in Ghost Protocol?", "Burj Khalifa", ["Empire State", "Shanghai Tower", "Taipei 101"], "Tom Cruise climbed the Burj Khalifa."),
     F("What does Cruise do in his films instead of using doubles?", "his own stunts", ["his own makeup", "his own scores", "his own editing"], "Tom Cruise does his own stunts."),
-    F("Which film has Cruise relive a battle day over and over?", "Edge of Tomorrow", ["Oblivion", "Minority Report", "Vanilla Sky"], "That is Edge of Tomorrow."),
+    F("Which film has Cruise relive a battle day over and over?", "Edge of Tomorrow", ["Oblivion", "Minority Report", "Vanilla Sky"], "In Edge of Tomorrow, Tom Cruise plays a soldier forced to relive the same day of battle."),
   ]),
   T('gremlins', 'Gremlins', [
     F("What kind of creature is Gizmo?", "a mogwai", ["a gremlin", "a gnome", "a goblin"], "Gizmo is a mogwai."),

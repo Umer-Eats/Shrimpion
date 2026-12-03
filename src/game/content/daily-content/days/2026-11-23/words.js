@@ -47,7 +47,7 @@ export default [
     F("Which meat patty is named after a German city?", "hamburger", ["frankfurter", "wiener", "bratwurst"], "Hamburg gave the hamburger."),
     F("Which long race is named after a Greek battle site?", "marathon", ["sprint", "derby", "relay"], "The battle site Marathon gave the marathon its name."),
     F("Which word for tight swimwear comes from a Pacific atoll?", "bikini", ["tankini", "speedo", "trunks"], "The atoll gave the bikini its name."),
-    F("Which cheese is named after a Dutch town?", "Gouda", ["Brie", "Feta", "Cheddar"], "The town of Gouda named the cheese."),
+    F("Which cheese is named after a Dutch town?", "Gouda", ["Brie", "Feta", "Cheddar"], "The cheese called Gouda takes its name from the Dutch town where it was traditionally traded."),
   ]),
   T('gemstone-names', 'Gemstone Names', [
     F("Which gem's name means not drunk in Greek?", "amethyst", ["ruby", "opal", "topaz"], "The amethyst was thought to prevent drunkenness."),

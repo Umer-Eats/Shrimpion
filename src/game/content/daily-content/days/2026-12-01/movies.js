@@ -4,7 +4,7 @@ export default [
   T('clockwork-orange', 'A Clockwork Orange', [
     F("Who directed A Clockwork Orange?", "Stanley Kubrick", ["Ridley Scott", "Ken Russell", "Nicolas Roeg"], "Stanley Kubrick adapted the 1962 novel."),
     F("Who wrote the novel A Clockwork Orange?", "Anthony Burgess", ["George Orwell", "Aldous Huxley", "Kingsley Amis"], "Anthony Burgess wrote the novel A Clockwork Orange."),
-    F("What is the gang leader's name?", "Alex", ["Dim", "Georgie", "Pete"], "The gang leader's name is Alex."),
+    F("What is the gang leader's name?", "Alex", ["Dim", "Georgie", "Pete"], "Alex leads the gang of droogs in A Clockwork Orange."),
     F("Which composer does Alex love?", "Beethoven", ["Mozart", "Bach", "Wagner"], "Alex loves Beethoven."),
     F("What slang language do the gang speak?", "Nadsat", ["Newspeak", "Klingon", "Cockney"], "The gang in A Clockwork Orange speak Nadsat."),
     F("Who withdrew the film from UK cinemas?", "Kubrick himself", ["the government", "the BBC", "the studio"], "The gang in A Clockwork Orange was withdrawn by Kubrick himself."),
@@ -12,18 +12,18 @@ export default [
   T('david-lynch', 'David Lynch', [
     F("Which TV series did David Lynch co-create?", "Twin Peaks", ["The X-Files", "Lost", "Fargo"], "David Lynch co-created Twin Peaks."),
     F("Which 1984 desert-planet epic did Lynch direct?", "Dune", ["Avatar", "Tron", "Krull"], "David Lynch directed the 1984 desert-planet epic Dune, which gained a cult following after disappointing at the box office."),
-    F("Which film is set in a mysterious Los Angeles road?", "Mulholland Drive", ["Sunset Boulevard", "Lost Highway", "Chinatown"], "That is Mulholland Drive."),
+    F("Which film is set in a mysterious Los Angeles road?", "Mulholland Drive", ["Sunset Boulevard", "Lost Highway", "Chinatown"], "David Lynch's Mulholland Drive takes its name from a road in the hills of Los Angeles."),
     F("Which Lynch film is about John Merrick?", "The Elephant Man", ["Eraserhead", "Blue Velvet", "Dune"], "David Lynch is The Elephant Man."),
     F("Which drink does Agent Cooper love?", "coffee", ["tea", "milk", "soda"], "Cooper loves damn fine coffee."),
     F("Which art did Lynch study before film?", "painting", ["sculpture", "music", "dance"], "David Lynch studied painting before film."),
   ]),
   T('bette-davis', 'Bette Davis', [
-    F("Which film says Fasten your seatbelts?", "All About Eve", ["Jezebel", "Now, Voyager", "Dark Victory"], "That line is from All About Eve."),
+    F("Which film says Fasten your seatbelts?", "All About Eve", ["Jezebel", "Now, Voyager", "Dark Victory"], "Bette Davis delivers the warning about buckling seatbelts in All About Eve."),
     F("Which 1981 Kim Carnes hit named the star?", "Bette Davis Eyes", ["Pretty Woman", "Lady in Red", "Brown Eyed Girl"], "Kim Carnes’s 1981 hit Bette Davis Eyes named the film star, who thanked Carnes for the song."),
     F("Who was Bette Davis's famous rival?", "Joan Crawford", ["Katharine Hepburn", "Greta Garbo", "Vivien Leigh"], "Bette Davis’ rival was Joan Crawford."),
     F("Which film paired Davis and Crawford as sisters?", "Baby Jane", ["Hush Hush", "Sisters", "Grey Gardens"], "Bette Davis and Joan Crawford starred in What Ever Happened to Baby Jane?"),
     F("How many Best Actress Oscars did Davis win?", "two", ["one", "three", "four"], "Bette Davis won two."),
-    F("Which TV series dramatized the Davis-Crawford feud?", "Feud", ["Hollywood", "Babylon", "The Rivals"], "The series was Feud."),
+    F("Which TV series dramatized the Davis-Crawford feud?", "Feud", ["Hollywood", "Babylon", "The Rivals"], "The series Feud dramatized the rivalry between Bette Davis and Joan Crawford."),
   ]),
   T('rear-window', 'Rear Window', [
     F("Who directed Rear Window?", "Alfred Hitchcock", ["Billy Wilder", "Orson Welles", "Fritz Lang"], "Alfred Hitchcock directed Rear Window."),
@@ -37,8 +37,8 @@ export default [
     F("Who is the Pumpkin King?", "Jack Skellington", ["Oogie Boogie", "Lock", "Dr. Finkelstein"], "The Pumpkin King is Jack Skellington."),
     F("Which town is Jack from?", "Halloween Town", ["Christmas Town", "Spooky Town", "Ghost Town"], "Jack is from Halloween Town."),
     F("Which rag doll loves Jack?", "Sally", ["Emily", "Coraline", "Wednesday"], "Sally loves Jack."),
-    F("Who directed The Nightmare Before Christmas?", "Henry Selick", ["Tim Burton", "Wes Anderson", "Travis Knight"], "Henry Selick directed it, not Tim Burton."),
-    F("Which ghost dog leads Jack's sleigh?", "Zero", ["Scraps", "Sparky", "Ghosty"], "The ghost dog is Zero."),
+    F("Who directed The Nightmare Before Christmas?", "Henry Selick", ["Tim Burton", "Wes Anderson", "Travis Knight"], "Henry Selick directed The Nightmare Before Christmas."),
+    F("Which ghost dog leads Jack's sleigh?", "Zero", ["Scraps", "Sparky", "Ghosty"], "Zero is the ghost dog who leads Jack Skellington's sleigh in The Nightmare Before Christmas."),
     F("What does Jack call Santa?", "Sandy Claws", ["Father Frost", "Saint Nick", "Mr. Claus"], "Jack calls him Sandy Claws."),
   ]),
   T('rashomon', 'Rashomon', [

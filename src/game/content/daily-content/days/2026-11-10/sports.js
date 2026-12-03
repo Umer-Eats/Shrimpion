@@ -5,7 +5,7 @@ export default [
     F("Which sport is the Ryder Cup played in?", "golf", ["tennis", "cricket", "polo"], "The Ryder Cup is played in golf."),
     F("Which two teams play the Ryder Cup?", "Europe and the USA", ["Asia and Europe", "UK and Ireland", "Australia and USA"], "Europe and the USA play the Ryder Cup."),
     F("How often is the Ryder Cup played?", "every two years", ["every year", "every four years", "every five years"], "The Ryder Cup is played every two years."),
-    F("Who donated the Ryder Cup trophy?", "Samuel Ryder", ["Bobby Jones", "Harry Vardon", "Walter Hagen"], "Samuel Ryder donated the trophy."),
+    F("Who donated the Ryder Cup trophy?", "Samuel Ryder", ["Bobby Jones", "Harry Vardon", "Walter Hagen"], "The English businessman Samuel Ryder donated the trophy for the Ryder Cup golf competition."),
     F("What business was Samuel Ryder in?", "seeds", ["steel", "shipping", "tea"], "Samuel Ryder sold seeds in penny packets."),
     F("What was Europe's 2012 comeback at Medinah called?", "Miracle at Medinah", ["Battle of Brookline", "War on the Shore", "Medinah Magic"], "Europe's 2012 comeback is the Miracle at Medinah."),
   ]),

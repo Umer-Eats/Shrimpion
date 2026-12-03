@@ -12,7 +12,7 @@ export default [
   T('brunelleschi-dome', "Brunelleschi's Dome", [
     F("Which city's cathedral has Brunelleschi's dome?", "Florence", ["Rome", "Pisa", "Siena"], "The Brunelleschi's Dome crowns the cathedral of Florence."),
     F("What material is the dome mostly built of?", "brick", ["marble", "concrete", "steel"], "The Brunelleschi's Dome is made of over four million bricks."),
-    F("What did Brunelleschi build the dome without?", "wooden centering", ["mortar", "ladders", "windows"], "Brunelleschi's Dome built it without wooden centering to hold it up."),
+    F("What did Brunelleschi build the dome without?", "wooden centering", ["mortar", "ladders", "windows"], "Filippo Brunelleschi designed the dome of Florence Cathedral to be built without wooden centering to hold it up."),
     F("What pattern did he lay the bricks in to lock them?", "herringbone", ["checkerboard", "spiral", "zigzag"], "Brunelleschi's Dome laid bricks in a herringbone pattern."),
     F("How many shells does the dome have?", "two", ["one", "three", "four"], "The Brunelleschi's Dome has two shells, inner and outer."),
     F("Which art technique is Brunelleschi also credited with?", "linear perspective", ["oil painting", "fresco", "chiaroscuro"], "Brunelleschi's Dome is credited with discovering linear perspective."),

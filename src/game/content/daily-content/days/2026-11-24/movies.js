@@ -5,7 +5,7 @@ export default [
     F("Who directed the 2023 film Barbie?", "Greta Gerwig", ["Sofia Coppola", "Olivia Wilde", "Kathryn Bigelow"], "Greta Gerwig directed the 2023 film Barbie."),
     F("Who played Barbie?", "Margot Robbie", ["Emma Stone", "Florence Pugh", "Anne Hathaway"], "Margot Robbie played Barbie."),
     F("Who played Ken?", "Ryan Gosling", ["Ryan Reynolds", "Chris Pine", "Zac Efron"], "Ryan Gosling played Ken."),
-    F("Which song did Ken sing in the film?", "I'm Just Ken", ["Barbie Girl", "Dance the Night", "What Was I Made For?"], "Ken sang I'm Just Ken in the film."),
+    F("Which song did Ken sing in the film?", "I'm Just Ken", ["Barbie Girl", "Dance the Night", "What Was I Made For?"], "Ken sings I'm Just Ken in the film Barbie."),
     F("Which film was Barbie released alongside in Barbenheimer?", "Oppenheimer", ["Dune", "Avatar", "Wonka"], "Barbie came out with Oppenheimer."),
     F("Which shade of pink ran short because of the film?", "Rosco fluorescent pink", ["hot pink", "baby pink", "salmon"], "Barbie used up Rosco fluorescent pink."),
   ]),

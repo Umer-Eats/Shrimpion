@@ -16,7 +16,7 @@ export default {
       F('What is Everest called in Nepal?', 'Sagarmatha', ['Chomolungma', 'Annapurna', 'Lhotse'],
         'In Nepal, Everest is called Sagarmatha.'),
       F('What do climbers call the region above 8,000 m?', 'death zone', ['dead air', 'sky floor', 'blue line'],
-        'Climbers call the region above 8,000 m the death zone because there isn’t enough oxygen to survive for long.'),
+        'On Mount Everest, climbers call the region above 8,000 m the death zone because there is too little oxygen for the body to sustain itself for long.'),
       F('George Everest, the mountain’s namesake, held which job?', 'surveyor', ['mountaineer', 'explorer', 'botanist'],
         'Everest is named after Sir George Everest, a British surveyor of India who never saw the peak.'),
     ]),

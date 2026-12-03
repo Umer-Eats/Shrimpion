@@ -26,11 +26,11 @@ export default [
     F("Which hand sign is a Hawaiian greeting?", "shaka", ["aloha", "hula", "lei"], "The Hawaiian greeting is the shaka."),
   ]),
   T('newspaper-words', 'Newspaper Words', [
-    F("What is the top news story called?", "the lead", ["the tail", "the fold", "the box"], "The top story is the lead."),
+    F("What is the top news story called?", "the lead", ["the tail", "the fold", "the box"], "In a newspaper, the lead is the most prominent news story."),
     F("What is a big exclusive story called?", "scoop", ["dish", "splash", "spill"], "A big exclusive story is called a scoop."),
     F("What is a story's headline line under the title called?", "subhead", ["byline", "dateline", "caption"], "A story's headline line under the title is called the subhead."),
-    F("What is the writer's name line called?", "byline", ["dateline", "headline", "tagline"], "The writer's name is the byline."),
-    F("What is the top half of a front page called?", "above the fold", ["the masthead", "the lede", "the banner"], "The top half is above the fold."),
+    F("What is the writer's name line called?", "byline", ["dateline", "headline", "tagline"], "The byline of a newspaper article identifies the writer."),
+    F("What is the top half of a front page called?", "above the fold", ["the masthead", "the lede", "the banner"], "In a folded newspaper, the top half of the front page is above the fold."),
     F("What is a newspaper's name at the top called?", "masthead", ["banner", "logo", "crest"], "A newspaper's name at the top is called the masthead."),
   ]),
   T('fashion-words', 'Fashion Words', [

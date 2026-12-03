@@ -37,7 +37,7 @@ export default [
   ]),
   T('oxygen-discovery', 'The Discovery of Oxygen', [
     F("Which English chemist reported oxygen in 1774?", "Joseph Priestley", ["Humphry Davy", "John Dalton", "Henry Cavendish"], "In 1774, English chemist Joseph Priestley isolated the gas now called oxygen by heating mercury oxide."),
-    F("What did Priestley call the gas?", "dephlogisticated air", ["fire air", "life gas", "pure air"], "Joseph Priestley called it dephlogisticated air."),
+    F("What did Priestley call the gas?", "dephlogisticated air", ["fire air", "life gas", "pure air"], "Joseph Priestley called the gas now known as oxygen dephlogisticated air."),
     F("Which Swedish chemist found oxygen even earlier?", "Carl Scheele", ["Anders Celsius", "Jöns Berzelius", "Alfred Nobel"], "Carl Scheele found it first."),
     F("Who named the gas oxygen?", "Antoine Lavoisier", ["Robert Boyle", "John Dalton", "Isaac Newton"], "The name came from Antoine Lavoisier in 1777."),
     F("What does oxygen mean in Greek?", "acid maker", ["life giver", "air former", "fire starter"], "Oxygen means acid maker in Greek."),

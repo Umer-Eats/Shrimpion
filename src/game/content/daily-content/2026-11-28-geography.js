@@ -46,7 +46,7 @@ export default [
     F("On which of New Zealand's two main islands is Auckland?", "North Island", ["South Island", "Stewart Island", "Waiheke Island"], "Auckland is on the upper North Island."),
     F("Which sea lies between New Zealand and Australia?", "Tasman Sea", ["Coral Sea", "Timor Sea", "Arafura Sea"], "The Tasman Sea separates New Zealand from southeastern Australia."),
     F("Which national park contains Milford Sound?", "Fiordland", ["Tongariro", "Abel Tasman", "Arthur's Pass"], "Milford Sound cuts into the mountains of Fiordland National Park."),
-    F("What is New Zealand's highest mountain called?", "Aoraki", ["Ruapehu", "Taranaki", "Aspiring"], "The country's highest mountain is Aoraki, also known as Mount Cook."),
+    F("What is New Zealand's highest mountain called?", "Aoraki", ["Ruapehu", "Taranaki", "Aspiring"], "New Zealand's highest mountain is Aoraki, also known as Mount Cook."),
     F("Which strait separates the North Island from the South Island?", "Cook Strait", ["Foveaux Strait", "Bass Strait", "Torres Strait"], "Cook Strait separates New Zealand's two largest islands."),
   ]),
   T('the-alps', 'The Alps', [

@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("japianorhythm", "Piano Styles and Their Rhythms", "piano style", [
+    ["ragtime","uses syncopation over a steady accompaniment and is associated with Scott Joplin","The piano style ragtime"],
+    ["stride","alternates left-hand bass notes and chords across a wide span of keys","The piano style stride"],
+    ["boogie-woogie","often places a repeating bass figure under right-hand blues phrases","The piano style boogie-woogie"],
+    ["honky-tonk","is associated with a bright, percussive upright-piano sound in saloons and dance halls","The piano style honky-tonk"],
+    ["barrelhouse","takes its name from drinking establishments and is associated with forceful blues playing","The piano style barrelhouse"],
+    ["harlem rent-party style","served social gatherings in which hosts raised money to pay their rent","The harlem rent-party style"],
+  ]),
+  family("jasongsplaces", "Songs Named for Places", "song", [
+    ["Waterloo","uses Napoleon's defeat as a metaphor in a song performed by ABBA","The song Waterloo"],
+    ["Galveston","is a Glen Campbell recording about a soldier longing for a Texas city","The song Galveston"],
+    ["Baker Street","is a Gerry Rafferty recording named after a London street and features a saxophone hook","The song Baker Street"],
+    ["Memphis, Tennessee","is a Chuck Berry song revealed to concern a father trying to reach his daughter","The song Memphis, Tennessee"],
+    ["Chelsea Morning","is a Joni Mitchell song named for a morning in her New York neighborhood","The song Chelsea Morning"],
+    ["Wichita Lineman","is a Jimmy Webb composition made famous by Glen Campbell","The song Wichita Lineman"],
+  ]),
+  family("japluckedstrings", "Plucked String Instruments by Tradition", "string instrument", [
+    ["koto","uses movable bridges and is associated with Japanese music","The koto"],
+    ["sitar","uses movable frets and sympathetic strings in North Indian classical music","The sitar"],
+    ["oud","has a pear-shaped body and a fretless neck in many Middle Eastern traditions","The oud"],
+    ["balalaika","has a triangular body and is associated with Russian music","The balalaika"],
+    ["charango","is a small Andean instrument commonly strung in five courses","The charango"],
+    ["guzheng","uses movable bridges and is a Chinese long zither often played with finger picks","The guzheng"],
+  ]),
+  family("jaorchestralroles", "People Who Make an Orchestra Work", "orchestra role", [
+    ["conductor","coordinates the ensemble's timing and interpretation through gestures","The conductor"],
+    ["concertmaster","leads the first violins and is a liaison between the players and conductor","The concertmaster"],
+    ["principal oboist","usually supplies the reference A for tuning before a concert","The principal oboist"],
+    ["music librarian","prepares and distributes sheet music for rehearsals and performances","The music librarian"],
+    ["section principal","leads the players in a particular instrumental section and often plays its solos","The section principal"],
+    ["orchestra contractor","engages musicians for ensembles or recording sessions","An orchestra contractor"],
+  ]),
+  family("jayearlysoul", "Soul Singers and Signature Recordings", "singer", [
+    ["Sam Cooke","recorded A Change Is Gonna Come"],
+    ["Otis Redding","recorded Try a Little Tenderness in a version that builds from ballad to climax"],
+    ["Wilson Pickett","recorded In the Midnight Hour with musicians associated with Stax"],
+    ["Etta James","recorded the ballad At Last for Chess's Argo label"],
+    ["Mavis Staples","sang lead on the Staple Singers' I'll Take You There"],
+    ["Irma Thomas","recorded a noted New Orleans version of Time Is on My Side"],
+  ]),
+  family("jajazzgroups", "Jazz Ensembles and Their Leaders", "jazz musician", [
+    ["Duke Ellington","led the orchestra that recorded Take the A Train as a signature piece"],
+    ["Count Basie","led the band associated with One O'Clock Jump"],
+    ["Benny Goodman","led a swing orchestra that performed at Carnegie Hall in 1938"],
+    ["Art Blakey","led the Jazz Messengers, a group associated with hard bop"],
+    ["Charles Mingus","led the group heard on the album Mingus Ah Um"],
+    ["Sun Ra","led an experimental ensemble known as the Arkestra"],
+  ]),
+  family("jabeattools", "Electronic Music Tools and Their Jobs", "music tool", [
+    ["sampler","records or loads sounds so they can be triggered again at different pitches","A sampler"],
+    ["drum machine","generates or plays drum sounds in programmed patterns","A drum machine"],
+    ["sequencer","stores a timed series of notes or control messages for playback","A sequencer"],
+    ["arpeggiator","automatically turns held notes into a repeating ordered pattern","An arpeggiator"],
+    ["vocoder","uses information from one sound, often speech, to shape another sound","A vocoder"],
+    ["ring modulator","combines signals to produce sum and difference frequencies","A ring modulator"],
+  ]),
+];

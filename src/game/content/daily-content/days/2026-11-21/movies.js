@@ -29,8 +29,8 @@ export default [
     F("Who directed Close Encounters of the Third Kind?", "Steven Spielberg", ["George Lucas", "Ridley Scott", "James Cameron"], "Steven Spielberg directed Close Encounters of the Third Kind, released in 1977."),
     F("How many notes is the famous alien greeting tune?", "five", ["three", "four", "seven"], "The alien tune has five notes."),
     F("Which Wyoming rock tower is the landing site?", "Devils Tower", ["Half Dome", "Ship Rock", "Monument Valley"], "Aliens land at Devils Tower."),
-    F("What does Roy sculpt from mashed potatoes?", "the mountain", ["a spaceship", "an alien", "his house"], "In Close Encounters of the Third Kind, Roy Neary models the mountain in potatoes."),
-    F("Which French director plays a scientist in the film?", "François Truffaut", ["Jean-Luc Godard", "Luc Besson", "Jacques Tati"], "François Truffaut plays the scientist."),
+    F("What does Roy sculpt from mashed potatoes in Close Encounters of the Third Kind?", "the mountain", ["a spaceship", "an alien", "his house"], "In Close Encounters of the Third Kind, Roy Neary shapes his mashed potatoes into the mountain known as Devils Tower."),
+    F("Which French director plays a scientist in the film?", "François Truffaut", ["Jean-Luc Godard", "Luc Besson", "Jacques Tati"], "French director François Truffaut plays scientist Claude Lacombe in Close Encounters of the Third Kind."),
     F("What does a close encounter of the third kind mean?", "seeing aliens", ["seeing a UFO", "finding evidence", "talking to aliens"], "A close encounter of the third kind means seeing aliens."),
   ]),
   T('ice-age', 'Ice Age', [

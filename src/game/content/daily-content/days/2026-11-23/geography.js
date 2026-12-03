@@ -12,14 +12,14 @@ export default [
   T('loire', 'The Loire', [
     F("Which country does the Loire flow through?", "France", ["Belgium", "Spain", "Switzerland"], "The Loire flows through France."),
     F("What is the Loire's rank among French rivers by length?", "longest", ["second", "third", "shortest"], "The Loire is France's longest river."),
-    F("What is the Loire Valley famous for?", "châteaux", ["skyscrapers", "glaciers", "volcanoes"], "The valley is famous for châteaux."),
+    F("What is the Loire Valley famous for?", "châteaux", ["skyscrapers", "glaciers", "volcanoes"], "The Loire Valley in France is famous for its châteaux."),
     F("Which château has a double-helix staircase?", "Chambord", ["Versailles", "Chenonceau", "Amboise"], "Chambord has a double-helix staircase."),
-    F("Which château spans the Cher river on arches?", "Chenonceau", ["Chambord", "Blois", "Villandry"], "Chenonceau spans the river."),
+    F("Which château spans the Cher river on arches?", "Chenonceau", ["Chambord", "Blois", "Villandry"], "The château at Chenonceau spans the Cher River on a series of arches."),
     F("Which artist died at Amboise in the Loire Valley?", "Leonardo da Vinci", ["Michelangelo", "Raphael", "Titian"], "Leonardo da Vinci died there in 1519."),
   ]),
   T('kathmandu', 'Kathmandu', [
     F("Which country's capital is Kathmandu?", "Nepal", ["Bhutan", "Tibet", "Bangladesh"], "Kathmandu is the capital of Nepal."),
-    F("Which stupa has painted eyes watching the city?", "Boudhanath", ["Shwedagon", "Borobudur", "Sanchi"], "Boudhanath's eyes watch the city."),
+    F("Which stupa has painted eyes watching the city?", "Boudhanath", ["Shwedagon", "Borobudur", "Sanchi"], "The painted eyes of Boudhanath stupa look out over Kathmandu."),
     F("What is Swayambhunath's nickname?", "Monkey Temple", ["Tiger Temple", "Golden Temple", "Lotus Temple"], "Kathmandu is called the Monkey Temple."),
     F("Which living girl goddess lives in Kathmandu?", "the Kumari", ["the Devi", "the Rani", "the Lama"], "Kathmandu is home to a living girl goddess known as the Kumari."),
     F("Which 2015 disaster damaged Kathmandu's temples?", "an earthquake", ["a flood", "a fire", "a cyclone"], "In 2015, an earthquake damaged temples and other historic buildings in Kathmandu."),

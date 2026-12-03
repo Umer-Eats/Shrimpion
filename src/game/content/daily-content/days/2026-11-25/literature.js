@@ -8,7 +8,7 @@ export default [
     F("Which language did Ngũgĩ switch to writing in?", "Gikuyu", ["Swahili", "French", "Zulu"], "Ngũgĩ wa Thiong'o switched to Gikuyu."),
     F("Which essay book argues for African languages?", "Decolonising the Mind", ["Things Fall Apart", "Petals of Blood", "Weep Not, Child"], "Ngũgĩ wa Thiong'o wrote Decolonising the Mind."),
     F("Which was Ngũgĩ's first novel?", "Weep Not, Child", ["Petals of Blood", "Wizard of the Crow", "The River Between"], "Ngũgĩ wa Thiong'o’s first was Weep Not, Child."),
-    F("Where did Ngũgĩ write a novel on toilet paper?", "in prison", ["on a ship", "in a hospital", "in exile"], "Ngũgĩ wa Thiong'o wrote it in prison."),
+    F("Where did Ngũgĩ write a novel on toilet paper?", "in prison", ["on a ship", "in a hospital", "in exile"], "Ngũgĩ wa Thiong'o wrote his novel Devil on the Cross on toilet paper while in prison."),
     F("Which name did Ngũgĩ drop?", "James", ["John", "Peter", "Paul"], "Ngũgĩ wa Thiong'o dropped the name James."),
   ]),
   T('de-beauvoir', 'Simone de Beauvoir', [
@@ -21,7 +21,7 @@ export default [
   ]),
   T('salome', 'Salome', [
     F("Who wrote the play Salome?", "Oscar Wilde", ["George Bernard Shaw", "W. B. Yeats", "Henrik Ibsen"], "Oscar Wilde wrote the play Salome."),
-    F("Which language did Wilde first write Salome in?", "French", ["English", "Latin", "Greek"], "Salome first wrote it in French."),
+    F("Which language did Wilde first write Salome in?", "French", ["English", "Latin", "Greek"], "Oscar Wilde originally wrote his play Salome in French."),
     F("Which dance does Salome perform?", "Dance of the Seven Veils", ["Tarantella", "Can-can", "Bolero"], "Salome performs the Dance of the Seven Veils."),
     F("Whose head does Salome demand?", "John the Baptist", ["Herod", "Pilate", "Judas"], "Salome demands John the Baptist's head."),
     F("Which artist illustrated Wilde's Salome?", "Aubrey Beardsley", ["Gustav Klimt", "Alphonse Mucha", "William Morris"], "Aubrey Beardsley illustrated Wilde's Salome."),

@@ -35,7 +35,7 @@ export default [
   ]),
   T('polar-express', 'The Polar Express', [
     F("Who wrote the book The Polar Express?", "Chris Van Allsburg", ["Dr. Seuss", "Maurice Sendak", "Roald Dahl"], "Chris Van Allsburg wrote the book The Polar Express."),
-    F("Which actor played six roles in the film?", "Tom Hanks", ["Tim Allen", "Jim Carrey", "Robin Williams"], "Tom Hanks played six roles in the film."),
+    F("Which actor played six roles in the film?", "Tom Hanks", ["Tim Allen", "Jim Carrey", "Robin Williams"], "Tom Hanks played six roles in The Polar Express."),
     F("What does the boy get as Santa's first gift?", "a sleigh bell", ["a toy train", "a snow globe", "a ticket"], "In The Polar Express, the boy receives a sleigh bell as Santa’s first gift of Christmas."),
     F("Who can hear the bell ring?", "true believers", ["only kids", "only elves", "everyone"], "In The Polar Express, only true believers can hear Santa’s sleigh bell ring."),
     F("Which filming technique did The Polar Express use?", "motion capture", ["stop motion", "hand drawing", "live action"], "The Polar Express used motion capture."),

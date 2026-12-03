@@ -15,7 +15,7 @@ export default [
     F("For which event was the Eiffel Tower built?", "1889 World's Fair", ["1900 Olympics", "French Revolution", "1924 Olympics"], "The Eiffel Tower was built as the entrance arch for the 1889 World's Fair."),
     F("Whose company designed and built the tower?", "Gustave Eiffel", ["Le Corbusier", "Georges Haussmann", "Auguste Rodin"], "The company of the engineer Gustave Eiffel designed and built the Eiffel Tower."),
     F("Why does the tower grow about 15 centimeters taller in summer?", "the iron expands", ["it is repainted", "it is raised", "the ground rises"], "In summer heat, the iron expands and the tower grows about 15 centimeters."),
-    F("Which con man famously sold the tower for scrap in 1925?", "Victor Lustig", ["Charles Ponzi", "George Parker", "Frank Abagnale"], "The con man Victor Lustig sold the tower for scrap to a dealer in 1925."),
+    F("Which con man famously sold the tower for scrap in 1925?", "Victor Lustig", ["Charles Ponzi", "George Parker", "Frank Abagnale"], "The con man Victor Lustig sold the Eiffel Tower for scrap to a dealer in 1925."),
   ]),
   T('panama-canal', 'The Panama Canal', [
     F("Which two oceans does the Panama Canal link?", "Atlantic and Pacific", ["Atlantic and Indian", "Pacific and Arctic", "Indian and Pacific"], "The Panama Canal links the Atlantic and Pacific oceans."),

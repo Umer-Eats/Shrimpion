@@ -3,11 +3,11 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('ben-hur', 'Ben-Hur', [
     F("Which actor starred as Ben-Hur in 1959?", "Charlton Heston", ["Kirk Douglas", "Burt Lancaster", "Yul Brynner"], "Charlton Heston starred as Judah Ben-Hur in the 1959 film."),
-    F("What famous race is the highlight of Ben-Hur?", "chariot race", ["horse race", "foot race", "boat race"], "The chariot race is the film's famous highlight."),
+    F("What famous race is the highlight of Ben-Hur?", "chariot race", ["horse race", "foot race", "boat race"], "The chariot race is the most famous scene in the 1959 film Ben-Hur."),
     F("How many Oscars did Ben-Hur win?", "11", ["5", "8", "14"], "Ben-Hur won 11 Oscars, a record later tied."),
     F("In which empire is Ben-Hur set?", "Roman Empire", ["Greek Empire", "Persian Empire", "Ottoman Empire"], "Ben-Hur takes place in the Roman Empire."),
     F("Which 1997 film tied Ben-Hur's record of 11 Oscars?", "Titanic", ["Avatar", "Gladiator", "The English Patient"], "In 1997, Titanic tied the record of 11 Oscars set by Ben-Hur."),
-    F("Who wrote the novel Ben-Hur?", "Lew Wallace", ["Mark Twain", "Henry James", "Herman Melville"], "Civil War general Lew Wallace wrote the novel in 1880."),
+    F("Who wrote the novel Ben-Hur?", "Lew Wallace", ["Mark Twain", "Henry James", "Herman Melville"], "Civil War general Lew Wallace wrote the novel Ben-Hur, which was published in 1880."),
   ]),
   T('del-toro', 'Guillermo del Toro', [
     F("Which country is Guillermo del Toro from?", "Mexico", ["Spain", "Argentina", "Chile"], "Guillermo del Toro is from Mexico."),
@@ -15,7 +15,7 @@ export default [
     F("Which del Toro film features a faun in Franco's Spain?", "Pan's Labyrinth", ["The Devil's Backbone", "Cronos", "Mimic"], "Pan's Labyrinth features a faun in Franco's Spain."),
     F("Which red comic-book hero did del Toro bring to film?", "Hellboy", ["Daredevil", "Deadpool", "the Flash"], "Del Guillermo del Toro brought the red hero Hellboy to film."),
     F("Which stop-motion film won del Toro an Oscar in 2023?", "Pinocchio", ["Coraline", "Isle of Dogs", "Frankenweenie"], "Guillermo del Toro’s stop-motion Pinocchio won the Oscar in 2023."),
-    F("Which eyeless monster in Pan's Labyrinth has eyes in its hands?", "the Pale Man", ["the Faun", "the Toad", "the Captain"], "In the film, the Pale Man keeps his eyes in his hands."),
+    F("Which eyeless monster in Pan's Labyrinth has eyes in its hands?", "the Pale Man", ["the Faun", "the Toad", "the Captain"], "In Pan's Labyrinth, the Pale Man has eyes in the palms of his hands."),
   ]),
   T('astaire-rogers', 'Fred Astaire and Ginger Rogers', [
     F("What were Fred Astaire and Ginger Rogers famous for?", "dancing", ["singing only", "comedy", "westerns"], "Fred Astaire and Ginger Rogers were famous for dancing together."),

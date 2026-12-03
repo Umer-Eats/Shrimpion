@@ -20,7 +20,7 @@ export default [
   T('daytona-500', 'The Daytona 500', [
     F("Which motorsport series runs the Daytona 500?", "NASCAR", ["Formula One", "IndyCar", "MotoGP"], "The Daytona 500 is a NASCAR race."),
     F("In which US state is Daytona?", "Florida", ["Texas", "California", "Georgia"], "Daytona is in Florida."),
-    F("How many laps of the 2.5-mile oval make up the race?", "200", ["100", "300", "500"], "The race is 200 laps of a 2.5-mile oval."),
+    F("How many laps of the 2.5-mile oval make up the race?", "200", ["100", "300", "500"], "The Daytona 500 covers 200 laps of a 2.5-mile oval."),
     F("What is the Daytona 500 nicknamed?", "Great American Race", ["Indy", "Big One", "Daytona Dash"], "The Daytona 500 is the Great American Race."),
     F("Which driver won the Daytona 500 seven times?", "Richard Petty", ["Dale Earnhardt", "Jeff Gordon", "Jimmie Johnson"], "Richard Petty won the Daytona 500 seven times."),
     F("Before the speedway, where did Daytona racers race?", "on the beach", ["on ice", "in the desert", "on roads"], "Early Daytona racing was on the beach."),
@@ -43,7 +43,7 @@ export default [
   ]),
   T('modern-pentathlon', 'Modern Pentathlon', [
     F("How many events are in a modern pentathlon?", "five", ["three", "seven", "ten"], "Modern pentathlon has five events."),
-    F("Who founded the modern Olympics and created this event?", "Pierre de Coubertin", ["Avery Brundage", "Juan Samaranch", "Jacques Rogge"], "Pierre de Coubertin founded the modern Olympics and created this event."),
+    F("Who founded the modern Olympics and created this event?", "Pierre de Coubertin", ["Avery Brundage", "Juan Samaranch", "Jacques Rogge"], "Pierre de Coubertin founded the modern Olympics and introduced the modern pentathlon."),
     F("Which kind of soldier was the event meant to test?", "a cavalry officer", ["a sailor", "a pilot", "an archer"], "Modern Pentathlon tests a cavalry officer behind enemy lines."),
     F("Which event was replaced in the pentathlon after 2024?", "horse riding", ["fencing", "swimming", "running"], "After 2024, horse riding was replaced."),
     F("Which new event replaced riding?", "obstacle course", ["archery", "cycling", "rowing"], "An obstacle course replaced riding."),

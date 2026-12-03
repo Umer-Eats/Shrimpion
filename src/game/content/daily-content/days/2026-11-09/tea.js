@@ -14,7 +14,7 @@ export default [
   T('awabancha', 'Awabancha', [
     F("In which country is awabancha made?", "Japan", ["China", "Korea", "Taiwan"], "Awabancha is made in Japan."),
     F("What makes awabancha unusual?", "it is fermented", ["it is frozen", "it is smoked", "it is fried"], "Awabancha is unusual because it is fermented by bacteria."),
-    F("Which kind of bacteria ferment awabancha?", "lactic acid bacteria", ["yeast", "molds", "salt bacteria"], "The leaves are fermented by lactic acid bacteria."),
+    F("Which kind of bacteria ferment awabancha?", "lactic acid bacteria", ["yeast", "molds", "salt bacteria"], "Awabancha tea leaves are fermented by lactic acid bacteria."),
     F("On which Japanese island is awabancha made?", "Shikoku", ["Hokkaido", "Kyushu", "Okinawa"], "Awabancha is made on Shikoku."),
     F("In which prefecture is awabancha made?", "Tokushima", ["Kyoto", "Shizuoka", "Nara"], "Awabancha is made in Tokushima."),
     F("When are awabancha leaves picked?", "summer", ["spring", "winter", "autumn"], "Awabancha leaves are picked in summer."),
@@ -30,7 +30,7 @@ export default [
   T('tea-eggs', 'Tea Eggs', [
     F("What are tea eggs boiled in?", "tea and spices", ["milk", "wine", "vinegar"], "Tea eggs are boiled in tea and spices."),
     F("Which country do tea eggs come from?", "China", ["Japan", "India", "Thailand"], "Tea eggs come from China."),
-    F("Why are tea egg shells cracked before soaking?", "to marble the egg", ["to cook faster", "to add salt", "to remove them"], "Cracking the shells lets the tea in to marble the egg."),
+    F("Why are tea egg shells cracked before soaking?", "to marble the egg", ["to cook faster", "to add salt", "to remove them"], "Cooks crack the shells of tea eggs before soaking so the seasoned tea can seep in to marble the egg."),
     F("Which star-shaped spice is used in tea eggs?", "star anise", ["clove", "cinnamon", "cardamom"], "Cooks add star anise to tea eggs."),
     F("Where in Taiwan are tea eggs commonly sold?", "convenience stores", ["temples", "airports only", "schools"], "Taiwanese convenience stores sell tea eggs."),
     F("What sauce gives tea eggs their brown color?", "soy sauce", ["fish sauce", "oyster sauce", "chili sauce"], "Dark soy sauce gives tea eggs their brown color."),

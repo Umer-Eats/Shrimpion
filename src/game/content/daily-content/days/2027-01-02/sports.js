@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jabasketroles", "Basketball Roles and Typical Tasks", "basketball role", [
+    ["point guard","typically brings the ball upcourt and organizes the offense","A point guard"],
+    ["shooting guard","often specializes in scoring from the perimeter and moving without the ball","A shooting guard"],
+    ["small forward","typically plays on the wing and defends players of several sizes","A small forward"],
+    ["power forward","traditionally plays near the lane and helps rebound on both ends","A power forward"],
+    ["center","traditionally plays closest to the basket and protects the rim","A center"],
+    ["sixth man","comes off the bench as a prominent reserve rather than starting","A sixth man"],
+  ]),
+  family("jabaseballcalls", "Baseball Pitches by Movement", "baseball pitch", [
+    ["fastball","generally prioritizes velocity over making a large break","A fastball"],
+    ["curveball","usually breaks downward with pronounced topspin","A curveball"],
+    ["slider","often breaks laterally more sharply and later than a typical curve","A slider"],
+    ["changeup","is thrown with a motion resembling a harder pitch but arrives more slowly","A changeup"],
+    ["splitter","uses fingers spread around the ball and typically drops near the plate","A splitter"],
+    ["knuckleball","is delivered with very little spin so its movement can be unpredictable","A knuckleball"],
+  ]),
+  family("jafencingterms", "Fencing Actions and Their Purposes", "fencing action", [
+    ["lunge","extends the weapon arm and drives the front foot forward to reach a target","A lunge"],
+    ["parry","deflects an opponent's blade with a defensive movement","A parry"],
+    ["riposte","is an attack made after successfully deflecting the opponent's blade","A riposte"],
+    ["feint","simulates an attack to draw a defensive reaction","A feint"],
+    ["disengage","moves the point around the opponent's blade to attack in another line","A disengage"],
+    ["flèche","uses a forward running or crossover action to attack in permitted weapons","A flèche"],
+  ]),
+  family("jawintertech", "Winter Sports and Their Equipment", "winter sport", [
+    ["biathlon","combines cross-country skiing with target shooting"],
+    ["curling","uses brooms to influence the glide of stones toward a target"],
+    ["luge","is raced feet first on a small sled"],
+    ["skeleton","is raced head first on a small sled","The sport skeleton"],
+    ["ski jumping","scores distance and style after an athlete launches from a ramp","The sport of ski jumping"],
+    ["Nordic combined","combines ski jumping and cross-country skiing"],
+  ]),
+  family("jaracetracks", "Motorsport Circuits and Their Settings", "racing circuit", [
+    ["Monaco","runs through the streets of Monte Carlo and La Condamine","The Monaco circuit"],
+    ["Silverstone","grew from a former airfield and hosts the British Grand Prix"],
+    ["Monza","hosts the Italian Grand Prix in a park near Milan","The Monza circuit"],
+    ["Suzuka","hosts the Japanese Grand Prix on a figure-eight layout"],
+    ["Spa-Francorchamps","runs through the Belgian Ardennes and includes Eau Rouge"],
+    ["Mount Panorama","runs up and over a hillside above Bathurst, Australia"],
+  ]),
+  family("jasportnets", "Net Sports and Their Playing Objects", "net sport", [
+    ["tennis","generally uses a felt-covered ball hit with a strung racket"],
+    ["table tennis","uses a light hollow ball struck with a small paddle over a tabletop net","The sport of table tennis"],
+    ["badminton","uses a shuttlecock rather than a spherical ball"],
+    ["volleyball","normally allows a team up to three contacts before it sends the ball back","The sport of volleyball"],
+    ["sepak takraw","uses a woven ball that players can kick across a net","The sport sepak takraw"],
+    ["pickleball","uses solid paddles and a perforated plastic ball","The sport of pickleball"],
+  ]),
+  family("jachesscaptures", "How Chess Pieces Move", "chess piece", [
+    ["rook","moves horizontally or vertically along an open rank or file","A rook"],
+    ["bishop","stays on the same color of square as it moves diagonally","A bishop"],
+    ["knight","can move in an L shape and jump over intervening pieces","A knight"],
+    ["pawn","usually advances straight but captures on a forward diagonal","A pawn"],
+    ["queen","can move any distance along an open rank, file, or diagonal","A queen"],
+    ["king","normally moves a single square but can move two squares when castling","A king"],
+  ]),
+];

@@ -54,7 +54,7 @@ export default [
     F("How many tiles does each player hold at a time?", "seven", ["five", "six", "nine"], "Each player holds seven tiles at a time."),
     F("Which letters are worth 10 points in English Scrabble?", "Q and Z", ["X and J", "K and V", "Q and X"], "Q and Z are worth 10 points each."),
     F("What is using all seven tiles in one turn called in the US?", "a bingo", ["a bonus", "a jackpot", "a sweep"], "Using all seven tiles in one turn is called a bingo."),
-    F("Who invented Scrabble, originally as Lexiko?", "Alfred Butts", ["Milton Bradley", "Charles Darrow", "James Brunot"], "The architect Alfred Butts invented the game, first called Lexiko."),
+    F("Who invented Scrabble, originally as Lexiko?", "Alfred Butts", ["Milton Bradley", "Charles Darrow", "James Brunot"], "The architect Alfred Butts invented the word game that became Scrabble, beginning with an early version called Lexiko."),
     F("How did Butts decide the letter frequencies?", "counting in a newspaper", ["using a dictionary", "guessing", "a computer"], "Butts set the letter numbers by counting in a newspaper, including the New York Times."),
   ]),
 ];

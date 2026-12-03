@@ -24,7 +24,7 @@ export default [
     F("Which poet's line gave the play its title?", "Langston Hughes", ["Maya Angelou", "Robert Frost", "Countee Cullen"], "The title comes from Langston Hughes."),
     F("Which city is the play set in?", "Chicago", ["New York", "Atlanta", "Detroit"], "Lorraine Hansberry is set in Chicago."),
     F("What was historic about its 1959 Broadway run?", "first by a Black woman", ["first musical", "first in color", "first free show"], "When A Raisin in the Sun opened on Broadway in 1959, it became the first by a Black woman to be produced there, its author being Lorraine Hansberry."),
-    F("What is the family's name in the play?", "Younger", ["Walker", "Johnson", "Carter"], "The family's name in the play is Younger."),
+    F("What is the family's name in the play?", "Younger", ["Walker", "Johnson", "Carter"], "The family at the center of Lorraine Hansberry's A Raisin in the Sun has the surname Younger."),
     F("Which Nina Simone song honors Hansberry?", "Young, Gifted and Black", ["Feeling Good", "Sinnerman", "Four Women"], "Lorraine Hansberry’s song To Be Young, Gifted and Black honors her."),
   ]),
   T('tagore', 'Rabindranath Tagore', [

@@ -6,7 +6,7 @@ export default [
     F("Which actress played Sugar Kane?", "Marilyn Monroe", ["Audrey Hepburn", "Grace Kelly", "Doris Day"], "Marilyn Monroe played Sugar Kane."),
     F("Why do the two musicians dress as women?", "to hide from gangsters", ["for a bet", "for a play", "for a party"], "Some Like It Hot disguise themselves to hide from gangsters."),
     F("Which massacre do the musicians witness?", "St. Valentine's Day", ["Boston Tea Party", "Pearl Harbor", "Wall Street"], "Some Like It Hot witness the St. Valentine's Day massacre."),
-    F("What is the film's famous last line?", "Nobody's perfect", ["Here's looking at you", "I'll be back", "Rosebud"], "The film's famous last line is Nobody's perfect."),
+    F("What is the film's famous last line?", "Nobody's perfect", ["Here's looking at you", "I'll be back", "Rosebud"], "The final line of Some Like It Hot is Nobody's perfect."),
     F("Which actor played Joe, partner of Jack Lemmon's Jerry?", "Tony Curtis", ["Dean Martin", "Paul Newman", "Cary Grant"], "Tony Curtis played Joe beside Jack Lemmon."),
   ]),
   T('sofia-coppola', 'Sofia Coppola', [
@@ -44,10 +44,10 @@ export default [
   T('cinema-paradiso', 'Cinema Paradiso', [
     F("Which country made Cinema Paradiso?", "Italy", ["France", "Spain", "Greece"], "Cinema Paradiso was made in Italy."),
     F("Who directed Cinema Paradiso?", "Giuseppe Tornatore", ["Federico Fellini", "Roberto Benigni", "Sergio Leone"], "Giuseppe Tornatore directed Cinema Paradiso."),
-    F("Which island is the film's village on?", "Sicily", ["Sardinia", "Corsica", "Capri"], "The film's village is on Sicily."),
+    F("Which island is the film's village on?", "Sicily", ["Sardinia", "Corsica", "Capri"], "The fictional village in Cinema Paradiso is on Sicily."),
     F("What is the friendly projectionist called?", "Alfredo", ["Toto", "Elena", "Ignazio"], "The friendly projectionist is called Alfredo."),
     F("What does the priest cut from films?", "kissing scenes", ["fight scenes", "songs", "credits"], "The priest cuts out kissing scenes."),
-    F("Who composed the film's famous score?", "Ennio Morricone", ["Nino Rota", "John Williams", "Hans Zimmer"], "Ennio Morricone composed the film's famous score."),
+    F("Who composed the film's famous score?", "Ennio Morricone", ["Nino Rota", "John Williams", "Hans Zimmer"], "Ennio Morricone composed the score for Cinema Paradiso, with contributions from his son Andrea."),
   ]),
   T('motion-capture', 'Motion Capture', [
     F("What does motion capture record?", "an actor's movements", ["sound", "weather", "lighting"], "Motion capture records an actor's movements."),

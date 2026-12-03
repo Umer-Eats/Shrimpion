@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jafolkdance", "Partner Dances and Their Traditions", "dance", [
+    ["waltz","typically turns in triple time and developed in Central Europe","The waltz"],
+    ["tango","developed around the Río de la Plata and often uses a close embrace","The tango"],
+    ["samba de gafieira","is a partner dance developed in Brazilian urban ballrooms","The dance samba de gafieira"],
+    ["zouk","is the name of a music and dance associated with the French Caribbean","The term zouk"],
+    ["lindy hop","developed in Harlem and is closely tied to swing jazz","The lindy hop"],
+    ["schottische","uses a repeating step-and-hop pattern and spread through nineteenth-century ballrooms","The schottische"],
+  ]),
+  family("jafightmusic", "Musical Settings About Conflict", "musical work", [
+    ["1812 Overture","commemorates Russia's defense against Napoleon and can use cannon fire","The 1812 Overture"],
+    ["War Requiem","combines a Latin mass with poems by Wilfred Owen","The War Requiem"],
+    ["The Planets","opens with its movement Mars, the Bringer of War"],
+    ["Leningrad Symphony","became associated with the siege of a Soviet city during World War II","The Leningrad Symphony"],
+    ["Different Trains","uses recorded speech and strings to contrast wartime journeys in America and Europe"],
+    ["A Survivor from Warsaw","uses a narrator, orchestra, and men's chorus to portray a Holocaust survivor's memory"],
+  ]),
+  family("jamusicsymbols", "Marks for How to Play a Note", "notation mark", [
+    ["staccato dot","asks the player to make the note short and detached","A staccato dot"],
+    ["tenuto line","usually asks the player to sustain the note to its full value","A tenuto line"],
+    ["accent mark","tells the player to give a note extra emphasis","An accent mark"],
+    ["fermata","allows a note or rest to be held longer than its written duration","A fermata"],
+    ["slur","connects notes that should usually be played smoothly as a group","A slur"],
+    ["breath mark","indicates where a singer or wind player can take a quick breath","A breath mark"],
+  ]),
+  family("jaoperadrama", "Opera Plots and Their Settings", "opera", [
+    ["Carmen","follows a cigarette-factory worker and the soldier Don José in Seville"],
+    ["La bohème","follows the poet Rodolfo and the seamstress Mimì in Paris"],
+    ["Tosca","places a singer, a painter, and a police chief in Rome during political upheaval"],
+    ["The Magic Flute","follows Tamino and Papageno through a tale of trials and rescue"],
+    ["The Barber of Seville","follows Figaro as he helps Count Almaviva win Rosina"],
+    ["Rusalka","follows a water spirit who gives up her voice to become human"],
+  ]),
+  family("jaguitars", "Guitar Styles and Playing Traditions", "string instrument", [
+    ["classical guitar","typically has nylon strings and is played with the fingers","A classical guitar"],
+    ["steel-string guitar","uses metal strings and is often used for strumming in folk music","A steel-string guitar"],
+    ["resonator guitar","amplifies its strings through a metal cone built into the body","A resonator guitar"],
+    ["lap steel guitar","is laid flat on the player's lap and fretted with a bar","A lap steel guitar"],
+    ["pedal steel guitar","uses pedals and knee levers to change string pitches while playing","A pedal steel guitar"],
+    ["twelve-string guitar","typically doubles the strings into six paired courses","A twelve-string guitar"],
+  ]),
+  family("jamsoundcarriers", "Recorded Sound Formats Before Streaming", "recording format", [
+    ["wax cylinder","records sound in a groove wrapped around a rotating cylinder","A wax cylinder"],
+    ["shellac disc","was commonly sold for playback at about seventy-eight revolutions per minute","A shellac disc"],
+    ["compact cassette","stores sound on narrow magnetic tape in a small plastic housing","A compact cassette"],
+    ["eight-track cartridge","uses a continuous tape loop rather than two conventional spools","An eight-track cartridge"],
+    ["compact disc","is read by a laser scanning an optical track","A compact disc"],
+    ["MiniDisc","uses a small disc inside a protective cartridge","A MiniDisc"],
+  ]),
+  family("jatheatrecomposers", "Musical Theatre Composers and Their Scores", "composer", [
+    ["Stephen Sondheim","composed the music and wrote the lyrics for Into the Woods"],
+    ["Richard Rodgers","composed the music for The Sound of Music"],
+    ["John Kander","composed the music for Cabaret, with lyrics by Fred Ebb"],
+    ["Jerry Bock","composed the music for Fiddler on the Roof"],
+    ["Cy Coleman","composed the music for Sweet Charity, with lyrics by Dorothy Fields"],
+    ["Lucy Simon","composed the music for the stage musical The Secret Garden"],
+  ]),
+];

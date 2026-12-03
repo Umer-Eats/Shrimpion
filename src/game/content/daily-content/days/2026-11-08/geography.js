@@ -35,7 +35,7 @@ export default [
   ]),
   T('tasmania', 'Tasmania', [
     F("Which country is Tasmania part of?", "Australia", ["New Zealand", "Indonesia", "Papua New Guinea"], "Tasmania is part of Australia."),
-    F("Which carnivorous marsupial is named after Tasmania?", "Tasmanian devil", ["koala", "wombat", "quokka"], "The Tasmanian devil is named after the island."),
+    F("Which carnivorous marsupial is named after Tasmania?", "Tasmanian devil", ["koala", "wombat", "quokka"], "The carnivorous marsupial called the Tasmanian devil is named after Tasmania."),
     F("Which striped marsupial from Tasmania is thought extinct?", "thylacine", ["numbat", "quoll", "bilby"], "The striped thylacine is thought extinct."),
     F("What is Tasmania's capital?", "Hobart", ["Launceston", "Darwin", "Perth"], "Hobart is Tasmania's capital."),
     F("Which Dutch explorer reached Tasmania in 1642?", "Abel Tasman", ["Willem Janszoon", "Dirk Hartog", "James Cook"], "Abel Tasman reached Tasmania in 1642."),

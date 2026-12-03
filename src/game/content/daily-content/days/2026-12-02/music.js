@@ -23,7 +23,7 @@ export default [
     F("Which English composer wrote lute songs like Flow, my tears?", "John Dowland", ["Henry Purcell", "Thomas Tallis", "William Byrd"], "English composer John Dowland wrote songs with lute accompaniment, including Flow, My Tears."),
     F("What is a lute maker called?", "luthier", ["chandler", "fletcher", "cooper"], "A luthier makes or repairs stringed instruments such as lutes."),
     F("What are pairs of lute strings called?", "courses", ["sets", "lines", "twins"], "Lute strings come in courses."),
-    F("Which lute has a very long neck for low notes?", "theorbo", ["mandolin", "ukulele", "cittern"], "The theorbo has a long neck."),
+    F("Which lute has a very long neck for low notes?", "theorbo", ["mandolin", "ukulele", "cittern"], "The theorbo is a lute with an extended neck that accommodates long bass strings."),
   ]),
   T('rai', 'Raï', [
     F("Which country is raï music from?", "Algeria", ["Morocco", "Egypt", "Tunisia"], "Raï music is from Algeria."),

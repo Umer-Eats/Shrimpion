@@ -40,7 +40,7 @@ export default [
     F("Which country passed the Commutation Act?", "Britain", ["France", "USA", "China"], "The Commutation Act was passed in Britain."),
     F("What did the act do to tea tax?", "cut it", ["doubled it", "abolished tea", "taxed milk"], "The act cut it sharply, from about 119 to 12.5 percent."),
     F("What illegal trade did the act nearly wipe out?", "smuggling", ["piracy", "slavery", "opium"], "The act nearly wiped out smuggling."),
-    F("Which tax was raised to replace the lost revenue?", "window tax", ["salt tax", "beer tax", "hat tax"], "The window tax was raised to replace the lost revenue."),
+    F("Which tax was raised to replace the lost revenue?", "window tax", ["salt tax", "beer tax", "hat tax"], "Britain raised the window tax to replace revenue lost when the Commutation Act cut the tax on tea."),
     F("Which company's tea sales soared after the act?", "East India Company", ["Hudson's Bay Company", "Dutch East India Company", "Royal African Company"], "The East India Company's tea sales soared after the act."),
   ]),
   T('munnar-tea', 'Munnar Tea', [

@@ -12,7 +12,7 @@ export default [
   T('pink-floyd', 'Pink Floyd', [
     F("Which Pink Floyd album has a prism on the cover?", "Dark Side of the Moon", ["The Wall", "Animals", "Wish You Were Here"], "The Dark Side of the Moon has a prism splitting light on its cover."),
     F("Which album includes Another Brick in the Wall?", "The Wall", ["Meddle", "Animals", "The Division Bell"], "Another Brick in the Wall is on The Wall."),
-    F("Which founding member left in 1968?", "Syd Barrett", ["Roger Waters", "David Gilmour", "Nick Mason"], "Syd Barrett left the band in 1968."),
+    F("Which founding member left in 1968?", "Syd Barrett", ["Roger Waters", "David Gilmour", "Nick Mason"], "Pink Floyd founding member Syd Barrett left the band in 1968."),
     F("Which animal floated over Battersea Power Station on the Animals cover?", "a pig", ["a cow", "a sheep", "a dog"], "On the Animals cover, a pig floats over Battersea Power Station."),
     F("Which 1975 album, with a burning man on its cover, pays tribute to Syd Barrett?", "Wish You Were Here", ["Animals", "Meddle", "Atom Heart Mother"], "Wish You Were Here, from 1975, pays tribute to Syd Barrett."),
     F("How long did Dark Side of the Moon stay on the Billboard 200?", "over 900 weeks", ["52 weeks", "200 weeks", "500 weeks"], "The album stayed on the Billboard 200 for over 900 weeks."),

@@ -55,6 +55,6 @@ export default [
     F("What kind of ball is used in pickleball?", "plastic with holes", ["felt-covered rubber", "feathered cork", "solid leather"], "Pickleball uses a ball of plastic with holes."),
     F("What is the no-volley zone near the net called?", "the kitchen", ["the pit", "the box", "the moat"], "The no-volley zone near the net is called the kitchen."),
     F("What do players hit the ball with?", "paddles", ["rackets", "bats", "hands"], "Players hit with paddles."),
-    F("Which US state named pickleball its official sport?", "Washington", ["Florida", "Texas", "Arizona"], "Washington named it the official sport."),
+    F("Which US state named pickleball its official sport?", "Washington", ["Florida", "Texas", "Arizona"], "Washington named pickleball its official state sport."),
   ]),
 ];

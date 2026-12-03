@@ -31,7 +31,7 @@ export default [
     F("How many doors does the Monty Hall problem start with?", "three", ["two", "four", "five"], "The Monty Hall problem starts with three doors, one hiding a car."),
     F("After the host reveals a goat, what should you do to improve your chances?", "switch", ["stick", "flip a coin", "pick again at random"], "Your best move in the Monty Hall problem is to switch doors."),
     F("What is the chance of winning the car if you switch?", "two-thirds", ["one-half", "one-third", "three-quarters"], "Switching wins the car with a probability of two-thirds."),
-    F("Which game show, hosted by Monty Hall, inspired the puzzle?", "Let's Make a Deal", ["The Price Is Right", "Deal or No Deal", "Wheel of Fortune"], "The puzzle is named after Monty Hall, host of Let's Make a Deal."),
+    F("Which game show, hosted by Monty Hall, inspired the puzzle?", "Let's Make a Deal", ["The Price Is Right", "Deal or No Deal", "Wheel of Fortune"], "The Monty Hall puzzle takes its name from the host of the game show Let's Make a Deal."),
     F("Whose 1990 magazine answer to the puzzle drew thousands of angry letters?", "Marilyn vos Savant", ["Martin Gardner", "Ann Landers", "Abigail Van Buren"], "Marilyn vos Savant's 1990 Parade column on the problem drew thousands of letters insisting she was wrong."),
     F("Which famous mathematician reportedly doubted the answer until he saw a simulation?", "Paul Erdős", ["John Nash", "Richard Feynman", "Kurt Gödel"], "Even Paul Erdős reportedly refused to accept the answer until he saw a computer simulation."),
   ]),

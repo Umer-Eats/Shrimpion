@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jamuseum", "Museum Landmarks", "museum", [
+    ["Uffizi Gallery","occupies a former government office complex in Florence","The Uffizi Gallery"],
+    ["Rijksmuseum","displays Rembrandt's Night Watch in Amsterdam","The Rijksmuseum"],
+    ["Prado","houses Velázquez's Las Meninas in Madrid","The Prado"],
+    ["Mauritshuis","displays Girl with a Pearl Earring in The Hague","The Mauritshuis"],
+    ["Vasa Museum","preserves a Swedish warship that sank on its maiden voyage","The Vasa Museum"],
+    ["Sir John Soane Museum","occupies its architect-collector's former London home","The Sir John Soane Museum"],
+  ]),
+  family("jahistoricdwellings", "Historic Homes", "historic home", [
+    ["Mount Vernon","was George Washington's estate on the Potomac River"],
+    ["Monticello","was Thomas Jefferson's mountaintop home near Charlottesville"],
+    ["Graceland","was Elvis Presley's home in Memphis"],
+    ["Giverny","was home to Claude Monet and the gardens that inspired his water lilies","The village of Giverny"],
+    ["Hill Top","was Beatrix Potter's farmhouse in the Lake District"],
+    ["Maison de Balzac","occupies the Paris house where Honoré de Balzac lived in the 1840s","The Maison de Balzac"],
+  ]),
+  family("jatowerdesign", "How Famous Towers Were Used", "tower", [
+    ["Space Needle","was built for the 1962 World's Fair in Seattle","The Space Needle"],
+    ["Tokyo Tower","was built as a broadcasting tower inspired by the Eiffel Tower"],
+    ["CN Tower","was built as a telecommunications tower in Toronto","The CN Tower"],
+    ["Leaning Tower of Pisa","is the freestanding bell tower of Pisa Cathedral","The Leaning Tower of Pisa"],
+    ["Giralda","was originally the minaret of Seville's former main mosque","The Giralda"],
+    ["Torre del Mangia","stands beside Siena's medieval town hall","The Torre del Mangia"],
+  ]),
+  family("japrintingtools", "Tools for Printing by Hand", "printing tool", [
+    ["woodblock","carries a raised image carved from a wooden surface","A woodblock"],
+    ["etching needle","scratches lines through a protective coating before acid bites a metal plate","An etching needle"],
+    ["burin","cuts lines directly into a metal engraving plate","A burin"],
+    ["brayer","rolls a thin layer of ink over a printing surface","A brayer"],
+    ["baren","presses paper against an inked block without a printing press","A baren"],
+    ["squeegee","forces ink through the open parts of a screen stencil","A squeegee"],
+  ]),
+  family("jaseacraft", "Sailing-Rig Identities", "sailing vessel", [
+    ["schooner","typically has a foremast shorter than or equal in height to the mainmast and chiefly fore-and-aft sails","A schooner"],
+    ["sloop","usually has one mast and one headsail","A sloop"],
+    ["ketch","has a smaller mizzen mast ahead of the rudder post","A ketch"],
+    ["yawl","has a mizzen mast abaft the rudder post","A yawl"],
+    ["brig","has two fully square-rigged masts","A brig"],
+    ["barque","has at least three masts, with the sternmost mast rigged fore and aft","A barque"],
+  ]),
+  family("jaconservationwork", "Jobs Behind a Museum Exhibit", "museum specialist", [
+    ["curator","develops the interpretation and selection of objects for an exhibit","A curator"],
+    ["conservator","examines and treats damage to collection objects","A conservator"],
+    ["registrar","maintains formal records for loans and object movements","A registrar"],
+    ["preparator","helps build mounts and install objects in display cases","A preparator"],
+    ["docent","guides visitors through a collection and explains the objects","A docent"],
+    ["provenance researcher","investigates the chain of ownership of an object","A provenance researcher"],
+  ]),
+  family("jameasuredtime", "Timepieces and Their Mechanisms", "timepiece", [
+    ["sundial","tracks the apparent movement of the Sun by a shadow on a marked surface","A sundial"],
+    ["hourglass","measures an interval by letting sand run through a narrow neck","An hourglass"],
+    ["water clock","tracks time by a changing level of liquid","A water clock"],
+    ["candle clock","indicates elapsed time with markings on a slowly burning taper","A candle clock"],
+    ["pendulum clock","regulates timekeeping with a swinging weight","A pendulum clock"],
+    ["marine chronometer","was carried at sea to help determine longitude by keeping reference time","A marine chronometer"],
+  ]),
+];

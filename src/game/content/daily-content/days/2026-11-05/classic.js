@@ -46,7 +46,7 @@ export default [
     F("For how many years did the siege of Troy last?", "ten", ["one", "five", "twenty"], "The siege of Troy lasted ten years."),
     F("Which Greek king led the army against Troy?", "Agamemnon", ["Menelaus", "Odysseus", "Nestor"], "Agamemnon of Mycenae led the Greek army."),
     F("Which Trojan prophet was cursed so no one believed her?", "Cassandra", ["Andromache", "Hecuba", "Polyxena"], "Cassandra, a Trojan prophet cursed never to be believed, foresaw Troy’s fall."),
-    F("Which contest over a golden apple started the war?", "the Judgment of Paris", ["the Race of Atalanta", "the Labors of Heracles", "the Feast of Peleus"], "The war began with the Judgment of Paris over a golden apple."),
+    F("Which contest over a golden apple started the war?", "the Judgment of Paris", ["the Race of Atalanta", "the Labors of Heracles", "the Feast of Peleus"], "In Greek myth, the dispute that led to the Trojan War began with the Judgment of Paris over a golden apple."),
     F("Which Trojan priest warned about the horse and was killed by sea serpents?", "Laocoön", ["Aeneas", "Priam", "Sinon"], "The priest Laocoön warned the Trojans and was killed by sea serpents."),
   ]),
   T('playing-cards', 'Playing Cards', [

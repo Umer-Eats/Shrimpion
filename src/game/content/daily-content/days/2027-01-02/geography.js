@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jacapitalsnorth", "Capitals of Northern Europe", "capital", [
+    ["Oslo","serves as Norway's capital at the head of an inland fjord"],
+    ["Stockholm","serves as Sweden's capital where Lake Mälaren meets the Baltic"],
+    ["Helsinki","serves as Finland's capital on the Gulf of Finland"],
+    ["Tallinn","serves as Estonia's capital on the southern shore of the Gulf of Finland"],
+    ["Riga","serves as Latvia's capital near the mouth of the Daugava"],
+    ["Vilnius","serves as Lithuania's capital at the confluence of the Neris and Vilnia"],
+  ]),
+  family("jacrosscontinental", "Countries Crossing Geographic Boundaries", "country", [
+    ["Turkey","includes European East Thrace and Asian Anatolia"],
+    ["Egypt","includes the Sinai Peninsula in Asia as well as land in Africa"],
+    ["Russia","extends from eastern Europe across northern Asia"],
+    ["Kazakhstan","extends across the Ural River, a commonly used boundary between Europe and Asia"],
+    ["Azerbaijan","borders the Caspian Sea and lies along the eastern Greater Caucasus"],
+    ["Georgia","includes the Black Sea port of Batumi and the Caucasus capital Tbilisi"],
+  ]),
+  family("jariveroutlets", "European Rivers and Their Outlets", "river", [
+    ["Danube","forms a delta where it flows into the Black Sea","The Danube"],
+    ["Rhine","reaches the North Sea through a delta in the Netherlands","The Rhine"],
+    ["Rhône","flows through Lake Geneva before entering the Mediterranean","The Rhône"],
+    ["Po","drains northern Italy into the Adriatic Sea","The Po"],
+    ["Tagus","reaches the Atlantic through an estuary beside Lisbon","The Tagus"],
+    ["Vistula","flows through Warsaw and reaches the Baltic near Gdańsk","The Vistula"],
+  ]),
+  family("jaislandcountries", "Island Countries of the Indian Ocean", "country", [
+    ["Sri Lanka","lies across the Palk Strait from India"],
+    ["Madagascar","is separated from the African mainland by the Mozambique Channel"],
+    ["Maldives","consists of coral atolls southwest of India and Sri Lanka","The Maldives"],
+    ["Seychelles","includes the granite island of Mahé","The Seychelles"],
+    ["Mauritius","includes an island on which the extinct dodo once lived"],
+    ["Comoros","has Moroni as its capital on Grande Comore","The Comoros"],
+  ]),
+  family("jamountainbelts", "Mountain Chains and the Countries They Cross", "mountain chain", [
+    ["Andes","runs along western South America and includes Aconcagua","The Andes mountain chain"],
+    ["Atlas","extends across Morocco, Algeria, and Tunisia","The Atlas mountain system"],
+    ["Carpathians","forms a long arc from Central Europe toward Romania","The Carpathians mountain chain"],
+    ["Apennines","runs down much of the Italian peninsula","The Apennines mountain chain"],
+    ["Altai","extends into Russia, Kazakhstan, China, and Mongolia","The Altai mountain system"],
+    ["Pamir","includes high terrain in eastern Tajikistan","The Pamir mountain system"],
+  ]),
+  family("jafreshwater", "Major Lakes and Their Settings", "lake", [
+    ["Lake Superior","is the largest of the North American Great Lakes by surface area"],
+    ["Lake Baikal","is the deepest lake in the world and lies in Siberia"],
+    ["Lake Titicaca","lies high on the border between Peru and Bolivia"],
+    ["Lake Malawi","borders Malawi, Mozambique, and Tanzania"],
+    ["Lake Van","is a large saline lake in eastern Turkey"],
+    ["Lake Tana","is the source of the Blue Nile in Ethiopia"],
+  ]),
+  family("jamediterraneanports", "Mediterranean Ports and the Coasts They Serve", "port city", [
+    ["Marseille","is a major port on France's Mediterranean coast near the Rhône delta"],
+    ["Genoa","is a port on the Ligurian Sea in northwestern Italy"],
+    ["Valencia","is a Spanish Mediterranean port south of the Ebro delta"],
+    ["Piraeus","serves Athens as its principal port"],
+    ["Split","is a Croatian Adriatic port built around Diocletian's Palace"],
+    ["Haifa","is an eastern Mediterranean port at the foot of Mount Carmel"],
+  ]),
+];

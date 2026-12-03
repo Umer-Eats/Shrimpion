@@ -4,7 +4,7 @@ import { lib } from '../lib.js';
 export default [
   ...lib('tea', 'houkui'),
   T('ginger-tea', 'Ginger Tea', [
-    F("What root is ginger tea made from?", "ginger", ["turmeric", "ginseng", "licorice"], "The tea is made from fresh ginger root."),
+    F("What root is ginger tea made from?", "ginger", ["turmeric", "ginseng", "licorice"], "Ginger tea is made by steeping fresh ginger root in water."),
     F("Which common illness is ginger tea often used to ease?", "nausea", ["broken bones", "toothache", "sunburn"], "People drink it to ease nausea."),
     F("What is ginger tea called in Korea?", "saenggang-cha", ["boricha", "yuja-cha", "omija-cha"], "Ginger tea is called saenggang-cha in Korea."),
     F("Which fruit is often added to ginger tea?", "lemon", ["banana", "apple", "grape"], "A slice of lemon is often added."),

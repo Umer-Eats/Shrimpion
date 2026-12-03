@@ -31,7 +31,7 @@ export default [
     F("Which country dominates long-track speed skating?", "Netherlands", ["USA", "Canada", "Norway"], "The Netherlands has long been a leading country in long-track speed skating."),
     F("Which short version is raced on a smaller rink?", "short track", ["mini track", "half track", "sprint track"], "The smaller version is short track."),
     F("Which American won five golds in 1980?", "Eric Heiden", ["Dan Jansen", "Apolo Ohno", "Bonnie Blair"], "Eric Heiden won five golds in 1980."),
-    F("What hinged skate changed the sport in the 1990s?", "klapskate", ["roller skate", "blade skate", "flip skate"], "The hinged klapskate changed the sport."),
+    F("What hinged skate changed the sport in the 1990s?", "klapskate", ["roller skate", "blade skate", "flip skate"], "The hinged klapskate transformed long-track speed skating in the 1990s by letting the blade stay on the ice as the skater lifts the heel."),
   ]),
   T('rafael-nadal', 'Rafael Nadal', [
     F("Which country is Rafael Nadal from?", "Spain", ["Argentina", "Italy", "Portugal"], "Rafael Nadal is from Spain."),

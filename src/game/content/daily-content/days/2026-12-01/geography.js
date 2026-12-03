@@ -3,7 +3,7 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('monument-valley', 'Monument Valley', [
     F("Which two US states does Monument Valley straddle?", "Arizona and Utah", ["Nevada and Utah", "Colorado and Utah", "Arizona and Nevada"], "Monument Valley sits on the line between Arizona and Utah."),
-    F("Which Native nation manages Monument Valley?", "Navajo Nation", ["Hopi", "Apache", "Ute"], "The park is run by the Navajo Nation."),
+    F("Which Native nation manages Monument Valley?", "Navajo Nation", ["Hopi", "Apache", "Ute"], "The Navajo Nation manages Monument Valley as a tribal park."),
     F("Which film director made Monument Valley a Western icon?", "John Ford", ["Sergio Leone", "Howard Hawks", "Clint Eastwood"], "Director John Ford made Monument Valley an icon of the Western by filming many of his movies in the area."),
     F("What are the valley's tall flat-topped rocks called?", "buttes", ["fjords", "atolls", "drumlins"], "Monument Valley’s famous towers are sandstone buttes."),
     F("What gives the valley's sandstone its red color?", "iron oxide", ["copper", "sulfur", "coal"], "Rusty iron oxide stains the sandstone red."),
@@ -21,12 +21,12 @@ export default [
     F("Which river flows through Kyiv?", "Dnipro", ["Danube", "Volga", "Don"], "Kyiv lies on the Dnipro."),
     F("Which golden-domed cathedral is Kyiv's oldest?", "Saint Sophia", ["Saint Basil", "Saint Isaac", "Saint Vitus"], "Saint Sophia dates to the 11th century."),
     F("Which Kyiv monastery is known for its cave tombs?", "Pechersk Lavra", ["Kizhi", "Rila", "Meteora"], "The Pechersk Lavra has monks buried in caves."),
-    F("Which medieval state was centered on Kyiv?", "Kievan Rus'", ["Golden Horde", "Muscovy", "Lithuania"], "Kievan Rus' was ruled from the city."),
+    F("Which medieval state was centered on Kyiv?", "Kievan Rus'", ["Golden Horde", "Muscovy", "Lithuania"], "Kyiv was a political center of the medieval state of Kievan Rus'."),
     F("Which Kyiv square was the heart of the 2014 protests?", "Maidan", ["Red Square", "Wenceslas", "Taksim"], "Kyiv’s Maidan, or Independence Square, was at the center of protests that culminated in 2014."),
     F("How deep is Arsenalna, among the world's deepest metro stations?", "105 meters", ["15 meters", "45 meters", "300 meters"], "Arsenalna lies 105 meters underground."),
   ]),
   T('karakoram', 'The Karakoram', [
-    F("Which is the highest Karakoram peak?", "K2", ["Everest", "Nanga Parbat", "Lhotse"], "The world's second-highest peak, K2, is here."),
+    F("Which is the highest Karakoram peak?", "K2", ["Everest", "Nanga Parbat", "Lhotse"], "K2, the world's second-highest peak, is the highest peak of the Karakoram range."),
     F("What does Karakoram mean in Turkic?", "black gravel", ["white snow", "high wall", "cold wind"], "The name means black gravel."),
     F("Which long glacier lies in the Karakoram?", "Siachen", ["Khumbu", "Aletsch", "Vatnajökull"], "The Siachen is one of the longest outside the poles."),
     F("Which paved road crosses the Karakoram?", "Karakoram Highway", ["Silk Highway", "Hindu Kush Road", "Burma Road"], "The Karakoram Highway links Pakistan and China."),

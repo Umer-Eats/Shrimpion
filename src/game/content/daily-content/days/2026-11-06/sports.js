@@ -4,7 +4,7 @@ export default [
   T('champions-league', 'The UEFA Champions League', [
     F("Which sport is the UEFA Champions League for?", "soccer", ["basketball", "rugby", "cricket"], "The Champions League is Europe's top club competition in soccer."),
     F("Which club has won the most European Cups?", "Real Madrid", ["Barcelona", "AC Milan", "Bayern Munich"], "Real Madrid has won the most European Cups."),
-    F("What is the Champions League trophy nicknamed?", "Big Ears", ["the Jug", "the Pot", "the Crown"], "The trophy is nicknamed Big Ears for its large handles."),
+    F("What is the Champions League trophy nicknamed?", "Big Ears", ["the Jug", "the Pot", "the Crown"], "The UEFA Champions League trophy is nicknamed Big Ears for its large handles."),
     F("What was the competition called before 1992?", "European Cup", ["UEFA Cup", "Cup Winners' Cup", "Inter-Cities Cup"], "Before 1992 it was called the European Cup."),
     F("Which English club came back from 3–0 down to win the 2005 final?", "Liverpool", ["Manchester United", "Chelsea", "Arsenal"], "The English club Liverpool came back from 3–0 down against AC Milan in Istanbul to win the 2005 Champions League final."),
     F("Which club won the first five European Cups, from 1956 to 1960?", "Real Madrid", ["Benfica", "Inter Milan", "Ajax"], "From 1956 to 1960, Real Madrid won the first five European Cups."),
@@ -19,7 +19,7 @@ export default [
   ]),
   T('boston-marathon', 'The Boston Marathon', [
     F("Since which year has the Boston Marathon been run?", "1897", ["1920", "1950", "1870"], "The Boston Marathon has been run every year since 1897."),
-    F("On which holiday is the Boston Marathon run?", "Patriots' Day", ["Memorial Day", "Labor Day", "Thanksgiving"], "The race is run on Patriots' Day in April."),
+    F("On which holiday is the Boston Marathon run?", "Patriots' Day", ["Memorial Day", "Labor Day", "Thanksgiving"], "The Boston Marathon is run on Patriots' Day in April."),
     F("What is the famous hill near mile 20 called?", "Heartbreak Hill", ["Agony Hill", "Breakneck Hill", "Last Hill"], "Runners face Heartbreak Hill near mile 20."),
     F("Who ran Boston in 1967 as the first woman with an official number?", "Kathrine Switzer", ["Bobbi Gibb", "Joan Benoit", "Grete Waitz"], "In 1967, Kathrine Switzer became the first woman to run the Boston Marathon with an official race number despite an official trying to remove her."),
     F("Who was the first woman to run the whole race, unofficially, in 1966?", "Bobbi Gibb", ["Kathrine Switzer", "Nina Kuscsik", "Sara Mae Berman"], "In 1966, Bobbi Gibb became the first woman to complete the Boston Marathon, running unofficially after hiding near the start."),
@@ -28,7 +28,7 @@ export default [
   T('figure-skating', 'Figure Skating', [
     F("On what surface is figure skating performed?", "ice", ["wood", "grass", "sand"], "Figure skating is performed on ice."),
     F("Which jump starts forward and has an extra half rotation?", "Axel", ["Lutz", "Salchow", "Loop"], "The Axel starts forward, so it has an extra half rotation."),
-    F("Who is the Axel jump named after?", "Axel Paulsen", ["Axel Salchow", "Ulrich Salchow", "Dick Button"], "The jump is named after the Norwegian skater Axel Paulsen."),
+    F("Who is the Axel jump named after?", "Axel Paulsen", ["Axel Salchow", "Ulrich Salchow", "Dick Button"], "The figure skating jump called the Axel is named after the Norwegian skater Axel Paulsen."),
     F("Which American skater landed the first quadruple Axel in competition, in 2022?", "Ilia Malinin", ["Nathan Chen", "Yuzuru Hanyu", "Vincent Zhou"], "Ilia Malinin landed the first quad Axel in competition in 2022."),
     F("Which British pair scored perfect 6.0s for Boléro in 1984?", "Torvill and Dean", ["Gordeeva and Grinkov", "Belbin and Agosto", "Virtue and Moir"], "British ice dancers Torvill and Dean won Olympic gold in 1984 after earning perfect 6.0 marks for artistic impression in their Boléro routine."),
     F("Which Norwegian skater won three Olympic golds and became a film star?", "Sonja Henie", ["Katarina Witt", "Peggy Fleming", "Dorothy Hamill"], "Sonja Henie won three Olympic golds and starred in Hollywood films."),

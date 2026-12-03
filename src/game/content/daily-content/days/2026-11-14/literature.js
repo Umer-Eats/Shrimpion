@@ -37,10 +37,10 @@ export default [
   ]),
   T('invisible-man', 'The Invisible Man', [
     F("Who wrote The Invisible Man in 1897?", "H. G. Wells", ["Jules Verne", "Bram Stoker", "Arthur Conan Doyle"], "H. G. Wells wrote The Invisible Man in 1897."),
-    F("What is the invisible scientist's name?", "Griffin", ["Jekyll", "Moreau", "Frankenstein"], "The scientist is called Griffin."),
+    F("What is the invisible scientist's name?", "Griffin", ["Jekyll", "Moreau", "Frankenstein"], "The scientist who makes himself invisible in H. G. Wells's novel The Invisible Man is called Griffin."),
     F("What does Griffin wrap his face in?", "bandages", ["a mask", "a scarf", "paint"], "Griffin wraps his face in bandages."),
     F("Who wrote a different 1952 novel called Invisible Man?", "Ralph Ellison", ["James Baldwin", "Richard Wright", "Toni Morrison"], "Ralph Ellison wrote Invisible Man in 1952."),
-    F("In which village does Wells's story begin?", "Iping", ["Hogsmeade", "Bree", "Sleepy Hollow"], "The story begins in Iping."),
+    F("In which village does Wells's story begin?", "Iping", ["Hogsmeade", "Bree", "Sleepy Hollow"], "H. G. Wells's novel The Invisible Man begins in the English village of Iping."),
     F("Why can't Griffin eat in public?", "food shows inside him", ["he has no mouth", "he is ill", "he is shy"], "In The Invisible Man, Griffin avoids eating in public because undigested food shows inside him."),
   ]),
   T('hungry-caterpillar', 'The Very Hungry Caterpillar', [

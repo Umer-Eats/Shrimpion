@@ -4,7 +4,7 @@ export default [
   T('fifa-world-cup', 'The FIFA World Cup', [
     F("Which country has won the men's FIFA World Cup the most times?", "Brazil", ["Germany", "Italy", "Argentina"], "Brazil has won the men's FIFA World Cup a record five times."),
     F("Which country hosted and won the first World Cup in 1930?", "Uruguay", ["Brazil", "Italy", "Argentina"], "Uruguay hosted and won the first FIFA World Cup in 1930."),
-    F("Which FIFA president was the original World Cup trophy named after?", "Jules Rimet", ["Sepp Blatter", "João Havelange", "Stanley Rous"], "The original trophy was named after FIFA president Jules Rimet."),
+    F("Which FIFA president was the original World Cup trophy named after?", "Jules Rimet", ["Sepp Blatter", "João Havelange", "Stanley Rous"], "The original FIFA World Cup trophy was named after FIFA president Jules Rimet."),
     F("What was the name of the dog that found the stolen World Cup trophy in London in 1966?", "Pickles", ["Lassie", "Rover", "Bobby"], "A dog named Pickles found the stolen World Cup trophy under a hedge in London in 1966."),
     F("Who scored a hat-trick for England in the 1966 World Cup final?", "Geoff Hurst", ["Bobby Charlton", "Martin Peters", "Roger Hunt"], "Geoff Hurst scored a hat-trick for England in the 1966 World Cup final."),
     F("Which French striker scored a record 13 goals at a single World Cup in 1958?", "Just Fontaine", ["Raymond Kopa", "Michel Platini", "Thierry Henry"], "Just Fontaine of France scored 13 goals at the 1958 World Cup, a record for one tournament."),

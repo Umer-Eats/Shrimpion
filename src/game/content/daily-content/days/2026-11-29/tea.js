@@ -13,7 +13,7 @@ export default [
     F("Whose wife is Lady Grey named after?", "Earl Grey's", ["King George's", "Lord Nelson's", "Duke Wellington's"], "Lady Grey is named after Earl Grey's wife."),
   ]),
   T('irish-breakfast', 'Irish Breakfast Tea', [
-    F("Which tea dominates Irish Breakfast blends?", "Assam", ["Darjeeling", "Ceylon", "Keemun"], "Assam dominates the blend."),
+    F("Which tea dominates Irish Breakfast blends?", "Assam", ["Darjeeling", "Ceylon", "Keemun"], "Irish Breakfast Tea is often based on strong Assam black tea."),
     F("Which country drinks the most tea per person in Europe?", "Ireland", ["UK", "Turkey", "Russia"], "Ireland drinks the most."),
     F("Which fruit cake is eaten with Irish tea at Halloween?", "barmbrack", ["scone", "soda bread", "porter cake"], "Halloween tea comes with barmbrack."),
     F("Which city is Barry's Tea from?", "Cork", ["Dublin", "Galway", "Limerick"], "Barry's comes from Cork."),

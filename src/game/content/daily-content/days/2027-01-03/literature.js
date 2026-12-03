@@ -1,0 +1,60 @@
+import { family } from '../family.js';
+
+export default [
+  family("jafairyroles", "Fairy Tales and Their Tasks", "fairy tale", [
+    ["Cinderella","uses a lost glass slipper to identify an unknown guest in Perrault's version"],
+    ["Rumpelstiltskin","requires a queen to guess the name of a figure who spun straw into gold"],
+    ["The Frog Prince","begins with a princess losing a golden ball in a well in the Grimms' tale"],
+    ["Dancing Princesses","requires a soldier to discover why a group of sisters wear out their shoes each night","The Twelve Dancing Princesses"],
+    ["The Six Swans","requires a sister to make shirts and stay silent to undo her brothers' enchantment"],
+    ["The Goose Girl","features a speaking horse named Falada and a servant who usurps a princess's identity"],
+  ]),
+  family("jabookframes", "Stories Within Stories", "literary work", [
+    ["The Canterbury Tales","frames its stories as a contest among pilgrims traveling to a shrine"],
+    ["The Decameron","frames its tales as stories told by people who leave Florence during a plague"],
+    ["Frankenstein","frames Victor's account with letters from Arctic explorer Robert Walton"],
+    ["Heart of Darkness","presents Marlow's story as a tale told to listeners on a boat on the Thames"],
+    ["Pale Fire","presents a poem by John Shade alongside commentary by Charles Kinbote"],
+    ["Saragossa Manuscript","uses interlocking stories told during Alphonse van Worden's travels","The novel also known as The Saragossa Manuscript"],
+  ]),
+  family("jaworldepics", "Epic Heroes and Journeys", "epic", [
+    ["The Aeneid","follows a Trojan survivor who travels toward Italy after the fall of Troy"],
+    ["Beowulf","follows a Geatish hero who fights Grendel and later a dragon"],
+    ["The Epic of Gilgamesh","follows the king of Uruk and his friendship with Enkidu"],
+    ["The Song of Roland","dramatizes the death of a warrior at the Battle of Roncevaux Pass"],
+    ["The Kalevala","follows the singer Väinämöinen and the quest involving the Sampo"],
+    ["The Poem of the Cid","follows Rodrigo Díaz de Vivar and his efforts to regain honor after exile"],
+  ]),
+  family("japoemspeakers", "Poems and Their Speakers", "poem", [
+    ["The Raven","follows a grieving speaker who hears a bird repeat Nevermore"],
+    ["My Last Duchess","presents a duke describing a portrait of his former wife"],
+    ["Dreams","urges readers to hold fast to dreams in a short poem by Langston Hughes"],
+    ["The New Colossus","portrays the Statue of Liberty as the Mother of Exiles"],
+    ["Dulce et Decorum Est","describes a gas attack from the perspective of a soldier"],
+    ["Prufrock","features a hesitant speaker who asks whether he dares to eat a peach","The Love Song of J. Alfred Prufrock"],
+  ]),
+  family("jagraphiclit", "Graphic Stories and Their Creators", "graphic work", [
+    ["Persepolis","recounts Marjane Satrapi's childhood during and after Iran's revolution"],
+    ["Fun Home","explores Alison Bechdel's relationship with her father and their family funeral home"],
+    ["American Born Chinese","weaves together stories about Jin Wang and the Monkey King"],
+    ["The Arrival","tells Shaun Tan's story of migration without written dialogue"],
+    ["Nimona","follows a shapeshifting character who becomes the sidekick of Ballister Blackheart"],
+    ["They Called Us Enemy","recounts George Takei's childhood incarceration with his Japanese American family","The graphic memoir They Called Us Enemy"],
+  ]),
+  family("janovelprofessions", "The Day Jobs of Literary Protagonists", "book", [
+    ["The Remains of the Day","follows an English butler named Stevens"],
+    ["David Copperfield","follows its main character from work in a bottling warehouse to a career as a writer"],
+    ["Invisible Man","includes the unnamed narrator working in a paint factory"],
+    ["Still Alice","follows a linguistics professor living with early-onset Alzheimer’s disease","Still Alice"],
+    ["Miss Jean Brodie","follows a schoolteacher at a girls' school in Edinburgh","The Prime of Miss Jean Brodie"],
+    ["The Mezzanine","follows an office worker named Howie on his return from lunch"],
+  ]),
+  family("jajourneysregions", "Travel Books and Their Routes", "book", [
+    ["A Walk in the Woods","describes Bill Bryson's attempt to hike the Appalachian Trail"],
+    ["The Great Railway Bazaar","describes Paul Theroux's train journey across Europe and Asia"],
+    ["Travels with Charley","describes John Steinbeck's journey across the United States with his poodle"],
+    ["In Patagonia","describes Bruce Chatwin's travels in southern South America"],
+    ["Tracks","describes Robyn Davidson's camel trek through the Australian desert"],
+    ["The Snow Leopard","describes Peter Matthiessen's journey into the Himalayas with biologist George Schaller"],
+  ]),
+];

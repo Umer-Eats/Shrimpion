@@ -7,7 +7,7 @@ export default [
     F("The binomial theorem expands powers of expressions with how many terms?", "two", ["one", "three", "four"], "A binomial is an expression with two terms, like a + b."),
     F("What does (a + b)² expand to?", "a² + 2ab + b²", ["a² + b²", "2a + 2b", "a² + ab + b²"], "The square (a + b)² expands to a² + 2ab + b²."),
     F("Which triangle of numbers gives the binomial coefficients?", "Pascal's triangle", ["Sierpiński triangle", "Penrose triangle", "Reuleaux triangle"], "Pascal's triangle gives the binomial coefficients."),
-    F("Who generalized the binomial theorem to fractional powers?", "Isaac Newton", ["Blaise Pascal", "Euler", "Fermat"], "Isaac Newton generalized the theorem to fractional powers."),
+    F("Who generalized the binomial theorem to fractional powers?", "Isaac Newton", ["Blaise Pascal", "Euler", "Fermat"], "Isaac Newton generalized the binomial theorem to fractional powers."),
     F("Which Persian mathematician knew the binomial coefficients around 1100?", "Omar Khayyam", ["Al-Khwarizmi", "Avicenna", "Al-Biruni"], "Omar Khayyam knew the binomial coefficients around 1100."),
     F("Which Chinese mathematician's triangle of 1303 predates Pascal's?", "Zhu Shijie", ["Liu Hui", "Qin Jiushao", "Yang Hui"], "Zhu Shijie published the triangle in 1303."),
   ]),

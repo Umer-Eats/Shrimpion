@@ -15,7 +15,7 @@ export default [
     F("Which two members gave the band its name?", "Fleetwood and McVie", ["Nicks and Buckingham", "Green and Spencer", "Kirwan and Welch"], "The name joins Fleetwood and McVie, the drummer and bassist."),
     F("Which country was Fleetwood Mac formed in?", "England", ["USA", "Ireland", "Australia"], "Fleetwood Mac formed in England."),
     F("Which 2020 video brought Dreams back into the charts?", "a skateboarding video", ["a cat video", "a dance video", "a cooking video"], "In 2020, a skateboarding video brought Dreams back."),
-    F("What did the band famously do while making Rumours?", "break up with each other", ["move to Mars", "go silent", "swap instruments"], "Couples in the band were starting to break up with each other."),
+    F("What did the band famously do while making Rumours?", "break up with each other", ["move to Mars", "go silent", "swap instruments"], "While Fleetwood Mac recorded Rumours, romantic partners within the band began to break up with each other."),
   ]),
   T('tabla', 'The Tabla', [
     F("How many drums make up a tabla set?", "two", ["one", "three", "four"], "A tabla set has two drums."),

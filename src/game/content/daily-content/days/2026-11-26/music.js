@@ -43,7 +43,7 @@ export default [
   ]),
   T('shakira', 'Shakira', [
     F("Which country is Shakira from?", "Colombia", ["Mexico", "Spain", "Argentina"], "Shakira is from Colombia."),
-    F("Which song says Hips Don't Lie?", "Hips Don't Lie", ["Whenever", "She Wolf", "Waka Waka"], "That is Hips Don't Lie."),
+    F("Which Shakira song about dancing features Wyclef Jean?", "Hips Don't Lie", ["Whenever", "She Wolf", "Waka Waka"], "Shakira's dance song Hips Don't Lie features Wyclef Jean."),
     F("Which World Cup song did Shakira sing in 2010?", "Waka Waka", ["La La La", "We Are One", "Shut Up and Dance"], "Shakira performed Waka Waka, the official song of the 2010 FIFA World Cup."),
     F("Which heritage is Shakira's father?", "Lebanese", ["Italian", "Greek", "Turkish"], "Shakira’s father is Lebanese."),
     F("Which dance style does Shakira often use?", "belly dancing", ["tap dance", "ballet", "breakdance"], "Shakira often uses belly dancing."),

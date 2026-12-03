@@ -6,8 +6,8 @@ export default [
     F("What is Charles Foster Kane's dying word?", "Rosebud", ["Charlie", "Xanadu", "Snowflake"], "Kane's dying word, Rosebud, sets the film's mystery in motion."),
     F("What is the name of Kane's vast Florida estate?", "Xanadu", ["Shangri-La", "Tara", "Manderley"], "Kane retreats to Xanadu, a vast and unfinished estate in Florida."),
     F("Which newspaper magnate was Kane widely seen as based on?", "William Randolph Hearst", ["Joseph Pulitzer", "Howard Hughes", "Henry Luce"], "Kane was widely seen as a portrait of the newspaper magnate William Randolph Hearst."),
-    F("Whose deep-focus cinematography kept near and far objects sharp in Citizen Kane?", "Gregg Toland", ["James Wong Howe", "Stanley Cortez", "Karl Freund"], "Gregg Toland's deep-focus cinematography kept near and far objects sharp in the same shot."),
-    F("Who shared Citizen Kane's only Oscar, for its screenplay, with Welles?", "Herman J. Mankiewicz", ["Ben Hecht", "John Houseman", "Joseph L. Mankiewicz"], "Herman J. Mankiewicz shared the film's only Oscar, for Best Original Screenplay, with Welles."),
+    F("Whose deep-focus cinematography kept near and far objects sharp in Citizen Kane?", "Gregg Toland", ["James Wong Howe", "Stanley Cortez", "Karl Freund"], "Gregg Toland's deep-focus cinematography kept near and far objects sharp in the same shot in Citizen Kane."),
+    F("Who shared Citizen Kane's only Oscar, for its screenplay, with Welles?", "Herman J. Mankiewicz", ["Ben Hecht", "John Houseman", "Joseph L. Mankiewicz"], "Herman J. Mankiewicz shared Citizen Kane's only Oscar, for Best Original Screenplay, with Orson Welles."),
   ]),
   T('spielberg', 'Steven Spielberg', [
     F("Which director made Jaws, E.T. and Jurassic Park?", "Steven Spielberg", ["George Lucas", "James Cameron", "Robert Zemeckis"], "Steven Spielberg directed Jaws, E.T. the Extra-Terrestrial and Jurassic Park."),

@@ -45,10 +45,10 @@ export default [
   ]),
   T('anne-frank', 'The Diary of Anne Frank', [
     F("In which city did Anne Frank hide?", "Amsterdam", ["Berlin", "Paris", "Brussels"], "Anne Frank hid in Amsterdam."),
-    F("What did Anne Frank call her hiding place?", "the Secret Annex", ["the Attic", "the Cellar", "the Den"], "Anne Frank called it the Secret Annex."),
+    F("What did Anne Frank call her hiding place?", "the Secret Annex", ["the Attic", "the Cellar", "the Den"], "Anne Frank called the hidden rooms where she and her family lived the Secret Annex."),
     F("What name did Anne give her diary?", "Kitty", ["Molly", "Lucy", "Annie"], "Anne called her diary Kitty."),
     F("For about how long did Anne's family hide?", "two years", ["two months", "five years", "ten years"], "Anne Frank hid for about two years."),
-    F("Who published Anne's diary after the war?", "her father Otto", ["her sister", "a teacher", "a soldier"], "After the war, her father Otto arranged publication of Anne Frank’s diary."),
+    F("Who arranged the publication of Anne Frank's diary after World War II?", "her father Otto", ["her sister", "a teacher", "a soldier"], "Anne Frank's diary was published after World War II thanks to the efforts of her father Otto."),
     F("On which birthday did Anne receive the diary?", "13th", ["10th", "12th", "16th"], "Anne Frank received it on her 13th birthday."),
   ]),
 ];

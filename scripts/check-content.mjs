@@ -12,8 +12,12 @@ const warn = (msg) => {
 };
 
 const normalize = (text) => text.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-const startsWithUnintroducedPronoun = (sentence) =>
-  /^(?:(?:in|on|at|after|before|during|by|from|for|to)\s+)?(?:he|she|it|they|his|her|its|their)(?![\p{L}\p{N}])/iu.test(sentence.trim());
+const startsWithUnnamedSubject = (sentence) => {
+  const text = sentence.trim();
+  return /^(?:(?:in|on|at|after|before|during|by|from|for|to)\s+)?(?:he|she|it|they|his|her|its|their)(?![\p{L}\p{N}])/iu.test(text)
+    || /^(?:this|that|these|those)\s+(?:is|are|was|were)\b/iu.test(text)
+    || /^(?:the|this|that)\s+(?:tea|film|book|novel|poem|song|band|group|race|event|sport|island|city|trophy|method|project|war)\s+(?:is|are|was|were|has|had|began|ended|starts|started|runs)\b/iu.test(text);
+};
 const yearsIn = (text) => new Set(text.match(/\b(?:1[4-9]|20)\d{2}\b/g));
 
 // These clues previously exposed information missing from the main teaching text.
@@ -23,6 +27,9 @@ const requiredTeachingDetails = new Map([
   ['math.cicadas.6', [/\bcicadas\b/i, /\b13\b/, /\b17\b/, /\b2024\b/]],
   ['literature.twelve-days.1', [/\bfirst day of Christmas\b/i, /\ba partridge in a pear tree\b/i]],
   ['literature.twelve-days.3', [/\bThe Twelve Days of Christmas\b/i, /\bfifth day\b/i, /\bfive gold rings\b/i]],
+  ['tea.lychee-tea.1', [/\bLychee Black Tea\b/i]],
+  ['tea.lychee-tea.2', [/\bLychee Black Tea\b/i]],
+  ['tea.lychee-tea.3', [/\bLychee Black Tea\b/i]],
 ]);
 // Rotating categories (Tea, Math, Science, Literature) reuse topics across dates, so count each topic once.
 const ROTATING = new Set(['tea', 'math', 'science', 'literature']);
@@ -32,11 +39,12 @@ const topicIds = new Set();
 const facts = new Map();
 const questions = new Map();
 
-// For the reviewed Nov 1–Dec 2 cards, a year supplied by the question must also
+// From November 1 onward, a year supplied by the question must also
 // appear in what the player learns. Check the plans so the original draw is included.
 const reviewedFactIds = new Set();
-for (let date = '2026-11-01'; date <= '2026-12-02'; date = addDays(date, 1)) {
-  for (const t of DAILY_TOPICS_BY_DATE[date] ?? []) {
+for (const [date, lineup] of Object.entries(DAILY_TOPICS_BY_DATE)) {
+  if (date < '2026-11-01') continue;
+  for (const t of lineup) {
     for (const f of t.facts) reviewedFactIds.add(f.id);
   }
 }
@@ -53,7 +61,7 @@ for (const t of topics) {
   topicIds.add(t.key);
   if (t.facts.length !== 6) warn(`${t.key}: expected 6 facts, got ${t.facts.length}`);
   for (const f of t.facts) {
-    if (startsWithUnintroducedPronoun(f.f)) warn(`${f.id}: name the subject in the teaching sentence`);
+    if (startsWithUnnamedSubject(f.f)) warn(`${f.id}: name the subject in the teaching sentence`);
     for (const detail of requiredTeachingDetails.get(f.id) ?? []) {
       if (!detail.test(f.f)) warn(`${f.id}: missing teaching detail ${detail.source}`);
     }
@@ -121,7 +129,7 @@ for (const [date, lesson] of Object.entries(PROMPT_STUDY)) {
   const answers = new Set();
   for (const [index, { question, answer, sentence }] of lesson.cards.entries()) {
     const id = `${date} prompt study card ${index + 1}`;
-    if (startsWithUnintroducedPronoun(sentence)) warn(`${id}: name the subject in the teaching sentence`);
+    if (startsWithUnnamedSubject(sentence)) warn(`${id}: name the subject in the teaching sentence`);
     const years = yearsIn(sentence);
     for (const year of yearsIn(question)) {
       if (!years.has(year)) warn(`${id}: teach the question’s year ${year}`);
