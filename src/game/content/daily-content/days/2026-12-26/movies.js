@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-26-1", "Short Subject (Cartoon) Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1951 ceremony?", "Gerald McBoing-Boing", ["The Little Orphan","Tweetie Pie","The Cat Concerto"], "The film Gerald McBoing-Boing won the Oscar for Short Subject (Cartoon) at the 1951 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1949 ceremony?", "The Little Orphan", ["Gerald McBoing-Boing","Tweetie Pie","The Cat Concerto"], "The film The Little Orphan won the Oscar for Short Subject (Cartoon) at the 1949 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1948 ceremony?", "Tweetie Pie", ["Gerald McBoing-Boing","The Little Orphan","The Cat Concerto"], "The film Tweetie Pie won the Oscar for Short Subject (Cartoon) at the 1948 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1947 ceremony?", "The Cat Concerto", ["Gerald McBoing-Boing","The Little Orphan","Tweetie Pie"], "The film The Cat Concerto won the Oscar for Short Subject (Cartoon) at the 1947 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1946 ceremony?", "Quiet Please!", ["Gerald McBoing-Boing","The Little Orphan","Tweetie Pie"], "The film Quiet Please! won the Oscar for Short Subject (Cartoon) at the 1946 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1945 ceremony?", "Mouse Trouble", ["Gerald McBoing-Boing","The Little Orphan","Tweetie Pie"], "The film Mouse Trouble won the Oscar for Short Subject (Cartoon) at the 1945 ceremony."),
+  ]),
+  T("dec-rewrite-12-26-2", "Music (Scoring of a Musical Picture) Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Music (Scoring of a Musical Picture) at the 1951 ceremony?", "Annie Get Your Gun", ["On the Town","Easter Parade","Mother Wore Tights"], "The film Annie Get Your Gun won the Oscar for Music (Scoring of a Musical Picture) at the 1951 ceremony."),
+    F("Which film won the Oscar for Music (Scoring of a Musical Picture) at the 1950 ceremony?", "On the Town", ["Annie Get Your Gun","Easter Parade","Mother Wore Tights"], "The film On the Town won the Oscar for Music (Scoring of a Musical Picture) at the 1950 ceremony."),
+    F("Which film won the Oscar for Music (Scoring of a Musical Picture) at the 1949 ceremony?", "Easter Parade", ["Annie Get Your Gun","On the Town","Mother Wore Tights"], "The film Easter Parade won the Oscar for Music (Scoring of a Musical Picture) at the 1949 ceremony."),
+    F("Which film won the Oscar for Music (Scoring of a Musical Picture) at the 1948 ceremony?", "Mother Wore Tights", ["Annie Get Your Gun","On the Town","Easter Parade"], "The film Mother Wore Tights won the Oscar for Music (Scoring of a Musical Picture) at the 1948 ceremony."),
+    F("Which film won the Oscar for Music (Scoring of a Musical Picture) at the 1947 ceremony?", "The Jolson Story", ["Annie Get Your Gun","On the Town","Easter Parade"], "The film The Jolson Story won the Oscar for Music (Scoring of a Musical Picture) at the 1947 ceremony."),
+    F("Which film won the Oscar for Music (Scoring of a Musical Picture) at the 1946 ceremony?", "Anchors Aweigh", ["Annie Get Your Gun","On the Town","Easter Parade"], "The film Anchors Aweigh won the Oscar for Music (Scoring of a Musical Picture) at the 1946 ceremony."),
+  ]),
+  T("dec-rewrite-12-26-3", "Music (Music Score of a Dramatic or Comedy Picture) Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1950 ceremony?", "The Heiress", ["The Red Shoes","A Double Life","Spellbound"], "The film The Heiress won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1950 ceremony."),
+    F("Which film won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1949 ceremony?", "The Red Shoes", ["The Heiress","A Double Life","Spellbound"], "The film The Red Shoes won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1949 ceremony."),
+    F("Which film won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1948 ceremony?", "A Double Life", ["The Heiress","The Red Shoes","Spellbound"], "The film A Double Life won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1948 ceremony."),
+    F("Which film won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1946 ceremony?", "Spellbound", ["The Heiress","The Red Shoes","A Double Life"], "The film Spellbound won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1946 ceremony."),
+    F("Which film won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1945 ceremony?", "Since You Went Away", ["The Heiress","The Red Shoes","A Double Life"], "The film Since You Went Away won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1945 ceremony."),
+    F("Which film won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1944 ceremony?", "The Song of Bernadette", ["The Heiress","The Red Shoes","A Double Life"], "The film The Song of Bernadette won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1944 ceremony."),
+  ]),
+  T("dec-rewrite-12-26-4", "Film Editing Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Film Editing at the 1951 ceremony?", "King Solomon's Mines", ["Champion","The Naked City","Body and Soul"], "The film King Solomon's Mines won the Oscar for Film Editing at the 1951 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1950 ceremony?", "Champion", ["King Solomon's Mines","The Naked City","Body and Soul"], "The film Champion won the Oscar for Film Editing at the 1950 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1949 ceremony?", "The Naked City", ["King Solomon's Mines","Champion","Body and Soul"], "The film The Naked City won the Oscar for Film Editing at the 1949 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1948 ceremony?", "Body and Soul", ["King Solomon's Mines","Champion","The Naked City"], "The film Body and Soul won the Oscar for Film Editing at the 1948 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1946 ceremony?", "National Velvet", ["King Solomon's Mines","Champion","The Naked City"], "The film National Velvet won the Oscar for Film Editing at the 1946 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1945 ceremony?", "Wilson", ["King Solomon's Mines","Champion","The Naked City"], "The film Wilson won the Oscar for Film Editing at the 1945 ceremony."),
+  ]),
+  T("dec-rewrite-12-26-5", "Documentary (Short Subject) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1959 ceremony?", "Ama Girls", ["Men against the Arctic","Thursday's Children","The Alaskan Eskimo"], "The film Ama Girls won the Oscar for Documentary (Short Subject) at the 1959 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1956 ceremony?", "Men against the Arctic", ["Ama Girls","Thursday's Children","The Alaskan Eskimo"], "The film Men against the Arctic won the Oscar for Documentary (Short Subject) at the 1956 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1955 ceremony?", "Thursday's Children", ["Ama Girls","Men against the Arctic","The Alaskan Eskimo"], "The film Thursday's Children won the Oscar for Documentary (Short Subject) at the 1955 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1954 ceremony?", "The Alaskan Eskimo", ["Ama Girls","Men against the Arctic","Thursday's Children"], "The film The Alaskan Eskimo won the Oscar for Documentary (Short Subject) at the 1954 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1953 ceremony?", "Neighbours", ["Ama Girls","Men against the Arctic","Thursday's Children"], "The film Neighbours won the Oscar for Documentary (Short Subject) at the 1953 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1952 ceremony?", "Benjy", ["Ama Girls","Men against the Arctic","Thursday's Children"], "The film Benjy won the Oscar for Documentary (Short Subject) at the 1952 ceremony."),
+  ]),
+  T("dec-rewrite-12-26-6", "Documentary (Feature) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Documentary (Feature) at the 1959 ceremony?", "White Wilderness", ["Albert Schweitzer","The Silent World","The Vanishing Prairie"], "The film White Wilderness won the Oscar for Documentary (Feature) at the 1959 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1958 ceremony?", "Albert Schweitzer", ["White Wilderness","The Silent World","The Vanishing Prairie"], "The film Albert Schweitzer won the Oscar for Documentary (Feature) at the 1958 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1957 ceremony?", "The Silent World", ["White Wilderness","Albert Schweitzer","The Vanishing Prairie"], "The film The Silent World won the Oscar for Documentary (Feature) at the 1957 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1955 ceremony?", "The Vanishing Prairie", ["White Wilderness","Albert Schweitzer","The Silent World"], "The film The Vanishing Prairie won the Oscar for Documentary (Feature) at the 1955 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1954 ceremony?", "The Living Desert", ["White Wilderness","Albert Schweitzer","The Silent World"], "The film The Living Desert won the Oscar for Documentary (Feature) at the 1954 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1953 ceremony?", "The Sea around Us", ["White Wilderness","Albert Schweitzer","The Silent World"], "The film The Sea around Us won the Oscar for Documentary (Feature) at the 1953 ceremony."),
+  ]),
+  T("dec-rewrite-12-26-7", "Directing Oscars · 1940–1959", [
+    F("Which film won the Oscar for Directing at the 1959 ceremony?", "Gigi", ["Giant","Marty","On the Waterfront"], "The film Gigi won the Oscar for Directing at the 1959 ceremony."),
+    F("Which film won the Oscar for Directing at the 1957 ceremony?", "Giant", ["Gigi","Marty","On the Waterfront"], "The film Giant won the Oscar for Directing at the 1957 ceremony."),
+    F("Which film won the Oscar for Directing at the 1956 ceremony?", "Marty", ["Gigi","Giant","On the Waterfront"], "The film Marty won the Oscar for Directing at the 1956 ceremony."),
+    F("Which film won the Oscar for Directing at the 1955 ceremony?", "On the Waterfront", ["Gigi","Giant","Marty"], "The film On the Waterfront won the Oscar for Directing at the 1955 ceremony."),
+    F("Which film won the Oscar for Directing at the 1954 ceremony?", "From Here to Eternity", ["Gigi","Giant","Marty"], "The film From Here to Eternity won the Oscar for Directing at the 1954 ceremony."),
+    F("Which film won the Oscar for Directing at the 1953 ceremony?", "The Quiet Man", ["Gigi","Giant","Marty"], "The film The Quiet Man won the Oscar for Directing at the 1953 ceremony."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-14-1", "A–H · Plants · 19", [
+    F("Which noun means large tree of Australasia?", "booyong", ["borecole","bough","boxberry"], "The noun booyong means large tree of Australasia."),
+    F("Which noun means a hardy cabbage with coarse curly leaves that do not form a head?", "borecole", ["booyong","bough","boxberry"], "The noun borecole means a hardy cabbage with coarse curly leaves that do not form a head."),
+    F("Which noun means any of the larger branches of a tree?", "bough", ["booyong","borecole","boxberry"], "The noun bough means any of the larger branches of a tree."),
+    F("Which noun means creeping woody plant of eastern North America with shiny evergreen leaves and scarlet berries?", "boxberry", ["booyong","borecole","bough"], "The noun boxberry means creeping woody plant of eastern North America with shiny evergreen leaves and scarlet berries."),
+    F("Which noun means any of various shrubs or vines of the genus Lycium with showy flowers and bright berries?", "boxthorn", ["booyong","borecole","bough"], "The noun boxthorn means any of various shrubs or vines of the genus Lycium with showy flowers and bright berries."),
+    F("Which noun means a modified leaf or leaflike part just below and protecting an inflorescence?", "bract", ["booyong","borecole","bough"], "The noun bract means a modified leaf or leaflike part just below and protecting an inflorescence."),
+  ]),
+  T("dec-rewrite-12-14-2", "A–H · Animals · 27", [
+    F("Which noun means a layer of cells on the inside of the blastula?", "blastodisc", ["blastomere","blastopore","blennioid"], "The noun blastodisc means a layer of cells on the inside of the blastula."),
+    F("Which noun means any cell resulting from cleavage of a fertilized egg?", "blastomere", ["blastodisc","blennioid","bloodhound"], "The noun blastomere means any cell resulting from cleavage of a fertilized egg."),
+    F("Which noun means the opening into the archenteron?", "blastopore", ["blastodisc","blennioid","bloodhound"], "The noun blastopore means the opening into the archenteron."),
+    F("Which noun means elongated mostly scaleless marine fishes with large pectoral fins and reduced pelvic fins?", "blennioid", ["blastodisc","blastomere","blastopore"], "The noun blennioid means elongated mostly scaleless marine fishes with large pectoral fins and reduced pelvic fins."),
+    F("Which noun means a breed of large powerful hound of European origin having very acute smell and used in tracking?", "bloodhound", ["blastodisc","blastomere","blastopore"], "The noun bloodhound means a breed of large powerful hound of European origin having very acute smell and used in tracking."),
+    F("Which noun means carnivorous or bloodsucking aquatic or terrestrial worms typically having a sucker at each end?", "bloodsucker", ["blastodisc","blastomere","blastopore"], "The noun bloodsucker means carnivorous or bloodsucking aquatic or terrestrial worms typically having a sucker at each end."),
+  ]),
+  T("dec-rewrite-12-14-3", "A–H · Groups · 19", [
+    F("Which noun means a collection of things sharing a common attribute?", "class", ["clerisy","clew","clientele"], "The noun class means a collection of things sharing a common attribute."),
+    F("Which noun means an educated and intellectual elite?", "clerisy", ["class","clew","clientele"], "The noun clerisy means an educated and intellectual elite."),
+    F("Which noun means a ball of yarn or cord or thread?", "clew", ["class","clerisy","clientele"], "The noun clew means a ball of yarn or cord or thread."),
+    F("Which noun means customers collectively?", "clientele", ["class","clerisy","clew"], "The noun clientele means customers collectively."),
+    F("Which noun means a medical establishment run by a group of medical specialists?", "clinic", ["class","clerisy","clew"], "The noun clinic means a medical establishment run by a group of medical specialists."),
+    F("Which noun means an exclusive circle of people with a common purpose?", "clique", ["class","clerisy","clew"], "The noun clique means an exclusive circle of people with a common purpose."),
+  ]),
+  T("dec-rewrite-12-14-4", "A–H · Objects and Tools · 22", [
+    F("Which noun means a saddle blanket made of buffalo hide?", "apishamore", ["apparatus","apparel","appendicle"], "The noun apishamore means a saddle blanket made of buffalo hide."),
+    F("Which noun means equipment designed to serve a specific function?", "apparatus", ["apishamore","apparel","appendicle"], "The noun apparatus means equipment designed to serve a specific function."),
+    F("Which noun means clothing in general?", "apparel", ["apishamore","apparatus","appendicle"], "The noun apparel means clothing in general."),
+    F("Which noun means a small appendage?", "appendicle", ["apishamore","apparatus","apparel"], "The noun appendicle means a small appendage."),
+    F("Which noun means a device or control that is very useful for a particular job?", "appliance", ["apishamore","apparatus","apparel"], "The noun appliance means a device or control that is very useful for a particular job."),
+    F("Which noun means a device for applying a substance?", "applicator", ["apishamore","apparatus","apparel"], "The noun applicator means a device for applying a substance."),
+  ]),
+  T("dec-rewrite-12-14-5", "A–H · Sizes and Quantities · 27", [
+    F("Which noun means a unit of length equal to 220 yards?", "furlong", ["gain","gallon","gauss"], "The noun furlong means a unit of length equal to 220 yards."),
+    F("Which noun means a quantity that is added?", "gain", ["furlong","gallon","gauss"], "The noun gain means a quantity that is added."),
+    F("Which noun means United States liquid unit equal to 4 quarts or 3.785 liters?", "gallon", ["furlong","gain","gauss"], "The noun gallon means United States liquid unit equal to 4 quarts or 3.785 liters."),
+    F("Which noun means a unit of magnetic flux density equal to 1 maxwell per square centimeter?", "gauss", ["furlong","gain","gallon"], "The noun gauss means a unit of magnetic flux density equal to 1 maxwell per square centimeter."),
+    F("Which noun means a unit of weight equivalent to 1 billion tonnes?", "gigatonne", ["furlong","gain","gallon"], "The noun gigatonne means a unit of weight equivalent to 1 billion tonnes."),
+    F("Which noun means a unit of magnetomotive force equal to 0.7958 ampere-turns?", "gilbert", ["furlong","gain","gallon"], "The noun gilbert means a unit of magnetomotive force equal to 0.7958 ampere-turns."),
+  ]),
+  T("dec-rewrite-12-14-6", "A–H · Acts and Activities · 24", [
+    F("Which noun means training patients in self-induced relaxation?", "autogenics", ["autolatry","autosuggestion","avenue"], "The noun autogenics means training patients in self-induced relaxation."),
+    F("Which noun means the worship of yourself?", "autolatry", ["autogenics","autosuggestion","avenue"], "The noun autolatry means the worship of yourself."),
+    F("Which noun means a system for self-improvement developed by Emile Coue which was popular in the 1920s and 1930s?", "autosuggestion", ["autogenics","autolatry","avenue"], "The noun autosuggestion means a system for self-improvement developed by Emile Coue which was popular in the 1920s and 1930s."),
+    F("Which noun means a line of approach?", "avenue", ["autogenics","autolatry","autosuggestion"], "The noun avenue means a line of approach."),
+    F("Which noun means the act of preventing something from occurring?", "averting", ["autogenics","autolatry","autosuggestion"], "The noun averting means the act of preventing something from occurring."),
+    F("Which noun means an auxiliary activity?", "avocation", ["autogenics","autolatry","autosuggestion"], "The noun avocation means an auxiliary activity."),
+  ]),
+  T("dec-rewrite-12-14-7", "A–H · States and Conditions · 36", [
+    F("Which noun means inflammation of both the head of the penis and the foreskin?", "balanoposthitis", ["baldness","ballgame","balminess"], "The noun balanoposthitis means inflammation of both the head of the penis and the foreskin."),
+    F("Which noun means the condition of having no hair on the top of the head?", "baldness", ["balanoposthitis","ballgame","bane"], "The noun baldness means the condition of having no hair on the top of the head."),
+    F("Which noun means a particular situation that is radically different from the preceding situation?", "ballgame", ["balanoposthitis","baldness","balminess"], "The noun ballgame means a particular situation that is radically different from the preceding situation."),
+    F("Which noun means the quality of weather that is deliciously mild and soothing?", "balminess", ["balanoposthitis","ballgame","bane"], "The noun balminess means the quality of weather that is deliciously mild and soothing."),
+    F("Which noun means something causing misery or death?", "bane", ["balanoposthitis","baldness","ballgame"], "The noun bane means something causing misery or death."),
+    F("Which noun means a state of complete lack of some abstract property?", "bankruptcy", ["balanoposthitis","baldness","ballgame"], "The noun bankruptcy means a state of complete lack of some abstract property."),
+  ]),
+];

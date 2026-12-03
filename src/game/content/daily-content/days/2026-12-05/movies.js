@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-05-1", "Visual Effects Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Visual Effects at the 2013 ceremony?", "Life of Pi", ["Hugo","Inception","Avatar"], "The film Life of Pi won the Oscar for Visual Effects at the 2013 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2012 ceremony?", "Hugo", ["Life of Pi","Inception","Avatar"], "The film Hugo won the Oscar for Visual Effects at the 2012 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2011 ceremony?", "Inception", ["Life of Pi","Hugo","Avatar"], "The film Inception won the Oscar for Visual Effects at the 2011 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2010 ceremony?", "Avatar", ["Life of Pi","Hugo","Inception"], "The film Avatar won the Oscar for Visual Effects at the 2010 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2008 ceremony?", "The Golden Compass", ["Life of Pi","Hugo","Inception"], "The film The Golden Compass won the Oscar for Visual Effects at the 2008 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2006 ceremony?", "King Kong", ["Life of Pi","Hugo","Inception"], "The film King Kong won the Oscar for Visual Effects at the 2006 ceremony."),
+  ]),
+  T("dec-rewrite-12-05-2", "Sound Mixing Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Sound Mixing at the 2013 ceremony?", "Les Mis_rables", ["Hugo","Inception","The Hurt Locker"], "The film Les Mis_rables won the Oscar for Sound Mixing at the 2013 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2012 ceremony?", "Hugo", ["Les Mis_rables","Inception","The Hurt Locker"], "The film Hugo won the Oscar for Sound Mixing at the 2012 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2011 ceremony?", "Inception", ["Les Mis_rables","Hugo","The Hurt Locker"], "The film Inception won the Oscar for Sound Mixing at the 2011 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2010 ceremony?", "The Hurt Locker", ["Les Mis_rables","Hugo","Inception"], "The film The Hurt Locker won the Oscar for Sound Mixing at the 2010 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2009 ceremony?", "Slumdog Millionaire", ["Les Mis_rables","Hugo","Inception"], "The film Slumdog Millionaire won the Oscar for Sound Mixing at the 2009 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2008 ceremony?", "The Bourne Ultimatum", ["Les Mis_rables","Hugo","Inception"], "The film The Bourne Ultimatum won the Oscar for Sound Mixing at the 2008 ceremony."),
+  ]),
+  T("dec-rewrite-12-05-3", "Sound Editing Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Sound Editing at the 2012 ceremony?", "Hugo", ["Inception","The Hurt Locker","The Dark Knight"], "The film Hugo won the Oscar for Sound Editing at the 2012 ceremony."),
+    F("Which film won the Oscar for Sound Editing at the 2011 ceremony?", "Inception", ["Hugo","The Hurt Locker","The Dark Knight"], "The film Inception won the Oscar for Sound Editing at the 2011 ceremony."),
+    F("Which film won the Oscar for Sound Editing at the 2010 ceremony?", "The Hurt Locker", ["Hugo","Inception","The Dark Knight"], "The film The Hurt Locker won the Oscar for Sound Editing at the 2010 ceremony."),
+    F("Which film won the Oscar for Sound Editing at the 2009 ceremony?", "The Dark Knight", ["Hugo","Inception","The Hurt Locker"], "The film The Dark Knight won the Oscar for Sound Editing at the 2009 ceremony."),
+    F("Which film won the Oscar for Sound Editing at the 2008 ceremony?", "The Bourne Ultimatum", ["Hugo","Inception","The Hurt Locker"], "The film The Bourne Ultimatum won the Oscar for Sound Editing at the 2008 ceremony."),
+    F("Which film won the Oscar for Sound Editing at the 2007 ceremony?", "Letters from Iwo Jima", ["Hugo","Inception","The Hurt Locker"], "The film Letters from Iwo Jima won the Oscar for Sound Editing at the 2007 ceremony."),
+  ]),
+  T("dec-rewrite-12-05-4", "Short Film (Live Action) Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Short Film (Live Action) at the 2013 ceremony?", "Curfew", ["The Shore","God of Love","The New Tenants"], "The film Curfew won the Oscar for Short Film (Live Action) at the 2013 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 2012 ceremony?", "The Shore", ["Curfew","God of Love","The New Tenants"], "The film The Shore won the Oscar for Short Film (Live Action) at the 2012 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 2011 ceremony?", "God of Love", ["Curfew","The Shore","The New Tenants"], "The film God of Love won the Oscar for Short Film (Live Action) at the 2011 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 2010 ceremony?", "The New Tenants", ["Curfew","The Shore","God of Love"], "The film The New Tenants won the Oscar for Short Film (Live Action) at the 2010 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 2009 ceremony?", "Spielzeugland (Toyland)", ["Curfew","The Shore","God of Love"], "The film Spielzeugland (Toyland) won the Oscar for Short Film (Live Action) at the 2009 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 2007 ceremony?", "West Bank Story", ["Curfew","The Shore","God of Love"], "The film West Bank Story won the Oscar for Short Film (Live Action) at the 2007 ceremony."),
+  ]),
+  T("dec-rewrite-12-05-5", "Short Film (Animated) Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Short Film (Animated) at the 2013 ceremony?", "Paperman", ["The Lost Thing","Logorama","Peter & the Wolf"], "The film Paperman won the Oscar for Short Film (Animated) at the 2013 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 2011 ceremony?", "The Lost Thing", ["Paperman","Logorama","Peter & the Wolf"], "The film The Lost Thing won the Oscar for Short Film (Animated) at the 2011 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 2010 ceremony?", "Logorama", ["Paperman","The Lost Thing","Peter & the Wolf"], "The film Logorama won the Oscar for Short Film (Animated) at the 2010 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 2008 ceremony?", "Peter & the Wolf", ["Paperman","The Lost Thing","Logorama"], "The film Peter & the Wolf won the Oscar for Short Film (Animated) at the 2008 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 2007 ceremony?", "The Danish Poet", ["Paperman","The Lost Thing","Logorama"], "The film The Danish Poet won the Oscar for Short Film (Animated) at the 2007 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 2005 ceremony?", "Ryan", ["Paperman","The Lost Thing","Logorama"], "The film Ryan won the Oscar for Short Film (Animated) at the 2005 ceremony."),
+  ]),
+  T("dec-rewrite-12-05-6", "Production Design Oscars · 2000–2019", [
+    F("Which film won the Oscar for Production Design at the 2019 ceremony?", "Black Panther", ["The Shape of Water","La La Land","Mad Max: Fury Road"], "The film Black Panther won the Oscar for Production Design at the 2019 ceremony."),
+    F("Which film won the Oscar for Production Design at the 2018 ceremony?", "The Shape of Water", ["Black Panther","La La Land","Mad Max: Fury Road"], "The film The Shape of Water won the Oscar for Production Design at the 2018 ceremony."),
+    F("Which film won the Oscar for Production Design at the 2017 ceremony?", "La La Land", ["Black Panther","The Shape of Water","Mad Max: Fury Road"], "The film La La Land won the Oscar for Production Design at the 2017 ceremony."),
+    F("Which film won the Oscar for Production Design at the 2016 ceremony?", "Mad Max: Fury Road", ["Black Panther","The Shape of Water","La La Land"], "The film Mad Max: Fury Road won the Oscar for Production Design at the 2016 ceremony."),
+    F("Which film won the Oscar for Production Design at the 2015 ceremony?", "The Grand Budapest Hotel", ["Black Panther","The Shape of Water","La La Land"], "The film The Grand Budapest Hotel won the Oscar for Production Design at the 2015 ceremony."),
+    F("Which film won the Oscar for Production Design at the 2014 ceremony?", "The Great Gatsby", ["Black Panther","The Shape of Water","La La Land"], "The film The Great Gatsby won the Oscar for Production Design at the 2014 ceremony."),
+  ]),
+  T("dec-rewrite-12-05-7", "Best Picture Oscars · 2000–2019", [
+    F("Which film won the Oscar for Best Picture at the 2019 ceremony?", "Green Book", ["The Shape of Water","Moonlight","Spotlight"], "The film Green Book won the Oscar for Best Picture at the 2019 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2018 ceremony?", "The Shape of Water", ["Green Book","Moonlight","Spotlight"], "The film The Shape of Water won the Oscar for Best Picture at the 2018 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2017 ceremony?", "Moonlight", ["Green Book","The Shape of Water","Spotlight"], "The film Moonlight won the Oscar for Best Picture at the 2017 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2016 ceremony?", "Spotlight", ["Green Book","The Shape of Water","Moonlight"], "The film Spotlight won the Oscar for Best Picture at the 2016 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2014 ceremony?", "12 Years a Slave", ["Green Book","The Shape of Water","Moonlight"], "The film 12 Years a Slave won the Oscar for Best Picture at the 2014 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2013 ceremony?", "Argo", ["Green Book","The Shape of Water","Moonlight"], "The film Argo won the Oscar for Best Picture at the 2013 ceremony."),
+  ]),
+];

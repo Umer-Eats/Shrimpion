@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-11-1", "A–H · Plants · 15", [
+    F("Which noun means avens of Virginia having pale or greenish yellow flowers?", "bennet", ["bignoniad","bilberry","bilimbi"], "The noun bennet means avens of Virginia having pale or greenish yellow flowers."),
+    F("Which noun means any woody plant of the family Bignoniaceae?", "bignoniad", ["bennet","bilberry","bilimbi"], "The noun bignoniad means any woody plant of the family Bignoniaceae."),
+    F("Which noun means erect European blueberry having solitary flowers and blue-black berries?", "bilberry", ["bennet","bignoniad","bilimbi"], "The noun bilberry means erect European blueberry having solitary flowers and blue-black berries."),
+    F("Which noun means East Indian evergreen tree bearing very acid fruit?", "bilimbi", ["bennet","bignoniad","bilberry"], "The noun bilimbi means East Indian evergreen tree bearing very acid fruit."),
+    F("Which noun means a North American tree of the genus Liquidambar having prickly spherical fruit clusters and fragrant sap?", "bilsted", ["bennet","bignoniad","bilberry"], "The noun bilsted means a North American tree of the genus Liquidambar having prickly spherical fruit clusters and fragrant sap."),
+    F("Which noun means valuable fiber plant of East Indies now widespread in cultivation?", "bimli", ["bennet","bignoniad","bilberry"], "The noun bimli means valuable fiber plant of East Indies now widespread in cultivation."),
+  ]),
+  T("dec-rewrite-12-11-2", "A–H · Animals · 22", [
+    F("Which noun means cattle that are reared for their meat?", "beef", ["bellbird","bergall","beroe"], "The noun beef means cattle that are reared for their meat."),
+    F("Which noun means any of several tropical American birds of the genus Procnias having a bell-like call?", "bellbird", ["beef","bergall","beroe"], "The noun bellbird means any of several tropical American birds of the genus Procnias having a bell-like call."),
+    F("Which noun means common in north Atlantic coastal waters of the United States?", "bergall", ["beef","bellbird","beroe"], "The noun bergall means common in north Atlantic coastal waters of the United States."),
+    F("Which noun means delicately iridescent thimble-shaped ctenophores?", "beroe", ["beef","bellbird","bergall"], "The noun beroe means delicately iridescent thimble-shaped ctenophores."),
+    F("Which noun means short-nosed rat kangaroo?", "bettong", ["beef","bellbird","bergall"], "The noun bettong means short-nosed rat kangaroo."),
+    F("Which noun means adult female chicken?", "biddy", ["beef","bellbird","bergall"], "The noun biddy means adult female chicken."),
+  ]),
+  T("dec-rewrite-12-11-3", "A–H · Groups · 14", [
+    F("Which noun means nonelective government officials?", "bureaucratism", ["business","businessmen","caboodle"], "The noun bureaucratism means nonelective government officials."),
+    F("Which noun means a commercial or industrial enterprise and the people who constitute it?", "business", ["bureaucratism","businessmen","caboodle"], "The noun business means a commercial or industrial enterprise and the people who constitute it."),
+    F("Which noun means the body of individuals who manage businesses?", "businessmen", ["bureaucratism","caboodle","cadre"], "The noun businessmen means the body of individuals who manage businesses."),
+    F("Which noun means any collection in its entirety?", "caboodle", ["bureaucratism","business","businessmen"], "The noun caboodle means any collection in its entirety."),
+    F("Which noun means a small unit serving as part of or as the nucleus of a larger political movement?", "cadre", ["bureaucratism","business","businessmen"], "The noun cadre means a small unit serving as part of or as the nucleus of a larger political movement."),
+    F("Which noun means a noisy boisterous parade?", "callathump", ["bureaucratism","business","businessmen"], "The noun callathump means a noisy boisterous parade."),
+  ]),
+  T("dec-rewrite-12-11-4", "A–H · Objects and Tools · 16", [
+    F("Which noun means a bulldozer with an angled moldboard to push earth to one side?", "angledozer", ["animalization","anklet","anklets"], "The noun angledozer means a bulldozer with an angled moldboard to push earth to one side."),
+    F("Which noun means a depiction in the form of an animal?", "animalization", ["angledozer","anklet","anklets"], "The noun animalization means a depiction in the form of an animal."),
+    F("Which noun means a shoe for a child or woman that has a strap around the ankle?", "anklet", ["angledozer","animalization","ankus"], "The noun anklet means a shoe for a child or woman that has a strap around the ankle."),
+    F("Which noun means a sock that reaches just above the ankle?", "anklets", ["angledozer","animalization","ankus"], "The noun anklets means a sock that reaches just above the ankle."),
+    F("Which noun means an elephant goad with a sharp spike and a hook?", "ankus", ["angledozer","animalization","anklet"], "The noun ankus means an elephant goad with a sharp spike and a hook."),
+    F("Which noun means an addition that extends a main building?", "annex", ["angledozer","animalization","anklet"], "The noun annex means an addition that extends a main building."),
+  ]),
+  T("dec-rewrite-12-11-5", "A–H · Sizes and Quantities · 12", [
+    F("Which noun means expressions used when two dice are thrown and both come up showing one spot?", "craps", ["crateful","crumb","cubit"], "The noun craps means expressions used when two dice are thrown and both come up showing one spot."),
+    F("Which noun means the quantity contained in a crate?", "crateful", ["craps","crumb","cubit"], "The noun crateful means the quantity contained in a crate."),
+    F("Which noun means a very small quantity of something?", "crumb", ["craps","crateful","cubit"], "The noun crumb means a very small quantity of something."),
+    F("Which noun means an ancient unit of length based on the length of the forearm?", "cubit", ["craps","crateful","crumb"], "The noun cubit means an ancient unit of length based on the length of the forearm."),
+    F("Which noun means the quantity a cup will hold?", "cupful", ["craps","crateful","crumb"], "The noun cupful means the quantity a cup will hold."),
+    F("Which noun means a designated limit beyond which something cannot function or must be terminated?", "cutoff", ["craps","crateful","crumb"], "The noun cutoff means a designated limit beyond which something cannot function or must be terminated."),
+  ]),
+  T("dec-rewrite-12-11-6", "A–H · Acts and Activities · 18", [
+    F("Which noun means the formal act of approving?", "approval", ["aquaculture","aquatics","arboriculture"], "The noun approval means the formal act of approving."),
+    F("Which noun means rearing aquatic animals or cultivating aquatic plants for food?", "aquaculture", ["approval","aquatics","arboriculture"], "The noun aquaculture means rearing aquatic animals or cultivating aquatic plants for food."),
+    F("Which noun means sports that involve bodies of water?", "aquatics", ["approval","aquaculture","arboriculture"], "The noun aquatics means sports that involve bodies of water."),
+    F("Which noun means the tending of and caring for trees?", "arboriculture", ["approval","aquaculture","aquatics"], "The noun arboriculture means the tending of and caring for trees."),
+    F("Which noun means the worship of trees?", "arborolatry", ["approval","aquaculture","aquatics"], "The noun arborolatry means the worship of trees."),
+    F("Which noun means the sport of shooting arrows with a bow?", "archery", ["approval","aquaculture","aquatics"], "The noun archery means the sport of shooting arrows with a bow."),
+  ]),
+  T("dec-rewrite-12-11-7", "A–H · States and Conditions · 26", [
+    F("Which noun means a disorder of the vocal organs that results in the loss of voice?", "aphonia", ["aplasia","apnea","appendicitis"], "The noun aphonia means a disorder of the vocal organs that results in the loss of voice."),
+    F("Which noun means failure of some tissue or organ to develop?", "aplasia", ["aphonia","apnea","appendicitis"], "The noun aplasia means failure of some tissue or organ to develop."),
+    F("Which noun means transient cessation of respiration?", "apnea", ["aphonia","aplasia","appendicitis"], "The noun apnea means transient cessation of respiration."),
+    F("Which noun means inflammation of the vermiform appendix?", "appendicitis", ["aphonia","aplasia","apnea"], "The noun appendicitis means inflammation of the vermiform appendix."),
+    F("Which noun means inability to make purposeful movements?", "apraxia", ["aphonia","apnea","appendicitis"], "The noun apraxia means inability to make purposeful movements."),
+    F("Which noun means a morbid fear of drowning?", "aquaphobia", ["aphonia","aplasia","apnea"], "The noun aquaphobia means a morbid fear of drowning."),
+  ]),
+];

@@ -110,6 +110,21 @@ for (const [date, packs] of Object.entries(DAILY_CONTENT)) {
   }
 }
 
+// These dates have original Tea and Math packs. Keep the legacy rotations out of Daily.
+const rewrittenTopics = new Set();
+for (let date = '2026-12-05'; date <= '2026-12-31'; date = addDays(date, 1)) {
+  for (const category of ['tea', 'math']) {
+    const topics = DAILY_CONTENT[date]?.[category] ?? [];
+    if (topics.length !== TOPICS_PER_DIVE || topics.some(({ id }) => !id.startsWith(`dec-rewrite-${category}-`))) {
+      warn(`${date}: ${category} must use the seven rewritten topics`);
+    }
+    for (const { id } of topics) {
+      if (rewrittenTopics.has(id)) warn(`${date}: rewritten topic ${id} already appeared`);
+      rewrittenTopics.add(id);
+    }
+  }
+}
+
 const topicDates = new Map();
 const dates = [...Object.keys(DAILY_CONTENT), LAST_LEGACY_DATE].sort();
 const end = dates.at(-1);

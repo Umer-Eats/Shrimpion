@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-15-1", "Foreign Language Film Oscars · 1980–1999 · 3", [
+    F("Which film won the Oscar for Foreign Language Film at the 1987 ceremony?", "The Assault", ["The Official Story","Dangerous Moves","Fanny & Alexander"], "The film The Assault won the Oscar for Foreign Language Film at the 1987 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1986 ceremony?", "The Official Story", ["The Assault","Dangerous Moves","Fanny & Alexander"], "The film The Official Story won the Oscar for Foreign Language Film at the 1986 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1985 ceremony?", "Dangerous Moves", ["The Assault","The Official Story","Fanny & Alexander"], "The film Dangerous Moves won the Oscar for Foreign Language Film at the 1985 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1984 ceremony?", "Fanny & Alexander", ["The Assault","The Official Story","Dangerous Moves"], "The film Fanny & Alexander won the Oscar for Foreign Language Film at the 1984 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1982 ceremony?", "Mephisto", ["The Assault","The Official Story","Dangerous Moves"], "The film Mephisto won the Oscar for Foreign Language Film at the 1982 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1980 ceremony?", "The Tin Drum", ["The Assault","The Official Story","Dangerous Moves"], "The film The Tin Drum won the Oscar for Foreign Language Film at the 1980 ceremony."),
+  ]),
+  T("dec-rewrite-12-15-2", "Film Editing Oscars · 1980–1999 · 3", [
+    F("Which film won the Oscar for Film Editing at the 1986 ceremony?", "Witness", ["The Killing Fields","The Right Stuff","Gandhi"], "The film Witness won the Oscar for Film Editing at the 1986 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1985 ceremony?", "The Killing Fields", ["Witness","The Right Stuff","Gandhi"], "The film The Killing Fields won the Oscar for Film Editing at the 1985 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1984 ceremony?", "The Right Stuff", ["Witness","The Killing Fields","Gandhi"], "The film The Right Stuff won the Oscar for Film Editing at the 1984 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1983 ceremony?", "Gandhi", ["Witness","The Killing Fields","The Right Stuff"], "The film Gandhi won the Oscar for Film Editing at the 1983 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1982 ceremony?", "Raiders of the Lost Ark", ["Witness","The Killing Fields","The Right Stuff"], "The film Raiders of the Lost Ark won the Oscar for Film Editing at the 1982 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1981 ceremony?", "Raging Bull", ["Witness","The Killing Fields","The Right Stuff"], "The film Raging Bull won the Oscar for Film Editing at the 1981 ceremony."),
+  ]),
+  T("dec-rewrite-12-15-3", "Directing Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Directing at the 1993 ceremony?", "Unforgiven", ["The Silence of the Lambs","Dances With Wolves","Rain Man"], "The film Unforgiven won the Oscar for Directing at the 1993 ceremony."),
+    F("Which film won the Oscar for Directing at the 1992 ceremony?", "The Silence of the Lambs", ["Unforgiven","Dances With Wolves","Rain Man"], "The film The Silence of the Lambs won the Oscar for Directing at the 1992 ceremony."),
+    F("Which film won the Oscar for Directing at the 1991 ceremony?", "Dances With Wolves", ["Unforgiven","The Silence of the Lambs","Rain Man"], "The film Dances With Wolves won the Oscar for Directing at the 1991 ceremony."),
+    F("Which film won the Oscar for Directing at the 1989 ceremony?", "Rain Man", ["Unforgiven","The Silence of the Lambs","Dances With Wolves"], "The film Rain Man won the Oscar for Directing at the 1989 ceremony."),
+    F("Which film won the Oscar for Directing at the 1988 ceremony?", "The Last Emperor", ["Unforgiven","The Silence of the Lambs","Dances With Wolves"], "The film The Last Emperor won the Oscar for Directing at the 1988 ceremony."),
+    F("Which film won the Oscar for Directing at the 1987 ceremony?", "Platoon", ["Unforgiven","The Silence of the Lambs","Dances With Wolves"], "The film Platoon won the Oscar for Directing at the 1987 ceremony."),
+  ]),
+  T("dec-rewrite-12-15-4", "Costume Design Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Costume Design at the 1992 ceremony?", "Bugsy", ["Cyrano de Bergerac","Henry V","Dangerous Liaisons"], "The film Bugsy won the Oscar for Costume Design at the 1992 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1991 ceremony?", "Cyrano de Bergerac", ["Bugsy","Henry V","Dangerous Liaisons"], "The film Cyrano de Bergerac won the Oscar for Costume Design at the 1991 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1990 ceremony?", "Henry V", ["Bugsy","Cyrano de Bergerac","Dangerous Liaisons"], "The film Henry V won the Oscar for Costume Design at the 1990 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1989 ceremony?", "Dangerous Liaisons", ["Bugsy","Cyrano de Bergerac","Henry V"], "The film Dangerous Liaisons won the Oscar for Costume Design at the 1989 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1988 ceremony?", "The Last Emperor", ["Bugsy","Cyrano de Bergerac","Henry V"], "The film The Last Emperor won the Oscar for Costume Design at the 1988 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1987 ceremony?", "A Room with a View", ["Bugsy","Cyrano de Bergerac","Henry V"], "The film A Room with a View won the Oscar for Costume Design at the 1987 ceremony."),
+  ]),
+  T("dec-rewrite-12-15-5", "Cinematography Oscars · 1980–1999", [
+    F("Which film won the Oscar for Cinematography at the 1999 ceremony?", "Saving Private Ryan", ["Titanic","The English Patient","Braveheart"], "The film Saving Private Ryan won the Oscar for Cinematography at the 1999 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1998 ceremony?", "Titanic", ["Saving Private Ryan","The English Patient","Braveheart"], "The film Titanic won the Oscar for Cinematography at the 1998 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1997 ceremony?", "The English Patient", ["Saving Private Ryan","Titanic","Braveheart"], "The film The English Patient won the Oscar for Cinematography at the 1997 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1996 ceremony?", "Braveheart", ["Saving Private Ryan","Titanic","The English Patient"], "The film Braveheart won the Oscar for Cinematography at the 1996 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1995 ceremony?", "Legends of the Fall", ["Saving Private Ryan","Titanic","The English Patient"], "The film Legends of the Fall won the Oscar for Cinematography at the 1995 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1994 ceremony?", "Schindler's List", ["Saving Private Ryan","Titanic","The English Patient"], "The film Schindler's List won the Oscar for Cinematography at the 1994 ceremony."),
+  ]),
+  T("dec-rewrite-12-15-6", "Art Direction Oscars · 1980–1999", [
+    F("Which film won the Oscar for Art Direction at the 1999 ceremony?", "Shakespeare in Love", ["Titanic","The English Patient","Restoration"], "The film Shakespeare in Love won the Oscar for Art Direction at the 1999 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1998 ceremony?", "Titanic", ["Shakespeare in Love","The English Patient","Restoration"], "The film Titanic won the Oscar for Art Direction at the 1998 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1997 ceremony?", "The English Patient", ["Shakespeare in Love","Titanic","Restoration"], "The film The English Patient won the Oscar for Art Direction at the 1997 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1996 ceremony?", "Restoration", ["Shakespeare in Love","Titanic","The English Patient"], "The film Restoration won the Oscar for Art Direction at the 1996 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1994 ceremony?", "Schindler's List", ["Shakespeare in Love","Titanic","The English Patient"], "The film Schindler's List won the Oscar for Art Direction at the 1994 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1993 ceremony?", "Howards End", ["Shakespeare in Love","Titanic","The English Patient"], "The film Howards End won the Oscar for Art Direction at the 1993 ceremony."),
+  ]),
+  T("dec-rewrite-12-15-7", "Actress in a Supporting Role Oscars · 1980–1999", [
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1999 ceremony?", "Shakespeare in Love", ["L.A. Confidential","The English Patient","Mighty Aphrodite"], "The film Shakespeare in Love won the Oscar for Actress in a Supporting Role at the 1999 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1998 ceremony?", "L.A. Confidential", ["Shakespeare in Love","The English Patient","Mighty Aphrodite"], "The film L.A. Confidential won the Oscar for Actress in a Supporting Role at the 1998 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1997 ceremony?", "The English Patient", ["Shakespeare in Love","L.A. Confidential","Mighty Aphrodite"], "The film The English Patient won the Oscar for Actress in a Supporting Role at the 1997 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1996 ceremony?", "Mighty Aphrodite", ["Shakespeare in Love","L.A. Confidential","The English Patient"], "The film Mighty Aphrodite won the Oscar for Actress in a Supporting Role at the 1996 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1995 ceremony?", "Bullets over Broadway", ["Shakespeare in Love","L.A. Confidential","The English Patient"], "The film Bullets over Broadway won the Oscar for Actress in a Supporting Role at the 1995 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1994 ceremony?", "The Piano", ["Shakespeare in Love","L.A. Confidential","The English Patient"], "The film The Piano won the Oscar for Actress in a Supporting Role at the 1994 ceremony."),
+  ]),
+];

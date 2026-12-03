@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-08-1", "Land Borders · Africa · 5", [
+    F("Which country shares land borders with Algeria, Mali, Senegal, Western Sahara?", "Mauritania", ["Malawi","Namibia","Nigeria"], "The country Mauritania shares land borders with Algeria, Mali, Senegal, Western Sahara."),
+    F("Which country shares land borders with Mozambique, Tanzania, Zambia?", "Malawi", ["Mauritania","Namibia","Nigeria"], "The country Malawi shares land borders with Mozambique, Tanzania, Zambia."),
+    F("Which country shares land borders with Angola, Botswana, South Africa, Zambia?", "Namibia", ["Mauritania","Malawi","Nigeria"], "The country Namibia shares land borders with Angola, Botswana, South Africa, Zambia."),
+    F("Which country shares land borders with Benin, Cameroon, Chad, Niger?", "Nigeria", ["Mauritania","Malawi","Namibia"], "The country Nigeria shares land borders with Benin, Cameroon, Chad, Niger."),
+    F("Which country shares land borders with Burundi, DR Congo, Tanzania, Uganda?", "Rwanda", ["Mauritania","Malawi","Namibia"], "The country Rwanda shares land borders with Burundi, DR Congo, Tanzania, Uganda."),
+    F("Which country shares land borders with Gambia, Guinea, Guinea-Bissau, Mali, Mauritania?", "Senegal", ["Mauritania","Malawi","Namibia"], "The country Senegal shares land borders with Gambia, Guinea, Guinea-Bissau, Mali, Mauritania."),
+  ]),
+  T("dec-rewrite-12-08-2", "Land Borders · Europe · 5", [
+    F("Which country shares land borders with Albania, Bosnia and Herzegovina, Croatia, Kosovo, Serbia?", "Montenegro", ["Netherlands","Norway","Poland"], "The country Montenegro shares land borders with Albania, Bosnia and Herzegovina, Croatia, Kosovo, Serbia."),
+    F("Which country shares land borders with Belgium, Germany?", "Netherlands", ["Montenegro","Norway","Poland"], "The country Netherlands shares land borders with Belgium, Germany."),
+    F("Which country shares land borders with Finland, Russia, Sweden?", "Norway", ["Montenegro","Netherlands","Poland"], "The country Norway shares land borders with Finland, Russia, Sweden."),
+    F("Which country shares land borders with Belarus, Czechia, Germany, Lithuania, Russia, Slovakia, Ukraine?", "Poland", ["Montenegro","Netherlands","Norway"], "The country Poland shares land borders with Belarus, Czechia, Germany, Lithuania, Russia, Slovakia, Ukraine."),
+    F("Which country shares land borders with Bulgaria, Hungary, Moldova, Serbia, Ukraine?", "Romania", ["Montenegro","Netherlands","Norway"], "The country Romania shares land borders with Bulgaria, Hungary, Moldova, Serbia, Ukraine."),
+    F("Which country shares land borders with Azerbaijan, Belarus, China, Estonia, Finland, Georgia, Kazakhstan, Latvia, Lithuania, Mongolia, North Korea, Norway, Poland, Ukraine?", "Russia", ["Montenegro","Netherlands","Norway"], "The country Russia shares land borders with Azerbaijan, Belarus, China, Estonia, Finland, Georgia, Kazakhstan, Latvia, Lithuania, Mongolia, North Korea, Norway, Poland, Ukraine."),
+  ]),
+  T("dec-rewrite-12-08-3", "National Capitals · Eastern Africa · 2", [
+    F("Which city serves as the capital of Mozambique?", "Maputo", ["Port Louis","Lilongwe","Kigali"], "Maputo serves as the capital of Mozambique."),
+    F("Which city serves as the capital of Mauritius?", "Port Louis", ["Maputo","Lilongwe","Kigali"], "Port Louis serves as the capital of Mauritius."),
+    F("Which city serves as the capital of Malawi?", "Lilongwe", ["Maputo","Port Louis","Kigali"], "Lilongwe serves as the capital of Malawi."),
+    F("Which city serves as the capital of Rwanda?", "Kigali", ["Maputo","Port Louis","Lilongwe"], "Kigali serves as the capital of Rwanda."),
+    F("Which city serves as the capital of Somalia?", "Mogadishu", ["Maputo","Port Louis","Lilongwe"], "Mogadishu serves as the capital of Somalia."),
+    F("Which city serves as the capital of Seychelles?", "Victoria", ["Maputo","Port Louis","Lilongwe"], "Victoria serves as the capital of Seychelles."),
+  ]),
+  T("dec-rewrite-12-08-4", "National Capitals · Western Africa", [
+    F("Which city serves as the capital of Benin?", "Porto-Novo", ["Ouagadougou","Yamoussoukro","Praia"], "Porto-Novo serves as the capital of Benin."),
+    F("Which city serves as the capital of Burkina Faso?", "Ouagadougou", ["Porto-Novo","Yamoussoukro","Praia"], "Ouagadougou serves as the capital of Burkina Faso."),
+    F("Which city serves as the capital of Ivory Coast?", "Yamoussoukro", ["Porto-Novo","Ouagadougou","Praia"], "Yamoussoukro serves as the capital of Ivory Coast."),
+    F("Which city serves as the capital of Cape Verde?", "Praia", ["Porto-Novo","Ouagadougou","Yamoussoukro"], "Praia serves as the capital of Cape Verde."),
+    F("Which city serves as the capital of Ghana?", "Accra", ["Porto-Novo","Ouagadougou","Yamoussoukro"], "Accra serves as the capital of Ghana."),
+    F("Which city serves as the capital of Guinea?", "Conakry", ["Porto-Novo","Ouagadougou","Yamoussoukro"], "Conakry serves as the capital of Guinea."),
+  ]),
+  T("dec-rewrite-12-08-5", "National Capitals · Central America", [
+    F("Which city serves as the capital of Belize?", "Belmopan", ["San José","Guatemala City","Tegucigalpa"], "Belmopan serves as the capital of Belize."),
+    F("Which city serves as the capital of Costa Rica?", "San José", ["Belmopan","Guatemala City","Tegucigalpa"], "San José serves as the capital of Costa Rica."),
+    F("Which city serves as the capital of Guatemala?", "Guatemala City", ["Belmopan","San José","Tegucigalpa"], "Guatemala City serves as the capital of Guatemala."),
+    F("Which city serves as the capital of Honduras?", "Tegucigalpa", ["Belmopan","San José","Guatemala City"], "Tegucigalpa serves as the capital of Honduras."),
+    F("Which city serves as the capital of Nicaragua?", "Managua", ["Belmopan","San José","Guatemala City"], "Managua serves as the capital of Nicaragua."),
+    F("Which city serves as the capital of Panama?", "Panama City", ["Belmopan","San José","Guatemala City"], "Panama City serves as the capital of Panama."),
+  ]),
+  T("dec-rewrite-12-08-6", "National Capitals · South-Eastern Asia", [
+    F("Which city serves as the capital of Brunei?", "Bandar Seri Begawan", ["Jakarta","Phnom Penh","Vientiane"], "Bandar Seri Begawan serves as the capital of Brunei."),
+    F("Which city serves as the capital of Indonesia?", "Jakarta", ["Bandar Seri Begawan","Phnom Penh","Vientiane"], "Jakarta serves as the capital of Indonesia."),
+    F("Which city serves as the capital of Cambodia?", "Phnom Penh", ["Bandar Seri Begawan","Jakarta","Vientiane"], "Phnom Penh serves as the capital of Cambodia."),
+    F("Which city serves as the capital of Laos?", "Vientiane", ["Bandar Seri Begawan","Jakarta","Phnom Penh"], "Vientiane serves as the capital of Laos."),
+    F("Which city serves as the capital of Myanmar?", "Naypyidaw", ["Bandar Seri Begawan","Jakarta","Phnom Penh"], "Naypyidaw serves as the capital of Myanmar."),
+    F("Which city serves as the capital of Malaysia?", "Kuala Lumpur", ["Bandar Seri Begawan","Jakarta","Phnom Penh"], "Kuala Lumpur serves as the capital of Malaysia."),
+  ]),
+  T("dec-rewrite-12-08-7", "National Capitals · Northern Europe", [
+    F("Which city serves as the capital of Denmark?", "Copenhagen", ["Tallinn","Helsinki","London"], "Copenhagen serves as the capital of Denmark."),
+    F("Which city serves as the capital of Estonia?", "Tallinn", ["Copenhagen","Helsinki","London"], "Tallinn serves as the capital of Estonia."),
+    F("Which city serves as the capital of Finland?", "Helsinki", ["Copenhagen","Tallinn","London"], "Helsinki serves as the capital of Finland."),
+    F("Which city serves as the capital of United Kingdom?", "London", ["Copenhagen","Tallinn","Helsinki"], "London serves as the capital of United Kingdom."),
+    F("Which city serves as the capital of Ireland?", "Dublin", ["Copenhagen","Tallinn","Helsinki"], "Dublin serves as the capital of Ireland."),
+    F("Which city serves as the capital of Iceland?", "Reykjavik", ["Copenhagen","Tallinn","Helsinki"], "Reykjavik serves as the capital of Iceland."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-06-1", "A–H · Plants · 7", [
+    F("Which noun means a plant that reproduces or is reproduced by apomixis?", "apomict", ["apothecium","applewood","apricot"], "The noun apomict means a plant that reproduces or is reproduced by apomixis."),
+    F("Which noun means a cuplike ascocarp in many lichens and ascomycetous fungi?", "apothecium", ["apomict","applewood","apricot"], "The noun apothecium means a cuplike ascocarp in many lichens and ascomycetous fungi."),
+    F("Which noun means wood of any of various apple trees of the genus Malus?", "applewood", ["apomict","apothecium","apricot"], "The noun applewood means wood of any of various apple trees of the genus Malus."),
+    F("Which noun means Asian tree having clusters of usually white blossoms and edible fruit resembling the peach?", "apricot", ["apomict","apothecium","applewood"], "The noun apricot means Asian tree having clusters of usually white blossoms and edible fruit resembling the peach."),
+    F("Which noun means a plant that lives in or on water?", "aquatic", ["apomict","apothecium","applewood"], "The noun aquatic means a plant that lives in or on water."),
+    F("Which noun means Brazilian tree with handsomely marked wood?", "arariba", ["apomict","apothecium","applewood"], "The noun arariba means Brazilian tree with handsomely marked wood."),
+  ]),
+  T("dec-rewrite-12-06-2", "A–H · Animals · 6", [
+    F("Which noun means small very elongate sea poachers?", "alligatorfish", ["allmouth","alphavirus","alula"], "The noun alligatorfish means small very elongate sea poachers."),
+    F("Which noun means fishes having large mouths with a wormlike filament attached for luring prey?", "allmouth", ["alligatorfish","alphavirus","alula"], "The noun allmouth means fishes having large mouths with a wormlike filament attached for luring prey."),
+    F("Which noun means an arbovirus of the family Togaviridae that can cause a variety of encephalitis in horses?", "alphavirus", ["alligatorfish","allmouth","alula"], "The noun alphavirus means an arbovirus of the family Togaviridae that can cause a variety of encephalitis in horses."),
+    F("Which noun means scalelike structure between the base of the wing and the halter of a two-winged fly?", "alula", ["alligatorfish","allmouth","alphavirus"], "The noun alula means scalelike structure between the base of the wing and the halter of a two-winged fly."),
+    F("Which noun means red Asian weaverbirds often kept as cage birds?", "amadavat", ["alligatorfish","allmouth","alphavirus"], "The noun amadavat means red Asian weaverbirds often kept as cage birds."),
+    F("Which noun means any of several amber to coppery fork-tailed warm-water carangid fishes?", "amberfish", ["alligatorfish","allmouth","alphavirus"], "The noun amberfish means any of several amber to coppery fork-tailed warm-water carangid fishes."),
+  ]),
+  T("dec-rewrite-12-06-3", "A–H · Groups · 6", [
+    F("Which noun means the birds of a particular region or period?", "avifauna", ["axis","azeri","backfield"], "The noun avifauna means the birds of a particular region or period."),
+    F("Which noun means in World War II the alliance of Germany and Italy in 1936 which later included Japan and other nations?", "axis", ["avifauna","azeri","backfield"], "The noun axis means in World War II the alliance of Germany and Italy in 1936 which later included Japan and other nations."),
+    F("Which noun means an ethnic group living in Azerbaijan?", "azeri", ["avifauna","axis","backfield"], "The noun azeri means an ethnic group living in Azerbaijan."),
+    F("Which noun means the offensive football players who line up behind the linemen?", "backfield", ["avifauna","axis","azeri"], "The noun backfield means the offensive football players who line up behind the linemen."),
+    F("Which noun means people who are frustrated and perplexed?", "baffled", ["avifauna","axis","azeri"], "The noun baffled means people who are frustrated and perplexed."),
+    F("Which noun means an unofficial association of people or groups?", "band", ["avifauna","axis","azeri"], "The noun band means an unofficial association of people or groups."),
+  ]),
+  T("dec-rewrite-12-06-4", "A–H · Objects and Tools · 5", [
+    F("Which noun means an edge tool used to cut and shape wood?", "adze", ["aerodrome","aerogenerator","aeroplane"], "The noun adze means an edge tool used to cut and shape wood."),
+    F("Which noun means an airfield equipped with control tower and hangars as well as accommodations for passengers and cargo?", "aerodrome", ["adze","aerogenerator","aeroplane"], "The noun aerodrome means an airfield equipped with control tower and hangars as well as accommodations for passengers and cargo."),
+    F("Which noun means generator that extracts usable energy from winds?", "aerogenerator", ["adze","aerodrome","aeroplane"], "The noun aerogenerator means generator that extracts usable energy from winds."),
+    F("Which noun means an aircraft that has a fixed wing and is powered by propellers or jets?", "aeroplane", ["adze","aerodrome","aerogenerator"], "The noun aeroplane means an aircraft that has a fixed wing and is powered by propellers or jets."),
+    F("Which noun means a trademark for a loosely woven cotton fabric that is used to make shirts and underwear?", "aertex", ["adze","aerodrome","aerogenerator"], "The noun aertex means a trademark for a loosely woven cotton fabric that is used to make shirts and underwear."),
+    F("Which noun means a device that injects fuel into a hot exhaust for extra thrust?", "afterburner", ["adze","aerodrome","aerogenerator"], "The noun afterburner means a device that injects fuel into a hot exhaust for extra thrust."),
+  ]),
+  T("dec-rewrite-12-06-5", "A–H · Sizes and Quantities · 6", [
+    F("Which noun means the amount of cargo that can be held by a boat or ship or a freight car?", "boatload", ["bottleful","bowlful","boxful"], "The noun boatload means the amount of cargo that can be held by a boat or ship or a freight car."),
+    F("Which noun means the quantity contained in a bottle?", "bottleful", ["boatload","bowlful","boxful"], "The noun bottleful means the quantity contained in a bottle."),
+    F("Which noun means the quantity contained in a bowl?", "bowlful", ["boatload","bottleful","breakage"], "The noun bowlful means the quantity contained in a bowl."),
+    F("Which noun means the quantity contained in a box?", "boxful", ["boatload","bottleful","breakage"], "The noun boxful means the quantity contained in a box."),
+    F("Which noun means the quantity broken?", "breakage", ["boatload","bottleful","bowlful"], "The noun breakage means the quantity broken."),
+    F("Which noun means the quantity contained in a bucket?", "bucketful", ["boatload","bottleful","bowlful"], "The noun bucketful means the quantity contained in a bucket."),
+  ]),
+  T("dec-rewrite-12-06-6", "A–H · Acts and Activities · 7", [
+    F("Which noun means an act of joining or adjoining things?", "adjunction", ["admission","adoxography","adrenalectomy"], "The noun adjunction means an act of joining or adjoining things."),
+    F("Which noun means the act of admitting someone to enter?", "admission", ["adjunction","adoxography","adrenalectomy"], "The noun admission means the act of admitting someone to enter."),
+    F("Which noun means fine writing in praise of trivial or base subjects?", "adoxography", ["adjunction","admission","adrenalectomy"], "The noun adoxography means fine writing in praise of trivial or base subjects."),
+    F("Which noun means surgical removal of one or both adrenal glands?", "adrenalectomy", ["adjunction","admission","adoxography"], "The noun adrenalectomy means surgical removal of one or both adrenal glands."),
+    F("Which noun means acting like an adult?", "adulting", ["adjunction","admission","adoxography"], "The noun adulting means acting like an adult."),
+    F("Which noun means kindly endorsement and guidance?", "aegis", ["adjunction","admission","adoxography"], "The noun aegis means kindly endorsement and guidance."),
+  ]),
+  T("dec-rewrite-12-06-7", "A–H · States and Conditions · 11", [
+    F("Which noun means a mental state of extreme emotional disturbance?", "agitation", ["agnosia","agraphia","ague"], "The noun agitation means a mental state of extreme emotional disturbance."),
+    F("Which noun means inability to recognize objects by use of the senses?", "agnosia", ["agitation","agraphia","ague"], "The noun agnosia means inability to recognize objects by use of the senses."),
+    F("Which noun means a loss of the ability to write or to express thoughts in writing because of a brain lesion?", "agraphia", ["agitation","agnosia","ague"], "The noun agraphia means a loss of the ability to write or to express thoughts in writing because of a brain lesion."),
+    F("Which noun means a fit of shivering or shaking?", "ague", ["agitation","agnosia","agraphia"], "The noun ague means a fit of shivering or shaking."),
+    F("Which noun means a morbid fear of cats?", "ailurophobia", ["agitation","agnosia","agraphia"], "The noun ailurophobia means a morbid fear of cats."),
+    F("Which noun means fitness to fly?", "airworthiness", ["agitation","agnosia","agraphia"], "The noun airworthiness means fitness to fly."),
+  ]),
+];

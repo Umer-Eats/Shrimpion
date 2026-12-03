@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-19-1", "Actor in a Leading Role Oscars · 1980–1999 · 3", [
+    F("Which film won the Oscar for Actor in a Leading Role at the 1987 ceremony?", "The Color of Money", ["Kiss of the Spider Woman","Amadeus","Tender Mercies"], "The film The Color of Money won the Oscar for Actor in a Leading Role at the 1987 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 1986 ceremony?", "Kiss of the Spider Woman", ["The Color of Money","Amadeus","Tender Mercies"], "The film Kiss of the Spider Woman won the Oscar for Actor in a Leading Role at the 1986 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 1985 ceremony?", "Amadeus", ["The Color of Money","Kiss of the Spider Woman","Tender Mercies"], "The film Amadeus won the Oscar for Actor in a Leading Role at the 1985 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 1984 ceremony?", "Tender Mercies", ["The Color of Money","Kiss of the Spider Woman","Amadeus"], "The film Tender Mercies won the Oscar for Actor in a Leading Role at the 1984 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 1983 ceremony?", "Gandhi", ["The Color of Money","Kiss of the Spider Woman","Amadeus"], "The film Gandhi won the Oscar for Actor in a Leading Role at the 1983 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 1982 ceremony?", "On Golden Pond", ["The Color of Money","Kiss of the Spider Woman","Amadeus"], "The film On Golden Pond won the Oscar for Actor in a Leading Role at the 1982 ceremony."),
+  ]),
+  T("dec-rewrite-12-19-2", "Documentary (Short Subject) Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1990 ceremony?", "The Johnstown Flood", ["You Don't Have to Die","Young at Heart","The Stone Carvers"], "The film The Johnstown Flood won the Oscar for Documentary (Short Subject) at the 1990 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1989 ceremony?", "You Don't Have to Die", ["The Johnstown Flood","Young at Heart","The Stone Carvers"], "The film You Don't Have to Die won the Oscar for Documentary (Short Subject) at the 1989 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1988 ceremony?", "Young at Heart", ["The Johnstown Flood","You Don't Have to Die","The Stone Carvers"], "The film Young at Heart won the Oscar for Documentary (Short Subject) at the 1988 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1985 ceremony?", "The Stone Carvers", ["The Johnstown Flood","You Don't Have to Die","Young at Heart"], "The film The Stone Carvers won the Oscar for Documentary (Short Subject) at the 1985 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1984 ceremony?", "Flamenco at 5:15", ["The Johnstown Flood","You Don't Have to Die","Young at Heart"], "The film Flamenco at 5:15 won the Oscar for Documentary (Short Subject) at the 1984 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1983 ceremony?", "If You Love This Planet", ["The Johnstown Flood","You Don't Have to Die","Young at Heart"], "The film If You Love This Planet won the Oscar for Documentary (Short Subject) at the 1983 ceremony."),
+  ]),
+  T("dec-rewrite-12-19-3", "Music (Original Score) Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Music (Original Score) at the 1988 ceremony?", "The Last Emperor", ["'Round Midnight","Out of Africa","A Passage to India"], "The film The Last Emperor won the Oscar for Music (Original Score) at the 1988 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 1987 ceremony?", "'Round Midnight", ["The Last Emperor","Out of Africa","A Passage to India"], "The film 'Round Midnight won the Oscar for Music (Original Score) at the 1987 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 1986 ceremony?", "Out of Africa", ["The Last Emperor","'Round Midnight","A Passage to India"], "The film Out of Africa won the Oscar for Music (Original Score) at the 1986 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 1985 ceremony?", "A Passage to India", ["The Last Emperor","'Round Midnight","Out of Africa"], "The film A Passage to India won the Oscar for Music (Original Score) at the 1985 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 1984 ceremony?", "The Right Stuff", ["The Last Emperor","'Round Midnight","Out of Africa"], "The film The Right Stuff won the Oscar for Music (Original Score) at the 1984 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 1982 ceremony?", "Chariots of Fire", ["The Last Emperor","'Round Midnight","Out of Africa"], "The film Chariots of Fire won the Oscar for Music (Original Score) at the 1982 ceremony."),
+  ]),
+  T("dec-rewrite-12-19-4", "Writing (Screenplay Based on Material from Another Medium) Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Writing (Screenplay Based on Material from Another Medium) at the 1985 ceremony?", "Amadeus", ["Terms of Endearment","Missing","On Golden Pond"], "The film Amadeus won the Oscar for Writing (Screenplay Based on Material from Another Medium) at the 1985 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Based on Material from Another Medium) at the 1984 ceremony?", "Terms of Endearment", ["Amadeus","Missing","On Golden Pond"], "The film Terms of Endearment won the Oscar for Writing (Screenplay Based on Material from Another Medium) at the 1984 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Based on Material from Another Medium) at the 1983 ceremony?", "Missing", ["Amadeus","Terms of Endearment","On Golden Pond"], "The film Missing won the Oscar for Writing (Screenplay Based on Material from Another Medium) at the 1983 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Based on Material from Another Medium) at the 1982 ceremony?", "On Golden Pond", ["Amadeus","Terms of Endearment","Missing"], "The film On Golden Pond won the Oscar for Writing (Screenplay Based on Material from Another Medium) at the 1982 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Based on Material from Another Medium) at the 1981 ceremony?", "Ordinary People", ["Amadeus","Terms of Endearment","Missing"], "The film Ordinary People won the Oscar for Writing (Screenplay Based on Material from Another Medium) at the 1981 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Based on Material from Another Medium) at the 1980 ceremony?", "Kramer vs. Kramer", ["Amadeus","Terms of Endearment","Missing"], "The film Kramer vs. Kramer won the Oscar for Writing (Screenplay Based on Material from Another Medium) at the 1980 ceremony."),
+  ]),
+  T("dec-rewrite-12-19-5", "Sound Oscars · 1960–1979", [
+    F("Which film won the Oscar for Sound at the 1979 ceremony?", "The Deer Hunter", ["Star Wars","All the President's Men","Jaws"], "The film The Deer Hunter won the Oscar for Sound at the 1979 ceremony."),
+    F("Which film won the Oscar for Sound at the 1978 ceremony?", "Star Wars", ["The Deer Hunter","All the President's Men","Jaws"], "The film Star Wars won the Oscar for Sound at the 1978 ceremony."),
+    F("Which film won the Oscar for Sound at the 1977 ceremony?", "All the President's Men", ["The Deer Hunter","Star Wars","Jaws"], "The film All the President's Men won the Oscar for Sound at the 1977 ceremony."),
+    F("Which film won the Oscar for Sound at the 1976 ceremony?", "Jaws", ["The Deer Hunter","Star Wars","All the President's Men"], "The film Jaws won the Oscar for Sound at the 1976 ceremony."),
+    F("Which film won the Oscar for Sound at the 1975 ceremony?", "Earthquake", ["The Deer Hunter","Star Wars","All the President's Men"], "The film Earthquake won the Oscar for Sound at the 1975 ceremony."),
+    F("Which film won the Oscar for Sound at the 1974 ceremony?", "The Exorcist", ["The Deer Hunter","Star Wars","All the President's Men"], "The film The Exorcist won the Oscar for Sound at the 1974 ceremony."),
+  ]),
+  T("dec-rewrite-12-19-6", "Best Picture Oscars · 1960–1979", [
+    F("Which film won the Oscar for Best Picture at the 1979 ceremony?", "The Deer Hunter", ["Annie Hall","Rocky","The Godfather Part II"], "The film The Deer Hunter won the Oscar for Best Picture at the 1979 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1978 ceremony?", "Annie Hall", ["The Deer Hunter","Rocky","The Godfather Part II"], "The film Annie Hall won the Oscar for Best Picture at the 1978 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1977 ceremony?", "Rocky", ["The Deer Hunter","Annie Hall","The Godfather Part II"], "The film Rocky won the Oscar for Best Picture at the 1977 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1975 ceremony?", "The Godfather Part II", ["The Deer Hunter","Annie Hall","Rocky"], "The film The Godfather Part II won the Oscar for Best Picture at the 1975 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1974 ceremony?", "The Sting", ["The Deer Hunter","Annie Hall","Rocky"], "The film The Sting won the Oscar for Best Picture at the 1974 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1973 ceremony?", "The Godfather", ["The Deer Hunter","Annie Hall","Rocky"], "The film The Godfather won the Oscar for Best Picture at the 1973 ceremony."),
+  ]),
+  T("dec-rewrite-12-19-7", "Film Editing Oscars · 1960–1979", [
+    F("Which film won the Oscar for Film Editing at the 1979 ceremony?", "The Deer Hunter", ["Star Wars","Rocky","Jaws"], "The film The Deer Hunter won the Oscar for Film Editing at the 1979 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1978 ceremony?", "Star Wars", ["The Deer Hunter","Rocky","Jaws"], "The film Star Wars won the Oscar for Film Editing at the 1978 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1977 ceremony?", "Rocky", ["The Deer Hunter","Star Wars","Jaws"], "The film Rocky won the Oscar for Film Editing at the 1977 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1976 ceremony?", "Jaws", ["The Deer Hunter","Star Wars","Rocky"], "The film Jaws won the Oscar for Film Editing at the 1976 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1975 ceremony?", "The Towering Inferno", ["The Deer Hunter","Star Wars","Rocky"], "The film The Towering Inferno won the Oscar for Film Editing at the 1975 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1974 ceremony?", "The Sting", ["The Deer Hunter","Star Wars","Rocky"], "The film The Sting won the Oscar for Film Editing at the 1974 ceremony."),
+  ]),
+];

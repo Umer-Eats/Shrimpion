@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-18-1", "A–H · Plants · 31", [
+    F("Which noun means a cylindrical spikelike inflorescence?", "catkin", ["caudex","cauliflower","ceibo"], "The noun catkin means a cylindrical spikelike inflorescence."),
+    F("Which noun means persistent thickened stem of a herbaceous perennial plant?", "caudex", ["catkin","cauliflower","ceibo"], "The noun caudex means persistent thickened stem of a herbaceous perennial plant."),
+    F("Which noun means a plant having a large edible head of crowded white flower buds?", "cauliflower", ["catkin","caudex","ceibo"], "The noun cauliflower means a plant having a large edible head of crowded white flower buds."),
+    F("Which noun means small South American spiny tree with dark crimson and scarlet flowers solitary or clustered?", "ceibo", ["catkin","caudex","cauliflower"], "The noun ceibo means small South American spiny tree with dark crimson and scarlet flowers solitary or clustered."),
+    F("Which noun means grown for its thickened edible aromatic root?", "celeriac", ["catkin","caudex","cauliflower"], "The noun celeriac means grown for its thickened edible aromatic root."),
+    F("Which noun means widely cultivated herb with aromatic leaf stalks that are eaten raw or cooked?", "celery", ["catkin","caudex","cauliflower"], "The noun celery means widely cultivated herb with aromatic leaf stalks that are eaten raw or cooked."),
+  ]),
+  T("dec-rewrite-12-18-2", "A–H · Animals · 32", [
+    F("Which noun means any of various members of the genus Bos?", "bovine", ["bowhead","boxfish","brambling"], "The noun bovine means any of various members of the genus Bos."),
+    F("Which noun means large-mouthed Arctic whale?", "bowhead", ["bovine","boxfish","brambling"], "The noun bowhead means large-mouthed Arctic whale."),
+    F("Which noun means any of numerous small tropical fishes having body and head encased in bony plates?", "boxfish", ["bovine","bowhead","brambling"], "The noun boxfish means any of numerous small tropical fishes having body and head encased in bony plates."),
+    F("Which noun means Eurasian finch?", "brambling", ["bovine","bowhead","boxfish"], "The noun brambling means Eurasian finch."),
+    F("Which noun means respiratory organ of aquatic animals that breathe oxygen dissolved in water?", "branchia", ["bovine","bowhead","boxfish"], "The noun branchia means respiratory organ of aquatic animals that breathe oxygen dissolved in water."),
+    F("Which noun means small dark geese that breed in the north and migrate southward?", "brant", ["bovine","bowhead","boxfish"], "The noun brant means small dark geese that breed in the north and migrate southward."),
+  ]),
+  T("dec-rewrite-12-18-3", "A–H · Groups · 26", [
+    F("Which noun means a gathering of persons representative of some larger group?", "contingent", ["conventicle","convention","convocation"], "The noun contingent means a gathering of persons representative of some larger group."),
+    F("Which noun means a secret unauthorized meeting for religious worship?", "conventicle", ["contingent","convocation","convoy"], "The noun conventicle means a secret unauthorized meeting for religious worship."),
+    F("Which noun means a large formal assembly?", "convention", ["contingent","convoy","copartnership"], "The noun convention means a large formal assembly."),
+    F("Which noun means a group gathered in response to a summons?", "convocation", ["contingent","conventicle","convoy"], "The noun convocation means a group gathered in response to a summons."),
+    F("Which noun means a procession of land vehicles traveling together?", "convoy", ["contingent","conventicle","convention"], "The noun convoy means a procession of land vehicles traveling together."),
+    F("Which noun means a partnership in which employees get a share of the profits in addition to their wages?", "copartnership", ["contingent","conventicle","convention"], "The noun copartnership means a partnership in which employees get a share of the profits in addition to their wages."),
+  ]),
+  T("dec-rewrite-12-18-4", "A–H · Objects and Tools · 26", [
+    F("Which noun means weaponry used by military or naval force?", "armament", ["armature","armchair","armet"], "The noun armament means weaponry used by military or naval force."),
+    F("Which noun means coil in which voltage is induced by motion through a magnetic field?", "armature", ["armament","armchair","armet"], "The noun armature means coil in which voltage is induced by motion through a magnetic field."),
+    F("Which noun means chair with a support on each side for arms?", "armchair", ["armament","armature","armet"], "The noun armchair means chair with a support on each side for arms."),
+    F("Which noun means a medieval helmet with a visor and a neck guard?", "armet", ["armament","armature","armchair"], "The noun armet means a medieval helmet with a visor and a neck guard."),
+    F("Which noun means a protective covering for the wrist or arm that is used in archery and fencing and other sports?", "armguard", ["armament","armature","armchair"], "The noun armguard means a protective covering for the wrist or arm that is used in archery and fencing and other sports."),
+    F("Which noun means a hole through which you put your arm and where a sleeve can be attached?", "armhole", ["armament","armature","armchair"], "The noun armhole means a hole through which you put your arm and where a sleeve can be attached."),
+  ]),
+  T("dec-rewrite-12-18-5", "A–H · Acts and Activities · 30", [
+    F("Which noun means boating by chartering a bareboat and providing your own crew and provisions?", "bareboating", ["baring","barracking","barratry"], "The noun bareboating means boating by chartering a bareboat and providing your own crew and provisions."),
+    F("Which noun means the removal of covering?", "baring", ["bareboating","barracking","barratry"], "The noun baring means the removal of covering."),
+    F("Which noun means shouting to interrupt a speech with which you disagree?", "barracking", ["bareboating","baring","barratry"], "The noun barracking means shouting to interrupt a speech with which you disagree."),
+    F("Which noun means traffic in ecclesiastical offices or preferments?", "barratry", ["bareboating","baring","barracking"], "The noun barratry means traffic in ecclesiastical offices or preferments."),
+    F("Which noun means the act of excluding someone by a negative vote or veto?", "barring", ["bareboating","barracking","barratry"], "The noun barring means the act of excluding someone by a negative vote or veto."),
+    F("Which noun means an equal exchange?", "barter", ["bareboating","baring","barracking"], "The noun barter means an equal exchange."),
+  ]),
+  T("dec-rewrite-12-18-6", "A–H · States and Conditions · 45", [
+    F("Which noun means abnormally slow heartbeat?", "bradycardia", ["brattiness","breathlessness","breeziness"], "The noun bradycardia means abnormally slow heartbeat."),
+    F("Which noun means The state or condition of acting like a brat, being unruly and impolite?", "brattiness", ["bradycardia","breathlessness","bronchiolitis"], "The noun brattiness means The state or condition of acting like a brat, being unruly and impolite."),
+    F("Which noun means a dyspneic condition?", "breathlessness", ["bradycardia","brattiness","breeziness"], "The noun breathlessness means a dyspneic condition."),
+    F("Which noun means a mildly windy state of the air?", "breeziness", ["bradycardia","breathlessness","bronchiolitis"], "The noun breeziness means a mildly windy state of the air."),
+    F("Which noun means inflammation of the membranes lining the bronchioles?", "bronchiolitis", ["bradycardia","brattiness","breathlessness"], "The noun bronchiolitis means inflammation of the membranes lining the bronchioles."),
+    F("Which noun means inflammation of the membranes lining the bronchial tubes?", "bronchitis", ["bradycardia","brattiness","breathlessness"], "The noun bronchitis means inflammation of the membranes lining the bronchial tubes."),
+  ]),
+  T("dec-rewrite-12-18-7", "A–H · Feelings · 9", [
+    F("Which noun means disposition to do good?", "benevolence", ["bitterness","blahs","blitheness"], "The noun benevolence means disposition to do good."),
+    F("Which noun means a feeling of deep and bitter anger and ill-will?", "bitterness", ["benevolence","blahs","bloodlust"], "The noun bitterness means a feeling of deep and bitter anger and ill-will."),
+    F("Which noun means a general feeling of boredom and dissatisfaction?", "blahs", ["benevolence","bitterness","blitheness"], "The noun blahs means a general feeling of boredom and dissatisfaction."),
+    F("Which noun means a feeling of spontaneous good spirits?", "blitheness", ["benevolence","blahs","bloodlust"], "The noun blitheness means a feeling of spontaneous good spirits."),
+    F("Which noun means a desire for bloodshed?", "bloodlust", ["benevolence","bitterness","blahs"], "The noun bloodlust means a desire for bloodshed."),
+    F("Which noun means a feeling of evil to come?", "boding", ["benevolence","bitterness","blahs"], "The noun boding means a feeling of evil to come."),
+  ]),
+];

@@ -8,7 +8,7 @@ import tea from './daily-content/tea/index.js';
 import math from './daily-content/math/index.js';
 import science from './daily-content/science/index.js';
 import literature from './daily-content/literature/index.js';
-import { DAILY_CONTENT } from './daily-content/index.js';
+import { DAILY_CONTENT, REPLACED_DAILY_CONTENT } from './daily-content/index.js';
 
 // The launch categories. Their pool and order decide every ascent drawn before per-date packs
 // existed, so categories added later (like Tea) stay out of it.
@@ -52,7 +52,10 @@ export const DAILY_TOPICS_BY_DATE = Object.fromEntries(
   ]),
 );
 
-const knownTopics = [...ALL_TOPICS, ...NEWER_TOPICS, ...Object.values(DAILY_TOPICS_BY_DATE).flat()];
+const replacedTopics = REPLACED_DAILY_CONTENT.flatMap((packs) =>
+  CATEGORY_PACKS.flatMap((cat) => identifyTopics(cat, packs[cat.id] ?? [])),
+);
+const knownTopics = [...ALL_TOPICS, ...NEWER_TOPICS, ...replacedTopics, ...Object.values(DAILY_TOPICS_BY_DATE).flat()];
 export const TOPIC_BY_KEY = Object.fromEntries(knownTopics.map((t) => [t.key, t]));
 export const FACT_BY_ID = Object.fromEntries(knownTopics.flatMap((t) => t.facts.map((f) => [f.id, f])));
 

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-31-1", "Art Direction (Color) Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Art Direction (Color) at the 1950 ceremony?", "Little Women", ["The Red Shoes","Black Narcissus","The Yearling"], "The film Little Women won the Oscar for Art Direction (Color) at the 1950 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1949 ceremony?", "The Red Shoes", ["Little Women","Black Narcissus","The Yearling"], "The film The Red Shoes won the Oscar for Art Direction (Color) at the 1949 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1948 ceremony?", "Black Narcissus", ["Little Women","The Red Shoes","The Yearling"], "The film Black Narcissus won the Oscar for Art Direction (Color) at the 1948 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1947 ceremony?", "The Yearling", ["Little Women","The Red Shoes","Black Narcissus"], "The film The Yearling won the Oscar for Art Direction (Color) at the 1947 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1946 ceremony?", "Frenchman's Creek", ["Little Women","The Red Shoes","Black Narcissus"], "The film Frenchman's Creek won the Oscar for Art Direction (Color) at the 1946 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1945 ceremony?", "Wilson", ["Little Women","The Red Shoes","Black Narcissus"], "The film Wilson won the Oscar for Art Direction (Color) at the 1945 ceremony."),
+  ]),
+  T("dec-rewrite-12-31-2", "Writing (Story and Screenplay) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Writing (Story and Screenplay) at the 1956 ceremony?", "Interrupted Melody", ["On the Waterfront","Titanic","The Lavender Hill Mob"], "The film Interrupted Melody won the Oscar for Writing (Story and Screenplay) at the 1956 ceremony."),
+    F("Which film won the Oscar for Writing (Story and Screenplay) at the 1955 ceremony?", "On the Waterfront", ["Interrupted Melody","Titanic","The Lavender Hill Mob"], "The film On the Waterfront won the Oscar for Writing (Story and Screenplay) at the 1955 ceremony."),
+    F("Which film won the Oscar for Writing (Story and Screenplay) at the 1954 ceremony?", "Titanic", ["Interrupted Melody","On the Waterfront","The Lavender Hill Mob"], "The film Titanic won the Oscar for Writing (Story and Screenplay) at the 1954 ceremony."),
+    F("Which film won the Oscar for Writing (Story and Screenplay) at the 1953 ceremony?", "The Lavender Hill Mob", ["Interrupted Melody","On the Waterfront","Titanic"], "The film The Lavender Hill Mob won the Oscar for Writing (Story and Screenplay) at the 1953 ceremony."),
+    F("Which film won the Oscar for Writing (Story and Screenplay) at the 1952 ceremony?", "An American in Paris", ["Interrupted Melody","On the Waterfront","Titanic"], "The film An American in Paris won the Oscar for Writing (Story and Screenplay) at the 1952 ceremony."),
+    F("Which film won the Oscar for Writing (Story and Screenplay) at the 1951 ceremony?", "Sunset Blvd.", ["Interrupted Melody","On the Waterfront","Titanic"], "The film Sunset Blvd. won the Oscar for Writing (Story and Screenplay) at the 1951 ceremony."),
+  ]),
+  T("dec-rewrite-12-31-3", "Writing (Screenplay) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Writing (Screenplay) at the 1956 ceremony?", "Marty", ["The Country Girl","From Here to Eternity","A Place in the Sun"], "The film Marty won the Oscar for Writing (Screenplay) at the 1956 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay) at the 1955 ceremony?", "The Country Girl", ["Marty","From Here to Eternity","A Place in the Sun"], "The film The Country Girl won the Oscar for Writing (Screenplay) at the 1955 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay) at the 1954 ceremony?", "From Here to Eternity", ["Marty","The Country Girl","A Place in the Sun"], "The film From Here to Eternity won the Oscar for Writing (Screenplay) at the 1954 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay) at the 1952 ceremony?", "A Place in the Sun", ["Marty","The Country Girl","From Here to Eternity"], "The film A Place in the Sun won the Oscar for Writing (Screenplay) at the 1952 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay) at the 1951 ceremony?", "All about Eve", ["Marty","The Country Girl","From Here to Eternity"], "The film All about Eve won the Oscar for Writing (Screenplay) at the 1951 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay) at the 1950 ceremony?", "A Letter to Three Wives", ["Marty","The Country Girl","From Here to Eternity"], "The film A Letter to Three Wives won the Oscar for Writing (Screenplay) at the 1950 ceremony."),
+  ]),
+  T("dec-rewrite-12-31-4", "Short Subject (One-reel) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Short Subject (One-reel) at the 1956 ceremony?", "Survival City", ["This Mechanical Age","World of Kids","Grandad of Races"], "The film Survival City won the Oscar for Short Subject (One-reel) at the 1956 ceremony."),
+    F("Which film won the Oscar for Short Subject (One-reel) at the 1955 ceremony?", "This Mechanical Age", ["Survival City","World of Kids","Grandad of Races"], "The film This Mechanical Age won the Oscar for Short Subject (One-reel) at the 1955 ceremony."),
+    F("Which film won the Oscar for Short Subject (One-reel) at the 1952 ceremony?", "World of Kids", ["Survival City","This Mechanical Age","Grandad of Races"], "The film World of Kids won the Oscar for Short Subject (One-reel) at the 1952 ceremony."),
+    F("Which film won the Oscar for Short Subject (One-reel) at the 1951 ceremony?", "Grandad of Races", ["Survival City","This Mechanical Age","World of Kids"], "The film Grandad of Races won the Oscar for Short Subject (One-reel) at the 1951 ceremony."),
+    F("Which film won the Oscar for Short Subject (One-reel) at the 1950 ceremony?", "Aquatic House-Party", ["Survival City","This Mechanical Age","World of Kids"], "The film Aquatic House-Party won the Oscar for Short Subject (One-reel) at the 1950 ceremony."),
+    F("Which film won the Oscar for Short Subject (One-reel) at the 1949 ceremony?", "Symphony of a City", ["Survival City","This Mechanical Age","World of Kids"], "The film Symphony of a City won the Oscar for Short Subject (One-reel) at the 1949 ceremony."),
+  ]),
+  T("dec-rewrite-12-31-5", "Art Direction (Black-and-White) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1956 ceremony?", "The Rose Tattoo", ["On the Waterfront","Julius Caesar","A Streetcar Named Desire"], "The film The Rose Tattoo won the Oscar for Art Direction (Black-and-White) at the 1956 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1955 ceremony?", "On the Waterfront", ["The Rose Tattoo","Julius Caesar","A Streetcar Named Desire"], "The film On the Waterfront won the Oscar for Art Direction (Black-and-White) at the 1955 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1954 ceremony?", "Julius Caesar", ["The Rose Tattoo","On the Waterfront","A Streetcar Named Desire"], "The film Julius Caesar won the Oscar for Art Direction (Black-and-White) at the 1954 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1952 ceremony?", "A Streetcar Named Desire", ["The Rose Tattoo","On the Waterfront","Julius Caesar"], "The film A Streetcar Named Desire won the Oscar for Art Direction (Black-and-White) at the 1952 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1951 ceremony?", "Sunset Blvd.", ["The Rose Tattoo","On the Waterfront","Julius Caesar"], "The film Sunset Blvd. won the Oscar for Art Direction (Black-and-White) at the 1951 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1950 ceremony?", "The Heiress", ["The Rose Tattoo","On the Waterfront","Julius Caesar"], "The film The Heiress won the Oscar for Art Direction (Black-and-White) at the 1950 ceremony."),
+  ]),
+  T("dec-rewrite-12-31-6", "Writing (Original Screenplay) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 1947 ceremony?", "The Seventh Veil", ["Marie-Louise","Wilson","Princess O'Rourke"], "The film The Seventh Veil won the Oscar for Writing (Original Screenplay) at the 1947 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 1946 ceremony?", "Marie-Louise", ["The Seventh Veil","Wilson","Princess O'Rourke"], "The film Marie-Louise won the Oscar for Writing (Original Screenplay) at the 1946 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 1945 ceremony?", "Wilson", ["The Seventh Veil","Marie-Louise","Princess O'Rourke"], "The film Wilson won the Oscar for Writing (Original Screenplay) at the 1945 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 1944 ceremony?", "Princess O'Rourke", ["The Seventh Veil","Marie-Louise","Wilson"], "The film Princess O'Rourke won the Oscar for Writing (Original Screenplay) at the 1944 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 1943 ceremony?", "Woman of the Year", ["The Seventh Veil","Marie-Louise","Wilson"], "The film Woman of the Year won the Oscar for Writing (Original Screenplay) at the 1943 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 1942 ceremony?", "Citizen Kane", ["The Seventh Veil","Marie-Louise","Wilson"], "The film Citizen Kane won the Oscar for Writing (Original Screenplay) at the 1942 ceremony."),
+  ]),
+  T("dec-rewrite-12-31-7", "Writing (Original Story) Oscars · 1920–1939", [
+    F("Which film won the Oscar for Writing (Original Story) at the 1939 ceremony?", "Boys Town", ["A Star Is Born","The Scoundrel","Manhattan Melodrama"], "The film Boys Town won the Oscar for Writing (Original Story) at the 1939 ceremony."),
+    F("Which film won the Oscar for Writing (Original Story) at the 1938 ceremony?", "A Star Is Born", ["Boys Town","The Scoundrel","Manhattan Melodrama"], "The film A Star Is Born won the Oscar for Writing (Original Story) at the 1938 ceremony."),
+    F("Which film won the Oscar for Writing (Original Story) at the 1936 ceremony?", "The Scoundrel", ["Boys Town","A Star Is Born","Manhattan Melodrama"], "The film The Scoundrel won the Oscar for Writing (Original Story) at the 1936 ceremony."),
+    F("Which film won the Oscar for Writing (Original Story) at the 1935 ceremony?", "Manhattan Melodrama", ["Boys Town","A Star Is Born","The Scoundrel"], "The film Manhattan Melodrama won the Oscar for Writing (Original Story) at the 1935 ceremony."),
+    F("Which film won the Oscar for Writing (Original Story) at the 1934 ceremony?", "One Way Passage", ["Boys Town","A Star Is Born","The Scoundrel"], "The film One Way Passage won the Oscar for Writing (Original Story) at the 1934 ceremony."),
+    F("Which film won the Oscar for Writing (Original Story) at the 1933 ceremony?", "The Champ", ["Boys Town","A Star Is Born","The Scoundrel"], "The film The Champ won the Oscar for Writing (Original Story) at the 1933 ceremony."),
+  ]),
+];

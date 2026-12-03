@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-30-1", "Actor in a Supporting Role Oscars · 1940–1959 · 3", [
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1945 ceremony?", "Going My Way", ["The More the Merrier","Johnny Eager","How Green Was My Valley"], "The film Going My Way won the Oscar for Actor in a Supporting Role at the 1945 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1944 ceremony?", "The More the Merrier", ["Going My Way","Johnny Eager","How Green Was My Valley"], "The film The More the Merrier won the Oscar for Actor in a Supporting Role at the 1944 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1943 ceremony?", "Johnny Eager", ["Going My Way","The More the Merrier","How Green Was My Valley"], "The film Johnny Eager won the Oscar for Actor in a Supporting Role at the 1943 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1942 ceremony?", "How Green Was My Valley", ["Going My Way","The More the Merrier","Johnny Eager"], "The film How Green Was My Valley won the Oscar for Actor in a Supporting Role at the 1942 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1941 ceremony?", "The Westerner", ["Going My Way","The More the Merrier","Johnny Eager"], "The film The Westerner won the Oscar for Actor in a Supporting Role at the 1941 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1940 ceremony?", "Stagecoach", ["Going My Way","The More the Merrier","Johnny Eager"], "The film Stagecoach won the Oscar for Actor in a Supporting Role at the 1940 ceremony."),
+  ]),
+  T("dec-rewrite-12-30-2", "Actor Oscars · 1940–1959 · 3", [
+    F("Which film won the Oscar for Actor at the 1945 ceremony?", "Going My Way", ["Watch on the Rhine","Yankee Doodle Dandy","Sergeant York"], "The film Going My Way won the Oscar for Actor at the 1945 ceremony."),
+    F("Which film won the Oscar for Actor at the 1944 ceremony?", "Watch on the Rhine", ["Going My Way","Yankee Doodle Dandy","Sergeant York"], "The film Watch on the Rhine won the Oscar for Actor at the 1944 ceremony."),
+    F("Which film won the Oscar for Actor at the 1943 ceremony?", "Yankee Doodle Dandy", ["Going My Way","Watch on the Rhine","Sergeant York"], "The film Yankee Doodle Dandy won the Oscar for Actor at the 1943 ceremony."),
+    F("Which film won the Oscar for Actor at the 1942 ceremony?", "Sergeant York", ["Going My Way","Watch on the Rhine","Yankee Doodle Dandy"], "The film Sergeant York won the Oscar for Actor at the 1942 ceremony."),
+    F("Which film won the Oscar for Actor at the 1941 ceremony?", "The Philadelphia Story", ["Going My Way","Watch on the Rhine","Yankee Doodle Dandy"], "The film The Philadelphia Story won the Oscar for Actor at the 1941 ceremony."),
+    F("Which film won the Oscar for Actor at the 1940 ceremony?", "Goodbye, Mr. Chips", ["Going My Way","Watch on the Rhine","Yankee Doodle Dandy"], "The film Goodbye, Mr. Chips won the Oscar for Actor at the 1940 ceremony."),
+  ]),
+  T("dec-rewrite-12-30-3", "Sound Recording Oscars · 1940–1959 · 3", [
+    F("Which film won the Oscar for Sound Recording at the 1945 ceremony?", "Wilson", ["This Land Is Mine","Yankee Doodle Dandy","That Hamilton Woman"], "The film Wilson won the Oscar for Sound Recording at the 1945 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1944 ceremony?", "This Land Is Mine", ["Wilson","Yankee Doodle Dandy","That Hamilton Woman"], "The film This Land Is Mine won the Oscar for Sound Recording at the 1944 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1943 ceremony?", "Yankee Doodle Dandy", ["Wilson","This Land Is Mine","That Hamilton Woman"], "The film Yankee Doodle Dandy won the Oscar for Sound Recording at the 1943 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1942 ceremony?", "That Hamilton Woman", ["Wilson","This Land Is Mine","Yankee Doodle Dandy"], "The film That Hamilton Woman won the Oscar for Sound Recording at the 1942 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1941 ceremony?", "Strike Up the Band", ["Wilson","This Land Is Mine","Yankee Doodle Dandy"], "The film Strike Up the Band won the Oscar for Sound Recording at the 1941 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1940 ceremony?", "When Tomorrow Comes", ["Wilson","This Land Is Mine","Yankee Doodle Dandy"], "The film When Tomorrow Comes won the Oscar for Sound Recording at the 1940 ceremony."),
+  ]),
+  T("dec-rewrite-12-30-4", "Short Subject (Two-reel) Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Short Subject (Two-reel) at the 1951 ceremony?", "In Beaver Valley", ["Van Gogh","Seal Island","Climbing the Matterhorn"], "The film In Beaver Valley won the Oscar for Short Subject (Two-reel) at the 1951 ceremony."),
+    F("Which film won the Oscar for Short Subject (Two-reel) at the 1950 ceremony?", "Van Gogh", ["In Beaver Valley","Seal Island","Climbing the Matterhorn"], "The film Van Gogh won the Oscar for Short Subject (Two-reel) at the 1950 ceremony."),
+    F("Which film won the Oscar for Short Subject (Two-reel) at the 1949 ceremony?", "Seal Island", ["In Beaver Valley","Van Gogh","Climbing the Matterhorn"], "The film Seal Island won the Oscar for Short Subject (Two-reel) at the 1949 ceremony."),
+    F("Which film won the Oscar for Short Subject (Two-reel) at the 1948 ceremony?", "Climbing the Matterhorn", ["In Beaver Valley","Van Gogh","Seal Island"], "The film Climbing the Matterhorn won the Oscar for Short Subject (Two-reel) at the 1948 ceremony."),
+    F("Which film won the Oscar for Short Subject (Two-reel) at the 1947 ceremony?", "A Boy and His Dog", ["In Beaver Valley","Van Gogh","Seal Island"], "The film A Boy and His Dog won the Oscar for Short Subject (Two-reel) at the 1947 ceremony."),
+    F("Which film won the Oscar for Short Subject (Two-reel) at the 1946 ceremony?", "Star in the Night", ["In Beaver Valley","Van Gogh","Seal Island"], "The film Star in the Night won the Oscar for Short Subject (Two-reel) at the 1946 ceremony."),
+  ]),
+  T("dec-rewrite-12-30-5", "Costume Design (Color) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Costume Design (Color) at the 1957 ceremony?", "The King and I", ["Gate of Hell","The Robe","Moulin Rouge"], "The film The King and I won the Oscar for Costume Design (Color) at the 1957 ceremony."),
+    F("Which film won the Oscar for Costume Design (Color) at the 1955 ceremony?", "Gate of Hell", ["The King and I","The Robe","Moulin Rouge"], "The film Gate of Hell won the Oscar for Costume Design (Color) at the 1955 ceremony."),
+    F("Which film won the Oscar for Costume Design (Color) at the 1954 ceremony?", "The Robe", ["The King and I","Gate of Hell","Moulin Rouge"], "The film The Robe won the Oscar for Costume Design (Color) at the 1954 ceremony."),
+    F("Which film won the Oscar for Costume Design (Color) at the 1953 ceremony?", "Moulin Rouge", ["The King and I","Gate of Hell","The Robe"], "The film Moulin Rouge won the Oscar for Costume Design (Color) at the 1953 ceremony."),
+    F("Which film won the Oscar for Costume Design (Color) at the 1952 ceremony?", "An American in Paris", ["The King and I","Gate of Hell","The Robe"], "The film An American in Paris won the Oscar for Costume Design (Color) at the 1952 ceremony."),
+    F("Which film won the Oscar for Costume Design (Color) at the 1951 ceremony?", "Samson and Delilah", ["The King and I","Gate of Hell","The Robe"], "The film Samson and Delilah won the Oscar for Costume Design (Color) at the 1951 ceremony."),
+  ]),
+  T("dec-rewrite-12-30-6", "Costume Design (Black-and-White) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Costume Design (Black-and-White) at the 1957 ceremony?", "The Solid Gold Cadillac", ["I'll Cry Tomorrow","Sabrina","Roman Holiday"], "The film The Solid Gold Cadillac won the Oscar for Costume Design (Black-and-White) at the 1957 ceremony."),
+    F("Which film won the Oscar for Costume Design (Black-and-White) at the 1956 ceremony?", "I'll Cry Tomorrow", ["The Solid Gold Cadillac","Sabrina","Roman Holiday"], "The film I'll Cry Tomorrow won the Oscar for Costume Design (Black-and-White) at the 1956 ceremony."),
+    F("Which film won the Oscar for Costume Design (Black-and-White) at the 1955 ceremony?", "Sabrina", ["The Solid Gold Cadillac","I'll Cry Tomorrow","Roman Holiday"], "The film Sabrina won the Oscar for Costume Design (Black-and-White) at the 1955 ceremony."),
+    F("Which film won the Oscar for Costume Design (Black-and-White) at the 1954 ceremony?", "Roman Holiday", ["The Solid Gold Cadillac","I'll Cry Tomorrow","Sabrina"], "The film Roman Holiday won the Oscar for Costume Design (Black-and-White) at the 1954 ceremony."),
+    F("Which film won the Oscar for Costume Design (Black-and-White) at the 1952 ceremony?", "A Place in the Sun", ["The Solid Gold Cadillac","I'll Cry Tomorrow","Sabrina"], "The film A Place in the Sun won the Oscar for Costume Design (Black-and-White) at the 1952 ceremony."),
+    F("Which film won the Oscar for Costume Design (Black-and-White) at the 1951 ceremony?", "All about Eve", ["The Solid Gold Cadillac","I'll Cry Tomorrow","Sabrina"], "The film All about Eve won the Oscar for Costume Design (Black-and-White) at the 1951 ceremony."),
+  ]),
+  T("dec-rewrite-12-30-7", "Art Direction (Color) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Art Direction (Color) at the 1957 ceremony?", "The King and I", ["Picnic","The Robe","Moulin Rouge"], "The film The King and I won the Oscar for Art Direction (Color) at the 1957 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1956 ceremony?", "Picnic", ["The King and I","The Robe","Moulin Rouge"], "The film Picnic won the Oscar for Art Direction (Color) at the 1956 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1954 ceremony?", "The Robe", ["The King and I","Picnic","Moulin Rouge"], "The film The Robe won the Oscar for Art Direction (Color) at the 1954 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1953 ceremony?", "Moulin Rouge", ["The King and I","Picnic","The Robe"], "The film Moulin Rouge won the Oscar for Art Direction (Color) at the 1953 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1952 ceremony?", "An American in Paris", ["The King and I","Picnic","The Robe"], "The film An American in Paris won the Oscar for Art Direction (Color) at the 1952 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1951 ceremony?", "Samson and Delilah", ["The King and I","Picnic","The Robe"], "The film Samson and Delilah won the Oscar for Art Direction (Color) at the 1951 ceremony."),
+  ]),
+];

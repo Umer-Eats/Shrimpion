@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-10-1", "Actress in a Leading Role Oscars · 2000–2019 · 3", [
+    F("Which film won the Oscar for Actress in a Leading Role at the 2006 ceremony?", "Walk the Line", ["Million Dollar Baby","Monster","The Hours"], "The film Walk the Line won the Oscar for Actress in a Leading Role at the 2006 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2005 ceremony?", "Million Dollar Baby", ["Walk the Line","Monster","The Hours"], "The film Million Dollar Baby won the Oscar for Actress in a Leading Role at the 2005 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2004 ceremony?", "Monster", ["Walk the Line","Million Dollar Baby","The Hours"], "The film Monster won the Oscar for Actress in a Leading Role at the 2004 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2003 ceremony?", "The Hours", ["Walk the Line","Million Dollar Baby","Monster"], "The film The Hours won the Oscar for Actress in a Leading Role at the 2003 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2002 ceremony?", "Monster's Ball", ["Walk the Line","Million Dollar Baby","Monster"], "The film Monster's Ball won the Oscar for Actress in a Leading Role at the 2002 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2001 ceremony?", "Erin Brockovich", ["Walk the Line","Million Dollar Baby","Monster"], "The film Erin Brockovich won the Oscar for Actress in a Leading Role at the 2001 ceremony."),
+  ]),
+  T("dec-rewrite-12-10-2", "Actor in a Supporting Role Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2012 ceremony?", "Beginners", ["The Fighter","Inglourious Basterds","The Dark Knight"], "The film Beginners won the Oscar for Actor in a Supporting Role at the 2012 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2011 ceremony?", "The Fighter", ["Beginners","Inglourious Basterds","The Dark Knight"], "The film The Fighter won the Oscar for Actor in a Supporting Role at the 2011 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2010 ceremony?", "Inglourious Basterds", ["Beginners","The Fighter","The Dark Knight"], "The film Inglourious Basterds won the Oscar for Actor in a Supporting Role at the 2010 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2009 ceremony?", "The Dark Knight", ["Beginners","The Fighter","Inglourious Basterds"], "The film The Dark Knight won the Oscar for Actor in a Supporting Role at the 2009 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2008 ceremony?", "No Country for Old Men", ["Beginners","The Fighter","Inglourious Basterds"], "The film No Country for Old Men won the Oscar for Actor in a Supporting Role at the 2008 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2007 ceremony?", "Little Miss Sunshine", ["Beginners","The Fighter","Inglourious Basterds"], "The film Little Miss Sunshine won the Oscar for Actor in a Supporting Role at the 2007 ceremony."),
+  ]),
+  T("dec-rewrite-12-10-3", "Actor in a Leading Role Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Actor in a Leading Role at the 2013 ceremony?", "Lincoln", ["The Artist","The King's Speech","Crazy Heart"], "The film Lincoln won the Oscar for Actor in a Leading Role at the 2013 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2012 ceremony?", "The Artist", ["Lincoln","The King's Speech","Crazy Heart"], "The film The Artist won the Oscar for Actor in a Leading Role at the 2012 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2011 ceremony?", "The King's Speech", ["Lincoln","The Artist","Crazy Heart"], "The film The King's Speech won the Oscar for Actor in a Leading Role at the 2011 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2010 ceremony?", "Crazy Heart", ["Lincoln","The Artist","The King's Speech"], "The film Crazy Heart won the Oscar for Actor in a Leading Role at the 2010 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2009 ceremony?", "Milk", ["Lincoln","The Artist","The King's Speech"], "The film Milk won the Oscar for Actor in a Leading Role at the 2009 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2008 ceremony?", "There Will Be Blood", ["Lincoln","The Artist","The King's Speech"], "The film There Will Be Blood won the Oscar for Actor in a Leading Role at the 2008 ceremony."),
+  ]),
+  T("dec-rewrite-12-10-4", "Actress in a Supporting Role Oscars · 2000–2019", [
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2018 ceremony?", "I, Tonya", ["Fences","The Danish Girl","Boyhood"], "The film I, Tonya won the Oscar for Actress in a Supporting Role at the 2018 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2017 ceremony?", "Fences", ["I, Tonya","The Danish Girl","Boyhood"], "The film Fences won the Oscar for Actress in a Supporting Role at the 2017 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2016 ceremony?", "The Danish Girl", ["I, Tonya","Fences","Boyhood"], "The film The Danish Girl won the Oscar for Actress in a Supporting Role at the 2016 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2015 ceremony?", "Boyhood", ["I, Tonya","Fences","The Danish Girl"], "The film Boyhood won the Oscar for Actress in a Supporting Role at the 2015 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2014 ceremony?", "12 Years a Slave", ["I, Tonya","Fences","The Danish Girl"], "The film 12 Years a Slave won the Oscar for Actress in a Supporting Role at the 2014 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2013 ceremony?", "Les Misérables", ["I, Tonya","Fences","The Danish Girl"], "The film Les Misérables won the Oscar for Actress in a Supporting Role at the 2013 ceremony."),
+  ]),
+  T("dec-rewrite-12-10-5", "Makeup Oscars · 2000–2019", [
+    F("Which film won the Oscar for Makeup at the 2012 ceremony?", "The Iron Lady", ["The Wolfman","Star Trek","La Vie en Rose"], "The film The Iron Lady won the Oscar for Makeup at the 2012 ceremony."),
+    F("Which film won the Oscar for Makeup at the 2011 ceremony?", "The Wolfman", ["The Iron Lady","Star Trek","La Vie en Rose"], "The film The Wolfman won the Oscar for Makeup at the 2011 ceremony."),
+    F("Which film won the Oscar for Makeup at the 2010 ceremony?", "Star Trek", ["The Iron Lady","The Wolfman","La Vie en Rose"], "The film Star Trek won the Oscar for Makeup at the 2010 ceremony."),
+    F("Which film won the Oscar for Makeup at the 2008 ceremony?", "La Vie en Rose", ["The Iron Lady","The Wolfman","Star Trek"], "The film La Vie en Rose won the Oscar for Makeup at the 2008 ceremony."),
+    F("Which film won the Oscar for Makeup at the 2007 ceremony?", "Pan's Labyrinth", ["The Iron Lady","The Wolfman","Star Trek"], "The film Pan's Labyrinth won the Oscar for Makeup at the 2007 ceremony."),
+    F("Which film won the Oscar for Makeup at the 2003 ceremony?", "Frida", ["The Iron Lady","The Wolfman","Star Trek"], "The film Frida won the Oscar for Makeup at the 2003 ceremony."),
+  ]),
+  T("dec-rewrite-12-10-6", "Art Direction Oscars · 2000–2019", [
+    F("Which film won the Oscar for Art Direction at the 2012 ceremony?", "Hugo", ["Alice in Wonderland","Avatar","Pan's Labyrinth"], "The film Hugo won the Oscar for Art Direction at the 2012 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 2011 ceremony?", "Alice in Wonderland", ["Hugo","Avatar","Pan's Labyrinth"], "The film Alice in Wonderland won the Oscar for Art Direction at the 2011 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 2010 ceremony?", "Avatar", ["Hugo","Alice in Wonderland","Pan's Labyrinth"], "The film Avatar won the Oscar for Art Direction at the 2010 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 2007 ceremony?", "Pan's Labyrinth", ["Hugo","Alice in Wonderland","Avatar"], "The film Pan's Labyrinth won the Oscar for Art Direction at the 2007 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 2006 ceremony?", "Memoirs of a Geisha", ["Hugo","Alice in Wonderland","Avatar"], "The film Memoirs of a Geisha won the Oscar for Art Direction at the 2006 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 2005 ceremony?", "The Aviator", ["Hugo","Alice in Wonderland","Pan's Labyrinth"], "The film The Aviator won the Oscar for Art Direction at the 2005 ceremony."),
+  ]),
+  T("dec-rewrite-12-10-7", "Writing (Screenplay Written Directly for the Screen) Oscars · 1980–1999", [
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1999 ceremony?", "Shakespeare in Love", ["Good Will Hunting","Fargo","The Usual Suspects"], "The film Shakespeare in Love won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1999 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1998 ceremony?", "Good Will Hunting", ["Shakespeare in Love","Fargo","The Usual Suspects"], "The film Good Will Hunting won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1998 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1997 ceremony?", "Fargo", ["Shakespeare in Love","Good Will Hunting","The Usual Suspects"], "The film Fargo won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1997 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1996 ceremony?", "The Usual Suspects", ["Shakespeare in Love","Good Will Hunting","Fargo"], "The film The Usual Suspects won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1996 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1995 ceremony?", "Pulp Fiction", ["Shakespeare in Love","Good Will Hunting","Fargo"], "The film Pulp Fiction won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1995 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1994 ceremony?", "The Piano", ["Shakespeare in Love","Good Will Hunting","Fargo"], "The film The Piano won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1994 ceremony."),
+  ]),
+];

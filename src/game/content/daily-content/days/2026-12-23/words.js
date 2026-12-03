@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-23-1", "A–H · Plants · 39", [
+    F("Which noun means any of several erect biennial herbs of temperate Eurasia having stout taproots and producing burs?", "clotbur", ["cloudberry","clover","cloveroot"], "The noun clotbur means any of several erect biennial herbs of temperate Eurasia having stout taproots and producing burs."),
+    F("Which noun means creeping raspberry of north temperate regions with yellow or orange berries?", "cloudberry", ["clotbur","clover","cloveroot"], "The noun cloudberry means creeping raspberry of north temperate regions with yellow or orange berries."),
+    F("Which noun means a plant of the genus Trifolium?", "clover", ["clotbur","cloudberry","cloveroot"], "The noun clover means a plant of the genus Trifolium."),
+    F("Which noun means hairy Eurasian plant with small yellow flowers and an astringent root formerly used medicinally?", "cloveroot", ["clotbur","cloudberry","clover"], "The noun cloveroot means hairy Eurasian plant with small yellow flowers and an astringent root formerly used medicinally."),
+    F("Which noun means small nut-bearing tree much grown in Europe?", "cobnut", ["clotbur","cloudberry","clover"], "The noun cobnut means small nut-bearing tree much grown in Europe."),
+    F("Which noun means any coarse weed of the genus Xanthium having spiny burrs?", "cocklebur", ["clotbur","cloudberry","clover"], "The noun cocklebur means any coarse weed of the genus Xanthium having spiny burrs."),
+  ]),
+  T("dec-rewrite-12-23-2", "A–H · Animals · 43", [
+    F("Which noun means slightly bowlegged variety of corgi having rounded ears and a long tail?", "cardigan", ["cardinalfish","caribe","carinate"], "The noun cardigan means slightly bowlegged variety of corgi having rounded ears and a long tail."),
+    F("Which noun means small red fishes of coral reefs and inshore tropical waters?", "cardinalfish", ["cardigan","caribe","carinate"], "The noun cardinalfish means small red fishes of coral reefs and inshore tropical waters."),
+    F("Which noun means small voraciously carnivorous freshwater fishes of South America that attack and destroy living animals?", "caribe", ["cardigan","cardinalfish","carinate"], "The noun caribe means small voraciously carnivorous freshwater fishes of South America that attack and destroy living animals."),
+    F("Which noun means birds having keeled breastbones for attachment of flight muscles?", "carinate", ["cardigan","cardinalfish","caribe"], "The noun carinate means birds having keeled breastbones for attachment of flight muscles."),
+    F("Which noun means a terrestrial or aquatic flesh-eating mammal?", "carnivore", ["cardigan","cardinalfish","caribe"], "The noun carnivore means a terrestrial or aquatic flesh-eating mammal."),
+    F("Which noun means large carnivorous bipedal dinosaur having huge claws?", "carnosaur", ["cardigan","cardinalfish","caribe"], "The noun carnosaur means large carnivorous bipedal dinosaur having huge claws."),
+  ]),
+  T("dec-rewrite-12-23-3", "A–H · Groups · 35", [
+    F("Which noun means the system of production and distribution and consumption?", "economy", ["ecosystem","eightsome","elderly"], "The noun economy means the system of production and distribution and consumption."),
+    F("Which noun means a system formed by the interaction of a community of organisms with their physical environment?", "ecosystem", ["economy","eightsome","elderly"], "The noun ecosystem means a system formed by the interaction of a community of organisms with their physical environment."),
+    F("Which noun means eight people considered as a unit?", "eightsome", ["economy","ecosystem","elderly"], "The noun eightsome means eight people considered as a unit."),
+    F("Which noun means people who are old collectively?", "elderly", ["economy","ecosystem","eightsome"], "The noun elderly means people who are old collectively."),
+    F("Which noun means an exclusive group of people?", "elect", ["economy","ecosystem","eightsome"], "The noun elect means an exclusive group of people."),
+    F("Which noun means a group or class of persons enjoying superior intellectual or social or economic status?", "elite", ["economy","ecosystem","eightsome"], "The noun elite means a group or class of persons enjoying superior intellectual or social or economic status."),
+  ]),
+  T("dec-rewrite-12-23-4", "A–H · Objects and Tools · 33", [
+    F("Which noun means the area of a theater or concert hall where the audience sits?", "auditorium", ["auger","autoalarm","autobahn"], "The noun auditorium means the area of a theater or concert hall where the audience sits."),
+    F("Which noun means a long flexible steel coil for dislodging stoppages in curved pipes?", "auger", ["auditorium","autoalarm","autobahn"], "The noun auger means a long flexible steel coil for dislodging stoppages in curved pipes."),
+    F("Which noun means a radio receiving device used on ships that rings an alarm bell when a distress signal is received?", "autoalarm", ["auditorium","auger","autobahn"], "The noun autoalarm means a radio receiving device used on ships that rings an alarm bell when a distress signal is received."),
+    F("Which noun means an expressway in a German-speaking country?", "autobahn", ["auditorium","auger","autoalarm"], "The noun autobahn means an expressway in a German-speaking country."),
+    F("Which noun means a device that displays words for people to read?", "autocue", ["auditorium","auger","autoalarm"], "The noun autocue means a device that displays words for people to read."),
+    F("Which noun means an optical device for focussing a camera or other instrument automatically?", "autofocus", ["auditorium","auger","autoalarm"], "The noun autofocus means an optical device for focussing a camera or other instrument automatically."),
+  ]),
+  T("dec-rewrite-12-23-5", "A–H · Acts and Activities · 43", [
+    F("Which noun means the craft of binding books?", "bookbinding", ["booking","bookkeeping","boondoggle"], "The noun bookbinding means the craft of binding books."),
+    F("Which noun means employment for performers or performing groups that lasts for a limited period of time?", "booking", ["bookbinding","bookkeeping","boondoggle"], "The noun booking means employment for performers or performing groups that lasts for a limited period of time."),
+    F("Which noun means the activity of recording business transactions?", "bookkeeping", ["bookbinding","booking","boondoggle"], "The noun bookkeeping means the activity of recording business transactions."),
+    F("Which noun means work of little or no value done merely to look busy?", "boondoggle", ["bookbinding","booking","bookkeeping"], "The noun boondoggle means work of little or no value done merely to look busy."),
+    F("Which noun means the act of giving hope or support to someone?", "boost", ["bookbinding","booking","bookkeeping"], "The noun boost means the act of giving hope or support to someone."),
+    F("Which noun means the act of making or transporting alcoholic liquor for sale illegally?", "bootlegging", ["bookbinding","booking","bookkeeping"], "The noun bootlegging means the act of making or transporting alcoholic liquor for sale illegally."),
+  ]),
+  T("dec-rewrite-12-23-6", "A–H · States and Conditions · 51", [
+    F("Which noun means an unmarried status?", "celibacy", ["celioma","cellularity","cephalalgia"], "The noun celibacy means an unmarried status."),
+    F("Which noun means an abdominal tumor?", "celioma", ["celibacy","cellularity","cephalalgia"], "The noun celioma means an abdominal tumor."),
+    F("Which noun means the state of having cells?", "cellularity", ["celibacy","celioma","cephalalgia"], "The noun cellularity means the state of having cells."),
+    F("Which noun means pain in the head caused by dilation of cerebral arteries or muscle contractions or a reaction to drugs?", "cephalalgia", ["celibacy","celioma","cellularity"], "The noun cephalalgia means pain in the head caused by dilation of cerebral arteries or muscle contractions or a reaction to drugs."),
+    F("Which noun means inflammation of the uterine cervix?", "cervicitis", ["celibacy","celioma","cellularity"], "The noun cervicitis means inflammation of the uterine cervix."),
+    F("Which noun means soreness and warmth caused by friction?", "chafe", ["celibacy","celioma","cellularity"], "The noun chafe means soreness and warmth caused by friction."),
+  ]),
+  T("dec-rewrite-12-23-7", "A–H · Feelings · 23", [
+    F("Which noun means feelings of anxiety that make you tense and irritable?", "edginess", ["embarrassment","emotion","emotionlessness"], "The noun edginess means feelings of anxiety that make you tense and irritable."),
+    F("Which noun means the shame you feel when your inadequacy or guilt is made public?", "embarrassment", ["edginess","emotion","emotionlessness"], "The noun embarrassment means the shame you feel when your inadequacy or guilt is made public."),
+    F("Which noun means any strong feeling?", "emotion", ["edginess","embarrassment","emotionlessness"], "The noun emotion means any strong feeling."),
+    F("Which noun means apathy demonstrated by an absence of emotional reactions?", "emotionlessness", ["edginess","embarrassment","emotion"], "The noun emotionlessness means apathy demonstrated by an absence of emotional reactions."),
+    F("Which noun means understanding and entering into another's feelings?", "empathy", ["edginess","embarrassment","emotion"], "The noun empathy means understanding and entering into another's feelings."),
+    F("Which noun means ambition to equal or excel?", "emulation", ["edginess","embarrassment","emotion"], "The noun emulation means ambition to equal or excel."),
+  ]),
+];

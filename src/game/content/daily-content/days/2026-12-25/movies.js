@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-25-1", "Cinematography (Black-and-White) Oscars · 1960–1979", [
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1966 ceremony?", "Ship of Fools", ["Zorba the Greek","Hud","The Longest Day"], "The film Ship of Fools won the Oscar for Cinematography (Black-and-White) at the 1966 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1965 ceremony?", "Zorba the Greek", ["Ship of Fools","Hud","The Longest Day"], "The film Zorba the Greek won the Oscar for Cinematography (Black-and-White) at the 1965 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1964 ceremony?", "Hud", ["Ship of Fools","Zorba the Greek","The Longest Day"], "The film Hud won the Oscar for Cinematography (Black-and-White) at the 1964 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1963 ceremony?", "The Longest Day", ["Ship of Fools","Zorba the Greek","Hud"], "The film The Longest Day won the Oscar for Cinematography (Black-and-White) at the 1963 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1962 ceremony?", "The Hustler", ["Ship of Fools","Zorba the Greek","Hud"], "The film The Hustler won the Oscar for Cinematography (Black-and-White) at the 1962 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1961 ceremony?", "Sons and Lovers", ["Ship of Fools","Zorba the Greek","Hud"], "The film Sons and Lovers won the Oscar for Cinematography (Black-and-White) at the 1961 ceremony."),
+  ]),
+  T("dec-rewrite-12-25-2", "Art Direction (Black-and-White) Oscars · 1960–1979", [
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1966 ceremony?", "Ship of Fools", ["Zorba the Greek","America America","To Kill a Mockingbird"], "The film Ship of Fools won the Oscar for Art Direction (Black-and-White) at the 1966 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1965 ceremony?", "Zorba the Greek", ["Ship of Fools","America America","To Kill a Mockingbird"], "The film Zorba the Greek won the Oscar for Art Direction (Black-and-White) at the 1965 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1964 ceremony?", "America America", ["Ship of Fools","Zorba the Greek","To Kill a Mockingbird"], "The film America America won the Oscar for Art Direction (Black-and-White) at the 1964 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1963 ceremony?", "To Kill a Mockingbird", ["Ship of Fools","Zorba the Greek","America America"], "The film To Kill a Mockingbird won the Oscar for Art Direction (Black-and-White) at the 1963 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1962 ceremony?", "The Hustler", ["Ship of Fools","Zorba the Greek","America America"], "The film The Hustler won the Oscar for Art Direction (Black-and-White) at the 1962 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1961 ceremony?", "The Apartment", ["Ship of Fools","Zorba the Greek","America America"], "The film The Apartment won the Oscar for Art Direction (Black-and-White) at the 1961 ceremony."),
+  ]),
+  T("dec-rewrite-12-25-3", "Short Subject (Cartoon) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1959 ceremony?", "Knighty Knight Bugs", ["Birds Anonymous","Speedy Gonzales","When Magoo Flew"], "The film Knighty Knight Bugs won the Oscar for Short Subject (Cartoon) at the 1959 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1958 ceremony?", "Birds Anonymous", ["Knighty Knight Bugs","Speedy Gonzales","When Magoo Flew"], "The film Birds Anonymous won the Oscar for Short Subject (Cartoon) at the 1958 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1956 ceremony?", "Speedy Gonzales", ["Knighty Knight Bugs","Birds Anonymous","When Magoo Flew"], "The film Speedy Gonzales won the Oscar for Short Subject (Cartoon) at the 1956 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1955 ceremony?", "When Magoo Flew", ["Knighty Knight Bugs","Birds Anonymous","Speedy Gonzales"], "The film When Magoo Flew won the Oscar for Short Subject (Cartoon) at the 1955 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1953 ceremony?", "Johann Mouse", ["Knighty Knight Bugs","Birds Anonymous","Speedy Gonzales"], "The film Johann Mouse won the Oscar for Short Subject (Cartoon) at the 1953 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1952 ceremony?", "The Two Mouseketeers", ["Knighty Knight Bugs","Birds Anonymous","Speedy Gonzales"], "The film The Two Mouseketeers won the Oscar for Short Subject (Cartoon) at the 1952 ceremony."),
+  ]),
+  T("dec-rewrite-12-25-4", "Best Motion Picture Oscars · 1940–1959", [
+    F("Which film won the Oscar for Best Motion Picture at the 1959 ceremony?", "Gigi", ["Marty","On the Waterfront","From Here to Eternity"], "The film Gigi won the Oscar for Best Motion Picture at the 1959 ceremony."),
+    F("Which film won the Oscar for Best Motion Picture at the 1956 ceremony?", "Marty", ["Gigi","On the Waterfront","From Here to Eternity"], "The film Marty won the Oscar for Best Motion Picture at the 1956 ceremony."),
+    F("Which film won the Oscar for Best Motion Picture at the 1955 ceremony?", "On the Waterfront", ["Gigi","Marty","From Here to Eternity"], "The film On the Waterfront won the Oscar for Best Motion Picture at the 1955 ceremony."),
+    F("Which film won the Oscar for Best Motion Picture at the 1954 ceremony?", "From Here to Eternity", ["Gigi","Marty","On the Waterfront"], "The film From Here to Eternity won the Oscar for Best Motion Picture at the 1954 ceremony."),
+    F("Which film won the Oscar for Best Motion Picture at the 1952 ceremony?", "An American in Paris", ["Gigi","Marty","On the Waterfront"], "The film An American in Paris won the Oscar for Best Motion Picture at the 1952 ceremony."),
+    F("Which film won the Oscar for Best Motion Picture at the 1951 ceremony?", "All about Eve", ["Gigi","Marty","On the Waterfront"], "The film All about Eve won the Oscar for Best Motion Picture at the 1951 ceremony."),
+  ]),
+  T("dec-rewrite-12-25-5", "Music (Scoring of a Musical Picture) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Music (Scoring of a Musical Picture) at the 1959 ceremony?", "Gigi", ["The King and I","Oklahoma!","Call Me Madam"], "The film Gigi won the Oscar for Music (Scoring of a Musical Picture) at the 1959 ceremony."),
+    F("Which film won the Oscar for Music (Scoring of a Musical Picture) at the 1957 ceremony?", "The King and I", ["Gigi","Oklahoma!","Call Me Madam"], "The film The King and I won the Oscar for Music (Scoring of a Musical Picture) at the 1957 ceremony."),
+    F("Which film won the Oscar for Music (Scoring of a Musical Picture) at the 1956 ceremony?", "Oklahoma!", ["Gigi","The King and I","Call Me Madam"], "The film Oklahoma! won the Oscar for Music (Scoring of a Musical Picture) at the 1956 ceremony."),
+    F("Which film won the Oscar for Music (Scoring of a Musical Picture) at the 1954 ceremony?", "Call Me Madam", ["Gigi","The King and I","Oklahoma!"], "The film Call Me Madam won the Oscar for Music (Scoring of a Musical Picture) at the 1954 ceremony."),
+    F("Which film won the Oscar for Music (Scoring of a Musical Picture) at the 1953 ceremony?", "With a Song in My Heart", ["Gigi","The King and I","Oklahoma!"], "The film With a Song in My Heart won the Oscar for Music (Scoring of a Musical Picture) at the 1953 ceremony."),
+    F("Which film won the Oscar for Music (Scoring of a Musical Picture) at the 1952 ceremony?", "An American in Paris", ["Gigi","The King and I","Oklahoma!"], "The film An American in Paris won the Oscar for Music (Scoring of a Musical Picture) at the 1952 ceremony."),
+  ]),
+  T("dec-rewrite-12-25-6", "Music (Music Score of a Dramatic or Comedy Picture) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1959 ceremony?", "The Old Man and the Sea", ["The High and the Mighty","Lili","High Noon"], "The film The Old Man and the Sea won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1959 ceremony."),
+    F("Which film won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1955 ceremony?", "The High and the Mighty", ["The Old Man and the Sea","Lili","High Noon"], "The film The High and the Mighty won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1955 ceremony."),
+    F("Which film won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1954 ceremony?", "Lili", ["The Old Man and the Sea","The High and the Mighty","High Noon"], "The film Lili won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1954 ceremony."),
+    F("Which film won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1953 ceremony?", "High Noon", ["The Old Man and the Sea","The High and the Mighty","Lili"], "The film High Noon won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1953 ceremony."),
+    F("Which film won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1952 ceremony?", "A Place in the Sun", ["The Old Man and the Sea","The High and the Mighty","Lili"], "The film A Place in the Sun won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1952 ceremony."),
+    F("Which film won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1951 ceremony?", "Sunset Blvd.", ["The Old Man and the Sea","The High and the Mighty","Lili"], "The film Sunset Blvd. won the Oscar for Music (Music Score of a Dramatic or Comedy Picture) at the 1951 ceremony."),
+  ]),
+  T("dec-rewrite-12-25-7", "Film Editing Oscars · 1940–1959", [
+    F("Which film won the Oscar for Film Editing at the 1959 ceremony?", "Gigi", ["Picnic","On the Waterfront","From Here to Eternity"], "The film Gigi won the Oscar for Film Editing at the 1959 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1956 ceremony?", "Picnic", ["Gigi","On the Waterfront","From Here to Eternity"], "The film Picnic won the Oscar for Film Editing at the 1956 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1955 ceremony?", "On the Waterfront", ["Gigi","Picnic","From Here to Eternity"], "The film On the Waterfront won the Oscar for Film Editing at the 1955 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1954 ceremony?", "From Here to Eternity", ["Gigi","Picnic","On the Waterfront"], "The film From Here to Eternity won the Oscar for Film Editing at the 1954 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1953 ceremony?", "High Noon", ["Gigi","Picnic","On the Waterfront"], "The film High Noon won the Oscar for Film Editing at the 1953 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1952 ceremony?", "A Place in the Sun", ["Gigi","Picnic","On the Waterfront"], "The film A Place in the Sun won the Oscar for Film Editing at the 1952 ceremony."),
+  ]),
+];

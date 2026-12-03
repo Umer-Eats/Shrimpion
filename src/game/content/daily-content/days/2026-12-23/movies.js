@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-23-1", "Actress in a Supporting Role Oscars · 1960–1979 · 3", [
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1965 ceremony?", "Zorba the Greek", ["The V.I.P.s","The Miracle Worker","West Side Story"], "The film Zorba the Greek won the Oscar for Actress in a Supporting Role at the 1965 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1964 ceremony?", "The V.I.P.s", ["Zorba the Greek","The Miracle Worker","West Side Story"], "The film The V.I.P.s won the Oscar for Actress in a Supporting Role at the 1964 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1963 ceremony?", "The Miracle Worker", ["Zorba the Greek","The V.I.P.s","West Side Story"], "The film The Miracle Worker won the Oscar for Actress in a Supporting Role at the 1963 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1962 ceremony?", "West Side Story", ["Zorba the Greek","The V.I.P.s","The Miracle Worker"], "The film West Side Story won the Oscar for Actress in a Supporting Role at the 1962 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1961 ceremony?", "Elmer Gantry", ["Zorba the Greek","The V.I.P.s","The Miracle Worker"], "The film Elmer Gantry won the Oscar for Actress in a Supporting Role at the 1961 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1960 ceremony?", "The Diary of Anne Frank", ["Zorba the Greek","The V.I.P.s","The Miracle Worker"], "The film The Diary of Anne Frank won the Oscar for Actress in a Supporting Role at the 1960 ceremony."),
+  ]),
+  T("dec-rewrite-12-23-2", "Actor in a Supporting Role Oscars · 1960–1979 · 3", [
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1966 ceremony?", "A Thousand Clowns", ["Topkapi","Hud","Sweet Bird of Youth"], "The film A Thousand Clowns won the Oscar for Actor in a Supporting Role at the 1966 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1965 ceremony?", "Topkapi", ["A Thousand Clowns","Hud","Sweet Bird of Youth"], "The film Topkapi won the Oscar for Actor in a Supporting Role at the 1965 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1964 ceremony?", "Hud", ["A Thousand Clowns","Topkapi","Sweet Bird of Youth"], "The film Hud won the Oscar for Actor in a Supporting Role at the 1964 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1963 ceremony?", "Sweet Bird of Youth", ["A Thousand Clowns","Topkapi","Hud"], "The film Sweet Bird of Youth won the Oscar for Actor in a Supporting Role at the 1963 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1962 ceremony?", "West Side Story", ["A Thousand Clowns","Topkapi","Hud"], "The film West Side Story won the Oscar for Actor in a Supporting Role at the 1962 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1961 ceremony?", "Spartacus", ["A Thousand Clowns","Topkapi","Hud"], "The film Spartacus won the Oscar for Actor in a Supporting Role at the 1961 ceremony."),
+  ]),
+  T("dec-rewrite-12-23-3", "Foreign Language Film Oscars · 1960–1979 · 2", [
+    F("Which film won the Oscar for Foreign Language Film at the 1968 ceremony?", "Closely Watched Trains", ["A Man and a Woman","The Shop on Main Street","Federico Fellini's 8-1/2"], "The film Closely Watched Trains won the Oscar for Foreign Language Film at the 1968 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1967 ceremony?", "A Man and a Woman", ["Closely Watched Trains","The Shop on Main Street","Federico Fellini's 8-1/2"], "The film A Man and a Woman won the Oscar for Foreign Language Film at the 1967 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1966 ceremony?", "The Shop on Main Street", ["Closely Watched Trains","A Man and a Woman","Federico Fellini's 8-1/2"], "The film The Shop on Main Street won the Oscar for Foreign Language Film at the 1966 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1964 ceremony?", "Federico Fellini's 8-1/2", ["Closely Watched Trains","A Man and a Woman","The Shop on Main Street"], "The film Federico Fellini's 8-1/2 won the Oscar for Foreign Language Film at the 1964 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1963 ceremony?", "Sundays and Cybele", ["Closely Watched Trains","A Man and a Woman","The Shop on Main Street"], "The film Sundays and Cybele won the Oscar for Foreign Language Film at the 1963 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1962 ceremony?", "Through a Glass Darkly", ["Closely Watched Trains","A Man and a Woman","The Shop on Main Street"], "The film Through a Glass Darkly won the Oscar for Foreign Language Film at the 1962 ceremony."),
+  ]),
+  T("dec-rewrite-12-23-4", "Documentary (Short Subject) Oscars · 1960–1979 · 2", [
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1970 ceremony?", "Czechoslovakia 1968", ["Why Man Creates","The Redwoods","A Year toward Tomorrow"], "The film Czechoslovakia 1968 won the Oscar for Documentary (Short Subject) at the 1970 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1969 ceremony?", "Why Man Creates", ["Czechoslovakia 1968","The Redwoods","A Year toward Tomorrow"], "The film Why Man Creates won the Oscar for Documentary (Short Subject) at the 1969 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1968 ceremony?", "The Redwoods", ["Czechoslovakia 1968","Why Man Creates","A Year toward Tomorrow"], "The film The Redwoods won the Oscar for Documentary (Short Subject) at the 1968 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1967 ceremony?", "A Year toward Tomorrow", ["Czechoslovakia 1968","Why Man Creates","The Redwoods"], "The film A Year toward Tomorrow won the Oscar for Documentary (Short Subject) at the 1967 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1966 ceremony?", "To Be Alive!", ["Czechoslovakia 1968","Why Man Creates","The Redwoods"], "The film To Be Alive! won the Oscar for Documentary (Short Subject) at the 1966 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1965 ceremony?", "Nine from Little Rock", ["Czechoslovakia 1968","Why Man Creates","The Redwoods"], "The film Nine from Little Rock won the Oscar for Documentary (Short Subject) at the 1965 ceremony."),
+  ]),
+  T("dec-rewrite-12-23-5", "Actor Oscars · 1960–1979", [
+    F("Which film won the Oscar for Actor at the 1975 ceremony?", "Harry and Tonto", ["Save the Tiger","The Godfather","The French Connection"], "The film Harry and Tonto won the Oscar for Actor at the 1975 ceremony."),
+    F("Which film won the Oscar for Actor at the 1974 ceremony?", "Save the Tiger", ["Harry and Tonto","The Godfather","The French Connection"], "The film Save the Tiger won the Oscar for Actor at the 1974 ceremony."),
+    F("Which film won the Oscar for Actor at the 1973 ceremony?", "The Godfather", ["Harry and Tonto","Save the Tiger","The French Connection"], "The film The Godfather won the Oscar for Actor at the 1973 ceremony."),
+    F("Which film won the Oscar for Actor at the 1972 ceremony?", "The French Connection", ["Harry and Tonto","Save the Tiger","The Godfather"], "The film The French Connection won the Oscar for Actor at the 1972 ceremony."),
+    F("Which film won the Oscar for Actor at the 1971 ceremony?", "Patton", ["Harry and Tonto","Save the Tiger","The Godfather"], "The film Patton won the Oscar for Actor at the 1971 ceremony."),
+    F("Which film won the Oscar for Actor at the 1970 ceremony?", "True Grit", ["Harry and Tonto","Save the Tiger","The Godfather"], "The film True Grit won the Oscar for Actor at the 1970 ceremony."),
+  ]),
+  T("dec-rewrite-12-23-6", "Short Subject (Live Action) Oscars · 1960–1979", [
+    F("Which film won the Oscar for Short Subject (Live Action) at the 1974 ceremony?", "The Bolero", ["Sentinels of Silence","The Magic Machines","A Place to Stand"], "The film The Bolero won the Oscar for Short Subject (Live Action) at the 1974 ceremony."),
+    F("Which film won the Oscar for Short Subject (Live Action) at the 1972 ceremony?", "Sentinels of Silence", ["The Bolero","The Magic Machines","A Place to Stand"], "The film Sentinels of Silence won the Oscar for Short Subject (Live Action) at the 1972 ceremony."),
+    F("Which film won the Oscar for Short Subject (Live Action) at the 1970 ceremony?", "The Magic Machines", ["The Bolero","Sentinels of Silence","A Place to Stand"], "The film The Magic Machines won the Oscar for Short Subject (Live Action) at the 1970 ceremony."),
+    F("Which film won the Oscar for Short Subject (Live Action) at the 1968 ceremony?", "A Place to Stand", ["The Bolero","Sentinels of Silence","The Magic Machines"], "The film A Place to Stand won the Oscar for Short Subject (Live Action) at the 1968 ceremony."),
+    F("Which film won the Oscar for Short Subject (Live Action) at the 1967 ceremony?", "Wild Wings", ["The Bolero","Sentinels of Silence","The Magic Machines"], "The film Wild Wings won the Oscar for Short Subject (Live Action) at the 1967 ceremony."),
+    F("Which film won the Oscar for Short Subject (Live Action) at the 1966 ceremony?", "The Chicken (Le Poulet)", ["The Bolero","Sentinels of Silence","The Magic Machines"], "The film The Chicken (Le Poulet) won the Oscar for Short Subject (Live Action) at the 1966 ceremony."),
+  ]),
+  T("dec-rewrite-12-23-7", "Actress Oscars · 1960–1979", [
+    F("Which film won the Oscar for Actress at the 1974 ceremony?", "A Touch of Class", ["Cabaret","Klute","Women in Love"], "The film A Touch of Class won the Oscar for Actress at the 1974 ceremony."),
+    F("Which film won the Oscar for Actress at the 1973 ceremony?", "Cabaret", ["A Touch of Class","Klute","Women in Love"], "The film Cabaret won the Oscar for Actress at the 1973 ceremony."),
+    F("Which film won the Oscar for Actress at the 1972 ceremony?", "Klute", ["A Touch of Class","Cabaret","Women in Love"], "The film Klute won the Oscar for Actress at the 1972 ceremony."),
+    F("Which film won the Oscar for Actress at the 1971 ceremony?", "Women in Love", ["A Touch of Class","Cabaret","Klute"], "The film Women in Love won the Oscar for Actress at the 1971 ceremony."),
+    F("Which film won the Oscar for Actress at the 1966 ceremony?", "Darling", ["A Touch of Class","Cabaret","Klute"], "The film Darling won the Oscar for Actress at the 1966 ceremony."),
+    F("Which film won the Oscar for Actress at the 1965 ceremony?", "Mary Poppins", ["A Touch of Class","Cabaret","Klute"], "The film Mary Poppins won the Oscar for Actress at the 1965 ceremony."),
+  ]),
+];

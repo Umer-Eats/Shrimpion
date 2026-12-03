@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-07-1", "Best Picture Oscars · 2000–2019 · 3", [
+    F("Which film won the Oscar for Best Picture at the 2006 ceremony?", "Crash", ["Million Dollar Baby","Chicago","A Beautiful Mind"], "The film Crash won the Oscar for Best Picture at the 2006 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2005 ceremony?", "Million Dollar Baby", ["Crash","Chicago","A Beautiful Mind"], "The film Million Dollar Baby won the Oscar for Best Picture at the 2005 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2003 ceremony?", "Chicago", ["Crash","Million Dollar Baby","A Beautiful Mind"], "The film Chicago won the Oscar for Best Picture at the 2003 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2002 ceremony?", "A Beautiful Mind", ["Crash","Million Dollar Baby","Chicago"], "The film A Beautiful Mind won the Oscar for Best Picture at the 2002 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2001 ceremony?", "Gladiator", ["Crash","Million Dollar Baby","Chicago"], "The film Gladiator won the Oscar for Best Picture at the 2001 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2000 ceremony?", "American Beauty", ["Crash","Million Dollar Baby","Chicago"], "The film American Beauty won the Oscar for Best Picture at the 2000 ceremony."),
+  ]),
+  T("dec-rewrite-12-07-2", "Music (Original Score) Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Music (Original Score) at the 2013 ceremony?", "Life of Pi", ["The Artist","The Social Network","Up"], "The film Life of Pi won the Oscar for Music (Original Score) at the 2013 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 2012 ceremony?", "The Artist", ["Life of Pi","The Social Network","Up"], "The film The Artist won the Oscar for Music (Original Score) at the 2012 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 2011 ceremony?", "The Social Network", ["Life of Pi","The Artist","Up"], "The film The Social Network won the Oscar for Music (Original Score) at the 2011 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 2010 ceremony?", "Up", ["Life of Pi","The Artist","The Social Network"], "The film Up won the Oscar for Music (Original Score) at the 2010 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 2009 ceremony?", "Slumdog Millionaire", ["Life of Pi","The Artist","The Social Network"], "The film Slumdog Millionaire won the Oscar for Music (Original Score) at the 2009 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 2008 ceremony?", "Atonement", ["Life of Pi","The Artist","The Social Network"], "The film Atonement won the Oscar for Music (Original Score) at the 2008 ceremony."),
+  ]),
+  T("dec-rewrite-12-07-3", "Foreign Language Film Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Foreign Language Film at the 2013 ceremony?", "Amour", ["A Separation","In a Better World","The Secret in Their Eyes"], "The film Amour won the Oscar for Foreign Language Film at the 2013 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2012 ceremony?", "A Separation", ["Amour","In a Better World","The Secret in Their Eyes"], "The film A Separation won the Oscar for Foreign Language Film at the 2012 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2011 ceremony?", "In a Better World", ["Amour","A Separation","The Secret in Their Eyes"], "The film In a Better World won the Oscar for Foreign Language Film at the 2011 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2010 ceremony?", "The Secret in Their Eyes", ["Amour","A Separation","In a Better World"], "The film The Secret in Their Eyes won the Oscar for Foreign Language Film at the 2010 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2009 ceremony?", "Departures", ["Amour","A Separation","In a Better World"], "The film Departures won the Oscar for Foreign Language Film at the 2009 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2008 ceremony?", "The Counterfeiters", ["Amour","A Separation","In a Better World"], "The film The Counterfeiters won the Oscar for Foreign Language Film at the 2008 ceremony."),
+  ]),
+  T("dec-rewrite-12-07-4", "Film Editing Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Film Editing at the 2013 ceremony?", "Argo", ["The Social Network","The Hurt Locker","Slumdog Millionaire"], "The film Argo won the Oscar for Film Editing at the 2013 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2011 ceremony?", "The Social Network", ["Argo","The Hurt Locker","Slumdog Millionaire"], "The film The Social Network won the Oscar for Film Editing at the 2011 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2010 ceremony?", "The Hurt Locker", ["Argo","The Social Network","Slumdog Millionaire"], "The film The Hurt Locker won the Oscar for Film Editing at the 2010 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2009 ceremony?", "Slumdog Millionaire", ["Argo","The Social Network","The Hurt Locker"], "The film Slumdog Millionaire won the Oscar for Film Editing at the 2009 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2008 ceremony?", "The Bourne Ultimatum", ["Argo","The Social Network","The Hurt Locker"], "The film The Bourne Ultimatum won the Oscar for Film Editing at the 2008 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2007 ceremony?", "The Departed", ["Argo","The Social Network","The Hurt Locker"], "The film The Departed won the Oscar for Film Editing at the 2007 ceremony."),
+  ]),
+  T("dec-rewrite-12-07-5", "Documentary (Short Subject) Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Documentary (Short Subject) at the 2009 ceremony?", "Smile Pinki", ["Freeheld","Chernobyl Heart","Twin Towers"], "The film Smile Pinki won the Oscar for Documentary (Short Subject) at the 2009 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 2008 ceremony?", "Freeheld", ["Smile Pinki","Chernobyl Heart","Twin Towers"], "The film Freeheld won the Oscar for Documentary (Short Subject) at the 2008 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 2004 ceremony?", "Chernobyl Heart", ["Smile Pinki","Freeheld","Twin Towers"], "The film Chernobyl Heart won the Oscar for Documentary (Short Subject) at the 2004 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 2003 ceremony?", "Twin Towers", ["Smile Pinki","Freeheld","Chernobyl Heart"], "The film Twin Towers won the Oscar for Documentary (Short Subject) at the 2003 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 2002 ceremony?", "Thoth", ["Smile Pinki","Freeheld","Chernobyl Heart"], "The film Thoth won the Oscar for Documentary (Short Subject) at the 2002 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 2001 ceremony?", "Big Mama", ["Smile Pinki","Freeheld","Chernobyl Heart"], "The film Big Mama won the Oscar for Documentary (Short Subject) at the 2001 ceremony."),
+  ]),
+  T("dec-rewrite-12-07-6", "Documentary (Feature) Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Documentary (Feature) at the 2013 ceremony?", "Searching for Sugar Man", ["Undefeated","Inside Job","The Cove"], "The film Searching for Sugar Man won the Oscar for Documentary (Feature) at the 2013 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2012 ceremony?", "Undefeated", ["Searching for Sugar Man","Inside Job","The Cove"], "The film Undefeated won the Oscar for Documentary (Feature) at the 2012 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2011 ceremony?", "Inside Job", ["Searching for Sugar Man","Undefeated","The Cove"], "The film Inside Job won the Oscar for Documentary (Feature) at the 2011 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2010 ceremony?", "The Cove", ["Searching for Sugar Man","Undefeated","Inside Job"], "The film The Cove won the Oscar for Documentary (Feature) at the 2010 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2009 ceremony?", "Man on Wire", ["Searching for Sugar Man","Undefeated","Inside Job"], "The film Man on Wire won the Oscar for Documentary (Feature) at the 2009 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2008 ceremony?", "Taxi to the Dark Side", ["Searching for Sugar Man","Undefeated","Inside Job"], "The film Taxi to the Dark Side won the Oscar for Documentary (Feature) at the 2008 ceremony."),
+  ]),
+  T("dec-rewrite-12-07-7", "Directing Oscars · 2000–2019", [
+    F("Which film won the Oscar for Directing at the 2019 ceremony?", "Roma", ["The Shape of Water","La La Land","The Revenant"], "The film Roma won the Oscar for Directing at the 2019 ceremony."),
+    F("Which film won the Oscar for Directing at the 2018 ceremony?", "The Shape of Water", ["Roma","La La Land","The Revenant"], "The film The Shape of Water won the Oscar for Directing at the 2018 ceremony."),
+    F("Which film won the Oscar for Directing at the 2017 ceremony?", "La La Land", ["Roma","The Shape of Water","The Revenant"], "The film La La Land won the Oscar for Directing at the 2017 ceremony."),
+    F("Which film won the Oscar for Directing at the 2016 ceremony?", "The Revenant", ["Roma","The Shape of Water","La La Land"], "The film The Revenant won the Oscar for Directing at the 2016 ceremony."),
+    F("Which film won the Oscar for Directing at the 2014 ceremony?", "Gravity", ["Roma","The Shape of Water","La La Land"], "The film Gravity won the Oscar for Directing at the 2014 ceremony."),
+    F("Which film won the Oscar for Directing at the 2013 ceremony?", "Life of Pi", ["Roma","The Shape of Water","La La Land"], "The film Life of Pi won the Oscar for Directing at the 2013 ceremony."),
+  ]),
+];

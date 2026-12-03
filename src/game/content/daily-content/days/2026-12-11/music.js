@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-11-1", "Best Latin Jazz Album · Grammys 2000–2019 · 2", [
+    F("Which album won the Grammy for Best Latin Jazz Album at the 55th annual ceremony?", "¡Ritmo!", ["Juntos Para Siempre","Song For Chico","Funk Tango"], "The album “¡Ritmo!” by The Clare Fischer Latin Jazz Big Band won the Grammy for Best Latin Jazz Album at the 55th annual ceremony."),
+    F("Which album won the Grammy for Best Latin Jazz Album at the 52nd annual ceremony?", "Juntos Para Siempre", ["¡Ritmo!","Song For Chico","Funk Tango"], "The album “Juntos Para Siempre” by Bebo Valdés And Chucho Valdés won the Grammy for Best Latin Jazz Album at the 52nd annual ceremony."),
+    F("Which album won the Grammy for Best Latin Jazz Album at the 51st annual ceremony?", "Song For Chico", ["¡Ritmo!","Juntos Para Siempre","Funk Tango"], "The album “Song For Chico” by Arturo O'Farrill & The Afro-Latin Jazz Orchestra won the Grammy for Best Latin Jazz Album at the 51st annual ceremony."),
+    F("Which album won the Grammy for Best Latin Jazz Album at the 50th annual ceremony?", "Funk Tango", ["¡Ritmo!","Juntos Para Siempre","Song For Chico"], "The album “Funk Tango” by Paquito D'Rivera Quintet? won the Grammy for Best Latin Jazz Album at the 50th annual ceremony."),
+    F("Which album won the Grammy for Best Latin Jazz Album at the 49th annual ceremony?", "Simpático", ["¡Ritmo!","Juntos Para Siempre","Song For Chico"], "The album “Simpático” by The Brian Lynch/Eddie Palmieri Project won the Grammy for Best Latin Jazz Album at the 49th annual ceremony."),
+    F("Which album won the Grammy for Best Latin Jazz Album at the 48th annual ceremony?", "Listen Here!", ["¡Ritmo!","Juntos Para Siempre","Song For Chico"], "The album “Listen Here!” by Eddie Palmieri won the Grammy for Best Latin Jazz Album at the 48th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-11-2", "Best Jazz Vocal Album · Grammys 2000–2019 · 2", [
+    F("Which album won the Grammy for Best Jazz Vocal Album at the 56th annual ceremony?", "Liquid Spirit", ["Radio Music Society","Loverly","Avant Gershwin"], "The album “Liquid Spirit” by Gregory Porter won the Grammy for Best Jazz Vocal Album at the 56th annual ceremony."),
+    F("Which album won the Grammy for Best Jazz Vocal Album at the 55th annual ceremony?", "Radio Music Society", ["Liquid Spirit","Loverly","Avant Gershwin"], "The album “Radio Music Society” by Esperanza Spalding won the Grammy for Best Jazz Vocal Album at the 55th annual ceremony."),
+    F("Which album won the Grammy for Best Jazz Vocal Album at the 51st annual ceremony?", "Loverly", ["Liquid Spirit","Radio Music Society","Avant Gershwin"], "The album “Loverly” by Cassandra Wilson won the Grammy for Best Jazz Vocal Album at the 51st annual ceremony."),
+    F("Which album won the Grammy for Best Jazz Vocal Album at the 50th annual ceremony?", "Avant Gershwin", ["Liquid Spirit","Radio Music Society","Loverly"], "The album “Avant Gershwin” by Patti Austin won the Grammy for Best Jazz Vocal Album at the 50th annual ceremony."),
+    F("Which album won the Grammy for Best Jazz Vocal Album at the 49th annual ceremony?", "Turned To Blue", ["Liquid Spirit","Radio Music Society","Loverly"], "The album “Turned To Blue” by Nancy Wilson won the Grammy for Best Jazz Vocal Album at the 49th annual ceremony."),
+    F("Which album won the Grammy for Best Jazz Vocal Album at the 46th annual ceremony?", "A Little Moonlight", ["Liquid Spirit","Radio Music Society","Loverly"], "The album “A Little Moonlight” by Dianne Reeves won the Grammy for Best Jazz Vocal Album at the 46th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-11-3", "Best Country Album · Grammys 2000–2019", [
+    F("Which album won the Grammy for Best Country Album at the 62nd annual ceremony?", "While I'm Livin'", ["Golden Hour","From A Room: Volume 1","Traveller"], "The album “While I'm Livin'” by Tanya Tucker won the Grammy for Best Country Album at the 62nd annual ceremony."),
+    F("Which album won the Grammy for Best Country Album at the 61st annual ceremony?", "Golden Hour", ["While I'm Livin'","From A Room: Volume 1","Traveller"], "The album “Golden Hour” by Kacey Musgraves won the Grammy for Best Country Album at the 61st annual ceremony."),
+    F("Which album won the Grammy for Best Country Album at the 60th annual ceremony?", "From A Room: Volume 1", ["While I'm Livin'","Golden Hour","Traveller"], "The album “From A Room: Volume 1” by Chris Stapleton won the Grammy for Best Country Album at the 60th annual ceremony."),
+    F("Which album won the Grammy for Best Country Album at the 58th annual ceremony?", "Traveller", ["While I'm Livin'","Golden Hour","From A Room: Volume 1"], "The album “Traveller” by Chris Stapleton won the Grammy for Best Country Album at the 58th annual ceremony."),
+    F("Which album won the Grammy for Best Country Album at the 57th annual ceremony?", "Platinum", ["While I'm Livin'","Golden Hour","From A Room: Volume 1"], "The album “Platinum” by Miranda Lambert won the Grammy for Best Country Album at the 57th annual ceremony."),
+    F("Which album won the Grammy for Best Country Album at the 55th annual ceremony?", "Uncaged", ["While I'm Livin'","Golden Hour","From A Room: Volume 1"], "The album “Uncaged” by Zac Brown Band won the Grammy for Best Country Album at the 55th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-11-4", "Best New Age Album · Grammys 2000–2019", [
+    F("Which album won the Grammy for Best New Age Album at the 62nd annual ceremony?", "Wings", ["Opium Moon","Dancing On Water","White Sun II"], "The album “Wings” by Peter Kater won the Grammy for Best New Age Album at the 62nd annual ceremony."),
+    F("Which album won the Grammy for Best New Age Album at the 61st annual ceremony?", "Opium Moon", ["Wings","Dancing On Water","White Sun II"], "The album “Opium Moon” won the Grammy for Best New Age Album at the 61st annual ceremony."),
+    F("Which album won the Grammy for Best New Age Album at the 60th annual ceremony?", "Dancing On Water", ["Wings","Opium Moon","White Sun II"], "The album “Dancing On Water” by Peter Kater won the Grammy for Best New Age Album at the 60th annual ceremony."),
+    F("Which album won the Grammy for Best New Age Album at the 59th annual ceremony?", "White Sun II", ["Wings","Opium Moon","Dancing On Water"], "The album “White Sun II” by White Sun won the Grammy for Best New Age Album at the 59th annual ceremony."),
+    F("Which album won the Grammy for Best New Age Album at the 58th annual ceremony?", "Grace", ["Wings","Opium Moon","Dancing On Water"], "The album “Grace” by Paul Avgerinos won the Grammy for Best New Age Album at the 58th annual ceremony."),
+    F("Which album won the Grammy for Best New Age Album at the 57th annual ceremony?", "Winds Of Samsara", ["Wings","Opium Moon","Dancing On Water"], "The album “Winds Of Samsara” by Ricky Kej & Wouter Kellerman won the Grammy for Best New Age Album at the 57th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-11-5", "Best Rap Song · Grammys 2000–2019", [
+    F("Which recording won the Grammy for Best Rap Song at the 62nd annual ceremony?", "A Lot", ["God's Plan","Humble.","Hotline Bling"], "The recording “A Lot” won the Grammy for Best Rap Song at the 62nd annual ceremony."),
+    F("Which recording won the Grammy for Best Rap Song at the 61st annual ceremony?", "God's Plan", ["A Lot","Humble.","Hotline Bling"], "The recording “God's Plan” won the Grammy for Best Rap Song at the 61st annual ceremony."),
+    F("Which recording won the Grammy for Best Rap Song at the 60th annual ceremony?", "Humble.", ["A Lot","God's Plan","Hotline Bling"], "The recording “Humble.” by \"HUMBLE.\" won the Grammy for Best Rap Song at the 60th annual ceremony."),
+    F("Which recording won the Grammy for Best Rap Song at the 59th annual ceremony?", "Hotline Bling", ["A Lot","God's Plan","Humble."], "The recording “Hotline Bling” won the Grammy for Best Rap Song at the 59th annual ceremony."),
+    F("Which recording won the Grammy for Best Rap Song at the 58th annual ceremony?", "Alright", ["A Lot","God's Plan","Humble."], "The recording “Alright” won the Grammy for Best Rap Song at the 58th annual ceremony."),
+    F("Which recording won the Grammy for Best Rap Song at the 56th annual ceremony?", "Thrift Shop", ["A Lot","God's Plan","Humble."], "The recording “Thrift Shop” won the Grammy for Best Rap Song at the 56th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-11-6", "Best Country Song · Grammys 2000–2019", [
+    F("Which recording won the Grammy for Best Country Song at the 62nd annual ceremony?", "Bring My Flowers Now", ["Space Cowboy","Broken Halos","Humble And Kind"], "The recording “Bring My Flowers Now” won the Grammy for Best Country Song at the 62nd annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 61st annual ceremony?", "Space Cowboy", ["Bring My Flowers Now","Broken Halos","Humble And Kind"], "The recording “Space Cowboy” won the Grammy for Best Country Song at the 61st annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 60th annual ceremony?", "Broken Halos", ["Bring My Flowers Now","Space Cowboy","Humble And Kind"], "The recording “Broken Halos” won the Grammy for Best Country Song at the 60th annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 59th annual ceremony?", "Humble And Kind", ["Bring My Flowers Now","Space Cowboy","Broken Halos"], "The recording “Humble And Kind” won the Grammy for Best Country Song at the 59th annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 58th annual ceremony?", "Girl Crush", ["Bring My Flowers Now","Space Cowboy","Broken Halos"], "The recording “Girl Crush” won the Grammy for Best Country Song at the 58th annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 57th annual ceremony?", "I'm Not Gonna Miss You", ["Bring My Flowers Now","Space Cowboy","Broken Halos"], "The recording “I'm Not Gonna Miss You” won the Grammy for Best Country Song at the 57th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-11-7", "Best Music Film · Grammys 2000–2019", [
+    F("Which work won the Grammy for Best Music Film at the 62nd annual ceremony?", "Homecoming", ["Quincy","The Defiant Ones","Amy"], "The work “Homecoming” by Beyoncé won the Grammy for Best Music Film at the 62nd annual ceremony."),
+    F("Which work won the Grammy for Best Music Film at the 61st annual ceremony?", "Quincy", ["Homecoming","The Defiant Ones","Amy"], "The work “Quincy” won the Grammy for Best Music Film at the 61st annual ceremony."),
+    F("Which work won the Grammy for Best Music Film at the 60th annual ceremony?", "The Defiant Ones", ["Homecoming","Quincy","Amy"], "The work “The Defiant Ones” won the Grammy for Best Music Film at the 60th annual ceremony."),
+    F("Which work won the Grammy for Best Music Film at the 58th annual ceremony?", "Amy", ["Homecoming","Quincy","The Defiant Ones"], "The work “Amy” won the Grammy for Best Music Film at the 58th annual ceremony."),
+    F("Which work won the Grammy for Best Music Film at the 57th annual ceremony?", "20 Feet From Stardom", ["Homecoming","Quincy","The Defiant Ones"], "The work “20 Feet From Stardom” won the Grammy for Best Music Film at the 57th annual ceremony."),
+    F("Which work won the Grammy for Best Music Film at the 56th annual ceremony?", "Live Kisses", ["Homecoming","Quincy","The Defiant Ones"], "The work “Live Kisses” by Paul McCartney won the Grammy for Best Music Film at the 56th annual ceremony."),
+  ]),
+];

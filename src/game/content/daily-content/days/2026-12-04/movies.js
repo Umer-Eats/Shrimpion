@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-04-1", "Writing (Original Screenplay) Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 2012 ceremony?", "Midnight in Paris", ["The King's Speech","The Hurt Locker","Milk"], "The film Midnight in Paris won the Oscar for Writing (Original Screenplay) at the 2012 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 2011 ceremony?", "The King's Speech", ["Midnight in Paris","The Hurt Locker","Milk"], "The film The King's Speech won the Oscar for Writing (Original Screenplay) at the 2011 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 2010 ceremony?", "The Hurt Locker", ["Midnight in Paris","The King's Speech","Milk"], "The film The Hurt Locker won the Oscar for Writing (Original Screenplay) at the 2010 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 2009 ceremony?", "Milk", ["Midnight in Paris","The King's Speech","The Hurt Locker"], "The film Milk won the Oscar for Writing (Original Screenplay) at the 2009 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 2008 ceremony?", "Juno", ["Midnight in Paris","The King's Speech","The Hurt Locker"], "The film Juno won the Oscar for Writing (Original Screenplay) at the 2008 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 2007 ceremony?", "Little Miss Sunshine", ["Midnight in Paris","The King's Speech","The Hurt Locker"], "The film Little Miss Sunshine won the Oscar for Writing (Original Screenplay) at the 2007 ceremony."),
+  ]),
+  T("dec-rewrite-12-04-2", "Writing (Adapted Screenplay) Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2013 ceremony?", "Argo", ["The Descendants","The Social Network","Slumdog Millionaire"], "The film Argo won the Oscar for Writing (Adapted Screenplay) at the 2013 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2012 ceremony?", "The Descendants", ["Argo","The Social Network","Slumdog Millionaire"], "The film The Descendants won the Oscar for Writing (Adapted Screenplay) at the 2012 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2011 ceremony?", "The Social Network", ["Argo","The Descendants","Slumdog Millionaire"], "The film The Social Network won the Oscar for Writing (Adapted Screenplay) at the 2011 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2009 ceremony?", "Slumdog Millionaire", ["Argo","The Descendants","The Social Network"], "The film Slumdog Millionaire won the Oscar for Writing (Adapted Screenplay) at the 2009 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2008 ceremony?", "No Country for Old Men", ["Argo","The Descendants","The Social Network"], "The film No Country for Old Men won the Oscar for Writing (Adapted Screenplay) at the 2008 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2007 ceremony?", "The Departed", ["Argo","The Descendants","The Social Network"], "The film The Departed won the Oscar for Writing (Adapted Screenplay) at the 2007 ceremony."),
+  ]),
+  T("dec-rewrite-12-04-3", "Visual Effects Oscars · 2000–2019", [
+    F("Which film won the Oscar for Visual Effects at the 2019 ceremony?", "First Man", ["Blade Runner 2049","The Jungle Book","Ex Machina"], "The film First Man won the Oscar for Visual Effects at the 2019 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2018 ceremony?", "Blade Runner 2049", ["First Man","The Jungle Book","Ex Machina"], "The film Blade Runner 2049 won the Oscar for Visual Effects at the 2018 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2017 ceremony?", "The Jungle Book", ["First Man","Blade Runner 2049","Ex Machina"], "The film The Jungle Book won the Oscar for Visual Effects at the 2017 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2016 ceremony?", "Ex Machina", ["First Man","Blade Runner 2049","The Jungle Book"], "The film Ex Machina won the Oscar for Visual Effects at the 2016 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2015 ceremony?", "Interstellar", ["First Man","Blade Runner 2049","The Jungle Book"], "The film Interstellar won the Oscar for Visual Effects at the 2015 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2014 ceremony?", "Gravity", ["First Man","Blade Runner 2049","The Jungle Book"], "The film Gravity won the Oscar for Visual Effects at the 2014 ceremony."),
+  ]),
+  T("dec-rewrite-12-04-4", "Sound Mixing Oscars · 2000–2019", [
+    F("Which film won the Oscar for Sound Mixing at the 2019 ceremony?", "Bohemian Rhapsody", ["Dunkirk","Hacksaw Ridge","Mad Max: Fury Road"], "The film Bohemian Rhapsody won the Oscar for Sound Mixing at the 2019 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2018 ceremony?", "Dunkirk", ["Bohemian Rhapsody","Hacksaw Ridge","Mad Max: Fury Road"], "The film Dunkirk won the Oscar for Sound Mixing at the 2018 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2017 ceremony?", "Hacksaw Ridge", ["Bohemian Rhapsody","Dunkirk","Mad Max: Fury Road"], "The film Hacksaw Ridge won the Oscar for Sound Mixing at the 2017 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2016 ceremony?", "Mad Max: Fury Road", ["Bohemian Rhapsody","Dunkirk","Hacksaw Ridge"], "The film Mad Max: Fury Road won the Oscar for Sound Mixing at the 2016 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2015 ceremony?", "Whiplash", ["Bohemian Rhapsody","Dunkirk","Hacksaw Ridge"], "The film Whiplash won the Oscar for Sound Mixing at the 2015 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2014 ceremony?", "Gravity", ["Bohemian Rhapsody","Dunkirk","Hacksaw Ridge"], "The film Gravity won the Oscar for Sound Mixing at the 2014 ceremony."),
+  ]),
+  T("dec-rewrite-12-04-5", "Sound Editing Oscars · 2000–2019", [
+    F("Which film won the Oscar for Sound Editing at the 2019 ceremony?", "Bohemian Rhapsody", ["Dunkirk","Arrival","Mad Max: Fury Road"], "The film Bohemian Rhapsody won the Oscar for Sound Editing at the 2019 ceremony."),
+    F("Which film won the Oscar for Sound Editing at the 2018 ceremony?", "Dunkirk", ["Bohemian Rhapsody","Arrival","Mad Max: Fury Road"], "The film Dunkirk won the Oscar for Sound Editing at the 2018 ceremony."),
+    F("Which film won the Oscar for Sound Editing at the 2017 ceremony?", "Arrival", ["Bohemian Rhapsody","Dunkirk","Mad Max: Fury Road"], "The film Arrival won the Oscar for Sound Editing at the 2017 ceremony."),
+    F("Which film won the Oscar for Sound Editing at the 2016 ceremony?", "Mad Max: Fury Road", ["Bohemian Rhapsody","Dunkirk","Arrival"], "The film Mad Max: Fury Road won the Oscar for Sound Editing at the 2016 ceremony."),
+    F("Which film won the Oscar for Sound Editing at the 2015 ceremony?", "American Sniper", ["Bohemian Rhapsody","Dunkirk","Arrival"], "The film American Sniper won the Oscar for Sound Editing at the 2015 ceremony."),
+    F("Which film won the Oscar for Sound Editing at the 2014 ceremony?", "Gravity", ["Bohemian Rhapsody","Dunkirk","Arrival"], "The film Gravity won the Oscar for Sound Editing at the 2014 ceremony."),
+  ]),
+  T("dec-rewrite-12-04-6", "Short Film (Live Action) Oscars · 2000–2019", [
+    F("Which film won the Oscar for Short Film (Live Action) at the 2019 ceremony?", "Skin", ["The Silent Child","Sing","Stutterer"], "The film Skin won the Oscar for Short Film (Live Action) at the 2019 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 2018 ceremony?", "The Silent Child", ["Skin","Sing","Stutterer"], "The film The Silent Child won the Oscar for Short Film (Live Action) at the 2018 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 2017 ceremony?", "Sing", ["Skin","The Silent Child","Stutterer"], "The film Sing won the Oscar for Short Film (Live Action) at the 2017 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 2016 ceremony?", "Stutterer", ["Skin","The Silent Child","Sing"], "The film Stutterer won the Oscar for Short Film (Live Action) at the 2016 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 2015 ceremony?", "The Phone Call", ["Skin","The Silent Child","Sing"], "The film The Phone Call won the Oscar for Short Film (Live Action) at the 2015 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 2014 ceremony?", "Helium", ["Skin","The Silent Child","Sing"], "The film Helium won the Oscar for Short Film (Live Action) at the 2014 ceremony."),
+  ]),
+  T("dec-rewrite-12-04-7", "Short Film (Animated) Oscars · 2000–2019", [
+    F("Which film won the Oscar for Short Film (Animated) at the 2019 ceremony?", "Bao", ["Dear Basketball","Piper","Bear Story"], "The film Bao won the Oscar for Short Film (Animated) at the 2019 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 2018 ceremony?", "Dear Basketball", ["Bao","Piper","Bear Story"], "The film Dear Basketball won the Oscar for Short Film (Animated) at the 2018 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 2017 ceremony?", "Piper", ["Bao","Dear Basketball","Bear Story"], "The film Piper won the Oscar for Short Film (Animated) at the 2017 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 2016 ceremony?", "Bear Story", ["Bao","Dear Basketball","Piper"], "The film Bear Story won the Oscar for Short Film (Animated) at the 2016 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 2015 ceremony?", "Feast", ["Bao","Dear Basketball","Piper"], "The film Feast won the Oscar for Short Film (Animated) at the 2015 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 2014 ceremony?", "Mr. Hublot", ["Bao","Dear Basketball","Piper"], "The film Mr. Hublot won the Oscar for Short Film (Animated) at the 2014 ceremony."),
+  ]),
+];

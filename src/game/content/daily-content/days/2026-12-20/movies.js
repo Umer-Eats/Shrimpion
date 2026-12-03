@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-20-1", "Sound Oscars · 1960–1979 · 2", [
+    F("Which film won the Oscar for Sound at the 1973 ceremony?", "Cabaret", ["Fiddler on the Roof","Patton","Hello, Dolly!"], "The film Cabaret won the Oscar for Sound at the 1973 ceremony."),
+    F("Which film won the Oscar for Sound at the 1972 ceremony?", "Fiddler on the Roof", ["Cabaret","Patton","Hello, Dolly!"], "The film Fiddler on the Roof won the Oscar for Sound at the 1972 ceremony."),
+    F("Which film won the Oscar for Sound at the 1971 ceremony?", "Patton", ["Cabaret","Fiddler on the Roof","Hello, Dolly!"], "The film Patton won the Oscar for Sound at the 1971 ceremony."),
+    F("Which film won the Oscar for Sound at the 1970 ceremony?", "Hello, Dolly!", ["Cabaret","Fiddler on the Roof","Patton"], "The film Hello, Dolly! won the Oscar for Sound at the 1970 ceremony."),
+    F("Which film won the Oscar for Sound at the 1969 ceremony?", "Oliver!", ["Cabaret","Fiddler on the Roof","Patton"], "The film Oliver! won the Oscar for Sound at the 1969 ceremony."),
+    F("Which film won the Oscar for Sound at the 1968 ceremony?", "In the Heat of the Night", ["Cabaret","Fiddler on the Roof","Patton"], "The film In the Heat of the Night won the Oscar for Sound at the 1968 ceremony."),
+  ]),
+  T("dec-rewrite-12-20-2", "Best Picture Oscars · 1960–1979 · 2", [
+    F("Which film won the Oscar for Best Picture at the 1972 ceremony?", "The French Connection", ["Patton","Midnight Cowboy","Oliver!"], "The film The French Connection won the Oscar for Best Picture at the 1972 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1971 ceremony?", "Patton", ["The French Connection","Midnight Cowboy","Oliver!"], "The film Patton won the Oscar for Best Picture at the 1971 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1970 ceremony?", "Midnight Cowboy", ["The French Connection","Patton","Oliver!"], "The film Midnight Cowboy won the Oscar for Best Picture at the 1970 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1969 ceremony?", "Oliver!", ["The French Connection","Patton","Midnight Cowboy"], "The film Oliver! won the Oscar for Best Picture at the 1969 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1968 ceremony?", "In the Heat of the Night", ["The French Connection","Patton","Midnight Cowboy"], "The film In the Heat of the Night won the Oscar for Best Picture at the 1968 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1967 ceremony?", "A Man for All Seasons", ["The French Connection","Patton","Midnight Cowboy"], "The film A Man for All Seasons won the Oscar for Best Picture at the 1967 ceremony."),
+  ]),
+  T("dec-rewrite-12-20-3", "Film Editing Oscars · 1960–1979 · 2", [
+    F("Which film won the Oscar for Film Editing at the 1973 ceremony?", "Cabaret", ["The French Connection","Patton","Bullitt"], "The film Cabaret won the Oscar for Film Editing at the 1973 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1972 ceremony?", "The French Connection", ["Cabaret","Patton","Bullitt"], "The film The French Connection won the Oscar for Film Editing at the 1972 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1971 ceremony?", "Patton", ["Cabaret","The French Connection","Bullitt"], "The film Patton won the Oscar for Film Editing at the 1971 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1969 ceremony?", "Bullitt", ["Cabaret","The French Connection","Patton"], "The film Bullitt won the Oscar for Film Editing at the 1969 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1968 ceremony?", "In the Heat of the Night", ["Cabaret","The French Connection","Patton"], "The film In the Heat of the Night won the Oscar for Film Editing at the 1968 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1967 ceremony?", "Grand Prix", ["Cabaret","The French Connection","Patton"], "The film Grand Prix won the Oscar for Film Editing at the 1967 ceremony."),
+  ]),
+  T("dec-rewrite-12-20-4", "Documentary (Feature) Oscars · 1960–1979", [
+    F("Which film won the Oscar for Documentary (Feature) at the 1979 ceremony?", "Scared Straight!", ["Harlan County, U.S.A.","Hearts and Minds","Marjoe"], "The film Scared Straight! won the Oscar for Documentary (Feature) at the 1979 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1977 ceremony?", "Harlan County, U.S.A.", ["Scared Straight!","Hearts and Minds","Marjoe"], "The film Harlan County, U.S.A. won the Oscar for Documentary (Feature) at the 1977 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1975 ceremony?", "Hearts and Minds", ["Scared Straight!","Harlan County, U.S.A.","Marjoe"], "The film Hearts and Minds won the Oscar for Documentary (Feature) at the 1975 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1973 ceremony?", "Marjoe", ["Scared Straight!","Harlan County, U.S.A.","Hearts and Minds"], "The film Marjoe won the Oscar for Documentary (Feature) at the 1973 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1972 ceremony?", "The Hellstrom Chronicle", ["Scared Straight!","Harlan County, U.S.A.","Hearts and Minds"], "The film The Hellstrom Chronicle won the Oscar for Documentary (Feature) at the 1972 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1971 ceremony?", "Woodstock", ["Scared Straight!","Harlan County, U.S.A.","Hearts and Minds"], "The film Woodstock won the Oscar for Documentary (Feature) at the 1971 ceremony."),
+  ]),
+  T("dec-rewrite-12-20-5", "Directing Oscars · 1960–1979", [
+    F("Which film won the Oscar for Directing at the 1979 ceremony?", "The Deer Hunter", ["Annie Hall","Rocky","The Godfather Part II"], "The film The Deer Hunter won the Oscar for Directing at the 1979 ceremony."),
+    F("Which film won the Oscar for Directing at the 1978 ceremony?", "Annie Hall", ["The Deer Hunter","Rocky","The Godfather Part II"], "The film Annie Hall won the Oscar for Directing at the 1978 ceremony."),
+    F("Which film won the Oscar for Directing at the 1977 ceremony?", "Rocky", ["The Deer Hunter","Annie Hall","The Godfather Part II"], "The film Rocky won the Oscar for Directing at the 1977 ceremony."),
+    F("Which film won the Oscar for Directing at the 1975 ceremony?", "The Godfather Part II", ["The Deer Hunter","Annie Hall","Rocky"], "The film The Godfather Part II won the Oscar for Directing at the 1975 ceremony."),
+    F("Which film won the Oscar for Directing at the 1974 ceremony?", "The Sting", ["The Deer Hunter","Annie Hall","Rocky"], "The film The Sting won the Oscar for Directing at the 1974 ceremony."),
+    F("Which film won the Oscar for Directing at the 1973 ceremony?", "Cabaret", ["The Deer Hunter","Annie Hall","Rocky"], "The film Cabaret won the Oscar for Directing at the 1973 ceremony."),
+  ]),
+  T("dec-rewrite-12-20-6", "Costume Design Oscars · 1960–1979", [
+    F("Which film won the Oscar for Costume Design at the 1979 ceremony?", "Death on the Nile", ["Star Wars","Fellini's Casanova","Barry Lyndon"], "The film Death on the Nile won the Oscar for Costume Design at the 1979 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1978 ceremony?", "Star Wars", ["Death on the Nile","Fellini's Casanova","Barry Lyndon"], "The film Star Wars won the Oscar for Costume Design at the 1978 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1977 ceremony?", "Fellini's Casanova", ["Death on the Nile","Star Wars","Barry Lyndon"], "The film Fellini's Casanova won the Oscar for Costume Design at the 1977 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1976 ceremony?", "Barry Lyndon", ["Death on the Nile","Star Wars","Fellini's Casanova"], "The film Barry Lyndon won the Oscar for Costume Design at the 1976 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1975 ceremony?", "The Great Gatsby", ["Death on the Nile","Star Wars","Fellini's Casanova"], "The film The Great Gatsby won the Oscar for Costume Design at the 1975 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1974 ceremony?", "The Sting", ["Death on the Nile","Star Wars","Fellini's Casanova"], "The film The Sting won the Oscar for Costume Design at the 1974 ceremony."),
+  ]),
+  T("dec-rewrite-12-20-7", "Cinematography Oscars · 1960–1979", [
+    F("Which film won the Oscar for Cinematography at the 1979 ceremony?", "Days of Heaven", ["Bound for Glory","Barry Lyndon","The Towering Inferno"], "The film Days of Heaven won the Oscar for Cinematography at the 1979 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1977 ceremony?", "Bound for Glory", ["Days of Heaven","Barry Lyndon","The Towering Inferno"], "The film Bound for Glory won the Oscar for Cinematography at the 1977 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1976 ceremony?", "Barry Lyndon", ["Days of Heaven","Bound for Glory","The Towering Inferno"], "The film Barry Lyndon won the Oscar for Cinematography at the 1976 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1975 ceremony?", "The Towering Inferno", ["Days of Heaven","Bound for Glory","Barry Lyndon"], "The film The Towering Inferno won the Oscar for Cinematography at the 1975 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1974 ceremony?", "Cries and Whispers", ["Days of Heaven","Bound for Glory","Barry Lyndon"], "The film Cries and Whispers won the Oscar for Cinematography at the 1974 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1973 ceremony?", "Cabaret", ["Days of Heaven","Bound for Glory","Barry Lyndon"], "The film Cabaret won the Oscar for Cinematography at the 1973 ceremony."),
+  ]),
+];

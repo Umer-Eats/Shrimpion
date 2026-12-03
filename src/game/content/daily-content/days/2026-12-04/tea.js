@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-04-1", "Tea Cultivars and Their Uses", [
+    F("Which tea cultivar was developed in Japan from crosses involving Yabukita and Asatsuyu?", "Saemidori", ["Okumidori","Gokou","Shizu-7132"], "The cultivar Saemidori was developed in Japan from crosses involving Yabukita and Asatsuyu."),
+    F("Which tea cultivar is a Japanese cultivar known for budding later than Yabukita?", "Okumidori", ["Saemidori","Gokou","Shizu-7132"], "The cultivar Okumidori is a Japanese cultivar known for budding later than Yabukita."),
+    F("Which tea cultivar is commonly used for shaded Japanese teas near Kyoto?", "Gokou", ["Saemidori","Okumidori","Shizu-7132"], "The cultivar Gokou is commonly used for shaded Japanese teas near Kyoto."),
+    F("Which tea cultivar is associated with a cherry-leaf aroma in some Japanese green teas?", "Shizu-7132", ["Saemidori","Okumidori","Gokou"], "The cultivar Shizu-7132 is associated with a cherry-leaf aroma in some Japanese green teas."),
+    F("Which tea cultivar is grown widely in Taiwan for rolled oolongs?", "Qing Xin", ["Saemidori","Okumidori","Gokou"], "The cultivar Qing Xin is grown widely in Taiwan for rolled oolongs."),
+    F("Which tea cultivar is the Taiwanese cultivar also known as Taiwan Tea No. 18?", "Hong Yu", ["Saemidori","Okumidori","Gokou"], "The cultivar Hong Yu is the Taiwanese cultivar also known as Taiwan Tea No. 18."),
+  ]),
+  T("dec-rewrite-12-04-2", "Water and Tea Leaf Movement", [
+    F("Which tea-brewing phenomenon circulates water as warmer and cooler parts change density?", "convection", ["diffusion","hydration","sedimentation"], "The process of convection circulates water as warmer and cooler parts change density."),
+    F("Which tea-brewing phenomenon moves dissolved flavor compounds from higher to lower concentrations during brewing?", "diffusion", ["convection","hydration","sedimentation"], "The process of diffusion moves dissolved flavor compounds from higher to lower concentrations during brewing."),
+    F("Which tea-brewing phenomenon lets dried leaves absorb water and swell during steeping?", "hydration", ["convection","diffusion","sedimentation"], "The process of hydration lets dried leaves absorb water and swell during steeping."),
+    F("Which tea-brewing phenomenon lets small tea particles settle toward the bottom after brewing?", "sedimentation", ["convection","diffusion","hydration"], "The process of sedimentation lets small tea particles settle toward the bottom after brewing."),
+    F("Which tea-brewing phenomenon catches leaf fragments as brewed tea passes through a mesh?", "straining", ["convection","diffusion","hydration"], "The process of straining catches leaf fragments as brewed tea passes through a mesh."),
+    F("Which tea-brewing phenomenon carries water vapor away from the surface of hot tea?", "evaporation", ["convection","diffusion","hydration"], "The process of evaporation carries water vapor away from the surface of hot tea."),
+  ]),
+  T("dec-rewrite-12-04-3", "Leaves and Petals Used in Fragrant Teas", [
+    F("Which plant ingredient contributes a lemon-like scent when its leaves are steeped?", "lemon verbena", ["spearmint","lavender buds","red rose petals"], "The herb lemon verbena contributes a lemon-like scent when its leaves are steeped."),
+    F("Which plant ingredient contains carvone, a compound associated with its characteristic mint scent?", "spearmint", ["lemon verbena","lavender buds","red rose petals"], "The herb spearmint contains carvone, a compound associated with its characteristic mint scent."),
+    F("Which plant ingredient add a concentrated floral fragrance to herbal tea blends?", "lavender buds", ["lemon verbena","spearmint","red rose petals"], "A measure of lavender buds add a concentrated floral fragrance to herbal tea blends."),
+    F("Which plant ingredient can add a rose scent when infused with black tea or used on their own?", "red rose petals", ["lemon verbena","spearmint","lavender buds"], "A handful of red rose petals can add a rose scent when infused with black tea or used on their own."),
+    F("Which plant ingredient is dried and used in some herbal tea blends?", "blue mallow flowers", ["lemon verbena","spearmint","lavender buds"], "A pinch of blue mallow flowers is dried and used in some herbal tea blends."),
+    F("Which plant ingredient can be steeped for an herbaceous Japanese-style infusion?", "shiso leaf", ["lemon verbena","spearmint","lavender buds"], "A shiso leaf can be steeped for an herbaceous Japanese-style infusion."),
+  ]),
+  T("dec-rewrite-12-04-4", "How Tea Brewers Track a Recipe", [
+    F("Which measurement or tool measures the dry leaves by mass instead of spoon volume?", "kitchen scale", ["graduated jug","brew timer","thermometer"], "A kitchen scale measures the dry leaves by mass instead of spoon volume."),
+    F("Which measurement or tool marks the volume of water in a tea recipe?", "graduated jug", ["kitchen scale","brew timer","thermometer"], "A graduated jug marks the volume of water in a tea recipe."),
+    F("Which measurement or tool tracks how long leaves have been in contact with water?", "brew timer", ["kitchen scale","graduated jug","thermometer"], "A brew timer tracks how long leaves have been in contact with water."),
+    F("Which measurement or tool checks how hot the water is when it reaches the tea leaves?", "thermometer", ["kitchen scale","graduated jug","brew timer"], "A thermometer checks how hot the water is when it reaches the tea leaves."),
+    F("Which measurement or tool compares the amount of tea leaves with the amount of brewing water?", "leaf-to-water ratio", ["kitchen scale","graduated jug","brew timer"], "A leaf-to-water ratio compares the amount of tea leaves with the amount of brewing water."),
+    F("Which measurement or tool describes the amount of material dissolved in the brewed liquid?", "total dissolved solids", ["kitchen scale","graduated jug","brew timer"], "The measurement of total dissolved solids describes the amount of material dissolved in the brewed liquid."),
+  ]),
+  T("dec-rewrite-12-04-5", "Tea Service and Sharing a Pot", [
+    F("Which tea-serving technique divides a concentrated infusion into individual cups of only a few sips?", "small-cup service", ["rotating pours","topping up","tea concentrate"], "The practice of small-cup service divides a concentrated infusion into individual cups of only a few sips."),
+    F("Which tea-serving technique adds a little tea to each cup in turn so the servings are similar in strength?", "rotating pours", ["small-cup service","topping up","tea concentrate"], "A process using rotating pours adds a little tea to each cup in turn so the servings are similar in strength."),
+    F("Which tea-serving technique adds more hot water to tea that still contains the original leaves?", "topping up", ["small-cup service","rotating pours","tea concentrate"], "The practice of topping up adds more hot water to tea that still contains the original leaves."),
+    F("Which tea-serving technique is made stronger than a normal serving so more hot water can be added later?", "tea concentrate", ["small-cup service","rotating pours","topping up"], "A tea concentrate is made stronger than a normal serving so more hot water can be added later."),
+    F("Which tea-serving technique brews a second infusion from a batch of leaves already used once?", "double steeping", ["small-cup service","rotating pours","topping up"], "The practice of double steeping brews a second infusion from a batch of leaves already used once."),
+    F("Which tea-serving technique holds the tea from one infusion before it is divided among guests?", "shared pitcher", ["small-cup service","rotating pours","topping up"], "A shared pitcher holds the tea from one infusion before it is divided among guests."),
+  ]),
+  T("dec-rewrite-12-04-6", "Traditional Water-Heating Vessels Used Near Tea", [
+    F("Which water-heating vessel uses an electrical heating element to bring water to a boil?", "electric kettle", ["whistling kettle","camp kettle","Kelly kettle"], "An electric kettle uses an electrical heating element to bring water to a boil."),
+    F("Which water-heating vessel signals the boil with steam passing through a whistle at the spout?", "whistling kettle", ["electric kettle","camp kettle","Kelly kettle"], "A whistling kettle signals the boil with steam passing through a whistle at the spout."),
+    F("Which water-heating vessel can be placed over a camp stove or fire for water outdoors?", "camp kettle", ["electric kettle","whistling kettle","Kelly kettle"], "A camp kettle can be placed over a camp stove or fire for water outdoors."),
+    F("Which water-heating vessel uses a chimney surrounded by a jacket of water?", "Kelly kettle", ["electric kettle","whistling kettle","camp kettle"], "A Kelly kettle uses a chimney surrounded by a jacket of water."),
+    F("Which water-heating vessel can heat water in a reservoir while supporting a small teapot above it?", "brass samovar", ["electric kettle","whistling kettle","camp kettle"], "A brass samovar can heat water in a reservoir while supporting a small teapot above it."),
+    F("Which water-heating vessel holds water for heating in a body made of fired clay?", "earthenware kettle", ["electric kettle","whistling kettle","camp kettle"], "An earthenware kettle holds water for heating in a body made of fired clay."),
+  ]),
+  T("dec-rewrite-12-04-7", "Equipment in Tea Processing", [
+    F("Which tea-processing tool spreads fresh tea leaves in a bed with air moving through it?", "withering trough", ["tea roller","pan-firing wok","rotary dryer"], "A withering trough spreads fresh tea leaves in a bed with air moving through it."),
+    F("Which tea-processing tool presses and twists leaves to shape them and help rupture their cells?", "tea roller", ["withering trough","pan-firing wok","rotary dryer"], "A tea roller presses and twists leaves to shape them and help rupture their cells."),
+    F("Which tea-processing tool heats tea leaves against a hot curved surface?", "pan-firing wok", ["withering trough","tea roller","rotary dryer"], "A pan-firing wok heats tea leaves against a hot curved surface."),
+    F("Which tea-processing tool dries tea leaves in a rotating chamber?", "rotary dryer", ["withering trough","tea roller","pan-firing wok"], "A rotary dryer dries tea leaves in a rotating chamber."),
+    F("Which tea-processing tool sorts dried tea particles according to the openings they pass through?", "grading sieve", ["withering trough","tea roller","pan-firing wok"], "A grading sieve sorts dried tea particles according to the openings they pass through."),
+    F("Which tea-processing tool lets a tea maker gently bruise the leaf edges during some oolong processing?", "bamboo shaking tray", ["withering trough","tea roller","pan-firing wok"], "A bamboo shaking tray lets a tea maker gently bruise the leaf edges during some oolong processing."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-07-1", "Song Of The Year · Grammys 2000–2019 · 2", [
+    F("Which recording won the Grammy for Song Of The Year at the 55th annual ceremony?", "We Are Young", ["Rolling In The Deep","Need You Now","Viva La Vida"], "The recording “We Are Young” won the Grammy for Song Of The Year at the 55th annual ceremony."),
+    F("Which recording won the Grammy for Song Of The Year at the 54th annual ceremony?", "Rolling In The Deep", ["We Are Young","Need You Now","Viva La Vida"], "The recording “Rolling In The Deep” won the Grammy for Song Of The Year at the 54th annual ceremony."),
+    F("Which recording won the Grammy for Song Of The Year at the 53rd annual ceremony?", "Need You Now", ["We Are Young","Rolling In The Deep","Viva La Vida"], "The recording “Need You Now” won the Grammy for Song Of The Year at the 53rd annual ceremony."),
+    F("Which recording won the Grammy for Song Of The Year at the 51st annual ceremony?", "Viva La Vida", ["We Are Young","Rolling In The Deep","Need You Now"], "The recording “Viva La Vida” won the Grammy for Song Of The Year at the 51st annual ceremony."),
+    F("Which recording won the Grammy for Song Of The Year at the 50th annual ceremony?", "Rehab", ["We Are Young","Rolling In The Deep","Need You Now"], "The recording “Rehab” won the Grammy for Song Of The Year at the 50th annual ceremony."),
+    F("Which recording won the Grammy for Song Of The Year at the 49th annual ceremony?", "Not Ready To Make Nice", ["We Are Young","Rolling In The Deep","Need You Now"], "The recording “Not Ready To Make Nice” won the Grammy for Song Of The Year at the 49th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-07-2", "Record Of The Year · Grammys 2000–2019 · 2", [
+    F("Which recording won the Grammy for Record Of The Year at the 54th annual ceremony?", "Rolling In The Deep", ["Need You Now","Use Somebody","Please Read The Letter"], "The recording “Rolling In The Deep” by Adele won the Grammy for Record Of The Year at the 54th annual ceremony."),
+    F("Which recording won the Grammy for Record Of The Year at the 53rd annual ceremony?", "Need You Now", ["Rolling In The Deep","Use Somebody","Please Read The Letter"], "The recording “Need You Now” by Lady Antebellum won the Grammy for Record Of The Year at the 53rd annual ceremony."),
+    F("Which recording won the Grammy for Record Of The Year at the 52nd annual ceremony?", "Use Somebody", ["Rolling In The Deep","Need You Now","Please Read The Letter"], "The recording “Use Somebody” by Kings Of Leon won the Grammy for Record Of The Year at the 52nd annual ceremony."),
+    F("Which recording won the Grammy for Record Of The Year at the 51st annual ceremony?", "Please Read The Letter", ["Rolling In The Deep","Need You Now","Use Somebody"], "The recording “Please Read The Letter” by Robert Plant & Alison Krauss won the Grammy for Record Of The Year at the 51st annual ceremony."),
+    F("Which recording won the Grammy for Record Of The Year at the 50th annual ceremony?", "Rehab", ["Rolling In The Deep","Need You Now","Use Somebody"], "The recording “Rehab” by Amy Winehouse won the Grammy for Record Of The Year at the 50th annual ceremony."),
+    F("Which recording won the Grammy for Record Of The Year at the 49th annual ceremony?", "Not Ready To Make Nice", ["Rolling In The Deep","Need You Now","Use Somebody"], "The recording “Not Ready To Make Nice” by Dixie Chicks won the Grammy for Record Of The Year at the 49th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-07-3", "Best Recording Package · Grammys 2000–2019 · 2", [
+    F("Which recording won the Grammy for Best Recording Package at the 51st annual ceremony?", "Death Magnetic", ["Cassadaga","10,000 Days","The Forgotten Arm"], "The recording “Death Magnetic” won the Grammy for Best Recording Package at the 51st annual ceremony."),
+    F("Which recording won the Grammy for Best Recording Package at the 50th annual ceremony?", "Cassadaga", ["Death Magnetic","10,000 Days","The Forgotten Arm"], "The recording “Cassadaga” won the Grammy for Best Recording Package at the 50th annual ceremony."),
+    F("Which recording won the Grammy for Best Recording Package at the 49th annual ceremony?", "10,000 Days", ["Death Magnetic","Cassadaga","The Forgotten Arm"], "The recording “10,000 Days” won the Grammy for Best Recording Package at the 49th annual ceremony."),
+    F("Which recording won the Grammy for Best Recording Package at the 48th annual ceremony?", "The Forgotten Arm", ["Death Magnetic","Cassadaga","10,000 Days"], "The recording “The Forgotten Arm” won the Grammy for Best Recording Package at the 48th annual ceremony."),
+    F("Which recording won the Grammy for Best Recording Package at the 47th annual ceremony?", "A Ghost Is Born", ["Death Magnetic","Cassadaga","10,000 Days"], "The recording “A Ghost Is Born” won the Grammy for Best Recording Package at the 47th annual ceremony."),
+    F("Which recording won the Grammy for Best Recording Package at the 46th annual ceremony?", "Evolve", ["Death Magnetic","Cassadaga","10,000 Days"], "The recording “Evolve” won the Grammy for Best Recording Package at the 46th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-07-4", "Best Musical Theater Album · Grammys 2000–2019", [
+    F("Which album won the Grammy for Best Musical Theater Album at the 62nd annual ceremony?", "Hadestown", ["The Band's Visit","Dear Evan Hansen","The Color Purple"], "The album “Hadestown” won the Grammy for Best Musical Theater Album at the 62nd annual ceremony."),
+    F("Which album won the Grammy for Best Musical Theater Album at the 61st annual ceremony?", "The Band's Visit", ["Hadestown","Dear Evan Hansen","The Color Purple"], "The album “The Band's Visit” won the Grammy for Best Musical Theater Album at the 61st annual ceremony."),
+    F("Which album won the Grammy for Best Musical Theater Album at the 60th annual ceremony?", "Dear Evan Hansen", ["Hadestown","The Band's Visit","The Color Purple"], "The album “Dear Evan Hansen” won the Grammy for Best Musical Theater Album at the 60th annual ceremony."),
+    F("Which album won the Grammy for Best Musical Theater Album at the 59th annual ceremony?", "The Color Purple", ["Hadestown","The Band's Visit","Dear Evan Hansen"], "The album “The Color Purple” won the Grammy for Best Musical Theater Album at the 59th annual ceremony."),
+    F("Which album won the Grammy for Best Musical Theater Album at the 58th annual ceremony?", "Hamilton", ["Hadestown","The Band's Visit","Dear Evan Hansen"], "The album “Hamilton” won the Grammy for Best Musical Theater Album at the 58th annual ceremony."),
+    F("Which album won the Grammy for Best Musical Theater Album at the 56th annual ceremony?", "Kinky Boots", ["Hadestown","The Band's Visit","Dear Evan Hansen"], "The album “Kinky Boots” won the Grammy for Best Musical Theater Album at the 56th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-07-5", "Best Reggae Album · Grammys 2000–2019", [
+    F("Which album won the Grammy for Best Reggae Album at the 62nd annual ceremony?", "Rapture", ["44/876","Stony Hill","Ziggy Marley"], "The album “Rapture” by Koffee won the Grammy for Best Reggae Album at the 62nd annual ceremony."),
+    F("Which album won the Grammy for Best Reggae Album at the 61st annual ceremony?", "44/876", ["Rapture","Stony Hill","Ziggy Marley"], "The album “44/876” by Sting & Shaggy won the Grammy for Best Reggae Album at the 61st annual ceremony."),
+    F("Which album won the Grammy for Best Reggae Album at the 60th annual ceremony?", "Stony Hill", ["Rapture","44/876","Ziggy Marley"], "The album “Stony Hill” by Damian \"Jr. Gong\" Marley won the Grammy for Best Reggae Album at the 60th annual ceremony."),
+    F("Which album won the Grammy for Best Reggae Album at the 59th annual ceremony?", "Ziggy Marley", ["Rapture","44/876","Stony Hill"], "The album “Ziggy Marley” won the Grammy for Best Reggae Album at the 59th annual ceremony."),
+    F("Which album won the Grammy for Best Reggae Album at the 58th annual ceremony?", "Strictly Roots", ["Rapture","44/876","Stony Hill"], "The album “Strictly Roots” by Morgan Heritage won the Grammy for Best Reggae Album at the 58th annual ceremony."),
+    F("Which album won the Grammy for Best Reggae Album at the 57th annual ceremony?", "Fly Rasta", ["Rapture","44/876","Stony Hill"], "The album “Fly Rasta” by Ziggy Marley won the Grammy for Best Reggae Album at the 57th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-07-6", "Best World Music Album · Grammys 2000–2019", [
+    F("Which album won the Grammy for Best World Music Album at the 62nd annual ceremony?", "Celia", ["Freedom","Sing Me Home","Sings"], "The album “Celia” by Angelique Kidjo won the Grammy for Best World Music Album at the 62nd annual ceremony."),
+    F("Which album won the Grammy for Best World Music Album at the 61st annual ceremony?", "Freedom", ["Celia","Sing Me Home","Sings"], "The album “Freedom” by Soweto Gospel Choir won the Grammy for Best World Music Album at the 61st annual ceremony."),
+    F("Which album won the Grammy for Best World Music Album at the 59th annual ceremony?", "Sing Me Home", ["Celia","Freedom","Sings"], "The album “Sing Me Home” by Yo-Yo Ma & The Silk Road Ensemble won the Grammy for Best World Music Album at the 59th annual ceremony."),
+    F("Which album won the Grammy for Best World Music Album at the 58th annual ceremony?", "Sings", ["Celia","Freedom","Sing Me Home"], "The album “Sings” by Angelique Kidjo won the Grammy for Best World Music Album at the 58th annual ceremony."),
+    F("Which album won the Grammy for Best World Music Album at the 57th annual ceremony?", "Eve", ["Celia","Freedom","Sing Me Home"], "The album “Eve” by Angelique Kidjo won the Grammy for Best World Music Album at the 57th annual ceremony."),
+    F("Which album won the Grammy for Best World Music Album at the 45th annual ceremony?", "Mundo", ["Celia","Freedom","Sing Me Home"], "The album “Mundo” by Rubén Blades won the Grammy for Best World Music Album at the 45th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-07-7", "Best Comedy Album · Grammys 2000–2019", [
+    F("Which album won the Grammy for Best Comedy Album at the 62nd annual ceremony?", "Sticks & Stones", ["Talking For Clapping","Mandatory Fun","Calm Down Gurrl"], "The album “Sticks & Stones” by Dave Chappelle won the Grammy for Best Comedy Album at the 62nd annual ceremony."),
+    F("Which album won the Grammy for Best Comedy Album at the 59th annual ceremony?", "Talking For Clapping", ["Sticks & Stones","Mandatory Fun","Calm Down Gurrl"], "The album “Talking For Clapping” by Patton Oswalt won the Grammy for Best Comedy Album at the 59th annual ceremony."),
+    F("Which album won the Grammy for Best Comedy Album at the 57th annual ceremony?", "Mandatory Fun", ["Sticks & Stones","Talking For Clapping","Calm Down Gurrl"], "The album “Mandatory Fun” by \"Weird Al\" Yankovic won the Grammy for Best Comedy Album at the 57th annual ceremony."),
+    F("Which album won the Grammy for Best Comedy Album at the 56th annual ceremony?", "Calm Down Gurrl", ["Sticks & Stones","Talking For Clapping","Mandatory Fun"], "The album “Calm Down Gurrl” by Kathy Griffin won the Grammy for Best Comedy Album at the 56th annual ceremony."),
+    F("Which album won the Grammy for Best Comedy Album at the 55th annual ceremony?", "Blow Your Pants Off", ["Sticks & Stones","Talking For Clapping","Mandatory Fun"], "The album “Blow Your Pants Off” by Jimmy Fallon won the Grammy for Best Comedy Album at the 55th annual ceremony."),
+    F("Which album won the Grammy for Best Comedy Album at the 51st annual ceremony?", "It's Bad For Ya", ["Sticks & Stones","Talking For Clapping","Mandatory Fun"], "The album “It's Bad For Ya” by George Carlin won the Grammy for Best Comedy Album at the 51st annual ceremony."),
+  ]),
+];

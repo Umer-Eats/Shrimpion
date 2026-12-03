@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-07-1", "A–H · Plants · 9", [
+    F("Which noun means Mediterranean thistlelike plant widely cultivated for its large edible flower head?", "artichoke", ["arugula","arum","asarabacca"], "The noun artichoke means Mediterranean thistlelike plant widely cultivated for its large edible flower head."),
+    F("Which noun means erect European annual often grown as a salad crop to be harvested when young and tender?", "arugula", ["artichoke","arum","asarabacca"], "The noun arugula means erect European annual often grown as a salad crop to be harvested when young and tender."),
+    F("Which noun means starch resembling sago that is obtained from cuckoopint root?", "arum", ["artichoke","arugula","asarabacca"], "The noun arum means starch resembling sago that is obtained from cuckoopint root."),
+    F("Which noun means thick creeping evergreen herb of western Europe?", "asarabacca", ["artichoke","arugula","arum"], "The noun asarabacca means thick creeping evergreen herb of western Europe."),
+    F("Which noun means any plant of the family Asclepiadaceae?", "asclepiad", ["artichoke","arugula","arum"], "The noun asclepiad means any plant of the family Asclepiadaceae."),
+    F("Which noun means mature fruiting body of an ascomycetous fungus?", "ascocarp", ["artichoke","arugula","arum"], "The noun ascocarp means mature fruiting body of an ascomycetous fungus."),
+  ]),
+  T("dec-rewrite-12-07-2", "A–H · Animals · 10", [
+    F("Which noun means small arboreal tropical American insectivorous lizards with the ability to change skin color?", "anole", ["anopheline","antbird","antler"], "The noun anole means small arboreal tropical American insectivorous lizards with the ability to change skin color."),
+    F("Which noun means any mosquito of the genus Anopheles?", "anopheline", ["anole","antbird","antler"], "The noun anopheline means any mosquito of the genus Anopheles."),
+    F("Which noun means any of various dull-colored South American birds that feeding on ants some following army ant swarms?", "antbird", ["anole","anopheline","antler"], "The noun antbird means any of various dull-colored South American birds that feeding on ants some following army ant swarms."),
+    F("Which noun means deciduous horn of a member of the deer family?", "antler", ["anopheline","antbird","antlion"], "The noun antler means deciduous horn of a member of the deer family."),
+    F("Which noun means the larva of any of several insects?", "antlion", ["anole","anopheline","antbird"], "The noun antlion means the larva of any of several insects."),
+    F("Which noun means wild sheep of northern Africa?", "aoudad", ["anole","anopheline","antbird"], "The noun aoudad means wild sheep of northern Africa."),
+  ]),
+  T("dec-rewrite-12-07-3", "A–H · Groups · 7", [
+    F("Which noun means a ceremonial dinner party for many people?", "banquet", ["baptists","baronage","baronetage"], "The noun banquet means a ceremonial dinner party for many people."),
+    F("Which noun means any of various evangelical Protestant churches that believe in the baptism of voluntary believers?", "baptists", ["banquet","baronage","baronetage"], "The noun baptists means any of various evangelical Protestant churches that believe in the baptism of voluntary believers."),
+    F("Which noun means the peers of a kingdom considered as a group?", "baronage", ["banquet","baptists","bastion"], "The noun baronage means the peers of a kingdom considered as a group."),
+    F("Which noun means the collective body of baronets?", "baronetage", ["banquet","baptists","bastion"], "The noun baronetage means the collective body of baronets."),
+    F("Which noun means a group that defends a principle?", "bastion", ["banquet","baptists","baronage"], "The noun bastion means a group that defends a principle."),
+    F("Which noun means all the loaves of bread baked at the same time?", "batch", ["banquet","baptists","baronage"], "The noun batch means all the loaves of bread baked at the same time."),
+  ]),
+  T("dec-rewrite-12-07-4", "A–H · Objects and Tools · 7", [
+    F("Which noun means ornamental tagged cord or braid on the shoulder of a uniform?", "aiguillette", ["aileron","airbrake","airbrush"], "The noun aiguillette means ornamental tagged cord or braid on the shoulder of a uniform."),
+    F("Which noun means an airfoil that controls lateral motion?", "aileron", ["aiguillette","airbrake","airbrush"], "The noun aileron means an airfoil that controls lateral motion."),
+    F("Which noun means a small parachute or articulated flap to reduce the speed of an aircraft?", "airbrake", ["aiguillette","aileron","airbrush"], "The noun airbrake means a small parachute or articulated flap to reduce the speed of an aircraft."),
+    F("Which noun means an atomizer to spray paint by means of compressed air?", "airbrush", ["aiguillette","aileron","airbrake"], "The noun airbrush means an atomizer to spray paint by means of compressed air."),
+    F("Which noun means a subsonic jet airliner operated over short distances?", "airbus", ["aiguillette","aileron","airbrake"], "The noun airbus means a subsonic jet airliner operated over short distances."),
+    F("Which noun means a vehicle that can fly?", "aircraft", ["aiguillette","aileron","airbrake"], "The noun aircraft means a vehicle that can fly."),
+  ]),
+  T("dec-rewrite-12-07-5", "A–H · Sizes and Quantities · 7", [
+    F("Which noun means a United States dry measure equal to 4 pecks or 2152.42 cubic inches?", "bushel", ["busload","butat","canful"], "The noun bushel means a United States dry measure equal to 4 pecks or 2152.42 cubic inches."),
+    F("Which noun means the quantity of cargo or the number of passengers that a bus can carry?", "busload", ["bushel","butat","canful"], "The noun busload means the quantity of cargo or the number of passengers that a bus can carry."),
+    F("Which noun means 100 bututs equal 1 dalasi in Gambia?", "butat", ["bushel","busload","canful"], "The noun butat means 100 bututs equal 1 dalasi in Gambia."),
+    F("Which noun means the quantity contained in a can?", "canful", ["bushel","busload","butat"], "The noun canful means the quantity contained in a can."),
+    F("Which noun means the quantity that a cap will hold?", "capful", ["bushel","busload","butat"], "The noun capful means the quantity that a cap will hold."),
+    F("Which noun means a unit of weight for precious stones = 200 mg?", "carat", ["bushel","busload","butat"], "The noun carat means a unit of weight for precious stones = 200 mg."),
+  ]),
+  T("dec-rewrite-12-07-6", "A–H · Acts and Activities · 8", [
+    F("Which noun means a pass to a receiver downfield from the passer?", "aerial", ["aerobatics","aerobics","aerophilately"], "The noun aerial means a pass to a receiver downfield from the passer."),
+    F("Which noun means the performance of stunts while in flight in an aircraft?", "aerobatics", ["aerial","aerophilately","affectation"], "The noun aerobatics means the performance of stunts while in flight in an aircraft."),
+    F("Which noun means exercise that increases the need for oxygen?", "aerobics", ["aerial","aerophilately","affectation"], "The noun aerobics means exercise that increases the need for oxygen."),
+    F("Which noun means the collection and study of airmail stamps?", "aerophilately", ["aerial","aerobatics","aerobics"], "The noun aerophilately means the collection and study of airmail stamps."),
+    F("Which noun means a deliberate pretense or exaggerated display?", "affectation", ["aerial","aerobatics","aerobics"], "The noun affectation means a deliberate pretense or exaggerated display."),
+    F("Which noun means a deliberately offensive act or something producing the effect of deliberate disrespect?", "affront", ["aerial","aerobatics","aerobics"], "The noun affront means a deliberately offensive act or something producing the effect of deliberate disrespect."),
+  ]),
+  T("dec-rewrite-12-07-7", "A–H · States and Conditions · 13", [
+    F("Which noun means a condition caused by overproduction of aldosterone?", "aldosteronism", ["alert","alerting","alexia"], "The noun aldosteronism means a condition caused by overproduction of aldosterone."),
+    F("Which noun means condition of heightened watchfulness or preparation for action?", "alert", ["aldosteronism","alerting","alexia"], "The noun alert means condition of heightened watchfulness or preparation for action."),
+    F("Which noun means a state of readiness to respond?", "alerting", ["aldosteronism","alert","alexia"], "The noun alerting means a state of readiness to respond."),
+    F("Which noun means inability to perceive written words?", "alexia", ["aldosteronism","alert","alerting"], "The noun alexia means inability to perceive written words."),
+    F("Which noun means prostration characterized by cold and clammy skin and low blood pressure?", "algidity", ["aldosteronism","alert","alerting"], "The noun algidity means prostration characterized by cold and clammy skin and low blood pressure."),
+    F("Which noun means a morbid fear of pain?", "algophobia", ["aldosteronism","alert","alerting"], "The noun algophobia means a morbid fear of pain."),
+  ]),
+];

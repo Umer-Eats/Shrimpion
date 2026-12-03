@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-04-1", "Best R&B Album · Grammys 2000–2019 · 2", [
+    F("Which album won the Grammy for Best R&B Album at the 56th annual ceremony?", "Girl On Fire", ["Black Radio","Blacksummers' Night","Jennifer Hudson"], "The album “Girl On Fire” by Alicia Keys won the Grammy for Best R&B Album at the 56th annual ceremony."),
+    F("Which album won the Grammy for Best R&B Album at the 55th annual ceremony?", "Black Radio", ["Girl On Fire","Blacksummers' Night","Jennifer Hudson"], "The album “Black Radio” by Robert Glasper Experiment won the Grammy for Best R&B Album at the 55th annual ceremony."),
+    F("Which album won the Grammy for Best R&B Album at the 52nd annual ceremony?", "Blacksummers' Night", ["Girl On Fire","Black Radio","Jennifer Hudson"], "The album “Blacksummers' Night” by Maxwell won the Grammy for Best R&B Album at the 52nd annual ceremony."),
+    F("Which album won the Grammy for Best R&B Album at the 51st annual ceremony?", "Jennifer Hudson", ["Girl On Fire","Black Radio","Blacksummers' Night"], "The album “Jennifer Hudson” won the Grammy for Best R&B Album at the 51st annual ceremony."),
+    F("Which album won the Grammy for Best R&B Album at the 50th annual ceremony?", "Funk This", ["Girl On Fire","Black Radio","Blacksummers' Night"], "The album “Funk This” by Chaka Khan won the Grammy for Best R&B Album at the 50th annual ceremony."),
+    F("Which album won the Grammy for Best R&B Album at the 49th annual ceremony?", "The Breakthrough", ["Girl On Fire","Black Radio","Blacksummers' Night"], "The album “The Breakthrough” by Mary J. Blige won the Grammy for Best R&B Album at the 49th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-04-2", "Best R&B Song · Grammys 2000–2019 · 2", [
+    F("Which recording won the Grammy for Best R&B Song at the 56th annual ceremony?", "Pusher Love Girl", ["Adorn","Miss Independent","No One"], "The recording “Pusher Love Girl” won the Grammy for Best R&B Song at the 56th annual ceremony."),
+    F("Which recording won the Grammy for Best R&B Song at the 55th annual ceremony?", "Adorn", ["Pusher Love Girl","Miss Independent","No One"], "The recording “Adorn” won the Grammy for Best R&B Song at the 55th annual ceremony."),
+    F("Which recording won the Grammy for Best R&B Song at the 51st annual ceremony?", "Miss Independent", ["Pusher Love Girl","Adorn","No One"], "The recording “Miss Independent” won the Grammy for Best R&B Song at the 51st annual ceremony."),
+    F("Which recording won the Grammy for Best R&B Song at the 50th annual ceremony?", "No One", ["Pusher Love Girl","Adorn","Miss Independent"], "The recording “No One” won the Grammy for Best R&B Song at the 50th annual ceremony."),
+    F("Which recording won the Grammy for Best R&B Song at the 49th annual ceremony?", "Be Without You", ["Pusher Love Girl","Adorn","Miss Independent"], "The recording “Be Without You” won the Grammy for Best R&B Song at the 49th annual ceremony."),
+    F("Which recording won the Grammy for Best R&B Song at the 48th annual ceremony?", "We Belong Together", ["Pusher Love Girl","Adorn","Miss Independent"], "The recording “We Belong Together” won the Grammy for Best R&B Song at the 48th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-04-3", "Best Rock Album · Grammys 2000–2019 · 2", [
+    F("Which album won the Grammy for Best Rock Album at the 56th annual ceremony?", "Celebration Day", ["El Camino","21st Century Breakdown","Stadium Arcadium"], "The album “Celebration Day” by Led Zeppelin won the Grammy for Best Rock Album at the 56th annual ceremony."),
+    F("Which album won the Grammy for Best Rock Album at the 55th annual ceremony?", "El Camino", ["Celebration Day","21st Century Breakdown","Stadium Arcadium"], "The album “El Camino” by The Black Keys won the Grammy for Best Rock Album at the 55th annual ceremony."),
+    F("Which album won the Grammy for Best Rock Album at the 52nd annual ceremony?", "21st Century Breakdown", ["Celebration Day","El Camino","Stadium Arcadium"], "The album “21st Century Breakdown” by Green Day won the Grammy for Best Rock Album at the 52nd annual ceremony."),
+    F("Which album won the Grammy for Best Rock Album at the 49th annual ceremony?", "Stadium Arcadium", ["Celebration Day","El Camino","21st Century Breakdown"], "The album “Stadium Arcadium” by Red Hot Chili Peppers won the Grammy for Best Rock Album at the 49th annual ceremony."),
+    F("Which album won the Grammy for Best Rock Album at the 47th annual ceremony?", "American Idiot", ["Celebration Day","El Camino","21st Century Breakdown"], "The album “American Idiot” by Green Day won the Grammy for Best Rock Album at the 47th annual ceremony."),
+    F("Which album won the Grammy for Best Rock Album at the 46th annual ceremony?", "One By One", ["Celebration Day","El Camino","21st Century Breakdown"], "The album “One By One” by Foo Fighters won the Grammy for Best Rock Album at the 46th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-04-4", "Best Alternative Music Album · Grammys 2000–2019", [
+    F("Which album won the Grammy for Best Alternative Music Album at the 62nd annual ceremony?", "Father Of The Bride", ["Colors","Sleep Well Beast","Blackstar"], "The album “Father Of The Bride” by Vampire Weekend won the Grammy for Best Alternative Music Album at the 62nd annual ceremony."),
+    F("Which album won the Grammy for Best Alternative Music Album at the 61st annual ceremony?", "Colors", ["Father Of The Bride","Sleep Well Beast","Blackstar"], "The album “Colors” by Beck won the Grammy for Best Alternative Music Album at the 61st annual ceremony."),
+    F("Which album won the Grammy for Best Alternative Music Album at the 60th annual ceremony?", "Sleep Well Beast", ["Father Of The Bride","Colors","Blackstar"], "The album “Sleep Well Beast” by The National won the Grammy for Best Alternative Music Album at the 60th annual ceremony."),
+    F("Which album won the Grammy for Best Alternative Music Album at the 59th annual ceremony?", "Blackstar", ["Father Of The Bride","Colors","Sleep Well Beast"], "The album “Blackstar” by David Bowie won the Grammy for Best Alternative Music Album at the 59th annual ceremony."),
+    F("Which album won the Grammy for Best Alternative Music Album at the 58th annual ceremony?", "Sound & Color", ["Father Of The Bride","Colors","Sleep Well Beast"], "The album “Sound & Color” by Alabama Shakes won the Grammy for Best Alternative Music Album at the 58th annual ceremony."),
+    F("Which album won the Grammy for Best Alternative Music Album at the 57th annual ceremony?", "St. Vincent", ["Father Of The Bride","Colors","Sleep Well Beast"], "The album “St. Vincent” won the Grammy for Best Alternative Music Album at the 57th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-04-5", "Best Rock Performance · Grammys 2000–2019", [
+    F("Which recording won the Grammy for Best Rock Performance at the 62nd annual ceremony?", "This Land", ["When Bad Does Good","You Want It Darker","Blackstar"], "The recording “This Land” by Gary Clark Jr. won the Grammy for Best Rock Performance at the 62nd annual ceremony."),
+    F("Which recording won the Grammy for Best Rock Performance at the 61st annual ceremony?", "When Bad Does Good", ["This Land","You Want It Darker","Blackstar"], "The recording “When Bad Does Good” by Chris Cornell won the Grammy for Best Rock Performance at the 61st annual ceremony."),
+    F("Which recording won the Grammy for Best Rock Performance at the 60th annual ceremony?", "You Want It Darker", ["This Land","When Bad Does Good","Blackstar"], "The recording “You Want It Darker” by Leonard Cohen won the Grammy for Best Rock Performance at the 60th annual ceremony."),
+    F("Which recording won the Grammy for Best Rock Performance at the 59th annual ceremony?", "Blackstar", ["This Land","When Bad Does Good","You Want It Darker"], "The recording “Blackstar” by David Bowie won the Grammy for Best Rock Performance at the 59th annual ceremony."),
+    F("Which recording won the Grammy for Best Rock Performance at the 58th annual ceremony?", "Don't Wanna Fight", ["This Land","When Bad Does Good","You Want It Darker"], "The recording “Don't Wanna Fight” by Alabama Shakes won the Grammy for Best Rock Performance at the 58th annual ceremony."),
+    F("Which recording won the Grammy for Best Rock Performance at the 57th annual ceremony?", "Lazaretto", ["This Land","When Bad Does Good","You Want It Darker"], "The recording “Lazaretto” by Jack White won the Grammy for Best Rock Performance at the 57th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-04-6", "Best Metal Performance · Grammys 2000–2019", [
+    F("Which recording won the Grammy for Best Metal Performance at the 62nd annual ceremony?", "7empest", ["Electric Messiah","Sultan’s Curse","Dystopia"], "The recording “7empest” by Tool won the Grammy for Best Metal Performance at the 62nd annual ceremony."),
+    F("Which recording won the Grammy for Best Metal Performance at the 61st annual ceremony?", "Electric Messiah", ["7empest","Sultan’s Curse","Dystopia"], "The recording “Electric Messiah” by High On Fire won the Grammy for Best Metal Performance at the 61st annual ceremony."),
+    F("Which recording won the Grammy for Best Metal Performance at the 60th annual ceremony?", "Sultan’s Curse", ["7empest","Electric Messiah","Dystopia"], "The recording “Sultan’s Curse” by Mastodon won the Grammy for Best Metal Performance at the 60th annual ceremony."),
+    F("Which recording won the Grammy for Best Metal Performance at the 59th annual ceremony?", "Dystopia", ["7empest","Electric Messiah","Sultan’s Curse"], "The recording “Dystopia” by Megadeth won the Grammy for Best Metal Performance at the 59th annual ceremony."),
+    F("Which recording won the Grammy for Best Metal Performance at the 58th annual ceremony?", "Cirice", ["7empest","Electric Messiah","Sultan’s Curse"], "The recording “Cirice” by Ghost won the Grammy for Best Metal Performance at the 58th annual ceremony."),
+    F("Which recording won the Grammy for Best Metal Performance at the 57th annual ceremony?", "The Last In Line", ["7empest","Electric Messiah","Sultan’s Curse"], "The recording “The Last In Line” by Tenacious D won the Grammy for Best Metal Performance at the 57th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-04-7", "Best Rock Song · Grammys 2000–2019", [
+    F("Which recording won the Grammy for Best Rock Song at the 62nd annual ceremony?", "This Land", ["Masseduction","Run","Blackstar"], "The recording “This Land” won the Grammy for Best Rock Song at the 62nd annual ceremony."),
+    F("Which recording won the Grammy for Best Rock Song at the 61st annual ceremony?", "Masseduction", ["This Land","Run","Blackstar"], "The recording “Masseduction” won the Grammy for Best Rock Song at the 61st annual ceremony."),
+    F("Which recording won the Grammy for Best Rock Song at the 60th annual ceremony?", "Run", ["This Land","Masseduction","Blackstar"], "The recording “Run” won the Grammy for Best Rock Song at the 60th annual ceremony."),
+    F("Which recording won the Grammy for Best Rock Song at the 59th annual ceremony?", "Blackstar", ["This Land","Masseduction","Run"], "The recording “Blackstar” won the Grammy for Best Rock Song at the 59th annual ceremony."),
+    F("Which recording won the Grammy for Best Rock Song at the 58th annual ceremony?", "Don't Wanna Fight", ["This Land","Masseduction","Run"], "The recording “Don't Wanna Fight” won the Grammy for Best Rock Song at the 58th annual ceremony."),
+    F("Which recording won the Grammy for Best Rock Song at the 57th annual ceremony?", "Ain't It Fun", ["This Land","Masseduction","Run"], "The recording “Ain't It Fun” won the Grammy for Best Rock Song at the 57th annual ceremony."),
+  ]),
+];

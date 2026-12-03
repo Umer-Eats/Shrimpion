@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-27-1", "Documentary (Short Subject) Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1951 ceremony?", "Why Korea?", ["Toward Independence","First Steps","Seeds of Destiny"], "The film Why Korea? won the Oscar for Documentary (Short Subject) at the 1951 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1949 ceremony?", "Toward Independence", ["Why Korea?","First Steps","Seeds of Destiny"], "The film Toward Independence won the Oscar for Documentary (Short Subject) at the 1949 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1948 ceremony?", "First Steps", ["Why Korea?","Toward Independence","Seeds of Destiny"], "The film First Steps won the Oscar for Documentary (Short Subject) at the 1948 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1947 ceremony?", "Seeds of Destiny", ["Why Korea?","Toward Independence","First Steps"], "The film Seeds of Destiny won the Oscar for Documentary (Short Subject) at the 1947 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1946 ceremony?", "Hitler Lives?", ["Why Korea?","Toward Independence","First Steps"], "The film Hitler Lives? won the Oscar for Documentary (Short Subject) at the 1946 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1944 ceremony?", "December 7th", ["Why Korea?","Toward Independence","First Steps"], "The film December 7th won the Oscar for Documentary (Short Subject) at the 1944 ceremony."),
+  ]),
+  T("dec-rewrite-12-27-2", "Documentary (Feature) Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Documentary (Feature) at the 1952 ceremony?", "Kon-Tiki", ["Daybreak in Udi","The Secret Land","Design for Death"], "The film Kon-Tiki won the Oscar for Documentary (Feature) at the 1952 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1950 ceremony?", "Daybreak in Udi", ["Kon-Tiki","The Secret Land","Design for Death"], "The film Daybreak in Udi won the Oscar for Documentary (Feature) at the 1950 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1949 ceremony?", "The Secret Land", ["Kon-Tiki","Daybreak in Udi","Design for Death"], "The film The Secret Land won the Oscar for Documentary (Feature) at the 1949 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1948 ceremony?", "Design for Death", ["Kon-Tiki","Daybreak in Udi","The Secret Land"], "The film Design for Death won the Oscar for Documentary (Feature) at the 1948 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1946 ceremony?", "The True Glory", ["Kon-Tiki","Daybreak in Udi","The Secret Land"], "The film The True Glory won the Oscar for Documentary (Feature) at the 1946 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1945 ceremony?", "The Fighting Lady", ["Kon-Tiki","Daybreak in Udi","The Secret Land"], "The film The Fighting Lady won the Oscar for Documentary (Feature) at the 1945 ceremony."),
+  ]),
+  T("dec-rewrite-12-27-3", "Directing Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Directing at the 1952 ceremony?", "A Place in the Sun", ["All about Eve","A Letter to Three Wives","Gentleman's Agreement"], "The film A Place in the Sun won the Oscar for Directing at the 1952 ceremony."),
+    F("Which film won the Oscar for Directing at the 1951 ceremony?", "All about Eve", ["A Place in the Sun","A Letter to Three Wives","Gentleman's Agreement"], "The film All about Eve won the Oscar for Directing at the 1951 ceremony."),
+    F("Which film won the Oscar for Directing at the 1950 ceremony?", "A Letter to Three Wives", ["A Place in the Sun","All about Eve","Gentleman's Agreement"], "The film A Letter to Three Wives won the Oscar for Directing at the 1950 ceremony."),
+    F("Which film won the Oscar for Directing at the 1948 ceremony?", "Gentleman's Agreement", ["A Place in the Sun","All about Eve","A Letter to Three Wives"], "The film Gentleman's Agreement won the Oscar for Directing at the 1948 ceremony."),
+    F("Which film won the Oscar for Directing at the 1946 ceremony?", "The Lost Weekend", ["A Place in the Sun","All about Eve","A Letter to Three Wives"], "The film The Lost Weekend won the Oscar for Directing at the 1946 ceremony."),
+    F("Which film won the Oscar for Directing at the 1945 ceremony?", "Going My Way", ["A Place in the Sun","All about Eve","A Letter to Three Wives"], "The film Going My Way won the Oscar for Directing at the 1945 ceremony."),
+  ]),
+  T("dec-rewrite-12-27-4", "Cinematography (Color) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Cinematography (Color) at the 1959 ceremony?", "Gigi", ["To Catch a Thief","Shane","The Quiet Man"], "The film Gigi won the Oscar for Cinematography (Color) at the 1959 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1956 ceremony?", "To Catch a Thief", ["Gigi","Shane","The Quiet Man"], "The film To Catch a Thief won the Oscar for Cinematography (Color) at the 1956 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1954 ceremony?", "Shane", ["Gigi","To Catch a Thief","The Quiet Man"], "The film Shane won the Oscar for Cinematography (Color) at the 1954 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1953 ceremony?", "The Quiet Man", ["Gigi","To Catch a Thief","Shane"], "The film The Quiet Man won the Oscar for Cinematography (Color) at the 1953 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1952 ceremony?", "An American in Paris", ["Gigi","To Catch a Thief","Shane"], "The film An American in Paris won the Oscar for Cinematography (Color) at the 1952 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1951 ceremony?", "King Solomon's Mines", ["Gigi","To Catch a Thief","Shane"], "The film King Solomon's Mines won the Oscar for Cinematography (Color) at the 1951 ceremony."),
+  ]),
+  T("dec-rewrite-12-27-5", "Cinematography (Black-and-White) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1959 ceremony?", "The Defiant Ones", ["The Rose Tattoo","On the Waterfront","From Here to Eternity"], "The film The Defiant Ones won the Oscar for Cinematography (Black-and-White) at the 1959 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1956 ceremony?", "The Rose Tattoo", ["The Defiant Ones","On the Waterfront","From Here to Eternity"], "The film The Rose Tattoo won the Oscar for Cinematography (Black-and-White) at the 1956 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1955 ceremony?", "On the Waterfront", ["The Defiant Ones","The Rose Tattoo","From Here to Eternity"], "The film On the Waterfront won the Oscar for Cinematography (Black-and-White) at the 1955 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1954 ceremony?", "From Here to Eternity", ["The Defiant Ones","The Rose Tattoo","On the Waterfront"], "The film From Here to Eternity won the Oscar for Cinematography (Black-and-White) at the 1954 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1952 ceremony?", "A Place in the Sun", ["The Defiant Ones","The Rose Tattoo","On the Waterfront"], "The film A Place in the Sun won the Oscar for Cinematography (Black-and-White) at the 1952 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1951 ceremony?", "The Third Man", ["The Defiant Ones","The Rose Tattoo","On the Waterfront"], "The film The Third Man won the Oscar for Cinematography (Black-and-White) at the 1951 ceremony."),
+  ]),
+  T("dec-rewrite-12-27-6", "Actress in a Supporting Role Oscars · 1940–1959", [
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1959 ceremony?", "Separate Tables", ["Sayonara","Written on the Wind","East of Eden"], "The film Separate Tables won the Oscar for Actress in a Supporting Role at the 1959 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1958 ceremony?", "Sayonara", ["Separate Tables","Written on the Wind","East of Eden"], "The film Sayonara won the Oscar for Actress in a Supporting Role at the 1958 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1957 ceremony?", "Written on the Wind", ["Separate Tables","Sayonara","East of Eden"], "The film Written on the Wind won the Oscar for Actress in a Supporting Role at the 1957 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1956 ceremony?", "East of Eden", ["Separate Tables","Sayonara","Written on the Wind"], "The film East of Eden won the Oscar for Actress in a Supporting Role at the 1956 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1955 ceremony?", "On the Waterfront", ["Separate Tables","Sayonara","Written on the Wind"], "The film On the Waterfront won the Oscar for Actress in a Supporting Role at the 1955 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1954 ceremony?", "From Here to Eternity", ["Separate Tables","Sayonara","Written on the Wind"], "The film From Here to Eternity won the Oscar for Actress in a Supporting Role at the 1954 ceremony."),
+  ]),
+  T("dec-rewrite-12-27-7", "Actress Oscars · 1940–1959", [
+    F("Which film won the Oscar for Actress at the 1959 ceremony?", "I Want to Live!", ["The Three Faces of Eve","Anastasia","The Rose Tattoo"], "The film I Want to Live! won the Oscar for Actress at the 1959 ceremony."),
+    F("Which film won the Oscar for Actress at the 1958 ceremony?", "The Three Faces of Eve", ["I Want to Live!","Anastasia","The Rose Tattoo"], "The film The Three Faces of Eve won the Oscar for Actress at the 1958 ceremony."),
+    F("Which film won the Oscar for Actress at the 1957 ceremony?", "Anastasia", ["I Want to Live!","The Three Faces of Eve","The Rose Tattoo"], "The film Anastasia won the Oscar for Actress at the 1957 ceremony."),
+    F("Which film won the Oscar for Actress at the 1956 ceremony?", "The Rose Tattoo", ["I Want to Live!","The Three Faces of Eve","Anastasia"], "The film The Rose Tattoo won the Oscar for Actress at the 1956 ceremony."),
+    F("Which film won the Oscar for Actress at the 1955 ceremony?", "The Country Girl", ["I Want to Live!","The Three Faces of Eve","Anastasia"], "The film The Country Girl won the Oscar for Actress at the 1955 ceremony."),
+    F("Which film won the Oscar for Actress at the 1954 ceremony?", "Roman Holiday", ["I Want to Live!","The Three Faces of Eve","Anastasia"], "The film Roman Holiday won the Oscar for Actress at the 1954 ceremony."),
+  ]),
+];

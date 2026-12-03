@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-07-1", "Land Borders · Asia · 5", [
+    F("Which country shares land borders with Saudi Arabia, United Arab Emirates, Yemen?", "Oman", ["Pakistan","North Korea","Saudi Arabia"], "The country Oman shares land borders with Saudi Arabia, United Arab Emirates, Yemen."),
+    F("Which country shares land borders with Afghanistan, China, India, Iran?", "Pakistan", ["Oman","North Korea","Saudi Arabia"], "The country Pakistan shares land borders with Afghanistan, China, India, Iran."),
+    F("Which country shares land borders with China, Russia, South Korea?", "North Korea", ["Oman","Pakistan","Saudi Arabia"], "The country North Korea shares land borders with China, Russia, South Korea."),
+    F("Which country shares land borders with Iraq, Jordan, Kuwait, Oman, Qatar, United Arab Emirates, Yemen?", "Saudi Arabia", ["Oman","Pakistan","North Korea"], "The country Saudi Arabia shares land borders with Iraq, Jordan, Kuwait, Oman, Qatar, United Arab Emirates, Yemen."),
+    F("Which country shares land borders with Iraq, Israel, Jordan, Lebanon, Türkiye?", "Syria", ["Oman","Pakistan","North Korea"], "The country Syria shares land borders with Iraq, Israel, Jordan, Lebanon, Türkiye."),
+    F("Which country shares land borders with Cambodia, Laos, Malaysia, Myanmar?", "Thailand", ["Oman","Pakistan","North Korea"], "The country Thailand shares land borders with Cambodia, Laos, Malaysia, Myanmar."),
+  ]),
+  T("dec-rewrite-12-07-2", "Land Borders · Africa · 4", [
+    F("Which country shares land borders with Ethiopia, Somalia, South Sudan, Tanzania, Uganda?", "Kenya", ["Liberia","Libya","Morocco"], "The country Kenya shares land borders with Ethiopia, Somalia, South Sudan, Tanzania, Uganda."),
+    F("Which country shares land borders with Guinea, Ivory Coast, Sierra Leone?", "Liberia", ["Kenya","Libya","Morocco"], "The country Liberia shares land borders with Guinea, Ivory Coast, Sierra Leone."),
+    F("Which country shares land borders with Algeria, Chad, Egypt, Niger, Sudan, Tunisia?", "Libya", ["Kenya","Liberia","Morocco"], "The country Libya shares land borders with Algeria, Chad, Egypt, Niger, Sudan, Tunisia."),
+    F("Which country shares land borders with Algeria, Spain, Western Sahara?", "Morocco", ["Kenya","Liberia","Libya"], "The country Morocco shares land borders with Algeria, Spain, Western Sahara."),
+    F("Which country shares land borders with Algeria, Burkina Faso, Guinea, Ivory Coast, Mauritania, Niger, Senegal?", "Mali", ["Kenya","Liberia","Libya"], "The country Mali shares land borders with Algeria, Burkina Faso, Guinea, Ivory Coast, Mauritania, Niger, Senegal."),
+    F("Which country shares land borders with Eswatini, Malawi, South Africa, Tanzania, Zambia, Zimbabwe?", "Mozambique", ["Kenya","Liberia","Libya"], "The country Mozambique shares land borders with Eswatini, Malawi, South Africa, Tanzania, Zambia, Zimbabwe."),
+  ]),
+  T("dec-rewrite-12-07-3", "Land Borders · Europe · 4", [
+    F("Which country shares land borders with Austria, Switzerland?", "Liechtenstein", ["Lithuania","Luxembourg","Latvia"], "The country Liechtenstein shares land borders with Austria, Switzerland."),
+    F("Which country shares land borders with Belarus, Latvia, Poland, Russia?", "Lithuania", ["Liechtenstein","Luxembourg","Latvia"], "The country Lithuania shares land borders with Belarus, Latvia, Poland, Russia."),
+    F("Which country shares land borders with Belgium, France, Germany?", "Luxembourg", ["Liechtenstein","Lithuania","Latvia"], "The country Luxembourg shares land borders with Belgium, France, Germany."),
+    F("Which country shares land borders with Belarus, Estonia, Lithuania, Russia?", "Latvia", ["Liechtenstein","Lithuania","Luxembourg"], "The country Latvia shares land borders with Belarus, Estonia, Lithuania, Russia."),
+    F("Which country shares land borders with Romania, Ukraine?", "Moldova", ["Liechtenstein","Lithuania","Luxembourg"], "The country Moldova shares land borders with Romania, Ukraine."),
+    F("Which country shares land borders with Albania, Bulgaria, Greece, Kosovo, Serbia?", "North Macedonia", ["Liechtenstein","Lithuania","Luxembourg"], "The country North Macedonia shares land borders with Albania, Bulgaria, Greece, Kosovo, Serbia."),
+  ]),
+  T("dec-rewrite-12-07-4", "Land Borders · Americas · 3", [
+    F("Which country shares land borders with Costa Rica, Honduras?", "Nicaragua", ["Panama","Peru","Paraguay"], "The country Nicaragua shares land borders with Costa Rica, Honduras."),
+    F("Which country shares land borders with Colombia, Costa Rica?", "Panama", ["Nicaragua","Peru","Paraguay"], "The country Panama shares land borders with Colombia, Costa Rica."),
+    F("Which country shares land borders with Bolivia, Brazil, Chile, Colombia, Ecuador?", "Peru", ["Nicaragua","Panama","Paraguay"], "The country Peru shares land borders with Bolivia, Brazil, Chile, Colombia, Ecuador."),
+    F("Which country shares land borders with Argentina, Bolivia, Brazil?", "Paraguay", ["Nicaragua","Panama","Peru"], "The country Paraguay shares land borders with Argentina, Bolivia, Brazil."),
+    F("Which country shares land borders with Guatemala, Honduras?", "El Salvador", ["Nicaragua","Panama","Peru"], "The country El Salvador shares land borders with Guatemala, Honduras."),
+    F("Which country shares land borders with Brazil, French Guiana, Guyana?", "Suriname", ["Nicaragua","Panama","Peru"], "The country Suriname shares land borders with Brazil, French Guiana, Guyana."),
+  ]),
+  T("dec-rewrite-12-07-5", "National Capitals · Central Europe", [
+    F("Which city serves as the capital of Austria?", "Vienna", ["Prague","Budapest","Warsaw"], "Vienna serves as the capital of Austria."),
+    F("Which city serves as the capital of Czechia?", "Prague", ["Vienna","Budapest","Warsaw"], "Prague serves as the capital of Czechia."),
+    F("Which city serves as the capital of Hungary?", "Budapest", ["Vienna","Prague","Warsaw"], "Budapest serves as the capital of Hungary."),
+    F("Which city serves as the capital of Poland?", "Warsaw", ["Vienna","Prague","Budapest"], "Warsaw serves as the capital of Poland."),
+    F("Which city serves as the capital of Slovakia?", "Bratislava", ["Vienna","Prague","Budapest"], "Bratislava serves as the capital of Slovakia."),
+    F("Which city serves as the capital of Slovenia?", "Ljubljana", ["Vienna","Prague","Budapest"], "Ljubljana serves as the capital of Slovenia."),
+  ]),
+  T("dec-rewrite-12-07-6", "National Capitals · Eastern Africa", [
+    F("Which city serves as the capital of Burundi?", "Gitega", ["Moroni","Asmara","Addis Ababa"], "Gitega serves as the capital of Burundi."),
+    F("Which city serves as the capital of Comoros?", "Moroni", ["Gitega","Asmara","Addis Ababa"], "Moroni serves as the capital of Comoros."),
+    F("Which city serves as the capital of Eritrea?", "Asmara", ["Gitega","Moroni","Addis Ababa"], "Asmara serves as the capital of Eritrea."),
+    F("Which city serves as the capital of Ethiopia?", "Addis Ababa", ["Gitega","Moroni","Asmara"], "Addis Ababa serves as the capital of Ethiopia."),
+    F("Which city serves as the capital of Kenya?", "Nairobi", ["Gitega","Moroni","Asmara"], "Nairobi serves as the capital of Kenya."),
+    F("Which city serves as the capital of Madagascar?", "Antananarivo", ["Gitega","Moroni","Asmara"], "Antananarivo serves as the capital of Madagascar."),
+  ]),
+  T("dec-rewrite-12-07-7", "National Capitals · Western Europe", [
+    F("Which city serves as the capital of Belgium?", "Brussels", ["Bern","Berlin","Paris"], "Brussels serves as the capital of Belgium."),
+    F("Which city serves as the capital of Switzerland?", "Bern", ["Brussels","Berlin","Paris"], "Bern serves as the capital of Switzerland."),
+    F("Which city serves as the capital of Germany?", "Berlin", ["Brussels","Paris","Vaduz"], "Berlin serves as the capital of Germany."),
+    F("Which city serves as the capital of France?", "Paris", ["Brussels","Bern","Berlin"], "Paris serves as the capital of France."),
+    F("Which city serves as the capital of Liechtenstein?", "Vaduz", ["Brussels","Bern","Berlin"], "Vaduz serves as the capital of Liechtenstein."),
+    F("Which city serves as the capital of Netherlands?", "Amsterdam", ["Brussels","Bern","Berlin"], "Amsterdam serves as the capital of Netherlands."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-09-1", "Land Borders · Africa · 6", [
+    F("Which country shares land borders with Guinea, Liberia?", "Sierra Leone", ["Somalia","South Sudan","Eswatini"], "The country Sierra Leone shares land borders with Guinea, Liberia."),
+    F("Which country shares land borders with Djibouti, Ethiopia, Kenya?", "Somalia", ["Sierra Leone","South Sudan","Eswatini"], "The country Somalia shares land borders with Djibouti, Ethiopia, Kenya."),
+    F("Which country shares land borders with Central African Republic, DR Congo, Ethiopia, Kenya, Sudan, Uganda?", "South Sudan", ["Sierra Leone","Somalia","Eswatini"], "The country South Sudan shares land borders with Central African Republic, DR Congo, Ethiopia, Kenya, Sudan, Uganda."),
+    F("Which country shares land borders with Mozambique, South Africa?", "Eswatini", ["Sierra Leone","Somalia","South Sudan"], "The country Eswatini shares land borders with Mozambique, South Africa."),
+    F("Which country shares land borders with Cameroon, Central African Republic, Libya, Niger, Nigeria, Sudan?", "Chad", ["Sierra Leone","Somalia","South Sudan"], "The country Chad shares land borders with Cameroon, Central African Republic, Libya, Niger, Nigeria, Sudan."),
+    F("Which country shares land borders with Benin, Burkina Faso, Ghana?", "Togo", ["Sierra Leone","Somalia","South Sudan"], "The country Togo shares land borders with Benin, Burkina Faso, Ghana."),
+  ]),
+  T("dec-rewrite-12-09-2", "National Capitals · Western Africa · 2", [
+    F("Which city serves as the capital of Gambia?", "Banjul", ["Monrovia","Bamako","Nouakchott"], "Banjul serves as the capital of Gambia."),
+    F("Which city serves as the capital of Liberia?", "Monrovia", ["Banjul","Bamako","Nouakchott"], "Monrovia serves as the capital of Liberia."),
+    F("Which city serves as the capital of Mali?", "Bamako", ["Banjul","Monrovia","Nouakchott"], "Bamako serves as the capital of Mali."),
+    F("Which city serves as the capital of Mauritania?", "Nouakchott", ["Banjul","Monrovia","Bamako"], "Nouakchott serves as the capital of Mauritania."),
+    F("Which city serves as the capital of Niger?", "Niamey", ["Banjul","Monrovia","Bamako"], "Niamey serves as the capital of Niger."),
+    F("Which city serves as the capital of Nigeria?", "Abuja", ["Banjul","Monrovia","Bamako"], "Abuja serves as the capital of Nigeria."),
+  ]),
+  T("dec-rewrite-12-09-3", "World Heritage Cultural Sites · Europe and North America", [
+    F("Which country is home to the cultural World Heritage site “Aalto Works”, inscribed in 2026?", "Finland", ["France","Poland","Greece"], "The country Finland is home to the cultural World Heritage site “Aalto Works”, inscribed in 2026."),
+    F("Which country is home to the cultural World Heritage site “Beaches of the D-Day Landings, Normandy, 1944”, inscribed in 2026?", "France", ["Finland","Poland","Greece"], "The country France is home to the cultural World Heritage site “Beaches of the D-Day Landings, Normandy, 1944”, inscribed in 2026."),
+    F("Which country is home to the cultural World Heritage site “Gdynia Modernist City Centre”, inscribed in 2026?", "Poland", ["Finland","France","Greece"], "The country Poland is home to the cultural World Heritage site “Gdynia Modernist City Centre”, inscribed in 2026."),
+    F("Which country is home to the cultural World Heritage site “Minoan Palatial Centres”, inscribed in 2025?", "Greece", ["Finland","France","Poland"], "The country Greece is home to the cultural World Heritage site “Minoan Palatial Centres”, inscribed in 2025."),
+    F("Which country is home to the cultural World Heritage site “Rock Paintings of Shulgan-Tash Cave”, inscribed in 2025?", "Russian Federation", ["Finland","France","Poland"], "The country Russian Federation is home to the cultural World Heritage site “Rock Paintings of Shulgan-Tash Cave”, inscribed in 2025."),
+    F("Which country is home to the cultural World Heritage site “Sardis and the Lydian Tumuli of Bin Tepe”, inscribed in 2025?", "Türkiye", ["Finland","France","Poland"], "The country Türkiye is home to the cultural World Heritage site “Sardis and the Lydian Tumuli of Bin Tepe”, inscribed in 2025."),
+  ]),
+  T("dec-rewrite-12-09-4", "World Heritage Cultural Sites · Asia and the Pacific", [
+    F("Which country is home to the cultural World Heritage site “Ancient Buddhist Site of Sarnath”, inscribed in 2026?", "India", ["Mongolia","Thailand","Uzbekistan"], "The country India is home to the cultural World Heritage site “Ancient Buddhist Site of Sarnath”, inscribed in 2026."),
+    F("Which country is home to the cultural World Heritage site “The Cemetery Complexes of the Xiongnu Nobility”, inscribed in 2026?", "Mongolia", ["India","Thailand","Uzbekistan"], "The country Mongolia is home to the cultural World Heritage site “The Cemetery Complexes of the Xiongnu Nobility”, inscribed in 2026."),
+    F("Which country is home to the cultural World Heritage site “Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat”, inscribed in 2026?", "Thailand", ["India","Mongolia","Uzbekistan"], "The country Thailand is home to the cultural World Heritage site “Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat”, inscribed in 2026."),
+    F("Which country is home to the cultural World Heritage site “Tashkent Modernist Architecture. Modernity and Tradition in Central Asia”, inscribed in 2026?", "Uzbekistan", ["India","Mongolia","Thailand"], "The country Uzbekistan is home to the cultural World Heritage site “Tashkent Modernist Architecture. Modernity and Tradition in Central Asia”, inscribed in 2026."),
+    F("Which country is home to the cultural World Heritage site “Jingdezhen Handicraft Porcelain Industry Sites”, inscribed in 2026?", "China", ["India","Mongolia","Thailand"], "The country China is home to the cultural World Heritage site “Jingdezhen Handicraft Porcelain Industry Sites”, inscribed in 2026."),
+    F("Which country is home to the cultural World Heritage site “Ancient Capitals of Asuka and Fujiwara”, inscribed in 2026?", "Japan", ["India","Mongolia","Thailand"], "The country Japan is home to the cultural World Heritage site “Ancient Capitals of Asuka and Fujiwara”, inscribed in 2026."),
+  ]),
+  T("dec-rewrite-12-09-5", "World Heritage Cultural Sites · Arab States", [
+    F("Which country is home to the cultural World Heritage site “Mount Amel Castles”, inscribed in 2026?", "Lebanon", ["State of Palestine","Tunisia","United Arab Emirates"], "The country Lebanon is home to the cultural World Heritage site “Mount Amel Castles”, inscribed in 2026."),
+    F("Which country is home to the cultural World Heritage site “Sebastia”, inscribed in 2026?", "State of Palestine", ["Lebanon","Tunisia","United Arab Emirates"], "The country State of Palestine is home to the cultural World Heritage site “Sebastia”, inscribed in 2026."),
+    F("Which country is home to the cultural World Heritage site “Village of Sidi Bou Saïd”, inscribed in 2026?", "Tunisia", ["Lebanon","State of Palestine","United Arab Emirates"], "The country Tunisia is home to the cultural World Heritage site “Village of Sidi Bou Saïd”, inscribed in 2026."),
+    F("Which country is home to the cultural World Heritage site “Faya Palaeolandscape”, inscribed in 2025?", "United Arab Emirates", ["Lebanon","State of Palestine","Tunisia"], "The country United Arab Emirates is home to the cultural World Heritage site “Faya Palaeolandscape”, inscribed in 2025."),
+    F("Which country is home to the cultural World Heritage site “Umm Al-Jimāl”, inscribed in 2024?", "Jordan", ["Lebanon","State of Palestine","Tunisia"], "The country Jordan is home to the cultural World Heritage site “Umm Al-Jimāl”, inscribed in 2024."),
+    F("Which country is home to the cultural World Heritage site “The Cultural Landscape of Al-Faw Archaeological Area”, inscribed in 2024?", "Saudi Arabia", ["Lebanon","State of Palestine","Tunisia"], "The country Saudi Arabia is home to the cultural World Heritage site “The Cultural Landscape of Al-Faw Archaeological Area”, inscribed in 2024."),
+  ]),
+  T("dec-rewrite-12-09-6", "World Heritage Natural Sites · Arab States", [
+    F("Which country is home to the natural World Heritage site “Aqaba Marine Reserve”, inscribed in 2026?", "Jordan", ["United Arab Emirates","Saudi Arabia","Sudan"], "The country Jordan is home to the natural World Heritage site “Aqaba Marine Reserve”, inscribed in 2026."),
+    F("Which country is home to the natural World Heritage site “Wadi Wurayah”, inscribed in 2026?", "United Arab Emirates", ["Jordan","Saudi Arabia","Sudan"], "The country United Arab Emirates is home to the natural World Heritage site “Wadi Wurayah”, inscribed in 2026."),
+    F("Which country is home to the natural World Heritage site “‘Uruq Bani Ma’arid”, inscribed in 2023?", "Saudi Arabia", ["Jordan","United Arab Emirates","Sudan"], "The country Saudi Arabia is home to the natural World Heritage site “‘Uruq Bani Ma’arid”, inscribed in 2023."),
+    F("Which country is home to the natural World Heritage site “Sanganeb Marine National Park and Dungonab Bay – Mukkawar Island Marine National Park”, inscribed in 2016?", "Sudan", ["Jordan","United Arab Emirates","Saudi Arabia"], "The country Sudan is home to the natural World Heritage site “Sanganeb Marine National Park and Dungonab Bay – Mukkawar Island Marine National Park”, inscribed in 2016."),
+    F("Which country is home to the natural World Heritage site “Socotra Archipelago”, inscribed in 2008?", "Yemen", ["Jordan","United Arab Emirates","Saudi Arabia"], "The country Yemen is home to the natural World Heritage site “Socotra Archipelago”, inscribed in 2008."),
+    F("Which country is home to the natural World Heritage site “Wadi Al-Hitan (Whale Valley)”, inscribed in 2005?", "Egypt", ["Jordan","United Arab Emirates","Saudi Arabia"], "The country Egypt is home to the natural World Heritage site “Wadi Al-Hitan (Whale Valley)”, inscribed in 2005."),
+  ]),
+  T("dec-rewrite-12-09-7", "World Heritage Natural Sites · Africa", [
+    F("Which country is home to the natural World Heritage site “Boma–Badingilo Migratory Landscape”, inscribed in 2026?", "South Sudan", ["Sierra Leone","Guinea-Bissau","Congo"], "The country South Sudan is home to the natural World Heritage site “Boma–Badingilo Migratory Landscape”, inscribed in 2026."),
+    F("Which country is home to the natural World Heritage site “Gola-Tiwai Complex”, inscribed in 2025?", "Sierra Leone", ["South Sudan","Guinea-Bissau","Congo"], "The country Sierra Leone is home to the natural World Heritage site “Gola-Tiwai Complex”, inscribed in 2025."),
+    F("Which country is home to the natural World Heritage site “Coastal and Marine Ecosystems of the Bijagós Archipelago – Omatí Minhô”, inscribed in 2025?", "Guinea-Bissau", ["South Sudan","Sierra Leone","Congo"], "The country Guinea-Bissau is home to the natural World Heritage site “Coastal and Marine Ecosystems of the Bijagós Archipelago – Omatí Minhô”, inscribed in 2025."),
+    F("Which country is home to the natural World Heritage site “Forest Massif of Odzala-Kokoua”, inscribed in 2023?", "Congo", ["South Sudan","Sierra Leone","Guinea-Bissau"], "The country Congo is home to the natural World Heritage site “Forest Massif of Odzala-Kokoua”, inscribed in 2023."),
+    F("Which country is home to the natural World Heritage site “Bale Mountains National Park”, inscribed in 2023?", "Ethiopia", ["South Sudan","Sierra Leone","Guinea-Bissau"], "The country Ethiopia is home to the natural World Heritage site “Bale Mountains National Park”, inscribed in 2023."),
+    F("Which country is home to the natural World Heritage site “Nyungwe National Park”, inscribed in 2023?", "Rwanda", ["South Sudan","Sierra Leone","Guinea-Bissau"], "The country Rwanda is home to the natural World Heritage site “Nyungwe National Park”, inscribed in 2023."),
+  ]),
+];

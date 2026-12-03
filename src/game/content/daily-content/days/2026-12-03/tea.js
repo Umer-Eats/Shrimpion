@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-03-1", "Tea Brewing and Water Handling", [
+    F("Which tea-brewing practice uses hot water to heat an empty pot so it takes less heat from the first infusion?", "prewarming", ["rinsing","decanting","cold brewing"], "The practice of prewarming uses hot water to heat an empty pot so it takes less heat from the first infusion."),
+    F("Which tea-brewing practice briefly wets tea leaves before they are brewed for drinking?", "rinsing", ["prewarming","decanting","cold brewing"], "The practice of rinsing briefly wets tea leaves before they are brewed for drinking."),
+    F("Which tea-brewing practice pours the brewed tea off the leaves to slow further extraction?", "decanting", ["prewarming","rinsing","cold brewing"], "The practice of decanting pours the brewed tea off the leaves to slow further extraction."),
+    F("Which tea-brewing practice steeps tea leaves in cool or refrigerated water over a longer period?", "cold brewing", ["prewarming","rinsing","decanting"], "The method called cold brewing steeps tea leaves in cool or refrigerated water over a longer period."),
+    F("Which tea-brewing practice cools a brewed tea quickly by pouring it over ice?", "flash chilling", ["prewarming","rinsing","decanting"], "The technique called flash chilling cools a brewed tea quickly by pouring it over ice."),
+    F("Which tea-brewing practice keeps loose leaves in the drinking cup and tops it up with water as needed?", "grandpa style", ["prewarming","rinsing","decanting"], "The method called grandpa style keeps loose leaves in the drinking cup and tops it up with water as needed."),
+  ]),
+  T("dec-rewrite-12-03-2", "Trading and Transporting Tea", [
+    F("Which tea-trade practice protects loose tea in rigid boxes for shipment?", "chest packing", ["tea auctioning","brick compression","caravan transport"], "The practice of chest packing protects loose tea in rigid boxes for shipment."),
+    F("Which tea-trade practice lets buyers bid on numbered lots of tea?", "tea auctioning", ["chest packing","brick compression","caravan transport"], "The practice of tea auctioning lets buyers bid on numbered lots of tea."),
+    F("Which tea-trade practice presses tea leaves into rectangular blocks for handling and transport?", "brick compression", ["chest packing","tea auctioning","caravan transport"], "The process of brick compression presses tea leaves into rectangular blocks for handling and transport."),
+    F("Which tea-trade practice moved tea over land by pack animals on trade routes to Russia and Central Asia?", "caravan transport", ["chest packing","tea auctioning","brick compression"], "The practice of caravan transport moved tea over land by pack animals on trade routes to Russia and Central Asia."),
+    F("Which tea-trade practice identifies a tea by the garden that produced it?", "estate branding", ["chest packing","tea auctioning","brick compression"], "The practice of estate branding identifies a tea by the garden that produced it."),
+    F("Which tea-trade practice sets terms for buying tea before delivery takes place?", "forward contracting", ["chest packing","tea auctioning","brick compression"], "The practice of forward contracting sets terms for buying tea before delivery takes place."),
+  ]),
+  T("dec-rewrite-12-03-3", "Flavoring Tea with Flowers and Fruit", [
+    F("Which tea flavoring add floral fragrance to some black tea blends?", "rose petals", ["orange zest","chrysanthemum blossom","vanilla"], "The flavoring rose petals add floral fragrance to some black tea blends."),
+    F("Which tea flavoring can add a bright citrus aroma when blended into tea?", "orange zest", ["rose petals","chrysanthemum blossom","vanilla"], "The flavoring orange zest can add a bright citrus aroma when blended into tea."),
+    F("Which tea flavoring can be blended with pu'er in the Cantonese drink called guk pou?", "chrysanthemum blossom", ["rose petals","orange zest","vanilla"], "A chrysanthemum blossom can be blended with pu'er in the Cantonese drink called guk pou."),
+    F("Which tea flavoring adds a sweet aromatic note to some black tea blends?", "vanilla", ["rose petals","orange zest","chrysanthemum blossom"], "The flavoring vanilla adds a sweet aromatic note to some black tea blends."),
+    F("Which tea flavoring adds a floral scent to blends made with bergamot-scented black tea?", "lavender", ["rose petals","orange zest","chrysanthemum blossom"], "The herb lavender adds a floral scent to blends made with bergamot-scented black tea."),
+    F("Which tea flavoring can infuse a sweet grassy aroma into tea and other Southeast Asian drinks?", "pandan leaf", ["rose petals","orange zest","chrysanthemum blossom"], "A pandan leaf can infuse a sweet grassy aroma into tea and other Southeast Asian drinks."),
+  ]),
+  T("dec-rewrite-12-03-4", "Tea Leaves After Rolling or Shaping", [
+    F("Which tea leaf form is long and narrow in teas such as many Japanese senchas?", "needle-shaped leaf", ["twisted strip","pearl","flat leaf"], "A needle-shaped leaf is long and narrow in teas such as many Japanese senchas."),
+    F("Which tea leaf form appears in some Chinese rock oolongs as a long, curled leaf?", "twisted strip", ["needle-shaped leaf","pearl","flat leaf"], "A twisted strip appears in some Chinese rock oolongs as a long, curled leaf."),
+    F("Which tea leaf form is shaped into a small ball that can open when steeped?", "pearl", ["needle-shaped leaf","twisted strip","flat leaf"], "A tea pearl is shaped into a small ball that can open when steeped."),
+    F("Which tea leaf form is pressed into a blade-like form in teas such as Longjing?", "flat leaf", ["needle-shaped leaf","twisted strip","pearl"], "A flat leaf is pressed into a blade-like form in teas such as Longjing."),
+    F("Which tea leaf form keeps multiple leaves in a solid round block until pieces are broken off for brewing?", "pressed disc", ["needle-shaped leaf","twisted strip","pearl"], "A pressed disc keeps multiple leaves in a solid round block until pieces are broken off for brewing."),
+    F("Which tea leaf form uses tied tea leaves that open in hot water to reveal a flower or other decoration?", "flowering bundle", ["needle-shaped leaf","twisted strip","pearl"], "A flowering bundle uses tied tea leaves that open in hot water to reveal a flower or other decoration."),
+  ]),
+  T("dec-rewrite-12-03-5", "Milk Tea Serving Styles", [
+    F("Which milk tea drink is a Japanese drink often prepared by warming black tea leaves with milk and water?", "royal milk tea", ["London fog","Yuenyeung","doodh patti"], "The drink called royal milk tea is a Japanese drink often prepared by warming black tea leaves with milk and water."),
+    F("Which milk tea drink combines Earl Grey with steamed milk and vanilla flavor?", "London fog", ["royal milk tea","Yuenyeung","doodh patti"], "A London fog combines Earl Grey with steamed milk and vanilla flavor."),
+    F("Which milk tea drink blends coffee with Hong Kong-style milk tea?", "Yuenyeung", ["royal milk tea","London fog","doodh patti"], "The Hong Kong drink Yuenyeung blends coffee with Hong Kong-style milk tea."),
+    F("Which milk tea drink is made in South Asia by simmering tea with milk, often with little added water?", "doodh patti", ["royal milk tea","London fog","Yuenyeung"], "The drink doodh patti is made in South Asia by simmering tea with milk, often with little added water."),
+    F("Which milk tea drink combines tea, milk and salt in a traditional Mongolian drink?", "suutei tsai", ["royal milk tea","London fog","Yuenyeung"], "The drink suutei tsai combines tea, milk and salt in a traditional Mongolian drink."),
+    F("Which milk tea drink is a Kashmiri salted milk tea known for its pink color?", "noon chai", ["royal milk tea","London fog","Yuenyeung"], "The drink noon chai is a Kashmiri salted milk tea known for its pink color."),
+  ]),
+  T("dec-rewrite-12-03-6", "Japanese Towns and Tea Regions", [
+    F("Which place in Japanese tea culture gives its name to a major tea-producing prefecture near Mount Fuji?", "Shizuoka", ["Wazuka","Yame","Ureshino"], "Shizuoka gives its name to a major tea-producing prefecture near Mount Fuji."),
+    F("Which place in Japanese tea culture has steep tea-growing slopes in Kyoto Prefecture?", "Wazuka", ["Shizuoka","Yame","Ureshino"], "Wazuka has steep tea-growing slopes in Kyoto Prefecture."),
+    F("Which place in Japanese tea culture is a Fukuoka tea region known for high-grade shaded gyokuro?", "Yame", ["Shizuoka","Wazuka","Ureshino"], "Yame is a Fukuoka tea region known for high-grade shaded gyokuro."),
+    F("Which place in Japanese tea culture is a Saga tea region associated with pan-fired kamairicha?", "Ureshino", ["Shizuoka","Wazuka","Yame"], "Ureshino is a Saga tea region associated with pan-fired kamairicha."),
+    F("Which place in Japanese tea culture has tea fields near the volcanic mountains of northern Kagoshima?", "Kirishima", ["Shizuoka","Wazuka","Yame"], "Kirishima has tea fields near the volcanic mountains of northern Kagoshima."),
+    F("Which place in Japanese tea culture includes the Suizawa tea-growing district of Mie Prefecture?", "Yokkaichi", ["Shizuoka","Wazuka","Yame"], "Yokkaichi includes the Suizawa tea-growing district of Mie Prefecture."),
+  ]),
+  T("dec-rewrite-12-03-7", "Handling Teas Before Brewing", [
+    F("Which tea-handling practice limits the dry leaves' exposure to fresh oxygen and ambient odors?", "airtight storage", ["refrigerated storage","resting sealed tea","humid aging"], "The practice of airtight storage limits the dry leaves' exposure to fresh oxygen and ambient odors."),
+    F("Which tea-handling practice can keep sealed green tea cool before opening?", "refrigerated storage", ["airtight storage","resting sealed tea","humid aging"], "The method of refrigerated storage can keep sealed green tea cool before opening."),
+    F("Which tea-handling practice lets a cold package warm before opening to reduce condensation on the leaves?", "resting sealed tea", ["airtight storage","refrigerated storage","humid aging"], "The practice of resting sealed tea lets a cold package warm before opening to reduce condensation on the leaves."),
+    F("Which tea-handling practice uses controlled moisture in storing some compressed pu'er teas?", "humid aging", ["airtight storage","refrigerated storage","resting sealed tea"], "The practice of humid aging uses controlled moisture in storing some compressed pu'er teas."),
+    F("Which tea-handling practice separates unwanted stems or debris before some batches are packed?", "hand sorting", ["airtight storage","refrigerated storage","resting sealed tea"], "The practice of hand sorting separates unwanted stems or debris before some batches are packed."),
+    F("Which tea-handling practice separates a portion of compressed leaves using a pick or tea knife?", "breaking a tea cake", ["airtight storage","refrigerated storage","resting sealed tea"], "The practice of breaking a tea cake separates a portion of compressed leaves using a pick or tea knife."),
+  ]),
+];

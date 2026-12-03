@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-06-1", "Land Borders · Asia · 3", [
+    F("Which country shares land borders with Egypt, Jordan, Lebanon, Palestine, Syria?", "Israel", ["Jordan","Kazakhstan","Kyrgyzstan"], "The country Israel shares land borders with Egypt, Jordan, Lebanon, Palestine, Syria."),
+    F("Which country shares land borders with Iraq, Israel, Palestine, Saudi Arabia, Syria?", "Jordan", ["Israel","Kazakhstan","Kyrgyzstan"], "The country Jordan shares land borders with Iraq, Israel, Palestine, Saudi Arabia, Syria."),
+    F("Which country shares land borders with China, Kyrgyzstan, Russia, Turkmenistan, Uzbekistan?", "Kazakhstan", ["Israel","Jordan","Kyrgyzstan"], "The country Kazakhstan shares land borders with China, Kyrgyzstan, Russia, Turkmenistan, Uzbekistan."),
+    F("Which country shares land borders with China, Kazakhstan, Tajikistan, Uzbekistan?", "Kyrgyzstan", ["Israel","Jordan","Kazakhstan"], "The country Kyrgyzstan shares land borders with China, Kazakhstan, Tajikistan, Uzbekistan."),
+    F("Which country shares land borders with Laos, Thailand, Vietnam?", "Cambodia", ["Israel","Jordan","Kazakhstan"], "The country Cambodia shares land borders with Laos, Thailand, Vietnam."),
+    F("Which country shares land borders with Iraq, Saudi Arabia?", "Kuwait", ["Israel","Jordan","Kazakhstan"], "The country Kuwait shares land borders with Iraq, Saudi Arabia."),
+  ]),
+  T("dec-rewrite-12-06-2", "Land Borders · Africa · 3", [
+    F("Which country shares land borders with Djibouti, Ethiopia, Sudan?", "Eritrea", ["Ethiopia","Gabon","Ghana"], "The country Eritrea shares land borders with Djibouti, Ethiopia, Sudan."),
+    F("Which country shares land borders with Djibouti, Eritrea, Kenya, Somalia, South Sudan, Sudan?", "Ethiopia", ["Eritrea","Gabon","Ghana"], "The country Ethiopia shares land borders with Djibouti, Eritrea, Kenya, Somalia, South Sudan, Sudan."),
+    F("Which country shares land borders with Cameroon, Congo, Equatorial Guinea?", "Gabon", ["Eritrea","Ethiopia","Ghana"], "The country Gabon shares land borders with Cameroon, Congo, Equatorial Guinea."),
+    F("Which country shares land borders with Burkina Faso, Ivory Coast, Togo?", "Ghana", ["Eritrea","Ethiopia","Gabon"], "The country Ghana shares land borders with Burkina Faso, Ivory Coast, Togo."),
+    F("Which country shares land borders with Guinea, Senegal?", "Guinea-Bissau", ["Eritrea","Ethiopia","Gabon"], "The country Guinea-Bissau shares land borders with Guinea, Senegal."),
+    F("Which country shares land borders with Cameroon, Gabon?", "Equatorial Guinea", ["Eritrea","Ethiopia","Gabon"], "The country Equatorial Guinea shares land borders with Cameroon, Gabon."),
+  ]),
+  T("dec-rewrite-12-06-3", "Land Borders · Europe · 3", [
+    F("Which country shares land borders with Norway, Russia, Sweden?", "Finland", ["France","Greece","Croatia"], "The country Finland shares land borders with Norway, Russia, Sweden."),
+    F("Which country shares land borders with Andorra, Belgium, Germany, Italy, Luxembourg, Monaco, Spain, Switzerland?", "France", ["Finland","Greece","Croatia"], "The country France shares land borders with Andorra, Belgium, Germany, Italy, Luxembourg, Monaco, Spain, Switzerland."),
+    F("Which country shares land borders with Albania, Bulgaria, North Macedonia, Türkiye?", "Greece", ["Finland","France","Croatia"], "The country Greece shares land borders with Albania, Bulgaria, North Macedonia, Türkiye."),
+    F("Which country shares land borders with Bosnia and Herzegovina, Hungary, Montenegro, Serbia, Slovenia?", "Croatia", ["Finland","France","Greece"], "The country Croatia shares land borders with Bosnia and Herzegovina, Hungary, Montenegro, Serbia, Slovenia."),
+    F("Which country shares land borders with Austria, Croatia, Romania, Serbia, Slovakia, Slovenia, Ukraine?", "Hungary", ["Finland","France","Greece"], "The country Hungary shares land borders with Austria, Croatia, Romania, Serbia, Slovakia, Slovenia, Ukraine."),
+    F("Which country shares land borders with Austria, France, San Marino, Slovenia, Switzerland, Vatican City?", "Italy", ["Finland","France","Greece"], "The country Italy shares land borders with Austria, France, San Marino, Slovenia, Switzerland, Vatican City."),
+  ]),
+  T("dec-rewrite-12-06-4", "National Capitals · Western Asia · 2", [
+    F("Which city serves as the capital of Israel?", "Jerusalem", ["Amman","Kuwait City","Beirut"], "Jerusalem serves as the capital of Israel."),
+    F("Which city serves as the capital of Jordan?", "Amman", ["Jerusalem","Kuwait City","Beirut"], "Amman serves as the capital of Jordan."),
+    F("Which city serves as the capital of Kuwait?", "Kuwait City", ["Jerusalem","Amman","Beirut"], "Kuwait City serves as the capital of Kuwait."),
+    F("Which city serves as the capital of Lebanon?", "Beirut", ["Jerusalem","Amman","Kuwait City"], "Beirut serves as the capital of Lebanon."),
+    F("Which city serves as the capital of Oman?", "Muscat", ["Jerusalem","Amman","Kuwait City"], "Muscat serves as the capital of Oman."),
+    F("Which city serves as the capital of Qatar?", "Doha", ["Jerusalem","Amman","Kuwait City"], "Doha serves as the capital of Qatar."),
+  ]),
+  T("dec-rewrite-12-06-5", "National Capitals · South America · 2", [
+    F("Which city serves as the capital of Guyana?", "Georgetown", ["Lima","Asunción","Paramaribo"], "Georgetown serves as the capital of Guyana."),
+    F("Which city serves as the capital of Peru?", "Lima", ["Georgetown","Asunción","Paramaribo"], "Lima serves as the capital of Peru."),
+    F("Which city serves as the capital of Paraguay?", "Asunción", ["Georgetown","Lima","Paramaribo"], "Asunción serves as the capital of Paraguay."),
+    F("Which city serves as the capital of Suriname?", "Paramaribo", ["Georgetown","Lima","Asunción"], "Paramaribo serves as the capital of Suriname."),
+    F("Which city serves as the capital of Uruguay?", "Montevideo", ["Georgetown","Lima","Asunción"], "Montevideo serves as the capital of Uruguay."),
+    F("Which city serves as the capital of Venezuela?", "Caracas", ["Georgetown","Lima","Asunción"], "Caracas serves as the capital of Venezuela."),
+  ]),
+  T("dec-rewrite-12-06-6", "Land Borders · Americas · 2", [
+    F("Which country shares land borders with Nicaragua, Panama?", "Costa Rica", ["Ecuador","Guatemala","Guyana"], "The country Costa Rica shares land borders with Nicaragua, Panama."),
+    F("Which country shares land borders with Colombia, Peru?", "Ecuador", ["Costa Rica","Guatemala","Guyana"], "The country Ecuador shares land borders with Colombia, Peru."),
+    F("Which country shares land borders with Belize, El Salvador, Honduras, Mexico?", "Guatemala", ["Costa Rica","Ecuador","Guyana"], "The country Guatemala shares land borders with Belize, El Salvador, Honduras, Mexico."),
+    F("Which country shares land borders with Brazil, Suriname, Venezuela?", "Guyana", ["Costa Rica","Ecuador","Guatemala"], "The country Guyana shares land borders with Brazil, Suriname, Venezuela."),
+    F("Which country shares land borders with El Salvador, Guatemala, Nicaragua?", "Honduras", ["Costa Rica","Ecuador","Guatemala"], "The country Honduras shares land borders with El Salvador, Guatemala, Nicaragua."),
+    F("Which country shares land borders with Belize, Guatemala, United States?", "Mexico", ["Costa Rica","Ecuador","Guatemala"], "The country Mexico shares land borders with Belize, Guatemala, United States."),
+  ]),
+  T("dec-rewrite-12-06-7", "National Capitals · Caribbean · 2", [
+    F("Which city serves as the capital of Grenada?", "St. George's", ["Port-au-Prince","Kingston","Basseterre"], "St. George's serves as the capital of Grenada."),
+    F("Which city serves as the capital of Haiti?", "Port-au-Prince", ["St. George's","Kingston","Basseterre"], "Port-au-Prince serves as the capital of Haiti."),
+    F("Which city serves as the capital of Jamaica?", "Kingston", ["St. George's","Port-au-Prince","Basseterre"], "Kingston serves as the capital of Jamaica."),
+    F("Which city serves as the capital of Saint Kitts and Nevis?", "Basseterre", ["St. George's","Port-au-Prince","Kingston"], "Basseterre serves as the capital of Saint Kitts and Nevis."),
+    F("Which city serves as the capital of Saint Lucia?", "Castries", ["St. George's","Port-au-Prince","Kingston"], "Castries serves as the capital of Saint Lucia."),
+    F("Which city serves as the capital of Trinidad and Tobago?", "Port of Spain", ["St. George's","Port-au-Prince","Kingston"], "Port of Spain serves as the capital of Trinidad and Tobago."),
+  ]),
+];

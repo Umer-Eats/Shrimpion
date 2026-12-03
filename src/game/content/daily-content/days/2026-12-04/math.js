@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-04-1", "Curves Defined by a Location Rule", [
+    F("Which geometric locus contains all points in a plane at a fixed distance from a center?", "circle", ["perpendicular bisector","parabola","ellipse"], "A circle contains all points in a plane at a fixed distance from a center."),
+    F("Which geometric locus contains all points at an equal distance from the two ends of a segment?", "perpendicular bisector", ["circle","parabola","ellipse"], "A perpendicular bisector contains all points at an equal distance from the two ends of a segment."),
+    F("Which geometric locus contains all points at equal distances from a fixed point and a fixed line?", "parabola", ["circle","perpendicular bisector","ellipse"], "A parabola contains all points at equal distances from a fixed point and a fixed line."),
+    F("Which geometric locus keeps the sum of the distances to two fixed points constant?", "ellipse", ["circle","perpendicular bisector","parabola"], "An ellipse keeps the sum of the distances to two fixed points constant."),
+    F("Which geometric locus keeps the absolute difference between the distances to two fixed points constant?", "hyperbola", ["circle","perpendicular bisector","parabola"], "A hyperbola keeps the absolute difference between the distances to two fixed points constant."),
+    F("Which geometric locus keeps the product of the distances to two fixed points constant?", "Cassini oval", ["circle","perpendicular bisector","parabola"], "A Cassini oval keeps the product of the distances to two fixed points constant."),
+  ]),
+  T("dec-rewrite-12-04-2", "What Statements About Sets Mean", [
+    F("Which set condition requires having exactly the same members?", "equal sets", ["proper subset","disjoint sets","equipotent sets"], "The condition of equal sets requires having exactly the same members."),
+    F("Which set condition contains only members of a larger set and omits at least one member of the larger set?", "proper subset", ["equal sets","disjoint sets","equipotent sets"], "A proper subset contains only members of a larger set and omits at least one member of the larger set."),
+    F("Which set condition holds when the sets have no members in common?", "disjoint sets", ["equal sets","proper subset","equipotent sets"], "The condition of disjoint sets holds when the sets have no members in common."),
+    F("Which set condition holds when the members can be paired by a bijection?", "equipotent sets", ["equal sets","proper subset","disjoint sets"], "The condition of equipotent sets holds when the members can be paired by a bijection."),
+    F("Which set condition meets every nonempty open set of the surrounding space?", "dense subset", ["equal sets","proper subset","disjoint sets"], "A dense subset meets every nonempty open set of the surrounding space."),
+    F("Which set condition contains its limit points in the surrounding topological space?", "closed subset", ["equal sets","proper subset","disjoint sets"], "A closed subset contains its limit points in the surrounding topological space."),
+  ]),
+  T("dec-rewrite-12-04-3", "Number Systems by Place Value", [
+    F("Which numeral system uses powers of ten for successive place values?", "decimal", ["binary","octal","hexadecimal"], "The decimal system uses powers of ten for successive place values."),
+    F("Which numeral system represents each digit with either zero or one?", "binary", ["decimal","octal","hexadecimal"], "The binary system represents each digit with either zero or one."),
+    F("Which numeral system uses powers of eight for its position weights?", "octal", ["decimal","binary","hexadecimal"], "The octal system uses powers of eight for its position weights."),
+    F("Which numeral system uses letters A through F as digits after nine in conventional notation?", "hexadecimal", ["decimal","binary","octal"], "The hexadecimal system uses letters A through F as digits after nine in conventional notation."),
+    F("Which numeral system uses successive powers of three as place weights?", "ternary", ["decimal","binary","octal"], "The ternary system uses successive powers of three as place weights."),
+    F("Which numeral system uses base sixty and influenced modern subdivisions of time and angles?", "sexagesimal", ["decimal","binary","octal"], "The sexagesimal system uses base sixty and influenced modern subdivisions of time and angles."),
+  ]),
+  T("dec-rewrite-12-04-4", "Four-Sided Figures and Their Defining Properties", [
+    F("Which quadrilateral has four equal sides and four right angles?", "square", ["rectangle","parallelogram","rhombus"], "A square has four equal sides and four right angles."),
+    F("Which quadrilateral has four right angles with no requirement that neighboring sides have equal lengths?", "rectangle", ["square","parallelogram","rhombus"], "A rectangle has four right angles with no requirement that neighboring sides have equal lengths."),
+    F("Which quadrilateral has both pairs of opposite sides parallel?", "parallelogram", ["square","rectangle","rhombus"], "A parallelogram has both pairs of opposite sides parallel."),
+    F("Which quadrilateral has four equal sides and need not have any right angles?", "rhombus", ["square","rectangle","parallelogram"], "A rhombus has four equal sides and need not have any right angles."),
+    F("Which quadrilateral has two pairs of equal-length adjacent sides?", "kite", ["square","rectangle","parallelogram"], "A kite has two pairs of equal-length adjacent sides."),
+    F("Which quadrilateral has vertices on a single circle and supplementary opposite angles?", "cyclic quadrilateral", ["square","rectangle","parallelogram"], "A cyclic quadrilateral has vertices on a single circle and supplementary opposite angles."),
+  ]),
+  T("dec-rewrite-12-04-5", "Rates and Their Real-World Units", [
+    F("Which derived measurement compares distance traveled with the time spent traveling?", "speed", ["volumetric flow","frequency","population density"], "The measurement speed compares distance traveled with the time spent traveling."),
+    F("Which derived measurement reports how much volume passes a point per unit time?", "volumetric flow", ["speed","frequency","population density"], "The measurement volumetric flow reports how much volume passes a point per unit time."),
+    F("Which derived measurement counts repeated cycles per unit time?", "frequency", ["speed","volumetric flow","population density"], "The measurement frequency counts repeated cycles per unit time."),
+    F("Which derived measurement compares the number of inhabitants with the land area they occupy?", "population density", ["speed","volumetric flow","frequency"], "The measurement population density compares the number of inhabitants with the land area they occupy."),
+    F("Which derived measurement compares the vertical change between two points with their horizontal change?", "slope", ["speed","volumetric flow","frequency"], "The measurement slope compares the vertical change between two points with their horizontal change."),
+    F("Which derived measurement measures the change of an angle per unit time?", "angular velocity", ["speed","volumetric flow","frequency"], "The measurement angular velocity measures the change of an angle per unit time."),
+  ]),
+  T("dec-rewrite-12-04-6", "Unit Circle and Rotation Terms", [
+    F("Which term from coordinate geometry has radius one and is commonly centered at the origin?", "unit circle", ["radian","terminal side","reference angle"], "A unit circle has radius one and is commonly centered at the origin."),
+    F("Which term from coordinate geometry is the angle subtended by an arc whose length equals the circle radius?", "radian", ["unit circle","terminal side","reference angle"], "A radian is the angle subtended by an arc whose length equals the circle radius."),
+    F("Which term from coordinate geometry is the ray where a rotation finishes when an angle is drawn in standard position?", "terminal side", ["unit circle","radian","reference angle"], "A terminal side is the ray where a rotation finishes when an angle is drawn in standard position."),
+    F("Which term from coordinate geometry is the acute angle a terminal side makes with the horizontal axis when it is not on an axis?", "reference angle", ["unit circle","radian","terminal side"], "A reference angle is the acute angle a terminal side makes with the horizontal axis when it is not on an axis."),
+    F("Which term from coordinate geometry shares the same terminal side with another angle despite a different amount of rotation?", "coterminal angle", ["unit circle","radian","terminal side"], "A coterminal angle shares the same terminal side with another angle despite a different amount of rotation."),
+    F("Which term from coordinate geometry identifies a point using distance from a pole and direction from a reference ray?", "polar coordinate", ["unit circle","radian","terminal side"], "A polar coordinate identifies a point using distance from a pole and direction from a reference ray."),
+  ]),
+  T("dec-rewrite-12-04-7", "Algebraic Rules That Keep an Equation True", [
+    F("Which algebraic operation preserves equality when the same quantity is added to both sides?", "adding equals", ["multiplying equals","factoring","expansion"], "The operation of adding equals preserves equality when the same quantity is added to both sides."),
+    F("Which algebraic operation preserves equality when both sides are multiplied by the same number?", "multiplying equals", ["adding equals","factoring","expansion"], "The operation of multiplying equals preserves equality when both sides are multiplied by the same number."),
+    F("Which algebraic operation rewrites a sum or difference as a product of expressions?", "factoring", ["adding equals","multiplying equals","expansion"], "The operation called factoring rewrites a sum or difference as a product of expressions."),
+    F("Which algebraic operation rewrites a product of sums as a sum of products using distribution?", "expansion", ["adding equals","multiplying equals","factoring"], "The operation called expansion rewrites a product of sums as a sum of products using distribution."),
+    F("Which algebraic operation replaces one expression with an equal expression?", "substitution", ["adding equals","multiplying equals","factoring"], "The operation called substitution replaces one expression with an equal expression."),
+    F("Which algebraic operation rewrites a quadratic expression by forming a squared binomial and accounting for the constant difference?", "completing the square", ["adding equals","multiplying equals","factoring"], "The operation called completing the square rewrites a quadratic expression by forming a squared binomial and accounting for the constant difference."),
+  ]),
+];

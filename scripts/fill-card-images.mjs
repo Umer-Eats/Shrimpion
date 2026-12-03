@@ -16,6 +16,7 @@ const fileInfo = { ...read(cache, 'fileinfo'), ...read(cache, 'lead-files-v1') }
 const overrides = read(new URL('./', import.meta.url), 'card-image-overrides');
 const captions = read(new URL('./', import.meta.url), 'card-image-captions');
 const offline = process.argv.includes('--offline');
+const decemberOnly = process.argv.includes('--december-rewrites');
 const api = 'https://en.wikipedia.org/w/api.php';
 
 function chunks(list, width) {
@@ -108,6 +109,13 @@ function add(topic, fact, family = false) {
   const addTitle = (text, direct = true) => {
     if (text && text.length < 160 && !candidates.some(entry => entry.title === text)) candidates.push({ title: text, direct });
   };
+  if (topic.id?.startsWith('dec-rewrite-tea-')) {
+    const style = topic.name.split(' · ').at(-1);
+    if (style === 'Raw Pu’er' || style === 'Ripe Pu’er') addTitle("Pu'er tea", false);
+    else if (style === 'Silver Needle') addTitle('Baihao Yinzhen');
+    else if (style === 'White Peony') addTitle('Bai Mudan');
+    else addTitle(style);
+  }
   for (const title of anchors[topic.key] || []) addTitle(title, false);
   const city = fact.q.match(/contains (?:the city of )?(.+?)(?: in (.+?))?\?$/);
   if (city) {
@@ -133,10 +141,12 @@ function add(topic, fact, family = false) {
   byCategory[topic.cat].push({ candidates, fact, topic });
 }
 for (const topic of Object.values(TOPIC_BY_KEY)) {
-  const family = /^ja[a-z]/.test(topic.id) && !['jaderites', 'jaders'].includes(topic.id);
+  const rewrite = topic.id.startsWith('dec-rewrite-');
+  if (decemberOnly && !rewrite) continue;
+  const family = rewrite || (/^ja[a-z]/.test(topic.id) && !['jaderites', 'jaders'].includes(topic.id));
   for (const fact of topic.facts) add(topic, fact, family);
 }
-for (const [date, lesson] of Object.entries(PROMPT_STUDY)) {
+for (const [date, lesson] of decemberOnly ? [] : Object.entries(PROMPT_STUDY)) {
   const topic = { cat: lesson.category, name: lesson.title };
   lesson.cards.forEach((card, i) => add(topic, { id: `study.${date}.${i + 1}`, q: card.question, a: card.answer, f: card.sentence }, true));
 }
@@ -243,7 +253,8 @@ function record(row, legacy) {
 let total = 0;
 for (const [category, rows] of plans) {
   const legacy = read(out, category);
-  const entries = {};
+  const previous = decemberOnly ? read(out, 'subjects-' + category) : {};
+  const entries = Object.fromEntries(Object.entries(previous.cards ?? {}).map(([id, index]) => [id, previous.pictures[index]]));
   for (const row of rows) {
     const value = record(row, legacy);
     if (value) entries[row.fact.id] = value;
@@ -266,7 +277,8 @@ for (const [category, rows] of plans) {
     cards[id] = positions.get(key);
   }
   write(out, 'subjects-' + category, { cards, pictures });
-  total += Object.keys(entries).length;
-  console.log(category + ':', Object.keys(entries).length + '/' + rows.length, 'sourced pictures');
+  const covered = rows.filter(({ fact }) => entries[fact.id]).length;
+  total += covered;
+  console.log(category + ':', covered + '/' + rows.length, 'sourced pictures');
 }
 console.log(total + '/' + topics.length, 'cards with a sourced picture');

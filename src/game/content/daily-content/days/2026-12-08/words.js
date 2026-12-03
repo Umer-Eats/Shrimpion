@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-08-1", "A–H · Plants · 12", [
+    F("Which noun means West Indian shrub or small tree having leathery saponaceous leaves and extremely hard wood?", "barbasco", ["bark","bartonia","basidiocarp"], "The noun barbasco means West Indian shrub or small tree having leathery saponaceous leaves and extremely hard wood."),
+    F("Which noun means tough protective covering of the woody stems and roots of trees and other woody plants?", "bark", ["barbasco","bartonia","basidiocarp"], "The noun bark means tough protective covering of the woody stems and roots of trees and other woody plants."),
+    F("Which noun means annual grown especially for its fragrant golden nocturnal flowers?", "bartonia", ["barbasco","bark","basidiocarp"], "The noun bartonia means annual grown especially for its fragrant golden nocturnal flowers."),
+    F("Which noun means the fruiting body of a basidiomycete which bears its spores on special cells?", "basidiocarp", ["barbasco","bark","bartonia"], "The noun basidiocarp means the fruiting body of a basidiomycete which bears its spores on special cells."),
+    F("Which noun means a lichen in which the fungus component is a basidiomycete?", "basidiolichen", ["barbasco","bark","bartonia"], "The noun basidiolichen means a lichen in which the fungus component is a basidiomycete."),
+    F("Which noun means any of various fungi of the subdivision Basidiomycota?", "basidiomycete", ["barbasco","bark","bartonia"], "The noun basidiomycete means any of various fungi of the subdivision Basidiomycota."),
+  ]),
+  T("dec-rewrite-12-08-2", "A–H · Animals · 15", [
+    F("Which noun means huge herbivorous dinosaur of Cretaceous found in Argentina?", "argentinosaur", ["arista","armadillo","armyworm"], "The noun argentinosaur means huge herbivorous dinosaur of Cretaceous found in Argentina."),
+    F("Which noun means bristlelike process near the tip of the antenna of certain flies?", "arista", ["argentinosaur","armadillo","armyworm"], "The noun arista means bristlelike process near the tip of the antenna of certain flies."),
+    F("Which noun means burrowing chiefly nocturnal mammal with body covered with strong horny plates?", "armadillo", ["argentinosaur","arista","armyworm"], "The noun armadillo means burrowing chiefly nocturnal mammal with body covered with strong horny plates."),
+    F("Which noun means noctuid moth larvae that travel in multitudes destroying especially grass and grain?", "armyworm", ["argentinosaur","arista","armadillo"], "The noun armyworm means noctuid moth larvae that travel in multitudes destroying especially grass and grain."),
+    F("Which noun means invertebrate having jointed limbs and a segmented body with an exoskeleton made of chitin?", "arthropod", ["argentinosaur","arista","armadillo"], "The noun arthropod means invertebrate having jointed limbs and a segmented body with an exoskeleton made of chitin."),
+    F("Which noun means placental mammal having hooves with an even number of functional toes on each foot?", "artiodactyl", ["argentinosaur","arista","armadillo"], "The noun artiodactyl means placental mammal having hooves with an even number of functional toes on each foot."),
+  ]),
+  T("dec-rewrite-12-08-3", "A–H · Groups · 8", [
+    F("Which noun means an army unit usually consisting of a headquarters and three or more companies?", "battalion", ["battery","beanfeast","benelux"], "The noun battalion means an army unit usually consisting of a headquarters and three or more companies."),
+    F("Which noun means group of guns or missile launchers operated together at one place?", "battery", ["battalion","beanfeast","benelux"], "The noun battery means group of guns or missile launchers operated together at one place."),
+    F("Which noun means an annual dinner party given by an employer for the employees?", "beanfeast", ["battalion","battery","benelux"], "The noun beanfeast means an annual dinner party given by an employer for the employees."),
+    F("Which noun means a customs union comprising Belgium and Netherlands and Luxembourg?", "benelux", ["battalion","battery","beanfeast"], "The noun benelux means a customs union comprising Belgium and Netherlands and Luxembourg."),
+    F("Which noun means a large gathering of people of a particular type?", "bevy", ["battalion","battery","beanfeast"], "The noun bevy means a large gathering of people of a particular type."),
+    F("Which noun means a collection of books?", "bibliotheca", ["battalion","battery","beanfeast"], "The noun bibliotheca means a collection of books."),
+  ]),
+  T("dec-rewrite-12-08-4", "A–H · Objects and Tools · 10", [
+    F("Which noun means an airfield without normal airport facilities?", "airstrip", ["alcazar","alcove","alehouse"], "The noun airstrip means an airfield without normal airport facilities."),
+    F("Which noun means any of various Spanish fortresses or palaces built by the Moors?", "alcazar", ["airstrip","alcove","alehouse"], "The noun alcazar means any of various Spanish fortresses or palaces built by the Moors."),
+    F("Which noun means a small recess opening off a larger room?", "alcove", ["airstrip","alcazar","alehouse"], "The noun alcove means a small recess opening off a larger room."),
+    F("Which noun means a tavern where ale is sold?", "alehouse", ["airstrip","alcazar","alcove"], "The noun alehouse means a tavern where ale is sold."),
+    F("Which noun means device for measuring pain caused by pressure?", "algometer", ["airstrip","alcazar","alcove"], "The noun algometer means device for measuring pain caused by pressure."),
+    F("Which noun means remedy that alleviates pain without curing?", "alleviant", ["airstrip","alcazar","alcove"], "The noun alleviant means remedy that alleviates pain without curing."),
+  ]),
+  T("dec-rewrite-12-08-5", "A–H · Sizes and Quantities · 8", [
+    F("Which noun means the quantity that a car will hold?", "carful", ["cartload","cartonful","cedi"], "The noun carful means the quantity that a car will hold."),
+    F("Which noun means the quantity that a cart holds?", "cartload", ["carful","cartonful","caseful"], "The noun cartload means the quantity that a cart holds."),
+    F("Which noun means the quantity contained in a carton?", "cartonful", ["carful","cartload","caseful"], "The noun cartonful means the quantity contained in a carton."),
+    F("Which noun means the quantity contained in a case?", "caseful", ["cartload","cartonful","cedi"], "The noun caseful means the quantity contained in a case."),
+    F("Which noun means the quantity a cask will hold?", "caskful", ["cartload","cartonful","cedi"], "The noun caskful means the quantity a cask will hold."),
+    F("Which noun means the basic unit of money in Ghana?", "cedi", ["carful","cartload","cartonful"], "The noun cedi means the basic unit of money in Ghana."),
+  ]),
+  T("dec-rewrite-12-08-6", "A–H · Acts and Activities · 10", [
+    F("Which noun means a festivity in ancient Greece at which competitors contended for prizes?", "agon", ["agribusiness","aikido","airdrop"], "The noun agon means a festivity in ancient Greece at which competitors contended for prizes."),
+    F("Which noun means a large-scale farming enterprise?", "agribusiness", ["agon","aikido","airdrop"], "The noun agribusiness means a large-scale farming enterprise."),
+    F("Which noun means a Japanese martial art employing principles similar to judo?", "aikido", ["agon","agribusiness","airdrop"], "The noun aikido means a Japanese martial art employing principles similar to judo."),
+    F("Which noun means delivery of supplies or equipment or personnel by dropping them by parachute from an aircraft?", "airdrop", ["agon","agribusiness","aikido"], "The noun airdrop means delivery of supplies or equipment or personnel by dropping them by parachute from an aircraft."),
+    F("Which noun means measuring sensitivity to pain or pressure?", "algometry", ["agon","agribusiness","aikido"], "The noun algometry means measuring sensitivity to pain or pressure."),
+    F("Which noun means volumetric analysis using standard solutions of alkali to measure the amount of acid present?", "alkalimetry", ["agon","agribusiness","aikido"], "The noun alkalimetry means volumetric analysis using standard solutions of alkali to measure the amount of acid present."),
+  ]),
+  T("dec-rewrite-12-08-7", "A–H · States and Conditions · 14", [
+    F("Which noun means the condition of living or the state of being alive?", "aliveness", ["alkaptonuria","alliance","allopatry"], "The noun aliveness means the condition of living or the state of being alive."),
+    F("Which noun means a rare recessive metabolic anomaly marked by ochronosis and the presence of alkapton in the urine?", "alkaptonuria", ["aliveness","alliance","allopatry"], "The noun alkaptonuria means a rare recessive metabolic anomaly marked by ochronosis and the presence of alkapton in the urine."),
+    F("Which noun means the state of being allied or confederated?", "alliance", ["aliveness","alkaptonuria","allopatry"], "The noun alliance means the state of being allied or confederated."),
+    F("Which noun means the occurrence of related organisms in separate geographical areas with no overlap?", "allopatry", ["aliveness","alkaptonuria","alliance"], "The noun allopatry means the occurrence of related organisms in separate geographical areas with no overlap."),
+    F("Which noun means informal terms for nakedness?", "altogether", ["aliveness","alkaptonuria","alliance"], "The noun altogether means informal terms for nakedness."),
+    F("Which noun means a particular environment or surrounding influence?", "ambiance", ["aliveness","alkaptonuria","allopatry"], "The noun ambiance means a particular environment or surrounding influence."),
+  ]),
+];

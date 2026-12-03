@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-21-1", "A–H · Plants · 36", [
+    F("Which noun means parenchyma whose cells contain chloroplasts?", "chlorenchyma", ["chromoplast","chufa","cilantro"], "The noun chlorenchyma means parenchyma whose cells contain chloroplasts."),
+    F("Which noun means plastid containing pigments other than chlorophyll usually yellow or orange carotenoids?", "chromoplast", ["chlorenchyma","chufa","cilantro"], "The noun chromoplast means plastid containing pigments other than chlorophyll usually yellow or orange carotenoids."),
+    F("Which noun means European sedge having small edible nutlike tubers?", "chufa", ["chlorenchyma","chromoplast","cilantro"], "The noun chufa means European sedge having small edible nutlike tubers."),
+    F("Which noun means Old World herb with aromatic leaves and seed resembling parsley?", "cilantro", ["chlorenchyma","chromoplast","chufa"], "The noun cilantro means Old World herb with aromatic leaves and seed resembling parsley."),
+    F("Which noun means herb of Canary Islands widely cultivated for its blue or purple or red or variegated daisylike flowers?", "cineraria", ["chlorenchyma","chromoplast","chufa"], "The noun cineraria means herb of Canary Islands widely cultivated for its blue or purple or red or variegated daisylike flowers."),
+    F("Which noun means aromatic bark used as a spice?", "cinnamon", ["chlorenchyma","chromoplast","chufa"], "The noun cinnamon means aromatic bark used as a spice."),
+  ]),
+  T("dec-rewrite-12-21-2", "A–H · Animals · 38", [
+    F("Which noun means shrikes that impale their prey on thorns?", "butcherbird", ["buteonine","butterfly","buzzard"], "The noun butcherbird means shrikes that impale their prey on thorns."),
+    F("Which noun means any hawk of the genus Buteo?", "buteonine", ["butcherbird","butterfly","buzzard"], "The noun buteonine means any hawk of the genus Buteo."),
+    F("Which noun means diurnal insect typically having a slender body with knobbed antennae and broad colorful wings?", "butterfly", ["butcherbird","buteonine","buzzard"], "The noun butterfly means diurnal insect typically having a slender body with knobbed antennae and broad colorful wings."),
+    F("Which noun means a New World vulture that is common in South America and Central America and the southern United States?", "buzzard", ["butcherbird","buteonine","butterfly"], "The noun buzzard means a New World vulture that is common in South America and Central America and the southern United States."),
+    F("Which noun means unwanted marine creatures that are caught in the nets while fishing for another species?", "bycatch", ["butcherbird","buteonine","butterfly"], "The noun bycatch means unwanted marine creatures that are caught in the nets while fishing for another species."),
+    F("Which noun means tuft of strong filaments by which e.g. a mussel makes itself fast to a fixed surface?", "byssus", ["butcherbird","buteonine","butterfly"], "The noun byssus means tuft of strong filaments by which e.g. a mussel makes itself fast to a fixed surface."),
+  ]),
+  T("dec-rewrite-12-21-3", "A–H · Groups · 31", [
+    F("Which noun means the lower house of the parliament of the Irish Republic?", "dail", ["damned","data","dead"], "The noun dail means the lower house of the parliament of the Irish Republic."),
+    F("Which noun means people who are condemned to eternal punishment?", "damned", ["dail","data","dead"], "The noun damned means people who are condemned to eternal punishment."),
+    F("Which noun means a collection of facts from which conclusions may be drawn?", "data", ["dail","damned","dead"], "The noun data means a collection of facts from which conclusions may be drawn."),
+    F("Which noun means people who are no longer living?", "dead", ["dail","damned","data"], "The noun dead means people who are no longer living."),
+    F("Which noun means people who have severe hearing impairments?", "deaf", ["dail","damned","data"], "The noun deaf means people who have severe hearing impairments."),
+    F("Which noun means a school of architecture based on the philosophical theory of deconstruction?", "deconstructivism", ["dail","damned","data"], "The noun deconstructivism means a school of architecture based on the philosophical theory of deconstruction."),
+  ]),
+  T("dec-rewrite-12-21-4", "A–H · Objects and Tools · 31", [
+    F("Which noun means a shelter from danger or hardship?", "asylum", ["atelier","atmometer","atmoradiograph"], "The noun asylum means a shelter from danger or hardship."),
+    F("Which noun means a studio especially for an artist or designer?", "atelier", ["asylum","atmometer","atmoradiograph"], "The noun atelier means a studio especially for an artist or designer."),
+    F("Which noun means an instrument that measures rate of evaporation of water?", "atmometer", ["asylum","atelier","atmoradiograph"], "The noun atmometer means an instrument that measures rate of evaporation of water."),
+    F("Which noun means a device which measures the frequency of occurrence of atmospherics?", "atmoradiograph", ["asylum","atelier","atmometer"], "The noun atmoradiograph means a device which measures the frequency of occurrence of atmospherics."),
+    F("Which noun means an electrical device for attenuating the strength of an electrical signal?", "attenuator", ["asylum","atelier","atmometer"], "The noun attenuator means an electrical device for attenuating the strength of an electrical signal."),
+    F("Which noun means clothing of a distinctive style or for a particular occasion?", "attire", ["asylum","atelier","atmometer"], "The noun attire means clothing of a distinctive style or for a particular occasion."),
+  ]),
+  T("dec-rewrite-12-21-5", "A–H · Acts and Activities · 37", [
+    F("Which noun means the production of living organisms from other living organisms?", "biogeny", ["biologism","bioterrorism","birdnesting"], "The noun biogeny means the production of living organisms from other living organisms."),
+    F("Which noun means use of biological principles in explaining human especially social behavior?", "biologism", ["biogeny","bioterrorism","birdnesting"], "The noun biologism means use of biological principles in explaining human especially social behavior."),
+    F("Which noun means terrorism using the weapons of biological warfare?", "bioterrorism", ["biogeny","biologism","birdnesting"], "The noun bioterrorism means terrorism using the weapons of biological warfare."),
+    F("Which noun means hunting for birds' nests to get the eggs?", "birdnesting", ["biogeny","biologism","bioterrorism"], "The noun birdnesting means hunting for birds' nests to get the eggs."),
+    F("Which noun means dividing into two equal parts?", "bisection", ["biogeny","biologism","bioterrorism"], "The noun bisection means dividing into two equal parts."),
+    F("Which noun means the office and dignity of a bishop?", "bishopry", ["biogeny","biologism","bioterrorism"], "The noun bishopry means the office and dignity of a bishop."),
+  ]),
+  T("dec-rewrite-12-21-6", "A–H · States and Conditions · 49", [
+    F("Which noun means the state of being imprisoned?", "captivity", ["carcinosarcoma","cardiomegaly","cardiopathy"], "The noun captivity means the state of being imprisoned."),
+    F("Which noun means a malignant neoplasm composed of carcinoma and sarcoma extensively intermixed?", "carcinosarcoma", ["captivity","cardiomegaly","cardiopathy"], "The noun carcinosarcoma means a malignant neoplasm composed of carcinoma and sarcoma extensively intermixed."),
+    F("Which noun means an abnormal enlargement of the heart?", "cardiomegaly", ["captivity","carcinosarcoma","cardiopathy"], "The noun cardiomegaly means an abnormal enlargement of the heart."),
+    F("Which noun means a disease of the heart?", "cardiopathy", ["captivity","carcinosarcoma","cardiomegaly"], "The noun cardiopathy means a disease of the heart."),
+    F("Which noun means inflammation of the heart?", "carditis", ["captivity","carcinosarcoma","cardiomegaly"], "The noun carditis means inflammation of the heart."),
+    F("Which noun means social status or position conferred by a system based on class?", "caste", ["captivity","carcinosarcoma","cardiomegaly"], "The noun caste means social status or position conferred by a system based on class."),
+  ]),
+  T("dec-rewrite-12-21-7", "A–H · Feelings · 17", [
+    F("Which noun means feelings of ardent love?", "devotion", ["diffidence","disaffection","disappointment"], "The noun devotion means feelings of ardent love."),
+    F("Which noun means lack of self-confidence?", "diffidence", ["devotion","disaffection","disappointment"], "The noun diffidence means lack of self-confidence."),
+    F("Which noun means the feeling of being alienated from other people?", "disaffection", ["devotion","diffidence","disappointment"], "The noun disaffection means the feeling of being alienated from other people."),
+    F("Which noun means a feeling of dissatisfaction that results when your expectations are not realized?", "disappointment", ["devotion","diffidence","disaffection"], "The noun disappointment means a feeling of dissatisfaction that results when your expectations are not realized."),
+    F("Which noun means a feeling of disliking something or what someone is doing?", "disapproval", ["devotion","diffidence","disaffection"], "The noun disapproval means a feeling of disliking something or what someone is doing."),
+    F("Which noun means a feeling of embarrassment that leaves you confused?", "discombobulation", ["devotion","diffidence","disaffection"], "The noun discombobulation means a feeling of embarrassment that leaves you confused."),
+  ]),
+];

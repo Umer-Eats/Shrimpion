@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-06-1", "Best Picture Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Best Picture at the 2012 ceremony?", "The Artist", ["The King's Speech","The Hurt Locker","Slumdog Millionaire"], "The film The Artist won the Oscar for Best Picture at the 2012 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2011 ceremony?", "The King's Speech", ["The Artist","The Hurt Locker","Slumdog Millionaire"], "The film The King's Speech won the Oscar for Best Picture at the 2011 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2010 ceremony?", "The Hurt Locker", ["The Artist","The King's Speech","Slumdog Millionaire"], "The film The Hurt Locker won the Oscar for Best Picture at the 2010 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2009 ceremony?", "Slumdog Millionaire", ["The Artist","The King's Speech","The Hurt Locker"], "The film Slumdog Millionaire won the Oscar for Best Picture at the 2009 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2008 ceremony?", "No Country for Old Men", ["The Artist","The King's Speech","The Hurt Locker"], "The film No Country for Old Men won the Oscar for Best Picture at the 2008 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 2007 ceremony?", "The Departed", ["The Artist","The King's Speech","The Hurt Locker"], "The film The Departed won the Oscar for Best Picture at the 2007 ceremony."),
+  ]),
+  T("dec-rewrite-12-06-2", "Music (Original Score) Oscars · 2000–2019", [
+    F("Which film won the Oscar for Music (Original Score) at the 2019 ceremony?", "Black Panther", ["The Shape of Water","La La Land","The Hateful Eight"], "The film Black Panther won the Oscar for Music (Original Score) at the 2019 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 2018 ceremony?", "The Shape of Water", ["Black Panther","La La Land","The Hateful Eight"], "The film The Shape of Water won the Oscar for Music (Original Score) at the 2018 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 2017 ceremony?", "La La Land", ["Black Panther","The Shape of Water","The Hateful Eight"], "The film La La Land won the Oscar for Music (Original Score) at the 2017 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 2016 ceremony?", "The Hateful Eight", ["Black Panther","The Shape of Water","La La Land"], "The film The Hateful Eight won the Oscar for Music (Original Score) at the 2016 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 2015 ceremony?", "The Grand Budapest Hotel", ["Black Panther","The Shape of Water","La La Land"], "The film The Grand Budapest Hotel won the Oscar for Music (Original Score) at the 2015 ceremony."),
+    F("Which film won the Oscar for Music (Original Score) at the 2014 ceremony?", "Gravity", ["Black Panther","The Shape of Water","La La Land"], "The film Gravity won the Oscar for Music (Original Score) at the 2014 ceremony."),
+  ]),
+  T("dec-rewrite-12-06-3", "Makeup and Hairstyling Oscars · 2000–2019", [
+    F("Which film won the Oscar for Makeup and Hairstyling at the 2019 ceremony?", "Vice", ["Darkest Hour","Suicide Squad","Mad Max: Fury Road"], "The film Vice won the Oscar for Makeup and Hairstyling at the 2019 ceremony."),
+    F("Which film won the Oscar for Makeup and Hairstyling at the 2018 ceremony?", "Darkest Hour", ["Vice","Suicide Squad","Mad Max: Fury Road"], "The film Darkest Hour won the Oscar for Makeup and Hairstyling at the 2018 ceremony."),
+    F("Which film won the Oscar for Makeup and Hairstyling at the 2017 ceremony?", "Suicide Squad", ["Vice","Darkest Hour","Mad Max: Fury Road"], "The film Suicide Squad won the Oscar for Makeup and Hairstyling at the 2017 ceremony."),
+    F("Which film won the Oscar for Makeup and Hairstyling at the 2016 ceremony?", "Mad Max: Fury Road", ["Vice","Darkest Hour","Suicide Squad"], "The film Mad Max: Fury Road won the Oscar for Makeup and Hairstyling at the 2016 ceremony."),
+    F("Which film won the Oscar for Makeup and Hairstyling at the 2015 ceremony?", "The Grand Budapest Hotel", ["Vice","Darkest Hour","Suicide Squad"], "The film The Grand Budapest Hotel won the Oscar for Makeup and Hairstyling at the 2015 ceremony."),
+    F("Which film won the Oscar for Makeup and Hairstyling at the 2014 ceremony?", "Dallas Buyers Club", ["Vice","Darkest Hour","Suicide Squad"], "The film Dallas Buyers Club won the Oscar for Makeup and Hairstyling at the 2014 ceremony."),
+  ]),
+  T("dec-rewrite-12-06-4", "Foreign Language Film Oscars · 2000–2019", [
+    F("Which film won the Oscar for Foreign Language Film at the 2019 ceremony?", "Mexico", ["Chile","The Salesman","Son of Saul"], "The film Mexico won the Oscar for Foreign Language Film at the 2019 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2018 ceremony?", "Chile", ["Mexico","The Salesman","Son of Saul"], "The film Chile won the Oscar for Foreign Language Film at the 2018 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2017 ceremony?", "The Salesman", ["Mexico","Chile","Son of Saul"], "The film The Salesman won the Oscar for Foreign Language Film at the 2017 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2016 ceremony?", "Son of Saul", ["Mexico","Chile","The Salesman"], "The film Son of Saul won the Oscar for Foreign Language Film at the 2016 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2015 ceremony?", "Ida", ["Mexico","Chile","The Salesman"], "The film Ida won the Oscar for Foreign Language Film at the 2015 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2014 ceremony?", "The Great Beauty", ["Mexico","Chile","The Salesman"], "The film The Great Beauty won the Oscar for Foreign Language Film at the 2014 ceremony."),
+  ]),
+  T("dec-rewrite-12-06-5", "Film Editing Oscars · 2000–2019", [
+    F("Which film won the Oscar for Film Editing at the 2019 ceremony?", "Bohemian Rhapsody", ["Dunkirk","Hacksaw Ridge","Mad Max: Fury Road"], "The film Bohemian Rhapsody won the Oscar for Film Editing at the 2019 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2018 ceremony?", "Dunkirk", ["Bohemian Rhapsody","Hacksaw Ridge","Mad Max: Fury Road"], "The film Dunkirk won the Oscar for Film Editing at the 2018 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2017 ceremony?", "Hacksaw Ridge", ["Bohemian Rhapsody","Dunkirk","Mad Max: Fury Road"], "The film Hacksaw Ridge won the Oscar for Film Editing at the 2017 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2016 ceremony?", "Mad Max: Fury Road", ["Bohemian Rhapsody","Dunkirk","Hacksaw Ridge"], "The film Mad Max: Fury Road won the Oscar for Film Editing at the 2016 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2015 ceremony?", "Whiplash", ["Bohemian Rhapsody","Dunkirk","Hacksaw Ridge"], "The film Whiplash won the Oscar for Film Editing at the 2015 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2014 ceremony?", "Gravity", ["Bohemian Rhapsody","Dunkirk","Hacksaw Ridge"], "The film Gravity won the Oscar for Film Editing at the 2014 ceremony."),
+  ]),
+  T("dec-rewrite-12-06-6", "Documentary (Short Subject) Oscars · 2000–2019", [
+    F("Which film won the Oscar for Documentary (Short Subject) at the 2019 ceremony?", "Period. End of Sentence.", ["The White Helmets","Inocente","Saving Face"], "The film Period. End of Sentence. won the Oscar for Documentary (Short Subject) at the 2019 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 2017 ceremony?", "The White Helmets", ["Period. End of Sentence.","Inocente","Saving Face"], "The film The White Helmets won the Oscar for Documentary (Short Subject) at the 2017 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 2013 ceremony?", "Inocente", ["Period. End of Sentence.","The White Helmets","Saving Face"], "The film Inocente won the Oscar for Documentary (Short Subject) at the 2013 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 2012 ceremony?", "Saving Face", ["Period. End of Sentence.","The White Helmets","Inocente"], "The film Saving Face won the Oscar for Documentary (Short Subject) at the 2012 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 2011 ceremony?", "Strangers No More", ["Period. End of Sentence.","The White Helmets","Inocente"], "The film Strangers No More won the Oscar for Documentary (Short Subject) at the 2011 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 2010 ceremony?", "Music by Prudence", ["Period. End of Sentence.","The White Helmets","Inocente"], "The film Music by Prudence won the Oscar for Documentary (Short Subject) at the 2010 ceremony."),
+  ]),
+  T("dec-rewrite-12-06-7", "Documentary (Feature) Oscars · 2000–2019", [
+    F("Which film won the Oscar for Documentary (Feature) at the 2019 ceremony?", "Free Solo", ["Icarus","O.J.: Made in America","Amy"], "The film Free Solo won the Oscar for Documentary (Feature) at the 2019 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2018 ceremony?", "Icarus", ["Free Solo","O.J.: Made in America","Amy"], "The film Icarus won the Oscar for Documentary (Feature) at the 2018 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2017 ceremony?", "O.J.: Made in America", ["Free Solo","Icarus","Amy"], "The film O.J.: Made in America won the Oscar for Documentary (Feature) at the 2017 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2016 ceremony?", "Amy", ["Free Solo","Icarus","O.J.: Made in America"], "The film Amy won the Oscar for Documentary (Feature) at the 2016 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2015 ceremony?", "CitizenFour", ["Free Solo","Icarus","O.J.: Made in America"], "The film CitizenFour won the Oscar for Documentary (Feature) at the 2015 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2014 ceremony?", "20 Feet from Stardom", ["Free Solo","Icarus","O.J.: Made in America"], "The film 20 Feet from Stardom won the Oscar for Documentary (Feature) at the 2014 ceremony."),
+  ]),
+];

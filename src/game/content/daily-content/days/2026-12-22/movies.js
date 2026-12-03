@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-22-1", "Directing Oscars · 1960–1979 · 3", [
+    F("Which film won the Oscar for Directing at the 1966 ceremony?", "The Sound of Music", ["My Fair Lady","Tom Jones","Lawrence of Arabia"], "The film The Sound of Music won the Oscar for Directing at the 1966 ceremony."),
+    F("Which film won the Oscar for Directing at the 1965 ceremony?", "My Fair Lady", ["The Sound of Music","Tom Jones","Lawrence of Arabia"], "The film My Fair Lady won the Oscar for Directing at the 1965 ceremony."),
+    F("Which film won the Oscar for Directing at the 1964 ceremony?", "Tom Jones", ["The Sound of Music","My Fair Lady","Lawrence of Arabia"], "The film Tom Jones won the Oscar for Directing at the 1964 ceremony."),
+    F("Which film won the Oscar for Directing at the 1963 ceremony?", "Lawrence of Arabia", ["The Sound of Music","My Fair Lady","Tom Jones"], "The film Lawrence of Arabia won the Oscar for Directing at the 1963 ceremony."),
+    F("Which film won the Oscar for Directing at the 1962 ceremony?", "West Side Story", ["The Sound of Music","My Fair Lady","Tom Jones"], "The film West Side Story won the Oscar for Directing at the 1962 ceremony."),
+    F("Which film won the Oscar for Directing at the 1961 ceremony?", "The Apartment", ["The Sound of Music","My Fair Lady","Tom Jones"], "The film The Apartment won the Oscar for Directing at the 1961 ceremony."),
+  ]),
+  T("dec-rewrite-12-22-2", "Art Direction Oscars · 1960–1979 · 2", [
+    F("Which film won the Oscar for Art Direction at the 1973 ceremony?", "Cabaret", ["Nicholas and Alexandra","Patton","Hello, Dolly!"], "The film Cabaret won the Oscar for Art Direction at the 1973 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1972 ceremony?", "Nicholas and Alexandra", ["Cabaret","Patton","Hello, Dolly!"], "The film Nicholas and Alexandra won the Oscar for Art Direction at the 1972 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1971 ceremony?", "Patton", ["Cabaret","Nicholas and Alexandra","Hello, Dolly!"], "The film Patton won the Oscar for Art Direction at the 1971 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1970 ceremony?", "Hello, Dolly!", ["Cabaret","Nicholas and Alexandra","Patton"], "The film Hello, Dolly! won the Oscar for Art Direction at the 1970 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1969 ceremony?", "Oliver!", ["Cabaret","Nicholas and Alexandra","Patton"], "The film Oliver! won the Oscar for Art Direction at the 1969 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1968 ceremony?", "Camelot", ["Cabaret","Nicholas and Alexandra","Patton"], "The film Camelot won the Oscar for Art Direction at the 1968 ceremony."),
+  ]),
+  T("dec-rewrite-12-22-3", "Actress in a Supporting Role Oscars · 1960–1979 · 2", [
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1972 ceremony?", "The Last Picture Show", ["Airport","Cactus Flower","Rosemary's Baby"], "The film The Last Picture Show won the Oscar for Actress in a Supporting Role at the 1972 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1971 ceremony?", "Airport", ["The Last Picture Show","Cactus Flower","Rosemary's Baby"], "The film Airport won the Oscar for Actress in a Supporting Role at the 1971 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1970 ceremony?", "Cactus Flower", ["The Last Picture Show","Airport","Rosemary's Baby"], "The film Cactus Flower won the Oscar for Actress in a Supporting Role at the 1970 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1969 ceremony?", "Rosemary's Baby", ["The Last Picture Show","Airport","Cactus Flower"], "The film Rosemary's Baby won the Oscar for Actress in a Supporting Role at the 1969 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1968 ceremony?", "Bonnie and Clyde", ["The Last Picture Show","Airport","Cactus Flower"], "The film Bonnie and Clyde won the Oscar for Actress in a Supporting Role at the 1968 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1966 ceremony?", "A Patch of Blue", ["The Last Picture Show","Airport","Cactus Flower"], "The film A Patch of Blue won the Oscar for Actress in a Supporting Role at the 1966 ceremony."),
+  ]),
+  T("dec-rewrite-12-22-4", "Actor in a Supporting Role Oscars · 1960–1979 · 2", [
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1973 ceremony?", "Cabaret", ["The Last Picture Show","Ryan's Daughter","The Subject Was Roses"], "The film Cabaret won the Oscar for Actor in a Supporting Role at the 1973 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1972 ceremony?", "The Last Picture Show", ["Cabaret","Ryan's Daughter","The Subject Was Roses"], "The film The Last Picture Show won the Oscar for Actor in a Supporting Role at the 1972 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1971 ceremony?", "Ryan's Daughter", ["Cabaret","The Last Picture Show","The Subject Was Roses"], "The film Ryan's Daughter won the Oscar for Actor in a Supporting Role at the 1971 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1969 ceremony?", "The Subject Was Roses", ["Cabaret","The Last Picture Show","Ryan's Daughter"], "The film The Subject Was Roses won the Oscar for Actor in a Supporting Role at the 1969 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1968 ceremony?", "Cool Hand Luke", ["Cabaret","The Last Picture Show","Ryan's Daughter"], "The film Cool Hand Luke won the Oscar for Actor in a Supporting Role at the 1968 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1967 ceremony?", "The Fortune Cookie", ["Cabaret","The Last Picture Show","Ryan's Daughter"], "The film The Fortune Cookie won the Oscar for Actor in a Supporting Role at the 1967 ceremony."),
+  ]),
+  T("dec-rewrite-12-22-5", "Writing (Screenplay—based on material from another medium) Oscars · 1960–1979 · 2", [
+    F("Which film won the Oscar for Writing (Screenplay—based on material from another medium) at the 1970 ceremony?", "Midnight Cowboy", ["The Lion in Winter","In the Heat of the Night","A Man for All Seasons"], "The film Midnight Cowboy won the Oscar for Writing (Screenplay—based on material from another medium) at the 1970 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay—based on material from another medium) at the 1969 ceremony?", "The Lion in Winter", ["Midnight Cowboy","In the Heat of the Night","A Man for All Seasons"], "The film The Lion in Winter won the Oscar for Writing (Screenplay—based on material from another medium) at the 1969 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay—based on material from another medium) at the 1968 ceremony?", "In the Heat of the Night", ["Midnight Cowboy","The Lion in Winter","A Man for All Seasons"], "The film In the Heat of the Night won the Oscar for Writing (Screenplay—based on material from another medium) at the 1968 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay—based on material from another medium) at the 1967 ceremony?", "A Man for All Seasons", ["Midnight Cowboy","The Lion in Winter","In the Heat of the Night"], "The film A Man for All Seasons won the Oscar for Writing (Screenplay—based on material from another medium) at the 1967 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay—based on material from another medium) at the 1966 ceremony?", "Doctor Zhivago", ["Midnight Cowboy","The Lion in Winter","In the Heat of the Night"], "The film Doctor Zhivago won the Oscar for Writing (Screenplay—based on material from another medium) at the 1966 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay—based on material from another medium) at the 1965 ceremony?", "Becket", ["Midnight Cowboy","The Lion in Winter","In the Heat of the Night"], "The film Becket won the Oscar for Writing (Screenplay—based on material from another medium) at the 1965 ceremony."),
+  ]),
+  T("dec-rewrite-12-22-6", "Foreign Language Film Oscars · 1960–1979", [
+    F("Which film won the Oscar for Foreign Language Film at the 1978 ceremony?", "Madame Rosa", ["Black and White in Color","Dersu Uzala","Amarcord"], "The film Madame Rosa won the Oscar for Foreign Language Film at the 1978 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1977 ceremony?", "Black and White in Color", ["Madame Rosa","Dersu Uzala","Amarcord"], "The film Black and White in Color won the Oscar for Foreign Language Film at the 1977 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1976 ceremony?", "Dersu Uzala", ["Madame Rosa","Black and White in Color","Amarcord"], "The film Dersu Uzala won the Oscar for Foreign Language Film at the 1976 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1975 ceremony?", "Amarcord", ["Madame Rosa","Black and White in Color","Dersu Uzala"], "The film Amarcord won the Oscar for Foreign Language Film at the 1975 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1974 ceremony?", "Day for Night", ["Madame Rosa","Black and White in Color","Dersu Uzala"], "The film Day for Night won the Oscar for Foreign Language Film at the 1974 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1969 ceremony?", "War and Peace", ["Madame Rosa","Black and White in Color","Dersu Uzala"], "The film War and Peace won the Oscar for Foreign Language Film at the 1969 ceremony."),
+  ]),
+  T("dec-rewrite-12-22-7", "Documentary (Short Subject) Oscars · 1960–1979", [
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1978 ceremony?", "Gravity Is My Enemy", ["Number Our Days","The End of the Game","Don't"], "The film Gravity Is My Enemy won the Oscar for Documentary (Short Subject) at the 1978 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1977 ceremony?", "Number Our Days", ["Gravity Is My Enemy","The End of the Game","Don't"], "The film Number Our Days won the Oscar for Documentary (Short Subject) at the 1977 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1976 ceremony?", "The End of the Game", ["Gravity Is My Enemy","Number Our Days","Don't"], "The film The End of the Game won the Oscar for Documentary (Short Subject) at the 1976 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1975 ceremony?", "Don't", ["Gravity Is My Enemy","Number Our Days","The End of the Game"], "The film Don't won the Oscar for Documentary (Short Subject) at the 1975 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1973 ceremony?", "This Tiny World", ["Gravity Is My Enemy","Number Our Days","The End of the Game"], "The film This Tiny World won the Oscar for Documentary (Short Subject) at the 1973 ceremony."),
+    F("Which film won the Oscar for Documentary (Short Subject) at the 1972 ceremony?", "Sentinels of Silence", ["Gravity Is My Enemy","Number Our Days","The End of the Game"], "The film Sentinels of Silence won the Oscar for Documentary (Short Subject) at the 1972 ceremony."),
+  ]),
+];

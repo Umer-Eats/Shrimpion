@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-03-1", "A–H · Plants", [
+    F("Which noun means a small Hawaiian tree with hard dark wood?", "aalii", ["abelmosk","acerola","achene"], "The noun aalii means a small Hawaiian tree with hard dark wood."),
+    F("Which noun means bushy herb of tropical Asia grown for its yellow or pink to scarlet blooms that resemble the hibiscus?", "abelmosk", ["aalii","acerola","achene"], "The noun abelmosk means bushy herb of tropical Asia grown for its yellow or pink to scarlet blooms that resemble the hibiscus."),
+    F("Which noun means tropical American shrub bearing edible acid red fruit resembling cherries?", "acerola", ["aalii","abelmosk","achene"], "The noun acerola means tropical American shrub bearing edible acid red fruit resembling cherries."),
+    F("Which noun means small dry indehiscent fruit with the seed distinct from the fruit wall?", "achene", ["aalii","abelmosk","acerola"], "The noun achene means small dry indehiscent fruit with the seed distinct from the fruit wall."),
+    F("Which noun means canna grown especially for its edible rootstock from which arrowroot starch is obtained?", "achira", ["aalii","abelmosk","acerola"], "The noun achira means canna grown especially for its edible rootstock from which arrowroot starch is obtained."),
+    F("Which noun means one of the small drupes making up an aggregate or multiple fruit like a blackberry?", "acinus", ["aalii","abelmosk","acerola"], "The noun acinus means one of the small drupes making up an aggregate or multiple fruit like a blackberry."),
+  ]),
+  T("dec-rewrite-12-03-2", "A–H · Animals", [
+    F("Which noun means striped hyena of southeast Africa that feeds chiefly on insects?", "aardwolf", ["abortus","abrocome","abyssinian"], "The noun aardwolf means striped hyena of southeast Africa that feeds chiefly on insects."),
+    F("Which noun means a human fetus whose weight is less than 0.5 kilogram when removed or expelled from the mother's body?", "abortus", ["aardwolf","abrocome","abyssinian"], "The noun abortus means a human fetus whose weight is less than 0.5 kilogram when removed or expelled from the mother's body."),
+    F("Which noun means ratlike rodent with soft fur and large ears of the Andes?", "abrocome", ["aardwolf","abortus","abyssinian"], "The noun abrocome means ratlike rodent with soft fur and large ears of the Andes."),
+    F("Which noun means a small slender short-haired breed of African origin having brownish fur with a reddish undercoat?", "abyssinian", ["aardwolf","abortus","abrocome"], "The noun abyssinian means a small slender short-haired breed of African origin having brownish fur with a reddish undercoat."),
+    F("Which noun means a teleost fish with fins that are supported by sharp inflexible rays?", "acanthopterygian", ["aardwolf","abortus","abrocome"], "The noun acanthopterygian means a teleost fish with fins that are supported by sharp inflexible rays."),
+    F("Which noun means any of several mites of the order Acarina?", "acarus", ["aardwolf","abortus","abrocome"], "The noun acarus means any of several mites of the order Acarina."),
+  ]),
+  T("dec-rewrite-12-03-3", "A–H · Groups · 2", [
+    F("Which noun means an administrative unit of government?", "agency", ["agglomeration","aggregation","aircrew"], "The noun agency means an administrative unit of government."),
+    F("Which noun means a jumbled collection or mass?", "agglomeration", ["agency","aggregation","aircrew"], "The noun agglomeration means a jumbled collection or mass."),
+    F("Which noun means several things grouped together or considered as a whole?", "aggregation", ["agency","agglomeration","aircrew"], "The noun aggregation means several things grouped together or considered as a whole."),
+    F("Which noun means the crew of an aircraft?", "aircrew", ["agency","agglomeration","aggregation"], "The noun aircrew means the crew of an aircraft."),
+    F("Which noun means the airborne branch of a country's armed forces?", "airforce", ["agency","agglomeration","aggregation"], "The noun airforce means the airborne branch of a country's armed forces."),
+    F("Which noun means a religious movement by Arab Shiite Muslims in 17th century Iraq that is opposed to the Usuli?", "akhbari", ["agency","agglomeration","aggregation"], "The noun akhbari means a religious movement by Arab Shiite Muslims in 17th century Iraq that is opposed to the Usuli."),
+  ]),
+  T("dec-rewrite-12-03-4", "A–H · Objects and Tools", [
+    F("Which noun means a tablet placed horizontally on top of the capital of a column as an aid in supporting the architrave?", "abacus", ["abattoir","abbey","abrader"], "The noun abacus means a tablet placed horizontally on top of the capital of a column as an aid in supporting the architrave."),
+    F("Which noun means a building where animals are butchered?", "abattoir", ["abacus","abbey","abrader"], "The noun abattoir means a building where animals are butchered."),
+    F("Which noun means a church associated with a monastery or convent?", "abbey", ["abacus","abattoir","abrader"], "The noun abbey means a church associated with a monastery or convent."),
+    F("Which noun means a tool or machine used for wearing down or smoothing or polishing?", "abrader", ["abacus","abattoir","abbey"], "The noun abrader means a tool or machine used for wearing down or smoothing or polishing."),
+    F("Which noun means a pedal that controls the throttle valve?", "accelerator", ["abacus","abattoir","abbey"], "The noun accelerator means a pedal that controls the throttle valve."),
+    F("Which noun means an instrument for measuring the acceleration of aircraft or rockets?", "accelerometer", ["abacus","abattoir","abbey"], "The noun accelerometer means an instrument for measuring the acceleration of aircraft or rockets."),
+  ]),
+  T("dec-rewrite-12-03-5", "A–H · Sizes and Quantities · 2", [
+    F("Which noun means a unit of potential equal to one-hundred-millionth of a volt?", "abvolt", ["agora","aliquant","aliquot"], "The noun abvolt means a unit of potential equal to one-hundred-millionth of a volt."),
+    F("Which noun means 100 agorot equal 1 shekel in Israel?", "agora", ["abvolt","aliquant","aliquot"], "The noun agora means 100 agorot equal 1 shekel in Israel."),
+    F("Which noun means an integer that is not an exact divisor of some quantity?", "aliquant", ["abvolt","agora","anna"], "The noun aliquant means an integer that is not an exact divisor of some quantity."),
+    F("Which noun means an integer that is an exact divisor of some quantity?", "aliquot", ["abvolt","agora","anna"], "The noun aliquot means an integer that is an exact divisor of some quantity."),
+    F("Which noun means a former copper coin of Pakistan and India?", "anna", ["abvolt","agora","aliquant"], "The noun anna means a former copper coin of Pakistan and India."),
+    F("Which noun means a measure for arcs and angles?", "arcdegree", ["abvolt","agora","aliquant"], "The noun arcdegree means a measure for arcs and angles."),
+  ]),
+  T("dec-rewrite-12-03-6", "A–H · Acts and Activities", [
+    F("Which noun means the act of giving something up?", "abandonment", ["abdominocentesis","abdominoplasty","abidance"], "The noun abandonment means the act of giving something up."),
+    F("Which noun means centesis of the belly to remove fluid for diagnosis?", "abdominocentesis", ["abandonment","abdominoplasty","abidance"], "The noun abdominocentesis means centesis of the belly to remove fluid for diagnosis."),
+    F("Which noun means cosmetic surgery of the abdomen to remove wrinkles and tighten the skin over the stomach?", "abdominoplasty", ["abandonment","abdominocentesis","abidance"], "The noun abdominoplasty means cosmetic surgery of the abdomen to remove wrinkles and tighten the skin over the stomach."),
+    F("Which noun means acting according to certain accepted standards?", "abidance", ["abandonment","abdominocentesis","abdominoplasty"], "The noun abidance means acting according to certain accepted standards."),
+    F("Which noun means surgical removal of a body part or tissue?", "ablation", ["abandonment","abdominocentesis","abdominoplasty"], "The noun ablation means surgical removal of a body part or tissue."),
+    F("Which noun means discrimination in favor of the able-bodied?", "ableism", ["abandonment","abdominocentesis","abdominoplasty"], "The noun ableism means discrimination in favor of the able-bodied."),
+  ]),
+  T("dec-rewrite-12-03-7", "A–H · States and Conditions · 3", [
+    F("Which noun means the condition of having no arms?", "abrachia", ["abrasion","abscess","absence"], "The noun abrachia means the condition of having no arms."),
+    F("Which noun means an abraded area where the skin is torn or worn off?", "abrasion", ["abrachia","abscess","absence"], "The noun abrasion means an abraded area where the skin is torn or worn off."),
+    F("Which noun means symptom consisting of a localized collection of pus surrounded by inflamed tissue?", "abscess", ["abrachia","abrasion","absence"], "The noun abscess means symptom consisting of a localized collection of pus surrounded by inflamed tissue."),
+    F("Which noun means the state of being absent?", "absence", ["abrachia","abrasion","abscess"], "The noun absence means the state of being absent."),
+    F("Which noun means the condition of being formally forgiven by a priest in the sacrament of penance?", "absolution", ["abrachia","abrasion","abscess"], "The noun absolution means the condition of being formally forgiven by a priest in the sacrament of penance."),
+    F("Which noun means dominance through threat of punishment and violence?", "absolutism", ["abrachia","abrasion","abscess"], "The noun absolutism means dominance through threat of punishment and violence."),
+  ]),
+];

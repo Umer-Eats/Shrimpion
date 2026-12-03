@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-16-1", "A–H · Plants · 27", [
+    F("Which noun means wax-coated Mexican shrub related to Euphorbia antisyphilitica?", "candelilla", ["candleberry","candlewood","candyweed"], "The noun candelilla means wax-coated Mexican shrub related to Euphorbia antisyphilitica."),
+    F("Which noun means deciduous aromatic shrub of eastern North America with grey-green wax-coated berries?", "candleberry", ["candelilla","candlewood","candyweed"], "The noun candleberry means deciduous aromatic shrub of eastern North America with grey-green wax-coated berries."),
+    F("Which noun means any of several resinous trees or shrubs often burned for light?", "candlewood", ["candelilla","candleberry","candyweed"], "The noun candlewood means any of several resinous trees or shrubs often burned for light."),
+    F("Which noun means bog plant of pine barrens of southeastern United States having spikes of irregular yellow-orange flowers?", "candyweed", ["candelilla","candleberry","candlewood"], "The noun candyweed means bog plant of pine barrens of southeastern United States having spikes of irregular yellow-orange flowers."),
+    F("Which noun means tropical tree of Florida and West Indies yielding edible fruit?", "canistel", ["candelilla","candleberry","candlewood"], "The noun canistel means tropical tree of Florida and West Indies yielding edible fruit."),
+    F("Which noun means a variety of muskmelon vine having fruit with a tan rind and orange flesh?", "cantaloup", ["candelilla","candleberry","candlewood"], "The noun cantaloup means a variety of muskmelon vine having fruit with a tan rind and orange flesh."),
+  ]),
+  T("dec-rewrite-12-16-2", "A–H · Animals · 29", [
+    F("Which noun means fish with large eyes and long snouts?", "boarfish", ["boarhound","boatbill","bobcat"], "The noun boarfish means fish with large eyes and long snouts."),
+    F("Which noun means large hound used in hunting wild boars?", "boarhound", ["boarfish","boatbill","bobcat"], "The noun boarhound means large hound used in hunting wild boars."),
+    F("Which noun means tropical American heron related to night herons?", "boatbill", ["boarfish","boarhound","bobcat"], "The noun boatbill means tropical American heron related to night herons."),
+    F("Which noun means small lynx of North America?", "bobcat", ["boarfish","boarhound","boatbill"], "The noun bobcat means small lynx of North America."),
+    F("Which noun means migratory American songbird?", "bobolink", ["boarfish","boarhound","boatbill"], "The noun bobolink means migratory American songbird."),
+    F("Which noun means a short or shortened tail of certain animals?", "bobtail", ["boarfish","boarhound","boatbill"], "The noun bobtail means a short or shortened tail of certain animals."),
+  ]),
+  T("dec-rewrite-12-16-3", "A–H · Groups · 24", [
+    F("Which noun means a union of political organizations?", "confederacy", ["congeries","congregation","congress"], "The noun confederacy means a union of political organizations."),
+    F("Which noun means a sum total of many heterogenous things taken together?", "congeries", ["confederacy","congregation","congress"], "The noun congeries means a sum total of many heterogenous things taken together."),
+    F("Which noun means a group of people who adhere to a common faith and habitually attend a given church?", "congregation", ["confederacy","congeries","congress"], "The noun congregation means a group of people who adhere to a common faith and habitually attend a given church."),
+    F("Which noun means the legislature of the United States government?", "congress", ["confederacy","congeries","congregation"], "The noun congress means the legislature of the United States government."),
+    F("Which noun means a commission with jurisdiction over fisheries and navigation in a port or river?", "conservancy", ["confederacy","congeries","congregation"], "The noun conservancy means a commission with jurisdiction over fisheries and navigation in a port or river."),
+    F("Which noun means the faculty and students of a school specializing in one of the fine arts?", "conservatory", ["confederacy","congeries","congregation"], "The noun conservatory means the faculty and students of a school specializing in one of the fine arts."),
+  ]),
+  T("dec-rewrite-12-16-4", "A–H · Objects and Tools · 24", [
+    F("Which noun means a conduit that resembles a bridge but carries water over a valley?", "aqueduct", ["araroba","arbalest","arboretum"], "The noun aqueduct means a conduit that resembles a bridge but carries water over a valley."),
+    F("Which noun means a bitter yellow powder used to treat skin diseases?", "araroba", ["aqueduct","arbalest","arboretum"], "The noun araroba means a bitter yellow powder used to treat skin diseases."),
+    F("Which noun means late version of the crossbow with a steel bow?", "arbalest", ["aqueduct","araroba","arboretum"], "The noun arbalest means late version of the crossbow with a steel bow."),
+    F("Which noun means a facility where trees and shrubs are cultivated for exhibition?", "arboretum", ["aqueduct","araroba","arbalest"], "The noun arboretum means a facility where trees and shrubs are cultivated for exhibition."),
+    F("Which noun means a framework that supports climbing plants?", "arbour", ["aqueduct","araroba","arbalest"], "The noun arbour means a framework that supports climbing plants."),
+    F("Which noun means a covered passageway with shops and stalls on either side?", "arcade", ["aqueduct","araroba","arbalest"], "The noun arcade means a covered passageway with shops and stalls on either side."),
+  ]),
+  T("dec-rewrite-12-16-5", "A–H · Acts and Activities · 27", [
+    F("Which noun means a game played on a court with light long-handled rackets used to volley a shuttlecock over a net?", "badminton", ["bailiffship","bailment","baiting"], "The noun badminton means a game played on a court with light long-handled rackets used to volley a shuttlecock over a net."),
+    F("Which noun means the office of bailiff?", "bailiffship", ["badminton","bailment","baiting"], "The noun bailiffship means the office of bailiff."),
+    F("Which noun means the delivery of personal property in trust by the bailor to the bailee?", "bailment", ["badminton","bailiffship","baiting"], "The noun bailment means the delivery of personal property in trust by the bailor to the bailee."),
+    F("Which noun means harassment especially of a tethered animal?", "baiting", ["badminton","bailiffship","bailment"], "The noun baiting means harassment especially of a tethered animal."),
+    F("Which noun means making bread or cake or pastry etc?", "baking", ["badminton","bailiffship","bailment"], "The noun baking means making bread or cake or pastry etc."),
+    F("Which noun means getting two things to correspond?", "balancing", ["badminton","bailiffship","bailment"], "The noun balancing means getting two things to correspond."),
+  ]),
+  T("dec-rewrite-12-16-6", "A–H · States and Conditions · 39", [
+    F("Which noun means gastric distress caused by a disorder of the liver or gall bladder?", "biliousness", ["biohazard","biosafety","bitch"], "The noun biliousness means gastric distress caused by a disorder of the liver or gall bladder."),
+    F("Which noun means hazard to humans or the environment resulting from biological agents or conditions?", "biohazard", ["biliousness","biosafety","bitch"], "The noun biohazard means hazard to humans or the environment resulting from biological agents or conditions."),
+    F("Which noun means safety from exposure to infectious agents?", "biosafety", ["biliousness","biohazard","bitch"], "The noun biosafety means safety from exposure to infectious agents."),
+    F("Which noun means an unpleasant difficulty?", "bitch", ["biliousness","biohazard","biosafety"], "The noun bitch means an unpleasant difficulty."),
+    F("Which noun means a wound resulting from biting by an animal or a person?", "bite", ["biliousness","biohazard","biosafety"], "The noun bite means a wound resulting from biting by an animal or a person."),
+    F("Which noun means any of various diseases in which the central tissues blacken?", "blackheart", ["biliousness","biohazard","biosafety"], "The noun blackheart means any of various diseases in which the central tissues blacken."),
+  ]),
+  T("dec-rewrite-12-16-7", "A–H · Feelings", [
+    F("Which noun means feeling embarrassed due to modesty?", "abashment", ["abhorrence","admiration","adoration"], "The noun abashment means feeling embarrassed due to modesty."),
+    F("Which noun means hate coupled with disgust?", "abhorrence", ["abashment","admiration","adoration"], "The noun abhorrence means hate coupled with disgust."),
+    F("Which noun means a feeling of delighted approval and liking?", "admiration", ["abashment","abhorrence","affect"], "The noun admiration means a feeling of delighted approval and liking."),
+    F("Which noun means a feeling of profound love and admiration?", "adoration", ["abashment","abhorrence","affect"], "The noun adoration means a feeling of profound love and admiration."),
+    F("Which noun means the conscious subjective aspect of feeling or emotion?", "affect", ["abashment","abhorrence","admiration"], "The noun affect means the conscious subjective aspect of feeling or emotion."),
+    F("Which noun means a positive feeling of liking?", "affection", ["abashment","abhorrence","admiration"], "The noun affection means a positive feeling of liking."),
+  ]),
+];

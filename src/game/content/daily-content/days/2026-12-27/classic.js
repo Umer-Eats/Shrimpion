@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-27-1", "Tate Paintings · 1950–1974 · 24", [
+    F("Which artist created the Tate work “Lancashire Slate Quarry” in 1961 using oil paint on canvas?", "Derek Hill", ["Keith Vaughan","Roger Hilton","William Scott"], "Derek Hill created the Tate work “Lancashire Slate Quarry” in 1961 using oil paint on canvas."),
+    F("Which artist created the Tate work “Rotherhithe” in 1961 using oil paint on canvas?", "Keith Vaughan", ["Derek Hill","Roger Hilton","William Scott"], "Keith Vaughan created the Tate work “Rotherhithe” in 1961 using oil paint on canvas."),
+    F("Which artist created the Tate work “September 1961” in 1960 using oil paint on canvas?", "Roger Hilton", ["Derek Hill","Keith Vaughan","William Scott"], "Roger Hilton created the Tate work “September 1961” in 1960 using oil paint on canvas."),
+    F("Which artist created the Tate work “Ochre Still Life” in 1958 using oil paint on canvas?", "William Scott", ["Derek Hill","Keith Vaughan","Roger Hilton"], "William Scott created the Tate work “Ochre Still Life” in 1958 using oil paint on canvas."),
+    F("Which artist created the Tate work “Who Looks ...” in 1961 using oil paint on canvas?", "Joan-Josep Tharrats", ["Derek Hill","Keith Vaughan","Roger Hilton"], "Joan-Josep Tharrats created the Tate work “Who Looks ...” in 1961 using oil paint on canvas."),
+    F("Which artist created the Tate work “Six Thin Reds” in 1960 using polyvinyl acetate paint on wood and hardboard?", "Peter Stroud", ["Derek Hill","Keith Vaughan","Roger Hilton"], "Peter Stroud created the Tate work “Six Thin Reds” in 1960 using polyvinyl acetate paint on wood and hardboard."),
+  ]),
+  T("dec-rewrite-12-27-2", "Tate Paintings · 1975–1999 · 20", [
+    F("Which artist created the Tate work “The Earth is an Angel” in 1987 using ink, chalk, metallic paint and graphite on paper?", "Shirazeh Houshiary", ["Dhruva Mistry","Terry Winters","Gerhard Richter"], "Shirazeh Houshiary created the Tate work “The Earth is an Angel” in 1987 using ink, chalk, metallic paint and graphite on paper."),
+    F("Which artist created the Tate work “Maya Medallion: The Dark One 2” in 1987 using acrylic paint on plaster?", "Dhruva Mistry", ["Shirazeh Houshiary","Terry Winters","Gerhard Richter"], "Dhruva Mistry created the Tate work “Maya Medallion: The Dark One 2” in 1987 using acrylic paint on plaster."),
+    F("Which artist created the Tate work “Monkey Puzzle” in 1987 using oil paint on canvas?", "Terry Winters", ["Shirazeh Houshiary","Dhruva Mistry","Gerhard Richter"], "Terry Winters created the Tate work “Monkey Puzzle” in 1987 using oil paint on canvas."),
+    F("Which artist created the Tate work “St John” in 1988 using oil paint on canvas?", "Gerhard Richter", ["Shirazeh Houshiary","Dhruva Mistry","Terry Winters"], "Gerhard Richter created the Tate work “St John” in 1988 using oil paint on canvas."),
+    F("Which artist created the Tate work “Light Bulbs” in 1988 using oil paint on canvas?", "Lisa Milroy", ["Shirazeh Houshiary","Dhruva Mistry","Terry Winters"], "Lisa Milroy created the Tate work “Light Bulbs” in 1988 using oil paint on canvas."),
+    F("Which artist created the Tate work “Liknon 3” in 1987 using oil paint on canvas on wood?", "Joe Tilson", ["Shirazeh Houshiary","Dhruva Mistry","Terry Winters"], "Joe Tilson created the Tate work “Liknon 3” in 1987 using oil paint on canvas on wood."),
+  ]),
+  T("dec-rewrite-12-27-3", "Tate Works on Paper · 1950–1974 · 16", [
+    F("Which artist created the Tate work “Diagram of ‘Reef’” in 1967 using ink on paper?", "Carl Andre", ["Eva Hesse","Oliffe Richmond","Dame Barbara Hepworth"], "Carl Andre created the Tate work “Diagram of ‘Reef’” in 1967 using ink on paper."),
+    F("Which artist created the Tate work “Addendum” in 1967 using papier mâché, wood and cord?", "Eva Hesse", ["Carl Andre","Oliffe Richmond","Dame Barbara Hepworth"], "Eva Hesse created the Tate work “Addendum” in 1967 using papier mâché, wood and cord."),
+    F("Which artist created the Tate work “Tripod IV” in 1973 using wood and metal?", "Oliffe Richmond", ["Carl Andre","Eva Hesse","Dame Barbara Hepworth"], "Oliffe Richmond created the Tate work “Tripod IV” in 1973 using wood and metal."),
+    F("Which artist created the Tate work “Pierced Form (Epidauros)” in 1960 using wood?", "Dame Barbara Hepworth", ["Carl Andre","Eva Hesse","Oliffe Richmond"], "Dame Barbara Hepworth created the Tate work “Pierced Form (Epidauros)” in 1960 using wood."),
+    F("Which artist created the Tate work “Drawing for ‘Woman Ill in Bed Surrounded by Family (Dürer)’” in 1965 using ink on paper?", "Leon Kossoff", ["Carl Andre","Eva Hesse","Oliffe Richmond"], "Leon Kossoff created the Tate work “Drawing for ‘Woman Ill in Bed Surrounded by Family (Dürer)’” in 1965 using ink on paper."),
+    F("Which artist created the Tate work “Sheep’s Head” in 1955 using graphite, charcoal, watercolour and pastel on paper?", "Peter Coker", ["Carl Andre","Eva Hesse","Oliffe Richmond"], "Peter Coker created the Tate work “Sheep’s Head” in 1955 using graphite, charcoal, watercolour and pastel on paper."),
+  ]),
+  T("dec-rewrite-12-27-4", "Tate Works on Paper · 1975–1999 · 11", [
+    F("Which artist created the Tate work “The Rhine” in 1981 using metal lectern, perspex and book with woodcuts on paper?", "Anselm Kiefer", ["Peter De Francia","Keith Milow","Tony Cragg"], "Anselm Kiefer created the Tate work “The Rhine” in 1981 using metal lectern, perspex and book with woodcuts on paper."),
+    F("Which artist created the Tate work “Prometheus Offering a Torch” in 1983 using graphite and ink on paper?", "Peter De Francia", ["Anselm Kiefer","Keith Milow","Tony Cragg"], "Peter De Francia created the Tate work “Prometheus Offering a Torch” in 1983 using graphite and ink on paper."),
+    F("Which artist created the Tate work “Eightieth Cross” in 1978 using glass fibre, polyester resin and wood?", "Keith Milow", ["Anselm Kiefer","Peter De Francia","Tony Cragg"], "Keith Milow created the Tate work “Eightieth Cross” in 1978 using glass fibre, polyester resin and wood."),
+    F("Which artist created the Tate work “Mineral Vein” in 1986 using plywood, plastic, steel bowl and glass bottle?", "Tony Cragg", ["Anselm Kiefer","Peter De Francia","Keith Milow"], "Tony Cragg created the Tate work “Mineral Vein” in 1986 using plywood, plastic, steel bowl and glass bottle."),
+    F("Which artist created the Tate work “Roses and Rue” in 1986 using watercolour and graphite on paper?", "Edward Bawden", ["Anselm Kiefer","Peter De Francia","Keith Milow"], "Edward Bawden created the Tate work “Roses and Rue” in 1986 using watercolour and graphite on paper."),
+    F("Which artist created the Tate work “English Heritage - Humpty Fucking Dumpty” in 1987 using wood, metal and paper?", "Bill Woodrow", ["Anselm Kiefer","Peter De Francia","Keith Milow"], "Bill Woodrow created the Tate work “English Heritage - Humpty Fucking Dumpty” in 1987 using wood, metal and paper."),
+  ]),
+  T("dec-rewrite-12-27-5", "Tate Prints · 1975–1999 · 10", [
+    F("Which artist created the Tate work “Frankfurt Circle” in 1981 using screenprint on paper?", "John Christie", ["Bill Jacklin","Valerie Thornton","Barry Flanagan"], "John Christie created the Tate work “Frankfurt Circle” in 1981 using screenprint on paper."),
+    F("Which artist created the Tate work “Anemones I” in 1977 using etching on paper?", "Bill Jacklin", ["John Christie","Valerie Thornton","Barry Flanagan"], "Bill Jacklin created the Tate work “Anemones I” in 1977 using etching on paper."),
+    F("Which artist created the Tate work “Monterde” in 1980 using etching on paper?", "Valerie Thornton", ["John Christie","Bill Jacklin","Barry Flanagan"], "Valerie Thornton created the Tate work “Monterde” in 1980 using etching on paper."),
+    F("Which artist created the Tate work “At River Oich” in 1976 using etching on paper?", "Barry Flanagan", ["John Christie","Bill Jacklin","Valerie Thornton"], "Barry Flanagan created the Tate work “At River Oich” in 1976 using etching on paper."),
+    F("Which artist created the Tate work “West Front, Durham” in 1976 using screenprint on paper?", "Kenneth Rowntree", ["John Christie","Bill Jacklin","Valerie Thornton"], "Kenneth Rowntree created the Tate work “West Front, Durham” in 1976 using screenprint on paper."),
+    F("Which artist created the Tate work “Outside Kilburn Underground [stage proof]” in 1979 using drypoint and etching on paper?", "Leon Kossoff", ["John Christie","Bill Jacklin","Valerie Thornton"], "Leon Kossoff created the Tate work “Outside Kilburn Underground [stage proof]” in 1979 using drypoint and etching on paper."),
+  ]),
+  T("dec-rewrite-12-27-6", "Tate Prints · 1950–1974 · 5", [
+    F("Which artist created the Tate work “Print 1” in 1974 using etching and 2 metal paperclips on paper?", "Richard Smith", ["Julian Trevelyan","William Turnbull","Harald Becker"], "Richard Smith created the Tate work “Print 1” in 1974 using etching and 2 metal paperclips on paper."),
+    F("Which artist created the Tate work “Green Oxen” in 1968 using lithograph on paper?", "Julian Trevelyan", ["Richard Smith","William Turnbull","Harald Becker"], "Julian Trevelyan created the Tate work “Green Oxen” in 1968 using lithograph on paper."),
+    F("Which artist created the Tate work “Black Leaf Form” in 1967 using lithograph on paper?", "William Turnbull", ["Richard Smith","Julian Trevelyan","Harald Becker"], "William Turnbull created the Tate work “Black Leaf Form” in 1967 using lithograph on paper."),
+    F("Which artist created the Tate work “Man and Dog” in 1973 using screenprint on paper?", "Harald Becker", ["Richard Smith","Julian Trevelyan","William Turnbull"], "Harald Becker created the Tate work “Man and Dog” in 1973 using screenprint on paper."),
+    F("Which artist created the Tate work “Magdalen Bridge” in 1973 using intaglio print on paper?", "Richard Beer", ["Richard Smith","Julian Trevelyan","William Turnbull"], "Richard Beer created the Tate work “Magdalen Bridge” in 1973 using intaglio print on paper."),
+    F("Which artist created the Tate work “Butterfly Echo” in 1972 using screenprint on paper?", "Anthony Benjamin", ["Richard Smith","Julian Trevelyan","William Turnbull"], "Anthony Benjamin created the Tate work “Butterfly Echo” in 1972 using screenprint on paper."),
+  ]),
+  T("dec-rewrite-12-27-7", "Tate Prints · 2000–2024 · 5", [
+    F("Which artist created the Tate work “Swimming” in 2011 using screenprint on paper?", "Howard Hodgkin", ["Martin Creed","Gary Hume","Fiona Banner"], "Howard Hodgkin created the Tate work “Swimming” in 2011 using screenprint on paper."),
+    F("Which artist created the Tate work “Work No. 1273 2011” in 2011 using lithograph on paper?", "Martin Creed", ["Howard Hodgkin","Gary Hume","Fiona Banner"], "Martin Creed created the Tate work “Work No. 1273 2011” in 2011 using lithograph on paper."),
+    F("Which artist created the Tate work “Capital” in 2011 using screenprint on paper?", "Gary Hume", ["Howard Hodgkin","Martin Creed","Fiona Banner"], "Gary Hume created the Tate work “Capital” in 2011 using screenprint on paper."),
+    F("Which artist created the Tate work “Superhuman Nude” in 2011 using digital print on paper?", "Fiona Banner", ["Howard Hodgkin","Martin Creed","Gary Hume"], "Fiona Banner created the Tate work “Superhuman Nude” in 2011 using digital print on paper."),
+    F("Which artist created the Tate work “Birds 2012” in 2011 using lithograph on paper?", "Tracey Emin", ["Howard Hodgkin","Martin Creed","Gary Hume"], "Tracey Emin created the Tate work “Birds 2012” in 2011 using lithograph on paper."),
+    F("Which artist created the Tate work “Big Ben” in 2011 using screenprint on paper?", "Sarah Morris", ["Howard Hodgkin","Martin Creed","Gary Hume"], "Sarah Morris created the Tate work “Big Ben” in 2011 using screenprint on paper."),
+  ]),
+];

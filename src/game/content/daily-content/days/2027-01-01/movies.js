@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-01-01-1", "Writing (Screenplay) Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Writing (Screenplay) at the 1948 ceremony?", "Miracle on 34th Street", ["The Lost Weekend","Going My Way","Casablanca"], "The film Miracle on 34th Street won the Oscar for Writing (Screenplay) at the 1948 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay) at the 1946 ceremony?", "The Lost Weekend", ["Miracle on 34th Street","Going My Way","Casablanca"], "The film The Lost Weekend won the Oscar for Writing (Screenplay) at the 1946 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay) at the 1945 ceremony?", "Going My Way", ["Miracle on 34th Street","The Lost Weekend","Casablanca"], "The film Going My Way won the Oscar for Writing (Screenplay) at the 1945 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay) at the 1944 ceremony?", "Casablanca", ["Miracle on 34th Street","The Lost Weekend","Going My Way"], "The film Casablanca won the Oscar for Writing (Screenplay) at the 1944 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay) at the 1943 ceremony?", "Mrs. Miniver", ["Miracle on 34th Street","The Lost Weekend","Going My Way"], "The film Mrs. Miniver won the Oscar for Writing (Screenplay) at the 1943 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay) at the 1942 ceremony?", "Here Comes Mr. Jordan", ["Miracle on 34th Street","The Lost Weekend","Going My Way"], "The film Here Comes Mr. Jordan won the Oscar for Writing (Screenplay) at the 1942 ceremony."),
+  ]),
+  T("dec-rewrite-01-01-2", "Short Subject (One-reel) Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Short Subject (One-reel) at the 1948 ceremony?", "Good-bye Miss Turlock", ["Facing Your Danger","Stairway to Light","Who's Who in Animal Land"], "The film Good-bye Miss Turlock won the Oscar for Short Subject (One-reel) at the 1948 ceremony."),
+    F("Which film won the Oscar for Short Subject (One-reel) at the 1947 ceremony?", "Facing Your Danger", ["Good-bye Miss Turlock","Stairway to Light","Who's Who in Animal Land"], "The film Facing Your Danger won the Oscar for Short Subject (One-reel) at the 1947 ceremony."),
+    F("Which film won the Oscar for Short Subject (One-reel) at the 1946 ceremony?", "Stairway to Light", ["Good-bye Miss Turlock","Facing Your Danger","Who's Who in Animal Land"], "The film Stairway to Light won the Oscar for Short Subject (One-reel) at the 1946 ceremony."),
+    F("Which film won the Oscar for Short Subject (One-reel) at the 1945 ceremony?", "Who's Who in Animal Land", ["Good-bye Miss Turlock","Facing Your Danger","Stairway to Light"], "The film Who's Who in Animal Land won the Oscar for Short Subject (One-reel) at the 1945 ceremony."),
+    F("Which film won the Oscar for Short Subject (One-reel) at the 1944 ceremony?", "Amphibious Fighters", ["Good-bye Miss Turlock","Facing Your Danger","Stairway to Light"], "The film Amphibious Fighters won the Oscar for Short Subject (One-reel) at the 1944 ceremony."),
+    F("Which film won the Oscar for Short Subject (One-reel) at the 1942 ceremony?", "Of Pups and Puzzles", ["Good-bye Miss Turlock","Facing Your Danger","Stairway to Light"], "The film Of Pups and Puzzles won the Oscar for Short Subject (One-reel) at the 1942 ceremony."),
+  ]),
+  T("dec-rewrite-01-01-3", "Art Direction (Black-and-White) Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1949 ceremony?", "Hamlet", ["Great Expectations","Blood on the Sun","Gaslight"], "The film Hamlet won the Oscar for Art Direction (Black-and-White) at the 1949 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1948 ceremony?", "Great Expectations", ["Hamlet","Blood on the Sun","Gaslight"], "The film Great Expectations won the Oscar for Art Direction (Black-and-White) at the 1948 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1946 ceremony?", "Blood on the Sun", ["Hamlet","Great Expectations","Gaslight"], "The film Blood on the Sun won the Oscar for Art Direction (Black-and-White) at the 1946 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1945 ceremony?", "Gaslight", ["Hamlet","Great Expectations","Blood on the Sun"], "The film Gaslight won the Oscar for Art Direction (Black-and-White) at the 1945 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1944 ceremony?", "The Song of Bernadette", ["Hamlet","Great Expectations","Blood on the Sun"], "The film The Song of Bernadette won the Oscar for Art Direction (Black-and-White) at the 1944 ceremony."),
+    F("Which film won the Oscar for Art Direction (Black-and-White) at the 1943 ceremony?", "This above All", ["Hamlet","Great Expectations","Blood on the Sun"], "The film This above All won the Oscar for Art Direction (Black-and-White) at the 1943 ceremony."),
+  ]),
+  T("dec-rewrite-01-01-4", "Short Subject (Cartoon) Oscars · 1920–1939", [
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1939 ceremony?", "Ferdinand the Bull", ["The Old Mill","The Country Cousin","Three Orphan Kittens"], "The film Ferdinand the Bull won the Oscar for Short Subject (Cartoon) at the 1939 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1938 ceremony?", "The Old Mill", ["Ferdinand the Bull","The Country Cousin","Three Orphan Kittens"], "The film The Old Mill won the Oscar for Short Subject (Cartoon) at the 1938 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1937 ceremony?", "The Country Cousin", ["Ferdinand the Bull","The Old Mill","Three Orphan Kittens"], "The film The Country Cousin won the Oscar for Short Subject (Cartoon) at the 1937 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1936 ceremony?", "Three Orphan Kittens", ["Ferdinand the Bull","The Old Mill","The Country Cousin"], "The film Three Orphan Kittens won the Oscar for Short Subject (Cartoon) at the 1936 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1934 ceremony?", "The Three Little Pigs", ["Ferdinand the Bull","The Old Mill","The Country Cousin"], "The film The Three Little Pigs won the Oscar for Short Subject (Cartoon) at the 1934 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1933 ceremony?", "Flowers and Trees", ["Ferdinand the Bull","The Old Mill","The Country Cousin"], "The film Flowers and Trees won the Oscar for Short Subject (Cartoon) at the 1933 ceremony."),
+  ]),
+  T("dec-rewrite-01-01-5", "Cinematography Oscars · 1920–1939", [
+    F("Which film won the Oscar for Cinematography at the 1939 ceremony?", "The Great Waltz", ["The Good Earth","Anthony Adverse","Cleopatra"], "The film The Great Waltz won the Oscar for Cinematography at the 1939 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1938 ceremony?", "The Good Earth", ["The Great Waltz","Anthony Adverse","Cleopatra"], "The film The Good Earth won the Oscar for Cinematography at the 1938 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1937 ceremony?", "Anthony Adverse", ["The Great Waltz","The Good Earth","Cleopatra"], "The film Anthony Adverse won the Oscar for Cinematography at the 1937 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1935 ceremony?", "Cleopatra", ["The Great Waltz","The Good Earth","Anthony Adverse"], "The film Cleopatra won the Oscar for Cinematography at the 1935 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1934 ceremony?", "A Farewell to Arms", ["The Great Waltz","The Good Earth","Anthony Adverse"], "The film A Farewell to Arms won the Oscar for Cinematography at the 1934 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1933 ceremony?", "Shanghai Express", ["The Great Waltz","The Good Earth","Anthony Adverse"], "The film Shanghai Express won the Oscar for Cinematography at the 1933 ceremony."),
+  ]),
+  T("dec-rewrite-01-01-6", "Art Direction Oscars · 1920–1939", [
+    F("Which film won the Oscar for Art Direction at the 1938 ceremony?", "Lost Horizon", ["Dodsworth","The Dark Angel","The Merry Widow"], "The film Lost Horizon won the Oscar for Art Direction at the 1938 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1937 ceremony?", "Dodsworth", ["Lost Horizon","The Dark Angel","The Merry Widow"], "The film Dodsworth won the Oscar for Art Direction at the 1937 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1936 ceremony?", "The Dark Angel", ["Lost Horizon","Dodsworth","The Merry Widow"], "The film The Dark Angel won the Oscar for Art Direction at the 1936 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1935 ceremony?", "The Merry Widow", ["Lost Horizon","Dodsworth","The Dark Angel"], "The film The Merry Widow won the Oscar for Art Direction at the 1935 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1934 ceremony?", "Cavalcade", ["Lost Horizon","Dodsworth","The Dark Angel"], "The film Cavalcade won the Oscar for Art Direction at the 1934 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1933 ceremony?", "Transatlantic", ["Lost Horizon","Dodsworth","The Dark Angel"], "The film Transatlantic won the Oscar for Art Direction at the 1933 ceremony."),
+  ]),
+  T("dec-rewrite-01-01-7", "Actor Oscar nominees · 1940–1959", [
+    F("Which film earned Clark Gable an Oscar nomination for Actor at the 1940 ceremony?", "Gone with the Wind", ["Wuthering Heights","Babes in Arms","The Great Dictator"], "The film “Gone with the Wind” earned Clark Gable an Oscar nomination for Actor at the 1940 ceremony."),
+    F("Which film earned Laurence Olivier an Oscar nomination for Actor at the 1940 ceremony?", "Wuthering Heights", ["Gone with the Wind","Babes in Arms","The Great Dictator"], "The film “Wuthering Heights” earned Laurence Olivier an Oscar nomination for Actor at the 1940 ceremony."),
+    F("Which film earned Mickey Rooney an Oscar nomination for Actor at the 1940 ceremony?", "Babes in Arms", ["Gone with the Wind","Wuthering Heights","The Great Dictator"], "The film “Babes in Arms” earned Mickey Rooney an Oscar nomination for Actor at the 1940 ceremony."),
+    F("Which film earned Charles Chaplin an Oscar nomination for Actor at the 1941 ceremony?", "The Great Dictator", ["Gone with the Wind","Wuthering Heights","Babes in Arms"], "The film “The Great Dictator” earned Charles Chaplin an Oscar nomination for Actor at the 1941 ceremony."),
+    F("Which film earned Henry Fonda an Oscar nomination for Actor at the 1941 ceremony?", "The Grapes of Wrath", ["Gone with the Wind","Wuthering Heights","Babes in Arms"], "The film “The Grapes of Wrath” earned Henry Fonda an Oscar nomination for Actor at the 1941 ceremony."),
+    F("Which film earned Raymond Massey an Oscar nomination for Actor at the 1941 ceremony?", "Abe Lincoln in Illinois", ["Gone with the Wind","Wuthering Heights","Babes in Arms"], "The film “Abe Lincoln in Illinois” earned Raymond Massey an Oscar nomination for Actor at the 1941 ceremony."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-03-1", "How Mathematicians Classify Integers", [
+    F("Which integer type can be written as twice another integer?", "even number", ["perfect square","prime number","pronic number"], "An even number can be written as twice another integer."),
+    F("Which integer type can be written as an integer multiplied by itself?", "perfect square", ["even number","prime number","pronic number"], "A perfect square can be written as an integer multiplied by itself."),
+    F("Which integer type has exactly two positive divisors?", "prime number", ["even number","perfect square","pronic number"], "A prime number has exactly two positive divisors."),
+    F("Which integer type is the product of two consecutive nonnegative integers?", "pronic number", ["even number","perfect square","prime number"], "A pronic number is the product of two consecutive nonnegative integers."),
+    F("Which integer type is less than the sum of its proper positive divisors?", "abundant number", ["even number","perfect square","prime number"], "An abundant number is less than the sum of its proper positive divisors."),
+    F("Which integer type is divisible by the sum of its digits in the chosen base?", "Harshad number", ["even number","perfect square","prime number"], "A Harshad number is divisible by the sum of its digits in the chosen base."),
+  ]),
+  T("dec-rewrite-12-03-2", "Graphs by Their Connections", [
+    F("Which graph type can be drawn as vertices linked in a single chain with no branches?", "path graph", ["cycle graph","star graph","complete graph"], "A path graph can be drawn as vertices linked in a single chain with no branches."),
+    F("Which graph type links vertices in a closed loop?", "cycle graph", ["path graph","star graph","complete graph"], "A cycle graph links vertices in a closed loop."),
+    F("Which graph type links one center vertex to all of its other vertices, with no links among the outer vertices?", "star graph", ["path graph","cycle graph","complete graph"], "A star graph links one center vertex to all of its other vertices, with no links among the outer vertices."),
+    F("Which graph type has an edge between every pair of distinct vertices?", "complete graph", ["path graph","cycle graph","star graph"], "A complete graph has an edge between every pair of distinct vertices."),
+    F("Which graph type can split its vertices into two groups with every edge crossing between groups?", "bipartite graph", ["path graph","cycle graph","star graph"], "A bipartite graph can split its vertices into two groups with every edge crossing between groups."),
+    F("Which graph type assigns one directed edge to each pair of competitors?", "tournament graph", ["path graph","cycle graph","star graph"], "A tournament graph assigns one directed edge to each pair of competitors."),
+  ]),
+  T("dec-rewrite-12-03-3", "Objects of Three-Dimensional Geometry", [
+    F("Which geometry object can be unfolded into a net of six congruent squares?", "cube", ["cylinder","tetrahedron","octahedron"], "A cube can be unfolded into a net of six congruent squares."),
+    F("Which geometry object has two parallel circular bases joined by a curved surface in its standard right circular form?", "cylinder", ["cube","tetrahedron","octahedron"], "A cylinder has two parallel circular bases joined by a curved surface in its standard right circular form."),
+    F("Which geometry object has four triangular faces?", "tetrahedron", ["cube","cylinder","dodecahedron"], "A tetrahedron has four triangular faces."),
+    F("Which geometry object has eight triangular faces in its regular form?", "octahedron", ["cube","cylinder","dodecahedron"], "An octahedron has eight triangular faces in its regular form."),
+    F("Which geometry object has twelve pentagonal faces in its regular form?", "dodecahedron", ["cube","cylinder","tetrahedron"], "A dodecahedron has twelve pentagonal faces in its regular form."),
+    F("Which geometry object has twenty triangular faces in its regular form?", "icosahedron", ["cube","cylinder","tetrahedron"], "An icosahedron has twenty triangular faces in its regular form."),
+  ]),
+  T("dec-rewrite-12-03-4", "Ways to Describe Selections", [
+    F("Which combinatorics idea counts a selection in which order matters and each element is used at most once?", "permutation", ["combination","multiset","partition"], "A permutation counts a selection in which order matters and each element is used at most once."),
+    F("Which combinatorics idea selects members of a set while ignoring their order?", "combination", ["permutation","multiset","partition"], "A combination selects members of a set while ignoring their order."),
+    F("Which combinatorics idea records how many times each member appears without recording the order?", "multiset", ["permutation","combination","partition"], "A multiset records how many times each member appears without recording the order."),
+    F("Which combinatorics idea splits a set into disjoint nonempty groups covering the entire set?", "partition", ["permutation","combination","multiset"], "A set partition splits a set into disjoint nonempty groups covering the entire set."),
+    F("Which combinatorics idea reorders a set so that no member remains in its original position?", "derangement", ["permutation","combination","multiset"], "A derangement reorders a set so that no member remains in its original position."),
+    F("Which combinatorics idea pairs every member of a set with exactly one distinct member of the other set and uses both sets completely?", "bijection", ["permutation","combination","multiset"], "A bijection pairs every member of a set with exactly one distinct member of the other set and uses both sets completely."),
+  ]),
+  T("dec-rewrite-12-03-5", "Sequences Defined by a Common Rule", [
+    F("Which sequence takes reciprocals of the consecutive positive integers?", "harmonic sequence", ["factorials","Catalan sequence","look-and-say sequence"], "The harmonic sequence takes reciprocals of the consecutive positive integers."),
+    F("Which sequence records the products of consecutive positive integers beginning with one?", "factorials", ["harmonic sequence","Catalan sequence","look-and-say sequence"], "The sequence of factorials records the products of consecutive positive integers beginning with one."),
+    F("Which sequence counts the correctly matched strings of a given number of pairs of parentheses?", "Catalan sequence", ["harmonic sequence","factorials","look-and-say sequence"], "The Catalan sequence counts the correctly matched strings of a given number of pairs of parentheses."),
+    F("Which sequence generates each new term by reading off runs of digits in the previous term?", "look-and-say sequence", ["harmonic sequence","factorials","Catalan sequence"], "The look-and-say sequence generates each new term by reading off runs of digits in the previous term."),
+    F("Which sequence generates its next term by adding the terms two and three places back?", "Padovan sequence", ["harmonic sequence","factorials","Catalan sequence"], "The Padovan sequence generates its next term by adding the terms two and three places back."),
+    F("Which sequence gives the count of each positive integer's appearances in the sequence itself?", "Golomb sequence", ["harmonic sequence","factorials","Catalan sequence"], "The Golomb sequence gives the count of each positive integer's appearances in the sequence itself."),
+  ]),
+  T("dec-rewrite-12-03-6", "Logic Moves in a Mathematical Argument", [
+    F("Which logic technique refutes a universal claim by supplying one case in which the claim fails?", "counterexample", ["contrapositive","proof by cases","invariant"], "A counterexample refutes a universal claim by supplying one case in which the claim fails."),
+    F("Which logic technique rewrites an implication by swapping and negating its two statements?", "contrapositive", ["counterexample","proof by cases","invariant"], "A contrapositive rewrites an implication by swapping and negating its two statements."),
+    F("Which logic technique establishes a claim by splitting the possibilities into groups and proving the claim for each group?", "proof by cases", ["counterexample","contrapositive","invariant"], "A proof by cases establishes a claim by splitting the possibilities into groups and proving the claim for each group."),
+    F("Which logic technique uses a quantity that stays unchanged while a process proceeds?", "invariant", ["counterexample","contrapositive","proof by cases"], "An argument using an invariant uses a quantity that stays unchanged while a process proceeds."),
+    F("Which logic technique chooses a largest or smallest example to constrain the remaining possibilities?", "extremal principle", ["counterexample","contrapositive","proof by cases"], "The extremal principle chooses a largest or smallest example to constrain the remaining possibilities."),
+    F("Which logic technique constructs an example different from every entry of a proposed list by changing a different position for each entry?", "diagonal argument", ["counterexample","contrapositive","proof by cases"], "A diagonal argument constructs an example different from every entry of a proposed list by changing a different position for each entry."),
+  ]),
+  T("dec-rewrite-12-03-7", "How Sets Are Related", [
+    F("Which set relation or operation combines all members that are in either of two sets?", "union", ["intersection","complement","symmetric difference"], "A union combines all members that are in either of two sets."),
+    F("Which set relation or operation keeps exactly the members shared by both sets?", "intersection", ["union","complement","symmetric difference"], "An intersection keeps exactly the members shared by both sets."),
+    F("Which set relation or operation keeps the members of a given universe outside a chosen set?", "complement", ["union","intersection","symmetric difference"], "A complement keeps the members of a given universe outside a chosen set."),
+    F("Which set relation or operation keeps the members in exactly one of two sets?", "symmetric difference", ["union","intersection","complement"], "A symmetric difference keeps the members in exactly one of two sets."),
+    F("Which set relation or operation forms ordered pairs with the first member taken from one set and the second from another?", "Cartesian product", ["union","intersection","complement"], "A Cartesian product forms ordered pairs with the first member taken from one set and the second from another."),
+    F("Which set relation or operation contains every subset of a given set, including the empty set?", "power set", ["union","intersection","complement"], "A power set contains every subset of a given set, including the empty set."),
+  ]),
+];

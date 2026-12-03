@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-17-1", "Cinematography Oscars · 1980–1999 · 3", [
+    F("Which film won the Oscar for Cinematography at the 1987 ceremony?", "The Mission", ["Out of Africa","The Killing Fields","Fanny & Alexander"], "The film The Mission won the Oscar for Cinematography at the 1987 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1986 ceremony?", "Out of Africa", ["The Mission","The Killing Fields","Fanny & Alexander"], "The film Out of Africa won the Oscar for Cinematography at the 1986 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1985 ceremony?", "The Killing Fields", ["The Mission","Out of Africa","Fanny & Alexander"], "The film The Killing Fields won the Oscar for Cinematography at the 1985 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1984 ceremony?", "Fanny & Alexander", ["The Mission","Out of Africa","The Killing Fields"], "The film Fanny & Alexander won the Oscar for Cinematography at the 1984 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1983 ceremony?", "Gandhi", ["The Mission","Out of Africa","The Killing Fields"], "The film Gandhi won the Oscar for Cinematography at the 1983 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1982 ceremony?", "Reds", ["The Mission","Out of Africa","The Killing Fields"], "The film Reds won the Oscar for Cinematography at the 1982 ceremony."),
+  ]),
+  T("dec-rewrite-12-17-2", "Art Direction Oscars · 1980–1999 · 3", [
+    F("Which film won the Oscar for Art Direction at the 1986 ceremony?", "Out of Africa", ["Amadeus","Fanny & Alexander","Gandhi"], "The film Out of Africa won the Oscar for Art Direction at the 1986 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1985 ceremony?", "Amadeus", ["Out of Africa","Fanny & Alexander","Gandhi"], "The film Amadeus won the Oscar for Art Direction at the 1985 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1984 ceremony?", "Fanny & Alexander", ["Out of Africa","Amadeus","Gandhi"], "The film Fanny & Alexander won the Oscar for Art Direction at the 1984 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1983 ceremony?", "Gandhi", ["Out of Africa","Amadeus","Fanny & Alexander"], "The film Gandhi won the Oscar for Art Direction at the 1983 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1982 ceremony?", "Raiders of the Lost Ark", ["Out of Africa","Amadeus","Fanny & Alexander"], "The film Raiders of the Lost Ark won the Oscar for Art Direction at the 1982 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1981 ceremony?", "Tess", ["Out of Africa","Amadeus","Fanny & Alexander"], "The film Tess won the Oscar for Art Direction at the 1981 ceremony."),
+  ]),
+  T("dec-rewrite-12-17-3", "Actress in a Supporting Role Oscars · 1980–1999 · 3", [
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1987 ceremony?", "Hannah and Her Sisters", ["Prizzi's Honor","A Passage to India","Tootsie"], "The film Hannah and Her Sisters won the Oscar for Actress in a Supporting Role at the 1987 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1986 ceremony?", "Prizzi's Honor", ["Hannah and Her Sisters","A Passage to India","Tootsie"], "The film Prizzi's Honor won the Oscar for Actress in a Supporting Role at the 1986 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1985 ceremony?", "A Passage to India", ["Hannah and Her Sisters","Prizzi's Honor","Tootsie"], "The film A Passage to India won the Oscar for Actress in a Supporting Role at the 1985 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1983 ceremony?", "Tootsie", ["Hannah and Her Sisters","Prizzi's Honor","A Passage to India"], "The film Tootsie won the Oscar for Actress in a Supporting Role at the 1983 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1982 ceremony?", "Reds", ["Hannah and Her Sisters","Prizzi's Honor","A Passage to India"], "The film Reds won the Oscar for Actress in a Supporting Role at the 1982 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1981 ceremony?", "Melvin and Howard", ["Hannah and Her Sisters","Prizzi's Honor","A Passage to India"], "The film Melvin and Howard won the Oscar for Actress in a Supporting Role at the 1981 ceremony."),
+  ]),
+  T("dec-rewrite-12-17-4", "Actress in a Leading Role Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Actress in a Leading Role at the 1993 ceremony?", "Howards End", ["The Silence of the Lambs","Misery","Driving Miss Daisy"], "The film Howards End won the Oscar for Actress in a Leading Role at the 1993 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 1992 ceremony?", "The Silence of the Lambs", ["Howards End","Misery","Driving Miss Daisy"], "The film The Silence of the Lambs won the Oscar for Actress in a Leading Role at the 1992 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 1991 ceremony?", "Misery", ["Howards End","The Silence of the Lambs","Driving Miss Daisy"], "The film Misery won the Oscar for Actress in a Leading Role at the 1991 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 1990 ceremony?", "Driving Miss Daisy", ["Howards End","The Silence of the Lambs","Misery"], "The film Driving Miss Daisy won the Oscar for Actress in a Leading Role at the 1990 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 1989 ceremony?", "The Accused", ["Howards End","The Silence of the Lambs","Misery"], "The film The Accused won the Oscar for Actress in a Leading Role at the 1989 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 1988 ceremony?", "Moonstruck", ["Howards End","The Silence of the Lambs","Misery"], "The film Moonstruck won the Oscar for Actress in a Leading Role at the 1988 ceremony."),
+  ]),
+  T("dec-rewrite-12-17-5", "Actor in a Supporting Role Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1993 ceremony?", "Unforgiven", ["City Slickers","Good Fellas","Glory"], "The film Unforgiven won the Oscar for Actor in a Supporting Role at the 1993 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1992 ceremony?", "City Slickers", ["Unforgiven","Good Fellas","Glory"], "The film City Slickers won the Oscar for Actor in a Supporting Role at the 1992 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1991 ceremony?", "Good Fellas", ["Unforgiven","City Slickers","Glory"], "The film Good Fellas won the Oscar for Actor in a Supporting Role at the 1991 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1990 ceremony?", "Glory", ["Unforgiven","City Slickers","Good Fellas"], "The film Glory won the Oscar for Actor in a Supporting Role at the 1990 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1989 ceremony?", "A Fish Called Wanda", ["Unforgiven","City Slickers","Good Fellas"], "The film A Fish Called Wanda won the Oscar for Actor in a Supporting Role at the 1989 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1988 ceremony?", "The Untouchables", ["Unforgiven","City Slickers","Good Fellas"], "The film The Untouchables won the Oscar for Actor in a Supporting Role at the 1988 ceremony."),
+  ]),
+  T("dec-rewrite-12-17-6", "Actor in a Leading Role Oscars · 1980–1999", [
+    F("Which film won the Oscar for Actor in a Leading Role at the 1999 ceremony?", "Life Is Beautiful", ["As Good as It Gets","Shine","Leaving Las Vegas"], "The film Life Is Beautiful won the Oscar for Actor in a Leading Role at the 1999 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 1998 ceremony?", "As Good as It Gets", ["Life Is Beautiful","Shine","Leaving Las Vegas"], "The film As Good as It Gets won the Oscar for Actor in a Leading Role at the 1998 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 1997 ceremony?", "Shine", ["Life Is Beautiful","As Good as It Gets","Leaving Las Vegas"], "The film Shine won the Oscar for Actor in a Leading Role at the 1997 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 1996 ceremony?", "Leaving Las Vegas", ["Life Is Beautiful","As Good as It Gets","Shine"], "The film Leaving Las Vegas won the Oscar for Actor in a Leading Role at the 1996 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 1995 ceremony?", "Forrest Gump", ["Life Is Beautiful","As Good as It Gets","Shine"], "The film Forrest Gump won the Oscar for Actor in a Leading Role at the 1995 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 1994 ceremony?", "Philadelphia", ["Life Is Beautiful","As Good as It Gets","Shine"], "The film Philadelphia won the Oscar for Actor in a Leading Role at the 1994 ceremony."),
+  ]),
+  T("dec-rewrite-12-17-7", "Short Film (Live Action) Oscars · 1980–1999", [
+    F("Which film won the Oscar for Short Film (Live Action) at the 1998 ceremony?", "Visas and Virtue", ["Dear Diary","Lieberman in Love","Omnibus"], "The film Visas and Virtue won the Oscar for Short Film (Live Action) at the 1998 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 1997 ceremony?", "Dear Diary", ["Visas and Virtue","Lieberman in Love","Omnibus"], "The film Dear Diary won the Oscar for Short Film (Live Action) at the 1997 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 1996 ceremony?", "Lieberman in Love", ["Visas and Virtue","Dear Diary","Omnibus"], "The film Lieberman in Love won the Oscar for Short Film (Live Action) at the 1996 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 1993 ceremony?", "Omnibus", ["Visas and Virtue","Dear Diary","Lieberman in Love"], "The film Omnibus won the Oscar for Short Film (Live Action) at the 1993 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 1992 ceremony?", "Session Man", ["Visas and Virtue","Dear Diary","Lieberman in Love"], "The film Session Man won the Oscar for Short Film (Live Action) at the 1992 ceremony."),
+    F("Which film won the Oscar for Short Film (Live Action) at the 1991 ceremony?", "The Lunch Date", ["Visas and Virtue","Dear Diary","Lieberman in Love"], "The film The Lunch Date won the Oscar for Short Film (Live Action) at the 1991 ceremony."),
+  ]),
+];

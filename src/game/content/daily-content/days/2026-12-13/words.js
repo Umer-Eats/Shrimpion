@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-13-1", "A–H · Plants · 18", [
+    F("Which noun means tall grass with smooth bluish leaf sheaths grown for hay in the United States?", "bluestem", ["blusher","bocconia","bolete"], "The noun bluestem means tall grass with smooth bluish leaf sheaths grown for hay in the United States."),
+    F("Which noun means yellowish edible agaric that usually turns red when touched?", "blusher", ["bluestem","bocconia","bolete"], "The noun blusher means yellowish edible agaric that usually turns red when touched."),
+    F("Which noun means herb of China and Japan widely cultivated for its plumelike panicles of creamy white flowers?", "bocconia", ["bluestem","blusher","bolete"], "The noun bocconia means herb of China and Japan widely cultivated for its plumelike panicles of creamy white flowers."),
+    F("Which noun means any fungus of the family Boletaceae?", "bolete", ["bluestem","blusher","bocconia"], "The noun bolete means any fungus of the family Boletaceae."),
+    F("Which noun means the rounded seed-bearing capsule of a cotton or flax plant?", "boll", ["bluestem","blusher","bocconia"], "The noun boll means the rounded seed-bearing capsule of a cotton or flax plant."),
+    F("Which noun means a dwarfed ornamental tree or shrub grown in a tray or shallow pot?", "bonsai", ["bluestem","blusher","bocconia"], "The noun bonsai means a dwarfed ornamental tree or shrub grown in a tray or shallow pot."),
+  ]),
+  T("dec-rewrite-12-13-2", "A–H · Animals · 25", [
+    F("Which noun means large dark-colored food fish of the Atlantic coast of North America?", "blackfish", ["blackfly","blackpoll","blacksnake"], "The noun blackfish means large dark-colored food fish of the Atlantic coast of North America."),
+    F("Which noun means blackish aphid that infests e.g. beans and sugar beets?", "blackfly", ["blackfish","blackpoll","blacksnake"], "The noun blackfly means blackish aphid that infests e.g. beans and sugar beets."),
+    F("Which noun means North American warbler having a black-and-white head?", "blackpoll", ["blackfish","blackfly","blacksnake"], "The noun blackpoll means North American warbler having a black-and-white head."),
+    F("Which noun means large harmless shiny black North American snake?", "blacksnake", ["blackfish","blackfly","blackpoll"], "The noun blacksnake means large harmless shiny black North American snake."),
+    F("Which noun means mule deer of western Rocky Mountains?", "blacktail", ["blackfish","blackfly","blackpoll"], "The noun blacktail means mule deer of western Rocky Mountains."),
+    F("Which noun means similar to and found with black rockweed?", "bladderwrack", ["blackfish","blackfly","blackpoll"], "The noun bladderwrack means similar to and found with black rockweed."),
+  ]),
+  T("dec-rewrite-12-13-3", "A–H · Groups · 18", [
+    F("Which noun means a compact mass?", "chunk", ["church","citizenry","clade"], "The noun chunk means a compact mass."),
+    F("Which noun means one of the groups of Christians who have their own beliefs and forms of worship?", "church", ["chunk","citizenry","clade"], "The noun church means one of the groups of Christians who have their own beliefs and forms of worship."),
+    F("Which noun means the body of citizens of a state or country?", "citizenry", ["chunk","church","clade"], "The noun citizenry means the body of citizens of a state or country."),
+    F("Which noun means a group of biological taxa or species that share features inherited from a common ancestor?", "clade", ["chunk","church","citizenry"], "The noun clade means a group of biological taxa or species that share features inherited from a common ancestor."),
+    F("Which noun means group of people related by blood or marriage?", "clan", ["chunk","church","citizenry"], "The noun clan means group of people related by blood or marriage."),
+    F("Which noun means a group of followers hired to applaud at a performance?", "claque", ["chunk","church","citizenry"], "The noun claque means a group of followers hired to applaud at a performance."),
+  ]),
+  T("dec-rewrite-12-13-4", "A–H · Objects and Tools · 21", [
+    F("Which noun means any medicine used to suppress or relieve coughing?", "antitussive", ["anvil","anxiolytic","apadana"], "The noun antitussive means any medicine used to suppress or relieve coughing."),
+    F("Which noun means a heavy block of iron or steel on which hot metals are shaped by hammering?", "anvil", ["antitussive","anxiolytic","apadana"], "The noun anvil means a heavy block of iron or steel on which hot metals are shaped by hammering."),
+    F("Which noun means a tranquilizer used to relieve anxiety and reduce tension and irritability?", "anxiolytic", ["antitussive","anvil","apadana"], "The noun anxiolytic means a tranquilizer used to relieve anxiety and reduce tension and irritability."),
+    F("Which noun means the great hall in ancient Persian palaces?", "apadana", ["antitussive","anvil","anxiolytic"], "The noun apadana means the great hall in ancient Persian palaces."),
+    F("Which noun means a device that controls amount of light admitted?", "aperture", ["antitussive","anvil","anxiolytic"], "The noun aperture means a device that controls amount of light admitted."),
+    F("Which noun means a shed containing a number of beehives?", "apiary", ["antitussive","anvil","anxiolytic"], "The noun apiary means a shed containing a number of beehives."),
+  ]),
+  T("dec-rewrite-12-13-5", "A–H · Sizes and Quantities · 21", [
+    F("Which noun means a unit of force equal to the force that imparts an acceleration of 1 cm/sec/sec to a mass of 1 gram?", "dyne", ["ebit","eibit","eighteen"], "The noun dyne means a unit of force equal to the force that imparts an acceleration of 1 cm/sec/sec to a mass of 1 gram."),
+    F("Which noun means a unit of information equal to 1000 petabits or 10^18 bits?", "ebit", ["dyne","eighteen","eighter"], "The noun ebit means a unit of information equal to 1000 petabits or 10^18 bits."),
+    F("Which noun means a unit of information equal to 1024 pebibits or 2^60 bits?", "eibit", ["dyne","eighteen","eighter"], "The noun eibit means a unit of information equal to 1024 pebibits or 2^60 bits."),
+    F("Which noun means the cardinal number that is the sum of seventeen and one?", "eighteen", ["dyne","ebit","eibit"], "The noun eighteen means the cardinal number that is the sum of seventeen and one."),
+    F("Which noun means the cardinal number that is the sum of seven and one?", "eighter", ["dyne","ebit","eibit"], "The noun eighter means the cardinal number that is the sum of seven and one."),
+    F("Which noun means the cardinal number that is the product of ten and eight?", "eighty", ["dyne","ebit","eibit"], "The noun eighty means the cardinal number that is the product of ten and eight."),
+  ]),
+  T("dec-rewrite-12-13-6", "A–H · Acts and Activities · 20", [
+    F("Which noun means malicious burning to destroy property?", "arson", ["arteriography","arthrocentesis","arthrodesis"], "The noun arson means malicious burning to destroy property."),
+    F("Which noun means roentgenographic examination of arteries?", "arteriography", ["arson","arthrocentesis","arthrodesis"], "The noun arteriography means roentgenographic examination of arteries."),
+    F("Which noun means removal of fluid from a joint by centesis?", "arthrocentesis", ["arson","arteriography","arthrodesis"], "The noun arthrocentesis means removal of fluid from a joint by centesis."),
+    F("Which noun means the surgical fixation of a joint which is intended to result in bone fusion?", "arthrodesis", ["arson","arteriography","arthrocentesis"], "The noun arthrodesis means the surgical fixation of a joint which is intended to result in bone fusion."),
+    F("Which noun means surgical reconstruction or replacement of a malformed or degenerated joint?", "arthroplasty", ["arson","arteriography","arthrocentesis"], "The noun arthroplasty means surgical reconstruction or replacement of a malformed or degenerated joint."),
+    F("Which noun means the act of changing location in an upward direction?", "ascending", ["arson","arteriography","arthrocentesis"], "The noun ascending means the act of changing location in an upward direction."),
+  ]),
+  T("dec-rewrite-12-13-7", "A–H · States and Conditions · 35", [
+    F("Which noun means the state of being elsewhere than in particular place?", "awayness", ["azoturia","azymia","backache"], "The noun awayness means the state of being elsewhere than in particular place."),
+    F("Which noun means excess of urea in the urine?", "azoturia", ["awayness","azymia","backache"], "The noun azoturia means excess of urea in the urine."),
+    F("Which noun means absence of an enzyme?", "azymia", ["awayness","azoturia","backache"], "The noun azymia means absence of an enzyme."),
+    F("Which noun means an ache localized in the back?", "backache", ["awayness","azoturia","azymia"], "The noun backache means an ache localized in the back."),
+    F("Which noun means a secondary or inferior position or status?", "backseat", ["awayness","azoturia","azymia"], "The noun backseat means a secondary or inferior position or status."),
+    F("Which noun means inflammation of the head of the penis?", "balanitis", ["awayness","azoturia","azymia"], "The noun balanitis means inflammation of the head of the penis."),
+  ]),
+];

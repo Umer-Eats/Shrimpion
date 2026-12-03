@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-03-1", "Writing (Adapted Screenplay) Oscars · 2020–2025", [
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2025 ceremony?", "Conclave", ["American Fiction","Women Talking","CODA"], "The film Conclave won the Oscar for Writing (Adapted Screenplay) at the 2025 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2024 ceremony?", "American Fiction", ["Conclave","Women Talking","CODA"], "The film American Fiction won the Oscar for Writing (Adapted Screenplay) at the 2024 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2023 ceremony?", "Women Talking", ["Conclave","American Fiction","CODA"], "The film Women Talking won the Oscar for Writing (Adapted Screenplay) at the 2023 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2022 ceremony?", "CODA", ["Conclave","American Fiction","Women Talking"], "The film CODA won the Oscar for Writing (Adapted Screenplay) at the 2022 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2021 ceremony?", "The Father", ["Conclave","American Fiction","Women Talking"], "The film The Father won the Oscar for Writing (Adapted Screenplay) at the 2021 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2020 ceremony?", "Jojo Rabbit", ["Conclave","American Fiction","Women Talking"], "The film Jojo Rabbit won the Oscar for Writing (Adapted Screenplay) at the 2020 ceremony."),
+  ]),
+  T("dec-rewrite-12-03-2", "Visual Effects Oscars · 2020–2025", [
+    F("Which film won the Oscar for Visual Effects at the 2025 ceremony?", "Dune: Part Two", ["Godzilla Minus One","Avatar: The Way of Water","Dune"], "The film Dune: Part Two won the Oscar for Visual Effects at the 2025 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2024 ceremony?", "Godzilla Minus One", ["Dune: Part Two","Avatar: The Way of Water","Dune"], "The film Godzilla Minus One won the Oscar for Visual Effects at the 2024 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2023 ceremony?", "Avatar: The Way of Water", ["Dune: Part Two","Godzilla Minus One","Dune"], "The film Avatar: The Way of Water won the Oscar for Visual Effects at the 2023 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2022 ceremony?", "Dune", ["Dune: Part Two","Godzilla Minus One","Avatar: The Way of Water"], "The film Dune won the Oscar for Visual Effects at the 2022 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2021 ceremony?", "Tenet", ["Dune: Part Two","Godzilla Minus One","Avatar: The Way of Water"], "The film Tenet won the Oscar for Visual Effects at the 2021 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 2020 ceremony?", "1917", ["Dune: Part Two","Godzilla Minus One","Avatar: The Way of Water"], "The film 1917 won the Oscar for Visual Effects at the 2020 ceremony."),
+  ]),
+  T("dec-rewrite-12-03-3", "Makeup and Hairstyling Oscars · 2020–2025", [
+    F("Which film won the Oscar for Makeup and Hairstyling at the 2025 ceremony?", "The Substance", ["Poor Things","The Whale","The Eyes of Tammy Faye"], "The film The Substance won the Oscar for Makeup and Hairstyling at the 2025 ceremony."),
+    F("Which film won the Oscar for Makeup and Hairstyling at the 2024 ceremony?", "Poor Things", ["The Substance","The Whale","The Eyes of Tammy Faye"], "The film Poor Things won the Oscar for Makeup and Hairstyling at the 2024 ceremony."),
+    F("Which film won the Oscar for Makeup and Hairstyling at the 2023 ceremony?", "The Whale", ["The Substance","Poor Things","The Eyes of Tammy Faye"], "The film The Whale won the Oscar for Makeup and Hairstyling at the 2023 ceremony."),
+    F("Which film won the Oscar for Makeup and Hairstyling at the 2022 ceremony?", "The Eyes of Tammy Faye", ["The Substance","Poor Things","The Whale"], "The film The Eyes of Tammy Faye won the Oscar for Makeup and Hairstyling at the 2022 ceremony."),
+    F("Which film won the Oscar for Makeup and Hairstyling at the 2021 ceremony?", "Ma Rainey's Black Bottom", ["The Substance","Poor Things","The Whale"], "The film Ma Rainey's Black Bottom won the Oscar for Makeup and Hairstyling at the 2021 ceremony."),
+    F("Which film won the Oscar for Makeup and Hairstyling at the 2020 ceremony?", "Bombshell", ["The Substance","Poor Things","The Whale"], "The film Bombshell won the Oscar for Makeup and Hairstyling at the 2020 ceremony."),
+  ]),
+  T("dec-rewrite-12-03-4", "International Feature Film Oscars · 2020–2025", [
+    F("Which film won the Oscar for International Feature Film at the 2025 ceremony?", "Brazil", ["United Kingdom","Germany","Japan"], "The film Brazil won the Oscar for International Feature Film at the 2025 ceremony."),
+    F("Which film won the Oscar for International Feature Film at the 2024 ceremony?", "United Kingdom", ["Brazil","Germany","Japan"], "The film United Kingdom won the Oscar for International Feature Film at the 2024 ceremony."),
+    F("Which film won the Oscar for International Feature Film at the 2023 ceremony?", "Germany", ["Brazil","United Kingdom","Japan"], "The film Germany won the Oscar for International Feature Film at the 2023 ceremony."),
+    F("Which film won the Oscar for International Feature Film at the 2022 ceremony?", "Japan", ["Brazil","United Kingdom","Germany"], "The film Japan won the Oscar for International Feature Film at the 2022 ceremony."),
+    F("Which film won the Oscar for International Feature Film at the 2021 ceremony?", "Denmark", ["Brazil","United Kingdom","Germany"], "The film Denmark won the Oscar for International Feature Film at the 2021 ceremony."),
+    F("Which film won the Oscar for International Feature Film at the 2020 ceremony?", "South Korea", ["Brazil","United Kingdom","Germany"], "The film South Korea won the Oscar for International Feature Film at the 2020 ceremony."),
+  ]),
+  T("dec-rewrite-12-03-5", "Actor in a Leading Role Oscars · 2020–2025", [
+    F("Which film won the Oscar for Actor in a Leading Role at the 2025 ceremony?", "The Brutalist", ["Oppenheimer","The Whale","King Richard"], "The film The Brutalist won the Oscar for Actor in a Leading Role at the 2025 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2024 ceremony?", "Oppenheimer", ["The Brutalist","The Whale","King Richard"], "The film Oppenheimer won the Oscar for Actor in a Leading Role at the 2024 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2023 ceremony?", "The Whale", ["The Brutalist","Oppenheimer","King Richard"], "The film The Whale won the Oscar for Actor in a Leading Role at the 2023 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2022 ceremony?", "King Richard", ["The Brutalist","Oppenheimer","The Whale"], "The film King Richard won the Oscar for Actor in a Leading Role at the 2022 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2021 ceremony?", "The Father", ["The Brutalist","Oppenheimer","The Whale"], "The film The Father won the Oscar for Actor in a Leading Role at the 2021 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2020 ceremony?", "Joker", ["The Brutalist","Oppenheimer","The Whale"], "The film Joker won the Oscar for Actor in a Leading Role at the 2020 ceremony."),
+  ]),
+  T("dec-rewrite-12-03-6", "Writing (Original Screenplay) Oscars · 2000–2019", [
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 2019 ceremony?", "Green Book", ["Get Out","Manchester by the Sea","Spotlight"], "The film Green Book won the Oscar for Writing (Original Screenplay) at the 2019 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 2018 ceremony?", "Get Out", ["Green Book","Manchester by the Sea","Spotlight"], "The film Get Out won the Oscar for Writing (Original Screenplay) at the 2018 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 2017 ceremony?", "Manchester by the Sea", ["Green Book","Get Out","Spotlight"], "The film Manchester by the Sea won the Oscar for Writing (Original Screenplay) at the 2017 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 2016 ceremony?", "Spotlight", ["Green Book","Get Out","Manchester by the Sea"], "The film Spotlight won the Oscar for Writing (Original Screenplay) at the 2016 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 2014 ceremony?", "Her", ["Green Book","Get Out","Manchester by the Sea"], "The film Her won the Oscar for Writing (Original Screenplay) at the 2014 ceremony."),
+    F("Which film won the Oscar for Writing (Original Screenplay) at the 2013 ceremony?", "Django Unchained", ["Green Book","Get Out","Manchester by the Sea"], "The film Django Unchained won the Oscar for Writing (Original Screenplay) at the 2013 ceremony."),
+  ]),
+  T("dec-rewrite-12-03-7", "Writing (Adapted Screenplay) Oscars · 2000–2019", [
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2019 ceremony?", "BlacKkKlansman", ["Call Me by Your Name","Moonlight","The Big Short"], "The film BlacKkKlansman won the Oscar for Writing (Adapted Screenplay) at the 2019 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2018 ceremony?", "Call Me by Your Name", ["BlacKkKlansman","Moonlight","The Big Short"], "The film Call Me by Your Name won the Oscar for Writing (Adapted Screenplay) at the 2018 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2017 ceremony?", "Moonlight", ["BlacKkKlansman","Call Me by Your Name","The Big Short"], "The film Moonlight won the Oscar for Writing (Adapted Screenplay) at the 2017 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2016 ceremony?", "The Big Short", ["BlacKkKlansman","Call Me by Your Name","Moonlight"], "The film The Big Short won the Oscar for Writing (Adapted Screenplay) at the 2016 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2015 ceremony?", "The Imitation Game", ["BlacKkKlansman","Call Me by Your Name","Moonlight"], "The film The Imitation Game won the Oscar for Writing (Adapted Screenplay) at the 2015 ceremony."),
+    F("Which film won the Oscar for Writing (Adapted Screenplay) at the 2014 ceremony?", "12 Years a Slave", ["BlacKkKlansman","Call Me by Your Name","Moonlight"], "The film 12 Years a Slave won the Oscar for Writing (Adapted Screenplay) at the 2014 ceremony."),
+  ]),
+];

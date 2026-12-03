@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-01-01-1", "A–H · Plants · 66", [
+    F("Which noun means filamentous hairlike growth on a plant?", "fuzz", ["galangal","galbulus","galingale"], "The noun fuzz means filamentous hairlike growth on a plant."),
+    F("Which noun means southeastern Asian perennial with aromatic roots?", "galangal", ["fuzz","galbulus","gallberry"], "The noun galangal means southeastern Asian perennial with aromatic roots."),
+    F("Which noun means the seed-producing cone of a cypress tree?", "galbulus", ["fuzz","galangal","galingale"], "The noun galbulus means the seed-producing cone of a cypress tree."),
+    F("Which noun means European sedge having rough-edged leaves and spikelets of reddish flowers and aromatic roots?", "galingale", ["fuzz","galbulus","gallberry"], "The noun galingale means European sedge having rough-edged leaves and spikelets of reddish flowers and aromatic roots."),
+    F("Which noun means evergreen holly of eastern North America with oblong leathery leaves and small black berries?", "gallberry", ["fuzz","galangal","galbulus"], "The noun gallberry means evergreen holly of eastern North America with oblong leathery leaves and small black berries."),
+    F("Which noun means cell or organ in which gametes develop?", "gametangium", ["fuzz","galangal","galbulus"], "The noun gametangium means cell or organ in which gametes develop."),
+  ]),
+  T("dec-rewrite-01-01-2", "A–H · Animals · 63", [
+    F("Which noun means large American feline resembling a lion?", "cougar", ["courlan","cowbird","cowfish"], "The noun cougar means large American feline resembling a lion."),
+    F("Which noun means wading bird of South America and Central America?", "courlan", ["cougar","cowbird","cowfish"], "The noun courlan means wading bird of South America and Central America."),
+    F("Which noun means North American blackbird that follows cattle and lays eggs in other birds' nests?", "cowbird", ["cougar","courlan","cowfish"], "The noun cowbird means North American blackbird that follows cattle and lays eggs in other birds' nests."),
+    F("Which noun means trunkfish having hornlike spines over the eyes?", "cowfish", ["cougar","courlan","cowbird"], "The noun cowfish means trunkfish having hornlike spines over the eyes."),
+    F("Which noun means enterovirus causing a disease resembling poliomyelitis but without paralysis?", "coxsackievirus", ["cougar","courlan","cowbird"], "The noun coxsackievirus means enterovirus causing a disease resembling poliomyelitis but without paralysis."),
+    F("Which noun means offspring of a coyote and a dog?", "coydog", ["cougar","courlan","cowbird"], "The noun coydog means offspring of a coyote and a dog."),
+  ]),
+  T("dec-rewrite-01-01-3", "A–H · Objects and Tools · 53", [
+    F("Which noun means the framework of a bed?", "bedframe", ["bedpan","bedpost","bedroll"], "The noun bedframe means the framework of a bed."),
+    F("Which noun means a shallow vessel used by a bedridden patient for defecation and urination?", "bedpan", ["bedframe","bedpost","bedroll"], "The noun bedpan means a shallow vessel used by a bedridden patient for defecation and urination."),
+    F("Which noun means any of 4 vertical supports at the corners of a bedstead?", "bedpost", ["bedframe","bedpan","bedroll"], "The noun bedpost means any of 4 vertical supports at the corners of a bedstead."),
+    F("Which noun means bedding rolled up for carrying?", "bedroll", ["bedframe","bedpan","bedpost"], "The noun bedroll means bedding rolled up for carrying."),
+    F("Which noun means a room used primarily for sleeping?", "bedroom", ["bedframe","bedpan","bedpost"], "The noun bedroom means a room used primarily for sleeping."),
+    F("Which noun means decorative cover for a bed?", "bedspread", ["bedframe","bedpan","bedpost"], "The noun bedspread means decorative cover for a bed."),
+  ]),
+  T("dec-rewrite-01-01-4", "A–H · Acts and Activities · 65", [
+    F("Which noun means a deception for profit to yourself?", "cheating", ["checkout","cheiloscopy","chemotaxis"], "The noun cheating means a deception for profit to yourself."),
+    F("Which noun means the act of inspecting or verifying?", "checkout", ["cheating","cheesing","cheiloscopy"], "The noun checkout means the act of inspecting or verifying."),
+    F("Which noun means To play a game or sport in a manner that is effective but requires little skill?", "cheesing", ["checkout","cheiloscopy","chemotaxis"], "The noun cheesing means To play a game or sport in a manner that is effective but requires little skill."),
+    F("Which noun means a forensic investigation technique that deals with identification of humans based on lip traces?", "cheiloscopy", ["cheating","checkout","cheesing"], "The noun cheiloscopy means a forensic investigation technique that deals with identification of humans based on lip traces."),
+    F("Which noun means movement by a cell or organism in reaction to a chemical stimulus?", "chemotaxis", ["cheating","checkout","cheesing"], "The noun chemotaxis means movement by a cell or organism in reaction to a chemical stimulus."),
+    F("Which noun means biting and grinding food in your mouth so it becomes soft enough to swallow?", "chewing", ["checkout","cheiloscopy","chemotaxis"], "The noun chewing means biting and grinding food in your mouth so it becomes soft enough to swallow."),
+  ]),
+  T("dec-rewrite-01-01-5", "A–H · States and Conditions · 73", [
+    F("Which noun means a bluish discoloration of the skin and mucous membranes?", "cyanosis", ["cyberphobia","cyclopia","cyclothymia"], "The noun cyanosis means a bluish discoloration of the skin and mucous membranes."),
+    F("Which noun means irrational fear of computers or technology?", "cyberphobia", ["cyanosis","cyclopia","cyclothymia"], "The noun cyberphobia means irrational fear of computers or technology."),
+    F("Which noun means a developmental abnormality in which there is only one eye?", "cyclopia", ["cyanosis","cyberphobia","cyclothymia"], "The noun cyclopia means a developmental abnormality in which there is only one eye."),
+    F("Which noun means a mild bipolar disorder that persists over a long time?", "cyclothymia", ["cyanosis","cyberphobia","cyclopia"], "The noun cyclothymia means a mild bipolar disorder that persists over a long time."),
+    F("Which noun means a morbid fear of dogs?", "cynophobia", ["cyanosis","cyclopia","cyclothymia"], "The noun cynophobia means a morbid fear of dogs."),
+    F("Which noun means a closed sac that develops abnormally in some body structure?", "cyst", ["cyanosis","cyberphobia","cyclopia"], "The noun cyst means a closed sac that develops abnormally in some body structure."),
+  ]),
+  T("dec-rewrite-01-01-6", "A–H · Events · 24", [
+    F("Which noun means a change for the worse?", "deformation", ["deliquium","demolition","denouement"], "The noun deformation means a change for the worse."),
+    F("Which noun means a spontaneous loss of consciousness caused by insufficient blood to the brain?", "deliquium", ["deformation","demolition","denouement"], "The noun deliquium means a spontaneous loss of consciousness caused by insufficient blood to the brain."),
+    F("Which noun means an event that completely destroys something?", "demolition", ["deformation","deliquium","denouement"], "The noun demolition means an event that completely destroys something."),
+    F("Which noun means the outcome of a complex sequence of events?", "denouement", ["deformation","deliquium","demolition"], "The noun denouement means the outcome of a complex sequence of events."),
+    F("Which noun means an increase in the density of something?", "densification", ["deformation","deliquium","demolition"], "The noun densification means an increase in the density of something."),
+    F("Which noun means an accident in which a train runs off its track?", "derailment", ["deformation","deliquium","demolition"], "The noun derailment means an accident in which a train runs off its track."),
+  ]),
+  T("dec-rewrite-01-01-7", "A–H · Occupations and People · 5", [
+    F("Which noun means an authority or official empowered to abolish or annul or repeal?", "abrogator", ["absconder","absentee","absolutist"], "The noun abrogator means an authority or official empowered to abolish or annul or repeal."),
+    F("Which noun means a fugitive who runs away and hides to avoid arrest or prosecution?", "absconder", ["abrogator","absentee","absolutist"], "The noun absconder means a fugitive who runs away and hides to avoid arrest or prosecution."),
+    F("Which noun means one that is absent or not in residence?", "absentee", ["abrogator","absconder","absolutist"], "The noun absentee means one that is absent or not in residence."),
+    F("Which noun means one who advocates absolutism?", "absolutist", ["abrogator","absconder","absentee"], "The noun absolutist means one who advocates absolutism."),
+    F("Which noun means someone who grants absolution?", "absolver", ["abrogator","absconder","absentee"], "The noun absolver means someone who grants absolution."),
+    F("Which noun means someone who practices self denial as a spiritual discipline?", "abstainer", ["abrogator","absconder","absentee"], "The noun abstainer means someone who practices self denial as a spiritual discipline."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-13-1", "Sound Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Sound at the 1993 ceremony?", "The Last of the Mohicans", ["Dances With Wolves","Glory","Bird"], "The film The Last of the Mohicans won the Oscar for Sound at the 1993 ceremony."),
+    F("Which film won the Oscar for Sound at the 1991 ceremony?", "Dances With Wolves", ["The Last of the Mohicans","Glory","Bird"], "The film Dances With Wolves won the Oscar for Sound at the 1991 ceremony."),
+    F("Which film won the Oscar for Sound at the 1990 ceremony?", "Glory", ["The Last of the Mohicans","Dances With Wolves","Bird"], "The film Glory won the Oscar for Sound at the 1990 ceremony."),
+    F("Which film won the Oscar for Sound at the 1989 ceremony?", "Bird", ["The Last of the Mohicans","Dances With Wolves","Glory"], "The film Bird won the Oscar for Sound at the 1989 ceremony."),
+    F("Which film won the Oscar for Sound at the 1988 ceremony?", "The Last Emperor", ["The Last of the Mohicans","Dances With Wolves","Glory"], "The film The Last Emperor won the Oscar for Sound at the 1988 ceremony."),
+    F("Which film won the Oscar for Sound at the 1987 ceremony?", "Platoon", ["The Last of the Mohicans","Dances With Wolves","Glory"], "The film Platoon won the Oscar for Sound at the 1987 ceremony."),
+  ]),
+  T("dec-rewrite-12-13-2", "Short Film (Animated) Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Short Film (Animated) at the 1992 ceremony?", "Manipulation", ["Creature Comforts","Balance","Tin Toy"], "The film Manipulation won the Oscar for Short Film (Animated) at the 1992 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1991 ceremony?", "Creature Comforts", ["Manipulation","Balance","Tin Toy"], "The film Creature Comforts won the Oscar for Short Film (Animated) at the 1991 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1990 ceremony?", "Balance", ["Manipulation","Creature Comforts","Tin Toy"], "The film Balance won the Oscar for Short Film (Animated) at the 1990 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1989 ceremony?", "Tin Toy", ["Manipulation","Creature Comforts","Balance"], "The film Tin Toy won the Oscar for Short Film (Animated) at the 1989 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1987 ceremony?", "A Greek Tragedy", ["Manipulation","Creature Comforts","Balance"], "The film A Greek Tragedy won the Oscar for Short Film (Animated) at the 1987 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1986 ceremony?", "Anna & Bella", ["Manipulation","Creature Comforts","Balance"], "The film Anna & Bella won the Oscar for Short Film (Animated) at the 1986 ceremony."),
+  ]),
+  T("dec-rewrite-12-13-3", "Best Picture Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Best Picture at the 1993 ceremony?", "Unforgiven", ["The Silence of the Lambs","Dances With Wolves","Driving Miss Daisy"], "The film Unforgiven won the Oscar for Best Picture at the 1993 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1992 ceremony?", "The Silence of the Lambs", ["Unforgiven","Dances With Wolves","Driving Miss Daisy"], "The film The Silence of the Lambs won the Oscar for Best Picture at the 1992 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1991 ceremony?", "Dances With Wolves", ["Unforgiven","The Silence of the Lambs","Driving Miss Daisy"], "The film Dances With Wolves won the Oscar for Best Picture at the 1991 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1990 ceremony?", "Driving Miss Daisy", ["Unforgiven","The Silence of the Lambs","Dances With Wolves"], "The film Driving Miss Daisy won the Oscar for Best Picture at the 1990 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1989 ceremony?", "Rain Man", ["Unforgiven","The Silence of the Lambs","Dances With Wolves"], "The film Rain Man won the Oscar for Best Picture at the 1989 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1988 ceremony?", "The Last Emperor", ["Unforgiven","The Silence of the Lambs","Dances With Wolves"], "The film The Last Emperor won the Oscar for Best Picture at the 1988 ceremony."),
+  ]),
+  T("dec-rewrite-12-13-4", "Makeup Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Makeup at the 1993 ceremony?", "Bram Stoker's Dracula", ["Dick Tracy","Driving Miss Daisy","Beetlejuice"], "The film Bram Stoker's Dracula won the Oscar for Makeup at the 1993 ceremony."),
+    F("Which film won the Oscar for Makeup at the 1991 ceremony?", "Dick Tracy", ["Bram Stoker's Dracula","Driving Miss Daisy","Beetlejuice"], "The film Dick Tracy won the Oscar for Makeup at the 1991 ceremony."),
+    F("Which film won the Oscar for Makeup at the 1990 ceremony?", "Driving Miss Daisy", ["Bram Stoker's Dracula","Dick Tracy","Beetlejuice"], "The film Driving Miss Daisy won the Oscar for Makeup at the 1990 ceremony."),
+    F("Which film won the Oscar for Makeup at the 1989 ceremony?", "Beetlejuice", ["Bram Stoker's Dracula","Dick Tracy","Driving Miss Daisy"], "The film Beetlejuice won the Oscar for Makeup at the 1989 ceremony."),
+    F("Which film won the Oscar for Makeup at the 1988 ceremony?", "Harry and the Hendersons", ["Bram Stoker's Dracula","Dick Tracy","Driving Miss Daisy"], "The film Harry and the Hendersons won the Oscar for Makeup at the 1988 ceremony."),
+    F("Which film won the Oscar for Makeup at the 1987 ceremony?", "The Fly", ["Bram Stoker's Dracula","Dick Tracy","Driving Miss Daisy"], "The film The Fly won the Oscar for Makeup at the 1987 ceremony."),
+  ]),
+  T("dec-rewrite-12-13-5", "Foreign Language Film Oscars · 1980–1999", [
+    F("Which film won the Oscar for Foreign Language Film at the 1999 ceremony?", "Life Is Beautiful", ["Character","Kolya","Antonia's Line"], "The film Life Is Beautiful won the Oscar for Foreign Language Film at the 1999 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1998 ceremony?", "Character", ["Life Is Beautiful","Kolya","Antonia's Line"], "The film Character won the Oscar for Foreign Language Film at the 1998 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1997 ceremony?", "Kolya", ["Life Is Beautiful","Character","Antonia's Line"], "The film Kolya won the Oscar for Foreign Language Film at the 1997 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1996 ceremony?", "Antonia's Line", ["Life Is Beautiful","Character","Kolya"], "The film Antonia's Line won the Oscar for Foreign Language Film at the 1996 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1995 ceremony?", "Burnt by the Sun", ["Life Is Beautiful","Character","Kolya"], "The film Burnt by the Sun won the Oscar for Foreign Language Film at the 1995 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1994 ceremony?", "Belle Epoque", ["Life Is Beautiful","Character","Kolya"], "The film Belle Epoque won the Oscar for Foreign Language Film at the 1994 ceremony."),
+  ]),
+  T("dec-rewrite-12-13-6", "Film Editing Oscars · 1980–1999", [
+    F("Which film won the Oscar for Film Editing at the 1999 ceremony?", "Saving Private Ryan", ["Titanic","The English Patient","Apollo 13"], "The film Saving Private Ryan won the Oscar for Film Editing at the 1999 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1998 ceremony?", "Titanic", ["Saving Private Ryan","The English Patient","Apollo 13"], "The film Titanic won the Oscar for Film Editing at the 1998 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1997 ceremony?", "The English Patient", ["Saving Private Ryan","Titanic","Apollo 13"], "The film The English Patient won the Oscar for Film Editing at the 1997 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1996 ceremony?", "Apollo 13", ["Saving Private Ryan","Titanic","The English Patient"], "The film Apollo 13 won the Oscar for Film Editing at the 1996 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1995 ceremony?", "Forrest Gump", ["Saving Private Ryan","Titanic","The English Patient"], "The film Forrest Gump won the Oscar for Film Editing at the 1995 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1994 ceremony?", "Schindler's List", ["Saving Private Ryan","Titanic","The English Patient"], "The film Schindler's List won the Oscar for Film Editing at the 1994 ceremony."),
+  ]),
+  T("dec-rewrite-12-13-7", "Documentary (Feature) Oscars · 1980–1999", [
+    F("Which film won the Oscar for Documentary (Feature) at the 1999 ceremony?", "The Last Days", ["The Long Way Home","When We Were Kings","Anne Frank Remembered"], "The film The Last Days won the Oscar for Documentary (Feature) at the 1999 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1998 ceremony?", "The Long Way Home", ["The Last Days","When We Were Kings","Anne Frank Remembered"], "The film The Long Way Home won the Oscar for Documentary (Feature) at the 1998 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1997 ceremony?", "When We Were Kings", ["The Last Days","The Long Way Home","Anne Frank Remembered"], "The film When We Were Kings won the Oscar for Documentary (Feature) at the 1997 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1996 ceremony?", "Anne Frank Remembered", ["The Last Days","The Long Way Home","When We Were Kings"], "The film Anne Frank Remembered won the Oscar for Documentary (Feature) at the 1996 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1993 ceremony?", "The Panama Deception", ["The Last Days","The Long Way Home","When We Were Kings"], "The film The Panama Deception won the Oscar for Documentary (Feature) at the 1993 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 1991 ceremony?", "American Dream", ["The Last Days","The Long Way Home","When We Were Kings"], "The film American Dream won the Oscar for Documentary (Feature) at the 1991 ceremony."),
+  ]),
+];

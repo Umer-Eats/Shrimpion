@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-27-1", "A–H · Plants · 48", [
+    F("Which noun means any of several leguminous plants of western North America causing locoism in livestock?", "crazyweed", ["creamcups","cress","crinkleroot"], "The noun crazyweed means any of several leguminous plants of western North America causing locoism in livestock."),
+    F("Which noun means California plant with small pale yellow flowers?", "creamcups", ["crazyweed","cress","crinkleroot"], "The noun creamcups means California plant with small pale yellow flowers."),
+    F("Which noun means any of various plants of the family Cruciferae with edible leaves that have a pungent taste?", "cress", ["crazyweed","creamcups","crinkleroot"], "The noun cress means any of various plants of the family Cruciferae with edible leaves that have a pungent taste."),
+    F("Which noun means North American herb with pungent scaly or toothed roots?", "crinkleroot", ["crazyweed","creamcups","cress"], "The noun crinkleroot means North American herb with pungent scaly or toothed roots."),
+    F("Which noun means the yield from plants in a single growing season?", "crop", ["crazyweed","creamcups","cress"], "The noun crop means the yield from plants in a single growing season."),
+    F("Which noun means any of several lichens of the genus Parmelia from which reddish brown or purple dyes are made?", "crotal", ["crazyweed","creamcups","cress"], "The noun crotal means any of several lichens of the genus Parmelia from which reddish brown or purple dyes are made."),
+  ]),
+  T("dec-rewrite-12-27-2", "A–H · Animals · 51", [
+    F("Which noun means gregarious burrowing rodent larger than the chinchillas?", "chinchillon", ["chlamyphore","chlorofucin","chondrichthian"], "The noun chinchillon means gregarious burrowing rodent larger than the chinchillas."),
+    F("Which noun means very small Argentine armadillo with pale silky hair and pink plates on head and neck?", "chlamyphore", ["chinchillon","chlorofucin","chondrichthian"], "The noun chlamyphore means very small Argentine armadillo with pale silky hair and pink plates on head and neck."),
+    F("Which noun means the chlorophyll present in brown algae, diatoms, and flagellates?", "chlorofucin", ["chinchillon","chlamyphore","chondrichthian"], "The noun chlorofucin means the chlorophyll present in brown algae, diatoms, and flagellates."),
+    F("Which noun means fishes in which the skeleton may be calcified but not ossified?", "chondrichthian", ["chinchillon","chlamyphore","chlorofucin"], "The noun chondrichthian means fishes in which the skeleton may be calcified but not ossified."),
+    F("Which noun means the area of mesoderm that forms the notochord?", "chordamesoderm", ["chinchillon","chlamyphore","chlorofucin"], "The noun chordamesoderm means the area of mesoderm that forms the notochord."),
+    F("Which noun means any animal of the phylum Chordata having a notochord or spinal column?", "chordate", ["chinchillon","chlamyphore","chlorofucin"], "The noun chordate means any animal of the phylum Chordata having a notochord or spinal column."),
+  ]),
+  T("dec-rewrite-12-27-3", "A–H · Groups · 41", [
+    F("Which noun means a group of followers or enthusiasts?", "following", ["forest","formation","forum"], "The noun following means a group of followers or enthusiasts."),
+    F("Which noun means the trees and other plants in a large densely wooded area?", "forest", ["following","formation","forum"], "The noun forest means the trees and other plants in a large densely wooded area."),
+    F("Which noun means an arrangement of people or things acting as a unit?", "formation", ["following","forest","forum"], "The noun formation means an arrangement of people or things acting as a unit."),
+    F("Which noun means a public meeting or assembly for open discussion?", "forum", ["following","forest","formation"], "The noun forum means a public meeting or assembly for open discussion."),
+    F("Which noun means four people considered as a unit?", "foursome", ["following","forest","formation"], "The noun foursome means four people considered as a unit."),
+    F("Which noun means a social club for male undergraduates?", "frat", ["following","forest","formation"], "The noun frat means a social club for male undergraduates."),
+  ]),
+  T("dec-rewrite-12-27-4", "A–H · Objects and Tools · 39", [
+    F("Which noun means cases used to carry belongings when traveling?", "baggage", ["bagging","bagnio","bagwig"], "The noun baggage means cases used to carry belongings when traveling."),
+    F("Which noun means coarse fabric used for bags or sacks?", "bagging", ["baggage","bagnio","bailey"], "The noun bagging means coarse fabric used for bags or sacks."),
+    F("Which noun means a building where prostitutes are available?", "bagnio", ["baggage","bagging","bailey"], "The noun bagnio means a building where prostitutes are available."),
+    F("Which noun means an 18th-century wig with hair pushed back into a bag?", "bagwig", ["baggage","bailey","balaclava"], "The noun bagwig means an 18th-century wig with hair pushed back into a bag."),
+    F("Which noun means the outer courtyard of a castle?", "bailey", ["baggage","bagging","bagnio"], "The noun bailey means the outer courtyard of a castle."),
+    F("Which noun means a cap that is close-fitting and woolen and covers all of the head but the face?", "balaclava", ["baggage","bagging","bagnio"], "The noun balaclava means a cap that is close-fitting and woolen and covers all of the head but the face."),
+  ]),
+  T("dec-rewrite-12-27-5", "A–H · Acts and Activities · 51", [
+    F("Which noun means a rapid active commotion?", "bustle", ["busywork","butchering","buyback"], "The noun bustle means a rapid active commotion."),
+    F("Which noun means active work of little value?", "busywork", ["bustle","butchering","buyback"], "The noun busywork means active work of little value."),
+    F("Which noun means the business of a butcher?", "butchering", ["bustle","busywork","buyback"], "The noun butchering means the business of a butcher."),
+    F("Which noun means the act of purchasing back something previously sold?", "buyback", ["bustle","busywork","butchering"], "The noun buyback means the act of purchasing back something previously sold."),
+    F("Which noun means acquisition of a company by purchasing a controlling percentage of its stock?", "buyout", ["bustle","busywork","butchering"], "The noun buyout means acquisition of a company by purchasing a controlling percentage of its stock."),
+    F("Which noun means incidental activity performed by an actor for dramatic effect?", "byplay", ["bustle","busywork","butchering"], "The noun byplay means incidental activity performed by an actor for dramatic effect."),
+  ]),
+  T("dec-rewrite-12-27-6", "A–H · States and Conditions · 56", [
+    F("Which noun means swelling of the scrotum resulting from chronic lymphatic obstruction?", "chyloderma", ["circumstance","citizenship","clamminess"], "The noun chyloderma means swelling of the scrotum resulting from chronic lymphatic obstruction."),
+    F("Which noun means a condition that accompanies or influences some event or activity?", "circumstance", ["chyloderma","citizenship","clamminess"], "The noun circumstance means a condition that accompanies or influences some event or activity."),
+    F("Which noun means the status of a citizen with rights and duties?", "citizenship", ["chyloderma","circumstance","clamminess"], "The noun citizenship means the status of a citizen with rights and duties."),
+    F("Which noun means unpleasant wetness?", "clamminess", ["chyloderma","circumstance","citizenship"], "The noun clamminess means unpleasant wetness."),
+    F("Which noun means disability of walking due to crippling of the legs or feet?", "claudication", ["chyloderma","circumstance","citizenship"], "The noun claudication means disability of walking due to crippling of the legs or feet."),
+    F("Which noun means a morbid fear of being closed in a confined space?", "claustrophobia", ["chyloderma","circumstance","citizenship"], "The noun claustrophobia means a morbid fear of being closed in a confined space."),
+  ]),
+  T("dec-rewrite-12-27-7", "A–H · Events · 4", [
+    F("Which noun means an event that is experienced as indicating important things to come?", "augury", ["auspice","autogamy","avalanche"], "The noun augury means an event that is experienced as indicating important things to come."),
+    F("Which noun means a favorable omen?", "auspice", ["augury","autogamy","avalanche"], "The noun auspice means a favorable omen."),
+    F("Which noun means self-fertilization in plants?", "autogamy", ["augury","auspice","avalanche"], "The noun autogamy means self-fertilization in plants."),
+    F("Which noun means a slide of large masses of snow and ice and mud down a mountain?", "avalanche", ["augury","auspice","autogamy"], "The noun avalanche means a slide of large masses of snow and ice and mud down a mountain."),
+    F("Which noun means the backward escape of gases and unburned gunpowder after a gun is fired?", "backfire", ["augury","auspice","autogamy"], "The noun backfire means the backward escape of gases and unburned gunpowder after a gun is fired."),
+    F("Which noun means a flow that returns toward its source?", "backflow", ["augury","auspice","autogamy"], "The noun backflow means a flow that returns toward its source."),
+  ]),
+];

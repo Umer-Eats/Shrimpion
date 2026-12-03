@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-29-1", "Actress in a Supporting Role Oscars · 1940–1959 · 3", [
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1946 ceremony?", "National Velvet", ["For Whom the Bell Tolls","Mrs. Miniver","The Great Lie"], "The film National Velvet won the Oscar for Actress in a Supporting Role at the 1946 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1944 ceremony?", "For Whom the Bell Tolls", ["National Velvet","Mrs. Miniver","The Great Lie"], "The film For Whom the Bell Tolls won the Oscar for Actress in a Supporting Role at the 1944 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1943 ceremony?", "Mrs. Miniver", ["National Velvet","For Whom the Bell Tolls","The Great Lie"], "The film Mrs. Miniver won the Oscar for Actress in a Supporting Role at the 1943 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1942 ceremony?", "The Great Lie", ["National Velvet","For Whom the Bell Tolls","Mrs. Miniver"], "The film The Great Lie won the Oscar for Actress in a Supporting Role at the 1942 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1941 ceremony?", "The Grapes of Wrath", ["National Velvet","For Whom the Bell Tolls","Mrs. Miniver"], "The film The Grapes of Wrath won the Oscar for Actress in a Supporting Role at the 1941 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1940 ceremony?", "Gone with the Wind", ["National Velvet","For Whom the Bell Tolls","Mrs. Miniver"], "The film Gone with the Wind won the Oscar for Actress in a Supporting Role at the 1940 ceremony."),
+  ]),
+  T("dec-rewrite-12-29-2", "Actress Oscars · 1940–1959 · 3", [
+    F("Which film won the Oscar for Actress at the 1947 ceremony?", "To Each His Own", ["Mildred Pierce","Gaslight","The Song of Bernadette"], "The film To Each His Own won the Oscar for Actress at the 1947 ceremony."),
+    F("Which film won the Oscar for Actress at the 1946 ceremony?", "Mildred Pierce", ["To Each His Own","Gaslight","The Song of Bernadette"], "The film Mildred Pierce won the Oscar for Actress at the 1946 ceremony."),
+    F("Which film won the Oscar for Actress at the 1945 ceremony?", "Gaslight", ["To Each His Own","Mildred Pierce","The Song of Bernadette"], "The film Gaslight won the Oscar for Actress at the 1945 ceremony."),
+    F("Which film won the Oscar for Actress at the 1944 ceremony?", "The Song of Bernadette", ["To Each His Own","Mildred Pierce","Gaslight"], "The film The Song of Bernadette won the Oscar for Actress at the 1944 ceremony."),
+    F("Which film won the Oscar for Actress at the 1943 ceremony?", "Mrs. Miniver", ["To Each His Own","Mildred Pierce","Gaslight"], "The film Mrs. Miniver won the Oscar for Actress at the 1943 ceremony."),
+    F("Which film won the Oscar for Actress at the 1942 ceremony?", "Suspicion", ["To Each His Own","Mildred Pierce","Gaslight"], "The film Suspicion won the Oscar for Actress at the 1942 ceremony."),
+  ]),
+  T("dec-rewrite-12-29-3", "Actor in a Supporting Role Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1953 ceremony?", "Viva Zapata!", ["A Streetcar Named Desire","All about Eve","Twelve O'Clock High"], "The film Viva Zapata! won the Oscar for Actor in a Supporting Role at the 1953 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1952 ceremony?", "A Streetcar Named Desire", ["Viva Zapata!","All about Eve","Twelve O'Clock High"], "The film A Streetcar Named Desire won the Oscar for Actor in a Supporting Role at the 1952 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1951 ceremony?", "All about Eve", ["Viva Zapata!","A Streetcar Named Desire","Twelve O'Clock High"], "The film All about Eve won the Oscar for Actor in a Supporting Role at the 1951 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1950 ceremony?", "Twelve O'Clock High", ["Viva Zapata!","A Streetcar Named Desire","All about Eve"], "The film Twelve O'Clock High won the Oscar for Actor in a Supporting Role at the 1950 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1948 ceremony?", "Miracle on 34th Street", ["Viva Zapata!","A Streetcar Named Desire","All about Eve"], "The film Miracle on 34th Street won the Oscar for Actor in a Supporting Role at the 1948 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1946 ceremony?", "A Tree Grows in Brooklyn", ["Viva Zapata!","A Streetcar Named Desire","All about Eve"], "The film A Tree Grows in Brooklyn won the Oscar for Actor in a Supporting Role at the 1946 ceremony."),
+  ]),
+  T("dec-rewrite-12-29-4", "Actor Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Actor at the 1952 ceremony?", "The African Queen", ["Cyrano de Bergerac","All the King's Men","Hamlet"], "The film The African Queen won the Oscar for Actor at the 1952 ceremony."),
+    F("Which film won the Oscar for Actor at the 1951 ceremony?", "Cyrano de Bergerac", ["The African Queen","All the King's Men","Hamlet"], "The film Cyrano de Bergerac won the Oscar for Actor at the 1951 ceremony."),
+    F("Which film won the Oscar for Actor at the 1950 ceremony?", "All the King's Men", ["The African Queen","Cyrano de Bergerac","Hamlet"], "The film All the King's Men won the Oscar for Actor at the 1950 ceremony."),
+    F("Which film won the Oscar for Actor at the 1949 ceremony?", "Hamlet", ["The African Queen","Cyrano de Bergerac","All the King's Men"], "The film Hamlet won the Oscar for Actor at the 1949 ceremony."),
+    F("Which film won the Oscar for Actor at the 1948 ceremony?", "A Double Life", ["The African Queen","Cyrano de Bergerac","All the King's Men"], "The film A Double Life won the Oscar for Actor at the 1948 ceremony."),
+    F("Which film won the Oscar for Actor at the 1946 ceremony?", "The Lost Weekend", ["The African Queen","Cyrano de Bergerac","All the King's Men"], "The film The Lost Weekend won the Oscar for Actor at the 1946 ceremony."),
+  ]),
+  T("dec-rewrite-12-29-5", "Sound Recording Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Sound Recording at the 1951 ceremony?", "All about Eve", ["Twelve O'Clock High","The Snake Pit","The Bishop's Wife"], "The film All about Eve won the Oscar for Sound Recording at the 1951 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1950 ceremony?", "Twelve O'Clock High", ["All about Eve","The Snake Pit","The Bishop's Wife"], "The film Twelve O'Clock High won the Oscar for Sound Recording at the 1950 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1949 ceremony?", "The Snake Pit", ["All about Eve","Twelve O'Clock High","The Bishop's Wife"], "The film The Snake Pit won the Oscar for Sound Recording at the 1949 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1948 ceremony?", "The Bishop's Wife", ["All about Eve","Twelve O'Clock High","The Snake Pit"], "The film The Bishop's Wife won the Oscar for Sound Recording at the 1948 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1947 ceremony?", "The Jolson Story", ["All about Eve","Twelve O'Clock High","The Snake Pit"], "The film The Jolson Story won the Oscar for Sound Recording at the 1947 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1946 ceremony?", "The Bells of St. Mary's", ["All about Eve","Twelve O'Clock High","The Snake Pit"], "The film The Bells of St. Mary's won the Oscar for Sound Recording at the 1946 ceremony."),
+  ]),
+  T("dec-rewrite-12-29-6", "Writing (Motion Picture Story) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Writing (Motion Picture Story) at the 1957 ceremony?", "The Brave One", ["Love Me or Leave Me","Broken Lance","Roman Holiday"], "The film The Brave One won the Oscar for Writing (Motion Picture Story) at the 1957 ceremony."),
+    F("Which film won the Oscar for Writing (Motion Picture Story) at the 1956 ceremony?", "Love Me or Leave Me", ["The Brave One","Broken Lance","Roman Holiday"], "The film Love Me or Leave Me won the Oscar for Writing (Motion Picture Story) at the 1956 ceremony."),
+    F("Which film won the Oscar for Writing (Motion Picture Story) at the 1955 ceremony?", "Broken Lance", ["The Brave One","Love Me or Leave Me","Roman Holiday"], "The film Broken Lance won the Oscar for Writing (Motion Picture Story) at the 1955 ceremony."),
+    F("Which film won the Oscar for Writing (Motion Picture Story) at the 1954 ceremony?", "Roman Holiday", ["The Brave One","Love Me or Leave Me","Broken Lance"], "The film Roman Holiday won the Oscar for Writing (Motion Picture Story) at the 1954 ceremony."),
+    F("Which film won the Oscar for Writing (Motion Picture Story) at the 1952 ceremony?", "Seven Days to Noon", ["The Brave One","Love Me or Leave Me","Broken Lance"], "The film Seven Days to Noon won the Oscar for Writing (Motion Picture Story) at the 1952 ceremony."),
+    F("Which film won the Oscar for Writing (Motion Picture Story) at the 1951 ceremony?", "Panic in the Streets", ["The Brave One","Love Me or Leave Me","Broken Lance"], "The film Panic in the Streets won the Oscar for Writing (Motion Picture Story) at the 1951 ceremony."),
+  ]),
+  T("dec-rewrite-12-29-7", "Short Subject (Two-reel) Oscars · 1940–1959", [
+    F("Which film won the Oscar for Short Subject (Two-reel) at the 1957 ceremony?", "The Bespoke Overcoat", ["The Face of Lincoln","A Time Out of War","Bear Country"], "The film The Bespoke Overcoat won the Oscar for Short Subject (Two-reel) at the 1957 ceremony."),
+    F("Which film won the Oscar for Short Subject (Two-reel) at the 1956 ceremony?", "The Face of Lincoln", ["The Bespoke Overcoat","A Time Out of War","Bear Country"], "The film The Face of Lincoln won the Oscar for Short Subject (Two-reel) at the 1956 ceremony."),
+    F("Which film won the Oscar for Short Subject (Two-reel) at the 1955 ceremony?", "A Time Out of War", ["The Bespoke Overcoat","The Face of Lincoln","Bear Country"], "The film A Time Out of War won the Oscar for Short Subject (Two-reel) at the 1955 ceremony."),
+    F("Which film won the Oscar for Short Subject (Two-reel) at the 1954 ceremony?", "Bear Country", ["The Bespoke Overcoat","The Face of Lincoln","A Time Out of War"], "The film Bear Country won the Oscar for Short Subject (Two-reel) at the 1954 ceremony."),
+    F("Which film won the Oscar for Short Subject (Two-reel) at the 1953 ceremony?", "Water Birds", ["The Bespoke Overcoat","The Face of Lincoln","A Time Out of War"], "The film Water Birds won the Oscar for Short Subject (Two-reel) at the 1953 ceremony."),
+    F("Which film won the Oscar for Short Subject (Two-reel) at the 1952 ceremony?", "Nature's Half Acre", ["The Bespoke Overcoat","The Face of Lincoln","A Time Out of War"], "The film Nature's Half Acre won the Oscar for Short Subject (Two-reel) at the 1952 ceremony."),
+  ]),
+];

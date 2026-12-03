@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-13-1", "Best Rap Album · Grammys 2000–2019 · 2", [
+    F("Which album won the Grammy for Best Rap Album at the 56th annual ceremony?", "The Heist", ["Take Care","Relapse","Tha Carter III"], "The album “The Heist” by Macklemore & Ryan Lewis won the Grammy for Best Rap Album at the 56th annual ceremony."),
+    F("Which album won the Grammy for Best Rap Album at the 55th annual ceremony?", "Take Care", ["The Heist","Relapse","Tha Carter III"], "The album “Take Care” by Drake won the Grammy for Best Rap Album at the 55th annual ceremony."),
+    F("Which album won the Grammy for Best Rap Album at the 52nd annual ceremony?", "Relapse", ["The Heist","Take Care","Tha Carter III"], "The album “Relapse” by Eminem won the Grammy for Best Rap Album at the 52nd annual ceremony."),
+    F("Which album won the Grammy for Best Rap Album at the 51st annual ceremony?", "Tha Carter III", ["The Heist","Take Care","Relapse"], "The album “Tha Carter III” by Lil Wayne won the Grammy for Best Rap Album at the 51st annual ceremony."),
+    F("Which album won the Grammy for Best Rap Album at the 50th annual ceremony?", "Graduation", ["The Heist","Take Care","Relapse"], "The album “Graduation” by Kanye West won the Grammy for Best Rap Album at the 50th annual ceremony."),
+    F("Which album won the Grammy for Best Rap Album at the 49th annual ceremony?", "Release Therapy", ["The Heist","Take Care","Relapse"], "The album “Release Therapy” by Ludacris won the Grammy for Best Rap Album at the 49th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-13-2", "Album Of The Year · Grammys 2000–2019", [
+    F("Which album won the Grammy for Album Of The Year at the 61st annual ceremony?", "Golden Hour", ["24K Magic","25","1989"], "The album “Golden Hour” by Kacey Musgraves won the Grammy for Album Of The Year at the 61st annual ceremony."),
+    F("Which album won the Grammy for Album Of The Year at the 60th annual ceremony?", "24K Magic", ["Golden Hour","25","1989"], "The album “24K Magic” by Bruno Mars won the Grammy for Album Of The Year at the 60th annual ceremony."),
+    F("Which album won the Grammy for Album Of The Year at the 59th annual ceremony?", "25", ["Golden Hour","24K Magic","1989"], "The album “25” by Adele won the Grammy for Album Of The Year at the 59th annual ceremony."),
+    F("Which album won the Grammy for Album Of The Year at the 58th annual ceremony?", "1989", ["Golden Hour","24K Magic","25"], "The album “1989” by Taylor Swift won the Grammy for Album Of The Year at the 58th annual ceremony."),
+    F("Which album won the Grammy for Album Of The Year at the 57th annual ceremony?", "Morning Phase", ["Golden Hour","24K Magic","25"], "The album “Morning Phase” by Beck won the Grammy for Album Of The Year at the 57th annual ceremony."),
+    F("Which album won the Grammy for Album Of The Year at the 56th annual ceremony?", "Random Access Memories", ["Golden Hour","24K Magic","25"], "The album “Random Access Memories” by Daft Punk won the Grammy for Album Of The Year at the 56th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-13-3", "Best Engineered Album, Non-Classical · Grammys 2000–2019", [
+    F("Which album won the Grammy for Best Engineered Album, Non-Classical at the 61st annual ceremony?", "Colors", ["24K Magic","Blackstar","Sound & Color"], "The album “Colors” won the Grammy for Best Engineered Album, Non-Classical at the 61st annual ceremony."),
+    F("Which album won the Grammy for Best Engineered Album, Non-Classical at the 60th annual ceremony?", "24K Magic", ["Colors","Blackstar","Sound & Color"], "The album “24K Magic” won the Grammy for Best Engineered Album, Non-Classical at the 60th annual ceremony."),
+    F("Which album won the Grammy for Best Engineered Album, Non-Classical at the 59th annual ceremony?", "Blackstar", ["Colors","24K Magic","Sound & Color"], "The album “Blackstar” won the Grammy for Best Engineered Album, Non-Classical at the 59th annual ceremony."),
+    F("Which album won the Grammy for Best Engineered Album, Non-Classical at the 58th annual ceremony?", "Sound & Color", ["Colors","24K Magic","Blackstar"], "The album “Sound & Color” won the Grammy for Best Engineered Album, Non-Classical at the 58th annual ceremony."),
+    F("Which album won the Grammy for Best Engineered Album, Non-Classical at the 57th annual ceremony?", "Morning Phase", ["Colors","24K Magic","Blackstar"], "The album “Morning Phase” won the Grammy for Best Engineered Album, Non-Classical at the 57th annual ceremony."),
+    F("Which album won the Grammy for Best Engineered Album, Non-Classical at the 56th annual ceremony?", "Random Access Memories", ["Colors","24K Magic","Blackstar"], "The album “Random Access Memories” won the Grammy for Best Engineered Album, Non-Classical at the 56th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-13-4", "Best Pop Vocal Album · Grammys 2000–2019", [
+    F("Which album won the Grammy for Best Pop Vocal Album at the 61st annual ceremony?", "Sweetener", ["25","1989","In The Lonely Hour"], "The album “Sweetener” by Ariana Grande won the Grammy for Best Pop Vocal Album at the 61st annual ceremony."),
+    F("Which album won the Grammy for Best Pop Vocal Album at the 59th annual ceremony?", "25", ["Sweetener","1989","In The Lonely Hour"], "The album “25” by Adele won the Grammy for Best Pop Vocal Album at the 59th annual ceremony."),
+    F("Which album won the Grammy for Best Pop Vocal Album at the 58th annual ceremony?", "1989", ["Sweetener","25","In The Lonely Hour"], "The album “1989” by Taylor Swift won the Grammy for Best Pop Vocal Album at the 58th annual ceremony."),
+    F("Which album won the Grammy for Best Pop Vocal Album at the 57th annual ceremony?", "In The Lonely Hour", ["Sweetener","25","1989"], "The album “In The Lonely Hour” by Sam Smith won the Grammy for Best Pop Vocal Album at the 57th annual ceremony."),
+    F("Which album won the Grammy for Best Pop Vocal Album at the 56th annual ceremony?", "Unorthodox Jukebox", ["Sweetener","25","1989"], "The album “Unorthodox Jukebox” by Bruno Mars won the Grammy for Best Pop Vocal Album at the 56th annual ceremony."),
+    F("Which album won the Grammy for Best Pop Vocal Album at the 55th annual ceremony?", "Stronger", ["Sweetener","25","1989"], "The album “Stronger” by Kelly Clarkson won the Grammy for Best Pop Vocal Album at the 55th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-13-5", "Best Urban Contemporary Album · Grammys 2000–2019", [
+    F("Which album won the Grammy for Best Urban Contemporary Album at the 61st annual ceremony?", "Everything Is Love", ["Starboy","Lemonade","Girl"], "The album “Everything Is Love” by The Carters won the Grammy for Best Urban Contemporary Album at the 61st annual ceremony."),
+    F("Which album won the Grammy for Best Urban Contemporary Album at the 60th annual ceremony?", "Starboy", ["Everything Is Love","Lemonade","Girl"], "The album “Starboy” by The Weeknd won the Grammy for Best Urban Contemporary Album at the 60th annual ceremony."),
+    F("Which album won the Grammy for Best Urban Contemporary Album at the 59th annual ceremony?", "Lemonade", ["Everything Is Love","Starboy","Girl"], "The album “Lemonade” by Beyoncé won the Grammy for Best Urban Contemporary Album at the 59th annual ceremony."),
+    F("Which album won the Grammy for Best Urban Contemporary Album at the 57th annual ceremony?", "Girl", ["Everything Is Love","Starboy","Lemonade"], "The album “Girl” by Pharrell Williams won the Grammy for Best Urban Contemporary Album at the 57th annual ceremony."),
+    F("Which album won the Grammy for Best Urban Contemporary Album at the 56th annual ceremony?", "Unapologetic", ["Everything Is Love","Starboy","Lemonade"], "The album “Unapologetic” by Rihanna won the Grammy for Best Urban Contemporary Album at the 56th annual ceremony."),
+    F("Which album won the Grammy for Best Urban Contemporary Album at the 55th annual ceremony?", "Channel Orange", ["Everything Is Love","Starboy","Lemonade"], "The album “Channel Orange” by Frank Ocean won the Grammy for Best Urban Contemporary Album at the 55th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-13-6", "Best Tropical Latin Album · Grammys 2000–2019", [
+    F("Which album won the Grammy for Best Tropical Latin Album at the 61st annual ceremony?", "Anniversary", ["Salsa Big Band","Donde Están?","Son De Panamá"], "The album “Anniversary” by Spanish Harlem Orchestra won the Grammy for Best Tropical Latin Album at the 61st annual ceremony."),
+    F("Which album won the Grammy for Best Tropical Latin Album at the 60th annual ceremony?", "Salsa Big Band", ["Anniversary","Donde Están?","Son De Panamá"], "The album “Salsa Big Band” by Rubén Blades Con Roberto Delgado & Orquesta won the Grammy for Best Tropical Latin Album at the 60th annual ceremony."),
+    F("Which album won the Grammy for Best Tropical Latin Album at the 59th annual ceremony?", "Donde Están?", ["Anniversary","Salsa Big Band","Son De Panamá"], "The album “Donde Están?” by Jose Lugo & Guasábara Combo won the Grammy for Best Tropical Latin Album at the 59th annual ceremony."),
+    F("Which album won the Grammy for Best Tropical Latin Album at the 58th annual ceremony?", "Son De Panamá", ["Anniversary","Salsa Big Band","Donde Están?"], "The album “Son De Panamá” by Rubén Blades Con Roberto Delgado & Orquesta won the Grammy for Best Tropical Latin Album at the 58th annual ceremony."),
+    F("Which album won the Grammy for Best Tropical Latin Album at the 57th annual ceremony?", "Más + Corazón Profundo", ["Anniversary","Salsa Big Band","Donde Están?"], "The album “Más + Corazón Profundo” by Carlos Vives won the Grammy for Best Tropical Latin Album at the 57th annual ceremony."),
+    F("Which album won the Grammy for Best Tropical Latin Album at the 56th annual ceremony?", "Pacific Mambo Orchestra", ["Anniversary","Salsa Big Band","Donde Están?"], "The album “Pacific Mambo Orchestra” won the Grammy for Best Tropical Latin Album at the 56th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-13-7", "Best Song Written For Visual Media · Grammys 2000–2019", [
+    F("Which recording won the Grammy for Best Song Written For Visual Media at the 61st annual ceremony?", "Shallow", ["How Far I'll Go","Can't Stop The Feeling!","Glory"], "The recording “Shallow” won the Grammy for Best Song Written For Visual Media at the 61st annual ceremony."),
+    F("Which recording won the Grammy for Best Song Written For Visual Media at the 60th annual ceremony?", "How Far I'll Go", ["Shallow","Can't Stop The Feeling!","Glory"], "The recording “How Far I'll Go” won the Grammy for Best Song Written For Visual Media at the 60th annual ceremony."),
+    F("Which recording won the Grammy for Best Song Written For Visual Media at the 59th annual ceremony?", "Can't Stop The Feeling!", ["Shallow","How Far I'll Go","Glory"], "The recording “Can't Stop The Feeling!” won the Grammy for Best Song Written For Visual Media at the 59th annual ceremony."),
+    F("Which recording won the Grammy for Best Song Written For Visual Media at the 58th annual ceremony?", "Glory", ["Shallow","How Far I'll Go","Can't Stop The Feeling!"], "The recording “Glory” won the Grammy for Best Song Written For Visual Media at the 58th annual ceremony."),
+    F("Which recording won the Grammy for Best Song Written For Visual Media at the 57th annual ceremony?", "Let It Go", ["Shallow","How Far I'll Go","Can't Stop The Feeling!"], "The recording “Let It Go” won the Grammy for Best Song Written For Visual Media at the 57th annual ceremony."),
+    F("Which recording won the Grammy for Best Song Written For Visual Media at the 56th annual ceremony?", "Skyfall", ["Shallow","How Far I'll Go","Can't Stop The Feeling!"], "The recording “Skyfall” won the Grammy for Best Song Written For Visual Media at the 56th annual ceremony."),
+  ]),
+];

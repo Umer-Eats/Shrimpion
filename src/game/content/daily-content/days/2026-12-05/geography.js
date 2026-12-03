@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-05-1", "Land Borders · Asia · 2", [
+    F("Which country shares land borders with Afghanistan, Bhutan, Hong Kong, India, Kazakhstan, Kyrgyzstan, Laos, Macau, Mongolia, Myanmar, Nepal, North Korea, Pakistan, Russia, Tajikistan, Vietnam?", "China", ["Georgia","Indonesia","India"], "The country China shares land borders with Afghanistan, Bhutan, Hong Kong, India, Kazakhstan, Kyrgyzstan, Laos, Macau, Mongolia, Myanmar, Nepal, North Korea, Pakistan, Russia, Tajikistan, Vietnam."),
+    F("Which country shares land borders with Armenia, Azerbaijan, Russia, Türkiye?", "Georgia", ["China","Indonesia","India"], "The country Georgia shares land borders with Armenia, Azerbaijan, Russia, Türkiye."),
+    F("Which country shares land borders with Malaysia, Papua New Guinea, Timor-Leste?", "Indonesia", ["China","Georgia","India"], "The country Indonesia shares land borders with Malaysia, Papua New Guinea, Timor-Leste."),
+    F("Which country shares land borders with Bangladesh, Bhutan, China, Myanmar, Nepal, Pakistan?", "India", ["China","Georgia","Indonesia"], "The country India shares land borders with Bangladesh, Bhutan, China, Myanmar, Nepal, Pakistan."),
+    F("Which country shares land borders with Afghanistan, Armenia, Azerbaijan, Iraq, Pakistan, Turkmenistan, Türkiye?", "Iran", ["China","Georgia","Indonesia"], "The country Iran shares land borders with Afghanistan, Armenia, Azerbaijan, Iraq, Pakistan, Turkmenistan, Türkiye."),
+    F("Which country shares land borders with Iran, Jordan, Kuwait, Saudi Arabia, Syria, Türkiye?", "Iraq", ["China","Georgia","Indonesia"], "The country Iraq shares land borders with Iran, Jordan, Kuwait, Saudi Arabia, Syria, Türkiye."),
+  ]),
+  T("dec-rewrite-12-05-2", "Land Borders · Africa · 2", [
+    F("Which country shares land borders with Burkina Faso, Ghana, Guinea, Liberia, Mali?", "Ivory Coast", ["Cameroon","DR Congo","Djibouti"], "The country Ivory Coast shares land borders with Burkina Faso, Ghana, Guinea, Liberia, Mali."),
+    F("Which country shares land borders with Central African Republic, Chad, Congo, Equatorial Guinea, Gabon, Nigeria?", "Cameroon", ["Ivory Coast","DR Congo","Djibouti"], "The country Cameroon shares land borders with Central African Republic, Chad, Congo, Equatorial Guinea, Gabon, Nigeria."),
+    F("Which country shares land borders with Angola, Burundi, Central African Republic, Congo, Rwanda, South Sudan, Tanzania, Uganda, Zambia?", "DR Congo", ["Ivory Coast","Cameroon","Djibouti"], "The country DR Congo shares land borders with Angola, Burundi, Central African Republic, Congo, Rwanda, South Sudan, Tanzania, Uganda, Zambia."),
+    F("Which country shares land borders with Eritrea, Ethiopia, Somalia?", "Djibouti", ["Ivory Coast","Cameroon","DR Congo"], "The country Djibouti shares land borders with Eritrea, Ethiopia, Somalia."),
+    F("Which country shares land borders with Libya, Mali, Mauritania, Morocco, Niger, Tunisia, Western Sahara?", "Algeria", ["Ivory Coast","Cameroon","DR Congo"], "The country Algeria shares land borders with Libya, Mali, Mauritania, Morocco, Niger, Tunisia, Western Sahara."),
+    F("Which country shares land borders with Israel, Libya, Palestine, Sudan?", "Egypt", ["Ivory Coast","Cameroon","DR Congo"], "The country Egypt shares land borders with Israel, Libya, Palestine, Sudan."),
+  ]),
+  T("dec-rewrite-12-05-3", "Land Borders · Europe · 2", [
+    F("Which country shares land borders with Latvia, Lithuania, Poland, Russia, Ukraine?", "Belarus", ["Switzerland","Czechia","Germany"], "The country Belarus shares land borders with Latvia, Lithuania, Poland, Russia, Ukraine."),
+    F("Which country shares land borders with Austria, France, Germany, Italy, Liechtenstein?", "Switzerland", ["Belarus","Czechia","Germany"], "The country Switzerland shares land borders with Austria, France, Germany, Italy, Liechtenstein."),
+    F("Which country shares land borders with Austria, Germany, Poland, Slovakia?", "Czechia", ["Belarus","Switzerland","Germany"], "The country Czechia shares land borders with Austria, Germany, Poland, Slovakia."),
+    F("Which country shares land borders with Austria, Belgium, Czechia, Denmark, France, Luxembourg, Netherlands, Poland, Switzerland?", "Germany", ["Belarus","Switzerland","Czechia"], "The country Germany shares land borders with Austria, Belgium, Czechia, Denmark, France, Luxembourg, Netherlands, Poland, Switzerland."),
+    F("Which country shares land borders with Andorra, France, Gibraltar, Morocco, Portugal?", "Spain", ["Belarus","Switzerland","Czechia"], "The country Spain shares land borders with Andorra, France, Gibraltar, Morocco, Portugal."),
+    F("Which country shares land borders with Latvia, Russia?", "Estonia", ["Belarus","Switzerland","Czechia"], "The country Estonia shares land borders with Latvia, Russia."),
+  ]),
+  T("dec-rewrite-12-05-4", "National Capitals · Western Asia", [
+    F("Which city serves as the capital of United Arab Emirates?", "Abu Dhabi", ["Yerevan","Baku","Manama"], "Abu Dhabi serves as the capital of United Arab Emirates."),
+    F("Which city serves as the capital of Armenia?", "Yerevan", ["Abu Dhabi","Baku","Manama"], "Yerevan serves as the capital of Armenia."),
+    F("Which city serves as the capital of Azerbaijan?", "Baku", ["Abu Dhabi","Yerevan","Manama"], "Baku serves as the capital of Azerbaijan."),
+    F("Which city serves as the capital of Bahrain?", "Manama", ["Abu Dhabi","Yerevan","Baku"], "Manama serves as the capital of Bahrain."),
+    F("Which city serves as the capital of Georgia?", "Tbilisi", ["Abu Dhabi","Yerevan","Baku"], "Tbilisi serves as the capital of Georgia."),
+    F("Which city serves as the capital of Iraq?", "Baghdad", ["Abu Dhabi","Yerevan","Baku"], "Baghdad serves as the capital of Iraq."),
+  ]),
+  T("dec-rewrite-12-05-5", "National Capitals · South America", [
+    F("Which city serves as the capital of Argentina?", "Buenos Aires", ["Sucre","Brasília","Santiago"], "Buenos Aires serves as the capital of Argentina."),
+    F("Which city serves as the capital of Bolivia?", "Sucre", ["Buenos Aires","Brasília","Santiago"], "Sucre serves as the capital of Bolivia."),
+    F("Which city serves as the capital of Brazil?", "Brasília", ["Buenos Aires","Sucre","Santiago"], "Brasília serves as the capital of Brazil."),
+    F("Which city serves as the capital of Chile?", "Santiago", ["Buenos Aires","Sucre","Brasília"], "Santiago serves as the capital of Chile."),
+    F("Which city serves as the capital of Colombia?", "Bogotá", ["Buenos Aires","Sucre","Brasília"], "Bogotá serves as the capital of Colombia."),
+    F("Which city serves as the capital of Ecuador?", "Quito", ["Buenos Aires","Sucre","Brasília"], "Quito serves as the capital of Ecuador."),
+  ]),
+  T("dec-rewrite-12-05-6", "Land Borders · Americas", [
+    F("Which country shares land borders with Bolivia, Brazil, Chile, Paraguay, Uruguay?", "Argentina", ["Belize","Bolivia","Brazil"], "The country Argentina shares land borders with Bolivia, Brazil, Chile, Paraguay, Uruguay."),
+    F("Which country shares land borders with Guatemala, Mexico?", "Belize", ["Argentina","Bolivia","Brazil"], "The country Belize shares land borders with Guatemala, Mexico."),
+    F("Which country shares land borders with Argentina, Brazil, Chile, Paraguay, Peru?", "Bolivia", ["Argentina","Belize","Brazil"], "The country Bolivia shares land borders with Argentina, Brazil, Chile, Paraguay, Peru."),
+    F("Which country shares land borders with Argentina, Bolivia, Colombia, French Guiana, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela?", "Brazil", ["Argentina","Belize","Bolivia"], "The country Brazil shares land borders with Argentina, Bolivia, Colombia, French Guiana, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela."),
+    F("Which country shares land borders with Argentina, Bolivia, Peru?", "Chile", ["Argentina","Belize","Bolivia"], "The country Chile shares land borders with Argentina, Bolivia, Peru."),
+    F("Which country shares land borders with Brazil, Ecuador, Panama, Peru, Venezuela?", "Colombia", ["Argentina","Belize","Bolivia"], "The country Colombia shares land borders with Brazil, Ecuador, Panama, Peru, Venezuela."),
+  ]),
+  T("dec-rewrite-12-05-7", "National Capitals · Caribbean", [
+    F("Which city serves as the capital of Antigua and Barbuda?", "Saint John's", ["Nassau","Bridgetown","Havana"], "Saint John's serves as the capital of Antigua and Barbuda."),
+    F("Which city serves as the capital of Bahamas?", "Nassau", ["Saint John's","Bridgetown","Havana"], "Nassau serves as the capital of Bahamas."),
+    F("Which city serves as the capital of Barbados?", "Bridgetown", ["Saint John's","Nassau","Havana"], "Bridgetown serves as the capital of Barbados."),
+    F("Which city serves as the capital of Cuba?", "Havana", ["Saint John's","Nassau","Bridgetown"], "Havana serves as the capital of Cuba."),
+    F("Which city serves as the capital of Dominica?", "Roseau", ["Saint John's","Nassau","Bridgetown"], "Roseau serves as the capital of Dominica."),
+    F("Which city serves as the capital of Dominican Republic?", "Santo Domingo", ["Saint John's","Nassau","Bridgetown"], "Santo Domingo serves as the capital of Dominican Republic."),
+  ]),
+];

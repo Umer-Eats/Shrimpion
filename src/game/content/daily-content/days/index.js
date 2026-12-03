@@ -303,6 +303,306 @@ import science_2026_12_02 from './2026-12-02/science.js';
 import sports_2026_12_02 from './2026-12-02/sports.js';
 import tea_2026_12_02 from './2026-12-02/tea.js';
 import words_2026_12_02 from './2026-12-02/words.js';
+import classic_2026_12_03 from './2026-12-03/classic.js';
+import geography_2026_12_03 from './2026-12-03/geography.js';
+import literature_2026_12_03 from './2026-12-03/literature.js';
+import math_2026_12_03 from './2026-12-03/math.js';
+import movies_2026_12_03 from './2026-12-03/movies.js';
+import music_2026_12_03 from './2026-12-03/music.js';
+import science_2026_12_03 from './2026-12-03/science.js';
+import sports_2026_12_03 from './2026-12-03/sports.js';
+import tea_2026_12_03 from './2026-12-03/tea.js';
+import words_2026_12_03 from './2026-12-03/words.js';
+import classic_2026_12_04 from './2026-12-04/classic.js';
+import geography_2026_12_04 from './2026-12-04/geography.js';
+import literature_2026_12_04 from './2026-12-04/literature.js';
+import math_2026_12_04 from './2026-12-04/math.js';
+import movies_2026_12_04 from './2026-12-04/movies.js';
+import music_2026_12_04 from './2026-12-04/music.js';
+import science_2026_12_04 from './2026-12-04/science.js';
+import sports_2026_12_04 from './2026-12-04/sports.js';
+import tea_2026_12_04 from './2026-12-04/tea.js';
+import words_2026_12_04 from './2026-12-04/words.js';
+import classic_2026_12_05 from './2026-12-05/classic.js';
+import geography_2026_12_05 from './2026-12-05/geography.js';
+import literature_2026_12_05 from './2026-12-05/literature.js';
+import math_2026_12_05 from './2026-12-05/math.js';
+import movies_2026_12_05 from './2026-12-05/movies.js';
+import music_2026_12_05 from './2026-12-05/music.js';
+import science_2026_12_05 from './2026-12-05/science.js';
+import sports_2026_12_05 from './2026-12-05/sports.js';
+import tea_2026_12_05 from './2026-12-05/tea.js';
+import words_2026_12_05 from './2026-12-05/words.js';
+import classic_2026_12_06 from './2026-12-06/classic.js';
+import geography_2026_12_06 from './2026-12-06/geography.js';
+import literature_2026_12_06 from './2026-12-06/literature.js';
+import math_2026_12_06 from './2026-12-06/math.js';
+import movies_2026_12_06 from './2026-12-06/movies.js';
+import music_2026_12_06 from './2026-12-06/music.js';
+import science_2026_12_06 from './2026-12-06/science.js';
+import sports_2026_12_06 from './2026-12-06/sports.js';
+import tea_2026_12_06 from './2026-12-06/tea.js';
+import words_2026_12_06 from './2026-12-06/words.js';
+import classic_2026_12_07 from './2026-12-07/classic.js';
+import geography_2026_12_07 from './2026-12-07/geography.js';
+import literature_2026_12_07 from './2026-12-07/literature.js';
+import math_2026_12_07 from './2026-12-07/math.js';
+import movies_2026_12_07 from './2026-12-07/movies.js';
+import music_2026_12_07 from './2026-12-07/music.js';
+import science_2026_12_07 from './2026-12-07/science.js';
+import sports_2026_12_07 from './2026-12-07/sports.js';
+import tea_2026_12_07 from './2026-12-07/tea.js';
+import words_2026_12_07 from './2026-12-07/words.js';
+import classic_2026_12_08 from './2026-12-08/classic.js';
+import geography_2026_12_08 from './2026-12-08/geography.js';
+import literature_2026_12_08 from './2026-12-08/literature.js';
+import math_2026_12_08 from './2026-12-08/math.js';
+import movies_2026_12_08 from './2026-12-08/movies.js';
+import music_2026_12_08 from './2026-12-08/music.js';
+import science_2026_12_08 from './2026-12-08/science.js';
+import sports_2026_12_08 from './2026-12-08/sports.js';
+import tea_2026_12_08 from './2026-12-08/tea.js';
+import words_2026_12_08 from './2026-12-08/words.js';
+import classic_2026_12_09 from './2026-12-09/classic.js';
+import geography_2026_12_09 from './2026-12-09/geography.js';
+import literature_2026_12_09 from './2026-12-09/literature.js';
+import math_2026_12_09 from './2026-12-09/math.js';
+import movies_2026_12_09 from './2026-12-09/movies.js';
+import music_2026_12_09 from './2026-12-09/music.js';
+import science_2026_12_09 from './2026-12-09/science.js';
+import sports_2026_12_09 from './2026-12-09/sports.js';
+import tea_2026_12_09 from './2026-12-09/tea.js';
+import words_2026_12_09 from './2026-12-09/words.js';
+import classic_2026_12_10 from './2026-12-10/classic.js';
+import geography_2026_12_10 from './2026-12-10/geography.js';
+import literature_2026_12_10 from './2026-12-10/literature.js';
+import math_2026_12_10 from './2026-12-10/math.js';
+import movies_2026_12_10 from './2026-12-10/movies.js';
+import music_2026_12_10 from './2026-12-10/music.js';
+import science_2026_12_10 from './2026-12-10/science.js';
+import sports_2026_12_10 from './2026-12-10/sports.js';
+import tea_2026_12_10 from './2026-12-10/tea.js';
+import words_2026_12_10 from './2026-12-10/words.js';
+import classic_2026_12_11 from './2026-12-11/classic.js';
+import geography_2026_12_11 from './2026-12-11/geography.js';
+import literature_2026_12_11 from './2026-12-11/literature.js';
+import math_2026_12_11 from './2026-12-11/math.js';
+import movies_2026_12_11 from './2026-12-11/movies.js';
+import music_2026_12_11 from './2026-12-11/music.js';
+import science_2026_12_11 from './2026-12-11/science.js';
+import sports_2026_12_11 from './2026-12-11/sports.js';
+import tea_2026_12_11 from './2026-12-11/tea.js';
+import words_2026_12_11 from './2026-12-11/words.js';
+import classic_2026_12_12 from './2026-12-12/classic.js';
+import geography_2026_12_12 from './2026-12-12/geography.js';
+import literature_2026_12_12 from './2026-12-12/literature.js';
+import math_2026_12_12 from './2026-12-12/math.js';
+import movies_2026_12_12 from './2026-12-12/movies.js';
+import music_2026_12_12 from './2026-12-12/music.js';
+import science_2026_12_12 from './2026-12-12/science.js';
+import sports_2026_12_12 from './2026-12-12/sports.js';
+import tea_2026_12_12 from './2026-12-12/tea.js';
+import words_2026_12_12 from './2026-12-12/words.js';
+import classic_2026_12_13 from './2026-12-13/classic.js';
+import geography_2026_12_13 from './2026-12-13/geography.js';
+import literature_2026_12_13 from './2026-12-13/literature.js';
+import math_2026_12_13 from './2026-12-13/math.js';
+import movies_2026_12_13 from './2026-12-13/movies.js';
+import music_2026_12_13 from './2026-12-13/music.js';
+import science_2026_12_13 from './2026-12-13/science.js';
+import sports_2026_12_13 from './2026-12-13/sports.js';
+import tea_2026_12_13 from './2026-12-13/tea.js';
+import words_2026_12_13 from './2026-12-13/words.js';
+import classic_2026_12_14 from './2026-12-14/classic.js';
+import geography_2026_12_14 from './2026-12-14/geography.js';
+import literature_2026_12_14 from './2026-12-14/literature.js';
+import math_2026_12_14 from './2026-12-14/math.js';
+import movies_2026_12_14 from './2026-12-14/movies.js';
+import music_2026_12_14 from './2026-12-14/music.js';
+import science_2026_12_14 from './2026-12-14/science.js';
+import sports_2026_12_14 from './2026-12-14/sports.js';
+import tea_2026_12_14 from './2026-12-14/tea.js';
+import words_2026_12_14 from './2026-12-14/words.js';
+import classic_2026_12_15 from './2026-12-15/classic.js';
+import geography_2026_12_15 from './2026-12-15/geography.js';
+import literature_2026_12_15 from './2026-12-15/literature.js';
+import math_2026_12_15 from './2026-12-15/math.js';
+import movies_2026_12_15 from './2026-12-15/movies.js';
+import music_2026_12_15 from './2026-12-15/music.js';
+import science_2026_12_15 from './2026-12-15/science.js';
+import sports_2026_12_15 from './2026-12-15/sports.js';
+import tea_2026_12_15 from './2026-12-15/tea.js';
+import words_2026_12_15 from './2026-12-15/words.js';
+import classic_2026_12_16 from './2026-12-16/classic.js';
+import geography_2026_12_16 from './2026-12-16/geography.js';
+import literature_2026_12_16 from './2026-12-16/literature.js';
+import math_2026_12_16 from './2026-12-16/math.js';
+import movies_2026_12_16 from './2026-12-16/movies.js';
+import music_2026_12_16 from './2026-12-16/music.js';
+import science_2026_12_16 from './2026-12-16/science.js';
+import sports_2026_12_16 from './2026-12-16/sports.js';
+import tea_2026_12_16 from './2026-12-16/tea.js';
+import words_2026_12_16 from './2026-12-16/words.js';
+import classic_2026_12_17 from './2026-12-17/classic.js';
+import geography_2026_12_17 from './2026-12-17/geography.js';
+import literature_2026_12_17 from './2026-12-17/literature.js';
+import math_2026_12_17 from './2026-12-17/math.js';
+import movies_2026_12_17 from './2026-12-17/movies.js';
+import music_2026_12_17 from './2026-12-17/music.js';
+import science_2026_12_17 from './2026-12-17/science.js';
+import sports_2026_12_17 from './2026-12-17/sports.js';
+import tea_2026_12_17 from './2026-12-17/tea.js';
+import words_2026_12_17 from './2026-12-17/words.js';
+import classic_2026_12_18 from './2026-12-18/classic.js';
+import geography_2026_12_18 from './2026-12-18/geography.js';
+import literature_2026_12_18 from './2026-12-18/literature.js';
+import math_2026_12_18 from './2026-12-18/math.js';
+import movies_2026_12_18 from './2026-12-18/movies.js';
+import music_2026_12_18 from './2026-12-18/music.js';
+import science_2026_12_18 from './2026-12-18/science.js';
+import sports_2026_12_18 from './2026-12-18/sports.js';
+import tea_2026_12_18 from './2026-12-18/tea.js';
+import words_2026_12_18 from './2026-12-18/words.js';
+import classic_2026_12_19 from './2026-12-19/classic.js';
+import geography_2026_12_19 from './2026-12-19/geography.js';
+import literature_2026_12_19 from './2026-12-19/literature.js';
+import math_2026_12_19 from './2026-12-19/math.js';
+import movies_2026_12_19 from './2026-12-19/movies.js';
+import music_2026_12_19 from './2026-12-19/music.js';
+import science_2026_12_19 from './2026-12-19/science.js';
+import sports_2026_12_19 from './2026-12-19/sports.js';
+import tea_2026_12_19 from './2026-12-19/tea.js';
+import words_2026_12_19 from './2026-12-19/words.js';
+import classic_2026_12_20 from './2026-12-20/classic.js';
+import geography_2026_12_20 from './2026-12-20/geography.js';
+import literature_2026_12_20 from './2026-12-20/literature.js';
+import math_2026_12_20 from './2026-12-20/math.js';
+import movies_2026_12_20 from './2026-12-20/movies.js';
+import music_2026_12_20 from './2026-12-20/music.js';
+import science_2026_12_20 from './2026-12-20/science.js';
+import sports_2026_12_20 from './2026-12-20/sports.js';
+import tea_2026_12_20 from './2026-12-20/tea.js';
+import words_2026_12_20 from './2026-12-20/words.js';
+import classic_2026_12_21 from './2026-12-21/classic.js';
+import geography_2026_12_21 from './2026-12-21/geography.js';
+import literature_2026_12_21 from './2026-12-21/literature.js';
+import math_2026_12_21 from './2026-12-21/math.js';
+import movies_2026_12_21 from './2026-12-21/movies.js';
+import music_2026_12_21 from './2026-12-21/music.js';
+import science_2026_12_21 from './2026-12-21/science.js';
+import sports_2026_12_21 from './2026-12-21/sports.js';
+import tea_2026_12_21 from './2026-12-21/tea.js';
+import words_2026_12_21 from './2026-12-21/words.js';
+import classic_2026_12_22 from './2026-12-22/classic.js';
+import geography_2026_12_22 from './2026-12-22/geography.js';
+import literature_2026_12_22 from './2026-12-22/literature.js';
+import math_2026_12_22 from './2026-12-22/math.js';
+import movies_2026_12_22 from './2026-12-22/movies.js';
+import music_2026_12_22 from './2026-12-22/music.js';
+import science_2026_12_22 from './2026-12-22/science.js';
+import sports_2026_12_22 from './2026-12-22/sports.js';
+import tea_2026_12_22 from './2026-12-22/tea.js';
+import words_2026_12_22 from './2026-12-22/words.js';
+import classic_2026_12_23 from './2026-12-23/classic.js';
+import geography_2026_12_23 from './2026-12-23/geography.js';
+import literature_2026_12_23 from './2026-12-23/literature.js';
+import math_2026_12_23 from './2026-12-23/math.js';
+import movies_2026_12_23 from './2026-12-23/movies.js';
+import music_2026_12_23 from './2026-12-23/music.js';
+import science_2026_12_23 from './2026-12-23/science.js';
+import sports_2026_12_23 from './2026-12-23/sports.js';
+import tea_2026_12_23 from './2026-12-23/tea.js';
+import words_2026_12_23 from './2026-12-23/words.js';
+import classic_2026_12_24 from './2026-12-24/classic.js';
+import geography_2026_12_24 from './2026-12-24/geography.js';
+import literature_2026_12_24 from './2026-12-24/literature.js';
+import math_2026_12_24 from './2026-12-24/math.js';
+import movies_2026_12_24 from './2026-12-24/movies.js';
+import music_2026_12_24 from './2026-12-24/music.js';
+import science_2026_12_24 from './2026-12-24/science.js';
+import sports_2026_12_24 from './2026-12-24/sports.js';
+import tea_2026_12_24 from './2026-12-24/tea.js';
+import words_2026_12_24 from './2026-12-24/words.js';
+import classic_2026_12_25 from './2026-12-25/classic.js';
+import geography_2026_12_25 from './2026-12-25/geography.js';
+import literature_2026_12_25 from './2026-12-25/literature.js';
+import math_2026_12_25 from './2026-12-25/math.js';
+import movies_2026_12_25 from './2026-12-25/movies.js';
+import music_2026_12_25 from './2026-12-25/music.js';
+import science_2026_12_25 from './2026-12-25/science.js';
+import sports_2026_12_25 from './2026-12-25/sports.js';
+import tea_2026_12_25 from './2026-12-25/tea.js';
+import words_2026_12_25 from './2026-12-25/words.js';
+import classic_2026_12_26 from './2026-12-26/classic.js';
+import geography_2026_12_26 from './2026-12-26/geography.js';
+import literature_2026_12_26 from './2026-12-26/literature.js';
+import math_2026_12_26 from './2026-12-26/math.js';
+import movies_2026_12_26 from './2026-12-26/movies.js';
+import music_2026_12_26 from './2026-12-26/music.js';
+import science_2026_12_26 from './2026-12-26/science.js';
+import sports_2026_12_26 from './2026-12-26/sports.js';
+import tea_2026_12_26 from './2026-12-26/tea.js';
+import words_2026_12_26 from './2026-12-26/words.js';
+import classic_2026_12_27 from './2026-12-27/classic.js';
+import geography_2026_12_27 from './2026-12-27/geography.js';
+import literature_2026_12_27 from './2026-12-27/literature.js';
+import math_2026_12_27 from './2026-12-27/math.js';
+import movies_2026_12_27 from './2026-12-27/movies.js';
+import music_2026_12_27 from './2026-12-27/music.js';
+import science_2026_12_27 from './2026-12-27/science.js';
+import sports_2026_12_27 from './2026-12-27/sports.js';
+import tea_2026_12_27 from './2026-12-27/tea.js';
+import words_2026_12_27 from './2026-12-27/words.js';
+import classic_2026_12_28 from './2026-12-28/classic.js';
+import geography_2026_12_28 from './2026-12-28/geography.js';
+import literature_2026_12_28 from './2026-12-28/literature.js';
+import math_2026_12_28 from './2026-12-28/math.js';
+import movies_2026_12_28 from './2026-12-28/movies.js';
+import music_2026_12_28 from './2026-12-28/music.js';
+import science_2026_12_28 from './2026-12-28/science.js';
+import sports_2026_12_28 from './2026-12-28/sports.js';
+import tea_2026_12_28 from './2026-12-28/tea.js';
+import words_2026_12_28 from './2026-12-28/words.js';
+import classic_2026_12_29 from './2026-12-29/classic.js';
+import geography_2026_12_29 from './2026-12-29/geography.js';
+import literature_2026_12_29 from './2026-12-29/literature.js';
+import math_2026_12_29 from './2026-12-29/math.js';
+import movies_2026_12_29 from './2026-12-29/movies.js';
+import music_2026_12_29 from './2026-12-29/music.js';
+import science_2026_12_29 from './2026-12-29/science.js';
+import sports_2026_12_29 from './2026-12-29/sports.js';
+import tea_2026_12_29 from './2026-12-29/tea.js';
+import words_2026_12_29 from './2026-12-29/words.js';
+import classic_2026_12_30 from './2026-12-30/classic.js';
+import geography_2026_12_30 from './2026-12-30/geography.js';
+import literature_2026_12_30 from './2026-12-30/literature.js';
+import math_2026_12_30 from './2026-12-30/math.js';
+import movies_2026_12_30 from './2026-12-30/movies.js';
+import music_2026_12_30 from './2026-12-30/music.js';
+import science_2026_12_30 from './2026-12-30/science.js';
+import sports_2026_12_30 from './2026-12-30/sports.js';
+import tea_2026_12_30 from './2026-12-30/tea.js';
+import words_2026_12_30 from './2026-12-30/words.js';
+import classic_2026_12_31 from './2026-12-31/classic.js';
+import geography_2026_12_31 from './2026-12-31/geography.js';
+import literature_2026_12_31 from './2026-12-31/literature.js';
+import math_2026_12_31 from './2026-12-31/math.js';
+import movies_2026_12_31 from './2026-12-31/movies.js';
+import music_2026_12_31 from './2026-12-31/music.js';
+import science_2026_12_31 from './2026-12-31/science.js';
+import sports_2026_12_31 from './2026-12-31/sports.js';
+import tea_2026_12_31 from './2026-12-31/tea.js';
+import words_2026_12_31 from './2026-12-31/words.js';
+import classic_2027_01_01 from './2027-01-01/classic.js';
+import geography_2027_01_01 from './2027-01-01/geography.js';
+import literature_2027_01_01 from './2027-01-01/literature.js';
+import math_2027_01_01 from './2027-01-01/math.js';
+import movies_2027_01_01 from './2027-01-01/movies.js';
+import music_2027_01_01 from './2027-01-01/music.js';
+import science_2027_01_01 from './2027-01-01/science.js';
+import sports_2027_01_01 from './2027-01-01/sports.js';
+import tea_2027_01_01 from './2027-01-01/tea.js';
+import words_2027_01_01 from './2027-01-01/words.js';
 import classic_2027_01_02 from './2027-01-02/classic.js';
 import geography_2027_01_02 from './2027-01-02/geography.js';
 import literature_2027_01_02 from './2027-01-02/literature.js';
@@ -357,6 +657,36 @@ export const DAYS = {
   '2026-11-30': { classic: classic_2026_11_30, geography: geography_2026_11_30, literature: literature_2026_11_30, math: math_2026_11_30, movies: movies_2026_11_30, music: music_2026_11_30, science: science_2026_11_30, sports: sports_2026_11_30, tea: tea_2026_11_30, words: words_2026_11_30 },
   '2026-12-01': { classic: classic_2026_12_01, geography: geography_2026_12_01, literature: literature_2026_12_01, math: math_2026_12_01, movies: movies_2026_12_01, music: music_2026_12_01, science: science_2026_12_01, sports: sports_2026_12_01, tea: tea_2026_12_01, words: words_2026_12_01 },
   '2026-12-02': { classic: classic_2026_12_02, geography: geography_2026_12_02, literature: literature_2026_12_02, math: math_2026_12_02, movies: movies_2026_12_02, music: music_2026_12_02, science: science_2026_12_02, sports: sports_2026_12_02, tea: tea_2026_12_02, words: words_2026_12_02 },
+  '2026-12-03': { classic: classic_2026_12_03, geography: geography_2026_12_03, literature: literature_2026_12_03, math: math_2026_12_03, movies: movies_2026_12_03, music: music_2026_12_03, science: science_2026_12_03, sports: sports_2026_12_03, tea: tea_2026_12_03, words: words_2026_12_03 },
+  '2026-12-04': { classic: classic_2026_12_04, geography: geography_2026_12_04, literature: literature_2026_12_04, math: math_2026_12_04, movies: movies_2026_12_04, music: music_2026_12_04, science: science_2026_12_04, sports: sports_2026_12_04, tea: tea_2026_12_04, words: words_2026_12_04 },
+  '2026-12-05': { classic: classic_2026_12_05, geography: geography_2026_12_05, literature: literature_2026_12_05, math: math_2026_12_05, movies: movies_2026_12_05, music: music_2026_12_05, science: science_2026_12_05, sports: sports_2026_12_05, tea: tea_2026_12_05, words: words_2026_12_05 },
+  '2026-12-06': { classic: classic_2026_12_06, geography: geography_2026_12_06, literature: literature_2026_12_06, math: math_2026_12_06, movies: movies_2026_12_06, music: music_2026_12_06, science: science_2026_12_06, sports: sports_2026_12_06, tea: tea_2026_12_06, words: words_2026_12_06 },
+  '2026-12-07': { classic: classic_2026_12_07, geography: geography_2026_12_07, literature: literature_2026_12_07, math: math_2026_12_07, movies: movies_2026_12_07, music: music_2026_12_07, science: science_2026_12_07, sports: sports_2026_12_07, tea: tea_2026_12_07, words: words_2026_12_07 },
+  '2026-12-08': { classic: classic_2026_12_08, geography: geography_2026_12_08, literature: literature_2026_12_08, math: math_2026_12_08, movies: movies_2026_12_08, music: music_2026_12_08, science: science_2026_12_08, sports: sports_2026_12_08, tea: tea_2026_12_08, words: words_2026_12_08 },
+  '2026-12-09': { classic: classic_2026_12_09, geography: geography_2026_12_09, literature: literature_2026_12_09, math: math_2026_12_09, movies: movies_2026_12_09, music: music_2026_12_09, science: science_2026_12_09, sports: sports_2026_12_09, tea: tea_2026_12_09, words: words_2026_12_09 },
+  '2026-12-10': { classic: classic_2026_12_10, geography: geography_2026_12_10, literature: literature_2026_12_10, math: math_2026_12_10, movies: movies_2026_12_10, music: music_2026_12_10, science: science_2026_12_10, sports: sports_2026_12_10, tea: tea_2026_12_10, words: words_2026_12_10 },
+  '2026-12-11': { classic: classic_2026_12_11, geography: geography_2026_12_11, literature: literature_2026_12_11, math: math_2026_12_11, movies: movies_2026_12_11, music: music_2026_12_11, science: science_2026_12_11, sports: sports_2026_12_11, tea: tea_2026_12_11, words: words_2026_12_11 },
+  '2026-12-12': { classic: classic_2026_12_12, geography: geography_2026_12_12, literature: literature_2026_12_12, math: math_2026_12_12, movies: movies_2026_12_12, music: music_2026_12_12, science: science_2026_12_12, sports: sports_2026_12_12, tea: tea_2026_12_12, words: words_2026_12_12 },
+  '2026-12-13': { classic: classic_2026_12_13, geography: geography_2026_12_13, literature: literature_2026_12_13, math: math_2026_12_13, movies: movies_2026_12_13, music: music_2026_12_13, science: science_2026_12_13, sports: sports_2026_12_13, tea: tea_2026_12_13, words: words_2026_12_13 },
+  '2026-12-14': { classic: classic_2026_12_14, geography: geography_2026_12_14, literature: literature_2026_12_14, math: math_2026_12_14, movies: movies_2026_12_14, music: music_2026_12_14, science: science_2026_12_14, sports: sports_2026_12_14, tea: tea_2026_12_14, words: words_2026_12_14 },
+  '2026-12-15': { classic: classic_2026_12_15, geography: geography_2026_12_15, literature: literature_2026_12_15, math: math_2026_12_15, movies: movies_2026_12_15, music: music_2026_12_15, science: science_2026_12_15, sports: sports_2026_12_15, tea: tea_2026_12_15, words: words_2026_12_15 },
+  '2026-12-16': { classic: classic_2026_12_16, geography: geography_2026_12_16, literature: literature_2026_12_16, math: math_2026_12_16, movies: movies_2026_12_16, music: music_2026_12_16, science: science_2026_12_16, sports: sports_2026_12_16, tea: tea_2026_12_16, words: words_2026_12_16 },
+  '2026-12-17': { classic: classic_2026_12_17, geography: geography_2026_12_17, literature: literature_2026_12_17, math: math_2026_12_17, movies: movies_2026_12_17, music: music_2026_12_17, science: science_2026_12_17, sports: sports_2026_12_17, tea: tea_2026_12_17, words: words_2026_12_17 },
+  '2026-12-18': { classic: classic_2026_12_18, geography: geography_2026_12_18, literature: literature_2026_12_18, math: math_2026_12_18, movies: movies_2026_12_18, music: music_2026_12_18, science: science_2026_12_18, sports: sports_2026_12_18, tea: tea_2026_12_18, words: words_2026_12_18 },
+  '2026-12-19': { classic: classic_2026_12_19, geography: geography_2026_12_19, literature: literature_2026_12_19, math: math_2026_12_19, movies: movies_2026_12_19, music: music_2026_12_19, science: science_2026_12_19, sports: sports_2026_12_19, tea: tea_2026_12_19, words: words_2026_12_19 },
+  '2026-12-20': { classic: classic_2026_12_20, geography: geography_2026_12_20, literature: literature_2026_12_20, math: math_2026_12_20, movies: movies_2026_12_20, music: music_2026_12_20, science: science_2026_12_20, sports: sports_2026_12_20, tea: tea_2026_12_20, words: words_2026_12_20 },
+  '2026-12-21': { classic: classic_2026_12_21, geography: geography_2026_12_21, literature: literature_2026_12_21, math: math_2026_12_21, movies: movies_2026_12_21, music: music_2026_12_21, science: science_2026_12_21, sports: sports_2026_12_21, tea: tea_2026_12_21, words: words_2026_12_21 },
+  '2026-12-22': { classic: classic_2026_12_22, geography: geography_2026_12_22, literature: literature_2026_12_22, math: math_2026_12_22, movies: movies_2026_12_22, music: music_2026_12_22, science: science_2026_12_22, sports: sports_2026_12_22, tea: tea_2026_12_22, words: words_2026_12_22 },
+  '2026-12-23': { classic: classic_2026_12_23, geography: geography_2026_12_23, literature: literature_2026_12_23, math: math_2026_12_23, movies: movies_2026_12_23, music: music_2026_12_23, science: science_2026_12_23, sports: sports_2026_12_23, tea: tea_2026_12_23, words: words_2026_12_23 },
+  '2026-12-24': { classic: classic_2026_12_24, geography: geography_2026_12_24, literature: literature_2026_12_24, math: math_2026_12_24, movies: movies_2026_12_24, music: music_2026_12_24, science: science_2026_12_24, sports: sports_2026_12_24, tea: tea_2026_12_24, words: words_2026_12_24 },
+  '2026-12-25': { classic: classic_2026_12_25, geography: geography_2026_12_25, literature: literature_2026_12_25, math: math_2026_12_25, movies: movies_2026_12_25, music: music_2026_12_25, science: science_2026_12_25, sports: sports_2026_12_25, tea: tea_2026_12_25, words: words_2026_12_25 },
+  '2026-12-26': { classic: classic_2026_12_26, geography: geography_2026_12_26, literature: literature_2026_12_26, math: math_2026_12_26, movies: movies_2026_12_26, music: music_2026_12_26, science: science_2026_12_26, sports: sports_2026_12_26, tea: tea_2026_12_26, words: words_2026_12_26 },
+  '2026-12-27': { classic: classic_2026_12_27, geography: geography_2026_12_27, literature: literature_2026_12_27, math: math_2026_12_27, movies: movies_2026_12_27, music: music_2026_12_27, science: science_2026_12_27, sports: sports_2026_12_27, tea: tea_2026_12_27, words: words_2026_12_27 },
+  '2026-12-28': { classic: classic_2026_12_28, geography: geography_2026_12_28, literature: literature_2026_12_28, math: math_2026_12_28, movies: movies_2026_12_28, music: music_2026_12_28, science: science_2026_12_28, sports: sports_2026_12_28, tea: tea_2026_12_28, words: words_2026_12_28 },
+  '2026-12-29': { classic: classic_2026_12_29, geography: geography_2026_12_29, literature: literature_2026_12_29, math: math_2026_12_29, movies: movies_2026_12_29, music: music_2026_12_29, science: science_2026_12_29, sports: sports_2026_12_29, tea: tea_2026_12_29, words: words_2026_12_29 },
+  '2026-12-30': { classic: classic_2026_12_30, geography: geography_2026_12_30, literature: literature_2026_12_30, math: math_2026_12_30, movies: movies_2026_12_30, music: music_2026_12_30, science: science_2026_12_30, sports: sports_2026_12_30, tea: tea_2026_12_30, words: words_2026_12_30 },
+  '2026-12-31': { classic: classic_2026_12_31, geography: geography_2026_12_31, literature: literature_2026_12_31, math: math_2026_12_31, movies: movies_2026_12_31, music: music_2026_12_31, science: science_2026_12_31, sports: sports_2026_12_31, tea: tea_2026_12_31, words: words_2026_12_31 },
+  '2027-01-01': { classic: classic_2027_01_01, geography: geography_2027_01_01, literature: literature_2027_01_01, math: math_2027_01_01, movies: movies_2027_01_01, music: music_2027_01_01, science: science_2027_01_01, sports: sports_2027_01_01, tea: tea_2027_01_01, words: words_2027_01_01 },
   '2027-01-02': { classic: classic_2027_01_02, geography: geography_2027_01_02, literature: literature_2027_01_02, math: math_2027_01_02, movies: movies_2027_01_02, music: music_2027_01_02, science: science_2027_01_02, sports: sports_2027_01_02, tea: tea_2027_01_02, words: words_2027_01_02 },
   '2027-01-03': { classic: classic_2027_01_03, geography: geography_2027_01_03, literature: literature_2027_01_03, math: math_2027_01_03, movies: movies_2027_01_03, music: music_2027_01_03, science: science_2027_01_03, sports: sports_2027_01_03, tea: tea_2027_01_03, words: words_2027_01_03 },
 };

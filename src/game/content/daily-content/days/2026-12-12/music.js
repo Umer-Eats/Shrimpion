@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-12-1", "Best Country Album · Grammys 2000–2019 · 2", [
+    F("Which album won the Grammy for Best Country Album at the 52nd annual ceremony?", "Fearless", ["Troubadour","These Days","Taking The Long Way"], "The album “Fearless” by Taylor Swift won the Grammy for Best Country Album at the 52nd annual ceremony."),
+    F("Which album won the Grammy for Best Country Album at the 51st annual ceremony?", "Troubadour", ["Fearless","These Days","Taking The Long Way"], "The album “Troubadour” by George Strait won the Grammy for Best Country Album at the 51st annual ceremony."),
+    F("Which album won the Grammy for Best Country Album at the 50th annual ceremony?", "These Days", ["Fearless","Troubadour","Taking The Long Way"], "The album “These Days” by Vince Gill won the Grammy for Best Country Album at the 50th annual ceremony."),
+    F("Which album won the Grammy for Best Country Album at the 49th annual ceremony?", "Taking The Long Way", ["Fearless","Troubadour","These Days"], "The album “Taking The Long Way” by Dixie Chicks won the Grammy for Best Country Album at the 49th annual ceremony."),
+    F("Which album won the Grammy for Best Country Album at the 48th annual ceremony?", "Lonely Runs Both Ways", ["Fearless","Troubadour","These Days"], "The album “Lonely Runs Both Ways” by Alison Krauss And Union Station won the Grammy for Best Country Album at the 48th annual ceremony."),
+    F("Which album won the Grammy for Best Country Album at the 47th annual ceremony?", "Van Lear Rose", ["Fearless","Troubadour","These Days"], "The album “Van Lear Rose” by Loretta Lynn won the Grammy for Best Country Album at the 47th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-12-2", "Best New Age Album · Grammys 2000–2019 · 2", [
+    F("Which album won the Grammy for Best New Age Album at the 56th annual ceremony?", "Love's River", ["Echoes Of Love","Prayer For Compassion","Peace Time"], "The album “Love's River” by Laura Sullivan won the Grammy for Best New Age Album at the 56th annual ceremony."),
+    F("Which album won the Grammy for Best New Age Album at the 55th annual ceremony?", "Echoes Of Love", ["Love's River","Prayer For Compassion","Peace Time"], "The album “Echoes Of Love” by Omar Akram won the Grammy for Best New Age Album at the 55th annual ceremony."),
+    F("Which album won the Grammy for Best New Age Album at the 52nd annual ceremony?", "Prayer For Compassion", ["Love's River","Echoes Of Love","Peace Time"], "The album “Prayer For Compassion” by David Darling won the Grammy for Best New Age Album at the 52nd annual ceremony."),
+    F("Which album won the Grammy for Best New Age Album at the 51st annual ceremony?", "Peace Time", ["Love's River","Echoes Of Love","Prayer For Compassion"], "The album “Peace Time” by Jack DeJohnette won the Grammy for Best New Age Album at the 51st annual ceremony."),
+    F("Which album won the Grammy for Best New Age Album at the 50th annual ceremony?", "Crestone", ["Love's River","Echoes Of Love","Prayer For Compassion"], "The album “Crestone” by Paul Winter Consort won the Grammy for Best New Age Album at the 50th annual ceremony."),
+    F("Which album won the Grammy for Best New Age Album at the 49th annual ceremony?", "Amarantine", ["Love's River","Echoes Of Love","Prayer For Compassion"], "The album “Amarantine” by Enya won the Grammy for Best New Age Album at the 49th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-12-3", "Best Rap Song · Grammys 2000–2019 · 2", [
+    F("Which recording won the Grammy for Best Rap Song at the 55th annual ceremony?", "N****s In Paris", ["Run This Town","Lollipop","Good Life"], "The recording “N****s In Paris” won the Grammy for Best Rap Song at the 55th annual ceremony."),
+    F("Which recording won the Grammy for Best Rap Song at the 52nd annual ceremony?", "Run This Town", ["N****s In Paris","Lollipop","Good Life"], "The recording “Run This Town” won the Grammy for Best Rap Song at the 52nd annual ceremony."),
+    F("Which recording won the Grammy for Best Rap Song at the 51st annual ceremony?", "Lollipop", ["N****s In Paris","Run This Town","Good Life"], "The recording “Lollipop” won the Grammy for Best Rap Song at the 51st annual ceremony."),
+    F("Which recording won the Grammy for Best Rap Song at the 50th annual ceremony?", "Good Life", ["N****s In Paris","Run This Town","Lollipop"], "The recording “Good Life” won the Grammy for Best Rap Song at the 50th annual ceremony."),
+    F("Which recording won the Grammy for Best Rap Song at the 49th annual ceremony?", "Money Maker", ["N****s In Paris","Run This Town","Lollipop"], "The recording “Money Maker” won the Grammy for Best Rap Song at the 49th annual ceremony."),
+    F("Which recording won the Grammy for Best Rap Song at the 47th annual ceremony?", "Jesus Walks", ["N****s In Paris","Run This Town","Lollipop"], "The recording “Jesus Walks” won the Grammy for Best Rap Song at the 47th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-12-4", "Best Country Song · Grammys 2000–2019 · 2", [
+    F("Which recording won the Grammy for Best Country Song at the 56th annual ceremony?", "Merry Go 'Round", ["Blown Away","White Horse","Stay"], "The recording “Merry Go 'Round” won the Grammy for Best Country Song at the 56th annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 55th annual ceremony?", "Blown Away", ["Merry Go 'Round","White Horse","Stay"], "The recording “Blown Away” won the Grammy for Best Country Song at the 55th annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 52nd annual ceremony?", "White Horse", ["Merry Go 'Round","Blown Away","Stay"], "The recording “White Horse” won the Grammy for Best Country Song at the 52nd annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 51st annual ceremony?", "Stay", ["Merry Go 'Round","Blown Away","White Horse"], "The recording “Stay” won the Grammy for Best Country Song at the 51st annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 50th annual ceremony?", "Before He Cheats", ["Merry Go 'Round","Blown Away","White Horse"], "The recording “Before He Cheats” won the Grammy for Best Country Song at the 50th annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 49th annual ceremony?", "Jesus, Take The Wheel", ["Merry Go 'Round","Blown Away","White Horse"], "The recording “Jesus, Take The Wheel” won the Grammy for Best Country Song at the 49th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-12-5", "Best Country Duo/Group Performance · Grammys 2000–2019", [
+    F("Which recording won the Grammy for Best Country Duo/Group Performance at the 62nd annual ceremony?", "Speechless", ["Tequila","Better Man","Jolene"], "The recording “Speechless” by Dan + Shay won the Grammy for Best Country Duo/Group Performance at the 62nd annual ceremony."),
+    F("Which recording won the Grammy for Best Country Duo/Group Performance at the 61st annual ceremony?", "Tequila", ["Speechless","Better Man","Jolene"], "The recording “Tequila” by Dan + Shay won the Grammy for Best Country Duo/Group Performance at the 61st annual ceremony."),
+    F("Which recording won the Grammy for Best Country Duo/Group Performance at the 60th annual ceremony?", "Better Man", ["Speechless","Tequila","Jolene"], "The recording “Better Man” by Little Big Town won the Grammy for Best Country Duo/Group Performance at the 60th annual ceremony."),
+    F("Which recording won the Grammy for Best Country Duo/Group Performance at the 59th annual ceremony?", "Jolene", ["Speechless","Tequila","Better Man"], "The recording “Jolene” by Pentatonix Featuring Dolly Parton won the Grammy for Best Country Duo/Group Performance at the 59th annual ceremony."),
+    F("Which recording won the Grammy for Best Country Duo/Group Performance at the 58th annual ceremony?", "Girl Crush", ["Speechless","Tequila","Better Man"], "The recording “Girl Crush” by Little Big Town won the Grammy for Best Country Duo/Group Performance at the 58th annual ceremony."),
+    F("Which recording won the Grammy for Best Country Duo/Group Performance at the 57th annual ceremony?", "Gentle On My Mind", ["Speechless","Tequila","Better Man"], "The recording “Gentle On My Mind” by The Band Perry won the Grammy for Best Country Duo/Group Performance at the 57th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-12-6", "Best Rap Album · Grammys 2000–2019", [
+    F("Which album won the Grammy for Best Rap Album at the 62nd annual ceremony?", "Igor", ["Invasion Of Privacy","Damn.","Coloring Book"], "The album “Igor” by Tyler, The Creator won the Grammy for Best Rap Album at the 62nd annual ceremony."),
+    F("Which album won the Grammy for Best Rap Album at the 61st annual ceremony?", "Invasion Of Privacy", ["Igor","Damn.","Coloring Book"], "The album “Invasion Of Privacy” by Cardi B won the Grammy for Best Rap Album at the 61st annual ceremony."),
+    F("Which album won the Grammy for Best Rap Album at the 60th annual ceremony?", "Damn.", ["Igor","Invasion Of Privacy","Coloring Book"], "The album “Damn.” by Kendrick Lamar won the Grammy for Best Rap Album at the 60th annual ceremony."),
+    F("Which album won the Grammy for Best Rap Album at the 59th annual ceremony?", "Coloring Book", ["Igor","Invasion Of Privacy","Damn."], "The album “Coloring Book” by Chance The Rapper won the Grammy for Best Rap Album at the 59th annual ceremony."),
+    F("Which album won the Grammy for Best Rap Album at the 58th annual ceremony?", "To Pimp A Butterfly", ["Igor","Invasion Of Privacy","Damn."], "The album “To Pimp A Butterfly” by Kendrick Lamar won the Grammy for Best Rap Album at the 58th annual ceremony."),
+    F("Which album won the Grammy for Best Rap Album at the 57th annual ceremony?", "The Marshall Mathers LP2", ["Igor","Invasion Of Privacy","Damn."], "The album “The Marshall Mathers LP2” by Eminem won the Grammy for Best Rap Album at the 57th annual ceremony."),
+  ]),
+  T("dec-rewrite-12-12-7", "Best Music Video · Grammys 2000–2019", [
+    F("Which work won the Grammy for Best Music Video at the 61st annual ceremony?", "This Is America", ["Humble.","Formation","Bad Blood"], "The work “This Is America” by Childish Gambino won the Grammy for Best Music Video at the 61st annual ceremony."),
+    F("Which work won the Grammy for Best Music Video at the 60th annual ceremony?", "Humble.", ["This Is America","Formation","Bad Blood"], "The work “Humble.” by Kendrick Lamar won the Grammy for Best Music Video at the 60th annual ceremony."),
+    F("Which work won the Grammy for Best Music Video at the 59th annual ceremony?", "Formation", ["This Is America","Humble.","Bad Blood"], "The work “Formation” by Beyoncé won the Grammy for Best Music Video at the 59th annual ceremony."),
+    F("Which work won the Grammy for Best Music Video at the 58th annual ceremony?", "Bad Blood", ["This Is America","Humble.","Formation"], "The work “Bad Blood” by Taylor Swift Featuring Kendrick Lamar won the Grammy for Best Music Video at the 58th annual ceremony."),
+    F("Which work won the Grammy for Best Music Video at the 57th annual ceremony?", "Happy", ["This Is America","Humble.","Formation"], "The work “Happy” by Pharrell Williams won the Grammy for Best Music Video at the 57th annual ceremony."),
+    F("Which work won the Grammy for Best Music Video at the 56th annual ceremony?", "Suit & Tie", ["This Is America","Humble.","Formation"], "The work “Suit & Tie” by Justin Timberlake Featuring Jay Z won the Grammy for Best Music Video at the 56th annual ceremony."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-03-1", "Science Fiction · 1960–1979", [
+    F("Which work by Anthony Burgess was published in 1962 and is classified as science fiction?", "A Clockwork Orange", ["Children of Dune","Dune Messiah","A Scanner Darkly"], "The work “A Clockwork Orange” by Anthony Burgess was published in 1962 and is classified as science fiction."),
+    F("Which work by Frank Herbert was published in 1976 and is classified as science fiction?", "Children of Dune", ["A Clockwork Orange","Dune Messiah","A Scanner Darkly"], "The work “Children of Dune” by Frank Herbert was published in 1976 and is classified as science fiction."),
+    F("Which work by Frank Herbert was published in 1969 and is classified as science fiction?", "Dune Messiah", ["A Clockwork Orange","Children of Dune","A Scanner Darkly"], "The work “Dune Messiah” by Frank Herbert was published in 1969 and is classified as science fiction."),
+    F("Which work by Philip K. Dick was published in 1977 and is classified as science fiction?", "A Scanner Darkly", ["A Clockwork Orange","Children of Dune","Dune Messiah"], "The work “A Scanner Darkly” by Philip K. Dick was published in 1977 and is classified as science fiction."),
+    F("Which work by Larry Niven was published in 1970 and is classified as science fiction?", "Ringworld", ["A Clockwork Orange","Children of Dune","Dune Messiah"], "The work “Ringworld” by Larry Niven was published in 1970 and is classified as science fiction."),
+    F("Which work by Arthur C. Clarke was published in 1972 and is classified as science fiction?", "Rendezvous with Rama", ["A Clockwork Orange","Children of Dune","Dune Messiah"], "The work “Rendezvous with Rama” by Arthur C. Clarke was published in 1972 and is classified as science fiction."),
+  ]),
+  T("dec-rewrite-12-03-2", "Novel · 1940–1959", [
+    F("Which work by Albert Camus was published in 1947 and is classified as a novel?", "The Plague", ["Native Son","What Makes Sammy Run?","The Razor's Edge"], "The work “The Plague” by Albert Camus was published in 1947 and is classified as a novel."),
+    F("Which work by Richard Wright was published in 1940 and is classified as a novel?", "Native Son", ["The Plague","What Makes Sammy Run?","The Razor's Edge"], "The work “Native Son” by Richard Wright was published in 1940 and is classified as a novel."),
+    F("Which work by Budd Schulberg was published in 1941 and is classified as a novel?", "What Makes Sammy Run?", ["The Plague","Native Son","The Razor's Edge"], "The work “What Makes Sammy Run?” by Budd Schulberg was published in 1941 and is classified as a novel."),
+    F("Which work by W. Somerset Maugham was published in 1944 and is classified as a novel?", "The Razor's Edge", ["The Plague","Native Son","What Makes Sammy Run?"], "The work “The Razor's Edge” by W. Somerset Maugham was published in 1944 and is classified as a novel."),
+    F("Which work by Barbara Pym was published in 1952 and is classified as a novel?", "Excellent Women", ["The Plague","Native Son","What Makes Sammy Run?"], "The work “Excellent Women” by Barbara Pym was published in 1952 and is classified as a novel."),
+    F("Which work by John Steinbeck was published in 1952 and is classified as a novel?", "East of Eden", ["The Plague","Native Son","What Makes Sammy Run?"], "The work “East of Eden” by John Steinbeck was published in 1952 and is classified as a novel."),
+  ]),
+  T("dec-rewrite-12-03-3", "Children's literature · 1960–1979", [
+    F("Which work by Ursula K. Le Guin was published in 1968 and is classified as children's literature?", "A Wizard of Earthsea", ["The Shining","Harriet the Spy","Sounder"], "The work “A Wizard of Earthsea” by Ursula K. Le Guin was published in 1968 and is classified as children's literature."),
+    F("Which work by Stephen King was published in 1977 and is classified as children's literature?", "The Shining", ["A Wizard of Earthsea","Harriet the Spy","Sounder"], "The work “The Shining” by Stephen King was published in 1977 and is classified as children's literature."),
+    F("Which work by Louise Fitzhugh was published in 1964 and is classified as children's literature?", "Harriet the Spy", ["A Wizard of Earthsea","The Shining","Sounder"], "The work “Harriet the Spy” by Louise Fitzhugh was published in 1964 and is classified as children's literature."),
+    F("Which work by William Armstrong was published in 1969 and is classified as children's literature?", "Sounder", ["A Wizard of Earthsea","The Shining","Harriet the Spy"], "The work “Sounder” by William Armstrong was published in 1969 and is classified as children's literature."),
+    F("Which work by Norton Juster was published in 1961 and is classified as children's literature?", "The Phantom Tollbooth", ["A Wizard of Earthsea","The Shining","Harriet the Spy"], "The work “The Phantom Tollbooth” by Norton Juster was published in 1961 and is classified as children's literature."),
+    F("Which work by Sylvia Plath was published in 1963 and is classified as children's literature?", "The Bell Jar", ["A Wizard of Earthsea","The Shining","Harriet the Spy"], "The work “The Bell Jar” by Sylvia Plath was published in 1963 and is classified as children's literature."),
+  ]),
+  T("dec-rewrite-12-03-4", "Speculative fiction · 1960–1979", [
+    F("Which work by J. G. Ballard was published in 1973 and is classified as speculative fiction?", "Crash", ["Watership Down","SS-GB","Rosemary's Baby"], "The work “Crash” by J. G. Ballard was published in 1973 and is classified as speculative fiction."),
+    F("Which work by Richard Adams was published in 1972 and is classified as speculative fiction?", "Watership Down", ["Crash","SS-GB","Rosemary's Baby"], "The work “Watership Down” by Richard Adams was published in 1972 and is classified as speculative fiction."),
+    F("Which work by Len Deighton was published in 1978 and is classified as speculative fiction?", "SS-GB", ["Crash","Watership Down","Rosemary's Baby"], "The work “SS-GB” by Len Deighton was published in 1978 and is classified as speculative fiction."),
+    F("Which work by Ira Levin was published in 1967 and is classified as speculative fiction?", "Rosemary's Baby", ["Crash","Watership Down","SS-GB"], "The work “Rosemary's Baby” by Ira Levin was published in 1967 and is classified as speculative fiction."),
+    F("Which work by Thomas Pynchon was published in 1966 and is classified as speculative fiction?", "The Crying of Lot 49", ["Crash","Watership Down","SS-GB"], "The work “The Crying of Lot 49” by Thomas Pynchon was published in 1966 and is classified as speculative fiction."),
+    F("Which work by Ian Fleming was published in 1964 and is classified as speculative fiction?", "Chitty Chitty Bang Bang", ["Crash","Watership Down","SS-GB"], "The work “Chitty Chitty Bang Bang” by Ian Fleming was published in 1964 and is classified as speculative fiction."),
+  ]),
+  T("dec-rewrite-12-03-5", "Science Fiction · 1980–1999", [
+    F("Which work by Frank Herbert was published in 1985 and is classified as science fiction?", "Chapterhouse Dune", ["God Emperor of Dune","Heretics of Dune","Icehenge"], "The work “Chapterhouse Dune” by Frank Herbert was published in 1985 and is classified as science fiction."),
+    F("Which work by Frank Herbert was published in 1981 and is classified as science fiction?", "God Emperor of Dune", ["Chapterhouse Dune","Heretics of Dune","Icehenge"], "The work “God Emperor of Dune” by Frank Herbert was published in 1981 and is classified as science fiction."),
+    F("Which work by Frank Herbert was published in 1984 and is classified as science fiction?", "Heretics of Dune", ["Chapterhouse Dune","God Emperor of Dune","Icehenge"], "The work “Heretics of Dune” by Frank Herbert was published in 1984 and is classified as science fiction."),
+    F("Which work by Kim Stanley Robinson was published in 1984 and is classified as science fiction?", "Icehenge", ["Chapterhouse Dune","God Emperor of Dune","Heretics of Dune"], "The work “Icehenge” by Kim Stanley Robinson was published in 1984 and is classified as science fiction."),
+    F("Which work by William Gibson was published in 1984 and is classified as science fiction?", "Neuromancer", ["Chapterhouse Dune","God Emperor of Dune","Heretics of Dune"], "The work “Neuromancer” by William Gibson was published in 1984 and is classified as science fiction."),
+    F("Which work by Philip K. Dick was published in 1985 and is classified as science fiction?", "Radio Free Albemuth", ["Chapterhouse Dune","God Emperor of Dune","Heretics of Dune"], "The work “Radio Free Albemuth” by Philip K. Dick was published in 1985 and is classified as science fiction."),
+  ]),
+  T("dec-rewrite-12-03-6", "Novel · 1920–1939", [
+    F("Which work by Franz Kafka was published in 1925 and is classified as a novel?", "The Trial", ["Johnny Got His Gun","Mutiny on the Bounty","A Farewell to Arms"], "The work “The Trial” by Franz Kafka was published in 1925 and is classified as a novel."),
+    F("Which work by Dalton Trumbo was published in 1939 and is classified as a novel?", "Johnny Got His Gun", ["The Trial","Mutiny on the Bounty","A Farewell to Arms"], "The work “Johnny Got His Gun” by Dalton Trumbo was published in 1939 and is classified as a novel."),
+    F("Which work by James Norman Hall was published in 1932 and is classified as a novel?", "Mutiny on the Bounty", ["The Trial","Johnny Got His Gun","A Farewell to Arms"], "The work “Mutiny on the Bounty” by James Norman Hall was published in 1932 and is classified as a novel."),
+    F("Which work by Ernest Hemingway was published in 1929 and is classified as a novel?", "A Farewell to Arms", ["The Trial","Johnny Got His Gun","Mutiny on the Bounty"], "The work “A Farewell to Arms” by Ernest Hemingway was published in 1929 and is classified as a novel."),
+    F("Which work by Fannie Hurst was published in 1933 and is classified as a novel?", "Imitation of Life", ["The Trial","Johnny Got His Gun","Mutiny on the Bounty"], "The work “Imitation of Life” by Fannie Hurst was published in 1933 and is classified as a novel."),
+    F("Which work by Sinclair Lewis was published in 1929 and is classified as a novel?", "Dodsworth", ["The Trial","Johnny Got His Gun","Mutiny on the Bounty"], "The work “Dodsworth” by Sinclair Lewis was published in 1929 and is classified as a novel."),
+  ]),
+  T("dec-rewrite-12-03-7", "Mystery · 1920–1939", [
+    F("Which work by Dorothy L. Sayers was published in 1935 and is classified as mystery?", "Gaudy Night", ["Murder Must Advertise","Whose Body?","Clouds of Witness"], "The work “Gaudy Night” by Dorothy L. Sayers was published in 1935 and is classified as mystery."),
+    F("Which work by Dorothy L. Sayers was published in 1933 and is classified as mystery?", "Murder Must Advertise", ["Gaudy Night","Whose Body?","Clouds of Witness"], "The work “Murder Must Advertise” by Dorothy L. Sayers was published in 1933 and is classified as mystery."),
+    F("Which work by Dorothy L. Sayers was published in 1923 and is classified as mystery?", "Whose Body?", ["Gaudy Night","Murder Must Advertise","Clouds of Witness"], "The work “Whose Body?” by Dorothy L. Sayers was published in 1923 and is classified as mystery."),
+    F("Which work by Dorothy L. Sayers was published in 1926 and is classified as mystery?", "Clouds of Witness", ["Gaudy Night","Murder Must Advertise","Whose Body?"], "The work “Clouds of Witness” by Dorothy L. Sayers was published in 1926 and is classified as mystery."),
+    F("Which work by Dorothy L. Sayers was published in 1927 and is classified as mystery?", "Unnatural Death", ["Gaudy Night","Murder Must Advertise","Whose Body?"], "The work “Unnatural Death” by Dorothy L. Sayers was published in 1927 and is classified as mystery."),
+    F("Which work by Dorothy L. Sayers was published in 1932 and is classified as mystery?", "Have His Carcase", ["Gaudy Night","Murder Must Advertise","Whose Body?"], "The work “Have His Carcase” by Dorothy L. Sayers was published in 1932 and is classified as mystery."),
+  ]),
+];

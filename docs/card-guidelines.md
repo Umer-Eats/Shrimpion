@@ -74,3 +74,19 @@ Before adding a date to the schedule, read each quiz question beside its main te
 ## Where dates live
 
 `src/game/content/daily-content/days/<date>/<category>.js` exports that date's seven topics. After adding files, run `npm run gen:days` to rebuild the index, then `npm run check:content`.
+
+## Sources for the December rewrite
+
+- **Classic** artwork titles, creators, years, and media draw on [Tate's public-domain collection metadata](https://github.com/tategallery/collection).
+- **Words** definitions draw on [Open English WordNet 2025](https://en-word.net/downloads). The cards format the licensed definitions as clues and teaching sentences. See the [WordNet attribution and license](https://en-word.net/license).
+- **Movies** award and nomination records draw on the [Academy Awards dataset](https://huggingface.co/datasets/ceyyyh/oscar_award_winners). The [official Academy Awards database](https://awardsdatabase.oscars.org/) uses ceremony records and credited film titles.
+- **Sports** medal records draw on [120 Years of Olympic History](https://github.com/cstorm125/information_value/tree/master/data/120-years-of-olympic-history-athletes-and-results). The cards use individual gold-medal events with one winner in the source.
+- **Geography** uses capital and border data from [Countries](https://github.com/mledoze/countries) and site records from [UNESCO's World Heritage List](https://data.unesco.org/explore/dataset/whc001/). World Heritage facts are adapted from the UNESCO dataset under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Music** uses winning recordings from the [Grammy data](https://gist.github.com/urmilareddy99/3d8886e66093e06aeef3e4c7a594bd16), with the [Recording Academy's Grammy Archive](https://www.grammy.com/awards/) as the reference for ceremony numbers and names.
+- **Science** mammal names, families, and parts of their ranges use the [American Society of Mammalogists' species data](https://github.com/mammaldiversity/MDDv2_ms/tree/main/mdd2_supplemental_data/SD1).
+- **Literature** uses title, author, year, and genre metadata from the [CMU Book Summary Dataset](https://www.cs.cmu.edu/~dbamman/booksummaries.html). The original dataset is available under Creative Commons Attribution-ShareAlike.
+
+### Tea and Math practice cases, December 5–31
+
+- **Tea** uses named styles to teach production, brewing comparisons, tasting, storage, labels, and serving. Sensory notes and brewing trials are presented as sample observations or conditions. Style and production references include [Japan's traditional food guide](https://www.maff.go.jp/e/policies/market/dento_syoku/menu/uzi_tea.html), [Taiwan's Agriculture and Food Agency](https://www.afa.gov.tw/eng/index.php?article_id=22922&code=list&flag=detail&ids=474), and the [Heritage Museum of Asian Art's Chinese tea guide](https://www.heritageasianart.org/chinesetea).
+- **Math** uses original worked cases in scaling, geometry, probability, functions, networks, sequences, and optimization. Each measurement or constraint is given in the case. [OpenStax Precalculus](https://openstax.org/details/books/precalculus-2e) provides reference material for functions and sequences.

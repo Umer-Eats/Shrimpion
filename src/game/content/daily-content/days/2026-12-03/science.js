@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-03-1", "How Animals Use Extraordinary Ears", [
+    F("Which animal can release body heat through the large blood vessels in its ears?", "African elephant", ["barn owl","fennec fox","moth"], "The African elephant can release body heat through the large blood vessels in its ears."),
+    F("Which animal uses differently positioned ears to help locate prey from sound?", "barn owl", ["African elephant","fennec fox","moth"], "The barn owl uses differently positioned ears to help locate prey from sound."),
+    F("Which animal uses large external ears to detect small sounds and release heat?", "fennec fox", ["African elephant","barn owl","moth"], "The fennec fox uses large external ears to detect small sounds and release heat."),
+    F("Which animal can detect ultrasound through specialized hearing organs in some species?", "moth", ["African elephant","barn owl","fennec fox"], "A moth can detect ultrasound through specialized hearing organs in some species."),
+    F("Which animal hears with tympanal organs on its front legs?", "katydid", ["African elephant","barn owl","fennec fox"], "A katydid hears with tympanal organs on its front legs."),
+    F("Which animal can have a single ultrasound-sensitive hearing organ on the underside of its body?", "mantis", ["African elephant","barn owl","fennec fox"], "A mantis can have a single ultrasound-sensitive hearing organ on the underside of its body."),
+  ]),
+  T("dec-rewrite-12-03-2", "Volcanic Features and How They Form", [
+    F("Which volcanic feature forms when the outside of a lava stream hardens while molten rock continues moving inside?", "lava tube", ["caldera","shield volcano","Pillow lava"], "A lava tube forms when the outside of a lava stream hardens while molten rock continues moving inside."),
+    F("Which volcanic feature can form when the ground collapses above a partly emptied magma chamber?", "caldera", ["lava tube","shield volcano","Pillow lava"], "A caldera can form when the ground collapses above a partly emptied magma chamber."),
+    F("Which volcanic feature builds broad slopes through repeated flows of relatively fluid lava?", "shield volcano", ["lava tube","caldera","Pillow lava"], "A shield volcano builds broad slopes through repeated flows of relatively fluid lava."),
+    F("Which volcanic feature forms bulbous masses when molten rock cools quickly under water?", "Pillow lava", ["lava tube","caldera","shield volcano"], "Pillow lava forms bulbous masses when molten rock cools quickly under water."),
+    F("Which volcanic feature forms polygonal columns as hot rock contracts during cooling?", "columnar jointing", ["lava tube","caldera","shield volcano"], "The feature called columnar jointing forms polygonal columns as hot rock contracts during cooling."),
+    F("Which volcanic feature forms a broad crater when rising magma interacts explosively with groundwater?", "maar", ["lava tube","caldera","shield volcano"], "A maar forms a broad crater when rising magma interacts explosively with groundwater."),
+  ]),
+  T("dec-rewrite-12-03-3", "Kinds of Wetlands and Their Water", [
+    F("Which wetland has salt-tolerant plants and regularly floods with tidal water?", "salt marsh", ["freshwater marsh","swamp","bog"], "A salt marsh has salt-tolerant plants and regularly floods with tidal water."),
+    F("Which wetland is dominated by nonwoody vegetation growing in shallow fresh water?", "freshwater marsh", ["salt marsh","swamp","bog"], "A freshwater marsh is dominated by nonwoody vegetation growing in shallow fresh water."),
+    F("Which wetland is a wetland dominated by woody plants such as trees or shrubs?", "swamp", ["salt marsh","freshwater marsh","bog"], "A swamp is a wetland dominated by woody plants such as trees or shrubs."),
+    F("Which wetland accumulates acidic peat and receives much of its water from precipitation?", "bog", ["salt marsh","freshwater marsh","swamp"], "A bog accumulates acidic peat and receives much of its water from precipitation."),
+    F("Which wetland accumulates peat while receiving mineral-bearing water from surrounding land?", "fen", ["salt marsh","freshwater marsh","swamp"], "A fen accumulates peat while receiving mineral-bearing water from surrounding land."),
+    F("Which wetland fills seasonally and can dry out completely during part of the year?", "vernal pool", ["salt marsh","freshwater marsh","swamp"], "A vernal pool fills seasonally and can dry out completely during part of the year."),
+  ]),
+  T("dec-rewrite-12-03-4", "Ice Shapes in Cold Landscapes", [
+    F("Which ice feature is a mass of ice formed on land that moves under its own weight?", "glacier", ["iceberg","ice shelf","crevasse"], "A glacier is a mass of ice formed on land that moves under its own weight."),
+    F("Which ice feature is a floating mass that has calved off a glacier or ice shelf?", "iceberg", ["glacier","ice shelf","crevasse"], "An iceberg is a floating mass that has calved off a glacier or ice shelf."),
+    F("Which ice feature is a floating continuation of land ice that remains attached to the coast?", "ice shelf", ["glacier","iceberg","crevasse"], "An ice shelf is a floating continuation of land ice that remains attached to the coast."),
+    F("Which ice feature opens as a deep fracture in moving ice?", "crevasse", ["glacier","iceberg","ice shelf"], "A crevasse opens as a deep fracture in moving ice."),
+    F("Which ice feature can grow as a delicate crystal cluster on newly formed sea ice?", "frost flower", ["glacier","iceberg","ice shelf"], "A frost flower can grow as a delicate crystal cluster on newly formed sea ice."),
+    F("Which ice feature develops as a tall, thin blade of snow or ice under intense sunlight in a dry environment?", "penitente", ["glacier","iceberg","ice shelf"], "A penitente develops as a tall, thin blade of snow or ice under intense sunlight in a dry environment."),
+  ]),
+  T("dec-rewrite-12-03-5", "What Optical Instruments Reveal", [
+    F("Which optical instrument give separate magnified views to both eyes?", "binoculars", ["compound microscope","refracting telescope","reflecting telescope"], "A pair of binoculars give separate magnified views to both eyes."),
+    F("Which optical instrument uses an objective and an eyepiece to magnify a small specimen?", "compound microscope", ["binoculars","refracting telescope","reflecting telescope"], "A compound microscope uses an objective and an eyepiece to magnify a small specimen."),
+    F("Which optical instrument collects light from distant objects with a large objective lens?", "refracting telescope", ["binoculars","compound microscope","polarimeter"], "A refracting telescope collects light from distant objects with a large objective lens."),
+    F("Which optical instrument collects light from distant objects with a curved primary mirror?", "reflecting telescope", ["binoculars","compound microscope","polarimeter"], "A reflecting telescope collects light from distant objects with a curved primary mirror."),
+    F("Which optical instrument can measure rotation of the plane of polarized light?", "polarimeter", ["binoculars","compound microscope","refracting telescope"], "A polarimeter can measure rotation of the plane of polarized light."),
+    F("Which optical instrument can estimate suspended particles by measuring light scattered from them?", "nephelometer", ["binoculars","compound microscope","refracting telescope"], "A nephelometer can estimate suspended particles by measuring light scattered from them."),
+  ]),
+  T("dec-rewrite-12-03-6", "What Carries Seeds and Fruits", [
+    F("Which seed-dispersal method uses moving air to carry structures such as maple samaras?", "wind dispersal", ["water dispersal","gravity dispersal","external attachment"], "The process of wind dispersal uses moving air to carry structures such as maple samaras."),
+    F("Which seed-dispersal method lets floating structures such as coconuts travel along rivers or coasts?", "water dispersal", ["wind dispersal","gravity dispersal","external attachment"], "The process of water dispersal lets floating structures such as coconuts travel along rivers or coasts."),
+    F("Which seed-dispersal method begins when a heavy seed or fruit falls away from its parent plant?", "gravity dispersal", ["wind dispersal","water dispersal","external attachment"], "The process of gravity dispersal begins when a heavy seed or fruit falls away from its parent plant."),
+    F("Which seed-dispersal method moves barbed fruits such as burs when they cling to an animal's coat?", "external attachment", ["wind dispersal","water dispersal","gravity dispersal"], "The process of external attachment moves barbed fruits such as burs when they cling to an animal's coat."),
+    F("Which seed-dispersal method can disperse seeds that survive passage through an animal's gut?", "animal ingestion", ["wind dispersal","water dispersal","gravity dispersal"], "The process of animal ingestion can disperse seeds that survive passage through an animal's gut."),
+    F("Which seed-dispersal method launches seeds when the parent fruit springs open?", "ballistic dispersal", ["wind dispersal","water dispersal","gravity dispersal"], "The process of ballistic dispersal launches seeds when the parent fruit springs open."),
+  ]),
+  T("dec-rewrite-12-03-7", "Electrical Parts and Their Roles", [
+    F("Which circuit component limits current in accordance with its resistance and the applied voltage?", "resistor", ["capacitor","inductor","fuse"], "A resistor limits current in accordance with its resistance and the applied voltage."),
+    F("Which circuit component stores energy in an electric field between conductive surfaces?", "capacitor", ["resistor","inductor","fuse"], "A capacitor stores energy in an electric field between conductive surfaces."),
+    F("Which circuit component stores energy in a magnetic field associated with current?", "inductor", ["resistor","capacitor","fuse"], "An inductor stores energy in a magnetic field associated with current."),
+    F("Which circuit component opens a circuit when too much current melts its conducting element?", "fuse", ["resistor","capacitor","inductor"], "A fuse opens a circuit when too much current melts its conducting element."),
+    F("Which circuit component generates a response to incoming light in a semiconductor junction?", "photodiode", ["resistor","capacitor","inductor"], "A photodiode generates a response to incoming light in a semiconductor junction."),
+    F("Which circuit component has a resistance designed to vary strongly with temperature?", "thermistor", ["resistor","capacitor","inductor"], "A thermistor has a resistance designed to vary strongly with temperature."),
+  ]),
+];

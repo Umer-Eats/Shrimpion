@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-09-1", "Directing Oscars · 2000–2019 · 3", [
+    F("Which film won the Oscar for Directing at the 2006 ceremony?", "Brokeback Mountain", ["Million Dollar Baby","The Pianist","A Beautiful Mind"], "The film Brokeback Mountain won the Oscar for Directing at the 2006 ceremony."),
+    F("Which film won the Oscar for Directing at the 2005 ceremony?", "Million Dollar Baby", ["Brokeback Mountain","The Pianist","A Beautiful Mind"], "The film Million Dollar Baby won the Oscar for Directing at the 2005 ceremony."),
+    F("Which film won the Oscar for Directing at the 2003 ceremony?", "The Pianist", ["Brokeback Mountain","Million Dollar Baby","A Beautiful Mind"], "The film The Pianist won the Oscar for Directing at the 2003 ceremony."),
+    F("Which film won the Oscar for Directing at the 2002 ceremony?", "A Beautiful Mind", ["Brokeback Mountain","Million Dollar Baby","The Pianist"], "The film A Beautiful Mind won the Oscar for Directing at the 2002 ceremony."),
+    F("Which film won the Oscar for Directing at the 2001 ceremony?", "Traffic", ["Brokeback Mountain","Million Dollar Baby","The Pianist"], "The film Traffic won the Oscar for Directing at the 2001 ceremony."),
+    F("Which film won the Oscar for Directing at the 2000 ceremony?", "American Beauty", ["Brokeback Mountain","Million Dollar Baby","The Pianist"], "The film American Beauty won the Oscar for Directing at the 2000 ceremony."),
+  ]),
+  T("dec-rewrite-12-09-2", "Costume Design Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Costume Design at the 2012 ceremony?", "The Artist", ["Alice in Wonderland","The Young Victoria","The Duchess"], "The film The Artist won the Oscar for Costume Design at the 2012 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 2011 ceremony?", "Alice in Wonderland", ["The Artist","The Young Victoria","The Duchess"], "The film Alice in Wonderland won the Oscar for Costume Design at the 2011 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 2010 ceremony?", "The Young Victoria", ["The Artist","Alice in Wonderland","The Duchess"], "The film The Young Victoria won the Oscar for Costume Design at the 2010 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 2009 ceremony?", "The Duchess", ["The Artist","Alice in Wonderland","The Young Victoria"], "The film The Duchess won the Oscar for Costume Design at the 2009 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 2007 ceremony?", "Marie Antoinette", ["The Artist","Alice in Wonderland","The Young Victoria"], "The film Marie Antoinette won the Oscar for Costume Design at the 2007 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 2006 ceremony?", "Memoirs of a Geisha", ["The Artist","Alice in Wonderland","The Young Victoria"], "The film Memoirs of a Geisha won the Oscar for Costume Design at the 2006 ceremony."),
+  ]),
+  T("dec-rewrite-12-09-3", "Cinematography Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Cinematography at the 2012 ceremony?", "Hugo", ["Inception","Avatar","Slumdog Millionaire"], "The film Hugo won the Oscar for Cinematography at the 2012 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 2011 ceremony?", "Inception", ["Hugo","Avatar","Slumdog Millionaire"], "The film Inception won the Oscar for Cinematography at the 2011 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 2010 ceremony?", "Avatar", ["Hugo","Inception","Slumdog Millionaire"], "The film Avatar won the Oscar for Cinematography at the 2010 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 2009 ceremony?", "Slumdog Millionaire", ["Hugo","Inception","Avatar"], "The film Slumdog Millionaire won the Oscar for Cinematography at the 2009 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 2008 ceremony?", "There Will Be Blood", ["Hugo","Inception","Avatar"], "The film There Will Be Blood won the Oscar for Cinematography at the 2008 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 2007 ceremony?", "Pan's Labyrinth", ["Hugo","Inception","Avatar"], "The film Pan's Labyrinth won the Oscar for Cinematography at the 2007 ceremony."),
+  ]),
+  T("dec-rewrite-12-09-4", "Actress in a Leading Role Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Actress in a Leading Role at the 2012 ceremony?", "The Iron Lady", ["Black Swan","The Blind Side","The Reader"], "The film The Iron Lady won the Oscar for Actress in a Leading Role at the 2012 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2011 ceremony?", "Black Swan", ["The Iron Lady","The Blind Side","The Reader"], "The film Black Swan won the Oscar for Actress in a Leading Role at the 2011 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2010 ceremony?", "The Blind Side", ["The Iron Lady","Black Swan","The Reader"], "The film The Blind Side won the Oscar for Actress in a Leading Role at the 2010 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2009 ceremony?", "The Reader", ["The Iron Lady","Black Swan","The Blind Side"], "The film The Reader won the Oscar for Actress in a Leading Role at the 2009 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2008 ceremony?", "La Vie en Rose", ["The Iron Lady","Black Swan","The Blind Side"], "The film La Vie en Rose won the Oscar for Actress in a Leading Role at the 2008 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2007 ceremony?", "The Queen", ["The Iron Lady","Black Swan","The Blind Side"], "The film The Queen won the Oscar for Actress in a Leading Role at the 2007 ceremony."),
+  ]),
+  T("dec-rewrite-12-09-5", "Actor in a Supporting Role Oscars · 2000–2019", [
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2019 ceremony?", "Green Book", ["Moonlight","Bridge of Spies","Whiplash"], "The film Green Book won the Oscar for Actor in a Supporting Role at the 2019 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2017 ceremony?", "Moonlight", ["Green Book","Bridge of Spies","Whiplash"], "The film Moonlight won the Oscar for Actor in a Supporting Role at the 2017 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2016 ceremony?", "Bridge of Spies", ["Green Book","Moonlight","Whiplash"], "The film Bridge of Spies won the Oscar for Actor in a Supporting Role at the 2016 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2015 ceremony?", "Whiplash", ["Green Book","Moonlight","Bridge of Spies"], "The film Whiplash won the Oscar for Actor in a Supporting Role at the 2015 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2014 ceremony?", "Dallas Buyers Club", ["Green Book","Moonlight","Bridge of Spies"], "The film Dallas Buyers Club won the Oscar for Actor in a Supporting Role at the 2014 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2013 ceremony?", "Django Unchained", ["Green Book","Moonlight","Bridge of Spies"], "The film Django Unchained won the Oscar for Actor in a Supporting Role at the 2013 ceremony."),
+  ]),
+  T("dec-rewrite-12-09-6", "Actor in a Leading Role Oscars · 2000–2019", [
+    F("Which film won the Oscar for Actor in a Leading Role at the 2019 ceremony?", "Bohemian Rhapsody", ["Darkest Hour","Manchester by the Sea","The Revenant"], "The film Bohemian Rhapsody won the Oscar for Actor in a Leading Role at the 2019 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2018 ceremony?", "Darkest Hour", ["Bohemian Rhapsody","Manchester by the Sea","The Revenant"], "The film Darkest Hour won the Oscar for Actor in a Leading Role at the 2018 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2017 ceremony?", "Manchester by the Sea", ["Bohemian Rhapsody","Darkest Hour","The Revenant"], "The film Manchester by the Sea won the Oscar for Actor in a Leading Role at the 2017 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2016 ceremony?", "The Revenant", ["Bohemian Rhapsody","Darkest Hour","Manchester by the Sea"], "The film The Revenant won the Oscar for Actor in a Leading Role at the 2016 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2015 ceremony?", "The Theory of Everything", ["Bohemian Rhapsody","Darkest Hour","Manchester by the Sea"], "The film The Theory of Everything won the Oscar for Actor in a Leading Role at the 2015 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2014 ceremony?", "Dallas Buyers Club", ["Bohemian Rhapsody","Darkest Hour","Manchester by the Sea"], "The film Dallas Buyers Club won the Oscar for Actor in a Leading Role at the 2014 ceremony."),
+  ]),
+  T("dec-rewrite-12-09-7", "Animated Feature Film Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Animated Feature Film at the 2012 ceremony?", "Rango", ["Toy Story 3","Up","WALL-E"], "The film Rango won the Oscar for Animated Feature Film at the 2012 ceremony."),
+    F("Which film won the Oscar for Animated Feature Film at the 2011 ceremony?", "Toy Story 3", ["Rango","Up","WALL-E"], "The film Toy Story 3 won the Oscar for Animated Feature Film at the 2011 ceremony."),
+    F("Which film won the Oscar for Animated Feature Film at the 2010 ceremony?", "Up", ["Rango","Toy Story 3","WALL-E"], "The film Up won the Oscar for Animated Feature Film at the 2010 ceremony."),
+    F("Which film won the Oscar for Animated Feature Film at the 2009 ceremony?", "WALL-E", ["Rango","Toy Story 3","Up"], "The film WALL-E won the Oscar for Animated Feature Film at the 2009 ceremony."),
+    F("Which film won the Oscar for Animated Feature Film at the 2008 ceremony?", "Ratatouille", ["Rango","Toy Story 3","Up"], "The film Ratatouille won the Oscar for Animated Feature Film at the 2008 ceremony."),
+    F("Which film won the Oscar for Animated Feature Film at the 2007 ceremony?", "Happy Feet", ["Rango","Toy Story 3","Up"], "The film Happy Feet won the Oscar for Animated Feature Film at the 2007 ceremony."),
+  ]),
+];

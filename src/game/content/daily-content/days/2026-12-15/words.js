@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-15-1", "A–H · Plants · 22", [
+    F("Which noun means tall grasses grown for the elongated stiff-branched panicle used for brooms and brushes?", "broomcorn", ["broomweed","bryanthus","bryophyte"], "The noun broomcorn means tall grasses grown for the elongated stiff-branched panicle used for brooms and brushes."),
+    F("Which noun means annual of southwestern United States having rigid woody branches with sticky foliage and yellow flowers?", "broomweed", ["broomcorn","bryanthus","bryophyte"], "The noun broomweed means annual of southwestern United States having rigid woody branches with sticky foliage and yellow flowers."),
+    F("Which noun means procumbent Old World mat-forming evergreen shrub with racemes of pinkish-white flowers?", "bryanthus", ["broomcorn","broomweed","bryophyte"], "The noun bryanthus means procumbent Old World mat-forming evergreen shrub with racemes of pinkish-white flowers."),
+    F("Which noun means any of numerous plants of the division Bryophyta?", "bryophyte", ["broomcorn","broomweed","bryanthus"], "The noun bryophyte means any of numerous plants of the division Bryophyta."),
+    F("Which noun means tropical shrub having clusters of white or violet or yellow flowers?", "buddleia", ["broomcorn","broomweed","bryanthus"], "The noun buddleia means tropical shrub having clusters of white or violet or yellow flowers."),
+    F("Which noun means perennial or biennial herb cultivated for its delicate usually blue flowers?", "bugloss", ["broomcorn","broomweed","bryanthus"], "The noun bugloss means perennial or biennial herb cultivated for its delicate usually blue flowers."),
+  ]),
+  T("dec-rewrite-12-15-2", "A–H · Animals · 28", [
+    F("Which noun means diving ducks of North America having a bluish-grey bill?", "bluebill", ["bluefish","bluehead","bluethroat"], "The noun bluebill means diving ducks of North America having a bluish-grey bill."),
+    F("Which noun means fruit-eating mostly brilliant blue songbird of the East Indies?", "bluebird", ["bluefish","bluegill","bluehead"], "The noun bluebird means fruit-eating mostly brilliant blue songbird of the East Indies."),
+    F("Which noun means bluish warm-water marine food and game fish that follow schools of small fishes into shallow waters?", "bluefish", ["bluebill","bluebird","bluegill"], "The noun bluefish means bluish warm-water marine food and game fish that follow schools of small fishes into shallow waters."),
+    F("Which noun means important edible sunfish of eastern and central United States?", "bluegill", ["bluebird","bluefish","bluehead"], "The noun bluegill means important edible sunfish of eastern and central United States."),
+    F("Which noun means small Atlantic wrasse the male of which has a brilliant blue head?", "bluehead", ["bluebill","bluebird","bluefish"], "The noun bluehead means small Atlantic wrasse the male of which has a brilliant blue head."),
+    F("Which noun means songbird of northern Europe and Asia?", "bluethroat", ["bluebill","bluebird","bluefish"], "The noun bluethroat means songbird of northern Europe and Asia."),
+  ]),
+  T("dec-rewrite-12-15-3", "A–H · Groups · 23", [
+    F("Which noun means the common people?", "commons", ["communism","community","company"], "The noun commons means the common people."),
+    F("Which noun means a form of socialism that abolishes private ownership?", "communism", ["commons","company","conclave"], "The noun communism means a form of socialism that abolishes private ownership."),
+    F("Which noun means a group of people living in a particular local area?", "community", ["commons","company","conclave"], "The noun community means a group of people living in a particular local area."),
+    F("Which noun means an institution created to conduct business?", "company", ["commons","communism","community"], "The noun company means an institution created to conduct business."),
+    F("Which noun means a confidential or secret meeting?", "conclave", ["commons","communism","community"], "The noun conclave means a confidential or secret meeting."),
+    F("Which noun means a large gathering of people?", "concourse", ["commons","communism","community"], "The noun concourse means a large gathering of people."),
+  ]),
+  T("dec-rewrite-12-15-4", "A–H · Objects and Tools · 23", [
+    F("Which noun means a decorative design made of one material sewn over another?", "applique", ["appurtenance","apron","aquaplane"], "The noun applique means a decorative design made of one material sewn over another."),
+    F("Which noun means equipment consisting of miscellaneous articles needed for a particular operation or sport etc?", "appurtenance", ["applique","apron","aquaplane"], "The noun appurtenance means equipment consisting of miscellaneous articles needed for a particular operation or sport etc."),
+    F("Which noun means a garment of cloth or leather or plastic that is tied about the waist and worn to protect your clothing?", "apron", ["applique","appurtenance","aquaplane"], "The noun apron means a garment of cloth or leather or plastic that is tied about the waist and worn to protect your clothing."),
+    F("Which noun means a board that is pulled by a speedboat as a person stands on it and skims over the top of the water?", "aquaplane", ["applique","appurtenance","apron"], "The noun aquaplane means a board that is pulled by a speedboat as a person stands on it and skims over the top of the water."),
+    F("Which noun means a tank or pool or bowl filled with water for keeping live fish and underwater animals?", "aquarium", ["applique","appurtenance","apron"], "The noun aquarium means a tank or pool or bowl filled with water for keeping live fish and underwater animals."),
+    F("Which noun means an etching made by a process that makes it resemble a water color?", "aquatint", ["applique","appurtenance","apron"], "The noun aquatint means an etching made by a process that makes it resemble a water color."),
+  ]),
+  T("dec-rewrite-12-15-5", "A–H · Sizes and Quantities · 32", [
+    F("Which noun means 100 halers equal 1 koruna Slovakia?", "heller", ["heptad","hexad","hogshead"], "The noun heller means 100 halers equal 1 koruna Slovakia."),
+    F("Which noun means the cardinal number that is the sum of six and one?", "heptad", ["heller","hogshead","horsepower"], "The noun heptad means the cardinal number that is the sum of six and one."),
+    F("Which noun means the cardinal number that is the sum of five and one?", "hexad", ["heller","heptad","hogshead"], "The noun hexad means the cardinal number that is the sum of five and one."),
+    F("Which noun means a British unit of capacity for alcoholic beverages?", "hogshead", ["heller","heptad","hexad"], "The noun hogshead means a British unit of capacity for alcoholic beverages."),
+    F("Which noun means a unit of power equal to 746 watts?", "horsepower", ["heller","heptad","hexad"], "The noun horsepower means a unit of power equal to 746 watts."),
+    F("Which noun means as many as a house will accommodate?", "houseful", ["heller","heptad","hexad"], "The noun houseful means as many as a house will accommodate."),
+  ]),
+  T("dec-rewrite-12-15-6", "A–H · Acts and Activities · 26", [
+    F("Which noun means a backhanded blow?", "backhander", ["backing","backpacking","backsliding"], "The noun backhander means a backhanded blow."),
+    F("Which noun means the act of providing approval and support?", "backing", ["backhander","backpacking","backsliding"], "The noun backing means the act of providing approval and support."),
+    F("Which noun means carrying something in a pack on the back?", "backpacking", ["backhander","backing","backsliding"], "The noun backpacking means carrying something in a pack on the back."),
+    F("Which noun means a failure to maintain a higher state?", "backsliding", ["backhander","backing","backpacking"], "The noun backsliding means a failure to maintain a higher state."),
+    F("Which noun means a swimming stroke that resembles the crawl except the swimmer lies on his or her back?", "backstroke", ["backhander","backing","backpacking"], "The noun backstroke means a swimming stroke that resembles the crawl except the swimmer lies on his or her back."),
+    F("Which noun means the act of harassing someone?", "badgering", ["backhander","backing","backpacking"], "The noun badgering means the act of harassing someone."),
+  ]),
+  T("dec-rewrite-12-15-7", "A–H · States and Conditions · 37", [
+    F("Which noun means a bleak and desolate atmosphere?", "bareness", ["baronetcy","bastardy","beatification"], "The noun bareness means a bleak and desolate atmosphere."),
+    F("Which noun means the rank or dignity or position of a baronet or baroness?", "baronetcy", ["bareness","bastardy","beatification"], "The noun baronetcy means the rank or dignity or position of a baronet or baroness."),
+    F("Which noun means the status of being born to parents who were not married?", "bastardy", ["bareness","baronetcy","beatification"], "The noun bastardy means the status of being born to parents who were not married."),
+    F("Which noun means a state of supreme happiness?", "beatification", ["bareness","baronetcy","bastardy"], "The noun beatification means a state of supreme happiness."),
+    F("Which noun means the state of being polluted?", "befoulment", ["bareness","baronetcy","bastardy"], "The noun befoulment means the state of being polluted."),
+    F("Which noun means the state or fact of existing?", "being", ["bareness","baronetcy","bastardy"], "The noun being means the state or fact of existing."),
+  ]),
+];

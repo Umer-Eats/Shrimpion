@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-20-1", "A–H · Plants · 34", [
+    F("Which noun means annual or winter annual grass with softly hairy leaves of the Mediterranean?", "cheatgrass", ["checkerbloom","chemoautotroph","cherimoya"], "The noun cheatgrass means annual or winter annual grass with softly hairy leaves of the Mediterranean."),
+    F("Which noun means perennial purple-flowered wild mallow of western North America that is also cultivated?", "checkerbloom", ["cheatgrass","chemoautotroph","cherimoya"], "The noun checkerbloom means perennial purple-flowered wild mallow of western North America that is also cultivated."),
+    F("Which noun means An organism that depends on chemicals for its energy and principally on carbon dioxide for its carbon?", "chemoautotroph", ["cheatgrass","checkerbloom","cherimoya"], "The noun chemoautotroph means An organism that depends on chemicals for its energy and principally on carbon dioxide for its carbon."),
+    F("Which noun means small tropical American tree bearing round or oblong fruit?", "cherimoya", ["cheatgrass","checkerbloom","chemoautotroph"], "The noun cherimoya means small tropical American tree bearing round or oblong fruit."),
+    F("Which noun means weedy annual native to Europe but widely distributed as a weed especially in wheat?", "chess", ["cheatgrass","checkerbloom","chemoautotroph"], "The noun chess means weedy annual native to Europe but widely distributed as a weed especially in wheat."),
+    F("Which noun means tall treelike Mexican cactus with edible red fruit?", "chichipe", ["cheatgrass","checkerbloom","chemoautotroph"], "The noun chichipe means tall treelike Mexican cactus with edible red fruit."),
+  ]),
+  T("dec-rewrite-12-20-2", "A–H · Animals · 36", [
+    F("Which noun means mainly nocturnal North American goatsucker?", "bullbat", ["bullfinch","bullhead","bullterrier"], "The noun bullbat means mainly nocturnal North American goatsucker."),
+    F("Which noun means common European finch mostly black and white with red throat and breast?", "bullfinch", ["bullbat","bullhead","bullterrier"], "The noun bullfinch means common European finch mostly black and white with red throat and breast."),
+    F("Which noun means freshwater sculpin with a large flattened bony-plated head with hornlike spines?", "bullhead", ["bullbat","bullfinch","bullterrier"], "The noun bullhead means freshwater sculpin with a large flattened bony-plated head with hornlike spines."),
+    F("Which noun means a powerful short-haired terrier originated in England by crossing the bulldog with terriers?", "bullterrier", ["bullbat","bullfinch","bullhead"], "The noun bullterrier means a powerful short-haired terrier originated in England by crossing the bulldog with terriers."),
+    F("Which noun means robust hairy social bee of temperate regions?", "bumblebee", ["bullbat","bullfinch","bullhead"], "The noun bumblebee means robust hairy social bee of temperate regions."),
+    F("Which noun means elongate freshwater cod of northern Europe and Asia and North America having barbels around its mouth?", "burbot", ["bullbat","bullfinch","bullhead"], "The noun burbot means elongate freshwater cod of northern Europe and Asia and North America having barbels around its mouth."),
+  ]),
+  T("dec-rewrite-12-20-3", "A–H · Groups · 30", [
+    F("Which noun means followers of an exclusive system of beliefs and practices?", "cult", ["culturati","culture","cumulation"], "The noun cult means followers of an exclusive system of beliefs and practices."),
+    F("Which noun means people interested in culture and cultural activities?", "culturati", ["cult","culture","cumulation"], "The noun culturati means people interested in culture and cultural activities."),
+    F("Which noun means a particular society at a particular time and place?", "culture", ["cult","culturati","cumulation"], "The noun culture means a particular society at a particular time and place."),
+    F("Which noun means a collection of objects laid on top of each other?", "cumulation", ["cult","culturati","culture"], "The noun cumulation means a collection of objects laid on top of each other."),
+    F("Which noun means The quality or characteristic of being Czech?", "czechness", ["cult","culturati","culture"], "The noun czechness means The quality or characteristic of being Czech."),
+    F("Which noun means an ethnic minority living on the Caspian Sea in southwestern Russia and Azerbaijan?", "dagestani", ["cult","culturati","culture"], "The noun dagestani means an ethnic minority living on the Caspian Sea in southwestern Russia and Azerbaijan."),
+  ]),
+  T("dec-rewrite-12-20-4", "A–H · Objects and Tools · 28", [
+    F("Which noun means the pointed head or striking tip of an arrow?", "arrowhead", ["arsenal","arteriogram","arthrogram"], "The noun arrowhead means the pointed head or striking tip of an arrow."),
+    F("Which noun means all the weapons and equipment that a country has?", "arsenal", ["arrowhead","arteriogram","arthrogram"], "The noun arsenal means all the weapons and equipment that a country has."),
+    F("Which noun means an X ray of an artery filled with a contrast medium?", "arteriogram", ["arrowhead","arsenal","arthroscope"], "The noun arteriogram means an X ray of an artery filled with a contrast medium."),
+    F("Which noun means an X ray of a joint after the injection of a contrast medium?", "arthrogram", ["arrowhead","arsenal","arthroscope"], "The noun arthrogram means an X ray of a joint after the injection of a contrast medium."),
+    F("Which noun means a type of endoscope that is inserted into a joint for visual examination?", "arthroscope", ["arrowhead","arsenal","arteriogram"], "The noun arthroscope means a type of endoscope that is inserted into a joint for visual examination."),
+    F("Which noun means large but transportable armament?", "artillery", ["arrowhead","arsenal","arteriogram"], "The noun artillery means large but transportable armament."),
+  ]),
+  T("dec-rewrite-12-20-5", "A–H · Acts and Activities · 34", [
+    F("Which noun means a reflex that expels gas noisily from the stomach through the mouth?", "belch", ["belching","beleaguering","belittlement"], "The noun belch means a reflex that expels gas noisily from the stomach through the mouth."),
+    F("Which noun means the forceful expulsion of something from inside?", "belching", ["belch","beleaguering","belittlement"], "The noun belching means the forceful expulsion of something from inside."),
+    F("Which noun means the action of an armed force that surrounds a fortified place and isolates it while continuing to attack?", "beleaguering", ["belch","belching","belittlement"], "The noun beleaguering means the action of an armed force that surrounds a fortified place and isolates it while continuing to attack."),
+    F("Which noun means the act of making a person or a thing seem little or unimportant?", "belittlement", ["belch","belching","beleaguering"], "The noun belittlement means the act of making a person or a thing seem little or unimportant."),
+    F("Which noun means the act of praying for divine protection?", "benediction", ["belch","belching","beleaguering"], "The noun benediction means the act of praying for divine protection."),
+    F("Which noun means the Jewish rite of circumcision performed on a male child on the eighth day of his life?", "berit", ["belch","belching","beleaguering"], "The noun berit means the Jewish rite of circumcision performed on a male child on the eighth day of his life."),
+  ]),
+  T("dec-rewrite-12-20-6", "A–H · States and Conditions · 48", [
+    F("Which noun means poisoning resulting from excessive intake of caffeine containing products?", "caffeinism", ["callowness","camelpox","cancroid"], "The noun caffeinism means poisoning resulting from excessive intake of caffeine containing products."),
+    F("Which noun means lacking and evidencing lack of experience of life?", "callowness", ["caffeinism","camelpox","cancroid"], "The noun callowness means lacking and evidencing lack of experience of life."),
+    F("Which noun means a viral disease of camels closely related to smallpox?", "camelpox", ["caffeinism","callowness","cancroid"], "The noun camelpox means a viral disease of camels closely related to smallpox."),
+    F("Which noun means the most common form of skin cancer?", "cancroid", ["caffeinism","callowness","camelpox"], "The noun cancroid means the most common form of skin cancer."),
+    F("Which noun means a fungal disease of woody plants that causes localized damage to the bark?", "canker", ["caffeinism","callowness","camelpox"], "The noun canker means a fungal disease of woody plants that causes localized damage to the bark."),
+    F("Which noun means the setting for a narrative or fictional or dramatic account?", "canvass", ["caffeinism","callowness","camelpox"], "The noun canvass means the setting for a narrative or fictional or dramatic account."),
+  ]),
+  T("dec-rewrite-12-20-7", "A–H · Feelings · 11", [
+    F("Which noun means strong feelings of embarrassment?", "chagrin", ["cheerlessness","choler","closeness"], "The noun chagrin means strong feelings of embarrassment."),
+    F("Which noun means a feeling of dreary or pessimistic sadness?", "cheerlessness", ["chagrin","choler","closeness"], "The noun cheerlessness means a feeling of dreary or pessimistic sadness."),
+    F("Which noun means an irritable petulant feeling?", "choler", ["chagrin","cheerlessness","closeness"], "The noun choler means an irritable petulant feeling."),
+    F("Which noun means a feeling of being intimate and belonging together?", "closeness", ["chagrin","cheerlessness","choler"], "The noun closeness means a feeling of being intimate and belonging together."),
+    F("Which noun means an absence of concern for the welfare of others?", "coldheartedness", ["chagrin","cheerlessness","choler"], "The noun coldheartedness means an absence of concern for the welfare of others."),
+    F("Which noun means a feeling of sympathy and sorrow for the misfortunes of others?", "commiseration", ["chagrin","cheerlessness","choler"], "The noun commiseration means a feeling of sympathy and sorrow for the misfortunes of others."),
+  ]),
+];

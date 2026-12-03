@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-21-1", "Sound Oscars · 1960–1979 · 3", [
+    F("Which film won the Oscar for Sound at the 1967 ceremony?", "Grand Prix", ["The Sound of Music","My Fair Lady","How the West Was Won"], "The film Grand Prix won the Oscar for Sound at the 1967 ceremony."),
+    F("Which film won the Oscar for Sound at the 1966 ceremony?", "The Sound of Music", ["Grand Prix","My Fair Lady","How the West Was Won"], "The film The Sound of Music won the Oscar for Sound at the 1966 ceremony."),
+    F("Which film won the Oscar for Sound at the 1965 ceremony?", "My Fair Lady", ["Grand Prix","The Sound of Music","How the West Was Won"], "The film My Fair Lady won the Oscar for Sound at the 1965 ceremony."),
+    F("Which film won the Oscar for Sound at the 1964 ceremony?", "How the West Was Won", ["Grand Prix","The Sound of Music","My Fair Lady"], "The film How the West Was Won won the Oscar for Sound at the 1964 ceremony."),
+    F("Which film won the Oscar for Sound at the 1963 ceremony?", "Lawrence of Arabia", ["Grand Prix","The Sound of Music","My Fair Lady"], "The film Lawrence of Arabia won the Oscar for Sound at the 1963 ceremony."),
+    F("Which film won the Oscar for Sound at the 1962 ceremony?", "West Side Story", ["Grand Prix","The Sound of Music","My Fair Lady"], "The film West Side Story won the Oscar for Sound at the 1962 ceremony."),
+  ]),
+  T("dec-rewrite-12-21-2", "Film Editing Oscars · 1960–1979 · 3", [
+    F("Which film won the Oscar for Film Editing at the 1966 ceremony?", "The Sound of Music", ["Mary Poppins","How the West Was Won","Lawrence of Arabia"], "The film The Sound of Music won the Oscar for Film Editing at the 1966 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1965 ceremony?", "Mary Poppins", ["The Sound of Music","How the West Was Won","Lawrence of Arabia"], "The film Mary Poppins won the Oscar for Film Editing at the 1965 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1964 ceremony?", "How the West Was Won", ["The Sound of Music","Mary Poppins","Lawrence of Arabia"], "The film How the West Was Won won the Oscar for Film Editing at the 1964 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1963 ceremony?", "Lawrence of Arabia", ["The Sound of Music","Mary Poppins","How the West Was Won"], "The film Lawrence of Arabia won the Oscar for Film Editing at the 1963 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1962 ceremony?", "West Side Story", ["The Sound of Music","Mary Poppins","How the West Was Won"], "The film West Side Story won the Oscar for Film Editing at the 1962 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1961 ceremony?", "The Apartment", ["The Sound of Music","Mary Poppins","How the West Was Won"], "The film The Apartment won the Oscar for Film Editing at the 1961 ceremony."),
+  ]),
+  T("dec-rewrite-12-21-3", "Directing Oscars · 1960–1979 · 2", [
+    F("Which film won the Oscar for Directing at the 1972 ceremony?", "The French Connection", ["Patton","Midnight Cowboy","Oliver!"], "The film The French Connection won the Oscar for Directing at the 1972 ceremony."),
+    F("Which film won the Oscar for Directing at the 1971 ceremony?", "Patton", ["The French Connection","Midnight Cowboy","Oliver!"], "The film Patton won the Oscar for Directing at the 1971 ceremony."),
+    F("Which film won the Oscar for Directing at the 1970 ceremony?", "Midnight Cowboy", ["The French Connection","Patton","Oliver!"], "The film Midnight Cowboy won the Oscar for Directing at the 1970 ceremony."),
+    F("Which film won the Oscar for Directing at the 1969 ceremony?", "Oliver!", ["The French Connection","Patton","Midnight Cowboy"], "The film Oliver! won the Oscar for Directing at the 1969 ceremony."),
+    F("Which film won the Oscar for Directing at the 1968 ceremony?", "The Graduate", ["The French Connection","Patton","Midnight Cowboy"], "The film The Graduate won the Oscar for Directing at the 1968 ceremony."),
+    F("Which film won the Oscar for Directing at the 1967 ceremony?", "A Man for All Seasons", ["The French Connection","Patton","Midnight Cowboy"], "The film A Man for All Seasons won the Oscar for Directing at the 1967 ceremony."),
+  ]),
+  T("dec-rewrite-12-21-4", "Art Direction Oscars · 1960–1979", [
+    F("Which film won the Oscar for Art Direction at the 1979 ceremony?", "Heaven Can Wait", ["Star Wars","All the President's Men","Barry Lyndon"], "The film Heaven Can Wait won the Oscar for Art Direction at the 1979 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1978 ceremony?", "Star Wars", ["Heaven Can Wait","All the President's Men","Barry Lyndon"], "The film Star Wars won the Oscar for Art Direction at the 1978 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1977 ceremony?", "All the President's Men", ["Heaven Can Wait","Star Wars","Barry Lyndon"], "The film All the President's Men won the Oscar for Art Direction at the 1977 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1976 ceremony?", "Barry Lyndon", ["Heaven Can Wait","Star Wars","All the President's Men"], "The film Barry Lyndon won the Oscar for Art Direction at the 1976 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1975 ceremony?", "The Godfather Part II", ["Heaven Can Wait","Star Wars","All the President's Men"], "The film The Godfather Part II won the Oscar for Art Direction at the 1975 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1974 ceremony?", "The Sting", ["Heaven Can Wait","Star Wars","All the President's Men"], "The film The Sting won the Oscar for Art Direction at the 1974 ceremony."),
+  ]),
+  T("dec-rewrite-12-21-5", "Actress in a Supporting Role Oscars · 1960–1979", [
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1979 ceremony?", "California Suite", ["Julia","Network","Shampoo"], "The film California Suite won the Oscar for Actress in a Supporting Role at the 1979 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1978 ceremony?", "Julia", ["California Suite","Network","Shampoo"], "The film Julia won the Oscar for Actress in a Supporting Role at the 1978 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1977 ceremony?", "Network", ["California Suite","Julia","Shampoo"], "The film Network won the Oscar for Actress in a Supporting Role at the 1977 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1976 ceremony?", "Shampoo", ["California Suite","Julia","Network"], "The film Shampoo won the Oscar for Actress in a Supporting Role at the 1976 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1974 ceremony?", "Paper Moon", ["California Suite","Julia","Network"], "The film Paper Moon won the Oscar for Actress in a Supporting Role at the 1974 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1973 ceremony?", "Butterflies Are Free", ["California Suite","Julia","Network"], "The film Butterflies Are Free won the Oscar for Actress in a Supporting Role at the 1973 ceremony."),
+  ]),
+  T("dec-rewrite-12-21-6", "Actor in a Supporting Role Oscars · 1960–1979", [
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1979 ceremony?", "The Deer Hunter", ["Julia","All the President's Men","The Sunshine Boys"], "The film The Deer Hunter won the Oscar for Actor in a Supporting Role at the 1979 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1978 ceremony?", "Julia", ["The Deer Hunter","All the President's Men","The Sunshine Boys"], "The film Julia won the Oscar for Actor in a Supporting Role at the 1978 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1977 ceremony?", "All the President's Men", ["The Deer Hunter","Julia","The Sunshine Boys"], "The film All the President's Men won the Oscar for Actor in a Supporting Role at the 1977 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1976 ceremony?", "The Sunshine Boys", ["The Deer Hunter","Julia","All the President's Men"], "The film The Sunshine Boys won the Oscar for Actor in a Supporting Role at the 1976 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1975 ceremony?", "The Godfather Part II", ["The Deer Hunter","Julia","All the President's Men"], "The film The Godfather Part II won the Oscar for Actor in a Supporting Role at the 1975 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1974 ceremony?", "The Paper Chase", ["The Deer Hunter","Julia","All the President's Men"], "The film The Paper Chase won the Oscar for Actor in a Supporting Role at the 1974 ceremony."),
+  ]),
+  T("dec-rewrite-12-21-7", "Writing (Screenplay—based on material from another medium) Oscars · 1960–1979", [
+    F("Which film won the Oscar for Writing (Screenplay—based on material from another medium) at the 1978 ceremony?", "Julia", ["All the President's Men","The Exorcist","The Godfather"], "The film Julia won the Oscar for Writing (Screenplay—based on material from another medium) at the 1978 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay—based on material from another medium) at the 1977 ceremony?", "All the President's Men", ["Julia","The Exorcist","The Godfather"], "The film All the President's Men won the Oscar for Writing (Screenplay—based on material from another medium) at the 1977 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay—based on material from another medium) at the 1974 ceremony?", "The Exorcist", ["Julia","All the President's Men","The Godfather"], "The film The Exorcist won the Oscar for Writing (Screenplay—based on material from another medium) at the 1974 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay—based on material from another medium) at the 1973 ceremony?", "The Godfather", ["Julia","All the President's Men","The Exorcist"], "The film The Godfather won the Oscar for Writing (Screenplay—based on material from another medium) at the 1973 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay—based on material from another medium) at the 1972 ceremony?", "The French Connection", ["Julia","All the President's Men","The Exorcist"], "The film The French Connection won the Oscar for Writing (Screenplay—based on material from another medium) at the 1972 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay—based on material from another medium) at the 1971 ceremony?", "M*A*S*H", ["Julia","All the President's Men","The Exorcist"], "The film M*A*S*H won the Oscar for Writing (Screenplay—based on material from another medium) at the 1971 ceremony."),
+  ]),
+];

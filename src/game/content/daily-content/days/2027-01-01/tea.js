@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-01-01-1", "Teaware by Its Shape and Purpose", [
+    F("Which tea vessel traditionally holds yerba mate leaves and water from which a drinker sips through a filtered straw?", "gourd mate cup", ["handleless tea bowl","double-walled glass","travel tumbler"], "A gourd mate cup traditionally holds yerba mate leaves and water from which a drinker sips through a filtered straw."),
+    F("Which tea vessel can be held in the hands when serving tea in some East Asian traditions?", "handleless tea bowl", ["gourd mate cup","double-walled glass","travel tumbler"], "A handleless tea bowl can be held in the hands when serving tea in some East Asian traditions."),
+    F("Which tea vessel uses a gap between two layers to slow heat transfer from a drink?", "double-walled glass", ["gourd mate cup","handleless tea bowl","travel tumbler"], "A double-walled glass uses a gap between two layers to slow heat transfer from a drink."),
+    F("Which tea vessel has a lid designed to keep brewed tea from spilling as easily on the move?", "travel tumbler", ["gourd mate cup","handleless tea bowl","double-walled glass"], "A travel tumbler has a lid designed to keep brewed tea from spilling as easily on the move."),
+    F("Which tea vessel can have a white interior that makes the color of a tea infusion easier to see?", "porcelain tasting cup", ["gourd mate cup","handleless tea bowl","double-walled glass"], "A porcelain tasting cup can have a white interior that makes the color of a tea infusion easier to see."),
+    F("Which tea vessel can catch spilled water from a teapot during some styles of gongfu brewing?", "tea boat", ["gourd mate cup","handleless tea bowl","double-walled glass"], "A tea boat can catch spilled water from a teapot during some styles of gongfu brewing."),
+  ]),
+  T("dec-rewrite-01-01-2", "Caffeine-Free Infusions and Their Plants", [
+    F("Which herbal infusion is often served as an infusion of dried chrysanthemum flower heads?", "chrysanthemum tea", ["barley tea","buckwheat tea","rosehip tea"], "The drink called chrysanthemum tea is often served as an infusion of dried chrysanthemum flower heads."),
+    F("Which herbal infusion gets a toasted flavor from roasted grain and is served in Japan as mugicha?", "barley tea", ["chrysanthemum tea","buckwheat tea","rosehip tea"], "The drink called barley tea gets a toasted flavor from roasted grain and is served in Japan as mugicha."),
+    F("Which herbal infusion is made from toasted buckwheat kernels and is called sobacha in Japan?", "buckwheat tea", ["chrysanthemum tea","barley tea","rosehip tea"], "The drink called buckwheat tea is made from toasted buckwheat kernels and is called sobacha in Japan."),
+    F("Which herbal infusion gets a tart taste from the fruit of some wild roses?", "rosehip tea", ["chrysanthemum tea","barley tea","buckwheat tea"], "The drink called rosehip tea gets a tart taste from the fruit of some wild roses."),
+    F("Which herbal infusion uses the flower cones of a plant also used to flavor beer?", "hops tea", ["chrysanthemum tea","barley tea","buckwheat tea"], "The drink called hops tea uses the flower cones of a plant also used to flavor beer."),
+    F("Which herbal infusion uses the stigmas of Crocus sativus to add aroma and a golden color?", "saffron tea", ["chrysanthemum tea","barley tea","buckwheat tea"], "The drink called saffron tea uses the stigmas of Crocus sativus to add aroma and a golden color."),
+  ]),
+  T("dec-rewrite-01-01-3", "Tea Leaves After the First Infusion", [
+    F("Which way to handle spent tea leaves extracts more flavor by steeping the leaves again in fresh water?", "second infusion", ["wet-leaf inspection","composting","food garnish"], "A second infusion extracts more flavor by steeping the leaves again in fresh water."),
+    F("Which way to handle spent tea leaves compares the size, color, and integrity of leaves after they open during brewing?", "wet-leaf inspection", ["second infusion","composting","food garnish"], "A wet-leaf inspection compares the size, color, and integrity of leaves after they open during brewing."),
+    F("Which way to handle spent tea leaves lets spent leaves break down as part of an organic soil amendment?", "composting", ["second infusion","wet-leaf inspection","food garnish"], "The practice of composting lets spent leaves break down as part of an organic soil amendment."),
+    F("Which way to handle spent tea leaves can use tender edible tea leaves as a topping in some dishes?", "food garnish", ["second infusion","wet-leaf inspection","composting"], "A food garnish can use tender edible tea leaves as a topping in some dishes."),
+    F("Which way to handle spent tea leaves uses the color released into a warm infusion to tint a textile or paper?", "tea-dye bath", ["second infusion","wet-leaf inspection","composting"], "A tea-dye bath uses the color released into a warm infusion to tint a textile or paper."),
+    F("Which way to handle spent tea leaves uses chilled water to extract more flavor from leaves already brewed hot?", "cold second steep", ["second infusion","wet-leaf inspection","composting"], "A cold second steep uses chilled water to extract more flavor from leaves already brewed hot."),
+  ]),
+  T("dec-rewrite-01-01-4", "How Tea Bushes Are Managed", [
+    F("Which tea-farm practice raises young plants before they are moved into a field?", "nursery propagation", ["pruning","mulching","contour planting"], "The practice of nursery propagation raises young plants before they are moved into a field."),
+    F("Which tea-farm practice cuts back branches to control the growing surface and encourage new shoots?", "pruning", ["nursery propagation","mulching","contour planting"], "The practice of pruning cuts back branches to control the growing surface and encourage new shoots."),
+    F("Which tea-farm practice covers soil around bushes to help hold moisture and limit competing weeds?", "mulching", ["nursery propagation","pruning","contour planting"], "The practice of mulching covers soil around bushes to help hold moisture and limit competing weeds."),
+    F("Which tea-farm practice aligns rows across a hillside to follow its elevation lines?", "contour planting", ["nursery propagation","pruning","mulching"], "The practice of contour planting aligns rows across a hillside to follow its elevation lines."),
+    F("Which tea-farm practice uses a cover or other means to reduce the sunlight reaching tea plants?", "shade management", ["nursery propagation","pruning","mulching"], "The practice of shade management uses a cover or other means to reduce the sunlight reaching tea plants."),
+    F("Which tea-farm practice lets pickers collect particular young shoots from a bush?", "selective hand harvest", ["nursery propagation","pruning","mulching"], "The practice of selective hand harvest lets pickers collect particular young shoots from a bush."),
+  ]),
+  T("dec-rewrite-01-01-5", "Shapes and Materials for Tea Bags", [
+    F("Which tea bag design uses a porous fiber sheet to let water reach the tea inside?", "paper sachet", ["pyramid-shaped bag","drawstring bag","folded-paper pouch"], "A paper sachet uses a porous fiber sheet to let water reach the tea inside."),
+    F("Which tea bag design has a three-dimensional profile that gives leaves space to expand?", "pyramid-shaped bag", ["paper sachet","drawstring bag","folded-paper pouch"], "A pyramid-shaped bag has a three-dimensional profile that gives leaves space to expand."),
+    F("Which tea bag design closes by pulling a cord around its open edge?", "drawstring bag", ["paper sachet","pyramid-shaped bag","folded-paper pouch"], "A drawstring bag closes by pulling a cord around its open edge."),
+    F("Which tea bag design closes by tucking one paper flap over another?", "folded-paper pouch", ["paper sachet","pyramid-shaped bag","drawstring bag"], "A folded-paper pouch closes by tucking one paper flap over another."),
+    F("Which tea bag design joins pieces of reusable fabric along a stitched edge?", "sewn cloth bag", ["paper sachet","pyramid-shaped bag","drawstring bag"], "A sewn cloth bag joins pieces of reusable fabric along a stitched edge."),
+    F("Which tea bag design lets water pass through a loosely woven fabric around the tea leaves?", "cotton muslin bag", ["paper sachet","pyramid-shaped bag","drawstring bag"], "A cotton muslin bag lets water pass through a loosely woven fabric around the tea leaves."),
+  ]),
+  T("dec-rewrite-01-01-6", "Foods That Accompany Tea Around the World", [
+    F("Which tea accompaniment is often split and served with jam and cream in British cream tea?", "scone", ["wagashi","shortbread","Turkish delight"], "A scone is often split and served with jam and cream in British cream tea."),
+    F("Which tea accompaniment is a Japanese confection traditionally served with matcha in tea gatherings?", "wagashi", ["scone","shortbread","Turkish delight"], "A wagashi sweet is a Japanese confection traditionally served with matcha in tea gatherings."),
+    F("Which tea accompaniment is a buttery Scottish biscuit that can be served with tea?", "shortbread", ["scone","wagashi","Turkish delight"], "The biscuit called shortbread is a buttery Scottish biscuit that can be served with tea."),
+    F("Which tea accompaniment is a starch-gelled sweet sometimes offered alongside a glass of Turkish tea?", "Turkish delight", ["scone","wagashi","shortbread"], "The confection Turkish delight is a starch-gelled sweet sometimes offered alongside a glass of Turkish tea."),
+    F("Which tea accompaniment is a custard pastry often served in Hong Kong cafés alongside milk tea?", "egg tart", ["scone","wagashi","shortbread"], "An egg tart is a custard pastry often served in Hong Kong cafés alongside milk tea."),
+    F("Which tea accompaniment is associated with the Mid-Autumn Festival and is often eaten with tea?", "moon cake", ["scone","wagashi","shortbread"], "A moon cake is associated with the Mid-Autumn Festival and is often eaten with tea."),
+  ]),
+  T("dec-rewrite-01-01-7", "What Tea Tasters Notice in the Cup", [
+    F("Which tasting observation becomes visible when tightly shaped tea leaves open in hot water?", "leaf unfurling", ["tea cream","surface reflection","fragrance carryover"], "The process of leaf unfurling becomes visible when tightly shaped tea leaves open in hot water."),
+    F("Which tasting observation appears as cloudiness when some strong black tea infusions cool?", "tea cream", ["leaf unfurling","surface reflection","fragrance carryover"], "The phenomenon called tea cream appears as cloudiness when some strong black tea infusions cool."),
+    F("Which tasting observation can change how the color looks if the cup is viewed from a different angle?", "surface reflection", ["leaf unfurling","tea cream","fragrance carryover"], "A surface reflection can change how the color looks if the cup is viewed from a different angle."),
+    F("Which tasting observation can remain in the same teaware and influence the next infusion?", "fragrance carryover", ["leaf unfurling","tea cream","surface reflection"], "The effect called fragrance carryover can remain in the same teaware and influence the next infusion."),
+    F("Which tasting observation can remain on the palate after swallowing some teas?", "lingering sweetness", ["leaf unfurling","tea cream","surface reflection"], "The sensation of lingering sweetness can remain on the palate after swallowing some teas."),
+    F("Which tasting observation describes the visible change in color intensity from one part of an infusion to another?", "gradation", ["leaf unfurling","tea cream","surface reflection"], "The observation called gradation describes the visible change in color intensity from one part of an infusion to another."),
+  ]),
+];

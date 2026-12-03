@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-14-1", "Sound Oscars · 1980–1999 · 3", [
+    F("Which film won the Oscar for Sound at the 1986 ceremony?", "Out of Africa", ["Amadeus","The Right Stuff","Raiders of the Lost Ark"], "The film Out of Africa won the Oscar for Sound at the 1986 ceremony."),
+    F("Which film won the Oscar for Sound at the 1985 ceremony?", "Amadeus", ["Out of Africa","The Right Stuff","Raiders of the Lost Ark"], "The film Amadeus won the Oscar for Sound at the 1985 ceremony."),
+    F("Which film won the Oscar for Sound at the 1984 ceremony?", "The Right Stuff", ["Out of Africa","Amadeus","Raiders of the Lost Ark"], "The film The Right Stuff won the Oscar for Sound at the 1984 ceremony."),
+    F("Which film won the Oscar for Sound at the 1982 ceremony?", "Raiders of the Lost Ark", ["Out of Africa","Amadeus","The Right Stuff"], "The film Raiders of the Lost Ark won the Oscar for Sound at the 1982 ceremony."),
+    F("Which film won the Oscar for Sound at the 1981 ceremony?", "The Empire Strikes Back", ["Out of Africa","Amadeus","The Right Stuff"], "The film The Empire Strikes Back won the Oscar for Sound at the 1981 ceremony."),
+    F("Which film won the Oscar for Sound at the 1980 ceremony?", "Apocalypse Now", ["Out of Africa","Amadeus","The Right Stuff"], "The film Apocalypse Now won the Oscar for Sound at the 1980 ceremony."),
+  ]),
+  T("dec-rewrite-12-14-2", "Short Film (Animated) Oscars · 1980–1999 · 3", [
+    F("Which film won the Oscar for Short Film (Animated) at the 1985 ceremony?", "Charade", ["Sundae in New York","Tango","Crac"], "The film Charade won the Oscar for Short Film (Animated) at the 1985 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1984 ceremony?", "Sundae in New York", ["Charade","Tango","Crac"], "The film Sundae in New York won the Oscar for Short Film (Animated) at the 1984 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1983 ceremony?", "Tango", ["Charade","Sundae in New York","Crac"], "The film Tango won the Oscar for Short Film (Animated) at the 1983 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1982 ceremony?", "Crac", ["Charade","Sundae in New York","Tango"], "The film Crac won the Oscar for Short Film (Animated) at the 1982 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1981 ceremony?", "The Fly", ["Charade","Sundae in New York","Tango"], "The film The Fly won the Oscar for Short Film (Animated) at the 1981 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1980 ceremony?", "Every Child", ["Charade","Sundae in New York","Tango"], "The film Every Child won the Oscar for Short Film (Animated) at the 1980 ceremony."),
+  ]),
+  T("dec-rewrite-12-14-3", "Best Picture Oscars · 1980–1999 · 3", [
+    F("Which film won the Oscar for Best Picture at the 1987 ceremony?", "Platoon", ["Out of Africa","Amadeus","Terms of Endearment"], "The film Platoon won the Oscar for Best Picture at the 1987 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1986 ceremony?", "Out of Africa", ["Platoon","Amadeus","Terms of Endearment"], "The film Out of Africa won the Oscar for Best Picture at the 1986 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1985 ceremony?", "Amadeus", ["Platoon","Out of Africa","Terms of Endearment"], "The film Amadeus won the Oscar for Best Picture at the 1985 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1984 ceremony?", "Terms of Endearment", ["Platoon","Out of Africa","Amadeus"], "The film Terms of Endearment won the Oscar for Best Picture at the 1984 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1983 ceremony?", "Gandhi", ["Platoon","Out of Africa","Amadeus"], "The film Gandhi won the Oscar for Best Picture at the 1983 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1982 ceremony?", "Chariots of Fire", ["Platoon","Out of Africa","Amadeus"], "The film Chariots of Fire won the Oscar for Best Picture at the 1982 ceremony."),
+  ]),
+  T("dec-rewrite-12-14-4", "Foreign Language Film Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Foreign Language Film at the 1993 ceremony?", "Indochine", ["Mediterraneo","Journey of Hope","Cinema Paradiso"], "The film Indochine won the Oscar for Foreign Language Film at the 1993 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1992 ceremony?", "Mediterraneo", ["Indochine","Journey of Hope","Cinema Paradiso"], "The film Mediterraneo won the Oscar for Foreign Language Film at the 1992 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1991 ceremony?", "Journey of Hope", ["Indochine","Mediterraneo","Cinema Paradiso"], "The film Journey of Hope won the Oscar for Foreign Language Film at the 1991 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1990 ceremony?", "Cinema Paradiso", ["Indochine","Mediterraneo","Journey of Hope"], "The film Cinema Paradiso won the Oscar for Foreign Language Film at the 1990 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1989 ceremony?", "Pelle the Conqueror", ["Indochine","Mediterraneo","Journey of Hope"], "The film Pelle the Conqueror won the Oscar for Foreign Language Film at the 1989 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 1988 ceremony?", "Babette's Feast", ["Indochine","Mediterraneo","Journey of Hope"], "The film Babette's Feast won the Oscar for Foreign Language Film at the 1988 ceremony."),
+  ]),
+  T("dec-rewrite-12-14-5", "Film Editing Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Film Editing at the 1993 ceremony?", "Unforgiven", ["JFK","Dances With Wolves","Who Framed Roger Rabbit"], "The film Unforgiven won the Oscar for Film Editing at the 1993 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1992 ceremony?", "JFK", ["Unforgiven","Dances With Wolves","Who Framed Roger Rabbit"], "The film JFK won the Oscar for Film Editing at the 1992 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1991 ceremony?", "Dances With Wolves", ["Unforgiven","JFK","Who Framed Roger Rabbit"], "The film Dances With Wolves won the Oscar for Film Editing at the 1991 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1989 ceremony?", "Who Framed Roger Rabbit", ["Unforgiven","JFK","Dances With Wolves"], "The film Who Framed Roger Rabbit won the Oscar for Film Editing at the 1989 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1988 ceremony?", "The Last Emperor", ["Unforgiven","JFK","Dances With Wolves"], "The film The Last Emperor won the Oscar for Film Editing at the 1988 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 1987 ceremony?", "Platoon", ["Unforgiven","JFK","Dances With Wolves"], "The film Platoon won the Oscar for Film Editing at the 1987 ceremony."),
+  ]),
+  T("dec-rewrite-12-14-6", "Directing Oscars · 1980–1999", [
+    F("Which film won the Oscar for Directing at the 1999 ceremony?", "Saving Private Ryan", ["Titanic","The English Patient","Braveheart"], "The film Saving Private Ryan won the Oscar for Directing at the 1999 ceremony."),
+    F("Which film won the Oscar for Directing at the 1998 ceremony?", "Titanic", ["Saving Private Ryan","The English Patient","Braveheart"], "The film Titanic won the Oscar for Directing at the 1998 ceremony."),
+    F("Which film won the Oscar for Directing at the 1997 ceremony?", "The English Patient", ["Saving Private Ryan","Titanic","Braveheart"], "The film The English Patient won the Oscar for Directing at the 1997 ceremony."),
+    F("Which film won the Oscar for Directing at the 1996 ceremony?", "Braveheart", ["Saving Private Ryan","Titanic","The English Patient"], "The film Braveheart won the Oscar for Directing at the 1996 ceremony."),
+    F("Which film won the Oscar for Directing at the 1995 ceremony?", "Forrest Gump", ["Saving Private Ryan","Titanic","The English Patient"], "The film Forrest Gump won the Oscar for Directing at the 1995 ceremony."),
+    F("Which film won the Oscar for Directing at the 1994 ceremony?", "Schindler's List", ["Saving Private Ryan","Titanic","The English Patient"], "The film Schindler's List won the Oscar for Directing at the 1994 ceremony."),
+  ]),
+  T("dec-rewrite-12-14-7", "Costume Design Oscars · 1980–1999", [
+    F("Which film won the Oscar for Costume Design at the 1999 ceremony?", "Shakespeare in Love", ["Titanic","The English Patient","Restoration"], "The film Shakespeare in Love won the Oscar for Costume Design at the 1999 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1998 ceremony?", "Titanic", ["Shakespeare in Love","The English Patient","Restoration"], "The film Titanic won the Oscar for Costume Design at the 1998 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1997 ceremony?", "The English Patient", ["Shakespeare in Love","Titanic","Restoration"], "The film The English Patient won the Oscar for Costume Design at the 1997 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1996 ceremony?", "Restoration", ["Shakespeare in Love","Titanic","The English Patient"], "The film Restoration won the Oscar for Costume Design at the 1996 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1994 ceremony?", "The Age of Innocence", ["Shakespeare in Love","Titanic","The English Patient"], "The film The Age of Innocence won the Oscar for Costume Design at the 1994 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1993 ceremony?", "Bram Stoker's Dracula", ["Shakespeare in Love","Titanic","The English Patient"], "The film Bram Stoker's Dracula won the Oscar for Costume Design at the 1993 ceremony."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-03-1", "Planned Capitals and Their Designers", [
+    F("Which capital city was inaugurated in 1960 with a plan by Lúcio Costa?", "Brasília", ["Canberra","Washington, D.C.","New Delhi"], "Brasília was inaugurated in 1960 with a plan by Lúcio Costa."),
+    F("Which capital city was laid out around a plan by Walter Burley Griffin and Marion Mahony Griffin?", "Canberra", ["Brasília","Washington, D.C.","New Delhi"], "Canberra was laid out around a plan by Walter Burley Griffin and Marion Mahony Griffin."),
+    F("Which capital city has diagonal avenues that reflect Pierre L'Enfant's plan?", "Washington, D.C.", ["Brasília","Canberra","New Delhi"], "Washington, D.C. has diagonal avenues that reflect Pierre L'Enfant's plan."),
+    F("Which capital city includes a government district planned by Edwin Lutyens and Herbert Baker?", "New Delhi", ["Brasília","Canberra","Washington, D.C."], "New Delhi includes a government district planned by Edwin Lutyens and Herbert Baker."),
+    F("Which capital city has a plan developed by the Greek architect Constantinos Doxiadis?", "Islamabad", ["Brasília","Canberra","Washington, D.C."], "Islamabad has a plan developed by the Greek architect Constantinos Doxiadis."),
+    F("Which capital city became Myanmar's administrative capital after government offices moved from Yangon?", "Naypyidaw", ["Brasília","Canberra","Washington, D.C."], "Naypyidaw became Myanmar's administrative capital after government offices moved from Yangon."),
+  ]),
+  T("dec-rewrite-12-03-2", "Artists' and Writers' Homes", [
+    F("Which historic home was Frida Kahlo's home in Mexico City's Coyoacán district?", "Casa Azul", ["Strawberry Hill House","Monk's House","Kelmscott Manor"], "The Casa Azul was Frida Kahlo's home in Mexico City's Coyoacán district."),
+    F("Which historic home was turned into a Gothic Revival villa by Horace Walpole?", "Strawberry Hill House", ["Casa Azul","Monk's House","Kelmscott Manor"], "Strawberry Hill House was turned into a Gothic Revival villa by Horace Walpole."),
+    F("Which historic home was the Sussex home of Virginia and Leonard Woolf?", "Monk's House", ["Casa Azul","Strawberry Hill House","Kelmscott Manor"], "Monk's House was the Sussex home of Virginia and Leonard Woolf."),
+    F("Which historic home was a Cotswold retreat for the designer William Morris?", "Kelmscott Manor", ["Casa Azul","Strawberry Hill House","Monk's House"], "Kelmscott Manor was a Cotswold retreat for the designer William Morris."),
+    F("Which historic home was Auguste Rodin's home and studio in Meudon?", "Villa des Brillants", ["Casa Azul","Strawberry Hill House","Monk's House"], "The Villa des Brillants was Auguste Rodin's home and studio in Meudon."),
+    F("Which historic home combines the former home and studio of Art Nouveau architect Victor Horta?", "Horta House", ["Casa Azul","Strawberry Hill House","Monk's House"], "The Horta House in Brussels combines the former home and studio of Art Nouveau architect Victor Horta."),
+  ]),
+  T("dec-rewrite-12-03-3", "Writing Surfaces Before Modern Paper", [
+    F("Which writing material uses pressed strips from the pith of a Nile Delta plant?", "papyrus", ["parchment","bamboo slips","birch bark"], "The writing material papyrus uses pressed strips from the pith of a Nile Delta plant."),
+    F("Which writing material is made from animal skins that are stretched and scraped?", "parchment", ["papyrus","bamboo slips","birch bark"], "The writing material parchment is made from animal skins that are stretched and scraped."),
+    F("Which writing material were narrow strips tied together to make some early Chinese texts?", "bamboo slips", ["papyrus","parchment","birch bark"], "The writing strips called bamboo slips were narrow strips tied together to make some early Chinese texts."),
+    F("Which writing material was used for medieval messages discovered in the Russian city of Novgorod?", "birch bark", ["papyrus","parchment","bamboo slips"], "The material birch bark was used for medieval messages discovered in the Russian city of Novgorod."),
+    F("Which writing material could be incised and rubbed with dark pigment to reveal letters in South Asian manuscripts?", "palm leaf", ["papyrus","parchment","bamboo slips"], "A prepared palm leaf could be incised and rubbed with dark pigment to reveal letters in South Asian manuscripts."),
+    F("Which writing material has an erasable coating that writers could smooth with the flat end of a stylus?", "wax tablet", ["papyrus","parchment","bamboo slips"], "A wax tablet has an erasable coating that writers could smooth with the flat end of a stylus."),
+  ]),
+  T("dec-rewrite-12-03-4", "Bridge Designs and What Holds Them Up", [
+    F("Which bridge design carries its deck on horizontal supports that span between piers or abutments?", "beam bridge", ["arch bridge","suspension bridge","cable-stayed bridge"], "A beam bridge carries its deck on horizontal supports that span between piers or abutments."),
+    F("Which bridge design transfers the deck's load along a curved structure primarily in compression?", "arch bridge", ["beam bridge","suspension bridge","cable-stayed bridge"], "An arch bridge transfers the deck's load along a curved structure primarily in compression."),
+    F("Which bridge design hangs its deck from vertical suspenders attached to main cables?", "suspension bridge", ["beam bridge","arch bridge","cable-stayed bridge"], "A suspension bridge hangs its deck from vertical suspenders attached to main cables."),
+    F("Which bridge design supports its deck with cables running directly to one or more towers?", "cable-stayed bridge", ["beam bridge","arch bridge","suspension bridge"], "A cable-stayed bridge supports its deck with cables running directly to one or more towers."),
+    F("Which bridge design uses projecting arms built out from supports to carry a crossing?", "cantilever bridge", ["beam bridge","arch bridge","suspension bridge"], "A cantilever bridge uses projecting arms built out from supports to carry a crossing."),
+    F("Which bridge design carries its deck on buoyant pontoons?", "floating bridge", ["beam bridge","arch bridge","suspension bridge"], "A floating bridge carries its deck on buoyant pontoons."),
+  ]),
+  T("dec-rewrite-12-03-5", "Historical Measuring Tools", [
+    F("Which measuring tool weighs an object by moving a counterweight along a marked arm?", "Roman steelyard", ["gnomon","nilometer","dioptra"], "A Roman steelyard weighs an object by moving a counterweight along a marked arm."),
+    F("Which measuring tool casts the shadow of a sundial?", "gnomon", ["Roman steelyard","nilometer","dioptra"], "A gnomon casts the shadow of a sundial."),
+    F("Which measuring tool tracked the height of the Nile to gauge its annual flood?", "nilometer", ["Roman steelyard","gnomon","dioptra"], "A nilometer tracked the height of the Nile to gauge its annual flood."),
+    F("Which measuring tool was a sighting instrument used in ancient Greek surveying?", "dioptra", ["Roman steelyard","gnomon","nilometer"], "A dioptra was a sighting instrument used in ancient Greek surveying."),
+    F("Which measuring tool was described by Vitruvius as a device for finding a level line?", "chorobates", ["Roman steelyard","gnomon","nilometer"], "A chorobates was described by Vitruvius as a device for finding a level line."),
+    F("Which measuring tool helped Roman surveyors lay out right angles using hanging plumb lines?", "groma", ["Roman steelyard","gnomon","nilometer"], "A groma helped Roman surveyors lay out right angles using hanging plumb lines."),
+  ]),
+  T("dec-rewrite-12-03-6", "Traditional Print and Seal Methods", [
+    F("Which image-making process prints from the raised areas left after cutting away parts of a wooden block?", "woodcut", ["engraving","etching","lithography"], "The method called woodcut prints from the raised areas left after cutting away parts of a wooden block."),
+    F("Which image-making process uses lines cut into a metal plate with a burin?", "engraving", ["woodcut","etching","lithography"], "The method called engraving uses lines cut into a metal plate with a burin."),
+    F("Which image-making process uses a chemical bath to bite exposed lines into a plate?", "etching", ["woodcut","engraving","lithography"], "The method called etching uses a chemical bath to bite exposed lines into a plate."),
+    F("Which image-making process uses the separation of grease and water to print from a flat surface?", "lithography", ["woodcut","engraving","etching"], "The method called lithography uses the separation of grease and water to print from a flat surface."),
+    F("Which image-making process creates areas of tone by etching around particles applied to a plate?", "aquatint", ["woodcut","engraving","etching"], "The method called aquatint creates areas of tone by etching around particles applied to a plate."),
+    F("Which image-making process develops light areas by smoothing parts of a roughened metal plate?", "mezzotint", ["woodcut","engraving","etching"], "The method called mezzotint develops light areas by smoothing parts of a roughened metal plate."),
+  ]),
+  T("dec-rewrite-12-03-7", "Farming and Water in Dry Regions", [
+    F("Which farming water system uses stepped plots to help water move across steep farmland?", "terrace irrigation", ["drip irrigation","qanat","shaduf"], "The method of terrace irrigation uses stepped plots to help water move across steep farmland."),
+    F("Which farming water system delivers small amounts of water from emitters located near crops?", "drip irrigation", ["terrace irrigation","qanat","shaduf"], "The technique of drip irrigation delivers small amounts of water from emitters located near crops."),
+    F("Which farming water system uses a gently sloped underground tunnel to carry water without a pump?", "qanat", ["terrace irrigation","drip irrigation","shaduf"], "A qanat uses a gently sloped underground tunnel to carry water without a pump."),
+    F("Which farming water system lifts water with a bucket on a counterweighted pole?", "shaduf", ["terrace irrigation","drip irrigation","qanat"], "A shaduf lifts water with a bucket on a counterweighted pole."),
+    F("Which farming water system lifts water in containers carried around by a wheel?", "noria", ["terrace irrigation","drip irrigation","qanat"], "A noria lifts water in containers carried around by a wheel."),
+    F("Which farming water system captures runoff and sediment behind small barriers in valleys of southeastern Tunisia?", "jessour", ["terrace irrigation","drip irrigation","qanat"], "The system called jessour captures runoff and sediment behind small barriers in valleys of southeastern Tunisia."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-16-1", "Directing Oscars · 1980–1999 · 3", [
+    F("Which film won the Oscar for Directing at the 1986 ceremony?", "Out of Africa", ["Amadeus","Terms of Endearment","Gandhi"], "The film Out of Africa won the Oscar for Directing at the 1986 ceremony."),
+    F("Which film won the Oscar for Directing at the 1985 ceremony?", "Amadeus", ["Out of Africa","Terms of Endearment","Gandhi"], "The film Amadeus won the Oscar for Directing at the 1985 ceremony."),
+    F("Which film won the Oscar for Directing at the 1984 ceremony?", "Terms of Endearment", ["Out of Africa","Amadeus","Gandhi"], "The film Terms of Endearment won the Oscar for Directing at the 1984 ceremony."),
+    F("Which film won the Oscar for Directing at the 1983 ceremony?", "Gandhi", ["Out of Africa","Amadeus","Terms of Endearment"], "The film Gandhi won the Oscar for Directing at the 1983 ceremony."),
+    F("Which film won the Oscar for Directing at the 1982 ceremony?", "Reds", ["Out of Africa","Amadeus","Terms of Endearment"], "The film Reds won the Oscar for Directing at the 1982 ceremony."),
+    F("Which film won the Oscar for Directing at the 1981 ceremony?", "Ordinary People", ["Out of Africa","Amadeus","Terms of Endearment"], "The film Ordinary People won the Oscar for Directing at the 1981 ceremony."),
+  ]),
+  T("dec-rewrite-12-16-2", "Costume Design Oscars · 1980–1999 · 3", [
+    F("Which film won the Oscar for Costume Design at the 1986 ceremony?", "Ran", ["Amadeus","Fanny & Alexander","Gandhi"], "The film Ran won the Oscar for Costume Design at the 1986 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1985 ceremony?", "Amadeus", ["Ran","Fanny & Alexander","Gandhi"], "The film Amadeus won the Oscar for Costume Design at the 1985 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1984 ceremony?", "Fanny & Alexander", ["Ran","Amadeus","Gandhi"], "The film Fanny & Alexander won the Oscar for Costume Design at the 1984 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1983 ceremony?", "Gandhi", ["Ran","Amadeus","Fanny & Alexander"], "The film Gandhi won the Oscar for Costume Design at the 1983 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1982 ceremony?", "Chariots of Fire", ["Ran","Amadeus","Fanny & Alexander"], "The film Chariots of Fire won the Oscar for Costume Design at the 1982 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 1981 ceremony?", "Tess", ["Ran","Amadeus","Fanny & Alexander"], "The film Tess won the Oscar for Costume Design at the 1981 ceremony."),
+  ]),
+  T("dec-rewrite-12-16-3", "Cinematography Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Cinematography at the 1993 ceremony?", "A River Runs through It", ["JFK","Dances With Wolves","Glory"], "The film A River Runs through It won the Oscar for Cinematography at the 1993 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1992 ceremony?", "JFK", ["A River Runs through It","Dances With Wolves","Glory"], "The film JFK won the Oscar for Cinematography at the 1992 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1991 ceremony?", "Dances With Wolves", ["A River Runs through It","JFK","Glory"], "The film Dances With Wolves won the Oscar for Cinematography at the 1991 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1990 ceremony?", "Glory", ["A River Runs through It","JFK","Dances With Wolves"], "The film Glory won the Oscar for Cinematography at the 1990 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1989 ceremony?", "Mississippi Burning", ["A River Runs through It","JFK","Dances With Wolves"], "The film Mississippi Burning won the Oscar for Cinematography at the 1989 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 1988 ceremony?", "The Last Emperor", ["A River Runs through It","JFK","Dances With Wolves"], "The film The Last Emperor won the Oscar for Cinematography at the 1988 ceremony."),
+  ]),
+  T("dec-rewrite-12-16-4", "Art Direction Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Art Direction at the 1992 ceremony?", "Bugsy", ["Dick Tracy","Batman","Dangerous Liaisons"], "The film Bugsy won the Oscar for Art Direction at the 1992 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1991 ceremony?", "Dick Tracy", ["Bugsy","Batman","Dangerous Liaisons"], "The film Dick Tracy won the Oscar for Art Direction at the 1991 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1990 ceremony?", "Batman", ["Bugsy","Dick Tracy","Dangerous Liaisons"], "The film Batman won the Oscar for Art Direction at the 1990 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1989 ceremony?", "Dangerous Liaisons", ["Bugsy","Dick Tracy","Batman"], "The film Dangerous Liaisons won the Oscar for Art Direction at the 1989 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1988 ceremony?", "The Last Emperor", ["Bugsy","Dick Tracy","Batman"], "The film The Last Emperor won the Oscar for Art Direction at the 1988 ceremony."),
+    F("Which film won the Oscar for Art Direction at the 1987 ceremony?", "A Room with a View", ["Bugsy","Dick Tracy","Batman"], "The film A Room with a View won the Oscar for Art Direction at the 1987 ceremony."),
+  ]),
+  T("dec-rewrite-12-16-5", "Actress in a Supporting Role Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1993 ceremony?", "My Cousin Vinny", ["The Fisher King","Ghost","My Left Foot"], "The film My Cousin Vinny won the Oscar for Actress in a Supporting Role at the 1993 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1992 ceremony?", "The Fisher King", ["My Cousin Vinny","Ghost","My Left Foot"], "The film The Fisher King won the Oscar for Actress in a Supporting Role at the 1992 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1991 ceremony?", "Ghost", ["My Cousin Vinny","The Fisher King","My Left Foot"], "The film Ghost won the Oscar for Actress in a Supporting Role at the 1991 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1990 ceremony?", "My Left Foot", ["My Cousin Vinny","The Fisher King","Ghost"], "The film My Left Foot won the Oscar for Actress in a Supporting Role at the 1990 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1989 ceremony?", "The Accidental Tourist", ["My Cousin Vinny","The Fisher King","Ghost"], "The film The Accidental Tourist won the Oscar for Actress in a Supporting Role at the 1989 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1988 ceremony?", "Moonstruck", ["My Cousin Vinny","The Fisher King","Ghost"], "The film Moonstruck won the Oscar for Actress in a Supporting Role at the 1988 ceremony."),
+  ]),
+  T("dec-rewrite-12-16-6", "Actress in a Leading Role Oscars · 1980–1999", [
+    F("Which film won the Oscar for Actress in a Leading Role at the 1999 ceremony?", "Shakespeare in Love", ["As Good as It Gets","Fargo","Dead Man Walking"], "The film Shakespeare in Love won the Oscar for Actress in a Leading Role at the 1999 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 1998 ceremony?", "As Good as It Gets", ["Shakespeare in Love","Fargo","Dead Man Walking"], "The film As Good as It Gets won the Oscar for Actress in a Leading Role at the 1998 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 1997 ceremony?", "Fargo", ["Shakespeare in Love","As Good as It Gets","Dead Man Walking"], "The film Fargo won the Oscar for Actress in a Leading Role at the 1997 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 1996 ceremony?", "Dead Man Walking", ["Shakespeare in Love","As Good as It Gets","Fargo"], "The film Dead Man Walking won the Oscar for Actress in a Leading Role at the 1996 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 1995 ceremony?", "Blue Sky", ["Shakespeare in Love","As Good as It Gets","Fargo"], "The film Blue Sky won the Oscar for Actress in a Leading Role at the 1995 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 1994 ceremony?", "The Piano", ["Shakespeare in Love","As Good as It Gets","Fargo"], "The film The Piano won the Oscar for Actress in a Leading Role at the 1994 ceremony."),
+  ]),
+  T("dec-rewrite-12-16-7", "Actor in a Supporting Role Oscars · 1980–1999", [
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1999 ceremony?", "Affliction", ["Good Will Hunting","Jerry Maguire","The Usual Suspects"], "The film Affliction won the Oscar for Actor in a Supporting Role at the 1999 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1998 ceremony?", "Good Will Hunting", ["Affliction","Jerry Maguire","The Usual Suspects"], "The film Good Will Hunting won the Oscar for Actor in a Supporting Role at the 1998 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1997 ceremony?", "Jerry Maguire", ["Affliction","Good Will Hunting","The Usual Suspects"], "The film Jerry Maguire won the Oscar for Actor in a Supporting Role at the 1997 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1996 ceremony?", "The Usual Suspects", ["Affliction","Good Will Hunting","Jerry Maguire"], "The film The Usual Suspects won the Oscar for Actor in a Supporting Role at the 1996 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1995 ceremony?", "Ed Wood", ["Affliction","Good Will Hunting","Jerry Maguire"], "The film Ed Wood won the Oscar for Actor in a Supporting Role at the 1995 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1994 ceremony?", "The Fugitive", ["Affliction","Good Will Hunting","Jerry Maguire"], "The film The Fugitive won the Oscar for Actor in a Supporting Role at the 1994 ceremony."),
+  ]),
+];

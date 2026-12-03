@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-24-1", "Actor Oscars · 1960–1979 · 2", [
+    F("Which film won the Oscar for Actor at the 1969 ceremony?", "Charly", ["In the Heat of the Night","A Man for All Seasons","Cat Ballou"], "The film Charly won the Oscar for Actor at the 1969 ceremony."),
+    F("Which film won the Oscar for Actor at the 1968 ceremony?", "In the Heat of the Night", ["Charly","A Man for All Seasons","Cat Ballou"], "The film In the Heat of the Night won the Oscar for Actor at the 1968 ceremony."),
+    F("Which film won the Oscar for Actor at the 1967 ceremony?", "A Man for All Seasons", ["Charly","In the Heat of the Night","Cat Ballou"], "The film A Man for All Seasons won the Oscar for Actor at the 1967 ceremony."),
+    F("Which film won the Oscar for Actor at the 1966 ceremony?", "Cat Ballou", ["Charly","In the Heat of the Night","A Man for All Seasons"], "The film Cat Ballou won the Oscar for Actor at the 1966 ceremony."),
+    F("Which film won the Oscar for Actor at the 1965 ceremony?", "My Fair Lady", ["Charly","In the Heat of the Night","A Man for All Seasons"], "The film My Fair Lady won the Oscar for Actor at the 1965 ceremony."),
+    F("Which film won the Oscar for Actor at the 1964 ceremony?", "Lilies of the Field", ["Charly","In the Heat of the Night","A Man for All Seasons"], "The film Lilies of the Field won the Oscar for Actor at the 1964 ceremony."),
+  ]),
+  T("dec-rewrite-12-24-2", "Short Subject (Cartoon) Oscars · 1960–1979", [
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1970 ceremony?", "It's Tough to Be a Bird", ["The Box","The Dot and the Line","The Pink Phink"], "The film It's Tough to Be a Bird won the Oscar for Short Subject (Cartoon) at the 1970 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1968 ceremony?", "The Box", ["It's Tough to Be a Bird","The Dot and the Line","The Pink Phink"], "The film The Box won the Oscar for Short Subject (Cartoon) at the 1968 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1966 ceremony?", "The Dot and the Line", ["It's Tough to Be a Bird","The Box","The Pink Phink"], "The film The Dot and the Line won the Oscar for Short Subject (Cartoon) at the 1966 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1965 ceremony?", "The Pink Phink", ["It's Tough to Be a Bird","The Box","The Dot and the Line"], "The film The Pink Phink won the Oscar for Short Subject (Cartoon) at the 1965 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1964 ceremony?", "The Critic", ["It's Tough to Be a Bird","The Box","The Dot and the Line"], "The film The Critic won the Oscar for Short Subject (Cartoon) at the 1964 ceremony."),
+    F("Which film won the Oscar for Short Subject (Cartoon) at the 1963 ceremony?", "The Hole", ["It's Tough to Be a Bird","The Box","The Dot and the Line"], "The film The Hole won the Oscar for Short Subject (Cartoon) at the 1963 ceremony."),
+  ]),
+  T("dec-rewrite-12-24-3", "Writing (Story and Screenplay—written directly for the screen) Oscars · 1960–1979", [
+    F("Which film won the Oscar for Writing (Story and Screenplay—written directly for the screen) at the 1969 ceremony?", "The Producers", ["A Man and a Woman","Darling","Father Goose"], "The film The Producers won the Oscar for Writing (Story and Screenplay—written directly for the screen) at the 1969 ceremony."),
+    F("Which film won the Oscar for Writing (Story and Screenplay—written directly for the screen) at the 1967 ceremony?", "A Man and a Woman", ["The Producers","Darling","Father Goose"], "The film A Man and a Woman won the Oscar for Writing (Story and Screenplay—written directly for the screen) at the 1967 ceremony."),
+    F("Which film won the Oscar for Writing (Story and Screenplay—written directly for the screen) at the 1966 ceremony?", "Darling", ["The Producers","A Man and a Woman","Father Goose"], "The film Darling won the Oscar for Writing (Story and Screenplay—written directly for the screen) at the 1966 ceremony."),
+    F("Which film won the Oscar for Writing (Story and Screenplay—written directly for the screen) at the 1965 ceremony?", "Father Goose", ["The Producers","A Man and a Woman","Darling"], "The film Father Goose won the Oscar for Writing (Story and Screenplay—written directly for the screen) at the 1965 ceremony."),
+    F("Which film won the Oscar for Writing (Story and Screenplay—written directly for the screen) at the 1964 ceremony?", "How the West Was Won", ["The Producers","A Man and a Woman","Darling"], "The film How the West Was Won won the Oscar for Writing (Story and Screenplay—written directly for the screen) at the 1964 ceremony."),
+    F("Which film won the Oscar for Writing (Story and Screenplay—written directly for the screen) at the 1962 ceremony?", "Splendor in the Grass", ["The Producers","A Man and a Woman","Darling"], "The film Splendor in the Grass won the Oscar for Writing (Story and Screenplay—written directly for the screen) at the 1962 ceremony."),
+  ]),
+  T("dec-rewrite-12-24-4", "Costume Design (Color) Oscars · 1960–1979", [
+    F("Which film won the Oscar for Costume Design (Color) at the 1967 ceremony?", "A Man for All Seasons", ["Doctor Zhivago","My Fair Lady","Cleopatra"], "The film A Man for All Seasons won the Oscar for Costume Design (Color) at the 1967 ceremony."),
+    F("Which film won the Oscar for Costume Design (Color) at the 1966 ceremony?", "Doctor Zhivago", ["A Man for All Seasons","My Fair Lady","Cleopatra"], "The film Doctor Zhivago won the Oscar for Costume Design (Color) at the 1966 ceremony."),
+    F("Which film won the Oscar for Costume Design (Color) at the 1965 ceremony?", "My Fair Lady", ["A Man for All Seasons","Doctor Zhivago","Cleopatra"], "The film My Fair Lady won the Oscar for Costume Design (Color) at the 1965 ceremony."),
+    F("Which film won the Oscar for Costume Design (Color) at the 1964 ceremony?", "Cleopatra", ["A Man for All Seasons","Doctor Zhivago","My Fair Lady"], "The film Cleopatra won the Oscar for Costume Design (Color) at the 1964 ceremony."),
+    F("Which film won the Oscar for Costume Design (Color) at the 1962 ceremony?", "West Side Story", ["A Man for All Seasons","Doctor Zhivago","My Fair Lady"], "The film West Side Story won the Oscar for Costume Design (Color) at the 1962 ceremony."),
+    F("Which film won the Oscar for Costume Design (Color) at the 1961 ceremony?", "Spartacus", ["A Man for All Seasons","Doctor Zhivago","My Fair Lady"], "The film Spartacus won the Oscar for Costume Design (Color) at the 1961 ceremony."),
+  ]),
+  T("dec-rewrite-12-24-5", "Cinematography (Color) Oscars · 1960–1979", [
+    F("Which film won the Oscar for Cinematography (Color) at the 1967 ceremony?", "A Man for All Seasons", ["Doctor Zhivago","My Fair Lady","Cleopatra"], "The film A Man for All Seasons won the Oscar for Cinematography (Color) at the 1967 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1966 ceremony?", "Doctor Zhivago", ["A Man for All Seasons","My Fair Lady","Cleopatra"], "The film Doctor Zhivago won the Oscar for Cinematography (Color) at the 1966 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1965 ceremony?", "My Fair Lady", ["A Man for All Seasons","Doctor Zhivago","Cleopatra"], "The film My Fair Lady won the Oscar for Cinematography (Color) at the 1965 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1964 ceremony?", "Cleopatra", ["A Man for All Seasons","Doctor Zhivago","My Fair Lady"], "The film Cleopatra won the Oscar for Cinematography (Color) at the 1964 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1963 ceremony?", "Lawrence of Arabia", ["A Man for All Seasons","Doctor Zhivago","My Fair Lady"], "The film Lawrence of Arabia won the Oscar for Cinematography (Color) at the 1963 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1962 ceremony?", "West Side Story", ["A Man for All Seasons","Doctor Zhivago","My Fair Lady"], "The film West Side Story won the Oscar for Cinematography (Color) at the 1962 ceremony."),
+  ]),
+  T("dec-rewrite-12-24-6", "Art Direction (Color) Oscars · 1960–1979", [
+    F("Which film won the Oscar for Art Direction (Color) at the 1967 ceremony?", "Fantastic Voyage", ["Doctor Zhivago","My Fair Lady","Cleopatra"], "The film Fantastic Voyage won the Oscar for Art Direction (Color) at the 1967 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1966 ceremony?", "Doctor Zhivago", ["Fantastic Voyage","My Fair Lady","Cleopatra"], "The film Doctor Zhivago won the Oscar for Art Direction (Color) at the 1966 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1965 ceremony?", "My Fair Lady", ["Fantastic Voyage","Doctor Zhivago","Cleopatra"], "The film My Fair Lady won the Oscar for Art Direction (Color) at the 1965 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1964 ceremony?", "Cleopatra", ["Fantastic Voyage","Doctor Zhivago","My Fair Lady"], "The film Cleopatra won the Oscar for Art Direction (Color) at the 1964 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1963 ceremony?", "Lawrence of Arabia", ["Fantastic Voyage","Doctor Zhivago","My Fair Lady"], "The film Lawrence of Arabia won the Oscar for Art Direction (Color) at the 1963 ceremony."),
+    F("Which film won the Oscar for Art Direction (Color) at the 1962 ceremony?", "West Side Story", ["Fantastic Voyage","Doctor Zhivago","My Fair Lady"], "The film West Side Story won the Oscar for Art Direction (Color) at the 1962 ceremony."),
+  ]),
+  T("dec-rewrite-12-24-7", "Costume Design (Black-and-White) Oscars · 1960–1979", [
+    F("Which film won the Oscar for Costume Design (Black-and-White) at the 1966 ceremony?", "Darling", ["The Night of the Iguana","Federico Fellini's 8-1/2","La Dolce Vita"], "The film Darling won the Oscar for Costume Design (Black-and-White) at the 1966 ceremony."),
+    F("Which film won the Oscar for Costume Design (Black-and-White) at the 1965 ceremony?", "The Night of the Iguana", ["Darling","Federico Fellini's 8-1/2","La Dolce Vita"], "The film The Night of the Iguana won the Oscar for Costume Design (Black-and-White) at the 1965 ceremony."),
+    F("Which film won the Oscar for Costume Design (Black-and-White) at the 1964 ceremony?", "Federico Fellini's 8-1/2", ["Darling","The Night of the Iguana","La Dolce Vita"], "The film Federico Fellini's 8-1/2 won the Oscar for Costume Design (Black-and-White) at the 1964 ceremony."),
+    F("Which film won the Oscar for Costume Design (Black-and-White) at the 1962 ceremony?", "La Dolce Vita", ["Darling","The Night of the Iguana","Federico Fellini's 8-1/2"], "The film La Dolce Vita won the Oscar for Costume Design (Black-and-White) at the 1962 ceremony."),
+    F("Which film won the Oscar for Costume Design (Black-and-White) at the 1961 ceremony?", "The Facts of Life", ["Darling","The Night of the Iguana","Federico Fellini's 8-1/2"], "The film The Facts of Life won the Oscar for Costume Design (Black-and-White) at the 1961 ceremony."),
+    F("Which film won the Oscar for Costume Design (Black-and-White) at the 1960 ceremony?", "Some Like It Hot", ["Darling","The Night of the Iguana","Federico Fellini's 8-1/2"], "The film Some Like It Hot won the Oscar for Costume Design (Black-and-White) at the 1960 ceremony."),
+  ]),
+];

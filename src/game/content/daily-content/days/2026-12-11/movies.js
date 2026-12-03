@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-11-1", "Actor in a Supporting Role Oscars · 2000–2019 · 3", [
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2006 ceremony?", "Syriana", ["Million Dollar Baby","Mystic River","Adaptation"], "The film Syriana won the Oscar for Actor in a Supporting Role at the 2006 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2005 ceremony?", "Million Dollar Baby", ["Syriana","Mystic River","Adaptation"], "The film Million Dollar Baby won the Oscar for Actor in a Supporting Role at the 2005 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2004 ceremony?", "Mystic River", ["Syriana","Million Dollar Baby","Adaptation"], "The film Mystic River won the Oscar for Actor in a Supporting Role at the 2004 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2003 ceremony?", "Adaptation", ["Syriana","Million Dollar Baby","Mystic River"], "The film Adaptation won the Oscar for Actor in a Supporting Role at the 2003 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2002 ceremony?", "Iris", ["Syriana","Million Dollar Baby","Mystic River"], "The film Iris won the Oscar for Actor in a Supporting Role at the 2002 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 2001 ceremony?", "Traffic", ["Syriana","Million Dollar Baby","Mystic River"], "The film Traffic won the Oscar for Actor in a Supporting Role at the 2001 ceremony."),
+  ]),
+  T("dec-rewrite-12-11-2", "Actor in a Leading Role Oscars · 2000–2019 · 3", [
+    F("Which film won the Oscar for Actor in a Leading Role at the 2006 ceremony?", "Capote", ["Ray","Mystic River","The Pianist"], "The film Capote won the Oscar for Actor in a Leading Role at the 2006 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2005 ceremony?", "Ray", ["Capote","Mystic River","The Pianist"], "The film Ray won the Oscar for Actor in a Leading Role at the 2005 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2004 ceremony?", "Mystic River", ["Capote","Ray","The Pianist"], "The film Mystic River won the Oscar for Actor in a Leading Role at the 2004 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2003 ceremony?", "The Pianist", ["Capote","Ray","Mystic River"], "The film The Pianist won the Oscar for Actor in a Leading Role at the 2003 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2002 ceremony?", "Training Day", ["Capote","Ray","Mystic River"], "The film Training Day won the Oscar for Actor in a Leading Role at the 2002 ceremony."),
+    F("Which film won the Oscar for Actor in a Leading Role at the 2001 ceremony?", "Gladiator", ["Capote","Ray","Mystic River"], "The film Gladiator won the Oscar for Actor in a Leading Role at the 2001 ceremony."),
+  ]),
+  T("dec-rewrite-12-11-3", "Actress in a Supporting Role Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2012 ceremony?", "The Help", ["The Fighter","Vicky Cristina Barcelona","Michael Clayton"], "The film The Help won the Oscar for Actress in a Supporting Role at the 2012 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2011 ceremony?", "The Fighter", ["The Help","Vicky Cristina Barcelona","Michael Clayton"], "The film The Fighter won the Oscar for Actress in a Supporting Role at the 2011 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2009 ceremony?", "Vicky Cristina Barcelona", ["The Help","The Fighter","Michael Clayton"], "The film Vicky Cristina Barcelona won the Oscar for Actress in a Supporting Role at the 2009 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2008 ceremony?", "Michael Clayton", ["The Help","The Fighter","Vicky Cristina Barcelona"], "The film Michael Clayton won the Oscar for Actress in a Supporting Role at the 2008 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2007 ceremony?", "Dreamgirls", ["The Help","The Fighter","Vicky Cristina Barcelona"], "The film Dreamgirls won the Oscar for Actress in a Supporting Role at the 2007 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2006 ceremony?", "The Constant Gardener", ["The Help","The Fighter","Vicky Cristina Barcelona"], "The film The Constant Gardener won the Oscar for Actress in a Supporting Role at the 2006 ceremony."),
+  ]),
+  T("dec-rewrite-12-11-4", "Writing (Screenplay Written Directly for the Screen) Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1993 ceremony?", "The Crying Game", ["Thelma & Louise","Ghost","Dead Poets Society"], "The film The Crying Game won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1993 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1992 ceremony?", "Thelma & Louise", ["The Crying Game","Ghost","Dead Poets Society"], "The film Thelma & Louise won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1992 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1991 ceremony?", "Ghost", ["The Crying Game","Thelma & Louise","Dead Poets Society"], "The film Ghost won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1991 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1990 ceremony?", "Dead Poets Society", ["The Crying Game","Thelma & Louise","Ghost"], "The film Dead Poets Society won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1990 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1989 ceremony?", "Rain Man", ["The Crying Game","Thelma & Louise","Ghost"], "The film Rain Man won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1989 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1988 ceremony?", "Moonstruck", ["The Crying Game","Thelma & Louise","Ghost"], "The film Moonstruck won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1988 ceremony."),
+  ]),
+  T("dec-rewrite-12-11-5", "Writing (Screenplay Based on Material Previously Produced or Published) Oscars · 1980–1999", [
+    F("Which film won the Oscar for Writing (Screenplay Based on Material Previously Produced or Published) at the 1999 ceremony?", "Gods and Monsters", ["L.A. Confidential","Sling Blade","Sense and Sensibility"], "The film Gods and Monsters won the Oscar for Writing (Screenplay Based on Material Previously Produced or Published) at the 1999 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Based on Material Previously Produced or Published) at the 1998 ceremony?", "L.A. Confidential", ["Gods and Monsters","Sling Blade","Sense and Sensibility"], "The film L.A. Confidential won the Oscar for Writing (Screenplay Based on Material Previously Produced or Published) at the 1998 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Based on Material Previously Produced or Published) at the 1997 ceremony?", "Sling Blade", ["Gods and Monsters","L.A. Confidential","Sense and Sensibility"], "The film Sling Blade won the Oscar for Writing (Screenplay Based on Material Previously Produced or Published) at the 1997 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Based on Material Previously Produced or Published) at the 1996 ceremony?", "Sense and Sensibility", ["Gods and Monsters","L.A. Confidential","Sling Blade"], "The film Sense and Sensibility won the Oscar for Writing (Screenplay Based on Material Previously Produced or Published) at the 1996 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Based on Material Previously Produced or Published) at the 1995 ceremony?", "Forrest Gump", ["Gods and Monsters","L.A. Confidential","Sling Blade"], "The film Forrest Gump won the Oscar for Writing (Screenplay Based on Material Previously Produced or Published) at the 1995 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Based on Material Previously Produced or Published) at the 1994 ceremony?", "Schindler's List", ["Gods and Monsters","L.A. Confidential","Sling Blade"], "The film Schindler's List won the Oscar for Writing (Screenplay Based on Material Previously Produced or Published) at the 1994 ceremony."),
+  ]),
+  T("dec-rewrite-12-11-6", "Visual Effects Oscars · 1980–1999", [
+    F("Which film won the Oscar for Visual Effects at the 1999 ceremony?", "What Dreams May Come", ["Titanic","Independence Day","Babe"], "The film What Dreams May Come won the Oscar for Visual Effects at the 1999 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 1998 ceremony?", "Titanic", ["What Dreams May Come","Independence Day","Babe"], "The film Titanic won the Oscar for Visual Effects at the 1998 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 1997 ceremony?", "Independence Day", ["What Dreams May Come","Titanic","Babe"], "The film Independence Day won the Oscar for Visual Effects at the 1997 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 1996 ceremony?", "Babe", ["What Dreams May Come","Titanic","Independence Day"], "The film Babe won the Oscar for Visual Effects at the 1996 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 1995 ceremony?", "Forrest Gump", ["What Dreams May Come","Titanic","Independence Day"], "The film Forrest Gump won the Oscar for Visual Effects at the 1995 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 1994 ceremony?", "Jurassic Park", ["What Dreams May Come","Titanic","Independence Day"], "The film Jurassic Park won the Oscar for Visual Effects at the 1994 ceremony."),
+  ]),
+  T("dec-rewrite-12-11-7", "Sound Effects Editing Oscars · 1980–1999", [
+    F("Which film won the Oscar for Sound Effects Editing at the 1999 ceremony?", "Saving Private Ryan", ["Titanic","Braveheart","Speed"], "The film Saving Private Ryan won the Oscar for Sound Effects Editing at the 1999 ceremony."),
+    F("Which film won the Oscar for Sound Effects Editing at the 1998 ceremony?", "Titanic", ["Saving Private Ryan","Braveheart","Speed"], "The film Titanic won the Oscar for Sound Effects Editing at the 1998 ceremony."),
+    F("Which film won the Oscar for Sound Effects Editing at the 1996 ceremony?", "Braveheart", ["Saving Private Ryan","Titanic","Speed"], "The film Braveheart won the Oscar for Sound Effects Editing at the 1996 ceremony."),
+    F("Which film won the Oscar for Sound Effects Editing at the 1995 ceremony?", "Speed", ["Saving Private Ryan","Titanic","Braveheart"], "The film Speed won the Oscar for Sound Effects Editing at the 1995 ceremony."),
+    F("Which film won the Oscar for Sound Effects Editing at the 1994 ceremony?", "Jurassic Park", ["Saving Private Ryan","Titanic","Braveheart"], "The film Jurassic Park won the Oscar for Sound Effects Editing at the 1994 ceremony."),
+    F("Which film won the Oscar for Sound Effects Editing at the 1993 ceremony?", "Bram Stoker's Dracula", ["Saving Private Ryan","Titanic","Braveheart"], "The film Bram Stoker's Dracula won the Oscar for Sound Effects Editing at the 1993 ceremony."),
+  ]),
+];

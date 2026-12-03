@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-12-1", "Actress in a Supporting Role Oscars · 2000–2019 · 3", [
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2005 ceremony?", "The Aviator", ["Cold Mountain","Chicago","A Beautiful Mind"], "The film The Aviator won the Oscar for Actress in a Supporting Role at the 2005 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2004 ceremony?", "Cold Mountain", ["The Aviator","Chicago","A Beautiful Mind"], "The film Cold Mountain won the Oscar for Actress in a Supporting Role at the 2004 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2003 ceremony?", "Chicago", ["The Aviator","Cold Mountain","A Beautiful Mind"], "The film Chicago won the Oscar for Actress in a Supporting Role at the 2003 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2002 ceremony?", "A Beautiful Mind", ["The Aviator","Cold Mountain","Chicago"], "The film A Beautiful Mind won the Oscar for Actress in a Supporting Role at the 2002 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2001 ceremony?", "Pollock", ["The Aviator","Cold Mountain","Chicago"], "The film Pollock won the Oscar for Actress in a Supporting Role at the 2001 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 2000 ceremony?", "Girl, Interrupted", ["The Aviator","Cold Mountain","Chicago"], "The film Girl, Interrupted won the Oscar for Actress in a Supporting Role at the 2000 ceremony."),
+  ]),
+  T("dec-rewrite-12-12-2", "Writing (Screenplay Written Directly for the Screen) Oscars · 1980–1999 · 3", [
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1987 ceremony?", "Hannah and Her Sisters", ["Witness","Places in the Heart","Tender Mercies"], "The film Hannah and Her Sisters won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1987 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1986 ceremony?", "Witness", ["Hannah and Her Sisters","Places in the Heart","Tender Mercies"], "The film Witness won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1986 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1985 ceremony?", "Places in the Heart", ["Hannah and Her Sisters","Witness","Tender Mercies"], "The film Places in the Heart won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1985 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1984 ceremony?", "Tender Mercies", ["Hannah and Her Sisters","Witness","Places in the Heart"], "The film Tender Mercies won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1984 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1983 ceremony?", "Gandhi", ["Hannah and Her Sisters","Witness","Places in the Heart"], "The film Gandhi won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1983 ceremony."),
+    F("Which film won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1982 ceremony?", "Chariots of Fire", ["Hannah and Her Sisters","Witness","Places in the Heart"], "The film Chariots of Fire won the Oscar for Writing (Screenplay Written Directly for the Screen) at the 1982 ceremony."),
+  ]),
+  T("dec-rewrite-12-12-3", "Visual Effects Oscars · 1980–1999 · 2", [
+    F("Which film won the Oscar for Visual Effects at the 1993 ceremony?", "Death Becomes Her", ["The Abyss","Who Framed Roger Rabbit","Innerspace"], "The film Death Becomes Her won the Oscar for Visual Effects at the 1993 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 1990 ceremony?", "The Abyss", ["Death Becomes Her","Who Framed Roger Rabbit","Innerspace"], "The film The Abyss won the Oscar for Visual Effects at the 1990 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 1989 ceremony?", "Who Framed Roger Rabbit", ["Death Becomes Her","The Abyss","Innerspace"], "The film Who Framed Roger Rabbit won the Oscar for Visual Effects at the 1989 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 1988 ceremony?", "Innerspace", ["Death Becomes Her","The Abyss","Who Framed Roger Rabbit"], "The film Innerspace won the Oscar for Visual Effects at the 1988 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 1987 ceremony?", "Aliens", ["Death Becomes Her","The Abyss","Who Framed Roger Rabbit"], "The film Aliens won the Oscar for Visual Effects at the 1987 ceremony."),
+    F("Which film won the Oscar for Visual Effects at the 1986 ceremony?", "Cocoon", ["Death Becomes Her","The Abyss","Who Framed Roger Rabbit"], "The film Cocoon won the Oscar for Visual Effects at the 1986 ceremony."),
+  ]),
+  T("dec-rewrite-12-12-4", "Sound Oscars · 1980–1999", [
+    F("Which film won the Oscar for Sound at the 1999 ceremony?", "Saving Private Ryan", ["Titanic","The English Patient","Apollo 13"], "The film Saving Private Ryan won the Oscar for Sound at the 1999 ceremony."),
+    F("Which film won the Oscar for Sound at the 1998 ceremony?", "Titanic", ["Saving Private Ryan","The English Patient","Apollo 13"], "The film Titanic won the Oscar for Sound at the 1998 ceremony."),
+    F("Which film won the Oscar for Sound at the 1997 ceremony?", "The English Patient", ["Saving Private Ryan","Titanic","Apollo 13"], "The film The English Patient won the Oscar for Sound at the 1997 ceremony."),
+    F("Which film won the Oscar for Sound at the 1996 ceremony?", "Apollo 13", ["Saving Private Ryan","Titanic","The English Patient"], "The film Apollo 13 won the Oscar for Sound at the 1996 ceremony."),
+    F("Which film won the Oscar for Sound at the 1995 ceremony?", "Speed", ["Saving Private Ryan","Titanic","The English Patient"], "The film Speed won the Oscar for Sound at the 1995 ceremony."),
+    F("Which film won the Oscar for Sound at the 1994 ceremony?", "Jurassic Park", ["Saving Private Ryan","Titanic","The English Patient"], "The film Jurassic Park won the Oscar for Sound at the 1994 ceremony."),
+  ]),
+  T("dec-rewrite-12-12-5", "Short Film (Animated) Oscars · 1980–1999", [
+    F("Which film won the Oscar for Short Film (Animated) at the 1999 ceremony?", "Bunny", ["Geri's Game","Quest","A Close Shave"], "The film Bunny won the Oscar for Short Film (Animated) at the 1999 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1998 ceremony?", "Geri's Game", ["Bunny","Quest","A Close Shave"], "The film Geri's Game won the Oscar for Short Film (Animated) at the 1998 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1997 ceremony?", "Quest", ["Bunny","Geri's Game","A Close Shave"], "The film Quest won the Oscar for Short Film (Animated) at the 1997 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1996 ceremony?", "A Close Shave", ["Bunny","Geri's Game","Quest"], "The film A Close Shave won the Oscar for Short Film (Animated) at the 1996 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1995 ceremony?", "Bob's Birthday", ["Bunny","Geri's Game","Quest"], "The film Bob's Birthday won the Oscar for Short Film (Animated) at the 1995 ceremony."),
+    F("Which film won the Oscar for Short Film (Animated) at the 1994 ceremony?", "The Wrong Trousers", ["Bunny","Geri's Game","Quest"], "The film The Wrong Trousers won the Oscar for Short Film (Animated) at the 1994 ceremony."),
+  ]),
+  T("dec-rewrite-12-12-6", "Best Picture Oscars · 1980–1999", [
+    F("Which film won the Oscar for Best Picture at the 1999 ceremony?", "Shakespeare in Love", ["Titanic","The English Patient","Braveheart"], "The film Shakespeare in Love won the Oscar for Best Picture at the 1999 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1998 ceremony?", "Titanic", ["Shakespeare in Love","The English Patient","Braveheart"], "The film Titanic won the Oscar for Best Picture at the 1998 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1997 ceremony?", "The English Patient", ["Shakespeare in Love","Titanic","Braveheart"], "The film The English Patient won the Oscar for Best Picture at the 1997 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1996 ceremony?", "Braveheart", ["Shakespeare in Love","Titanic","The English Patient"], "The film Braveheart won the Oscar for Best Picture at the 1996 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1995 ceremony?", "Forrest Gump", ["Shakespeare in Love","Titanic","The English Patient"], "The film Forrest Gump won the Oscar for Best Picture at the 1995 ceremony."),
+    F("Which film won the Oscar for Best Picture at the 1994 ceremony?", "Schindler's List", ["Shakespeare in Love","Titanic","The English Patient"], "The film Schindler's List won the Oscar for Best Picture at the 1994 ceremony."),
+  ]),
+  T("dec-rewrite-12-12-7", "Makeup Oscars · 1980–1999", [
+    F("Which film won the Oscar for Makeup at the 1999 ceremony?", "Elizabeth", ["Men in Black","The Nutty Professor","Braveheart"], "The film Elizabeth won the Oscar for Makeup at the 1999 ceremony."),
+    F("Which film won the Oscar for Makeup at the 1998 ceremony?", "Men in Black", ["Elizabeth","The Nutty Professor","Braveheart"], "The film Men in Black won the Oscar for Makeup at the 1998 ceremony."),
+    F("Which film won the Oscar for Makeup at the 1997 ceremony?", "The Nutty Professor", ["Elizabeth","Men in Black","Braveheart"], "The film The Nutty Professor won the Oscar for Makeup at the 1997 ceremony."),
+    F("Which film won the Oscar for Makeup at the 1996 ceremony?", "Braveheart", ["Elizabeth","Men in Black","The Nutty Professor"], "The film Braveheart won the Oscar for Makeup at the 1996 ceremony."),
+    F("Which film won the Oscar for Makeup at the 1995 ceremony?", "Ed Wood", ["Elizabeth","Men in Black","The Nutty Professor"], "The film Ed Wood won the Oscar for Makeup at the 1995 ceremony."),
+    F("Which film won the Oscar for Makeup at the 1994 ceremony?", "Mrs. Doubtfire", ["Elizabeth","Men in Black","The Nutty Professor"], "The film Mrs. Doubtfire won the Oscar for Makeup at the 1994 ceremony."),
+  ]),
+];

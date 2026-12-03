@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-08-1", "Foreign Language Film Oscars · 2000–2019 · 3", [
+    F("Which film won the Oscar for Foreign Language Film at the 2007 ceremony?", "The Lives of Others", ["Tsotsi","The Sea Inside","The Barbarian Invasions"], "The film The Lives of Others won the Oscar for Foreign Language Film at the 2007 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2006 ceremony?", "Tsotsi", ["The Lives of Others","The Sea Inside","The Barbarian Invasions"], "The film Tsotsi won the Oscar for Foreign Language Film at the 2006 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2005 ceremony?", "The Sea Inside", ["The Lives of Others","Tsotsi","The Barbarian Invasions"], "The film The Sea Inside won the Oscar for Foreign Language Film at the 2005 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2004 ceremony?", "The Barbarian Invasions", ["The Lives of Others","Tsotsi","The Sea Inside"], "The film The Barbarian Invasions won the Oscar for Foreign Language Film at the 2004 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2003 ceremony?", "Nowhere in Africa", ["The Lives of Others","Tsotsi","The Sea Inside"], "The film Nowhere in Africa won the Oscar for Foreign Language Film at the 2003 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2002 ceremony?", "No Man's Land", ["The Lives of Others","Tsotsi","The Sea Inside"], "The film No Man's Land won the Oscar for Foreign Language Film at the 2002 ceremony."),
+  ]),
+  T("dec-rewrite-12-08-2", "Film Editing Oscars · 2000–2019 · 3", [
+    F("Which film won the Oscar for Film Editing at the 2006 ceremony?", "Crash", ["The Aviator","Chicago","Black Hawk Down"], "The film Crash won the Oscar for Film Editing at the 2006 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2005 ceremony?", "The Aviator", ["Crash","Chicago","Black Hawk Down"], "The film The Aviator won the Oscar for Film Editing at the 2005 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2003 ceremony?", "Chicago", ["Crash","The Aviator","Black Hawk Down"], "The film Chicago won the Oscar for Film Editing at the 2003 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2002 ceremony?", "Black Hawk Down", ["Crash","The Aviator","Chicago"], "The film Black Hawk Down won the Oscar for Film Editing at the 2002 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2001 ceremony?", "Traffic", ["Crash","The Aviator","Chicago"], "The film Traffic won the Oscar for Film Editing at the 2001 ceremony."),
+    F("Which film won the Oscar for Film Editing at the 2000 ceremony?", "The Matrix", ["Crash","The Aviator","Chicago"], "The film The Matrix won the Oscar for Film Editing at the 2000 ceremony."),
+  ]),
+  T("dec-rewrite-12-08-3", "Documentary (Feature) Oscars · 2000–2019 · 3", [
+    F("Which film won the Oscar for Documentary (Feature) at the 2007 ceremony?", "An Inconvenient Truth", ["March of the Penguins","Born into Brothels","The Fog of War"], "The film An Inconvenient Truth won the Oscar for Documentary (Feature) at the 2007 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2006 ceremony?", "March of the Penguins", ["An Inconvenient Truth","Born into Brothels","The Fog of War"], "The film March of the Penguins won the Oscar for Documentary (Feature) at the 2006 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2005 ceremony?", "Born into Brothels", ["An Inconvenient Truth","March of the Penguins","The Fog of War"], "The film Born into Brothels won the Oscar for Documentary (Feature) at the 2005 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2004 ceremony?", "The Fog of War", ["An Inconvenient Truth","March of the Penguins","Born into Brothels"], "The film The Fog of War won the Oscar for Documentary (Feature) at the 2004 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2003 ceremony?", "Bowling for Columbine", ["An Inconvenient Truth","March of the Penguins","Born into Brothels"], "The film Bowling for Columbine won the Oscar for Documentary (Feature) at the 2003 ceremony."),
+    F("Which film won the Oscar for Documentary (Feature) at the 2000 ceremony?", "One Day in September", ["An Inconvenient Truth","March of the Penguins","Born into Brothels"], "The film One Day in September won the Oscar for Documentary (Feature) at the 2000 ceremony."),
+  ]),
+  T("dec-rewrite-12-08-4", "Directing Oscars · 2000–2019 · 2", [
+    F("Which film won the Oscar for Directing at the 2012 ceremony?", "The Artist", ["The King's Speech","The Hurt Locker","Slumdog Millionaire"], "The film The Artist won the Oscar for Directing at the 2012 ceremony."),
+    F("Which film won the Oscar for Directing at the 2011 ceremony?", "The King's Speech", ["The Artist","The Hurt Locker","Slumdog Millionaire"], "The film The King's Speech won the Oscar for Directing at the 2011 ceremony."),
+    F("Which film won the Oscar for Directing at the 2010 ceremony?", "The Hurt Locker", ["The Artist","The King's Speech","Slumdog Millionaire"], "The film The Hurt Locker won the Oscar for Directing at the 2010 ceremony."),
+    F("Which film won the Oscar for Directing at the 2009 ceremony?", "Slumdog Millionaire", ["The Artist","The King's Speech","The Hurt Locker"], "The film Slumdog Millionaire won the Oscar for Directing at the 2009 ceremony."),
+    F("Which film won the Oscar for Directing at the 2008 ceremony?", "No Country for Old Men", ["The Artist","The King's Speech","The Hurt Locker"], "The film No Country for Old Men won the Oscar for Directing at the 2008 ceremony."),
+    F("Which film won the Oscar for Directing at the 2007 ceremony?", "The Departed", ["The Artist","The King's Speech","The Hurt Locker"], "The film The Departed won the Oscar for Directing at the 2007 ceremony."),
+  ]),
+  T("dec-rewrite-12-08-5", "Costume Design Oscars · 2000–2019", [
+    F("Which film won the Oscar for Costume Design at the 2019 ceremony?", "Black Panther", ["Phantom Thread","Mad Max: Fury Road","The Grand Budapest Hotel"], "The film Black Panther won the Oscar for Costume Design at the 2019 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 2018 ceremony?", "Phantom Thread", ["Black Panther","Mad Max: Fury Road","The Grand Budapest Hotel"], "The film Phantom Thread won the Oscar for Costume Design at the 2018 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 2016 ceremony?", "Mad Max: Fury Road", ["Black Panther","Phantom Thread","The Grand Budapest Hotel"], "The film Mad Max: Fury Road won the Oscar for Costume Design at the 2016 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 2015 ceremony?", "The Grand Budapest Hotel", ["Black Panther","Phantom Thread","Mad Max: Fury Road"], "The film The Grand Budapest Hotel won the Oscar for Costume Design at the 2015 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 2014 ceremony?", "The Great Gatsby", ["Black Panther","Phantom Thread","Mad Max: Fury Road"], "The film The Great Gatsby won the Oscar for Costume Design at the 2014 ceremony."),
+    F("Which film won the Oscar for Costume Design at the 2013 ceremony?", "Anna Karenina", ["Black Panther","Phantom Thread","Mad Max: Fury Road"], "The film Anna Karenina won the Oscar for Costume Design at the 2013 ceremony."),
+  ]),
+  T("dec-rewrite-12-08-6", "Cinematography Oscars · 2000–2019", [
+    F("Which film won the Oscar for Cinematography at the 2019 ceremony?", "Roma", ["Blade Runner 2049","La La Land","The Revenant"], "The film Roma won the Oscar for Cinematography at the 2019 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 2018 ceremony?", "Blade Runner 2049", ["Roma","La La Land","The Revenant"], "The film Blade Runner 2049 won the Oscar for Cinematography at the 2018 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 2017 ceremony?", "La La Land", ["Roma","Blade Runner 2049","The Revenant"], "The film La La Land won the Oscar for Cinematography at the 2017 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 2016 ceremony?", "The Revenant", ["Roma","Blade Runner 2049","La La Land"], "The film The Revenant won the Oscar for Cinematography at the 2016 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 2014 ceremony?", "Gravity", ["Roma","Blade Runner 2049","La La Land"], "The film Gravity won the Oscar for Cinematography at the 2014 ceremony."),
+    F("Which film won the Oscar for Cinematography at the 2013 ceremony?", "Life of Pi", ["Roma","Blade Runner 2049","La La Land"], "The film Life of Pi won the Oscar for Cinematography at the 2013 ceremony."),
+  ]),
+  T("dec-rewrite-12-08-7", "Actress in a Leading Role Oscars · 2000–2019", [
+    F("Which film won the Oscar for Actress in a Leading Role at the 2019 ceremony?", "The Favourite", ["La La Land","Room","Still Alice"], "The film The Favourite won the Oscar for Actress in a Leading Role at the 2019 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2017 ceremony?", "La La Land", ["The Favourite","Room","Still Alice"], "The film La La Land won the Oscar for Actress in a Leading Role at the 2017 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2016 ceremony?", "Room", ["The Favourite","La La Land","Still Alice"], "The film Room won the Oscar for Actress in a Leading Role at the 2016 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2015 ceremony?", "Still Alice", ["The Favourite","La La Land","Room"], "The film Still Alice won the Oscar for Actress in a Leading Role at the 2015 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2014 ceremony?", "Blue Jasmine", ["The Favourite","La La Land","Room"], "The film Blue Jasmine won the Oscar for Actress in a Leading Role at the 2014 ceremony."),
+    F("Which film won the Oscar for Actress in a Leading Role at the 2013 ceremony?", "Silver Linings Playbook", ["The Favourite","La La Land","Room"], "The film Silver Linings Playbook won the Oscar for Actress in a Leading Role at the 2013 ceremony."),
+  ]),
+];

@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-03-1", "Rivers With More Than One Famous Branch", [
+    F("Which river forms the Chilia and Sulina branches before reaching the Black Sea?", "Danube", ["Rhône","Po","Niger"], "The Danube forms the Chilia and Sulina branches before reaching the Black Sea."),
+    F("Which river splits around the Camargue before entering the Mediterranean?", "Rhône", ["Danube","Po","Niger"], "The Rhône splits around the Camargue before entering the Mediterranean."),
+    F("Which river reaches the Adriatic through a delta in northern Italy?", "Po", ["Danube","Rhône","Niger"], "The Po reaches the Adriatic through a delta in northern Italy."),
+    F("Which river spreads across a large inland delta near Mopti in Mali?", "Niger", ["Danube","Rhône","Po"], "The Niger spreads across a large inland delta near Mopti in Mali."),
+    F("Which river fans out across a wetland in Botswana's Kalahari Basin?", "Okavango", ["Danube","Rhône","Po"], "The Okavango fans out across a wetland in Botswana's Kalahari Basin."),
+    F("Which river forms a delta on the coast of the Beaufort Sea?", "Mackenzie River", ["Danube","Rhône","Po"], "The Mackenzie River forms a delta on the coast of the Beaufort Sea."),
+  ]),
+  T("dec-rewrite-12-03-2", "Seas and Their River Inflows", [
+    F("Which sea receives the Danube through a delta shared by Romania and Ukraine?", "Black Sea", ["Caspian Sea","North Sea","Baltic Sea"], "The Black Sea receives the Danube through a delta shared by Romania and Ukraine."),
+    F("Which sea takes in the Volga at its northwestern end?", "Caspian Sea", ["Black Sea","North Sea","Baltic Sea"], "The Caspian Sea takes in the Volga at its northwestern end."),
+    F("Which sea receives the Elbe below Hamburg?", "North Sea", ["Black Sea","Caspian Sea","Baltic Sea"], "The North Sea receives the Elbe below Hamburg."),
+    F("Which sea receives the Neva through the Gulf of Finland?", "Baltic Sea", ["Black Sea","Caspian Sea","North Sea"], "The Baltic Sea receives the Neva through the Gulf of Finland."),
+    F("Which sea receives the Po from northern Italy?", "Adriatic Sea", ["Black Sea","Caspian Sea","North Sea"], "The Adriatic Sea receives the Po from northern Italy."),
+    F("Which sea receives the Don through Taganrog Bay?", "Sea of Azov", ["Black Sea","Caspian Sea","North Sea"], "The Sea of Azov receives the Don through Taganrog Bay."),
+  ]),
+  T("dec-rewrite-12-03-3", "Cities and Their High Valleys", [
+    F("Which city occupies a high Andean valley below the Pichincha volcano?", "Quito", ["Cusco","Addis Ababa","Thimphu"], "Quito occupies a high Andean valley below the Pichincha volcano."),
+    F("Which city occupies a high Peruvian valley and was the capital of the Inca Empire?", "Cusco", ["Quito","Addis Ababa","Thimphu"], "Cusco occupies a high Peruvian valley and was the capital of the Inca Empire."),
+    F("Which city stands near the foot of Mount Entoto in the Ethiopian highlands?", "Addis Ababa", ["Quito","Cusco","Thimphu"], "Addis Ababa stands near the foot of Mount Entoto in the Ethiopian highlands."),
+    F("Which city stands in the valley of the Wang Chhu in Bhutan?", "Thimphu", ["Quito","Cusco","Addis Ababa"], "Thimphu stands in the valley of the Wang Chhu in Bhutan."),
+    F("Which city served as British India's summer capital in the Himalayan foothills?", "Shimla", ["Quito","Cusco","Addis Ababa"], "Shimla served as British India's summer capital in the Himalayan foothills."),
+    F("Which city stands in a high basin in western Yemen?", "Sana'a", ["Quito","Cusco","Addis Ababa"], "Sana'a stands in a high basin in western Yemen."),
+  ]),
+  T("dec-rewrite-12-03-4", "Archipelagos and Their Largest Islands", [
+    F("Which archipelago contains a largest island nicknamed the Big Island?", "Hawaii", ["Azores","Canary Islands","Svalbard"], "The archipelago of Hawaii contains a largest island nicknamed the Big Island."),
+    F("Which archipelago includes São Miguel, home to the volcanic lakes of Sete Cidades?", "Azores", ["Hawaii","Canary Islands","Svalbard"], "The Azores archipelago includes São Miguel, home to the volcanic lakes of Sete Cidades."),
+    F("Which archipelago includes Tenerife, where Mount Teide rises above the Atlantic?", "Canary Islands", ["Hawaii","Azores","Svalbard"], "The Canary Islands archipelago includes Tenerife, where Mount Teide rises above the Atlantic."),
+    F("Which archipelago includes Spitsbergen, where Longyearbyen is located?", "Svalbard", ["Hawaii","Azores","Canary Islands"], "The Svalbard archipelago includes Spitsbergen, where Longyearbyen is located."),
+    F("Which archipelago is divided chiefly between East Falkland and West Falkland?", "Falkland Islands", ["Hawaii","Azores","Canary Islands"], "The Falkland Islands archipelago is divided chiefly between East Falkland and West Falkland."),
+    F("Which archipelago includes King George Island in the waters off Antarctica?", "South Shetland Islands", ["Hawaii","Azores","Canary Islands"], "The South Shetland Islands archipelago includes King George Island in the waters off Antarctica."),
+  ]),
+  T("dec-rewrite-12-03-5", "Capes at the Edges of the Americas", [
+    F("Which cape extends into the Atlantic from southeastern Massachusetts?", "Cape Cod", ["Cape Canaveral","Cape Horn","Cape Farewell"], "Cape Cod extends into the Atlantic from southeastern Massachusetts."),
+    F("Which cape lies on Florida's Space Coast near a major rocket-launch complex?", "Cape Canaveral", ["Cape Cod","Cape Horn","Cape Farewell"], "Cape Canaveral lies on Florida's Space Coast near a major rocket-launch complex."),
+    F("Which cape lies on Hornos Island near the southern edge of the Tierra del Fuego archipelago?", "Cape Horn", ["Cape Cod","Cape Canaveral","Cape Farewell"], "Cape Horn lies on Hornos Island near the southern edge of the Tierra del Fuego archipelago."),
+    F("Which cape marks a headland on the island of Egger near the southern end of Greenland?", "Cape Farewell", ["Cape Cod","Cape Canaveral","Cape Horn"], "Cape Farewell marks a headland on the island of Egger near the southern end of Greenland."),
+    F("Which cape reaches into the Bering Strait at the western tip of mainland Alaska?", "Cape Prince of Wales", ["Cape Cod","Cape Canaveral","Cape Horn"], "Cape Prince of Wales reaches into the Bering Strait at the western tip of mainland Alaska."),
+    F("Which cape marks the southernmost point of mainland South America?", "Cape Froward", ["Cape Cod","Cape Canaveral","Cape Horn"], "Cape Froward marks the southernmost point of mainland South America."),
+  ]),
+  T("dec-rewrite-12-03-6", "Mountains on International Borders", [
+    F("Which mountain stands on the border between Nepal and China?", "Mount Everest", ["Mont Blanc","Kangchenjunga","Mount Elgon"], "Mount Everest stands on the border between Nepal and China."),
+    F("Which mountain is the highest mountain in the Alps and stands along the frontier between France and Italy?", "Mont Blanc", ["Mount Everest","Kangchenjunga","Mount Elgon"], "Mont Blanc is the highest mountain in the Alps and stands along the frontier between France and Italy."),
+    F("Which mountain rises on the frontier between Nepal and India's state of Sikkim?", "Kangchenjunga", ["Mount Everest","Mont Blanc","Mount Elgon"], "Kangchenjunga rises on the frontier between Nepal and India's state of Sikkim."),
+    F("Which mountain rises along the border between Uganda and Kenya?", "Mount Elgon", ["Mount Everest","Mont Blanc","Kangchenjunga"], "Mount Elgon rises along the border between Uganda and Kenya."),
+    F("Which mountain rises in the Andes near the border of Argentina and Chile?", "Mount Fitz Roy", ["Mount Everest","Mont Blanc","Kangchenjunga"], "Mount Fitz Roy rises in the Andes near the border of Argentina and Chile."),
+    F("Which mountain has a flat-topped plateau near the meeting point of Venezuela, Brazil and Guyana?", "Mount Roraima", ["Mount Everest","Mont Blanc","Kangchenjunga"], "Mount Roraima has a flat-topped plateau near the meeting point of Venezuela, Brazil and Guyana."),
+  ]),
+  T("dec-rewrite-12-03-7", "Famous Wetlands and Their Places", [
+    F("Which wetland occupies a broad area of southern Florida with sawgrass marshes?", "Everglades", ["Pantanal","Danube Delta","Doñana"], "The Everglades wetland occupies a broad area of southern Florida with sawgrass marshes."),
+    F("Which wetland spreads principally across western Brazil and extends into Bolivia and Paraguay?", "Pantanal", ["Everglades","Danube Delta","Doñana"], "The Pantanal wetland spreads principally across western Brazil and extends into Bolivia and Paraguay."),
+    F("Which wetland spreads where the Danube meets the Black Sea?", "Danube Delta", ["Everglades","Pantanal","Doñana"], "The Danube Delta spreads where the Danube meets the Black Sea."),
+    F("Which wetland includes marshes close to the mouth of the Guadalquivir in Spain?", "Doñana", ["Everglades","Pantanal","Danube Delta"], "The wetland area of Doñana includes marshes close to the mouth of the Guadalquivir in Spain."),
+    F("Which wetland includes tidal mangrove forests in India and Bangladesh?", "Sundarbans", ["Everglades","Pantanal","Danube Delta"], "The Sundarbans wetland includes tidal mangrove forests in India and Bangladesh."),
+    F("Which wetland spreads along the White Nile in South Sudan?", "Sudd", ["Everglades","Pantanal","Danube Delta"], "The Sudd wetland spreads along the White Nile in South Sudan."),
+  ]),
+];

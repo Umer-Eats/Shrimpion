@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-28-1", "Cinematography (Color) Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Cinematography (Color) at the 1950 ceremony?", "She Wore a Yellow Ribbon", ["Joan of Arc","Black Narcissus","The Yearling"], "The film She Wore a Yellow Ribbon won the Oscar for Cinematography (Color) at the 1950 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1949 ceremony?", "Joan of Arc", ["She Wore a Yellow Ribbon","Black Narcissus","The Yearling"], "The film Joan of Arc won the Oscar for Cinematography (Color) at the 1949 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1948 ceremony?", "Black Narcissus", ["She Wore a Yellow Ribbon","Joan of Arc","The Yearling"], "The film Black Narcissus won the Oscar for Cinematography (Color) at the 1948 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1947 ceremony?", "The Yearling", ["She Wore a Yellow Ribbon","Joan of Arc","Black Narcissus"], "The film The Yearling won the Oscar for Cinematography (Color) at the 1947 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1946 ceremony?", "Leave Her to Heaven", ["She Wore a Yellow Ribbon","Joan of Arc","Black Narcissus"], "The film Leave Her to Heaven won the Oscar for Cinematography (Color) at the 1946 ceremony."),
+    F("Which film won the Oscar for Cinematography (Color) at the 1945 ceremony?", "Wilson", ["She Wore a Yellow Ribbon","Joan of Arc","Black Narcissus"], "The film Wilson won the Oscar for Cinematography (Color) at the 1945 ceremony."),
+  ]),
+  T("dec-rewrite-12-28-2", "Cinematography (Black-and-White) Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1950 ceremony?", "Battleground", ["The Naked City","Great Expectations","Laura"], "The film Battleground won the Oscar for Cinematography (Black-and-White) at the 1950 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1949 ceremony?", "The Naked City", ["Battleground","Great Expectations","Laura"], "The film The Naked City won the Oscar for Cinematography (Black-and-White) at the 1949 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1948 ceremony?", "Great Expectations", ["Battleground","The Naked City","Laura"], "The film Great Expectations won the Oscar for Cinematography (Black-and-White) at the 1948 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1945 ceremony?", "Laura", ["Battleground","The Naked City","Great Expectations"], "The film Laura won the Oscar for Cinematography (Black-and-White) at the 1945 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1944 ceremony?", "The Song of Bernadette", ["Battleground","The Naked City","Great Expectations"], "The film The Song of Bernadette won the Oscar for Cinematography (Black-and-White) at the 1944 ceremony."),
+    F("Which film won the Oscar for Cinematography (Black-and-White) at the 1943 ceremony?", "Mrs. Miniver", ["Battleground","The Naked City","Great Expectations"], "The film Mrs. Miniver won the Oscar for Cinematography (Black-and-White) at the 1943 ceremony."),
+  ]),
+  T("dec-rewrite-12-28-3", "Actress in a Supporting Role Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1952 ceremony?", "A Streetcar Named Desire", ["Harvey","All the King's Men","Key Largo"], "The film A Streetcar Named Desire won the Oscar for Actress in a Supporting Role at the 1952 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1951 ceremony?", "Harvey", ["A Streetcar Named Desire","All the King's Men","Key Largo"], "The film Harvey won the Oscar for Actress in a Supporting Role at the 1951 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1950 ceremony?", "All the King's Men", ["A Streetcar Named Desire","Harvey","Key Largo"], "The film All the King's Men won the Oscar for Actress in a Supporting Role at the 1950 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1949 ceremony?", "Key Largo", ["A Streetcar Named Desire","Harvey","All the King's Men"], "The film Key Largo won the Oscar for Actress in a Supporting Role at the 1949 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1948 ceremony?", "Gentleman's Agreement", ["A Streetcar Named Desire","Harvey","All the King's Men"], "The film Gentleman's Agreement won the Oscar for Actress in a Supporting Role at the 1948 ceremony."),
+    F("Which film won the Oscar for Actress in a Supporting Role at the 1947 ceremony?", "The Razor's Edge", ["A Streetcar Named Desire","Harvey","All the King's Men"], "The film The Razor's Edge won the Oscar for Actress in a Supporting Role at the 1947 ceremony."),
+  ]),
+  T("dec-rewrite-12-28-4", "Actress Oscars · 1940–1959 · 2", [
+    F("Which film won the Oscar for Actress at the 1953 ceremony?", "Come Back, Little Sheba", ["A Streetcar Named Desire","Born Yesterday","The Heiress"], "The film Come Back, Little Sheba won the Oscar for Actress at the 1953 ceremony."),
+    F("Which film won the Oscar for Actress at the 1952 ceremony?", "A Streetcar Named Desire", ["Come Back, Little Sheba","Born Yesterday","The Heiress"], "The film A Streetcar Named Desire won the Oscar for Actress at the 1952 ceremony."),
+    F("Which film won the Oscar for Actress at the 1951 ceremony?", "Born Yesterday", ["Come Back, Little Sheba","A Streetcar Named Desire","The Heiress"], "The film Born Yesterday won the Oscar for Actress at the 1951 ceremony."),
+    F("Which film won the Oscar for Actress at the 1950 ceremony?", "The Heiress", ["Come Back, Little Sheba","A Streetcar Named Desire","Born Yesterday"], "The film The Heiress won the Oscar for Actress at the 1950 ceremony."),
+    F("Which film won the Oscar for Actress at the 1949 ceremony?", "Johnny Belinda", ["Come Back, Little Sheba","A Streetcar Named Desire","Born Yesterday"], "The film Johnny Belinda won the Oscar for Actress at the 1949 ceremony."),
+    F("Which film won the Oscar for Actress at the 1948 ceremony?", "The Farmer's Daughter", ["Come Back, Little Sheba","A Streetcar Named Desire","Born Yesterday"], "The film The Farmer's Daughter won the Oscar for Actress at the 1948 ceremony."),
+  ]),
+  T("dec-rewrite-12-28-5", "Actor in a Supporting Role Oscars · 1940–1959", [
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1959 ceremony?", "The Big Country", ["Sayonara","Lust for Life","Mister Roberts"], "The film The Big Country won the Oscar for Actor in a Supporting Role at the 1959 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1958 ceremony?", "Sayonara", ["The Big Country","Lust for Life","Mister Roberts"], "The film Sayonara won the Oscar for Actor in a Supporting Role at the 1958 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1957 ceremony?", "Lust for Life", ["The Big Country","Sayonara","Mister Roberts"], "The film Lust for Life won the Oscar for Actor in a Supporting Role at the 1957 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1956 ceremony?", "Mister Roberts", ["The Big Country","Sayonara","Lust for Life"], "The film Mister Roberts won the Oscar for Actor in a Supporting Role at the 1956 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1955 ceremony?", "The Barefoot Contessa", ["The Big Country","Sayonara","Lust for Life"], "The film The Barefoot Contessa won the Oscar for Actor in a Supporting Role at the 1955 ceremony."),
+    F("Which film won the Oscar for Actor in a Supporting Role at the 1954 ceremony?", "From Here to Eternity", ["The Big Country","Sayonara","Lust for Life"], "The film From Here to Eternity won the Oscar for Actor in a Supporting Role at the 1954 ceremony."),
+  ]),
+  T("dec-rewrite-12-28-6", "Actor Oscars · 1940–1959", [
+    F("Which film won the Oscar for Actor at the 1959 ceremony?", "Separate Tables", ["The King and I","Marty","On the Waterfront"], "The film Separate Tables won the Oscar for Actor at the 1959 ceremony."),
+    F("Which film won the Oscar for Actor at the 1957 ceremony?", "The King and I", ["Separate Tables","Marty","On the Waterfront"], "The film The King and I won the Oscar for Actor at the 1957 ceremony."),
+    F("Which film won the Oscar for Actor at the 1956 ceremony?", "Marty", ["Separate Tables","The King and I","On the Waterfront"], "The film Marty won the Oscar for Actor at the 1956 ceremony."),
+    F("Which film won the Oscar for Actor at the 1955 ceremony?", "On the Waterfront", ["Separate Tables","The King and I","Marty"], "The film On the Waterfront won the Oscar for Actor at the 1955 ceremony."),
+    F("Which film won the Oscar for Actor at the 1954 ceremony?", "Stalag 17", ["Separate Tables","The King and I","Marty"], "The film Stalag 17 won the Oscar for Actor at the 1954 ceremony."),
+    F("Which film won the Oscar for Actor at the 1953 ceremony?", "High Noon", ["Separate Tables","The King and I","Marty"], "The film High Noon won the Oscar for Actor at the 1953 ceremony."),
+  ]),
+  T("dec-rewrite-12-28-7", "Sound Recording Oscars · 1940–1959", [
+    F("Which film won the Oscar for Sound Recording at the 1958 ceremony?", "Sayonara", ["The King and I","Oklahoma!","The Glenn Miller Story"], "The film Sayonara won the Oscar for Sound Recording at the 1958 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1957 ceremony?", "The King and I", ["Sayonara","Oklahoma!","The Glenn Miller Story"], "The film The King and I won the Oscar for Sound Recording at the 1957 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1956 ceremony?", "Oklahoma!", ["Sayonara","The King and I","The Glenn Miller Story"], "The film Oklahoma! won the Oscar for Sound Recording at the 1956 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1955 ceremony?", "The Glenn Miller Story", ["Sayonara","The King and I","Oklahoma!"], "The film The Glenn Miller Story won the Oscar for Sound Recording at the 1955 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1954 ceremony?", "From Here to Eternity", ["Sayonara","The King and I","Oklahoma!"], "The film From Here to Eternity won the Oscar for Sound Recording at the 1954 ceremony."),
+    F("Which film won the Oscar for Sound Recording at the 1952 ceremony?", "The Great Caruso", ["Sayonara","The King and I","Oklahoma!"], "The film The Great Caruso won the Oscar for Sound Recording at the 1952 ceremony."),
+  ]),
+];

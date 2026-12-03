@@ -22,12 +22,15 @@ const LEGACY_CONTENT = {
 // Tea joined on November 28, 2026 with its own topics for every date, Archive included.
 // The original-draw day uses Tea's own pool, so those topics are kept clear of its neighbours.
 const DATES = [...new Set([...Object.keys(LEGACY_CONTENT), ...Object.keys(DAYS)])].sort();
+const isDecemberRewrite = (date) => date >= '2026-12-03' && date <= '2027-01-01';
 // Dates with a hand-written lineup (days/) skip the rotation, and its topics count as used on that date
 // so the rotation keeps clear of them on nearby dates.
 const rotating = (cat, statics) => {
   const reserved = { [ORIGINAL_DRAW_DATE]: statics };
-  for (const [date, packs] of Object.entries(DAYS)) if (packs[cat]) reserved[date] = packs[cat].map((t) => t.id);
-  return [DATES.filter((date) => !DAYS[date]?.[cat]), reserved];
+  for (const [date, packs] of Object.entries(DAYS)) {
+    if (!isDecemberRewrite(date) && packs[cat]) reserved[date] = packs[cat].map((t) => t.id);
+  }
+  return [DATES.filter((date) => isDecemberRewrite(date) || !DAYS[date]?.[cat]), reserved];
 };
 const TEA = teaSchedule(...rotating('tea', TEA_STATIC_IDS));
 // Math, Science and Literature joined on November 29, 2026 the same way.
@@ -35,11 +38,21 @@ const MATH = mathSchedule(...rotating('math', MATH_STATIC_IDS));
 const SCIENCE = scienceSchedule(...rotating('science', SCIENCE_STATIC_IDS));
 const LITERATURE = literatureSchedule(...rotating('literature', LITERATURE_STATIC_IDS));
 
+const legacyPacks = (date) => ({
+  ...LEGACY_CONTENT[date], tea: TEA[date], math: MATH[date], science: SCIENCE[date], literature: LITERATURE[date],
+});
+
+// Saved runs store their topic IDs. Keep replaced packs resolvable for those runs.
+export const REPLACED_DAILY_CONTENT = DATES.filter(isDecemberRewrite).map((date) => {
+  const original = legacyPacks(date);
+  return Object.fromEntries(Object.keys(DAYS[date] ?? {}).map((category) => [category, original[category]]));
+});
+
 // From November 1, 2026 every date gets hand-written topics (docs/card-guidelines.md); a category's
 // file in days/<date>/ replaces the older generated lineup for that date.
 export const DAILY_CONTENT = Object.fromEntries(
   DATES.map((date) => [
     date,
-    { ...LEGACY_CONTENT[date], tea: TEA[date], math: MATH[date], science: SCIENCE[date], literature: LITERATURE[date], ...DAYS[date] },
+    { ...legacyPacks(date), ...DAYS[date] },
   ]),
 );

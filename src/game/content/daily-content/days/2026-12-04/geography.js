@@ -1,0 +1,60 @@
+import { F, T } from '../../../helpers.js';
+
+export default [
+  T("dec-rewrite-12-04-1", "National Capitals · Southern Asia", [
+    F("Which city serves as the capital of Afghanistan?", "Kabul", ["Dhaka","Thimphu","New Delhi"], "Kabul serves as the capital of Afghanistan."),
+    F("Which city serves as the capital of Bangladesh?", "Dhaka", ["Kabul","Thimphu","New Delhi"], "Dhaka serves as the capital of Bangladesh."),
+    F("Which city serves as the capital of Bhutan?", "Thimphu", ["Kabul","Dhaka","New Delhi"], "Thimphu serves as the capital of Bhutan."),
+    F("Which city serves as the capital of India?", "New Delhi", ["Kabul","Dhaka","Thimphu"], "New Delhi serves as the capital of India."),
+    F("Which city serves as the capital of Iran?", "Tehran", ["Kabul","Dhaka","Thimphu"], "Tehran serves as the capital of Iran."),
+    F("Which city serves as the capital of Sri Lanka?", "Colombo", ["Kabul","Dhaka","Thimphu"], "Colombo serves as the capital of Sri Lanka."),
+  ]),
+  T("dec-rewrite-12-04-2", "Land Borders · Asia", [
+    F("Which country shares land borders with China, Iran, Pakistan, Tajikistan, Turkmenistan, Uzbekistan?", "Afghanistan", ["United Arab Emirates","Armenia","Azerbaijan"], "The country Afghanistan shares land borders with China, Iran, Pakistan, Tajikistan, Turkmenistan, Uzbekistan."),
+    F("Which country shares land borders with Oman, Saudi Arabia?", "United Arab Emirates", ["Afghanistan","Armenia","Azerbaijan"], "The country United Arab Emirates shares land borders with Oman, Saudi Arabia."),
+    F("Which country shares land borders with Azerbaijan, Georgia, Iran, Türkiye?", "Armenia", ["Afghanistan","United Arab Emirates","Azerbaijan"], "The country Armenia shares land borders with Azerbaijan, Georgia, Iran, Türkiye."),
+    F("Which country shares land borders with Armenia, Georgia, Iran, Russia, Türkiye?", "Azerbaijan", ["Afghanistan","United Arab Emirates","Armenia"], "The country Azerbaijan shares land borders with Armenia, Georgia, Iran, Russia, Türkiye."),
+    F("Which country shares land borders with India, Myanmar?", "Bangladesh", ["Afghanistan","United Arab Emirates","Armenia"], "The country Bangladesh shares land borders with India, Myanmar."),
+    F("Which country shares land borders with China, India?", "Bhutan", ["Afghanistan","United Arab Emirates","Armenia"], "The country Bhutan shares land borders with China, India."),
+  ]),
+  T("dec-rewrite-12-04-3", "National Capitals · Middle Africa", [
+    F("Which city serves as the capital of Angola?", "Luanda", ["Bangui","Yaoundé","Kinshasa"], "Luanda serves as the capital of Angola."),
+    F("Which city serves as the capital of Central African Republic?", "Bangui", ["Luanda","Yaoundé","Kinshasa"], "Bangui serves as the capital of Central African Republic."),
+    F("Which city serves as the capital of Cameroon?", "Yaoundé", ["Luanda","Bangui","Kinshasa"], "Yaoundé serves as the capital of Cameroon."),
+    F("Which city serves as the capital of DR Congo?", "Kinshasa", ["Luanda","Bangui","Yaoundé"], "Kinshasa serves as the capital of DR Congo."),
+    F("Which city serves as the capital of Congo?", "Brazzaville", ["Luanda","Bangui","Yaoundé"], "Brazzaville serves as the capital of Congo."),
+    F("Which city serves as the capital of Gabon?", "Libreville", ["Luanda","Bangui","Yaoundé"], "Libreville serves as the capital of Gabon."),
+  ]),
+  T("dec-rewrite-12-04-4", "Land Borders · Africa", [
+    F("Which country shares land borders with Congo, DR Congo, Namibia, Zambia?", "Angola", ["Burundi","Benin","Burkina Faso"], "The country Angola shares land borders with Congo, DR Congo, Namibia, Zambia."),
+    F("Which country shares land borders with DR Congo, Rwanda, Tanzania?", "Burundi", ["Angola","Benin","Burkina Faso"], "The country Burundi shares land borders with DR Congo, Rwanda, Tanzania."),
+    F("Which country shares land borders with Burkina Faso, Niger, Nigeria, Togo?", "Benin", ["Angola","Burundi","Burkina Faso"], "The country Benin shares land borders with Burkina Faso, Niger, Nigeria, Togo."),
+    F("Which country shares land borders with Benin, Ghana, Ivory Coast, Mali, Niger, Togo?", "Burkina Faso", ["Angola","Burundi","Benin"], "The country Burkina Faso shares land borders with Benin, Ghana, Ivory Coast, Mali, Niger, Togo."),
+    F("Which country shares land borders with Namibia, South Africa, Zambia, Zimbabwe?", "Botswana", ["Angola","Burundi","Benin"], "The country Botswana shares land borders with Namibia, South Africa, Zambia, Zimbabwe."),
+    F("Which country shares land borders with Cameroon, Chad, Congo, DR Congo, South Sudan, Sudan?", "Central African Republic", ["Angola","Burundi","Benin"], "The country Central African Republic shares land borders with Cameroon, Chad, Congo, DR Congo, South Sudan, Sudan."),
+  ]),
+  T("dec-rewrite-12-04-5", "National Capitals · Southeast Europe", [
+    F("Which city serves as the capital of Albania?", "Tirana", ["Sofia","Sarajevo","Zagreb"], "Tirana serves as the capital of Albania."),
+    F("Which city serves as the capital of Bulgaria?", "Sofia", ["Tirana","Sarajevo","Zagreb"], "Sofia serves as the capital of Bulgaria."),
+    F("Which city serves as the capital of Bosnia and Herzegovina?", "Sarajevo", ["Tirana","Sofia","Zagreb"], "Sarajevo serves as the capital of Bosnia and Herzegovina."),
+    F("Which city serves as the capital of Croatia?", "Zagreb", ["Tirana","Sofia","Sarajevo"], "Zagreb serves as the capital of Croatia."),
+    F("Which city serves as the capital of North Macedonia?", "Skopje", ["Tirana","Sofia","Sarajevo"], "Skopje serves as the capital of North Macedonia."),
+    F("Which city serves as the capital of Montenegro?", "Podgorica", ["Tirana","Sofia","Sarajevo"], "Podgorica serves as the capital of Montenegro."),
+  ]),
+  T("dec-rewrite-12-04-6", "Land Borders · Europe", [
+    F("Which country shares land borders with Greece, Kosovo, Montenegro, North Macedonia?", "Albania", ["Andorra","Austria","Belgium"], "The country Albania shares land borders with Greece, Kosovo, Montenegro, North Macedonia."),
+    F("Which country shares land borders with France, Spain?", "Andorra", ["Albania","Austria","Belgium"], "The country Andorra shares land borders with France, Spain."),
+    F("Which country shares land borders with Czechia, Germany, Hungary, Italy, Liechtenstein, Slovakia, Slovenia, Switzerland?", "Austria", ["Albania","Andorra","Belgium"], "The country Austria shares land borders with Czechia, Germany, Hungary, Italy, Liechtenstein, Slovakia, Slovenia, Switzerland."),
+    F("Which country shares land borders with France, Germany, Luxembourg, Netherlands?", "Belgium", ["Albania","Andorra","Austria"], "The country Belgium shares land borders with France, Germany, Luxembourg, Netherlands."),
+    F("Which country shares land borders with Greece, North Macedonia, Romania, Serbia, Türkiye?", "Bulgaria", ["Albania","Andorra","Austria"], "The country Bulgaria shares land borders with Greece, North Macedonia, Romania, Serbia, Türkiye."),
+    F("Which country shares land borders with Croatia, Montenegro, Serbia?", "Bosnia and Herzegovina", ["Albania","Andorra","Austria"], "The country Bosnia and Herzegovina shares land borders with Croatia, Montenegro, Serbia."),
+  ]),
+  T("dec-rewrite-12-04-7", "National Capitals · Southern Europe", [
+    F("Which city serves as the capital of Andorra?", "Andorra la Vella", ["Nicosia","Madrid","Athens"], "Andorra la Vella serves as the capital of Andorra."),
+    F("Which city serves as the capital of Cyprus?", "Nicosia", ["Andorra la Vella","Madrid","Athens"], "Nicosia serves as the capital of Cyprus."),
+    F("Which city serves as the capital of Spain?", "Madrid", ["Andorra la Vella","Nicosia","Athens"], "Madrid serves as the capital of Spain."),
+    F("Which city serves as the capital of Greece?", "Athens", ["Andorra la Vella","Nicosia","Madrid"], "Athens serves as the capital of Greece."),
+    F("Which city serves as the capital of Italy?", "Rome", ["Andorra la Vella","Nicosia","Madrid"], "Rome serves as the capital of Italy."),
+    F("Which city serves as the capital of Malta?", "Valletta", ["Andorra la Vella","Nicosia","Madrid"], "Valletta serves as the capital of Malta."),
+  ]),
+];
