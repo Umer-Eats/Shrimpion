@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { LEVELS } from '../game/content/index.js';
 import { play } from '../audio/sfx.js';
-import { useCardImage } from '../game/cardImages.js';
 import { blankAnswer } from '../game/tests.js';
+import CardPicture from './CardPicture.jsx';
 
 function Highlight({ fact }) {
   const i = fact.f.indexOf(fact.a);
@@ -13,26 +13,6 @@ function Highlight({ fact }) {
       <mark>{fact.a}</mark>
       {fact.f.slice(i + fact.a.length)}
     </>
-  );
-}
-
-function CardPicture({ fact }) {
-  const img = useCardImage(fact);
-  const [broken, setBroken] = useState(false);
-  useEffect(() => setBroken(false), [img?.u]);
-  if (!img || broken) return null;
-  return (
-    <figure className="fact-img">
-      <img src={img.u} alt={fact.topic} loading="lazy" referrerPolicy="no-referrer" onError={() => setBroken(true)} />
-      {img.d ? <p className="fact-img-what">{img.d}</p> : null}
-      <figcaption>
-        Photo: {img.a}
-        {img.l ? ` · ${img.l}` : ''} ·{' '}
-        <a href={img.p} target="_blank" rel="noreferrer">
-          source
-        </a>
-      </figcaption>
-    </figure>
   );
 }
 
@@ -89,6 +69,7 @@ export default function LearnPhase({ facts, ascentIdx, testName, onReady, draft,
               <p>
                 <Highlight fact={fact} />
               </p>
+              <CardPicture fact={fact} />
             </li>
           ))}
         </ol>

@@ -58,7 +58,7 @@ export function buildDiveReview(record) {
       tier: result?.tier ?? record.tiers?.[ascent],
       questions: items.map((item) => {
         const answer = answers.get(item.fact.id);
-        return { ...reviewQuestion(type.id, item, answer?.given), ok: answer?.ok };
+        return { ...reviewQuestion(type.id, item, answer?.given), fact: item.fact, ok: answer?.ok };
       }),
     };
   });

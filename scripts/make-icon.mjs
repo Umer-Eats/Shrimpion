@@ -34,9 +34,8 @@ writeFileSync(join(root, 'public', 'favicon.svg'), svg(false));
 writeFileSync(join(root, 'public', 'icon.svg'), svg(false));
 console.log(`Wrote public/favicon.svg and public/icon.svg (${size}x${size}).`);
 
-// Raster copies of the tab favicon (transparent shrimp, no background tile) for search engines.
-// Google shows a site's favicon in results; it wants a square that's a multiple of 48px, and it
-// also reads apple-touch-icon and falls back to /favicon.ico, so every icon is the same shrimp.
+// The homepage declares the 96px /favicon.png for browsers and search engines.
+// Keep the other public icon paths available for existing clients.
 function pngBuffer(px) {
   // Whole-pixel scaling when the icon is at least sprite-sized; nearest-neighbour downscale below
   // that (otherwise a 16px icon would get scale 0 and come out blank).

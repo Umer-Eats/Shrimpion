@@ -1,0 +1,56 @@
+{
+  "classic.van-gogh": {
+    "u": "card-images/reference/vangogh.jpg",
+    "p": "https://www.metmuseum.org/art/collection/search/436532",
+    "a": "Vincent van Gogh · The Metropolitan Museum of Art",
+    "l": "Public domain",
+    "d": "Van Gogh paints himself in a straw hat with short, bright brushstrokes."
+  },
+  "math.cicadas": {
+    "p": "https://animaldiversity.org/accounts/Magicicada_septendecim/",
+    "a": "J. P. Myers · Animal Diversity Web",
+    "d": "A red-eyed 17-year cicada clings to a twig with its wings folded over its back.",
+    "u": "card-images/reference/cicada.jpg"
+  },
+  "classic.seurat": {
+    "p": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte_by_Georges_Seurat_-_Joy_of_Museums_-_Art_Institute_of_Chicago.jpg",
+    "a": "Georges Seurat · reproduction by Joy of Museums",
+    "l": "CC BY-SA 4.0",
+    "d": "Seurat builds a riverside park scene from small touches of color in A Sunday on La Grande Jatte.",
+    "u": "card-images/reference/seurat.jpg"
+  },
+  "science.saturn-rings": {
+    "u": "card-images/reference/space.jpg",
+    "p": "https://science.nasa.gov/resource/the-day-the-earth-smiled/",
+    "a": "NASA/JPL-Caltech/SSI",
+    "d": "Saturn and its rings in a Cassini spacecraft view."
+  },
+  "tea.lychee-tea": {
+    "u": "card-images/reference/lychee.jpg",
+    "p": "https://commons.wikimedia.org/wiki/File:Litchi_chinensis190714mx.jpg",
+    "a": "Carlos Valenzuela",
+    "l": "CC BY-SA 4.0",
+    "d": "Fresh lychees with bumpy red skins, the fruit used to scent lychee black tea."
+  },
+  "tea.darjeeling-train": {
+    "u": "card-images/reference/darjeeling.jpg",
+    "d": "A steam locomotive on the Darjeeling Himalayan Railway passes a roadside fruit and vegetable shop.",
+    "p": "https://commons.wikimedia.org/wiki/File:DarjeelingTrainFruitshopCrop.JPG",
+    "a": "Arne Hückelheim",
+    "l": "CC BY-SA 3.0"
+  },
+  "tea.minttea": {
+    "u": "card-images/reference/moroccan-mint.jpg",
+    "d": "A man pours Moroccan tea from a raised teapot into a small serving glass.",
+    "p": "https://commons.wikimedia.org/wiki/File:Man_pouring_Moroccan_tea.jpg",
+    "a": "Metalldinger0th",
+    "l": "CC BY-SA 4.0"
+  },
+  "tea.clippers": {
+    "u": "card-images/reference/cutty.jpg",
+    "p": "https://commons.wikimedia.org/wiki/File:Northeast_View_of_the_Cutty_Sark_in_Greenwich.jpg",
+    "a": "Ethan Doyle White",
+    "l": "CC BY-SA 4.0",
+    "d": "The tea clipper Cutty Sark is preserved in Greenwich, with its rigging above the hull."
+  }
+}

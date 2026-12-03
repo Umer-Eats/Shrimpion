@@ -14,7 +14,7 @@
     "check:content": "node scripts/check-content.mjs",
     "gen:days": "node scripts/gen-days-index.mjs",
     "make:icon": "node scripts/make-icon.mjs",
-    "find:images": "node scripts/find-card-images.mjs",
+    "find:images": "node scripts/fill-card-images.mjs",
     "test:answers": "node scripts/test-answers.mjs"
   },
   "dependencies": {

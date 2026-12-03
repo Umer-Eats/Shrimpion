@@ -1,0 +1,106 @@
+{
+  "classic": {
+    "u": "classic.jpg",
+    "p": "https://commons.wikimedia.org/wiki/File:Library_of_Ashurbanipal.jpg",
+    "a": "Gary Todd",
+    "l": "CC0",
+    "d": "Ancient cuneiform tablets on display in the British Museum."
+  },
+  "words": {
+    "u": "words.png",
+    "p": "https://commons.wikimedia.org/wiki/File:Compact_OED_ahoy2_(cropped).png",
+    "a": "Aalfons",
+    "l": "CC BY-SA 4.0",
+    "d": "The Oxford English Dictionary entry for “ahoy.”"
+  },
+  "movies": {
+    "u": "movies.jpg",
+    "p": "https://commons.wikimedia.org/wiki/File:Llegada_del_tren_a_la_estaci_n_de_La_Ciotat_C-416912632-large.jpg",
+    "a": "Auguste and Louis Lumière",
+    "l": "Public domain",
+    "d": "Passengers wait on the platform in a Lumière brothers film."
+  },
+  "sports": {
+    "u": "sports.jpg",
+    "p": "https://commons.wikimedia.org/wiki/File:A_worn-out_baseball.JPG",
+    "a": "Schyler",
+    "l": "CC BY-SA 3.0",
+    "d": "A well-used baseball with a scuffed cover and visible stitching."
+  },
+  "geography": {
+    "u": "geography.jpg",
+    "p": "https://commons.wikimedia.org/wiki/File:Atlas_-_book.jpg",
+    "a": "Michiel1972",
+    "l": "CC BY-SA 3.0",
+    "d": "An open atlas with a full-page regional map."
+  },
+  "music": {
+    "u": "music.jpg",
+    "p": "https://commons.wikimedia.org/wiki/File:12in-LP-Vinyl-Record-Macro-Grooves.jpg",
+    "a": "Evan-Amos",
+    "l": "Public domain",
+    "d": "A close-up of the tightly spaced grooves in a vinyl record."
+  },
+  "tea": {
+    "u": "tea.jpg",
+    "p": "https://commons.wikimedia.org/wiki/File:04_Zhejiang_tea_05.1987.jpg",
+    "a": "Lorenz King",
+    "l": "CC BY-SA 4.0",
+    "d": "Tea pickers work among rows of tea bushes in Zhejiang, China."
+  },
+  "math": {
+    "u": "math.jpg",
+    "p": "https://commons.wikimedia.org/wiki/File:Chinese_pythagoras.jpg",
+    "a": "Wikimedia Commons",
+    "l": "Public domain",
+    "d": "A Chinese diagram using a square and triangles to show the Pythagorean theorem."
+  },
+  "science": {
+    "u": "science.jpg",
+    "p": "https://commons.wikimedia.org/wiki/File:Blue%2BRed_String_Under_Microscope_(40x).jpg",
+    "a": "Fritzmann2002",
+    "l": "CC BY-SA 4.0",
+    "d": "Blue and red fibers under a light microscope at 40× magnification."
+  },
+  "literature": {
+    "u": "literature.jpg",
+    "p": "https://commons.wikimedia.org/wiki/File:Bamboo_book_-_binding_-_UCR.jpg",
+    "a": "vlasta2",
+    "l": "CC BY 2.0",
+    "d": "A Chinese bamboo book opened to show how its strips are bound."
+  },
+  "seismic": {
+    "u": "seismic.jpg",
+    "p": "https://commons.wikimedia.org/wiki/File:Seismographs.jpg",
+    "a": "Dollynarak",
+    "l": "FAL",
+    "d": "Seismographs used to record motion from earthquakes."
+  },
+  "chemistry": {
+    "u": "chemistry.png",
+    "p": "https://commons.wikimedia.org/wiki/File:32-column_periodic_table.png",
+    "a": "Sandbh",
+    "l": "CC BY-SA 4.0",
+    "d": "A long-form periodic table with the element blocks arranged in one chart."
+  },
+  "football": {
+    "u": "football.png",
+    "p": "https://commons.wikimedia.org/wiki/File:Association_Football_field_diagram_-en.svg",
+    "a": "snater.com",
+    "l": "CC BY-SA 4.0",
+    "d": "A football pitch diagram with markings for the penalty areas and center circle."
+  },
+  "baseball": {
+    "u": "baseball.jpg",
+    "p": "https://commons.wikimedia.org/wiki/File:A_worn-out_baseball.JPG",
+    "a": "Schyler",
+    "l": "CC BY-SA 3.0",
+    "d": "A well-used baseball showing the seams that pitchers grip."
+  },
+  "space": {
+    "u": "space.jpg",
+    "p": "https://science.nasa.gov/resource/the-day-the-earth-smiled/",
+    "a": "NASA/JPL-Caltech/SSI",
+    "d": "Saturn and its rings in a Cassini spacecraft view."
+  }
+}

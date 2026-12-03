@@ -1,14 +1,14 @@
 import { useEffect, useState } from 'react';
+import referenceImages from './cardImageReferences.json';
 
-// Pictures for fact cards, found by scripts/find-card-images.mjs: one JSON file per category,
-// { factId: { u: image url, p: source page, a: author, l: license } }. Loaded once per category.
+// Subject pictures are curated by scripts/fill-card-images.mjs and loaded once per category.
 const loaded = new Map();
 
 function load(cat) {
   if (!loaded.has(cat)) {
     loaded.set(
       cat,
-      fetch(`${import.meta.env.BASE_URL}card-images/${cat}.json`)
+      fetch(`${import.meta.env.BASE_URL}card-images/subjects-${cat}.json`)
         .then((res) => (res.ok ? res.json() : {}))
         .catch(() => ({})),
     );
@@ -16,15 +16,36 @@ function load(cat) {
   return loaded.get(cat);
 }
 
-/** The picture for a fact, or null while loading or when it has none. */
-export function useCardImage(fact) {
-  const [images, setImages] = useState(null);
+const referenceTypes = [
+  [/\b(?:earthquake|seismic)\b/i, 'seismic'],
+  [/\b(?:exoplanet|planet|astrophysics|astronomy|spacecraft|moon)\b/i, 'space'],
+  [/\b(?:baseball|ballpark)\b/i, 'baseball'],
+  [/\b(?:soccer|football|fixture)\b/i, 'football'],
+  [/\b(?:periodic table|chemical element)\b/i, 'chemistry'],
+];
+
+export function useCardImages({ cat, id, topic, q }) {
+  const [selection, setSelection] = useState(null);
   useEffect(() => {
     let live = true;
-    load(fact.cat).then((data) => live && setImages(data));
+    load(cat).then((images) => {
+      if (live) setSelection({ cat, images });
+    });
     return () => {
       live = false;
     };
-  }, [fact.cat]);
-  return images?.[fact.id] ?? null;
+  }, [cat]);
+
+  const type = referenceTypes.find(([pattern]) => pattern.test(`${topic} ${q}`))?.[1];
+  const reference = referenceImages[type] ?? referenceImages[cat];
+  const catalog = selection?.cat === cat ? selection.images : null;
+  const image = catalog?.pictures?.[catalog.cards?.[id]];
+  const picture = image?.u.startsWith('card-images/')
+    ? { ...image, u: `${import.meta.env.BASE_URL}${image.u}` }
+    : image;
+  return {
+    picture,
+    reference: { ...reference, u: `${import.meta.env.BASE_URL}card-images/reference/${reference.u}` },
+    loading: selection?.cat !== cat,
+  };
 }

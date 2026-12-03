@@ -2,6 +2,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { categoryName } from '../game/content/index.js';
 import { PROMPT_STUDY } from '../game/content/daily-content/prompt-study.js';
 import { prettyDate, todayKey } from '../game/daily.js';
+import CardPicture from '../dive/CardPicture.jsx';
 import PageShell from './PageShell.jsx';
 
 export default function PromptStudy({ date }) {
@@ -27,13 +28,14 @@ export default function PromptStudy({ date }) {
             <span>{categoryName(lesson.category)}</span>
           </header>
           <ol key={selected} className="archive-questions">
-            {lesson.cards.map(({ question, answer, sentence }) => {
+            {lesson.cards.map(({ question, answer, sentence }, index) => {
               const [before, after] = sentence.split(answer);
               return (
                 <li key={question}>
                   <details>
                     <summary className="archive-question">{question}</summary>
                     <p className="archive-explanation">{before}<strong>{answer}</strong>{after}</p>
+                    <CardPicture fact={{ id: `study.${selected}.${index + 1}`, cat: lesson.category, topic: lesson.title, q: question }} />
                   </details>
                 </li>
               );

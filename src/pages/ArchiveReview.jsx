@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import PageShell from './PageShell.jsx';
 import { TierIcon } from '../components/Icon.jsx';
+import CardPicture from '../dive/CardPicture.jsx';
 import { categoryName } from '../game/content/index.js';
 import { dayNumber, prettyDate } from '../game/daily.js';
 import { buildDiveReview } from '../game/review.js';
@@ -30,7 +31,7 @@ export default function ArchiveReview({ record }) {
                 {points != null && <span><TierIcon tier={TIER_BY_ID[tier]} /> {points}/{ascentMax(ascent)} pts</span>}
               </header>
               <ol className="archive-questions">
-                {questions.map(({ prompt, choices, correct, given, ok, explanation }, index) => (
+                {questions.map(({ prompt, choices, correct, given, ok, explanation, fact }, index) => (
                   <li key={index}>
                     <p className="archive-question">{prompt}</p>
                     {choices && <ol className="archive-choices" type="A">{choices.map((choice, i) => <li key={i}>{choice}</li>)}</ol>}
@@ -42,6 +43,7 @@ export default function ArchiveReview({ record }) {
                       </div>
                     </dl>
                     {explanation && <p className="archive-explanation"><strong>Real fact</strong> {explanation}</p>}
+                    <CardPicture fact={fact} />
                   </li>
                 ))}
               </ol>
