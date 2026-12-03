@@ -9,7 +9,7 @@ export default [
     F("Which demon king kidnaps Sita?", "Ravana", ["Kumbhakarna", "Hanuman", "Vibhishana"], "Ravana kidnaps Sita."),
     F("Which monkey god helps Rama?", "Hanuman", ["Ganesha", "Sugriva", "Garuda"], "Hanuman helps Rama."),
     F("Which festival of lights celebrates Rama's return?", "Diwali", ["Holi", "Navratri", "Eid"], "Diwali celebrates his return."),
-    F("Which poet is credited with the Ramayana?", "Valmiki", ["Vyasa", "Kalidasa", "Tagore"], "The poet Valmiki is credited with it."),
+    F("Which poet is credited with the Ramayana?", "Valmiki", ["Vyasa", "Kalidasa", "Tagore"], "The poet Valmiki is traditionally credited with composing the Sanskrit epic Ramayana."),
   ]),
   T('middlemarch', 'Middlemarch', [
     F("Who wrote Middlemarch?", "George Eliot", ["George Orwell", "Jane Austen", "Charlotte Brontë"], "George Eliot wrote Middlemarch."),
@@ -29,8 +29,8 @@ export default [
   ]),
   T('robert-burns', 'Robert Burns', [
     F("Which country is Robert Burns the national poet of?", "Scotland", ["Ireland", "Wales", "England"], "Robert Burns is Scotland's national poet."),
-    F("Which Burns song is sung at New Year?", "Auld Lang Syne", ["Scotland the Brave", "Danny Boy", "Flower of Scotland"], "Auld Lang Syne is sung at New Year."),
-    F("Which night celebrates Burns on January 25th?", "Burns Night", ["Hogmanay", "Bonfire Night", "Twelfth Night"], "Robert Burns Night celebrates him."),
+    F("Which Burns song is sung at New Year?", "Auld Lang Syne", ["Scotland the Brave", "Danny Boy", "Flower of Scotland"], "Robert Burns’s song Auld Lang Syne is sung at New Year."),
+    F("Which night celebrates Burns on January 25th?", "Burns Night", ["Hogmanay", "Bonfire Night", "Twelfth Night"], "Burns Night celebrates Scottish poet Robert Burns on January 25, his birthday."),
     F("Which dish does Burns praise as chieftain of the pudding race?", "haggis", ["porridge", "shortbread", "black pudding"], "Robert Burns praises haggis in a poem."),
     F("Which small animal does Burns address after ploughing up its nest?", "a mouse", ["a bird", "a rabbit", "a hedgehog"], "Robert Burns addressed a mouse in the poem To a Mouse."),
     F("What job did Burns do besides poetry?", "tax collector", ["teacher", "priest", "soldier"], "Robert Burns worked as a tax collector."),
@@ -48,7 +48,7 @@ export default [
     F("Who is the heroine of A Wrinkle in Time?", "Meg Murry", ["Hermione", "Matilda", "Lyra"], "The heroine is Meg Murry."),
     F("Whom is Meg searching for?", "her father", ["her mother", "her dog", "her teacher"], "Meg searches for her father."),
     F("What is a tesseract in the book?", "a wrinkle in time", ["a spaceship", "a sword", "a ring"], "A tesseract is a wrinkle in time."),
-    F("What is the giant evil brain called?", "IT", ["HAL", "Big Brother", "the Master"], "The evil brain is called IT."),
+    F("What is the giant evil brain called?", "IT", ["HAL", "Big Brother", "the Master"], "In A Wrinkle in Time, the giant evil brain controlling Camazotz is called IT."),
     F("How many Mrs. helpers guide Meg?", "three", ["two", "four", "seven"], "Mrs Whatsit, Who and Which are three helpers."),
   ]),
 ];

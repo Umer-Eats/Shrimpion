@@ -5,7 +5,7 @@ export default [
     F("In which country is Lake Baikal?", "Russia", ["Mongolia", "China", "Kazakhstan"], "Lake Baikal lies in Siberia, in Russia."),
     F("What record does Lake Baikal hold?", "deepest lake", ["largest lake", "highest lake", "saltiest lake"], "Lake Baikal is the deepest lake in the world."),
     F("About how much of Earth's unfrozen fresh surface water does Baikal hold?", "about 20 percent", ["about 2 percent", "about 50 percent", "about 75 percent"], "Baikal holds about 20 percent of the world's unfrozen fresh surface water."),
-    F("Which seal lives only in Lake Baikal?", "nerpa", ["harp seal", "monk seal", "ringed seal"], "The nerpa, or Baikal seal, lives nowhere else."),
+    F("Which seal lives only in Lake Baikal?", "nerpa", ["harp seal", "monk seal", "ringed seal"], "The nerpa, or Baikal seal, is found naturally only in Lake Baikal."),
     F("How old is Lake Baikal thought to be?", "25 million years", ["10,000 years", "1 million years", "500 million years"], "Baikal is thought to be about 25 million years old, the oldest lake."),
     F("Which railway runs along Baikal's southern shore?", "Trans-Siberian", ["Baikal–Amur", "Orient Express", "Turksib"], "The Trans-Siberian Railway runs along the lake's southern shore."),
   ]),
@@ -31,7 +31,7 @@ export default [
     F("Which big city near the Urals was the site of the Romanovs' execution?", "Yekaterinburg", ["Perm", "Ufa", "Chelyabinsk"], "The Romanovs were executed in Yekaterinburg in 1918."),
     F("What precious resources made the Urals famous?", "minerals and gems", ["oil only", "timber only", "fish"], "The Urals are famous for minerals and gems."),
     F("Which green mineral from the Urals decorated Russian palaces?", "malachite", ["jade", "emerald", "turquoise"], "Ural malachite decorated palaces like the Winter Palace."),
-    F("Which mysterious 1959 hiking tragedy happened in the northern Urals?", "Dyatlov Pass incident", ["Tunguska event", "Kyshtym disaster", "Chelyabinsk event"], "Nine hikers died mysteriously in the Dyatlov Pass incident."),
+    F("Which mysterious 1959 hiking tragedy happened in the northern Urals?", "Dyatlov Pass incident", ["Tunguska event", "Kyshtym disaster", "Chelyabinsk event"], "Nine hikers died under mysterious circumstances in the northern Urals in the 1959 Dyatlov Pass incident."),
   ]),
   T('bali', 'Bali', [
     F("Which country is Bali part of?", "Indonesia", ["Malaysia", "Thailand", "Philippines"], "Bali is part of Indonesia."),

@@ -12,7 +12,7 @@ export default [
   T('bobby-orr', 'Bobby Orr', [
     F("Which sport did Bobby Orr play?", "ice hockey", ["baseball", "football", "lacrosse"], "Orr played ice hockey."),
     F("Which team did Orr star for?", "Boston Bruins", ["Toronto Maple Leafs", "Montreal Canadiens", "Detroit Red Wings"], "Bobby Orr starred for the Boston Bruins."),
-    F("What position did Orr play?", "defenseman", ["goalie", "center", "winger"], "Orr played defenseman."),
+    F("What position did Orr play?", "defenseman", ["goalie", "center", "winger"], "Bobby Orr played ice hockey as a defenseman."),
     F("Which famous photo shows Orr flying through the air?", "The Goal", ["The Leap", "Miracle on Ice", "The Save"], "The Goal shows him flying."),
     F("What was unusual about Orr as a defenseman?", "he won scoring titles", ["he never shot", "he was a goalie", "he was left-footed"], "The unusual feat of defenseman Bobby Orr was that he won scoring titles."),
     F("Which country is Orr from?", "Canada", ["USA", "Sweden", "Finland"], "Bobby Orr is from Canada."),
@@ -29,7 +29,7 @@ export default [
     F("What do paragliders fly with?", "a fabric wing", ["an engine", "a balloon", "a kite string"], "Paragliders fly with a fabric wing."),
     F("What rising warm air do paragliders ride?", "thermals", ["jet streams", "tornadoes", "fog"], "Paragliders ride thermals."),
     F("How do paragliders usually take off?", "running off a slope", ["from a plane", "from a boat", "by rocket"], "Paragliders take off running off a slope."),
-    F("What is a motorized paraglider called?", "paramotor", ["microlight", "drone", "gyrocopter"], "A motorized one is a paramotor."),
+    F("What is a motorized paraglider called?", "paramotor", ["microlight", "drone", "gyrocopter"], "A motorized paraglider is called a paramotor."),
     F("Which instrument tells paragliders if they're rising?", "variometer", ["barometer", "compass", "altimeter only"], "A variometer beeps when rising."),
     F("Which famous Nepal lake town is a paragliding hub?", "Pokhara", ["Kathmandu", "Lhasa", "Thimphu"], "Pokhara is a paragliding hub."),
   ]),
@@ -43,7 +43,7 @@ export default [
   ]),
   T('hammer-throw', 'The Hammer Throw', [
     F("What is the hammer in the hammer throw?", "a ball on a wire", ["a real hammer", "a mallet", "a club"], "The Hammer Throw is a ball on a wire."),
-    F("Which country's Highland Games have hammer throwing?", "Scotland", ["Ireland", "Wales", "England"], "Scotland's games have it."),
+    F("Which country's Highland Games have hammer throwing?", "Scotland", ["Ireland", "Wales", "England"], "The Highland Games in Scotland include a traditional hammer throw."),
     F("How many spins do throwers usually make?", "three or four", ["one", "ten", "none"], "Throwers spin three or four times."),
     F("Who holds the men's hammer world record?", "Yuriy Sedykh", ["Sergey Litvinov", "Pawel Fajdek", "Ethan Katzberg"], "Yuriy Sedykh holds it since 1986."),
     F("Which Polish woman dominated women's hammer?", "Anita Włodarczyk", ["Kamila Skolimowska", "Betty Heidler", "Gwen Berry"], "Anita Włodarczyk dominated."),
@@ -55,6 +55,6 @@ export default [
     F("What do players fight over in buzkashi?", "a goat carcass", ["a ball", "a flag", "a stick"], "Buzkashi fight over a goat carcass."),
     F("What does buzkashi mean?", "goat pulling", ["horse race", "sheep game", "wild ride"], "Buzkashi means goat pulling."),
     F("What are expert buzkashi riders called?", "chapandaz", ["gaucho", "cossack", "samurai"], "Experts are called chapandaz."),
-    F("Which Rambo film features buzkashi?", "Rambo III", ["First Blood", "Rambo II", "Last Blood"], "Rambo III features it."),
+    F("Which Rambo film features buzkashi?", "Rambo III", ["First Blood", "Rambo II", "Last Blood"], "Rambo III includes a game of buzkashi in Afghanistan."),
   ]),
 ];

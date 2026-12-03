@@ -18,7 +18,7 @@ export default [
     F("Which family vacation film series did Hughes write?", "National Lampoon's", ["Griswold Trips", "Family Road", "Wally World"], "John Hughes wrote National Lampoon's Vacation."),
   ]),
   T('julie-andrews', 'Julie Andrews', [
-    F("Which nanny did Julie Andrews play in 1964?", "Mary Poppins", ["Maria", "Nanny McPhee", "Annie"], "Julie Andrews played Mary Poppins."),
+    F("Which nanny did Julie Andrews play in 1964?", "Mary Poppins", ["Maria", "Nanny McPhee", "Annie"], "Julie Andrews played the magical nanny Mary Poppins in the 1964 film of the same name."),
     F("Which nun-turned-governess did Andrews play?", "Maria von Trapp", ["Sister Mary", "Mother Abbess", "Liesl"], "Julie Andrews played Maria von Trapp."),
     F("Which Oscar did Andrews win for Mary Poppins?", "Best Actress", ["Best Song", "Best Supporting", "Honorary"], "Julie Andrews won Best Actress."),
     F("Which queen did Andrews play in The Princess Diaries?", "Clarisse Renaldi", ["Elizabeth", "Victoria", "Margaret"], "Julie Andrews played Clarisse Renaldi."),
@@ -30,16 +30,16 @@ export default [
     F("Which red car do the friends borrow?", "a Ferrari", ["a Porsche", "a Corvette", "a Mustang"], "Ferris and his friends in Ferris Bueller’s Day Off borrow a Ferrari."),
     F("Which song does Ferris lip-sync on a parade float?", "Twist and Shout", ["Danke Schoen", "Oh Yeah", "Shout"], "Ferris Bueller's Day Off sings Twist and Shout."),
     F("Which baseball team's game do they attend?", "Chicago Cubs", ["White Sox", "Yankees", "Red Sox"], "Ferris and his friends in Ferris Bueller’s Day Off see the Chicago Cubs."),
-    F("Which teacher repeats Bueller? Bueller?", "Ben Stein", ["Jeffrey Jones", "Charlie Sheen", "Alan Ruck"], "Ben Stein says it."),
+    F("Which teacher repeats Bueller? Bueller?", "Ben Stein", ["Jeffrey Jones", "Charlie Sheen", "Alan Ruck"], "In Ferris Bueller’s Day Off, Ben Stein plays the teacher who repeatedly calls “Bueller?” during roll call."),
     F("Which painting does Cameron stare at in the museum?", "A Sunday Afternoon", ["Nighthawks", "American Gothic", "The Scream"], "Ferris Bueller's Day Off stares at A Sunday Afternoon on La Grande Jatte."),
   ]),
   T('monty-python-film', 'Monty Python on Film', [
     F("Which Python film parodies King Arthur?", "Holy Grail", ["Life of Brian", "Meaning of Life", "Spamalot"], "The Holy Grail parodies Arthur."),
     F("What do the knights use instead of horses?", "coconuts", ["sticks", "bells", "drums"], "The knights in Monty Python and the Holy Grail clap coconuts."),
     F("Which song ends Life of Brian?", "Bright Side of Life", ["Spam", "Lumberjack Song", "Galaxy Song"], "Monty Python on Film ends with Always Look on the Bright Side of Life."),
-    F("Which Beatle funded Life of Brian?", "George Harrison", ["John Lennon", "Paul McCartney", "Ringo Starr"], "George Harrison funded it."),
+    F("Which Beatle funded Life of Brian?", "George Harrison", ["John Lennon", "Paul McCartney", "Ringo Starr"], "George Harrison of the Beatles helped finance Monty Python’s Life of Brian."),
     F("Which knights demand a shrubbery?", "Knights Who Say Ni", ["Black Knights", "Round Table", "Knights of Spam"], "The Knights Who Say Ni demand one."),
-    F("Which killer animal guards a cave?", "a rabbit", ["a dragon", "a bear", "a wolf"], "Monty Python on Film is guarded by a rabbit with sharp teeth."),
+    F("Which killer animal guards a cave?", "a rabbit", ["a dragon", "a bear", "a wolf"], "In Monty Python and the Holy Grail, a rabbit with sharp teeth guards a cave and attacks the knights."),
   ]),
   T('bicycle-thieves', 'The Bicycle Thieves', [
     F("Which country made Bicycle Thieves?", "Italy", ["France", "Spain", "Greece"], "Bicycle Thieves was made in Italy."),
@@ -54,7 +54,7 @@ export default [
     F("What is replacing a colored background called?", "chroma key", ["rotoscope", "matte paint", "motion capture"], "Green Screens is called chroma key."),
     F("Which color was used before green screens became common?", "blue", ["red", "yellow", "white"], "Before green, blue was common."),
     F("Why might weather presenters avoid green clothes?", "they'd vanish", ["they clash", "they're banned", "they glare"], "In green they'd vanish."),
-    F("Which LED stage replaces green screens today?", "the Volume", ["the Box", "the Wall", "the Dome"], "Many now use the Volume."),
-    F("Which Star Wars show popularized the Volume?", "The Mandalorian", ["Andor", "Ahsoka", "The Clone Wars"], "The Mandalorian popularized it."),
+    F("Which LED stage replaces green screens today?", "the Volume", ["the Box", "the Wall", "the Dome"], "An LED set known as the Volume can display backgrounds during filming as an alternative to green screens."),
+    F("Which Star Wars show popularized the Volume?", "The Mandalorian", ["Andor", "Ahsoka", "The Clone Wars"], "The Star Wars series The Mandalorian helped popularize the LED-wall filming stage known as the Volume."),
   ]),
 ];

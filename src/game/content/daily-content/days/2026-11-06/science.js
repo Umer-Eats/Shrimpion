@@ -21,7 +21,7 @@ export default [
   ]),
   T('asteroids', 'Asteroids', [
     F("Between which two planets is the main asteroid belt?", "Mars and Jupiter", ["Earth and Mars", "Jupiter and Saturn", "Venus and Earth"], "The main asteroid belt is between Mars and Jupiter."),
-    F("What wiped out the dinosaurs 66 million years ago?", "an asteroid impact", ["a flood", "an ice age", "a plague"], "Scientists think an asteroid impact wiped out the dinosaurs."),
+    F("What wiped out the dinosaurs 66 million years ago?", "an asteroid impact", ["a flood", "an ice age", "a plague"], "About 66 million years ago, an asteroid impact helped trigger the extinction of all non-avian dinosaurs."),
     F("Where is the dinosaur-killing crater?", "Mexico", ["Russia", "Australia", "Canada"], "The Chicxulub crater lies in Mexico."),
     F("Which NASA mission crashed into an asteroid to change its orbit in 2022?", "DART", ["OSIRIS-REx", "Dawn", "Lucy"], "NASA's DART mission crashed into an asteroid in 2022."),
     F("Which mission brought samples from asteroid Bennu in 2023?", "OSIRIS-REx", ["Hayabusa2", "DART", "Psyche"], "OSIRIS-REx brought samples from Bennu in 2023."),

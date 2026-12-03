@@ -30,7 +30,7 @@ export default [
   T('laphet', 'Laphet', [
     F("What is laphet?", "pickled tea leaves", ["tea cakes", "tea wine", "tea soup"], "Laphet is pickled tea leaves."),
     F("Which country is laphet from?", "Myanmar", ["Thailand", "Laos", "Vietnam"], "Laphet is from Myanmar."),
-    F("What is the famous laphet salad called?", "laphet thoke", ["som tam", "larb", "gado-gado"], "The famous salad is laphet thoke."),
+    F("What is the famous laphet salad called?", "laphet thoke", ["som tam", "larb", "gado-gado"], "The famous laphet salad is called laphet thoke."),
     F("What crunchy items are mixed into laphet salad?", "fried beans and nuts", ["croutons", "chips", "puffed rice only"], "Laphet salad has fried beans and nuts."),
     F("When was laphet traditionally offered?", "as a peace offering", ["at funerals only", "at breakfast", "never"], "Laphet was traditionally offered as a peace offering."),
     F("In which compartmented lacquer dish is laphet served?", "a lacquer tray", ["a teapot", "a gourd", "a basket"], "Laphet is served in a lacquer tray with compartments."),
@@ -41,7 +41,7 @@ export default [
     F("Which country's style did the Willow pattern imitate?", "China", ["Japan", "India", "Persia"], "The Willow Pattern imitates porcelain from China."),
     F("In which country was the Willow pattern actually designed?", "England", ["China", "Japan", "Netherlands"], "The pattern was designed in England."),
     F("What do the two lovers become at the end of the Willow legend?", "doves", ["trees", "stars", "fish"], "The lovers become doves."),
-    F("Which English potter is credited with the pattern around 1790?", "Thomas Minton", ["Josiah Wedgwood", "Josiah Spode", "John Doulton"], "Thomas Minton is credited with the pattern."),
+    F("Which English potter is credited with the pattern around 1790?", "Thomas Minton", ["Josiah Wedgwood", "Josiah Spode", "John Doulton"], "English potter Thomas Minton is often credited with helping develop the Willow pattern around 1790."),
   ]),
   T('georgian-tea', 'Georgian Tea', [
     F("In which country is Georgia, famous for tea?", "Georgia, the country", ["the US state", "Russia", "Turkey"], "Georgia, the country, grew tea in the Caucasus."),

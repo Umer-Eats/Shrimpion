@@ -5,7 +5,7 @@ export default [
   ...lib('science', 'turing'),
   T('doppler', 'The Doppler Effect', [
     F("What changes as an ambulance passes by?", "siren pitch", ["siren color", "loudness only", "speed"], "The siren pitch drops as it passes."),
-    F("Which Austrian physicist described the effect?", "Christian Doppler", ["Ernst Mach", "Ludwig Boltzmann", "Erwin Schrödinger"], "Christian Doppler described it."),
+    F("Which Austrian physicist described the effect?", "Christian Doppler", ["Ernst Mach", "Ludwig Boltzmann", "Erwin Schrödinger"], "Austrian physicist Christian Doppler described the shift in a wave’s observed frequency caused by motion between a source and an observer."),
     F("What happens to light from galaxies moving away?", "redshift", ["blueshift", "greenshift", "no change"], "The Doppler Effect’s light shows redshift."),
     F("What does redshift tell us about the universe?", "it is expanding", ["it is shrinking", "it is flat", "it is still"], "Redshift shows it is expanding."),
     F("Which weather tool uses the Doppler effect?", "Doppler radar", ["barometer", "anemometer", "rain gauge"], "Doppler radar tracks storms."),
@@ -14,7 +14,7 @@ export default [
   T('prions', 'Prions', [
     F("What are prions?", "misfolded proteins", ["viruses", "bacteria", "fungi"], "Prions are misfolded proteins."),
     F("Which cattle disease is caused by prions?", "mad cow disease", ["foot-and-mouth", "anthrax", "rabies"], "Prions cause mad cow disease."),
-    F("Who won a Nobel for discovering prions?", "Stanley Prusiner", ["Kary Mullis", "Jonas Salk", "Barry Marshall"], "Stanley Prusiner discovered them."),
+    F("Who won a Nobel for discovering prions?", "Stanley Prusiner", ["Kary Mullis", "Jonas Salk", "Barry Marshall"], "Stanley Prusiner won a Nobel Prize for discovering prions, infectious agents made of protein."),
     F("Which organ do prion diseases attack?", "brain", ["heart", "liver", "lungs"], "Prions attack the brain."),
     F("Which disease spread in Papua New Guinea by funeral rites?", "kuru", ["ebola", "malaria", "polio"], "That disease was kuru."),
     F("Why are prions hard to destroy?", "they resist heat", ["they hide", "they mutate", "they are tiny"], "Cleaning fails because they resist heat."),
@@ -45,10 +45,10 @@ export default [
   ]),
   T('fermi', 'Enrico Fermi', [
     F("Which country was Enrico Fermi from?", "Italy", ["Germany", "Hungary", "Austria"], "Enrico Fermi was from Italy."),
-    F("What did Fermi build in 1942?", "first nuclear reactor", ["first bomb", "first rocket", "first computer"], "Enrico Fermi built the first nuclear reactor."),
+    F("What did Fermi build in 1942?", "first nuclear reactor", ["first bomb", "first rocket", "first computer"], "In 1942, Enrico Fermi’s team built the first nuclear reactor, Chicago Pile-1."),
     F("Where was Fermi's reactor built?", "under a Chicago stadium", ["in a desert", "on a ship", "in a mine"], "Enrico Fermi was built under a Chicago stadium."),
     F("What famous question did Fermi ask about aliens?", "Where is everybody?", ["Are we alone?", "Who's there?", "Why not?"], "Enrico Fermi asked Where is everybody?"),
-    F("Which element is named after Fermi?", "fermium", ["einsteinium", "curium", "nobelium"], "Element 100, fermium, is named after him."),
+    F("Which element is named after Fermi?", "fermium", ["einsteinium", "curium", "nobelium"], "Element 100, fermium, was named after physicist Enrico Fermi."),
     F("Which kind of quick estimate is named after Fermi?", "Fermi problem", ["Fermi guess", "Fermi rule", "Fermi law"], "A rough estimate is a Enrico Fermi problem."),
   ]),
 ];

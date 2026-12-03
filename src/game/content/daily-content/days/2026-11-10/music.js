@@ -10,7 +10,7 @@ export default [
     F("In which town did Wagner build his own festival theater?", "Bayreuth", ["Munich", "Leipzig", "Dresden"], "Wagner built his theater in Bayreuth."),
   ]),
   T('fleetwood-mac', 'Fleetwood Mac', [
-    F("Which Fleetwood Mac album from 1977 is one of the best-selling ever?", "Rumours", ["Tusk", "Mirage", "Tango in the Night"], "Rumours is one of the best-selling albums ever."),
+    F("Which Fleetwood Mac album from 1977 is one of the best-selling ever?", "Rumours", ["Tusk", "Mirage", "Tango in the Night"], "Fleetwood Mac’s 1977 album Rumours is one of the best-selling albums ever."),
     F("Which singer wrote Dreams?", "Stevie Nicks", ["Christine McVie", "Lindsey Buckingham", "Mick Fleetwood"], "Stevie Nicks wrote Dreams."),
     F("Which two members gave the band its name?", "Fleetwood and McVie", ["Nicks and Buckingham", "Green and Spencer", "Kirwan and Welch"], "The name joins Fleetwood and McVie, the drummer and bassist."),
     F("Which country was Fleetwood Mac formed in?", "England", ["USA", "Ireland", "Australia"], "Fleetwood Mac formed in England."),
@@ -53,7 +53,7 @@ export default [
     F("What does a synthesizer make sounds with?", "electronics", ["strings", "pipes", "drums"], "A synthesizer makes sounds with electronics."),
     F("Which inventor's name is on a famous synthesizer?", "Robert Moog", ["Les Paul", "Leo Fender", "Thomas Edison"], "Robert Moog built a famous synthesizer."),
     F("Which German band pioneered electronic pop with synths?", "Kraftwerk", ["Rammstein", "Scorpions", "Can"], "Kraftwerk pioneered electronic pop."),
-    F("Which 1968 album played Bach on a Moog?", "Switched-On Bach", ["Bach to the Future", "Electric Bach", "Bach in Space"], "Wendy Carlos made Switched-On Bach."),
+    F("Which 1968 album played Bach on a Moog?", "Switched-On Bach", ["Bach to the Future", "Electric Bach", "Bach in Space"], "Wendy Carlos’s 1968 album Switched-On Bach presents Bach’s music on a Moog synthesizer."),
     F("Which Japanese drum machine shaped hip hop?", "Roland TR-808", ["Yamaha DX7", "Korg M1", "Casio VL-1"], "The Roland TR-808 shaped hip hop."),
     F("What does MIDI let instruments do?", "talk to each other", ["play louder", "tune themselves", "record sound"], "MIDI lets electronic instruments talk to each other."),
   ]),

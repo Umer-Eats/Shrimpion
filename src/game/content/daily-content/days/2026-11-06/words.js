@@ -5,7 +5,7 @@ export default [
     F("Which French phrase means a feeling you've already lived a moment?", "déjà vu", ["bon voyage", "faux pas", "joie de vivre"], "The phrase déjà vu means already seen."),
     F("Which French phrase means a social blunder, literally a false step?", "faux pas", ["coup d'état", "tête-à-tête", "carte blanche"], "A social blunder is a faux pas, literally a false step."),
     F("Which word for a restaurant's menu of separately priced dishes is French?", "à la carte", ["prix fixe", "table d'hôte", "buffet"], "Ordering à la carte means choosing from the menu dish by dish."),
-    F("Which language did English take about a third of its words from, after 1066?", "French", ["Latin", "Norse", "German"], "After the Norman Conquest of 1066, English took thousands of words from French."),
+    F("Which language did English take about a third of its words from, after 1066?", "French", ["Latin", "Norse", "German"], "After the Norman Conquest of 1066, English borrowed thousands of words from French, which accounts for roughly a third of entries in some English dictionary counts."),
     F("Which English word for cow's meat comes from French boeuf?", "beef", ["veal", "mutton", "pork"], "Normans ate beef, from boeuf, while Saxon farmers tended the cows."),
     F("Which word for a long, unbroken speech by one character comes from French?", "monologue", ["soliloquy", "dialogue", "tirade"], "The word monologue came into English from French."),
   ]),
@@ -55,6 +55,6 @@ export default [
     F("What was the first crossword originally called?", "word-cross", ["cross-word", "grid puzzle", "letter box"], "Arthur Wynne called his first crossword a word-cross before the name was reversed."),
     F("What kind of crossword uses wordplay clues, popular in Britain?", "cryptic", ["quick", "barred", "themed"], "British papers are famous for the cryptic crossword."),
     F("Who has edited the New York Times crossword since 1993?", "Will Shortz", ["Margaret Farrar", "Eugene Maleska", "Merl Reagle"], "Will Shortz has edited the New York Times crossword since 1993."),
-    F("Why did MI5 investigate the Daily Telegraph crossword in 1944?", "D-Day code names", ["spy messages", "Nazi symbols", "bank codes"], "The Daily Telegraph crossword’s answers included D-Day code names like Omaha and Overlord."),
+    F("Why did MI5 investigate the Daily Telegraph crossword in 1944?", "D-Day code names", ["spy messages", "Nazi symbols", "bank codes"], "In 1944, MI5 investigated the Daily Telegraph crossword after D-Day code names such as Omaha and Overlord appeared as answers."),
   ]),
 ];

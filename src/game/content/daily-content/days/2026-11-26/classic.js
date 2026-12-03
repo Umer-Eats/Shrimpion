@@ -11,11 +11,11 @@ export default [
   ]),
   T('alhambra', 'The Alhambra', [
     F("Which Spanish city is the Alhambra in?", "Granada", ["Seville", "Córdoba", "Toledo"], "The Alhambra is in Granada."),
-    F("Which dynasty built most of the Alhambra?", "Nasrid", ["Umayyad", "Habsburg", "Abbasid"], "The Nasrid dynasty built it."),
+    F("Which dynasty built most of the Alhambra?", "Nasrid", ["Umayyad", "Habsburg", "Abbasid"], "The Nasrid dynasty built most of the medieval palace complex at the Alhambra in Granada."),
     F("What does Alhambra mean in Arabic?", "the red one", ["the castle", "the garden", "the hill"], "Alhambra means the red one."),
     F("Which court has a fountain held up by stone lions?", "Court of the Lions", ["Court of Myrtles", "Court of Kings", "Court of Water"], "That is the Court of the Lions."),
-    F("Which summer palace gardens sit beside the Alhambra?", "Generalife", ["Alcázar", "Retiro", "Mezquita"], "The Generalife gardens sit beside it."),
-    F("Which Dutch artist was inspired by Alhambra tiles?", "M. C. Escher", ["Vermeer", "Mondrian", "Van Gogh"], "M. C. Escher was inspired by them."),
+    F("Which summer palace gardens sit beside the Alhambra?", "Generalife", ["Alcázar", "Retiro", "Mezquita"], "The Generalife gardens belong to a summer palace beside the Alhambra in Granada."),
+    F("Which Dutch artist was inspired by Alhambra tiles?", "M. C. Escher", ["Vermeer", "Mondrian", "Van Gogh"], "The geometric tiles of the Alhambra inspired Dutch artist M. C. Escher’s work with repeating patterns."),
   ]),
   T('www', 'The World Wide Web', [
     F("Who invented the World Wide Web?", "Tim Berners-Lee", ["Bill Gates", "Vint Cerf", "Steve Jobs"], "Tim Berners-Lee invented the World Wide Web."),
@@ -52,7 +52,7 @@ export default [
   T('fireworks', 'Fireworks', [
     F("Which country's alchemists first made firecrackers?", "China", ["India", "Japan", "Persia"], "Firecrackers were invented in China."),
     F("Which powder makes fireworks explode?", "black powder", ["flour", "baking soda", "salt"], "Fireworks are powered by black powder."),
-    F("Which family is called America's First Family of Fireworks?", "Grucci", ["Ferrari", "Medici", "Borgia"], "The Grucci family is famous."),
+    F("Which family is called America's First Family of Fireworks?", "Grucci", ["Ferrari", "Medici", "Borgia"], "The Grucci family is known as America’s First Family of Fireworks."),
     F("Which holiday has fireworks in the US?", "Fourth of July", ["Thanksgiving", "Easter", "Labor Day"], "The Fourth of July has fireworks."),
     F("Which British night burns fireworks on November 5?", "Bonfire Night", ["Halloween", "Boxing Day", "May Day"], "November 5 is Bonfire Night."),
     F("Which Handel piece was written for a fireworks show?", "Royal Fireworks", ["Water Music", "Messiah", "Zadok the Priest"], "Fireworks wrote Music for the Royal Fireworks."),

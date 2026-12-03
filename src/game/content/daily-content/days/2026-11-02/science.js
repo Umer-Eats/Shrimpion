@@ -21,7 +21,7 @@ export default [
   ]),
   T('saturn-rings', "Saturn's Rings", [
     F("What are Saturn's rings mostly made of?", "ice", ["gas", "dust", "lava"], "Saturn's rings are made mostly of chunks of water ice."),
-    F("Who first saw Saturn's rings through a telescope in 1610, without knowing what they were?", "Galileo", ["Kepler", "Newton", "Huygens"], "Galileo saw something odd around Saturn in 1610 but thought it was two moons."),
+    F("Who first saw Saturn's rings through a telescope in 1610, without knowing what they were?", "Galileo", ["Kepler", "Newton", "Huygens"], "In 1610, Galileo was the first to observe Saturn’s rings through a telescope, though he could not recognize what they were."),
     F("Which Dutch scientist first described the rings correctly in 1659?", "Christiaan Huygens", ["Antonie van Leeuwenhoek", "Willebrord Snell", "Hugo Grotius"], "Christiaan Huygens first described Saturn's ring correctly in 1659."),
     F("What is the largest gap in Saturn's rings called?", "Cassini Division", ["Huygens Gap", "Encke Gap", "Keeler Gap"], "The Cassini Division is the largest gap in Saturn's rings."),
     F("About how thick are Saturn's main rings in most places?", "about 10 meters", ["about 10 kilometers", "about 1,000 kilometers", "about 1 centimeter"], "The main rings are only about 10 meters thick in most places."),

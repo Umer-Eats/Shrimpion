@@ -12,10 +12,10 @@ export default [
     F("What is the poem's verse form, unrhymed lines of ten syllables, called?", "blank verse", ["free verse", "couplets", "sonnets"], "Paradise Lost is written in blank verse."),
   ]),
   T('hemingway', 'Ernest Hemingway', [
-    F("Which Hemingway novel is about an old Cuban fisherman?", "The Old Man and the Sea", ["A Farewell to Arms", "The Sun Also Rises", "To Have and Have Not"], "The Old Man and the Sea is about an old Cuban fisherman."),
+    F("Which Hemingway novel is about an old Cuban fisherman?", "The Old Man and the Sea", ["A Farewell to Arms", "The Sun Also Rises", "To Have and Have Not"], "Ernest Hemingway’s novel The Old Man and the Sea is about an old Cuban fisherman."),
     F("Which prize did Hemingway win in 1954?", "Nobel Prize", ["Booker Prize", "Hugo Award", "Peace Prize"], "Hemingway won the Nobel Prize in Literature in 1954."),
     F("In which war did Hemingway drive an ambulance?", "World War I", ["World War II", "Korean War", "Civil War"], "Ernest Hemingway drove an ambulance in World War I."),
-    F("Which Hemingway novel is set in the Spanish Civil War?", "For Whom the Bell Tolls", ["Death in the Afternoon", "Islands in the Stream", "The Torrents of Spring"], "For Whom the Bell Tolls is set in the Spanish Civil War."),
+    F("Which Hemingway novel is set in the Spanish Civil War?", "For Whom the Bell Tolls", ["Death in the Afternoon", "Islands in the Stream", "The Torrents of Spring"], "Ernest Hemingway’s novel For Whom the Bell Tolls is set in the Spanish Civil War."),
     F("What kind of cats live at Hemingway's Key West house?", "six-toed cats", ["hairless cats", "black cats", "wild cats"], "Dozens of six-toed cats still live at his Key West house."),
     F("What is Hemingway's theory of leaving most meaning unsaid called?", "iceberg theory", ["pyramid theory", "shadow theory", "silent theory"], "Ernest Hemingway’s iceberg theory leaves most meaning beneath the surface."),
   ]),
@@ -41,7 +41,7 @@ export default [
     F("What kind of satellites did Clarke propose in 1945?", "geostationary", ["spy", "weather", "solar"], "Arthur C. Clarke proposed geostationary communication satellites in 1945."),
     F("To which country did Clarke move in 1956?", "Sri Lanka", ["India", "Australia", "USA"], "Arthur C. Clarke moved to Sri Lanka in 1956."),
     F("Any sufficiently advanced technology is indistinguishable from what?", "magic", ["science", "nature", "art"], "Clarke's third law says it is indistinguishable from magic."),
-    F("Which Clarke novel features a giant alien cylinder entering the solar system?", "Rendezvous with Rama", ["Childhood's End", "The City and the Stars", "Imperial Earth"], "Rendezvous with Rama features a giant alien cylinder entering the solar system."),
+    F("Which Clarke novel features a giant alien cylinder entering the solar system?", "Rendezvous with Rama", ["Childhood's End", "The City and the Stars", "Imperial Earth"], "Arthur C. Clarke’s novel Rendezvous with Rama features a giant alien cylinder entering the solar system."),
   ]),
   T('beatrix-potter', 'Beatrix Potter', [
     F("Which rabbit is Beatrix Potter's most famous character?", "Peter Rabbit", ["Benjamin Bunny", "Bugs Bunny", "Brer Rabbit"], "Peter Rabbit is Beatrix Potter's most famous character."),

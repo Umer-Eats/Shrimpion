@@ -5,7 +5,7 @@ export default [
   ...lib('tea', 'orientalbeauty'),
   T('kuding', 'Kuding Tea', [
     F("What does kuding mean in Chinese?", "bitter nail", ["sweet leaf", "green bud", "red root"], "Kuding means bitter nail in Chinese."),
-    F("What shape are kuding leaves rolled into?", "long needles", ["balls", "flat discs", "bricks"], "Kuding Tea are rolled into long needles."),
+    F("What shape are kuding leaves rolled into?", "long needles", ["balls", "flat discs", "bricks"], "Leaves used for kuding tea can be rolled into long needles."),
     F("How does kuding tea taste?", "very bitter", ["very sweet", "salty", "sour"], "Kuding tea tastes very bitter, then sweet."),
     F("Is kuding made from the tea plant?", "no, holly", ["yes", "only partly", "from roses"], "Kuding Tea comes from a holly: no, holly."),
     F("Which aftertaste follows kuding's bitterness?", "sweetness", ["sourness", "saltiness", "spice"], "A sweetness follows."),
@@ -14,14 +14,14 @@ export default [
   T('hunan-dark-tea', 'Hunan Dark Tea', [
     F("Which Chinese province makes Hunan dark tea?", "Hunan", ["Yunnan", "Fujian", "Sichuan"], "The Chinese province of Hunan produces this style of dark tea."),
     F("What golden mold is prized in Fu brick tea?", "golden flowers", ["blue spots", "white fuzz", "red dust"], "Fu brick tea has golden flowers."),
-    F("Which town is famous for Hunan dark tea?", "Anhua", ["Hangzhou", "Pu'er", "Wuyi"], "Anhua is famous for it."),
+    F("Which town is famous for Hunan dark tea?", "Anhua", ["Hangzhou", "Pu'er", "Wuyi"], "Anhua County in Hunan is noted for its dark tea production."),
     F("Which giant log-shaped tea is wrapped in bamboo?", "Qianliang", ["Tuocha", "Bingcha", "Longjing"], "Qianliang is a huge bamboo log."),
     F("What does Qianliang mean?", "thousand taels", ["thousand leaves", "thousand years", "thousand men"], "Hunan Dark Tea means thousand taels, a weight."),
     F("Along which route was dark tea traded to the northwest?", "Tea Horse Road", ["Silk Road", "Spice Route", "Amber Road"], "Hunan Dark Tea went along the Tea Horse Road."),
   ]),
   T('tea-pets', 'Tea Pets', [
     F("What is a tea pet?", "a clay figurine", ["a cat", "a teapot", "a cup"], "A tea pet is a clay figurine."),
-    F("What do tea drinkers pour over tea pets?", "leftover tea", ["water only", "milk", "honey"], "Tea pets pour leftover tea over them."),
+    F("What do tea drinkers pour over tea pets?", "leftover tea", ["water only", "milk", "honey"], "Tea drinkers often pour leftover tea over their tea pets, small figures kept on the tea tray."),
     F("Which clay are many tea pets made of?", "Yixing clay", ["porcelain", "terracotta", "jade"], "Many are Yixing clay."),
     F("What happens to tea pets over time?", "they gain a patina", ["they crack", "they melt", "they shrink"], "As brewed tea is poured over tea pets over time, they gain a patina."),
     F("Which tea pet changes color when hot tea is poured?", "peeing boy", ["golden toad", "dragon", "pig"], "The peeing boy squirts when warmed."),
@@ -30,7 +30,7 @@ export default [
   T('mad-hatter', "The Mad Hatter's Tea Party", [
     F("Which book features the Mad Hatter's tea party?", "Alice in Wonderland", ["Peter Pan", "The Wizard of Oz", "Mary Poppins"], "The Mad Hatter's Tea Party is in Alice in Wonderland."),
     F("Who wrote Alice in Wonderland?", "Lewis Carroll", ["Roald Dahl", "Edward Lear", "J. M. Barrie"], "Lewis Carroll wrote Alice in Wonderland."),
-    F("What time is it always at the tea party?", "six o'clock", ["noon", "midnight", "four o'clock"], "The Mad Hatter's Tea Party is always six o'clock."),
+    F("What time is it always at the tea party?", "six o'clock", ["noon", "midnight", "four o'clock"], "At the Mad Hatter’s tea party in Alice’s Adventures in Wonderland, it is always six o'clock because Time has stopped for the Hatter."),
     F("Which sleepy animal is stuffed into a teapot?", "the Dormouse", ["the Rabbit", "the Cat", "the Mouse"], "The Mad Hatter's Tea Party stuff the Dormouse in a teapot."),
     F("Which riddle asks why a raven is like this?", "a writing desk", ["a door", "a chair", "a clock"], "Why is a raven like a writing desk?"),
     F("What do the party guests celebrate instead of birthdays?", "unbirthdays", ["holidays", "Christmas", "nothing"], "The Mad Hatter's Tea Party celebrate unbirthdays."),

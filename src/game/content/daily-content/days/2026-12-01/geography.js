@@ -22,7 +22,7 @@ export default [
     F("Which golden-domed cathedral is Kyiv's oldest?", "Saint Sophia", ["Saint Basil", "Saint Isaac", "Saint Vitus"], "Saint Sophia dates to the 11th century."),
     F("Which Kyiv monastery is known for its cave tombs?", "Pechersk Lavra", ["Kizhi", "Rila", "Meteora"], "The Pechersk Lavra has monks buried in caves."),
     F("Which medieval state was centered on Kyiv?", "Kievan Rus'", ["Golden Horde", "Muscovy", "Lithuania"], "Kievan Rus' was ruled from the city."),
-    F("Which Kyiv square was the heart of the 2014 protests?", "Maidan", ["Red Square", "Wenceslas", "Taksim"], "The protests filled the Maidan."),
+    F("Which Kyiv square was the heart of the 2014 protests?", "Maidan", ["Red Square", "Wenceslas", "Taksim"], "Kyiv’s Maidan, or Independence Square, was at the center of protests that culminated in 2014."),
     F("How deep is Arsenalna, among the world's deepest metro stations?", "105 meters", ["15 meters", "45 meters", "300 meters"], "Arsenalna lies 105 meters underground."),
   ]),
   T('karakoram', 'The Karakoram', [
@@ -35,9 +35,9 @@ export default [
   ]),
   T('malta', 'Malta', [
     F("Which sea surrounds Malta?", "Mediterranean", ["Adriatic", "Aegean", "Black Sea"], "Malta sits in the Mediterranean."),
-    F("Which knightly order ruled Malta from 1530?", "Knights Hospitaller", ["Knights Templar", "Teutonic Knights", "Livonian Order"], "The Knights Hospitaller ruled until Napoleon came."),
+    F("Which knightly order ruled Malta from 1530?", "Knights Hospitaller", ["Knights Templar", "Teutonic Knights", "Livonian Order"], "The Knights Hospitaller ruled Malta from 1530 until Napoleon’s forces arrived in 1798."),
     F("What is Malta's capital?", "Valletta", ["Mdina", "Sliema", "Rabat"], "Malta's capital is Valletta."),
-    F("Which medal did the whole island receive in 1942?", "George Cross", ["Victoria Cross", "Iron Cross", "Purple Heart"], "Malta received the George Cross for its wartime siege."),
+    F("Which medal did the whole island receive in 1942?", "George Cross", ["Victoria Cross", "Iron Cross", "Purple Heart"], "In 1942, King George VI awarded Malta the George Cross for the island’s endurance under wartime siege."),
     F("Which language family is Maltese part of?", "Semitic", ["Romance", "Germanic", "Slavic"], "Maltese is a Semitic language written in Latin letters."),
     F("Which ancient stone temples in Malta predate Stonehenge?", "Ġgantija", ["Knossos", "Skara Brae", "Petra"], "The temples of Ġgantija are over 5,000 years old."),
   ]),
@@ -54,7 +54,7 @@ export default [
     F("Which Greek canal cuts across a narrow isthmus?", "Corinth Canal", ["Suez Canal", "Kiel Canal", "Volga Canal"], "The Corinth Canal opened in 1893."),
     F("Which ancient Greek ship track crossed Corinth's isthmus?", "Diolkos", ["Agora", "Stoa", "Acropolis"], "Ships were dragged across on the Diolkos."),
     F("Which isthmus did a famous canal cross in 1914?", "Panama", ["Suez", "Tehuantepec", "Kra"], "The 1914 canal crosses the Isthmus of Panama."),
-    F("Which isthmus joins Africa and Asia?", "Isthmus of Suez", ["Isthmus of Kra", "Isthmus of Darien", "Isthmus of Perekop"], "The Isthmus of Suez joins them."),
+    F("Which isthmus joins Africa and Asia?", "Isthmus of Suez", ["Isthmus of Kra", "Isthmus of Darien", "Isthmus of Perekop"], "The Isthmus of Suez is the narrow stretch of land that connects Africa and Asia."),
     F("Which New Zealand city sits on a narrow isthmus?", "Auckland", ["Wellington", "Dunedin", "Nelson"], "Auckland sits between two harbors on an isthmus."),
   ]),
 ];

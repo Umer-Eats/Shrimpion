@@ -13,7 +13,7 @@ export default [
     F("Which country did Usain Bolt sprint for?", "Jamaica", ["Trinidad and Tobago", "Bahamas", "Barbados"], "Usain Bolt sprinted for Jamaica and became the fastest man in recorded history."),
     F("What is Bolt's 100 meters world record?", "9.58 seconds", ["9.63 seconds", "9.69 seconds", "9.72 seconds"], "Bolt set the 100 meters world record of 9.58 seconds in 2009."),
     F("What is Bolt's archer-like victory pose known as?", "the Lightning Bolt", ["the Mobot", "the Dab", "the Archer"], "Bolt's victory pose, pointing to the sky like an archer, is known as the Lightning Bolt."),
-    F("In which city did Bolt set both his 100 and 200 meters world records in 2009?", "Berlin", ["Beijing", "London", "Osaka"], "Bolt ran 19.19 seconds for 200 meters at the 2009 World Championships in Berlin."),
+    F("In which city did Bolt set both his 100 and 200 meters world records in 2009?", "Berlin", ["Beijing", "London", "Osaka"], "Usain Bolt set world records in both the 100 and 200 meters at the 2009 World Championships in Berlin, running the longer race in 19.19 seconds."),
     F("How many Olympic gold medals does Bolt hold after one relay gold was stripped?", "eight", ["six", "nine", "eleven"], "Bolt holds eight Olympic gold medals after a 2008 relay gold was stripped over a teammate's doping."),
     F("Who coached Usain Bolt through his record-breaking career?", "Glen Mills", ["Stephen Francis", "John Smith", "Dennis Johnson"], "Glen Mills coached Usain Bolt through his record-breaking career."),
   ]),

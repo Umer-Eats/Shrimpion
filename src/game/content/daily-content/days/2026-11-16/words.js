@@ -23,7 +23,7 @@ export default [
     F("What do Basques call their language?", "Euskara", ["Castellano", "Catalan", "Gallego"], "Basques call it Euskara."),
     F("Which English word for a cap comes via French from the Basque region?", "beret", ["bonnet", "fedora", "cap"], "The beret is linked to the Basque region."),
     F("Which fast wall sport is Basque?", "jai alai", ["squash", "handball", "racquetball"], "The sport of jai alai is Basque."),
-    F("Which Basque city has the Guggenheim Museum?", "Bilbao", ["San Sebastián", "Pamplona", "Vitoria"], "Bilbao has the Guggenheim Museum."),
+    F("Which Basque city has the Guggenheim Museum?", "Bilbao", ["San Sebastián", "Pamplona", "Vitoria"], "The Basque city Bilbao has the Guggenheim Museum."),
   ]),
   T('old-english', 'Old English', [
     F("Which epic poem is the most famous in Old English?", "Beowulf", ["The Canterbury Tales", "Paradise Lost", "Le Morte d'Arthur"], "Beowulf is the most famous."),
@@ -42,7 +42,7 @@ export default [
     F("Which British habit is often linked to understatement?", "a bit of rain", ["shouting", "boasting", "singing"], "Britons call a storm a bit of rain."),
   ]),
   T('scots', 'Scots', [
-    F("What does the Scots word wee mean?", "small", ["big", "wet", "early"], "In Scots, wee means small."),
+    F("What does the Scots word wee mean?", "small", ["big", "wet", "early"], "The Scots word wee means small."),
     F("What does the Scots word bairn mean?", "child", ["barn", "bear", "beer"], "The Scots word bairn means child."),
     F("What does the Scots word loch mean?", "lake", ["hill", "lock", "castle"], "The Scots word loch means lake."),
     F("What does the Scots word kirk mean?", "church", ["kitchen", "king", "castle"], "The Scots word kirk means church."),

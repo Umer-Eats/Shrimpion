@@ -47,7 +47,7 @@ export default [
     F("Which river is the largest flowing into the Caspian?", "Volga", ["Ural", "Danube", "Don"], "The Volga is the largest river flowing into the Caspian."),
     F("How many countries border the Caspian Sea?", "five", ["three", "four", "seven"], "The Caspian has five shoreline countries: Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan."),
     F("Which capital city on the Caspian is famous for its oil?", "Baku", ["Tehran", "Astana", "Ashgabat"], "Baku, on the Caspian shore, grew rich on oil."),
-    F("Which seal lives only in the Caspian?", "Caspian seal", ["Baikal seal", "harp seal", "monk seal"], "The Caspian seal lives nowhere else on Earth."),
+    F("Which seal lives only in the Caspian?", "Caspian seal", ["Baikal seal", "harp seal", "monk seal"], "The Caspian seal is found naturally only in the Caspian Sea."),
   ]),
   T('microstates', 'Microstates', [
     F("What is the smallest country in the world?", "Vatican City", ["Monaco", "San Marino", "Liechtenstein"], "Vatican City is the smallest country in the world."),

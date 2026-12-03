@@ -26,7 +26,7 @@ export default [
     F("Which 1997 climate treaty is named after this city?", "Kyoto Protocol", ["Paris Agreement", "Montreal Protocol", "Rio Accord"], "The Kyoto Protocol, a climate treaty adopted in 1997, takes its name from the Japanese city that hosted the negotiations."),
   ]),
   T('caucasus', 'The Caucasus', [
-    F("Which two seas lie on either side of the Caucasus?", "Black and Caspian", ["Red and Dead", "Baltic and North", "Aral and Caspian"], "The Black and Caspian seas flank it."),
+    F("Which two seas lie on either side of the Caucasus?", "Black and Caspian", ["Red and Dead", "Baltic and North", "Aral and Caspian"], "The Black and Caspian seas lie on opposite sides of the Caucasus region."),
     F("Which is the highest mountain in the Caucasus?", "Mount Elbrus", ["Mount Ararat", "Kazbek", "Mont Blanc"], "Mount Elbrus is the highest."),
     F("Which country forms the South Caucasus with Armenia and Azerbaijan?", "Georgia", ["Turkey", "Iran", "Kazakhstan"], "Georgia, Armenia and Azerbaijan form the South Caucasus."),
     F("Which Greek hero was chained to a Caucasus mountain?", "Prometheus", ["Hercules", "Atlas", "Jason"], "In Greek myth, Prometheus was chained to a mountain in the Caucasus."),
@@ -55,6 +55,6 @@ export default [
     F("At about what latitude are the tropics?", "23.4 degrees", ["10 degrees", "45 degrees", "66 degrees"], "The Tropics of Cancer and Capricorn lie at about 23.4 degrees."),
     F("What happens at the Tropic of Cancer at the June solstice?", "Sun is directly overhead", ["it snows", "night lasts all day", "nothing"], "On that day the Sun is directly overhead."),
     F("Why are they named Cancer and Capricorn?", "star signs", ["explorers", "diseases", "goats"], "The Tropics of Cancer and Capricorn are named after star signs."),
-    F("Which Australian city lies near the Tropic of Capricorn?", "Rockhampton", ["Sydney", "Perth", "Hobart"], "Rockhampton lies right on it."),
+    F("Which Australian city lies near the Tropic of Capricorn?", "Rockhampton", ["Sydney", "Perth", "Hobart"], "The Australian city of Rockhampton lies near the Tropic of Capricorn."),
   ]),
 ];

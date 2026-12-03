@@ -13,7 +13,7 @@ export default [
     F("In which country is the Leaning Tower of Pisa?", "Italy", ["Spain", "France", "Greece"], "The Leaning Tower stands in Italy."),
     F("Why does the tower lean?", "soft ground", ["an earthquake", "a storm", "bad bricks"], "The Leaning Tower of Pisa leans because of soft ground."),
     F("What is the tower's purpose?", "bell tower", ["lighthouse", "prison", "castle"], "The Leaning Tower of Pisa is the cathedral's bell tower."),
-    F("Which scientist is said to have dropped balls from the tower?", "Galileo", ["Newton", "Copernicus", "Kepler"], "Galileo is said to have dropped balls from it."),
+    F("Which scientist is said to have dropped balls from the tower?", "Galileo", ["Newton", "Copernicus", "Kepler"], "According to a famous story, Galileo dropped balls from the Leaning Tower of Pisa to demonstrate how objects fall."),
     F("Roughly how long did the tower take to build?", "199 years", ["5 years", "50 years", "500 years"], "Building took about 199 years, with long pauses."),
     F("When was the tower straightened slightly to save it?", "1990s to 2001", ["1800s", "1950s", "2020s"], "Work from the 1990s to 2001 reduced the lean."),
   ]),
@@ -47,7 +47,7 @@ export default [
     F("Which wizard advised Arthur?", "Merlin", ["Gandalf", "Morgan", "Mordred"], "Merlin advised Arthur."),
     F("What did Arthur's knights sit around?", "the Round Table", ["a square table", "a fire", "a throne"], "King Arthur’s knights sat at the Round Table."),
     F("Which holy cup did the knights seek?", "the Holy Grail", ["the Golden Fleece", "the Ark", "the Chalice of Fire"], "King Arthur sought the Holy Grail."),
-    F("To which island is Arthur carried after his last battle?", "Avalon", ["Atlantis", "Iona", "Skye"], "King Arthur is carried to Avalon."),
+    F("To which island is Arthur carried after his last battle?", "Avalon", ["Atlantis", "Iona", "Skye"], "In Arthurian legend, King Arthur is carried to Avalon after his last battle."),
   ]),
   T('lego', 'LEGO', [
     F("Which country is LEGO from?", "Denmark", ["Sweden", "Germany", "Norway"], "LEGO is from Denmark."),
@@ -55,6 +55,6 @@ export default [
     F("What material were the first LEGO toys made of?", "wood", ["plastic", "metal", "rubber"], "The first LEGO toys were made of wood."),
     F("Who founded LEGO?", "Ole Kirk Christiansen", ["Hans Christian Andersen", "Lars Larsen", "Niels Bohr"], "Ole Kirk Christiansen founded LEGO."),
     F("In which year was the modern LEGO brick patented?", "1958", ["1938", "1978", "1998"], "The modern brick was patented in 1958."),
-    F("What is the LEGO theme park called?", "LEGOLAND", ["Brickworld", "Blockville", "Toytown"], "The theme park is LEGOLAND."),
+    F("What is the LEGO theme park called?", "LEGOLAND", ["Brickworld", "Blockville", "Toytown"], "The LEGO theme park is called LEGOLAND."),
   ]),
 ];

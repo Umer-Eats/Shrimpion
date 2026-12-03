@@ -14,7 +14,7 @@ export default [
     F("Which film used Mrs. Robinson?", "The Graduate", ["Easy Rider", "Midnight Cowboy", "Harold and Maude"], "Mrs. Robinson was in The Graduate."),
     F("Which song promises I will lay me down?", "Bridge over Troubled", ["The Boxer", "Cecilia", "Scarborough Fair"], "That line is from Bridge over Troubled Water."),
     F("Which herbs are listed in Scarborough Fair?", "parsley, sage, rosemary", ["basil, mint, dill", "salt, pepper, thyme", "chives, oregano, bay"], "Simon & Garfunkel lists parsley, sage, rosemary and thyme."),
-    F("Where did the duo reunite for a huge 1981 concert?", "Central Park", ["Madison Square Garden", "Woodstock", "Hyde Park"], "Simon & Garfunkel reunited in Central Park."),
+    F("Where did the duo reunite for a huge 1981 concert?", "Central Park", ["Madison Square Garden", "Woodstock", "Hyde Park"], "Simon & Garfunkel reunited for a large outdoor concert in Central Park in 1981."),
     F("Which duo name did they first record under?", "Tom & Jerry", ["Paul & Art", "Simon Says", "The Brothers"], "Simon & Garfunkel first recorded as Tom & Jerry."),
   ]),
   T('hurdy-gurdy', 'The Hurdy-Gurdy', [
@@ -30,7 +30,7 @@ export default [
     F("Which feeling of longing defines fado?", "saudade", ["duende", "hygge", "wabi-sabi"], "Fado expresses saudade."),
     F("What does fado mean?", "fate", ["song", "sea", "night"], "Fado means fate."),
     F("Who was the Queen of Fado?", "Amália Rodrigues", ["Mariza", "Cesária Évora", "Ana Moura"], "Amália Rodrigues was its queen."),
-    F("Which pear-shaped guitar accompanies fado?", "Portuguese guitar", ["ukulele", "mandolin", "oud"], "The Portuguese guitar accompanies it."),
+    F("Which pear-shaped guitar accompanies fado?", "Portuguese guitar", ["ukulele", "mandolin", "oud"], "The pear-shaped Portuguese guitar commonly accompanies singers in fado music."),
     F("Which city is fado most linked to?", "Lisbon", ["Porto", "Madrid", "Coimbra only"], "Fado is most linked to Lisbon."),
   ]),
   T('sgt-pepper', "Sgt. Pepper's Lonely Hearts Club Band", [
@@ -38,7 +38,7 @@ export default [
     F("In which year was Sgt. Pepper's released?", "1967", ["1963", "1965", "1970"], "Sgt. Pepper's Lonely Hearts Club Band came out in 1967."),
     F("Which song ends the album with a long piano chord?", "A Day in the Life", ["Lovely Rita", "Getting Better", "Fixing a Hole"], "The chord ends A Day in the Life."),
     F("Which song features Lucy in the sky?", "with Diamonds", ["with Stars", "with Rainbows", "with Clouds"], "Lucy is in the sky with Diamonds."),
-    F("Which artist co-designed the famous cover?", "Peter Blake", ["Andy Warhol", "Roy Lichtenstein", "David Hockney"], "Peter Blake co-designed it."),
+    F("Which artist co-designed the famous cover?", "Peter Blake", ["Andy Warhol", "Roy Lichtenstein", "David Hockney"], "Pop artist Peter Blake and Jann Haworth co-designed the cover of the Beatles’ Sgt. Pepper album."),
     F("Who sings With a Little Help from My Friends?", "Ringo Starr", ["John Lennon", "Paul McCartney", "George Harrison"], "Sgt. Pepper's Lonely Hearts Club Band is sung by Ringo Starr."),
   ]),
   T('nina-simone', 'Nina Simone', [
@@ -46,15 +46,15 @@ export default [
     F("What was Nina Simone's title?", "High Priestess of Soul", ["Queen of Soul", "First Lady of Song", "Empress of Blues"], "Nina Simone was the High Priestess of Soul."),
     F("Which song by Simone was used in many ads?", "Feeling Good", ["Respect", "At Last", "Fever"], "Nina Simone’s Feeling Good was used in many ads."),
     F("Which protest song did Simone write about Mississippi?", "Mississippi Goddam", ["Strange Fruit", "Ohio", "Alabama"], "Nina Simone wrote the protest song Mississippi Goddam in response to racist violence."),
-    F("Which school rejected Simone, spurring her career?", "Curtis Institute", ["Juilliard", "Berklee", "Yale"], "The Curtis Institute rejected her."),
+    F("Which school rejected Simone, spurring her career?", "Curtis Institute", ["Juilliard", "Berklee", "Yale"], "The Curtis Institute of Music rejected Nina Simone’s application to study classical piano."),
     F("Which country did Simone live in later in life?", "France", ["Ghana", "Italy", "UK"], "Nina Simone lived in France."),
   ]),
   T('absolute-pitch', 'Absolute Pitch', [
     F("What is absolute pitch?", "naming notes by ear", ["singing loudly", "playing fast", "reading music"], "Absolute pitch means naming notes by ear."),
     F("What is absolute pitch also called?", "perfect pitch", ["true pitch", "pure pitch", "fixed pitch"], "Absolute pitch is also called perfect pitch."),
-    F("About how many people have absolute pitch?", "1 in 10,000", ["1 in 10", "1 in 100", "half"], "About 1 in 10,000 have it."),
+    F("About how many people have absolute pitch?", "1 in 10,000", ["1 in 10", "1 in 100", "half"], "An often-cited estimate suggests that about 1 in 10,000 people have absolute pitch, though estimates vary by population."),
     F("Which language speakers have absolute pitch more often?", "tonal languages", ["Germanic languages", "sign languages", "Latin languages"], "Speakers of tonal languages have it more."),
-    F("Which child prodigy amazed listeners with perfect pitch?", "Mozart", ["Beethoven", "Haydn", "Handel"], "Young Mozart amazed them."),
+    F("Which child prodigy amazed listeners with perfect pitch?", "Mozart", ["Beethoven", "Haydn", "Handel"], "As a child, Wolfgang Amadeus Mozart amazed listeners with his ability to identify notes by ear, a skill known as perfect pitch."),
     F("What is the skill of naming notes from a reference called?", "relative pitch", ["perfect pitch", "solfège", "transposing"], "That is relative pitch."),
   ]),
 ];

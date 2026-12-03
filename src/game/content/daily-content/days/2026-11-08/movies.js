@@ -11,7 +11,7 @@ export default [
   ]),
   T('wes-anderson', 'Wes Anderson', [
     F("What is Wes Anderson's filmmaking known for?", "symmetrical shots", ["shaky cameras", "dark horror", "long car chases"], "Wes Anderson is known for symmetrical shots and pastel colors."),
-    F("Which Anderson film is set in a pink mountain hotel?", "The Grand Budapest Hotel", ["Moonrise Kingdom", "The Royal Tenenbaums", "Asteroid City"], "The Grand Budapest Hotel is set in a pink mountain hotel."),
+    F("Which Anderson film is set in a pink mountain hotel?", "The Grand Budapest Hotel", ["Moonrise Kingdom", "The Royal Tenenbaums", "Asteroid City"], "Wes Anderson’s film The Grand Budapest Hotel is set in a pink mountain hotel."),
     F("Which stop-motion film features a clever fox?", "Fantastic Mr. Fox", ["Isle of Dogs", "Coraline", "Chicken Run"], "Fantastic Mr. Fox is a stop-motion film by Anderson."),
     F("Which film follows two runaway kids on an island?", "Moonrise Kingdom", ["Rushmore", "Bottle Rocket", "The French Dispatch"], "Moonrise Kingdom follows two runaway kids."),
     F("Which actor has appeared in almost every Anderson film?", "Bill Murray", ["Tom Hanks", "Brad Pitt", "Ben Stiller"], "Bill Murray has appeared in almost every Wes Anderson film."),
@@ -31,7 +31,7 @@ export default [
     F("Which line does the Terminator say before returning?", "I'll be back", ["Hasta la vista", "Come with me", "Get to the chopper"], "The Terminator says I'll be back."),
     F("Who directed The Terminator?", "James Cameron", ["Ridley Scott", "John McTiernan", "Paul Verhoeven"], "James Cameron directed The Terminator."),
     F("Which AI system starts the war against humans?", "Skynet", ["HAL", "Ultron", "the Matrix"], "The AI Skynet starts the war against humans."),
-    F("Which woman does the Terminator hunt in the first film?", "Sarah Connor", ["Ellen Ripley", "Kyle Reese", "John Connor"], "The Terminator hunts Sarah Connor."),
+    F("Which woman does the Terminator hunt in the first film?", "Sarah Connor", ["Ellen Ripley", "Kyle Reese", "John Connor"], "In the first Terminator film, the Terminator hunts Sarah Connor."),
   ]),
   T('frozen', 'Frozen', [
     F("Which sister in Frozen has ice powers?", "Elsa", ["Anna", "Rapunzel", "Merida"], "Elsa has ice powers in Frozen."),

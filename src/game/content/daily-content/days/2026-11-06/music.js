@@ -11,7 +11,7 @@ export default [
   ]),
   T('nirvana', 'Nirvana', [
     F("Who was Nirvana's lead singer?", "Kurt Cobain", ["Eddie Vedder", "Chris Cornell", "Layne Staley"], "Kurt Cobain was Nirvana's lead singer."),
-    F("Which Nirvana song was a huge 1991 hit?", "Smells Like Teen Spirit", ["Come as You Are", "Lithium", "In Bloom"], "Smells Like Teen Spirit was a huge hit in 1991."),
+    F("Which Nirvana song was a huge 1991 hit?", "Smells Like Teen Spirit", ["Come as You Are", "Lithium", "In Bloom"], "The Nirvana song Smells Like Teen Spirit was a huge hit in 1991."),
     F("Which album has a baby swimming after a dollar on its cover?", "Nevermind", ["In Utero", "Bleach", "Incesticide"], "A baby swims after a dollar on the cover of Nevermind."),
     F("Which city's grunge scene did Nirvana come from?", "Seattle", ["Portland", "Los Angeles", "Chicago"], "Nirvana came from the grunge scene around Seattle."),
     F("Which Nirvana drummer later founded the Foo Fighters?", "Dave Grohl", ["Krist Novoselic", "Chad Channing", "Pat Smear"], "Dave Grohl drummed for Nirvana, then founded the Foo Fighters."),
@@ -22,8 +22,8 @@ export default [
     F("Which kind of instrument is the accordion?", "free-reed", ["string", "brass", "percussion"], "The accordion is a free-reed instrument."),
     F("Which Argentine dance music features the bandoneón, a type of concertina?", "tango", ["salsa", "samba", "flamenco"], "The bandoneón is the voice of tango."),
     F("Which bouncy central European dance helped spread the accordion?", "polka", ["waltz", "minuet", "gavotte"], "Bands playing the polka spread the accordion across Europe and America."),
-    F("In which year was an accordion first patented, in Vienna?", "1829", ["1729", "1900", "1950"], "Cyrill Demian patented an accordion in Vienna in 1829."),
-    F("Which Italian town is the world capital of accordion making?", "Castelfidardo", ["Cremona", "Bologna", "Modena"], "Castelfidardo is the world capital of accordion making."),
+    F("In which year was an accordion first patented, in Vienna?", "1829", ["1729", "1900", "1950"], "In 1829, Cyrill Demian received an early accordion patent in Vienna."),
+    F("Which Italian town is the world capital of accordion making?", "Castelfidardo", ["Cremona", "Bologna", "Modena"], "The Italian town Castelfidardo is the world capital of accordion making."),
   ]),
   T('punk-rock', 'Punk Rock', [
     F("Which British band sang Anarchy in the U.K.?", "Sex Pistols", ["The Clash", "The Damned", "Buzzcocks"], "The Sex Pistols sang Anarchy in the U.K."),
@@ -39,11 +39,11 @@ export default [
     F("What do fans recreate on the street outside?", "the zebra crossing photo", ["a concert", "a parade", "a sit-in"], "Fans recreate the zebra crossing photo from the Abbey Road cover."),
     F("Which company founded the studios in 1931?", "EMI", ["Decca", "RCA", "Columbia"], "EMI founded the Abbey Road Studios in 1931."),
     F("Which composer opened the studios by recording with the London Symphony?", "Edward Elgar", ["Ralph Vaughan Williams", "Gustav Holst", "Benjamin Britten"], "Edward Elgar conducted at the Abbey Road Studios' opening in 1931."),
-    F("What was the studio called before 1970?", "EMI Studios", ["Abbey Studios", "Parlophone House", "St John's Wood Studios"], "Abbey Road Studios was called EMI Studios until the Beatles album made Abbey Road famous."),
+    F("What was the studio called before 1970?", "EMI Studios", ["Abbey Studios", "Parlophone House", "St John's Wood Studios"], "Abbey Road Studios operated under the name EMI Studios before 1970, when it took the name made famous by the Beatles’ album."),
   ]),
   T('edith-piaf', 'Édith Piaf', [
     F("Which country was Édith Piaf from?", "France", ["Belgium", "Canada", "Switzerland"], "Édith Piaf was from France."),
-    F("Which Piaf song is about seeing life through rose-tinted glasses?", "La Vie en rose", ["Milord", "Padam padam", "Hymne à l'amour"], "La Vie en rose sees life through rose-tinted glasses."),
+    F("Which Piaf song is about seeing life through rose-tinted glasses?", "La Vie en rose", ["Milord", "Padam padam", "Hymne à l'amour"], "Édith Piaf’s song La Vie en rose sees life through rose-tinted glasses."),
     F("Which Piaf song says she regrets nothing?", "Non, je ne regrette rien", ["Mon Dieu", "L'Accordéoniste", "Les Feuilles mortes"], "Non, je ne regrette rien says she regrets nothing."),
     F("What does Piaf mean in Parisian slang?", "sparrow", ["nightingale", "dove", "robin"], "Piaf means sparrow in Parisian slang."),
     F("Where did Piaf begin singing?", "on the streets", ["in church", "at the opera", "on radio"], "Piaf began singing on the streets of Paris."),

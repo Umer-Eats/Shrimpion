@@ -6,11 +6,11 @@ export default [
   ...lib('science', 'halley'),
   T('sinkholes', 'Sinkholes', [
     F("Which rock most often dissolves to form sinkholes?", "limestone", ["granite", "basalt", "slate"], "Most sinkholes form in limestone."),
-    F("Which US state is most famous for sinkholes?", "Florida", ["Arizona", "Maine", "Ohio"], "Florida is most famous for them."),
-    F("What is a water-filled sinkhole in Mexico called?", "cenote", ["lagoon", "fjord", "oasis"], "Sinkholes is a cenote."),
+    F("Which US state is most famous for sinkholes?", "Florida", ["Arizona", "Maine", "Ohio"], "Florida is a US state well known for sinkholes, which form where water dissolves underground limestone."),
+    F("What is a water-filled sinkhole in Mexico called?", "cenote", ["lagoon", "fjord", "oasis"], "A natural sinkhole filled with groundwater is called a cenote in Mexico’s Yucatán Peninsula."),
     F("Which huge sinkhole in Belize is a dive site?", "Great Blue Hole", ["Devil's Pit", "Dean's Hole", "Big Dip"], "The Great Blue Hole is a dive site."),
     F("Which car museum lost Corvettes to a sinkhole?", "National Corvette Museum", ["Petersen Museum", "Ford Museum", "Porsche Museum"], "The National Corvette Museum did."),
-    F("What is a landscape full of sinkholes called?", "karst", ["tundra", "steppe", "savanna"], "Sinkholes is called karst."),
+    F("What is a landscape full of sinkholes called?", "karst", ["tundra", "steppe", "savanna"], "A landscape full of sinkholes is called karst."),
   ]),
   T('hibernation', 'Hibernation', [
     F("What drops sharply during hibernation?", "body temperature", ["weight only", "hair", "eyesight"], "In hibernation, body temperature drops sharply."),
@@ -38,7 +38,7 @@ export default [
   ]),
   T('boltzmann', 'Ludwig Boltzmann', [
     F("Which country was Ludwig Boltzmann from?", "Austria", ["Germany", "Switzerland", "Hungary"], "Ludwig Boltzmann was from Austria."),
-    F("Which constant is named after Boltzmann?", "Boltzmann constant", ["Planck constant", "Avogadro constant", "Gas constant"], "The Ludwig Boltzmann constant honors him."),
+    F("Which constant is named after Boltzmann?", "Boltzmann constant", ["Planck constant", "Avogadro constant", "Gas constant"], "The Boltzmann constant, named for Ludwig Boltzmann, relates temperature to energy at the particle scale."),
     F("Which quantity's equation is on Boltzmann's tomb?", "entropy", ["energy", "mass", "charge"], "Ludwig Boltzmann’s tomb shows the entropy equation."),
     F("Which field did Boltzmann found?", "statistical mechanics", ["quantum optics", "relativity", "geology"], "Ludwig Boltzmann founded statistical mechanics."),
     F("Which tiny things did Boltzmann's opponents doubt?", "atoms", ["cells", "germs", "stars"], "Ludwig Boltzmann’s opponents doubted atoms."),

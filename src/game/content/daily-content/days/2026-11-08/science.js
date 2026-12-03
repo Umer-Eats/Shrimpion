@@ -16,7 +16,7 @@ export default [
     F("What is the scientific name for modern humans?", "Homo sapiens", ["Homo erectus", "Homo habilis", "Homo neanderthalensis"], "The scientific name for modern humans is Homo sapiens."),
     F("What was the famous Australopithecus skeleton found in 1974 called?", "Lucy", ["Ardi", "Toumaï", "Selam"], "The skeleton found in 1974 was nicknamed Lucy."),
     F("Which band's song gave the fossil Lucy her name?", "the Beatles", ["the Rolling Stones", "the Who", "Pink Floyd"], "Lucy was named after a song by the Beatles."),
-    F("Which early human first used fire and left Africa?", "Homo erectus", ["Homo sapiens", "Homo habilis", "Lucy"], "Homo erectus used fire and left Africa."),
+    F("Which early human first used fire and left Africa?", "Homo erectus", ["Homo sapiens", "Homo habilis", "Lucy"], "Homo erectus was among the first members of the human lineage to leave Africa and has been associated with early evidence of fire use."),
     F("Which tiny human species was found on the island of Flores?", "Homo floresiensis", ["Homo naledi", "Homo luzonensis", "Homo antecessor"], "Homo floresiensis was nicknamed the hobbit."),
   ]),
   T('milky-way', 'The Milky Way', [

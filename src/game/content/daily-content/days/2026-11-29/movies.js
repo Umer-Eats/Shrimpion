@@ -10,11 +10,11 @@ export default [
     F("Which Florida town was used as Seahaven?", "Seaside", ["Celebration", "Destin", "Naples"], "Truman Burbank was filmed in Seaside."),
   ]),
   T('muppets', 'Jim Henson and the Muppets', [
-    F("Which frog is the Muppets' leader?", "Kermit", ["Gonzo", "Fozzie", "Scooter"], "Kermit leads them."),
+    F("Which frog is the Muppets' leader?", "Kermit", ["Gonzo", "Fozzie", "Scooter"], "Kermit the Frog acts as the leader and host of the Muppets."),
     F("What was Kermit first made from?", "a coat", ["a sock", "a hat", "a glove"], "Kermit was first made from a coat."),
     F("Which pig loves Kermit?", "Miss Piggy", ["Babe", "Wilbur", "Peppa"], "Miss Piggy loves Kermit."),
     F("Which song did Kermit sing in The Muppet Movie?", "Rainbow Connection", ["Bein' Green", "Movin' Right Along", "Mahna Mahna"], "Kermit the Frog sang Rainbow Connection."),
-    F("Which fantasy film did Henson direct with puppets in 1982?", "The Dark Crystal", ["Labyrinth", "Return to Oz", "Legend"], "Jim Henson directed The Dark Crystal."),
+    F("Which fantasy film did Henson direct with puppets in 1982?", "The Dark Crystal", ["Labyrinth", "Return to Oz", "Legend"], "The Dark Crystal is a 1982 puppet fantasy film co-directed by Jim Henson and Frank Oz."),
     F("Which David Bowie film did Henson direct?", "Labyrinth", ["The Dark Crystal", "Willow", "Legend"], "Jim Henson directed Labyrinth."),
   ]),
   T('tom-cruise', 'Tom Cruise', [
@@ -34,20 +34,20 @@ export default [
     F("Which film rating did Gremlins help create?", "PG-13", ["R", "NC-17", "G"], "Gremlins helped create PG-13."),
   ]),
   T('moana', 'Moana', [
-    F("Which demigod helps Moana?", "Maui", ["Tane", "Tangaroa", "Pele"], "The demigod Maui helps her."),
+    F("Which demigod helps Moana?", "Maui", ["Tane", "Tangaroa", "Pele"], "The Polynesian demigod Maui helps Moana on her ocean voyage."),
     F("Who voices Maui?", "Dwayne Johnson", ["Jason Momoa", "Vin Diesel", "Idris Elba"], "Dwayne Johnson voices Maui."),
     F("Which song does Moana sing about the ocean?", "How Far I'll Go", ["Let It Go", "Part of Your World", "Reflection"], "Moana sings How Far I'll Go."),
     F("Which crab sings Shiny?", "Tamatoa", ["Sebastian", "Crush", "Mr. Krabs"], "Tamatoa sings Shiny."),
     F("Which animal sidekick is a silly rooster?", "Heihei", ["Pua", "Flounder", "Pascal"], "Heihei is the rooster."),
-    F("Who wrote Moana's songs with others?", "Lin-Manuel Miranda", ["Alan Menken", "Elton John", "Randy Newman"], "Lin-Manuel Miranda co-wrote them."),
+    F("Who wrote Moana's songs with others?", "Lin-Manuel Miranda", ["Alan Menken", "Elton John", "Randy Newman"], "Lin-Manuel Miranda co-wrote songs for Moana with Opetaia Foaʻi and Mark Mancina."),
   ]),
   T('seventh-seal', 'The Seventh Seal', [
     F("Who directed The Seventh Seal?", "Ingmar Bergman", ["Federico Fellini", "Akira Kurosawa", "François Truffaut"], "Ingmar Bergman directed The Seventh Seal."),
     F("Which game does the knight play with Death?", "chess", ["cards", "dice", "checkers"], "The knight in The Seventh Seal plays chess with Death."),
     F("Which country made The Seventh Seal?", "Sweden", ["Norway", "Denmark", "Finland"], "The Seventh Seal was made in Sweden."),
     F("What plague is spreading in the film?", "Black Death", ["smallpox", "cholera", "flu"], "The Black Death is spreading."),
-    F("Who played the knight?", "Max von Sydow", ["Gunnar Björnstrand", "Bibi Andersson", "Erland Josephson"], "Max von Sydow played him."),
-    F("Which comedy parodied the chess with Death scene?", "Bill & Ted", ["Monty Python", "Airplane!", "Scary Movie"], "Bill & Ted's Bogus Journey parodied it."),
+    F("Who played the knight?", "Max von Sydow", ["Gunnar Björnstrand", "Bibi Andersson", "Erland Josephson"], "Max von Sydow played the knight who challenges Death to chess in The Seventh Seal."),
+    F("Which comedy parodied the chess with Death scene?", "Bill & Ted", ["Monty Python", "Airplane!", "Scary Movie"], "Bill & Ted’s Bogus Journey parodies the chess game with Death from The Seventh Seal by having the pair challenge Death to other games."),
   ]),
   T('foley', 'Foley Sound', [
     F("What is Foley in film?", "recreated sound effects", ["lighting", "makeup", "editing"], "Foley in film is recreated sound effects."),

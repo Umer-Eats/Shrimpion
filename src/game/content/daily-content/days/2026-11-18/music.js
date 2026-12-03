@@ -7,12 +7,12 @@ export default [
     F("Which Dvořák dances were a huge hit?", "Slavonic Dances", ["Hungarian Dances", "Polish Dances", "Russian Dances"], "Antonín Dvořák’s Slavonic Dances were a hit."),
     F("Which Iowa town did Dvořák spend a summer in?", "Spillville", ["Des Moines", "Ames", "Dubuque"], "Antonín Dvořák spent a summer in Spillville."),
     F("Which hobby was Dvořák obsessed with?", "trains", ["chess", "fishing", "painting"], "Antonín Dvořák loved trains."),
-    F("Which German composer championed young Dvořák?", "Johannes Brahms", ["Richard Wagner", "Franz Liszt", "Gustav Mahler"], "Johannes Brahms helped launch him."),
+    F("Which German composer championed young Dvořák?", "Johannes Brahms", ["Richard Wagner", "Franz Liszt", "Gustav Mahler"], "German composer Johannes Brahms helped advance Antonín Dvořák’s career by recommending him to a publisher."),
   ]),
   T('coldplay', 'Coldplay', [
     F("Who is Coldplay's lead singer?", "Chris Martin", ["Thom Yorke", "Bono", "Brandon Flowers"], "Chris Martin is Coldplay's singer."),
     F("Which Coldplay song says look at the stars?", "Yellow", ["Clocks", "Fix You", "Paradise"], "Yellow says look at the stars."),
-    F("Which Coldplay song has a famous piano riff and mentions clocks?", "Clocks", ["Yellow", "Trouble", "Speed of Sound"], "Clocks has that piano riff."),
+    F("Which Coldplay song has a famous piano riff and mentions clocks?", "Clocks", ["Yellow", "Trouble", "Speed of Sound"], "The Coldplay song Clocks has that piano riff."),
     F("Which London university did Coldplay meet at?", "UCL", ["Oxford", "Cambridge", "LSE"], "Coldplay met at UCL."),
     F("Which song about a fallen king begins I used to rule the world?", "Viva la Vida", ["Paradise", "Fix You", "Magic"], "Viva la Vida opens that way."),
     F("What do fans wear that light up at Coldplay concerts?", "wristbands", ["hats", "glasses", "rings"], "Glowing wristbands light the crowd."),
@@ -30,7 +30,7 @@ export default [
     F("Which genre did Fela pioneer?", "Afrobeat", ["reggae", "highlife", "juju"], "Fela pioneered Afrobeat."),
     F("Which instrument did Fela mainly play?", "saxophone", ["guitar", "drums", "violin"], "Fela played saxophone."),
     F("What did Fela call his independent commune?", "Kalakuta Republic", ["Afrika Shrine", "Lagos Free", "Fela Land"], "Fela Kuti declared the Kalakuta Republic."),
-    F("Which drummer co-created Afrobeat with Fela?", "Tony Allen", ["Ginger Baker", "Max Roach", "Babatunde Olatunji"], "Tony Allen co-created it."),
+    F("Which drummer co-created Afrobeat with Fela?", "Tony Allen", ["Ginger Baker", "Max Roach", "Babatunde Olatunji"], "Drummer Tony Allen helped Fela Kuti develop Afrobeat."),
     F("Which Fela song mocks soldiers as zombies?", "Zombie", ["Lady", "Shakara", "Water No Get Enemy"], "Zombie mocks soldiers."),
   ]),
   T('montreux-jazz', 'Montreux Jazz Festival', [
@@ -44,7 +44,7 @@ export default [
   T('celine-dion', 'Celine Dion', [
     F("Which Canadian province is Celine Dion from?", "Quebec", ["Ontario", "Alberta", "Manitoba"], "Celine Dion is from Quebec."),
     F("Which Titanic song did Dion sing?", "My Heart Will Go On", ["Because You Loved Me", "The Power of Love", "Beauty and the Beast"], "Celine Dion sang My Heart Will Go On."),
-    F("Which contest did Dion win for Switzerland in 1988?", "Eurovision", ["Star Search", "American Idol", "The Voice"], "Celine Dion won Eurovision for Switzerland."),
+    F("Which contest did Dion win for Switzerland in 1988?", "Eurovision", ["Star Search", "American Idol", "The Voice"], "Celine Dion won Eurovision for Switzerland in 1988."),
     F("Which language did Dion first record in?", "French", ["English", "Spanish", "Italian"], "Celine Dion first recorded in French."),
     F("In which city did Dion hold a long residency?", "Las Vegas", ["Paris", "Montreal", "London"], "Celine Dion held a residency in Las Vegas."),
     F("At which 2024 Olympic opening did Dion sing from the Eiffel Tower?", "Paris 2024", ["Tokyo 2020", "London 2012", "Rio 2016"], "Celine Dion sang at Paris 2024."),

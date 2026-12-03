@@ -11,13 +11,13 @@ export default [
     F("Which Mexican cave holds giant selenite crystals?", "Naica", ["Lechuguilla", "Altamira", "Carlsbad"], "The Naica cave crystals are up to 12 meters."),
     F("Which mineral makes up most geode crystals?", "quartz", ["mica", "feldspar", "salt"], "Most are lined with quartz."),
     F("Which US state's official rock is the geode?", "Iowa", ["Utah", "Texas", "Ohio"], "Iowa named the geode its state rock."),
-    F("What is a solid geode with no hollow called?", "nodule", ["crystal", "boulder", "core"], "A filled-in geode is a nodule."),
+    F("What is a solid geode with no hollow called?", "nodule", ["crystal", "boulder", "core"], "A solid geode with no hollow is called a nodule."),
   ]),
   T('payne-gaposchkin', 'Cecilia Payne-Gaposchkin', [
     F("What did Payne-Gaposchkin show stars are mostly made of?", "hydrogen", ["iron", "carbon", "oxygen"], "Cecilia Payne-Gaposchkin showed stars are mostly hydrogen."),
     F("In which year was her famous thesis?", "1925", ["1895", "1955", "1975"], "Cecilia Payne-Gaposchkin’s thesis came out in 1925."),
     F("Which university did she complete her thesis at?", "Radcliffe", ["Oxford", "Yale", "MIT"], "Cecilia Payne-Gaposchkin earned her PhD from Radcliffe."),
-    F("Who wrongly persuaded her to doubt her result?", "Henry Norris Russell", ["Edwin Hubble", "Albert Einstein", "Harlow Shapley"], "Henry Norris Russell persuaded her."),
+    F("Who wrongly persuaded her to doubt her result?", "Henry Norris Russell", ["Edwin Hubble", "Albert Einstein", "Harlow Shapley"], "Astronomer Henry Norris Russell initially persuaded Cecilia Payne-Gaposchkin to discount her conclusion that stars consist mostly of hydrogen and helium."),
     F("Which country was Payne-Gaposchkin born in?", "England", ["USA", "Russia", "Canada"], "Cecilia Payne-Gaposchkin was born in England."),
     F("What was she the first woman to lead at Harvard?", "a department", ["the orchestra", "a sports team", "the library"], "Cecilia Payne-Gaposchkin became the first woman at Harvard to chair a department."),
   ]),
@@ -35,6 +35,6 @@ export default [
     F("Which lab found the Higgs boson in 2012?", "CERN", ["Fermilab", "NASA", "SLAC"], "CERN announced it in 2012."),
     F("Which 27-km ring confirmed Higgs's idea?", "Large Hadron Collider", ["Tevatron", "Hubble", "LIGO"], "Peter Higgs was found at the Large Hadron Collider."),
     F("Which nickname did Higgs dislike for the boson?", "God particle", ["Holy particle", "Magic bit", "Star dust"], "Peter Higgs disliked the nickname God particle."),
-    F("Which Belgian shared the 2013 Nobel with Higgs?", "François Englert", ["Robert Brout", "Georges Lemaître", "Paul Dirac"], "Higgs shared it with François Englert."),
+    F("Which Belgian shared the 2013 Nobel with Higgs?", "François Englert", ["Robert Brout", "Georges Lemaître", "Paul Dirac"], "Belgian physicist François Englert shared the 2013 Nobel Prize in Physics with Peter Higgs."),
   ]),
 ];

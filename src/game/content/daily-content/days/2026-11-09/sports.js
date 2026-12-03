@@ -29,7 +29,7 @@ export default [
     F("What is climbing short walls without ropes called?", "bouldering", ["abseiling", "rappelling", "scrambling"], "Rock Climbing short walls without ropes is called bouldering."),
     F("At which Olympics did sport climbing debut?", "Tokyo 2020", ["London 2012", "Rio 2016", "Beijing 2008"], "Sport Rock Climbing debuted at Tokyo 2020."),
     F("Which giant granite wall in Yosemite is famous with climbers?", "El Capitan", ["Half Dome", "Devils Tower", "Matterhorn"], "El Capitan is famous with climbers."),
-    F("Who climbed El Capitan without ropes in 2017?", "Alex Honnold", ["Tommy Caldwell", "Lynn Hill", "Chris Sharma"], "Alex Honnold climbed El Capitan without ropes."),
+    F("Who climbed El Capitan without ropes in 2017?", "Alex Honnold", ["Tommy Caldwell", "Lynn Hill", "Chris Sharma"], "Alex Honnold climbed El Capitan without ropes in Yosemite in 2017."),
     F("Which film shows Honnold's ropeless climb?", "Free Solo", ["The Dawn Wall", "Meru", "Touching the Void"], "Free Solo shows Honnold's climb."),
     F("What chalk powder do climbers use for grip?", "magnesium carbonate", ["talc", "salt", "flour"], "Climbers use magnesium carbonate for grip."),
   ]),

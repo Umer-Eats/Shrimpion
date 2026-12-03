@@ -20,10 +20,10 @@ export default [
     F("What is rejecting new evidence by habit now called?", "Semmelweis reflex", ["Pasteur effect", "Lister rule", "Koch shift"], "Ignaz Semmelweis is called the Semmelweis reflex."),
   ]),
   T('higgs-boson', 'The Higgs Boson', [
-    F("Which machine found the Higgs boson?", "Large Hadron Collider", ["Hubble", "ISS", "Arecibo"], "The Large Hadron Collider found it."),
+    F("Which machine found the Higgs boson?", "Large Hadron Collider", ["Hubble", "ISS", "Arecibo"], "Experiments at CERN’s Large Hadron Collider detected the Higgs boson in 2012."),
     F("In which year was the Higgs boson found?", "2012", ["1992", "2002", "2022"], "The Higgs Boson was found in 2012."),
     F("What does the Higgs field give particles?", "mass", ["color", "charge", "spin"], "The Higgs field gives particles mass."),
-    F("Which British physicist predicted the boson?", "Peter Higgs", ["Paul Dirac", "Stephen Hawking", "Roger Penrose"], "Peter Higgs predicted it."),
+    F("Which British physicist predicted the boson?", "Peter Higgs", ["Paul Dirac", "Stephen Hawking", "Roger Penrose"], "British physicist Peter Higgs was among the scientists whose work predicted the particle now called the Higgs boson."),
     F("What nickname did the Higgs boson get in the press?", "the God particle", ["the ghost particle", "the tiny dot", "the gold bit"], "The press called it the God particle."),
     F("Where is the Large Hadron Collider?", "near Geneva", ["near Paris", "near Berlin", "near London"], "The Higgs Boson lies near Geneva."),
   ]),
@@ -49,6 +49,6 @@ export default [
     F("What did Bose show plants respond to?", "stimuli", ["music only", "words", "nothing"], "Jagadish Chandra Bose showed plants respond to stimuli."),
     F("Which device did Bose invent to measure plant growth?", "crescograph", ["seismograph", "barometer", "spectrograph"], "Jagadish Chandra Bose invented the crescograph."),
     F("Which Bengali institute did Bose found?", "Bose Institute", ["Raman Institute", "Tata Institute", "IIT Bombay"], "Jagadish Chandra Bose founded the Bose Institute."),
-    F("What did Bose famously refuse to do with his inventions?", "patent them", ["sell them", "show them", "use them"], "Jagadish Chandra Bose refused to patent them."),
+    F("What did Bose famously refuse to do with his inventions?", "patent them", ["sell them", "show them", "use them"], "Jagadish Chandra Bose often shared his inventions freely and was reluctant to patent them."),
   ]),
 ];

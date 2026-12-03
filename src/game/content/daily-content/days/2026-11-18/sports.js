@@ -2,11 +2,11 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('cricket-world-cup', 'The Cricket World Cup', [
-    F("Which country won the first Cricket World Cup in 1975?", "West Indies", ["England", "Australia", "India"], "The West Indies won in 1975."),
+    F("Which country won the first Cricket World Cup in 1975?", "West Indies", ["England", "Australia", "India"], "The West Indies won the first men’s Cricket World Cup in 1975."),
     F("Which country has won the most men's Cricket World Cups?", "Australia", ["India", "England", "Pakistan"], "With six titles, Australia leads the men's record."),
     F("Which captain led India to the 1983 title?", "Kapil Dev", ["Sunil Gavaskar", "Sachin Tendulkar", "MS Dhoni"], "Kapil Dev lifted the cup in 1983."),
-    F("How was the 2019 final between England and New Zealand decided?", "boundary count", ["coin toss", "super over runs", "rain rule"], "England won on boundary count."),
-    F("Which ground hosted the 2019 final?", "Lord's", ["The Oval", "Eden Gardens", "MCG"], "The final was at Lord's."),
+    F("How was the 2019 final between England and New Zealand decided?", "boundary count", ["coin toss", "super over runs", "rain rule"], "England won the 2019 Cricket World Cup final against New Zealand on boundary count after the match and Super Over were tied."),
+    F("Which ground hosted the 2019 final?", "Lord's", ["The Oval", "Eden Gardens", "MCG"], "The 2019 Cricket World Cup final took place at Lord's in London."),
     F("How many overs does each side get in a World Cup match?", "50", ["20", "40", "unlimited"], "Each side bats 50 overs."),
   ]),
   T('viv-richards', 'Viv Richards', [
@@ -38,7 +38,7 @@ export default [
     F("How many F1 titles has Hamilton won?", "seven", ["four", "five", "six"], "Lewis Hamilton has won seven titles."),
     F("Which team did Hamilton win six titles with?", "Mercedes", ["Ferrari", "McLaren", "Red Bull"], "Lewis Hamilton won six with Mercedes."),
     F("Which team did Hamilton join in 2025?", "Ferrari", ["McLaren", "Williams", "Aston Martin"], "Lewis Hamilton joined Ferrari in 2025."),
-    F("What honor did Hamilton receive in 2021?", "knighthood", ["Oscar", "Nobel", "MBE only"], "Lewis Hamilton received a knighthood."),
+    F("What honor did Hamilton receive in 2021?", "knighthood", ["Oscar", "Nobel", "MBE only"], "Lewis Hamilton received a knighthood in 2021."),
     F("Which pet bulldog often travels with Hamilton?", "Roscoe", ["Rex", "Buster", "Max"], "Lewis Hamilton’s bulldog is Roscoe."),
   ]),
   T('shot-discus', 'Shot Put and Discus', [
@@ -53,7 +53,7 @@ export default [
     F("Which shape is an Aussie Rules field?", "oval", ["rectangle", "circle", "square"], "Australian Rules Football is played on an oval."),
     F("How many players per side are on the field?", "18", ["11", "13", "15"], "Each side fields 18 players."),
     F("Which city is the heartland of Aussie Rules?", "Melbourne", ["Sydney", "Brisbane", "Perth"], "Melbourne is its heartland."),
-    F("What is a spectacular leap onto others to catch called?", "a speccy", ["a smother", "a handball", "a behind"], "A high leaping catch is a speccy."),
+    F("What is a spectacular leap onto others to catch called?", "a speccy", ["a smother", "a handball", "a behind"], "A spectacular leap onto others to catch is called a speccy."),
     F("How many points is a goal worth?", "six", ["one", "three", "seven"], "A goal is worth six points."),
     F("What is the biggest match of the season called?", "AFL Grand Final", ["Super Bowl", "State of Origin", "Big Bash"], "The season ends with the AFL Grand Final."),
   ]),

@@ -207,7 +207,7 @@ export default [
     F('Which Russian city is famous for making samovars?', 'Tula', ['Omsk', 'Kazan', 'Murmansk'],
       'The city of Tula is famous for making samovars.'),
     F('What is the strong tea concentrate kept in a teapot on top of a samovar called?', 'zavarka', ['kvass', 'borscht', 'kasha'],
-      'The strong tea concentrate kept on top of a samovar is called zavarka.'),
+      "The strong tea concentrate kept in a teapot on top of a samovar is called zavarka."),
     F('What is the metal holder for a Russian tea glass called?', 'podstakannik', ['matryoshka', 'balalaika', 'babushka'],
       'Russian tea glasses sit in metal holders called podstakanniks.'),
     F('Russian Caravan tea is named after camel trains that carried tea from where?', 'China', ['India', 'Persia', 'Turkey'],

@@ -12,7 +12,7 @@ export default [
   T('isao-takahata', 'Isao Takahata', [
     F("Which Japanese studio did Isao Takahata co-found?", "Studio Ghibli", ["Toei", "Madhouse", "Pixar"], "Isao Takahata co-founded Studio Ghibli."),
     F("Which Takahata film follows two orphans in wartime Japan?", "Grave of the Fireflies", ["Spirited Away", "Only Yesterday", "Pom Poko"], "Grave of the Fireflies follows two orphans."),
-    F("Which Takahata film is about shape-shifting raccoon dogs?", "Pom Poko", ["Porco Rosso", "Ponyo", "Totoro"], "Pom Poko is about raccoon dogs, tanuki."),
+    F("Which Takahata film is about shape-shifting raccoon dogs?", "Pom Poko", ["Porco Rosso", "Ponyo", "Totoro"], "Isao Takahata’s film Pom Poko is about raccoon dogs, tanuki."),
     F("Which Takahata film retells a bamboo cutter's tale?", "Princess Kaguya", ["Princess Mononoke", "Arrietty", "Kiki"], "The Tale of the Princess Kaguya retells the bamboo cutter's tale."),
     F("Which Ghibli co-founder was Takahata's longtime partner?", "Hayao Miyazaki", ["Mamoru Hosoda", "Makoto Shinkai", "Satoshi Kon"], "Hayao Miyazaki was his longtime partner."),
     F("Which TV anime about an Alpine girl did Takahata direct?", "Heidi", ["Anne", "Candy", "Lulu"], "Isao Takahata directed Heidi, Girl of the Alps."),
@@ -27,9 +27,9 @@ export default [
   ]),
   T('mad-max', 'Mad Max', [
     F("In which country were the Mad Max films made?", "Australia", ["USA", "New Zealand", "South Africa"], "The Mad Max films were made in Australia."),
-    F("Who directed the Mad Max films?", "George Miller", ["Peter Weir", "Baz Luhrmann", "Phillip Noyce"], "George Miller directed them."),
+    F("Who directed the Mad Max films?", "George Miller", ["Peter Weir", "Baz Luhrmann", "Phillip Noyce"], "George Miller directed the Mad Max films."),
     F("Which actor first played Max?", "Mel Gibson", ["Tom Hardy", "Hugh Jackman", "Russell Crowe"], "Mel Gibson first played Max."),
-    F("Which 2015 Mad Max film won six Oscars?", "Fury Road", ["Beyond Thunderdome", "The Road Warrior", "Furiosa"], "Fury Road won six Oscars."),
+    F("Which 2015 Mad Max film won six Oscars?", "Fury Road", ["Beyond Thunderdome", "The Road Warrior", "Furiosa"], "Mad Max: Fury Road, released in 2015, won six Oscars."),
     F("Who played Furiosa in Fury Road?", "Charlize Theron", ["Anya Taylor-Joy", "Tina Turner", "Emily Blunt"], "Charlize Theron played Furiosa in Fury Road."),
     F("What is the arena where two men enter and one man leaves?", "Thunderdome", ["Colosseum", "Bartertown", "Gastown"], "Two men enter, one man leaves the Thunderdome."),
   ]),
@@ -45,7 +45,7 @@ export default [
     F("Who directed Seven Samurai?", "Akira Kurosawa", ["Yasujirō Ozu", "Kenji Mizoguchi", "Takeshi Kitano"], "Akira Kurosawa directed Seven Samurai."),
     F("Why do the villagers hire samurai?", "to fight bandits", ["to build a castle", "to farm", "to find gold"], "Seven Samurai hire samurai to fight bandits."),
     F("In which year was Seven Samurai released?", "1954", ["1934", "1964", "1984"], "Seven Samurai was released in 1954."),
-    F("Which Western remade Seven Samurai?", "The Magnificent Seven", ["The Wild Bunch", "Shane", "Rio Bravo"], "The Magnificent Seven remade it."),
+    F("Which Western remade Seven Samurai?", "The Magnificent Seven", ["The Wild Bunch", "Shane", "Rio Bravo"], "The Western The Magnificent Seven remade Akira Kurosawa’s Seven Samurai in a frontier setting."),
     F("Which actor played the wild Kikuchiyo?", "Toshiro Mifune", ["Takashi Shimura", "Ken Watanabe", "Tatsuya Nakadai"], "Toshiro Mifune played the wild Kikuchiyo."),
     F("What crop do the bandits plan to steal?", "rice", ["wheat", "tea", "silk"], "The bandits plan to steal the rice harvest."),
   ]),
@@ -54,7 +54,7 @@ export default [
     F("Which country's films did the Hays Code govern?", "United States", ["Britain", "France", "India"], "The Hays Code governed films in the United States."),
     F("Who was the Hays Code named after?", "Will Hays", ["Howard Hughes", "Walt Disney", "Louis B. Mayer"], "The Hays Code was named after Will Hays."),
     F("From roughly what year was the code strictly enforced?", "1934", ["1914", "1954", "1974"], "Strict enforcement began in 1934."),
-    F("What replaced the Hays Code in 1968?", "a ratings system", ["a ban", "nothing", "a tax"], "In 1968 a ratings system replaced it."),
+    F("What replaced the Hays Code in 1968?", "a ratings system", ["a ban", "nothing", "a tax"], "In 1968, a ratings system replaced the Hays Code rules for US films."),
     F("What is the short era before strict enforcement called?", "Pre-Code", ["Silent Era", "New Hollywood", "Golden Age"], "The short era before strict enforcement is called Pre-Code."),
   ]),
 ];

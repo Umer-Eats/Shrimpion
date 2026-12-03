@@ -15,7 +15,7 @@ export default [
     F("What are tardigrades also called?", "water bears", ["sea monkeys", "moss piglets only", "sand fleas"], "Tardigrades are also called water bears."),
     F("About how big are tardigrades?", "under 1 mm", ["1 cm", "1 m", "10 cm"], "Tardigrades are under 1 mm long."),
     F("Where have tardigrades survived for days?", "outer space", ["the Sun", "lava", "a black hole"], "Tardigrades have survived in outer space."),
-    F("What is a creature that thrives in extreme conditions called?", "extremophile", ["omnivore", "parasite", "endotherm"], "A creature thriving in extremes is an extremophile."),
+    F("What is a creature that thrives in extreme conditions called?", "extremophile", ["omnivore", "parasite", "endotherm"], "A creature that thrives in extreme environmental conditions is known as an extremophile."),
     F("What is the dried-out survival state of tardigrades called?", "tun", ["cyst", "spore", "egg"], "Tardigrades curl into a dried-out tun."),
     F("Which hot springs park gave a key enzyme for DNA tests?", "Yellowstone", ["Rotorua", "Iceland", "Kamchatka"], "Microbes from Yellowstone gave an enzyme used in DNA tests."),
   ]),
@@ -44,7 +44,7 @@ export default [
     F("What bumps on legume roots hold the bacteria?", "nodules", ["tubers", "bulbs", "spores"], "The bacteria live in root nodules."),
   ]),
   T('lord-kelvin', 'Lord Kelvin', [
-    F("What temperature scale is named after Lord Kelvin?", "Kelvin", ["Celsius", "Fahrenheit", "Rankine"], "The Lord Kelvin scale is named after him."),
+    F("What temperature scale is named after Lord Kelvin?", "Kelvin", ["Celsius", "Fahrenheit", "Rankine"], "The absolute temperature scale is named for the physicist Lord Kelvin."),
     F("Where does the Kelvin scale start?", "absolute zero", ["freezing water", "boiling water", "room temperature"], "Zero on the Lord Kelvin scale is absolute zero."),
     F("What was Lord Kelvin's real name?", "William Thomson", ["William Kelvin", "James Watt", "John Kelvin"], "Lord Kelvin's real name was William Thomson."),
     F("Which country was Lord Kelvin from?", "Britain", ["France", "Germany", "USA"], "Lord Kelvin was from Britain."),

@@ -9,7 +9,7 @@ export default [
     F("Which liquid metal filled early barometers?", "mercury", ["water", "oil", "lead"], "The Barometer were filled with mercury."),
     F("What does falling pressure usually signal?", "stormy weather", ["sunshine", "snow only", "nothing"], "Falling pressure warns of stormy weather."),
     F("Which scientist carried a barometer up a mountain to prove air thins?", "Blaise Pascal", ["Robert Boyle", "Isaac Newton", "René Descartes"], "Blaise Pascal had one carried up a peak."),
-    F("What is a barometer without liquid called?", "aneroid", ["digital", "mercury", "hydrometer"], "A liquid-free one is aneroid."),
+    F("What is a barometer without liquid called?", "aneroid", ["digital", "mercury", "hydrometer"], "A barometer without liquid is called aneroid."),
   ]),
   T('tu-youyou', 'Tu Youyou', [
     F("Which country is Tu Youyou from?", "China", ["Japan", "Vietnam", "Korea"], "Tu Youyou is from China."),
@@ -29,10 +29,10 @@ export default [
   ]),
   T('optical-illusions', 'Optical Illusions', [
     F("Which illusion has two lines that look unequal due to arrow ends?", "Müller-Lyer", ["Ponzo", "Ebbinghaus", "Zöllner"], "The Müller-Lyer uses arrow ends."),
-    F("Which 2015 viral photo was blue-black or white-gold?", "the dress", ["the shoe", "the hat", "the scarf"], "The viral photo was the dress."),
-    F("Which drawing is both a vase and two faces?", "Rubin's vase", ["Penrose triangle", "Necker cube", "Kanizsa square"], "Rubin's vase flips between them."),
+    F("Which 2015 viral photo was blue-black or white-gold?", "the dress", ["the shoe", "the hat", "the scarf"], "In 2015, the dress in a viral photograph looked blue and black to some viewers and white and gold to others."),
+    F("Which drawing is both a vase and two faces?", "Rubin's vase", ["Penrose triangle", "Necker cube", "Kanizsa square"], "Rubin's vase is an optical illusion that can be seen as either a vase or two faces in profile."),
     F("Which impossible shape cannot exist in 3D?", "Penrose triangle", ["cube", "pyramid", "cone"], "The Penrose triangle is impossible."),
-    F("Which Dutch artist drew impossible staircases?", "M. C. Escher", ["Rembrandt", "Vermeer", "Mondrian"], "M. C. Escher drew them."),
+    F("Which Dutch artist drew impossible staircases?", "M. C. Escher", ["Rembrandt", "Vermeer", "Mondrian"], "Dutch artist M. C. Escher drew impossible staircases, including a loop in Ascending and Descending."),
     F("Why does the Moon look bigger near the horizon?", "a brain illusion", ["it is closer", "air magnifies", "it grows"], "The Moon illusion is a brain illusion."),
   ]),
   T('carbon', 'Carbon', [
@@ -41,12 +41,12 @@ export default [
     F("Which carbon form is one atom thick?", "graphene", ["graphite", "fullerene", "charcoal"], "A single layer is graphene."),
     F("Which carbon ball molecule is named after an architect?", "buckminsterfullerene", ["graphene", "nanotube", "diamondoid"], "The buckyball is buckminsterfullerene."),
     F("Which carbon isotope helps date ancient remains?", "carbon-14", ["carbon-12", "carbon-13", "carbon-16"], "Archaeologists date with carbon-14."),
-    F("What is the chemistry of carbon compounds called?", "organic chemistry", ["inorganic chemistry", "physics", "geology"], "Carbon compounds are organic chemistry."),
+    F("What is the chemistry of carbon compounds called?", "organic chemistry", ["inorganic chemistry", "physics", "geology"], "The chemistry of carbon compounds is called organic chemistry."),
   ]),
   T('shen-kuo', 'Shen Kuo', [
     F("Which country was Shen Kuo from?", "China", ["Japan", "Korea", "Persia"], "Shen Kuo was from China."),
     F("Which dynasty did Shen Kuo serve?", "Song", ["Tang", "Han", "Ming"], "Shen Kuo served the Song dynasty."),
-    F("Which navigation device did he first describe clearly?", "magnetic compass", ["astrolabe", "sextant", "telescope"], "Shen Kuo described the magnetic compass."),
+    F("Which navigation device did he first describe clearly?", "magnetic compass", ["astrolabe", "sextant", "telescope"], "Chinese scholar Shen Kuo gave an early detailed description of the magnetic compass and its use for navigation."),
     F("What did Shen Kuo discover about compass needles?", "magnetic declination", ["gravity", "electricity", "light speed"], "Shen Kuo noticed magnetic declination."),
     F("What was his famous book of notes called?", "Dream Pool Essays", ["Book of Odes", "Analects", "Art of War"], "Shen Kuo wrote the Dream Pool Essays."),
     F("Which printing method did Shen Kuo record Bi Sheng inventing?", "movable type", ["woodblock", "lithography", "screen print"], "Shen Kuo recorded movable type."),

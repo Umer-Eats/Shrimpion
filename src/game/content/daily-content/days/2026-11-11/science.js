@@ -8,7 +8,7 @@ export default [
     F("About how long does moonlight take to reach Earth?", "about 1 second", ["8 minutes", "1 hour", "1 day"], "Moonlight reaches Earth in about 1 second."),
     F("What letter stands for the speed of light in E = mc²?", "c", ["e", "m", "s"], "Einstein used the letter c for light's speed."),
     F("What is the distance light travels in a year called?", "light-year", ["parsec", "astronomical unit", "light-mile"], "The distance light travels in a year is a light-year."),
-    F("Which Danish astronomer first measured light's speed using Jupiter's moons?", "Ole Rømer", ["Tycho Brahe", "Niels Bohr", "Hans Ørsted"], "Ole Rømer measured it using Jupiter's moons."),
+    F("Which Danish astronomer first measured light's speed using Jupiter's moons?", "Ole Rømer", ["Tycho Brahe", "Niels Bohr", "Hans Ørsted"], "Danish astronomer Ole Rømer made the first quantitative estimate of light’s speed by timing eclipses of Jupiter’s moon Io."),
     F("Can anything with mass travel at the speed of light?", "no", ["yes", "only electrons", "only in space"], "Nothing with mass can reach it, so the answer is no."),
   ]),
   T('dolly-the-sheep', 'Dolly the Sheep', [
@@ -45,9 +45,9 @@ export default [
   ]),
   T('hertz', 'Heinrich Hertz', [
     F("Which country was Heinrich Hertz from?", "Germany", ["Austria", "France", "Denmark"], "Heinrich Hertz was from Germany."),
-    F("What did Hertz prove existed in 1887?", "radio waves", ["X-rays", "atoms", "electrons"], "Heinrich Hertz proved radio waves existed."),
+    F("What did Hertz prove existed in 1887?", "radio waves", ["X-rays", "atoms", "electrons"], "In 1887, Heinrich Hertz experimentally demonstrated that radio waves exist."),
     F("What unit is named after Hertz?", "frequency", ["power", "force", "energy"], "The Heinrich Hertz is the unit of frequency."),
-    F("What does one hertz mean?", "one cycle per second", ["one meter", "one volt", "one watt"], "One Heinrich Hertz means one cycle per second."),
+    F("What does one hertz mean?", "one cycle per second", ["one meter", "one volt", "one watt"], "One hertz means one cycle per second."),
     F("What did Hertz say his discovery was useful for?", "nothing", ["radio", "TV", "phones"], "Hertz said it was of no use, really, nothing."),
     F("Which effect where light knocks out electrons did Hertz notice?", "photoelectric effect", ["Doppler effect", "greenhouse effect", "Hall effect"], "Heinrich Hertz first noticed the photoelectric effect."),
   ]),

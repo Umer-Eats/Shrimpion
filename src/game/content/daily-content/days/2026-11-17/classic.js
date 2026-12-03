@@ -44,7 +44,7 @@ export default [
   T('chinese-zodiac', 'The Chinese Zodiac', [
     F("How many animals are in the Chinese zodiac?", "12", ["10", "8", "13"], "The Chinese zodiac has 12 animals."),
     F("Which animal comes first in the zodiac?", "Rat", ["Ox", "Dragon", "Tiger"], "The Rat comes first."),
-    F("In the legend, how did the first animal win the race?", "riding on the Ox", ["flying", "swimming fastest", "cheating at cards"], "The Chinese Zodiac won by riding on the Ox and jumping ahead."),
+    F("In the legend, how did the first animal win the race?", "riding on the Ox", ["flying", "swimming fastest", "cheating at cards"], "In the Chinese zodiac’s race legend, the Rat finished first by riding on the Ox and jumping ahead at the finish."),
     F("Which mythical creature is in the zodiac?", "Dragon", ["Phoenix", "Unicorn", "Qilin"], "The Dragon is the only mythical animal."),
     F("Which animal ends the zodiac cycle?", "Pig", ["Dog", "Rooster", "Goat"], "The cycle ends with the Pig."),
     F("Which festival begins each new zodiac year?", "Lunar New Year", ["Mid-Autumn", "Qingming", "Dragon Boat"], "Each new year starts at Lunar New Year."),

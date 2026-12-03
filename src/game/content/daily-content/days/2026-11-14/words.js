@@ -34,7 +34,7 @@ export default [
     F("What were many Ogham letters named after?", "trees", ["animals", "stars", "rivers"], "Many letters were named after trees."),
   ]),
   T('back-formations', 'Back-Formations', [
-    F("What is a word made by removing a supposed affix called?", "back-formation", ["acronym", "loanword", "blend"], "Such a word is a back-formation."),
+    F("What is a word made by removing a supposed affix called?", "back-formation", ["acronym", "loanword", "blend"], "A word made by removing a supposed affix is called a back-formation."),
     F("Which noun gave English the verb edit?", "editor", ["edition", "editorial", "edict"], "The verb edit came from editor."),
     F("Which verb was formed from burglar?", "burgle", ["burglary", "burger", "burgh"], "The verb burgle came from burglar."),
     F("Which verb was formed from television?", "televise", ["telecast", "telephone", "telegraph"], "The verb televise came from television."),
@@ -46,7 +46,7 @@ export default [
     F("What do Britons call American french fries?", "chips", ["crisps", "wedges", "sticks"], "In Britain they are chips."),
     F("What do Americans call British crisps?", "potato chips", ["fries", "crackers", "wafers"], "Americans call them potato chips."),
     F("What do Britons call an American apartment?", "flat", ["house", "lodge", "suite"], "In Britain an apartment is a flat."),
-    F("Who wrote an 1828 dictionary with American spellings like color?", "Noah Webster", ["Samuel Johnson", "Daniel Webster", "Benjamin Franklin"], "Noah Webster introduced spellings like color."),
+    F("Who wrote an 1828 dictionary with American spellings like color?", "Noah Webster", ["Samuel Johnson", "Daniel Webster", "Benjamin Franklin"], "Noah Webster used American spellings such as color in his 1828 dictionary."),
     F("What do Britons call the American trunk of a car?", "boot", ["bonnet", "hood", "dash"], "In Britain the trunk is the boot."),
   ]),
   T('food-words', 'Food Words', [

@@ -10,9 +10,9 @@ export default [
     F("Which famous match cut jumps from a lit match to a desert sunrise?", "the match cut", ["the dolly zoom", "the jump cut", "the iris"], "Lean's famous edit, the match cut, jumps from a burning match to a desert sunrise."),
   ]),
   T('tim-burton', 'Tim Burton', [
-    F("Which Tim Burton film features a man with scissors for hands?", "Edward Scissorhands", ["Beetlejuice", "Ed Wood", "Big Fish"], "Edward Scissorhands features a man with scissors for hands."),
+    F("Which Tim Burton film features a man with scissors for hands?", "Edward Scissorhands", ["Beetlejuice", "Ed Wood", "Big Fish"], "The Tim Burton film Edward Scissorhands features a man with scissors for hands."),
     F("Which actor has starred in many Burton films?", "Johnny Depp", ["Tom Hanks", "Brad Pitt", "Jim Carrey"], "Johnny Depp has starred in many Tim Burton films."),
-    F("Which ghost, whose name is said three times, starred in a 1988 Burton film?", "Beetlejuice", ["Casper", "Slimer", "Freddy"], "Say Beetlejuice three times and he appears."),
+    F("Which ghost, whose name is said three times, starred in a 1988 Burton film?", "Beetlejuice", ["Casper", "Slimer", "Freddy"], "In Tim Burton’s 1988 film, saying the ghost’s name Beetlejuice three times summons him."),
     F("Which studio did Burton work at as a young animator?", "Disney", ["Pixar", "DreamWorks", "Warner Bros."], "Burton started as an animator at Disney."),
     F("Which 2024 sequel brought back Michael Keaton's ghost?", "Beetlejuice Beetlejuice", ["Beetlejuice 2", "Beetlejuice Returns", "Beetlejuice Forever"], "Beetlejuice Beetlejuice brought Keaton's ghost back in 2024."),
     F("Which film is a biopic of the 'worst director ever'?", "Ed Wood", ["Big Eyes", "Dark Shadows", "Mars Attacks!"], "Burton's Ed Wood is a fond biopic of the 'worst director ever'."),
@@ -28,7 +28,7 @@ export default [
   T('rocky', 'Rocky', [
     F("Who wrote and starred in Rocky?", "Sylvester Stallone", ["Arnold Schwarzenegger", "Robert De Niro", "Al Pacino"], "Sylvester Stallone wrote and starred in Rocky."),
     F("In which city is Rocky set?", "Philadelphia", ["New York", "Boston", "Chicago"], "Rocky is set in Philadelphia."),
-    F("Which champion does Rocky fight in the first film?", "Apollo Creed", ["Clubber Lang", "Ivan Drago", "Mason Dixon"], "Rocky fights the champion Apollo Creed."),
+    F("Which champion does Rocky fight in the first film?", "Apollo Creed", ["Clubber Lang", "Ivan Drago", "Mason Dixon"], "In the first Rocky film, boxer Rocky Balboa fights heavyweight champion Apollo Creed."),
     F("What are the museum steps Rocky runs up now nicknamed?", "the Rocky Steps", ["the Stallone Stairs", "the Champion Climb", "the Balboa Stairs"], "The Philadelphia Museum of Art's steps are now called the Rocky Steps."),
     F("Which Soviet boxer does Rocky fight in Rocky IV?", "Ivan Drago", ["Apollo Creed", "Tommy Gunn", "Clubber Lang"], "In Rocky IV, Rocky fights the Soviet boxer Ivan Drago."),
     F("What does Rocky punch while training in a meat locker?", "sides of beef", ["sandbags", "ice blocks", "tires"], "Rocky trains by punching sides of beef in a meat locker."),
@@ -38,7 +38,7 @@ export default [
     F("What is Superman's home planet?", "Krypton", ["Mars", "Vulcan", "Oa"], "Superman comes from the planet Krypton."),
     F("Which actor starred as Superman in 1978?", "Christopher Reeve", ["Henry Cavill", "Brandon Routh", "Dean Cain"], "Christopher Reeve starred as Superman in 1978."),
     F("What substance weakens Superman?", "kryptonite", ["vibranium", "adamantium", "unobtanium"], "Green kryptonite, from his home planet, weakens Superman."),
-    F("The 1978 film's tagline said you'll believe what?", "a man can fly", ["a hero is real", "in miracles", "in heroes"], "The tagline promised You'll believe a man can fly."),
+    F("The 1978 film's tagline said you'll believe what?", "a man can fly", ["a hero is real", "in miracles", "in heroes"], "The tagline of the 1978 film Superman promised viewers they would believe a man can fly."),
     F("For which newspaper does Clark Kent work?", "Daily Planet", ["Daily Bugle", "Gotham Gazette", "Metropolis Times"], "Clark Kent works at the Daily Planet."),
   ]),
   T('metropolis', 'Metropolis', [
@@ -55,6 +55,6 @@ export default [
     F("What does Palme d'Or mean?", "Golden Palm", ["Golden Hand", "Golden Star", "Golden Lion"], "Palme d'Or means Golden Palm."),
     F("On which sea coast is Cannes?", "Mediterranean", ["Atlantic", "North Sea", "Adriatic"], "Cannes lies on the Mediterranean coast."),
     F("What color is the famous carpet on the festival steps?", "red", ["blue", "gold", "green"], "Stars climb the red carpet up the festival steps."),
-    F("Which film won the first Palme d'Or for a South Korean director in 2019?", "Parasite", ["Oldboy", "Burning", "The Handmaiden"], "Bong Joon Ho's Parasite won the Palme d'Or in 2019."),
+    F("Which film won the first Palme d'Or for a South Korean director in 2019?", "Parasite", ["Oldboy", "Burning", "The Handmaiden"], "Bong Joon Ho became the first South Korean director to win the Palme d’Or when Parasite won at Cannes in 2019."),
   ]),
 ];

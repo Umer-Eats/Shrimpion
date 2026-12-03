@@ -7,7 +7,7 @@ export default [
     F("Which big cat is easiest to spot in the Pantanal?", "jaguar", ["puma", "ocelot", "lion"], "The Pantanal is the best place to spot a jaguar."),
     F("Which giant rodent lives in the Pantanal?", "capybara", ["beaver", "porcupine", "agouti"], "The capybara, a giant rodent, lives in the Pantanal wetlands."),
     F("Which big blue parrot lives in the Pantanal?", "hyacinth macaw", ["scarlet macaw", "kea", "cockatoo"], "The hyacinth macaw, a large blue parrot, lives in the Pantanal wetlands."),
-    F("What floods the Pantanal each year?", "the rainy season", ["the ocean", "glacier melt", "dam releases"], "Each year, the rainy season floods it."),
+    F("What floods the Pantanal each year?", "the rainy season", ["the ocean", "glacier melt", "dam releases"], "Each year the rainy season floods much of the Pantanal, a vast South American wetland."),
   ]),
   T('po', 'The Po', [
     F("Which country does the Po flow through?", "Italy", ["France", "Spain", "Austria"], "The Po flows through Italy."),
@@ -28,18 +28,18 @@ export default [
   T('carpathians', 'The Carpathians', [
     F("Which country holds the largest share of the Carpathians?", "Romania", ["Poland", "Ukraine", "Slovakia"], "Romania holds the largest share."),
     F("What shape do the Carpathians form?", "an arc", ["a straight line", "a circle", "a square"], "The Carpathians form an arc."),
-    F("Which region inside the arc is famous for Dracula?", "Transylvania", ["Moldova", "Wallachia", "Bukovina"], "Transylvania lies inside it."),
+    F("Which region inside the arc is famous for Dracula?", "Transylvania", ["Moldova", "Wallachia", "Bukovina"], "Transylvania lies within the arc of the Carpathians and is famously associated with the fictional Count Dracula."),
     F("Which big predators are common in the Carpathians?", "brown bears", ["polar bears", "tigers", "lions"], "Many brown bears roam the Carpathian Mountains, where they are among the largest predators."),
     F("Which castle is marketed as Dracula's Castle?", "Bran Castle", ["Peleș Castle", "Corvin Castle", "Poenari"], "Bran Castle is marketed that way."),
-    F("Which famous road crosses the Romanian Carpathians?", "Transfăgărășan", ["Stelvio", "Route 66", "Atlantic Road"], "The Transfăgărășan crosses them."),
+    F("Which famous road crosses the Romanian Carpathians?", "Transfăgărășan", ["Stelvio", "Route 66", "Atlantic Road"], "The Transfăgărășan highway crosses the southern Carpathians in Romania."),
   ]),
   T('hokkaido', 'Hokkaido', [
     F("Which country is Hokkaido part of?", "Japan", ["Russia", "Korea", "China"], "Hokkaido is part of Japan."),
     F("What is Hokkaido's rank among Japan's main islands by size?", "second", ["largest", "smallest", "third"], "Hokkaido is Japan's second largest."),
-    F("Which city hosts the Snow Festival?", "Sapporo", ["Tokyo", "Osaka", "Kyoto"], "Sapporo hosts it."),
+    F("Which city hosts the Snow Festival?", "Sapporo", ["Tokyo", "Osaka", "Kyoto"], "The Japanese city of Sapporo hosts an annual Snow Festival on the island of Hokkaido."),
     F("Which Indigenous people live in Hokkaido?", "Ainu", ["Maori", "Inuit", "Sami"], "Hokkaido is one of the homelands of the Indigenous Ainu people."),
     F("Which purple flower fills Furano's fields?", "lavender", ["violet", "lilac", "iris"], "Furano is famous for lavender."),
-    F("Which tunnel links Hokkaido to Honshu?", "Seikan Tunnel", ["Channel Tunnel", "Gotthard Tunnel", "Kanmon Tunnel"], "The Seikan Tunnel links them."),
+    F("Which tunnel links Hokkaido to Honshu?", "Seikan Tunnel", ["Channel Tunnel", "Gotthard Tunnel", "Kanmon Tunnel"], "The Seikan Tunnel carries trains between Hokkaido and Honshu in Japan."),
   ]),
   T('gulf-of-aden', 'The Gulf of Aden', [
     F("Which sea does the Gulf of Aden link to the Arabian Sea?", "Red Sea", ["Black Sea", "Dead Sea", "Caspian"], "The Gulf of Aden links to the Red Sea."),
@@ -53,8 +53,8 @@ export default [
     F("Which two countries share the longest border?", "Canada and USA", ["Russia and China", "Chile and Argentina", "India and China"], "The longest is Canada and USA."),
     F("Which country borders the most countries, tied with Russia?", "China", ["Brazil", "Germany", "India"], "China and Russia each have 14 neighbors."),
     F("Which border crossing has a ceremony of high kicks?", "Wagah", ["Panmunjom", "Checkpoint Charlie", "Tijuana"], "Soldiers high-kick at Wagah."),
-    F("Which town has a border running through a library?", "Derby Line", ["Baarle", "Basel", "Gorizia"], "Derby Line's library straddles it."),
-    F("Which Belgian-Dutch town has borders through houses?", "Baarle", ["Bruges", "Maastricht", "Ghent"], "Baarle has borders through houses."),
+    F("Which town has a border running through a library?", "Derby Line", ["Baarle", "Basel", "Gorizia"], "The library in Derby Line straddles the border between Vermont and Québec."),
+    F("Which Belgian-Dutch town has borders through houses?", "Baarle", ["Bruges", "Maastricht", "Ghent"], "The Belgian-Dutch town Baarle has borders through houses."),
     F("Which country is a doubly landlocked nation in Europe?", "Liechtenstein", ["Andorra", "Austria", "Luxembourg"], "Liechtenstein is doubly landlocked."),
   ]),
 ];

@@ -2,7 +2,7 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('ben-hur', 'Ben-Hur', [
-    F("Which actor starred as Ben-Hur in 1959?", "Charlton Heston", ["Kirk Douglas", "Burt Lancaster", "Yul Brynner"], "Charlton Heston starred as Judah Ben-Hur."),
+    F("Which actor starred as Ben-Hur in 1959?", "Charlton Heston", ["Kirk Douglas", "Burt Lancaster", "Yul Brynner"], "Charlton Heston starred as Judah Ben-Hur in the 1959 film."),
     F("What famous race is the highlight of Ben-Hur?", "chariot race", ["horse race", "foot race", "boat race"], "The chariot race is the film's famous highlight."),
     F("How many Oscars did Ben-Hur win?", "11", ["5", "8", "14"], "Ben-Hur won 11 Oscars, a record later tied."),
     F("In which empire is Ben-Hur set?", "Roman Empire", ["Greek Empire", "Persian Empire", "Ottoman Empire"], "Ben-Hur takes place in the Roman Empire."),

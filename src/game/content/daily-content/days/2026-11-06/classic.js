@@ -43,7 +43,7 @@ export default [
   ]),
   T('pizza', 'Pizza', [
     F("In which country did modern pizza originate?", "Italy", ["Greece", "USA", "France"], "Modern pizza originated in Italy."),
-    F("Which Italian city is the home of pizza?", "Naples", ["Rome", "Milan", "Venice"], "Naples is the home of pizza."),
+    F("Which Italian city is the home of pizza?", "Naples", ["Rome", "Milan", "Venice"], "The Italian city Naples is the home of pizza."),
     F("Which pizza has tomato, mozzarella and basil, like the Italian flag?", "Margherita", ["Marinara", "Capricciosa", "Quattro Formaggi"], "The Margherita has tomato, mozzarella and basil, like the Italian flag."),
     F("Which queen is the Margherita pizza said to be named after?", "Queen Margherita", ["Queen Victoria", "Queen Isabella", "Queen Elena"], "Legend says the pie honored Queen Margherita in 1889."),
     F("Which US city is famous for deep-dish pizza?", "Chicago", ["New York", "Detroit", "Boston"], "Chicago is famous for deep-dish pizza."),

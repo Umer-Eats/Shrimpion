@@ -12,7 +12,7 @@ export default [
     F("Which Frenchman added Aladdin to the collection?", "Antoine Galland", ["Victor Hugo", "Jules Verne", "Voltaire"], "Antoine Galland added Aladdin in his translation."),
   ]),
   T('beat-generation', 'The Beat Generation', [
-    F("Which Beat novel is about road trips across America?", "On the Road", ["Howl", "Naked Lunch", "The Dharma Bums"], "On the Road is about road trips."),
+    F("Which Beat novel is about road trips across America?", "On the Road", ["Howl", "Naked Lunch", "The Dharma Bums"], "The Beat novel On the Road is about road trips."),
     F("Who wrote On the Road?", "Jack Kerouac", ["Allen Ginsberg", "William S. Burroughs", "Neal Cassady"], "Jack Kerouac wrote On the Road."),
     F("Which Beat poem begins I saw the best minds of my generation?", "Howl", ["Kaddish", "America", "Sunflower Sutra"], "Howl begins I saw the best minds of my generation."),
     F("Who wrote Howl?", "Allen Ginsberg", ["Jack Kerouac", "Gregory Corso", "Lawrence Ferlinghetti"], "Allen Ginsberg wrote Howl."),
@@ -32,7 +32,7 @@ export default [
     F("Which poem describes a ruined statue of a king of kings?", "Ozymandias", ["To a Skylark", "Mont Blanc", "Adonais"], "Ozymandias describes a ruined statue."),
     F("Which famous novelist was Shelley's wife?", "Mary Shelley", ["Jane Austen", "Emily Brontë", "George Eliot"], "Mary Shelley was his wife."),
     F("Which wind did Shelley write an ode to?", "the West Wind", ["the North Wind", "the East Wind", "the Sea Breeze"], "Percy Bysshe Shelley wrote Ode to the West Wind."),
-    F("How did Shelley die in 1822?", "drowned", ["in a duel", "of fever", "in a fall"], "Percy Bysshe Shelley drowned in a boating accident."),
+    F("How did Shelley die in 1822?", "drowned", ["in a duel", "of fever", "in a fall"], "Percy Bysshe Shelley drowned in a boating accident in 1822."),
     F("Which poet friend attended Shelley's beach cremation?", "Lord Byron", ["John Keats", "William Wordsworth", "Robert Southey"], "Lord Byron attended his cremation."),
   ]),
   T('war-of-the-worlds', 'The War of the Worlds', [

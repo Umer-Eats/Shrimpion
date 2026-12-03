@@ -5,7 +5,7 @@ export default [
     F("Which country was Gustav Mahler mostly based in?", "Austria", ["Italy", "Russia", "France"], "Gustav Mahler mostly based was in Austria."),
     F("Which kind of works is Mahler best known for?", "symphonies", ["operas", "ballets", "piano solos"], "Mahler is best known for his symphonies."),
     F("Which Mahler symphony is called the Symphony of a Thousand?", "Eighth", ["First", "Fifth", "Ninth"], "Gustav Mahler’s Eighth is called the Symphony of a Thousand."),
-    F("Which film used Mahler's Adagietto from his Fifth?", "Death in Venice", ["Amadeus", "Fantasia", "Platoon"], "Death in Venice used the Adagietto."),
+    F("Which film used Mahler's Adagietto from his Fifth?", "Death in Venice", ["Amadeus", "Fantasia", "Platoon"], "The film Death in Venice uses the Adagietto from Gustav Mahler’s Fifth Symphony."),
     F("Which famous opera house did Mahler run?", "Vienna Court Opera", ["La Scala", "Paris Opéra", "the Met only"], "Mahler ran the Vienna Court Opera."),
     F("Which number did Mahler fear to label his symphony?", "Ninth", ["Seventh", "Tenth", "Third"], "Gustav Mahler feared calling a symphony his Ninth."),
   ]),
@@ -18,7 +18,7 @@ export default [
     F("Which AC/DC song features loud bells?", "Hells Bells", ["Thunderstruck", "T.N.T.", "Highway to Hell"], "Hells Bells opens with loud bells."),
   ]),
   T('theremin', 'The Theremin', [
-    F("What is special about playing the theremin?", "you don't touch it", ["you blow it", "you pluck it", "you hit it"], "You play it, but you don't touch it."),
+    F("What is special about playing the theremin?", "you don't touch it", ["you blow it", "you pluck it", "you hit it"], "The unusual feature of playing a theremin is that you don't touch it, but move your hands near its antennas."),
     F("Who invented the theremin?", "Léon Theremin", ["Robert Moog", "Thomas Edison", "Les Paul"], "Léon Theremin invented the electronic instrument that bears his surname."),
     F("In which country was the theremin invented?", "Russia", ["USA", "Germany", "France"], "The theremin was invented in Russia."),
     F("What kind of films often used the theremin's eerie sound?", "sci-fi", ["westerns", "musicals", "comedies"], "Many sci-fi films used the eerie sound of the theremin."),
@@ -44,10 +44,10 @@ export default [
   T('johnny-cash', 'Johnny Cash', [
     F("What was Johnny Cash's nickname?", "The Man in Black", ["The King", "The Boss", "The Outlaw"], "Cash was called The Man in Black."),
     F("Which Cash song is about a ring of fire?", "Ring of Fire", ["Hurt", "Jackson", "One"], "Johnny Cash’s hit Ring of Fire is about falling in love."),
-    F("At which prison did Cash record a famous live album in 1968?", "Folsom", ["Alcatraz", "Sing Sing", "Attica"], "Johnny Cash recorded live at Folsom Prison."),
+    F("At which prison did Cash record a famous live album in 1968?", "Folsom", ["Alcatraz", "Sing Sing", "Attica"], "Johnny Cash recorded his famous live album at Folsom Prison in 1968."),
     F("Who was Cash's singer wife?", "June Carter", ["Dolly Parton", "Patsy Cline", "Loretta Lynn"], "June Carter was his wife."),
     F("Which Nine Inch Nails song did Cash cover late in life?", "Hurt", ["Closer", "Head Like a Hole", "March of the Pigs"], "Johnny Cash covered Hurt."),
-    F("Which film told Cash's life story in 2005?", "Walk the Line", ["Ray", "Elvis", "Crazy Heart"], "Walk the Line told his story."),
+    F("Which film told Cash's life story in 2005?", "Walk the Line", ["Ray", "Elvis", "Crazy Heart"], "The 2005 film Walk the Line tells the story of country singer Johnny Cash."),
   ]),
   T('compact-disc', 'The Compact Disc', [
     F("What does CD stand for?", "Compact Disc", ["Computer Data", "Clear Digital", "Cool Disc"], "CD stands for Compact Disc."),

@@ -17,7 +17,7 @@ export default [
     F("Does honey black tea contain honey?", "no", ["yes", "a little", "only in Taiwan"], "Despite the honey aroma that gives this black tea its name, honey black tea contains no added honey."),
     F("Which oolong is also made with bitten leaves?", "Oriental Beauty", ["Tieguanyin", "Dong Ding", "Da Hong Pao"], "Oriental Beauty is also bitten."),
     F("Why must honey black tea farms avoid pesticides?", "to keep the insects", ["for flavor", "for color", "for law"], "Farms avoid them to keep the insects."),
-    F("Which Taiwanese county is known for Oriental Beauty?", "Hsinchu", ["Nantou", "Taipei", "Hualien"], "Hsinchu is known for it."),
+    F("Which Taiwanese county is known for Oriental Beauty?", "Hsinchu", ["Nantou", "Taipei", "Hualien"], "Hsinchu County in Taiwan is known for producing Oriental Beauty tea."),
   ]),
   T('brooke-bond', 'Brooke Bond', [
     F("Which city did Brooke Bond start in?", "Manchester", ["London", "Glasgow", "Leeds"], "Brooke Bond started in Manchester."),
@@ -25,7 +25,7 @@ export default [
     F("Was there a Mr. Bond?", "no", ["yes", "two", "his son"], "There was no Mr. Brooke Bond, just a nice ring."),
     F("What collectibles came in Brooke Bond tea packs?", "picture cards", ["toys", "stamps", "coins"], "Packs came with picture cards."),
     F("Which Brooke Bond brand is huge in India?", "Red Label", ["Yellow Label", "Gold Label", "Blue Label"], "Red Label is huge in India."),
-    F("Which company now owns Brooke Bond?", "Unilever", ["Tata", "Nestlé", "Associated British Foods"], "Unilever owns it."),
+    F("Which company now owns Brooke Bond?", "Unilever", ["Tata", "Nestlé", "Associated British Foods"], "Unilever was a longtime owner of Brooke Bond before selling many of its tea brands."),
   ]),
   T('english-breakfast', 'English Breakfast Tea', [
     F("Which type of tea is English Breakfast?", "black tea blend", ["green tea", "herbal tea", "oolong"], "English Breakfast Tea is a black tea blend."),
@@ -47,8 +47,8 @@ export default [
     F("Which US state is the Charleston Tea Garden in?", "South Carolina", ["North Carolina", "Georgia", "Florida"], "The Charleston Tea Garden is in South Carolina."),
     F("Which island is the tea garden on?", "Wadmalaw Island", ["Hilton Head", "Kiawah", "Sullivan's"], "Charleston Tea Garden is on Wadmalaw Island."),
     F("What is the tea garden's brand of tea?", "American Classic", ["Southern Gold", "Carolina Black", "Dixie Tea"], "Charleston Tea Garden’s brand is American Classic."),
-    F("Which company once owned the tea garden?", "Bigelow", ["Lipton", "Twinings", "Tetley"], "Bigelow once owned it."),
-    F("What machine harvests the garden's tea?", "the Green Giant", ["the Picker", "the Leaf Bot", "the Combine"], "A machine called the Green Giant harvests it."),
+    F("Which company once owned the tea garden?", "Bigelow", ["Lipton", "Twinings", "Tetley"], "Bigelow formerly owned the Charleston Tea Garden on Wadmalaw Island."),
+    F("What machine harvests the garden's tea?", "the Green Giant", ["the Picker", "the Leaf Bot", "the Combine"], "The Charleston Tea Garden uses a mechanical harvester known as the Green Giant to gather tea leaves."),
     F("Which drink was served at the White House from this tea?", "iced tea", ["chai", "matcha", "bubble tea"], "Charleston Tea Garden’s tea became White House iced tea."),
   ]),
 ];

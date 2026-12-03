@@ -22,7 +22,7 @@ export default [
     F("What was Mumbai called before 1995?", "Bombay", ["Madras", "Calcutta", "Poona"], "Mumbai was called Bombay before 1995."),
     F("Which film industry is based in Mumbai?", "Bollywood", ["Tollywood", "Kollywood", "Nollywood"], "Bollywood is based in Mumbai."),
     F("Which arch faces the sea in Mumbai?", "Gateway of India", ["India Gate", "Marine Arch", "Victoria Arch"], "The Gateway of India faces the sea."),
-    F("What are Mumbai's lunchbox delivery men called?", "dabbawalas", ["rickshawalas", "chaiwalas", "paanwalas"], "Mumbai's lunchbox deliverers are dabbawalas."),
+    F("What are Mumbai's lunchbox delivery men called?", "dabbawalas", ["rickshawalas", "chaiwalas", "paanwalas"], "Mumbai's lunchbox delivery men are called dabbawalas."),
     F("What was Mumbai's UNESCO-listed station first named after?", "Queen Victoria", ["King George V", "Lord Curzon", "Prince Albert"], "Today's Chhatrapati Shivaji Terminus was first named after Queen Victoria."),
   ]),
   T('appalachians', 'The Appalachians', [

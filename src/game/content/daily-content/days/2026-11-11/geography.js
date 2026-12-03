@@ -14,8 +14,8 @@ export default [
     F("What record does the Congo hold?", "deepest river", ["longest river", "widest river", "fastest river"], "The Congo is the world's deepest river."),
     F("Which line does the Congo cross twice?", "the Equator", ["the Tropic of Cancer", "the Prime Meridian", "the Date Line"], "The river crosses the Equator twice."),
     F("Which two capital cities face each other across the Congo?", "Kinshasa and Brazzaville", ["Lagos and Abuja", "Nairobi and Kampala", "Cairo and Khartoum"], "Kinshasa and Brazzaville face each other."),
-    F("Which explorer traced the Congo to the sea in 1877?", "Henry Morton Stanley", ["David Livingstone", "Richard Burton", "Mungo Park"], "Henry Morton Stanley traced the Congo."),
-    F("Which Joseph Conrad novel is set on the Congo?", "Heart of Darkness", ["Lord Jim", "Nostromo", "The Secret Agent"], "Heart of Darkness is set on the Congo."),
+    F("Which explorer traced the Congo to the sea in 1877?", "Henry Morton Stanley", ["David Livingstone", "Richard Burton", "Mungo Park"], "In 1877, explorer Henry Morton Stanley traced the Congo River downstream to the Atlantic."),
+    F("Which Joseph Conrad novel is set on the Congo?", "Heart of Darkness", ["Lord Jim", "Nostromo", "The Secret Agent"], "The Joseph Conrad novel Heart of Darkness is set on the Congo."),
   ]),
   T('rio-de-janeiro', 'Rio de Janeiro', [
     F("In which country is Rio de Janeiro?", "Brazil", ["Argentina", "Portugal", "Chile"], "Rio de Janeiro is in Brazil."),
@@ -50,7 +50,7 @@ export default [
     F("In which geologic age did the Mediterranean nearly dry up?", "Messinian", ["Jurassic", "Cambrian", "Pleistocene"], "The Mediterranean nearly dried up in the Messinian age, about 6 million years ago."),
   ]),
   T('enclaves', 'Enclaves and Exclaves', [
-    F("What is a country entirely surrounded by one other country called?", "an enclave", ["an island", "a colony", "a province"], "A country inside another is an enclave."),
+    F("What is a country entirely surrounded by one other country called?", "an enclave", ["an island", "a colony", "a province"], "A country entirely surrounded by one other country is called an enclave."),
     F("Which country is entirely surrounded by South Africa?", "Lesotho", ["Eswatini", "Botswana", "Namibia"], "Lesotho is surrounded by South Africa."),
     F("Which tiny country is surrounded by Italy and the city of Rome?", "Vatican City", ["Monaco", "Andorra", "Liechtenstein"], "Vatican City is surrounded by Rome."),
     F("Which Russian region is cut off from the rest of Russia on the Baltic?", "Kaliningrad", ["Murmansk", "Karelia", "Pskov"], "Kaliningrad is a Russian exclave."),

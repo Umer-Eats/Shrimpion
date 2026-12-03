@@ -22,7 +22,7 @@ export default [
     F("What was the old name of Tokyo, used before 1868?", "Edo", ["Kyoto", "Osaka", "Nara"], "Tokyo was called Edo before 1868."),
     F("Which famous busy crossing is in Tokyo?", "Shibuya Crossing", ["Times Square", "Abbey Road", "Oxford Circus"], "Shibuya Crossing is one of the busiest in the world."),
     F("Which tall tower opened in Tokyo in 2012?", "Tokyo Skytree", ["Tokyo Tower", "Burj Khalifa", "CN Tower"], "Tokyo Skytree opened in 2012."),
-    F("Which famous fish market moved from Tsukiji in 2018?", "Toyosu", ["Shinjuku", "Ueno", "Ginza"], "The fish market moved from Tsukiji to Toyosu."),
+    F("Which famous fish market moved from Tsukiji in 2018?", "Toyosu", ["Shinjuku", "Ueno", "Ginza"], "Tokyo’s wholesale fish market moved from Tsukiji to Toyosu in 2018."),
     F("Which disaster destroyed much of Tokyo in 1923?", "Great Kanto earthquake", ["a tsunami", "a typhoon", "a volcano"], "The Great Kanto earthquake destroyed much of Tokyo in 1923."),
   ]),
   T('kalahari', 'The Kalahari', [

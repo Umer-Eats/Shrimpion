@@ -52,7 +52,7 @@ export default [
   T('oed', 'The Oxford English Dictionary', [
     F("Which university publishes the Oxford English Dictionary?", "Oxford", ["Cambridge", "Harvard", "Yale"], "The OED is published by the university press of Oxford, England's oldest university."),
     F("In which year was the first full edition of the OED completed?", "1928", ["1828", "1755", "1989"], "The first full edition of the OED was completed in 1928, decades behind schedule."),
-    F("Which Scottish editor led the OED for 36 years?", "James Murray", ["Samuel Johnson", "Henry Bradley", "Noah Webster"], "James Murray edited the OED from 1879 until his death in 1915."),
+    F("Which Scottish editor led the OED for 36 years?", "James Murray", ["Samuel Johnson", "Henry Bradley", "Noah Webster"], "Scottish lexicographer James Murray led the Oxford English Dictionary for 36 years, from 1879 until his death in 1915."),
     F("What did Murray call his iron shed where the OED was compiled?", "the Scriptorium", ["the Wordhouse", "the Lexicon", "the Archive"], "Murray and his team worked in an iron shed he called the Scriptorium."),
     F("Which major OED contributor was a patient at Broadmoor asylum?", "William Chester Minor", ["Frederick Furnivall", "Herbert Coleridge", "Henry Fowler"], "William Chester Minor sent the OED thousands of quotations from his cell at Broadmoor asylum."),
     F("Which phantom word appeared in Webster's in 1934 by mistake?", "dord", ["zeen", "esquivalience", "mountweazel"], "The ghost word dord, meaning density, slipped into Webster's in 1934 through a misread note."),

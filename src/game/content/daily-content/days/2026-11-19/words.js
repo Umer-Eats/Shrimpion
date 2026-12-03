@@ -12,8 +12,8 @@ export default [
   T('metaphor-simile', 'Metaphor and Simile', [
     F("Which figure of speech compares using like or as?", "simile", ["metaphor", "pun", "idiom"], "Brave as a lion is a simile."),
     F("Which figure says one thing is another, as in time is money?", "metaphor", ["simile", "irony", "hyperbole"], "Time is money is a metaphor."),
-    F("Which Shakespeare line says all the world's a stage?", "As You Like It", ["Hamlet", "Macbeth", "Othello"], "The line comes from As You Like It."),
-    F("What is a metaphor stretched across a whole passage called?", "extended metaphor", ["mixed metaphor", "dead metaphor", "simile"], "A long one is an extended metaphor."),
+    F("Which Shakespeare line says all the world's a stage?", "As You Like It", ["Hamlet", "Macbeth", "Othello"], "The line “All the world’s a stage” comes from Shakespeare’s As You Like It."),
+    F("What is a metaphor stretched across a whole passage called?", "extended metaphor", ["mixed metaphor", "dead metaphor", "simile"], "A metaphor stretched across a whole passage is called an extended metaphor."),
     F("What is a clash like we'll burn that bridge when we come to it?", "mixed metaphor", ["simile", "pun", "oxymoron"], "Clashing images make a mixed metaphor."),
     F("Which phrase, like leg of a table, is a faded metaphor?", "dead metaphor", ["live metaphor", "simile", "kenning"], "We no longer notice a dead metaphor."),
   ]),
@@ -27,11 +27,11 @@ export default [
   ]),
   T('king-james-bible', 'The King James Bible', [
     F("In which year was the King James Bible published?", "1611", ["1511", "1711", "1066"], "The King James Bible was published in 1611."),
-    F("Which king ordered the translation?", "James I", ["Henry VIII", "Charles I", "Edward VI"], "James I ordered it."),
+    F("Which king ordered the translation?", "James I", ["Henry VIII", "Charles I", "Edward VI"], "King James I commissioned the English Bible translation that bears his name."),
     F("Which common phrase about a small escape comes from it?", "by the skin of my teeth", ["in the nick of time", "by a hair", "on the dot"], "Escaping by the skin of my teeth is biblical."),
     F("Which phrase for a selfless helper comes from a parable?", "good Samaritan", ["good shepherd", "prodigal son", "wise man"], "A helper is a good Samaritan."),
     F("Whose earlier translation did the King James largely reuse?", "William Tyndale", ["John Wycliffe", "Martin Luther", "Thomas More"], "Much came from William Tyndale."),
-    F("About how many translators worked on it?", "47", ["7", "12", "100"], "About 47 scholars translated it."),
+    F("About how many translators worked on it?", "47", ["7", "12", "100"], "About 47 scholars worked on translating the King James Bible."),
   ]),
   T('retronyms', 'Retronyms', [
     F("What is a new name for an old thing, like acoustic guitar?", "retronym", ["acronym", "synonym", "eponym"], "A new name for an old thing, like acoustic guitar is retronym."),

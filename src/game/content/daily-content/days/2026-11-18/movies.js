@@ -3,7 +3,7 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('wonderful-life', "It's a Wonderful Life", [
     F("Who stars as George Bailey in It's a Wonderful Life?", "James Stewart", ["Cary Grant", "Henry Fonda", "Gary Cooper"], "James Stewart plays George Bailey."),
-    F("Who directed It's a Wonderful Life?", "Frank Capra", ["John Ford", "Billy Wilder", "Orson Welles"], "Frank Capra directed it."),
+    F("Who directed It's a Wonderful Life?", "Frank Capra", ["John Ford", "Billy Wilder", "Orson Welles"], "Frank Capra directed It's a Wonderful Life."),
     F("What is the name of George's guardian angel?", "Clarence", ["Gabriel", "Michael", "Harold"], "Clarence is George Bailey’s guardian angel in It’s a Wonderful Life."),
     F("What does an angel get when a bell rings?", "wings", ["a halo", "a harp", "a star"], "Every bell means an angel gets wings."),
     F("What is George's hometown called?", "Bedford Falls", ["Pottersville", "Springfield", "Hill Valley"], "George lives in Bedford Falls."),
@@ -13,8 +13,8 @@ export default [
     F("Which 2023 film did Greta Gerwig direct?", "Barbie", ["Oppenheimer", "Wonka", "Wicked"], "Greta Gerwig directed Barbie, a 2023 film."),
     F("Which film was Gerwig's solo directing debut?", "Lady Bird", ["Frances Ha", "Little Women", "Mistress America"], "Lady Bird was her solo debut."),
     F("Which California city is Lady Bird set in?", "Sacramento", ["Los Angeles", "San Diego", "Fresno"], "Lady Bird is set in Sacramento."),
-    F("Which classic novel did Gerwig adapt in 2019?", "Little Women", ["Emma", "Jane Eyre", "Persuasion"], "Greta Gerwig adapted Little Women."),
-    F("Who is Gerwig's partner and co-writer?", "Noah Baumbach", ["Wes Anderson", "Richard Linklater", "Spike Jonze"], "Noah Baumbach co-wrote with her."),
+    F("Which classic novel did Gerwig adapt in 2019?", "Little Women", ["Emma", "Jane Eyre", "Persuasion"], "Greta Gerwig’s 2019 film Little Women adapts the classic novel by Louisa May Alcott."),
+    F("Who is Gerwig's partner and co-writer?", "Noah Baumbach", ["Wes Anderson", "Richard Linklater", "Spike Jonze"], "Noah Baumbach, Greta Gerwig’s partner, has co-written films with her, including Barbie."),
     F("Which actress starred in both Lady Bird and Little Women?", "Saoirse Ronan", ["Florence Pugh", "Emma Watson", "Margot Robbie"], "Saoirse Ronan starred in both."),
   ]),
   T('shirley-temple', 'Shirley Temple', [
@@ -26,8 +26,8 @@ export default [
     F("Which dancer partnered Shirley on a staircase?", "Bill Robinson", ["Fred Astaire", "Gene Kelly", "Sammy Davis Jr."], "Shirley Temple tapped up stairs with Bill Robinson."),
   ]),
   T('planet-apes', 'Planet of the Apes', [
-    F("Who starred in the 1968 Planet of the Apes?", "Charlton Heston", ["Kirk Douglas", "Paul Newman", "Steve McQueen"], "Charlton Heston starred."),
-    F("Which monument is revealed in the twist ending?", "Statue of Liberty", ["Eiffel Tower", "Big Ben", "Mount Rushmore"], "The Statue of Liberty is half buried."),
+    F("Who starred in the 1968 Planet of the Apes?", "Charlton Heston", ["Kirk Douglas", "Paul Newman", "Steve McQueen"], "Charlton Heston starred in the 1968 film Planet of the Apes."),
+    F("Which monument is revealed in the twist ending?", "Statue of Liberty", ["Eiffel Tower", "Big Ben", "Mount Rushmore"], "The twist ending of Planet of the Apes reveals the Statue of Liberty half buried on a beach."),
     F("What is the planet really, in the twist?", "Earth", ["Mars", "Venus", "the Moon"], "The planet turns out to be Earth."),
     F("Which French author wrote the original novel?", "Pierre Boulle", ["Jules Verne", "Albert Camus", "Victor Hugo"], "Pierre Boulle wrote the original novel."),
     F("What is the chimp leader called in the reboot trilogy?", "Caesar", ["Cornelius", "Zira", "Koba"], "The chimp leader is called Caesar in the reboot trilogy."),
@@ -38,8 +38,8 @@ export default [
     F("What is the name of Hiccup's dragon?", "Toothless", ["Smaug", "Stormfly", "Hookfang"], "How to Train Your Dragon’s dragon is Toothless."),
     F("Which kind of dragon is Toothless?", "Night Fury", ["Nadder", "Gronckle", "Zippleback"], "Toothless is a Night Fury."),
     F("What is the Vikings' island called?", "Berk", ["Asgard", "Skye", "Midgard"], "The Vikings' island is called Berk."),
-    F("What part of Toothless does Hiccup replace?", "a tail fin", ["a wing", "a tooth", "a claw"], "How to Train Your Dragon builds a tail fin."),
-    F("Which British author wrote the original books?", "Cressida Cowell", ["J. K. Rowling", "Roald Dahl", "Philip Pullman"], "Cressida Cowell wrote them."),
+    F("What part of Toothless does Hiccup replace?", "a tail fin", ["a wing", "a tooth", "a claw"], "In How to Train Your Dragon, Hiccup builds a tail fin to replace the part Toothless lost."),
+    F("Which British author wrote the original books?", "Cressida Cowell", ["J. K. Rowling", "Roald Dahl", "Philip Pullman"], "British author Cressida Cowell wrote the original How to Train Your Dragon books."),
   ]),
   T('sholay', 'Sholay', [
     F("Which country made the film Sholay?", "India", ["Pakistan", "Bangladesh", "Sri Lanka"], "Sholay is from India."),
@@ -51,7 +51,7 @@ export default [
   ]),
   T('macguffin', 'The MacGuffin', [
     F("What is a MacGuffin in a film plot?", "a plot device", ["a twist ending", "a villain", "a flashback"], "A MacGuffin is a plot device everyone chases."),
-    F("Which director made the term MacGuffin popular?", "Alfred Hitchcock", ["Steven Spielberg", "Orson Welles", "Stanley Kubrick"], "Alfred Hitchcock popularized it."),
+    F("Which director made the term MacGuffin popular?", "Alfred Hitchcock", ["Steven Spielberg", "Orson Welles", "Stanley Kubrick"], "Director Alfred Hitchcock popularized MacGuffin as a term for an object or goal that drives a story."),
     F("Which glowing case in Pulp Fiction is a famous MacGuffin?", "the briefcase", ["the watch", "the car", "the gun"], "Nobody learns what is in the briefcase."),
     F("Which statue is the MacGuffin of The Maltese Falcon?", "a falcon", ["a cat", "a horse", "an eagle"], "Everyone hunts a falcon statue."),
     F("What is the Ark the MacGuffin of?", "Raiders of the Lost Ark", ["The Mummy", "National Treasure", "Tomb Raider"], "The Ark drives Raiders of the Lost Ark."),

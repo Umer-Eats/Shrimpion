@@ -11,7 +11,7 @@ export default [
   ]),
   T('great-wall', 'The Great Wall of China', [
     F("What was the Great Wall of China mainly built to keep out?", "northern raiders", ["floods", "wild animals", "foreign traders"], "The Great Wall was built mainly to keep out northern raiders from the steppe."),
-    F("Which first emperor of China linked earlier walls together around 220 BC?", "Qin Shi Huang", ["Kublai Khan", "Emperor Wu", "Yongle"], "Qin Shi Huang linked earlier walls together around 220 BC after unifying China."),
+    F("Which first emperor of China linked earlier walls together around 220 BC?", "Qin Shi Huang", ["Kublai Khan", "Emperor Wu", "Yongle"], "Around 220 BC, China’s first emperor, Qin Shi Huang, linked earlier walls to strengthen the northern frontier."),
     F("During which dynasty were most of today's surviving brick sections built?", "Ming", ["Han", "Tang", "Song"], "Most of the brick and stone sections standing today were built during the Ming dynasty."),
     F("Which famous claim about the Great Wall is actually a myth?", "visible from the Moon", ["built over centuries", "made partly of earth", "longer than 5,000 km"], "The claim that the wall is visible from the Moon is a myth: it is far too narrow."),
     F("Which pass at the eastern end of the Ming wall meets the sea?", "Shanhai Pass", ["Jiayu Pass", "Yumen Pass", "Juyong Pass"], "The Ming wall meets the sea at Shanhai Pass, where it ends at the Old Dragon's Head."),

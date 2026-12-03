@@ -15,7 +15,7 @@ export default [
     F("What is U2's guitarist known as?", "The Edge", ["Slash", "The Boss", "Ace"], "U2's guitarist is known as The Edge."),
     F("Which U2 album is named after a desert tree?", "The Joshua Tree", ["Achtung Baby", "War", "Boy"], "U2 named an album The Joshua Tree."),
     F("In which Las Vegas venue did U2 open a residency in 2023?", "the Sphere", ["Caesars Palace", "the Bellagio", "the MGM Grand"], "U2 opened the Sphere in Las Vegas in 2023."),
-    F("Which album was put on iPhones for free in 2014?", "Songs of Innocence", ["No Line on the Horizon", "Pop", "Zooropa"], "Apple put Songs of Innocence on iPhones for free."),
+    F("Which album was put on iPhones for free in 2014?", "Songs of Innocence", ["No Line on the Horizon", "Pop", "Zooropa"], "In 2014, Apple made U2’s album Songs of Innocence available free to iPhone users."),
   ]),
   T('didgeridoo', 'The Didgeridoo', [
     F("Which country does the didgeridoo come from?", "Australia", ["New Zealand", "Papua New Guinea", "Fiji"], "The didgeridoo comes from Australia."),
@@ -26,7 +26,7 @@ export default [
     F("What kind of instrument is the didgeridoo?", "wind instrument", ["string instrument", "drum", "keyboard"], "The didgeridoo is a wind instrument."),
   ]),
   T('heavy-metal', 'Heavy Metal', [
-    F("Which English city is called the birthplace of heavy metal?", "Birmingham", ["London", "Liverpool", "Manchester"], "Birmingham is called the birthplace of heavy metal."),
+    F("Which English city is called the birthplace of heavy metal?", "Birmingham", ["London", "Liverpool", "Manchester"], "The English city Birmingham is called the birthplace of heavy metal."),
     F("Which band is often called the first heavy metal band?", "Black Sabbath", ["Led Zeppelin", "Deep Purple", "Iron Maiden"], "Black Sabbath is often called the first Heavy Metal band."),
     F("Who was Black Sabbath's singer?", "Ozzy Osbourne", ["Rob Halford", "Bruce Dickinson", "Ronnie James Dio"], "Ozzy Osbourne was Black Sabbath's singer."),
     F("What is Iron Maiden's zombie mascot called?", "Eddie", ["Vic", "Snaggletooth", "Chester"], "Iron Maiden's zombie mascot is called Eddie."),
@@ -52,7 +52,7 @@ export default [
   T('electric-guitar', 'The Electric Guitar', [
     F("What does an electric guitar need to be heard loudly?", "an amplifier", ["a drum", "a microphone only", "a horn"], "An electric guitar needs an amplifier."),
     F("What device on an electric guitar senses the strings?", "pickup", ["bridge", "nut", "fret"], "A pickup senses the vibrating strings."),
-    F("Which guitarist gave his name to a famous Gibson model?", "Les Paul", ["B. B. King", "Chet Atkins", "Eric Clapton"], "The Gibson Les Paul is named after him."),
+    F("Which guitarist gave his name to a famous Gibson model?", "Les Paul", ["B. B. King", "Chet Atkins", "Eric Clapton"], "Guitarist Les Paul gave his name to the famous Gibson solid-body electric guitar model."),
     F("Which Fender guitar has a curvy double-cut body?", "Stratocaster", ["Telecaster", "Jazzmaster", "Mustang"], "The Fender Stratocaster has a curvy body."),
     F("Which early electric guitar was nicknamed the Frying Pan?", "Rickenbacker", ["Gibson", "Fender", "Gretsch"], "The Rickenbacker Frying Pan was an early electric guitar."),
     F("What did B. B. King name his guitars?", "Lucille", ["Betty", "Mary", "Rosie"], "B. B. King named his guitars Lucille."),

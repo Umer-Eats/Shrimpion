@@ -9,7 +9,7 @@ export default [
     F("Which three heroes swear brotherhood in a peach garden?", "Liu Bei and friends", ["Cao Cao and friends", "Sun Quan and friends", "Lü Bu and friends"], "Liu Bei and friends Guan Yu and Zhang Fei swear brotherhood."),
     F("Which brilliant strategist uses a fan in the novel?", "Zhuge Liang", ["Cao Cao", "Sima Yi", "Zhou Yu"], "Zhuge Liang carries a fan."),
     F("Which famous battle burns a fleet at Red Cliffs?", "Battle of Red Cliffs", ["Battle of Guandu", "Battle of Yiling", "Battle of Xiaoting"], "The Battle of Red Cliffs burns the fleet."),
-    F("Who is credited with writing the novel?", "Luo Guanzhong", ["Cao Xueqin", "Wu Cheng'en", "Shi Nai'an"], "Luo Guanzhong is credited with it."),
+    F("Who is credited with writing the novel?", "Luo Guanzhong", ["Cao Xueqin", "Wu Cheng'en", "Shi Nai'an"], "Luo Guanzhong is traditionally credited with writing the Chinese novel Romance of the Three Kingdoms."),
   ]),
   T('solzhenitsyn', 'Aleksandr Solzhenitsyn', [
     F("Which country was Solzhenitsyn from?", "Russia", ["Ukraine", "Poland", "Latvia"], "Aleksandr Solzhenitsyn was from Russia."),
@@ -30,7 +30,7 @@ export default [
   T('neruda', 'Pablo Neruda', [
     F("Which country was Pablo Neruda from?", "Chile", ["Argentina", "Peru", "Mexico"], "Pablo Neruda was from Chile."),
     F("Which Neruda collection has twenty love poems?", "Twenty Love Poems", ["Canto General", "Odes", "Residence on Earth"], "Pablo Neruda wrote Twenty Love Poems and a Song of Despair."),
-    F("Which prize did Neruda win in 1971?", "Nobel Prize", ["Cervantes Prize", "Pulitzer", "Goethe Prize"], "Pablo Neruda won the Nobel Prize."),
+    F("Which prize did Neruda win in 1971?", "Nobel Prize", ["Cervantes Prize", "Pulitzer", "Goethe Prize"], "In 1971, Pablo Neruda won the Nobel Prize."),
     F("Which everyday things did Neruda praise in his Odes?", "onions and socks", ["kings and queens", "wars", "clouds only"], "Pablo Neruda’s odes praise onions and socks."),
     F("Which film is about a postman befriending Neruda?", "Il Postino", ["Cinema Paradiso", "Amarcord", "Life Is Beautiful"], "Il Postino shows the friendship."),
     F("Was Pablo Neruda his real name?", "no, a pen name", ["yes", "a nickname only", "a title"], "Pablo Neruda was no, a pen name."),
@@ -39,7 +39,7 @@ export default [
     F("Which New York neighborhood gave the movement its name?", "Harlem", ["Brooklyn", "Bronx", "Queens"], "The renaissance of Black literature and arts named for Harlem flowered in that New York neighborhood."),
     F("In which decade did the Harlem Renaissance peak?", "1920s", ["1890s", "1950s", "1970s"], "The Harlem Renaissance peaked in the 1920s."),
     F("Which poet wrote The Negro Speaks of Rivers?", "Langston Hughes", ["Countee Cullen", "Claude McKay", "Jean Toomer"], "Langston Hughes wrote The Negro Speaks of Rivers."),
-    F("Which author wrote Their Eyes Were Watching God?", "Zora Neale Hurston", ["Toni Morrison", "Alice Walker", "Nella Larsen"], "Zora Neale Hurston wrote it."),
+    F("Which author wrote Their Eyes Were Watching God?", "Zora Neale Hurston", ["Toni Morrison", "Alice Walker", "Nella Larsen"], "Zora Neale Hurston wrote the novel Their Eyes Were Watching God."),
     F("Which music was the soundtrack of the movement?", "jazz", ["opera", "punk", "polka"], "The Harlem Renaissance’s soundtrack was jazz."),
     F("Which Harlem club featured Duke Ellington?", "Cotton Club", ["Blue Note", "Village Vanguard", "Birdland"], "Ellington played the Cotton Club."),
   ]),

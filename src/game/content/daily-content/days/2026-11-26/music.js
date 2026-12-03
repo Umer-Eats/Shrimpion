@@ -6,7 +6,7 @@ export default [
     F("Which opera by Glass is about Einstein?", "Einstein on the Beach", ["Satyagraha", "Akhnaten", "Nixon in China"], "Philip Glass wrote Einstein on the Beach."),
     F("Which Glass opera is about Gandhi?", "Satyagraha", ["Akhnaten", "Einstein on the Beach", "The Voyage"], "Satyagraha is about Gandhi."),
     F("Which wordless film did Glass score in 1982?", "Koyaanisqatsi", ["Fantasia", "Baraka", "Samsara"], "Philip Glass scored Koyaanisqatsi, a wordless film in 1982."),
-    F("Which Indian musician influenced Glass?", "Ravi Shankar", ["A. R. Rahman", "Zakir Hussain", "Ali Akbar Khan"], "Ravi Shankar influenced him."),
+    F("Which Indian musician influenced Glass?", "Ravi Shankar", ["A. R. Rahman", "Zakir Hussain", "Ali Akbar Khan"], "Indian musician Ravi Shankar influenced Philip Glass’s approach to rhythm and repetition."),
     F("What job did Glass do while composing early on?", "taxi driver", ["teacher", "chef", "mailman"], "Philip Glass worked as a taxi driver."),
   ]),
   T('kraftwerk', 'Kraftwerk', [
@@ -20,7 +20,7 @@ export default [
   T('kora', 'The Kora', [
     F("Which region is the kora from?", "West Africa", ["East Africa", "North Africa", "South Africa"], "The kora is from West Africa."),
     F("How many strings does a kora usually have?", "21", ["6", "12", "40"], "A kora has 21 strings."),
-    F("What is a kora's body made from?", "a gourd", ["a log", "a shell", "metal"], "The Kora’s body is a gourd."),
+    F("What is a kora's body made from?", "a gourd", ["a log", "a shell", "metal"], "A kora’s resonating body is traditionally made from a gourd."),
     F("Which hereditary musicians play the kora?", "griots", ["shamans", "bards", "monks"], "The Kora is played by griots."),
     F("Which Malian kora master is famous worldwide?", "Toumani Diabaté", ["Ali Farka Touré", "Salif Keita", "Youssou N'Dour"], "Toumani Diabaté is famous."),
     F("Which instrument family is the kora in?", "harp-lute", ["drum", "flute", "horn"], "The kora is a harp-lute."),
@@ -35,16 +35,16 @@ export default [
   ]),
   T('thriller', 'Thriller the Album', [
     F("Who released Thriller?", "Michael Jackson", ["Prince", "Madonna", "Stevie Wonder"], "Thriller is by Michael Jackson."),
-    F("Which producer worked on Thriller?", "Quincy Jones", ["Nile Rodgers", "Rick Rubin", "Babyface"], "Quincy Jones produced it."),
+    F("Which producer worked on Thriller?", "Quincy Jones", ["Nile Rodgers", "Rick Rubin", "Babyface"], "Quincy Jones produced Michael Jackson’s album Thriller."),
     F("Which horror actor narrates part of Thriller?", "Vincent Price", ["Boris Karloff", "Christopher Lee", "Bela Lugosi"], "Vincent Price narrates."),
     F("Which Thriller song has a famous moonwalk debut?", "Billie Jean", ["Beat It", "Thriller", "Bad"], "Michael Jackson's Thriller debuted the moonwalk to Billie Jean."),
-    F("Which guitarist played the Beat It solo?", "Eddie Van Halen", ["Slash", "Jimi Hendrix", "Eric Clapton"], "Eddie Van Halen played it."),
+    F("Which guitarist played the Beat It solo?", "Eddie Van Halen", ["Slash", "Jimi Hendrix", "Eric Clapton"], "Guitarist Eddie Van Halen played the solo on Michael Jackson’s Beat It."),
     F("What is Thriller's place among all-time albums by sales?", "best-selling", ["second", "tenth", "unranked"], "Thriller the Album is the best-selling album ever."),
   ]),
   T('shakira', 'Shakira', [
     F("Which country is Shakira from?", "Colombia", ["Mexico", "Spain", "Argentina"], "Shakira is from Colombia."),
     F("Which song says Hips Don't Lie?", "Hips Don't Lie", ["Whenever", "She Wolf", "Waka Waka"], "That is Hips Don't Lie."),
-    F("Which World Cup song did Shakira sing in 2010?", "Waka Waka", ["La La La", "We Are One", "Shut Up and Dance"], "Shakira sang Waka Waka."),
+    F("Which World Cup song did Shakira sing in 2010?", "Waka Waka", ["La La La", "We Are One", "Shut Up and Dance"], "Shakira performed Waka Waka, the official song of the 2010 FIFA World Cup."),
     F("Which heritage is Shakira's father?", "Lebanese", ["Italian", "Greek", "Turkish"], "Shakira’s father is Lebanese."),
     F("Which dance style does Shakira often use?", "belly dancing", ["tap dance", "ballet", "breakdance"], "Shakira often uses belly dancing."),
     F("Which Super Bowl did Shakira headline with J.Lo?", "2020", ["2016", "2018", "2022"], "Shakira headlined in 2020."),
@@ -52,7 +52,7 @@ export default [
   T('national-anthems', 'National Anthems', [
     F("Which is the oldest national anthem melody?", "Wilhelmus", ["God Save the King", "La Marseillaise", "Kimigayo"], "The Netherlands' Wilhelmus is oldest."),
     F("Which country's anthem has no official words?", "Spain", ["France", "Italy", "Portugal"], "Spain's anthem has no words."),
-    F("Which anthem is among the shortest, with only four lines?", "Kimigayo", ["Wilhelmus", "Hatikvah", "Advance Australia Fair"], "Japan's Kimigayo is short."),
+    F("Which anthem is among the shortest, with only four lines?", "Kimigayo", ["Wilhelmus", "Hatikvah", "Advance Australia Fair"], "Japan’s Kimigayo has very short lyrics, often printed in four lines."),
     F("Which French anthem was a war song from Strasbourg?", "La Marseillaise", ["Ode to Joy", "Le Chant", "La Parisienne"], "La Marseillaise was a war song."),
     F("Which anthem melody is Haydn's?", "German anthem", ["Austrian anthem", "British anthem", "Italian anthem"], "Haydn wrote the German anthem tune."),
     F("Which anthem tune is used by both UK and Liechtenstein?", "God Save the King", ["Ode to Joy", "Rule Britannia", "Jerusalem"], "Both use God Save the King."),

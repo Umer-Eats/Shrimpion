@@ -20,7 +20,7 @@ export default [
   T('hashtag', 'The Hashtag', [
     F("What is the # symbol called in Britain?", "hash", ["pound", "number", "tic"], "Britons call # a hash."),
     F("What is # often called in the US?", "pound sign", ["hash", "grid", "tic-tac"], "Americans call it the pound sign."),
-    F("Who proposed the hashtag on Twitter in 2007?", "Chris Messina", ["Jack Dorsey", "Mark Zuckerberg", "Elon Musk"], "Chris Messina proposed it."),
+    F("Who proposed the hashtag on Twitter in 2007?", "Chris Messina", ["Jack Dorsey", "Mark Zuckerberg", "Elon Musk"], "In 2007, Chris Messina proposed on Twitter that a hash sign could group posts by topic."),
     F("What is # called in music?", "sharp", ["flat", "natural", "rest"], "In music, # resembles a sharp."),
     F("What is the technical name for #?", "octothorpe", ["asterisk", "ampersand", "pilcrow"], "The Hashtag’s technical name is octothorpe."),
     F("Which Latin abbreviation for pound weight became #?", "lb", ["oz", "kg", "st"], "The Hashtag grew from a crossed lb."),
@@ -31,7 +31,7 @@ export default [
     F("Which US penmanship method dominated schools?", "Palmer Method", ["Spencer Method", "Zaner Method", "Bloom Method"], "The Palmer Method dominated."),
     F("Which signature is the biggest on the Declaration?", "John Hancock", ["Thomas Jefferson", "Ben Franklin", "John Adams"], "John Hancock signed biggest."),
     F("What is beautiful handwriting called?", "calligraphy", ["typography", "lithography", "cartography"], "Beautiful writing is calligraphy."),
-    F("What is the study of handwriting for personality?", "graphology", ["phrenology", "palmistry", "numerology"], "Penmanship and Cursive is called graphology."),
+    F("What is the study of handwriting for personality?", "graphology", ["phrenology", "palmistry", "numerology"], "The practice of trying to infer personality from handwriting is called graphology."),
   ]),
   T('time-words', 'Time Words', [
     F("Which day is named after the Norse god Thor?", "Thursday", ["Tuesday", "Friday", "Wednesday"], "Thor gave us Thursday."),
@@ -45,8 +45,8 @@ export default [
     F("Which planet is named after the Roman god of war?", "Mars", ["Jupiter", "Saturn", "Mercury"], "The red planet Mars is named for war."),
     F("Which planet is named for the Roman messenger god?", "Mercury", ["Venus", "Mars", "Neptune"], "The messenger was Mercury."),
     F("Which planet is named after a Greek sky god?", "Uranus", ["Neptune", "Saturn", "Jupiter"], "The sky god gave his name to Uranus."),
-    F("Which dwarf planet name was suggested by an 11-year-old girl?", "Pluto", ["Ceres", "Eris", "Makemake"], "An English girl named Pluto."),
-    F("Which girl suggested the name Pluto?", "Venetia Burney", ["Clyde Tombaugh", "Annie Cannon", "Henrietta Leavitt"], "Venetia Burney suggested it."),
+    F("Which dwarf planet name was suggested by an 11-year-old girl?", "Pluto", ["Ceres", "Eris", "Makemake"], "Eleven-year-old Venetia Burney suggested the name Pluto for the world now classified as a dwarf planet."),
+    F("Which girl suggested the name Pluto?", "Venetia Burney", ["Clyde Tombaugh", "Annie Cannon", "Henrietta Leavitt"], "English schoolgirl Venetia Burney suggested the name Pluto after the discovery of the distant world."),
     F("What did planet mean in Greek?", "wanderer", ["star", "god", "light"], "Planet meant wanderer."),
   ]),
   T('mythical-creatures', 'Mythical Creature Names', [

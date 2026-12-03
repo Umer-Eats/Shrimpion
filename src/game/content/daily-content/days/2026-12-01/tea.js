@@ -16,7 +16,7 @@ export default [
   T('tata-tea', 'Tata Tea', [
     F("Which country is Tata Tea from?", "India", ["Sri Lanka", "Kenya", "China"], "Tata Tea is from India."),
     F("Which British tea brand did Tata buy in 2000?", "Tetley", ["Twinings", "Lipton", "PG Tips"], "Tata bought Tetley in 2000."),
-    F("Why was the Tetley deal famous?", "a reverse takeover", ["it was free", "it failed", "it was secret"], "Tata Tea was a reverse takeover: a smaller firm bought a bigger one."),
+    F("Why was the Tetley deal famous?", "a reverse takeover", ["it was free", "it failed", "it was secret"], "Tata Tea’s acquisition of Tetley was a reverse takeover in the sense that the smaller company bought the larger one."),
     F("Which Tata tea ad campaign urged voters to wake up?", "Jaago Re", ["Wake Up India", "Chai Time", "Rise Up"], "Jaago Re means wake up."),
     F("Which big Indian group owns Tata Tea?", "Tata Group", ["Reliance", "Birla", "Mahindra"], "Tata Tea is part of the Tata Group."),
     F("What is Tata Tea's company now called?", "Tata Consumer", ["Tata Leaf", "Tata Brew", "Tata Global"], "Tata Tea is now Tata Consumer Products."),

@@ -9,7 +9,7 @@ export default [
     F("Which Hindu god is tulsi especially linked to?", "Vishnu", ["Shiva", "Ganesha", "Brahma"], "Tulsi is linked to the god Vishnu."),
     F("In which traditional medicine system is tulsi used?", "Ayurveda", ["acupuncture", "homeopathy", "naturopathy"], "Tulsi is widely used in Ayurveda."),
     F("Where do many Hindu homes grow a tulsi plant?", "in the courtyard", ["on the roof", "in the kitchen", "by the gate"], "Many Hindu homes keep a tulsi plant in the courtyard."),
-    F("What is the ceremonial wedding of the tulsi plant called?", "Tulsi Vivah", ["Tulsi Puja", "Tulsi Diwali", "Tulsi Holi"], "The plant's festive wedding is called Tulsi Vivah."),
+    F("What is the ceremonial wedding of the tulsi plant called?", "Tulsi Vivah", ["Tulsi Puja", "Tulsi Diwali", "Tulsi Holi"], "The ceremonial wedding of the tulsi plant is called Tulsi Vivah."),
   ]),
   T('shizuoka', 'Shizuoka', [
     F("In which country is Shizuoka?", "Japan", ["China", "Korea", "Taiwan"], "Shizuoka is in Japan."),
@@ -30,7 +30,7 @@ export default [
   T('mongolian-milk-tea', 'Mongolian Salty Milk Tea', [
     F("What is Mongolian milk tea called?", "suutei tsai", ["po cha", "chai", "noon chai"], "Mongolian milk tea is called suutei tsai."),
     F("Is Mongolian milk tea sweet or salty?", "salty", ["sweet", "sour", "spicy"], "Mongolian milk tea is salty."),
-    F("What form of compressed tea is often used?", "brick tea", ["loose leaf", "tea bags", "powder"], "Mongolians often use brick tea."),
+    F("What form of compressed tea is often used?", "brick tea", ["loose leaf", "tea bags", "powder"], "Mongolian salty milk tea is often made from compressed brick tea."),
     F("What traditional home is the tea served in?", "ger", ["igloo", "tipi", "hut"], "The tea is served in a ger, or yurt."),
     F("What do people sometimes add to make the tea a meal?", "dumplings and millet", ["chocolate", "fruit", "ice"], "People add dumplings and millet to make a meal."),
     F("Which milk besides cow's is used in the tea?", "yak or camel", ["goat only", "sheep only", "horse only"], "Herders also use yak or camel milk."),

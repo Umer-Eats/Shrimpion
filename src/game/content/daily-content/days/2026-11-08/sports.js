@@ -12,13 +12,13 @@ export default [
   T('diego-maradona', 'Diego Maradona', [
     F("Which country did Diego Maradona play for?", "Argentina", ["Brazil", "Uruguay", "Italy"], "Diego Maradona played for Argentina."),
     F("In which year did Maradona win the World Cup?", "1986", ["1978", "1990", "1994"], "Diego Maradona won the World Cup in 1986."),
-    F("What is Maradona's handball goal against England called?", "Hand of God", ["Golden Goal", "Miracle Goal", "Fist of Fate"], "Diego Maradona’s handball goal is called the Hand of God."),
+    F("What is Maradona's handball goal against England called?", "Hand of God", ["Golden Goal", "Miracle Goal", "Fist of Fate"], "Diego Maradona's handball goal against England is called the Hand of God."),
     F("Which Italian club did Maradona lead to league titles?", "Napoli", ["Juventus", "AC Milan", "Roma"], "Diego Maradona led Napoli to league titles."),
-    F("What was Maradona's second goal against England in 1986 voted?", "Goal of the Century", ["Goal of the Year", "Best Solo Goal", "Golden Boot"], "Diego Maradona’s second goal was voted the Goal of the Century."),
+    F("What was Maradona's second goal against England in 1986 voted?", "Goal of the Century", ["Goal of the Year", "Best Solo Goal", "Golden Boot"], "Diego Maradona’s second goal against England at the 1986 World Cup was later voted the Goal of the Century."),
     F("Which club in Buenos Aires did Maradona support and play for?", "Boca Juniors", ["River Plate", "Racing Club", "Independiente"], "Diego Maradona played for Boca Juniors."),
   ]),
   T('indy-500', 'The Indianapolis 500', [
-    F("How many laps of the 2.5-mile oval make up the Indy 500?", "200", ["100", "250", "500"], "Drivers complete 200 laps of the 2.5-mile oval."),
+    F("How many laps of the 2.5-mile oval make up the Indy 500?", "200", ["100", "250", "500"], "At the Indy 500, drivers complete 200 laps of the 2.5-mile Indianapolis Motor Speedway oval."),
     F("What does the winner traditionally drink?", "milk", ["champagne", "water", "lemonade"], "The Indy 500 winner traditionally drinks milk."),
     F("What is the Indianapolis track nicknamed?", "the Brickyard", ["the Oval", "the Speedbowl", "the Ring"], "The track is nicknamed the Brickyard."),
     F("What do winners kiss at the finish line?", "the yard of bricks", ["the trophy", "the flag", "the car"], "Winners kiss the yard of bricks at the finish line."),

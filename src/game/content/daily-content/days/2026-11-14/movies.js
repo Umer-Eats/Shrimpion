@@ -4,7 +4,7 @@ export default [
   T('apocalypse-now', 'Apocalypse Now', [
     F("Who directed Apocalypse Now?", "Francis Ford Coppola", ["Oliver Stone", "Stanley Kubrick", "Martin Scorsese"], "Francis Ford Coppola directed Apocalypse Now."),
     F("Which war is Apocalypse Now set in?", "Vietnam War", ["World War II", "Korean War", "Gulf War"], "Apocalypse Now is set in the Vietnam War."),
-    F("Which novel inspired Apocalypse Now?", "Heart of Darkness", ["Moby-Dick", "The Naked and the Dead", "Catch-22"], "Joseph Conrad's Heart of Darkness inspired it."),
+    F("Which novel inspired Apocalypse Now?", "Heart of Darkness", ["Moby-Dick", "The Naked and the Dead", "Catch-22"], "Joseph Conrad’s novel Heart of Darkness inspired the film Apocalypse Now."),
     F("Which actor played Colonel Kurtz?", "Marlon Brando", ["Martin Sheen", "Robert Duvall", "Dennis Hopper"], "Marlon Brando played Colonel Kurtz."),
     F("What does Colonel Kilgore love the smell of in the morning?", "napalm", ["coffee", "rain", "victory"], "Kilgore loves the smell of napalm."),
     F("Which Wagner piece plays during the helicopter attack?", "Ride of the Valkyries", ["Bridal Chorus", "Tristan Prelude", "Siegfried's March"], "Ride of the Valkyries plays during the attack."),
@@ -36,10 +36,10 @@ export default [
   T('pinocchio', 'Pinocchio', [
     F("What is Pinocchio made of?", "wood", ["stone", "clay", "cloth"], "Pinocchio is made of wood."),
     F("What happens to Pinocchio's nose when he lies?", "it grows", ["it glows", "it shrinks", "it sneezes"], "Pinocchio’s nose changes when he lies: it grows."),
-    F("Who carved Pinocchio?", "Geppetto", ["Stromboli", "Jiminy", "Figaro"], "Geppetto carved him."),
+    F("Who carved Pinocchio?", "Geppetto", ["Stromboli", "Jiminy", "Figaro"], "The woodcarver Geppetto carved the puppet Pinocchio."),
     F("Who wrote the original Pinocchio?", "Carlo Collodi", ["Italo Calvino", "Hans Andersen", "Gianni Rodari"], "Carlo Collodi wrote the original Pinocchio."),
     F("Which insect is Pinocchio's conscience in Disney's film?", "Jiminy Cricket", ["Bugsy Bee", "Freddy Fly", "Larry Ladybug"], "Jiminy Cricket is his conscience."),
-    F("What swallows Geppetto at sea?", "a giant whale", ["a shark", "a squid", "a storm"], "At sea, a giant whale swallows him."),
+    F("What swallows Geppetto at sea?", "a giant whale", ["a shark", "a squid", "a storm"], "In Disney’s Pinocchio, Geppetto is swallowed at sea by a giant whale named Monstro."),
   ]),
   T('caligari', 'The Cabinet of Dr. Caligari', [
     F("Which country made The Cabinet of Dr. Caligari?", "Germany", ["France", "Russia", "USA"], "The Cabinet of Dr. Caligari was made in Germany."),
@@ -55,6 +55,6 @@ export default [
     F("What shape is the Golden Globe trophy?", "a globe", ["a star", "a statue", "a cup"], "The trophy is a globe on a stand."),
     F("How are Globe film awards split, unlike the Oscars?", "drama and comedy", ["old and new", "short and long", "color and black"], "Films are split into drama and comedy."),
     F("In which year were the first Golden Globes held?", "1944", ["1924", "1964", "1984"], "The first Golden Globes were held in 1944."),
-    F("Which hotel hosts the Golden Globes?", "Beverly Hilton", ["Ritz", "Plaza", "Savoy"], "The Beverly Hilton hosts them."),
+    F("Which hotel hosts the Golden Globes?", "Beverly Hilton", ["Ritz", "Plaza", "Savoy"], "The Beverly Hilton hotel has often hosted the Golden Globes ceremony."),
   ]),
 ];

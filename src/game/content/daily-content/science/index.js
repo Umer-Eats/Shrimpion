@@ -258,7 +258,7 @@ const TOPICS = [
   ]),
   T('sound', 'Sound', [
     F('What unit measures loudness?', 'decibel', ['hertz', 'watt', 'lumen'], 'Loudness is measured in decibels.'),
-    F('What is a reflected sound you hear again called?', 'echo', ['drone', 'chord', 'buzz'], 'A sound bounced back to you is an echo.'),
+    F('What is a reflected sound you hear again called?', 'echo', ['drone', 'chord', 'buzz'], "A reflected sound you hear again is called an echo."),
     F('What unit measures a sound’s pitch, or frequency?', 'hertz', ['decibels', 'newtons', 'joules'], 'Pitch, or frequency, is measured in hertz.'),
     F('Sound travels fastest through which state of matter?', 'solids', ['gases', 'liquids', 'vacuum'], 'Sound travels fastest through solids.'),
     F('Sounds too high-pitched for humans to hear are called what?', 'ultrasound', ['infrasound', 'white noise', 'feedback'], 'Pitches too high for humans to hear are called ultrasound.'),
@@ -292,7 +292,7 @@ const TOPICS = [
     F('Nothing can escape a black hole, not even what?', 'light', ['sound', 'heat', 'dust'], 'Nothing can escape a black hole, not even light.'),
     F('A black hole can form when what collapses?', 'a massive star', ['a planet', 'a comet', 'a moon'], 'A black hole can form when a massive star collapses.'),
     F('What is the edge of a black hole called?', 'event horizon', ['photon ring', 'dark border', 'outer rim'], 'The edge of a black hole is its event horizon.'),
-    F('What is the black hole at the center of the Milky Way called?', 'Sagittarius A*', ['Cygnus X-1', 'Orion B', 'Andromeda A*'], 'The black hole at the Milky Way’s center is Sagittarius A*.'),
+    F('What is the black hole at the center of the Milky Way called?', 'Sagittarius A*', ['Cygnus X-1', 'Orion B', 'Andromeda A*'], "The black hole at the center of the Milky Way is called Sagittarius A*."),
     F('The first photo of a black hole, in 2019, showed one in which galaxy?', 'M87', ['M31', 'M51', 'M104'], 'The first photo of a black hole, in 2019, showed one in galaxy M87.'),
     F('What is the stretching of things falling into a black hole nicknamed?', 'spaghettification', ['noodling', 'stringing', 'unraveling'], 'Stretching things falling into a black hole is nicknamed spaghettification.'),
   ]),

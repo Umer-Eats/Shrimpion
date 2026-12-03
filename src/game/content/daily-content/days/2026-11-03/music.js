@@ -12,7 +12,7 @@ export default [
   T('abba', 'ABBA', [
     F("From which country is ABBA?", "Sweden", ["Norway", "Denmark", "Finland"], "ABBA is from Sweden."),
     F("With which song did ABBA win Eurovision in 1974?", "Waterloo", ["Dancing Queen", "Mamma Mia", "SOS"], "ABBA won Eurovision in 1974 with Waterloo."),
-    F("How was the name ABBA formed?", "members' initials", ["a Swedish word", "a fish brand", "a city name"], "The name comes from the members' initials: Agnetha, Björn, Benny and Anni-Frid."),
+    F("How was the name ABBA formed?", "members' initials", ["a Swedish word", "a fish brand", "a city name"], "ABBA comes from the members' initials: Agnetha, Björn, Benny and Anni-Frid."),
     F("Which stage musical is built around ABBA songs?", "Mamma Mia!", ["Chess", "Waterloo!", "Thank You for the Music"], "The musical Mamma Mia! is built around ABBA songs."),
     F("Which 2022 virtual concert features digital ABBA avatars?", "ABBA Voyage", ["ABBA Gold", "ABBA Live", "ABBAtars"], "ABBA Voyage opened in London in 2022, featuring digital avatars of the band."),
     F("Which canned fish company shared the ABBA name in Sweden?", "Abba Seafood", ["Ikea Fish", "Bonnier Fisk", "Göteborg Can"], "The band had to ask the canned fish company Abba Seafood for permission to use the name."),

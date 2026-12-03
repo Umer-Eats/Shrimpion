@@ -23,7 +23,7 @@ export default [
     F("Which country did James Taylor start tea growing in?", "Sri Lanka", ["India", "Kenya", "China"], "James Taylor of Loolecondera started tea growing in Sri Lanka."),
     F("What was Sri Lanka called in Taylor's day?", "Ceylon", ["Siam", "Burma", "Formosa"], "James Taylor was then called Ceylon."),
     F("Which crop did tea replace in Ceylon?", "coffee", ["rice", "cotton", "rubber"], "Tea replaced coffee after a blight."),
-    F("What disease destroyed Ceylon's coffee?", "coffee rust", ["blight", "mildew", "locusts"], "A fungus, coffee rust, destroyed it."),
+    F("What disease destroyed Ceylon's coffee?", "coffee rust", ["blight", "mildew", "locusts"], "The fungal disease coffee rust devastated Ceylon’s coffee plantations, encouraging a shift to tea."),
     F("Which country was James Taylor from?", "Scotland", ["England", "Ireland", "Wales"], "James Taylor was from Scotland."),
     F("In which year did Taylor plant his first tea field?", "1867", ["1767", "1907", "1947"], "James Taylor planted his first field in 1867."),
   ]),
@@ -38,7 +38,7 @@ export default [
   T('chashaku', 'The Chashaku Scoop', [
     F("What is a chashaku used for?", "scooping matcha", ["stirring", "pouring", "cutting"], "A chashaku is for scooping matcha."),
     F("What is a chashaku usually made of?", "bamboo", ["metal", "plastic", "stone"], "The Chashaku Scoop is usually made of bamboo."),
-    F("Which country's tea ceremony uses the chashaku?", "Japan", ["China", "India", "Turkey"], "Japan's tea ceremony uses it."),
+    F("Which country's tea ceremony uses the chashaku?", "Japan", ["China", "India", "Turkey"], "The chashaku bamboo scoop is used in Japan’s tea ceremony."),
     F("Which tea master is said to have carved his own chashaku?", "Sen no Rikyū", ["Lu Yu", "Eisai", "Kūkai"], "Sen no Rikyū carved his own."),
     F("What is a poetic name given to a chashaku called?", "a mei", ["a haiku", "a kanji", "a koan"], "Each chashaku can be given a mei."),
     F("About how many scoops of matcha go into a usucha bowl?", "one and a half", ["five", "ten", "half"], "About one and a half scoops go into usucha."),
@@ -47,8 +47,8 @@ export default [
     F("What is a chaikhana?", "a teahouse", ["a bakery", "a mosque", "a market"], "A chaikhana is a teahouse."),
     F("Which kind of tea is most popular in Uzbekistan?", "green tea", ["black tea", "white tea", "pu-erh"], "Uzbeks most often drink green tea."),
     F("What is the raised platform for sitting in a chaikhana called?", "a tapchan", ["a divan", "a sofa", "a kang"], "Guests sit on a tapchan."),
-    F("Why do Uzbek hosts pour tea back into the pot three times?", "to mix it", ["for luck", "to cool it", "to clean it"], "Pouring back three times helps to mix it."),
-    F("Why does a host fill a guest's cup only partly?", "to keep serving", ["to save tea", "for luck", "it's rude to"], "A half cup means the host wants to keep serving."),
+    F("Why do Uzbek hosts pour tea back into the pot three times?", "to mix it", ["for luck", "to cool it", "to clean it"], "Uzbek hosts can pour brewed tea back into the pot three times to mix it before serving."),
+    F("Why does a host fill a guest's cup only partly?", "to keep serving", ["to save tea", "for luck", "it's rude to"], "In Uzbek tea hospitality, filling a guest’s cup only partly can signal that the host wants to keep serving fresh tea."),
     F("Which famous rice dish is often eaten at chaikhanas?", "plov", ["sushi", "paella", "risotto"], "The famous rice dish plov is often eaten at Uzbek chaikhanas."),
   ]),
 ];

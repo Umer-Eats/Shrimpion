@@ -29,8 +29,8 @@ export default [
     F("Which ancient people wrote with Maya glyphs?", "Maya", ["Aztec", "Inca", "Olmec"], "The Maya wrote with glyphs."),
     F("What were Maya books, folded like screens, called?", "codices", ["scrolls", "tablets", "quipus"], "Maya books are called codices."),
     F("How many Maya codices survive?", "four", ["one", "forty", "four hundred"], "Only four codices survive."),
-    F("Which Spanish bishop burned many Maya books in 1562?", "Diego de Landa", ["Hernán Cortés", "Bartolomé de las Casas", "Francisco Pizarro"], "Diego de Landa burned many books."),
-    F("Which Russian scholar helped crack Maya writing?", "Yuri Knorozov", ["Michael Ventris", "Linda Schele", "Eric Thompson"], "Yuri Knorozov helped crack it."),
+    F("Which Spanish bishop burned many Maya books in 1562?", "Diego de Landa", ["Hernán Cortés", "Bartolomé de las Casas", "Francisco Pizarro"], "Spanish Franciscan Diego de Landa, who later became a bishop, ordered the destruction of many Maya books in 1562."),
+    F("Which Russian scholar helped crack Maya writing?", "Yuri Knorozov", ["Michael Ventris", "Linda Schele", "Eric Thompson"], "Soviet scholar Yuri Knorozov helped decipher Maya writing by demonstrating that many glyphs represented sounds."),
     F("Which European city holds the best-known Maya codex?", "Dresden", ["Madrid", "Paris", "London"], "The Dresden Codex is the best known."),
   ]),
   T('neologisms', 'Neologisms', [
@@ -38,8 +38,8 @@ export default [
     F("Which writer coined the most words in English, like bedroom?", "William Shakespeare", ["Charles Dickens", "Geoffrey Chaucer", "Samuel Johnson"], "William Shakespeare coined hundreds of words."),
     F("Which word did Lewis Carroll coin by blending chuckle and snort?", "chortle", ["giggle", "snicker", "guffaw"], "Carroll coined chortle."),
     F("Which word did Isaac Asimov coin for the study of robots?", "robotics", ["cybernetics", "android", "automaton"], "Asimov coined robotics."),
-    F("Which word did a Czech play introduce in 1920?", "robot", ["computer", "android", "cyborg"], "Karel Čapek's play introduced robot."),
-    F("What is a word formed by blending two words called?", "portmanteau", ["palindrome", "anagram", "acronym"], "A blended word is a portmanteau."),
+    F("Which word did a Czech play introduce in 1920?", "robot", ["computer", "android", "cyborg"], "Czech writer Karel Čapek’s 1920 play R.U.R. introduced the word robot."),
+    F("What is a word formed by blending two words called?", "portmanteau", ["palindrome", "anagram", "acronym"], "A word formed by blending two words is called a portmanteau."),
   ]),
   T('words-of-year', 'Words of the Year', [
     F("Which dictionary picks an annual Word of the Year in Britain?", "Oxford", ["Collins only", "Chambers", "Webster"], "Oxford picks a Word of the Year."),

@@ -9,7 +9,7 @@ export default [
     F("What color are the lapacho tree's flowers?", "pink", ["white", "blue", "black"], "The lapacho’s flowers are bright pink."),
     F("What is lapacho also called?", "pau d'arco", ["rooibos", "yerba", "honeybush"], "Lapacho is also called pau d'arco."),
     F("Does lapacho contain caffeine?", "no", ["yes", "a lot", "only when aged"], "Lapacho has no caffeine at all."),
-    F("What does pau d'arco mean in Portuguese?", "bow stick", ["red tree", "sacred bark", "pink flower"], "Lapacho means bow stick, as bows were made from it."),
+    F("What does pau d'arco mean in Portuguese?", "bow stick", ["red tree", "sacred bark", "pink flower"], "The Portuguese name pau d’arco means bow stick, referring to wood historically used to make bows."),
   ]),
   T('baozhong', 'Baozhong', [
     F("Which island is Baozhong tea from?", "Taiwan", ["Hainan", "Okinawa", "Java"], "Baozhong comes from Taiwan."),
@@ -17,14 +17,14 @@ export default [
     F("What does Baozhong mean?", "wrapped kind", ["green dragon", "high mountain", "spring bud"], "Baozhong means wrapped kind."),
     F("What was Baozhong originally wrapped in?", "paper", ["leaves", "cloth", "bamboo"], "Baozhong was wrapped in paper."),
     F("What shape are Baozhong leaves?", "long twisted strips", ["tight balls", "flat needles", "bricks"], "Baozhong’s leaves are long twisted strips."),
-    F("Which district near Taipei is famous for Baozhong?", "Pinglin", ["Alishan", "Lishan", "Muzha"], "Pinglin is famous for it."),
+    F("Which district near Taipei is famous for Baozhong?", "Pinglin", ["Alishan", "Lishan", "Muzha"], "The Pinglin district near Taipei is renowned for its Baozhong tea."),
   ]),
   T('tetley', 'Tetley', [
     F("Which country did Tetley tea start in?", "England", ["India", "Scotland", "Ireland"], "Tetley started in England."),
     F("What were the Tetley brothers first selling?", "salt", ["coffee", "sugar", "spice"], "The Tetley first sold salt."),
     F("In which year did Tetley bring tea bags to Britain?", "1953", ["1903", "1933", "1973"], "Tetley brought tea bags to Britain in 1953."),
-    F("What shape tea bag did Tetley launch in 1989?", "round", ["square", "pyramid", "triangle"], "Tetley launched round bags."),
-    F("Which Indian company bought Tetley in 2000?", "Tata", ["Reliance", "Infosys", "Mahindra"], "Tata bought it."),
+    F("What shape tea bag did Tetley launch in 1989?", "round", ["square", "pyramid", "triangle"], "Tetley launched round tea bags in 1989."),
+    F("Which Indian company bought Tetley in 2000?", "Tata", ["Reliance", "Infosys", "Mahindra"], "The Indian company Tata acquired the British tea company Tetley in 2000."),
     F("Who were the cartoon mascots in Tetley ads?", "Tetley Tea Folk", ["Tea Gnomes", "Tea Fairies", "Brew Crew"], "The mascots were the Tetley Tea Folk."),
   ]),
   T('bettys', 'Bettys Café Tea Rooms', [
@@ -37,7 +37,7 @@ export default [
   ]),
   T('aged-tea', 'Aged Tea', [
     F("Which Chinese tea is famous for aging like wine?", "pu-erh", ["sencha", "jasmine", "matcha"], "Good pu-erh ages like wine."),
-    F("Which Yunnan city gave pu-erh its name?", "Pu'er", ["Kunming", "Dali", "Lijiang"], "Aged Tea is named after Pu'er."),
+    F("Which Yunnan city gave pu-erh its name?", "Pu'er", ["Kunming", "Dali", "Lijiang"], "The Yunnan city of Pu'er gave its name to pu-erh tea."),
     F("What shapes is pu-erh often pressed into?", "cakes", ["balls only", "sticks", "sheets"], "Pu-erh is pressed into cakes."),
     F("Which aged white tea is prized in China?", "aged Shou Mei", ["aged sencha", "aged Earl Grey", "aged chai"], "Old aged Shou Mei is prized."),
     F("Which tea is aged inside a hollowed citrus?", "tangerine pu-erh", ["lemon chai", "orange sencha", "lime oolong"], "Citrus-cased tangerine pu-erh is aged in the fruit."),
@@ -48,7 +48,7 @@ export default [
     F("What is a billy?", "a tin can pot", ["a teapot", "a mug", "a kettle drum"], "A billy is a tin can pot."),
     F("Where is billy tea brewed?", "over a campfire", ["on a stove", "in a microwave", "in the sun"], "Billy tea is brewed over a campfire."),
     F("Which leaf is sometimes added to billy tea?", "gum leaf", ["mint leaf", "bay leaf", "basil leaf"], "Bushmen added a gum leaf."),
-    F("Which song mentions waiting till his billy boiled?", "Waltzing Matilda", ["Advance Australia Fair", "Home Among the Gum Trees", "Down Under"], "Waltzing Matilda mentions it."),
+    F("Which song mentions waiting till his billy boiled?", "Waltzing Matilda", ["Advance Australia Fair", "Home Among the Gum Trees", "Down Under"], "The Australian song Waltzing Matilda includes a line about waiting until a billy, or camp kettle, boils."),
     F("How do bushmen mix the leaves without a spoon?", "swinging the billy", ["shaking a bag", "blowing", "stirring with a stick only"], "Australian bushmen mix by swinging the billy."),
   ]),
 ];

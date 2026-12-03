@@ -3,22 +3,22 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('lascaux', 'Lascaux Cave Paintings', [
     F("Which country is the Lascaux cave in?", "France", ["Spain", "Italy", "Portugal"], "The Lascaux cave is in France."),
-    F("Who found Lascaux in 1940?", "four teenagers", ["a priest", "a farmer", "soldiers"], "Lascaux Cave Paintings was found by four teenagers and a dog."),
+    F("Who found Lascaux in 1940?", "four teenagers", ["a priest", "a farmer", "soldiers"], "In 1940, four teenagers stumbled on the Lascaux cave and its prehistoric paintings."),
     F("About how old are the Lascaux paintings?", "17,000 years", ["1,700 years", "170,000 years", "500 years"], "Lascaux Cave Paintings are about 17,000 years old."),
     F("Which animals appear most often at Lascaux?", "horses", ["lions", "fish", "birds"], "Painted horses appear most often."),
-    F("Why was Lascaux closed to the public in 1963?", "breath damaged it", ["a flood", "a war", "a collapse"], "Visitors' breath damaged it."),
+    F("Why was Lascaux closed to the public in 1963?", "breath damaged it", ["a flood", "a war", "a collapse"], "The Lascaux cave closed to the public in 1963 after visitors’ breath damaged its paintings by changing the cave environment."),
     F("What is the replica cave for visitors called?", "Lascaux IV", ["Lascaux Lite", "New Lascaux", "Lascaux Park"], "Visitors tour Lascaux IV."),
   ]),
   T('neuschwanstein', 'Neuschwanstein Castle', [
     F("Which country is Neuschwanstein Castle in?", "Germany", ["Austria", "Switzerland", "France"], "Neuschwanstein Castle is in Germany."),
-    F("Which king built Neuschwanstein?", "Ludwig II", ["Frederick I", "Wilhelm II", "Otto I"], "King Ludwig II built it."),
+    F("Which king built Neuschwanstein?", "Ludwig II", ["Frederick I", "Wilhelm II", "Otto I"], "Bavaria’s King Ludwig II commissioned Neuschwanstein Castle."),
     F("What was Ludwig II's nickname?", "the Fairy Tale King", ["the Iron King", "the Bald King", "the Sun King"], "Neuschwanstein Castle was the Fairy Tale King."),
-    F("Which Disney castle was inspired by Neuschwanstein?", "Sleeping Beauty Castle", ["Cinderella Castle", "Beast's Castle", "Elsa's Palace"], "Sleeping Beauty Castle was inspired by it."),
+    F("Which Disney castle was inspired by Neuschwanstein?", "Sleeping Beauty Castle", ["Cinderella Castle", "Beast's Castle", "Elsa's Palace"], "Neuschwanstein Castle helped inspire Sleeping Beauty Castle at Disneyland."),
     F("Which composer's operas inspired the castle's rooms?", "Richard Wagner", ["Mozart", "Verdi", "Brahms"], "Neuschwanstein Castle’s rooms honor Richard Wagner."),
     F("How long did Ludwig live in the castle?", "only 172 days", ["50 years", "10 years", "never"], "Neuschwanstein Castle stayed only 172 days."),
   ]),
   T('bicycle', 'The Bicycle', [
-    F("What was the early pedal-less bicycle called?", "dandy horse", ["penny-farthing", "boneshaker", "tandem"], "The first one was the dandy horse."),
+    F("What was the early pedal-less bicycle called?", "dandy horse", ["penny-farthing", "boneshaker", "tandem"], "The early pedal-less bicycle was called the dandy horse."),
     F("Which bike had a huge front wheel?", "penny-farthing", ["dandy horse", "safety bicycle", "BMX"], "The penny-farthing had a huge front wheel."),
     F("Which Scottish vet invented the air-filled tire?", "John Dunlop", ["John McAdam", "James Watt", "Alexander Bell"], "John Dunlop invented the air-filled tire."),
     F("Which country has more bikes than people?", "Netherlands", ["China", "Denmark", "Japan"], "The Netherlands has more bikes than people."),
@@ -27,11 +27,11 @@ export default [
   ]),
   T('gold-rush', 'The Gold Rush', [
     F("Which US state had the famous 1849 gold rush?", "California", ["Alaska", "Nevada", "Colorado"], "The 1849 rush was in California."),
-    F("What were the 1849 prospectors called?", "forty-niners", ["sooners", "pioneers", "gold diggers"], "The Gold Rush were called forty-niners."),
-    F("At whose mill was gold found in 1848?", "Sutter's Mill", ["Miller's Mill", "Gold Mill", "Smith's Mill"], "Gold was found at Sutter's Mill."),
-    F("Which Canadian region had a gold rush in 1896?", "the Klondike", ["Ontario", "Quebec", "Nova Scotia"], "Prospectors rushed the Klondike."),
+    F("What were the 1849 prospectors called?", "forty-niners", ["sooners", "pioneers", "gold diggers"], "During the California Gold Rush, the prospectors who arrived in 1849 became known as forty-niners."),
+    F("At whose mill was gold found in 1848?", "Sutter's Mill", ["Miller's Mill", "Gold Mill", "Smith's Mill"], "In 1848, James Marshall found gold at Sutter's Mill, helping set off the California Gold Rush."),
+    F("Which Canadian region had a gold rush in 1896?", "the Klondike", ["Ontario", "Quebec", "Nova Scotia"], "Gold discovered in 1896 in the Klondike region of Canada’s Yukon drew prospectors in a major gold rush."),
     F("Which jeans maker got rich supplying miners?", "Levi Strauss", ["Wrangler", "Lee", "Calvin Klein"], "Levi Strauss sold them sturdy pants."),
-    F("Which San Francisco football team is named after the miners?", "49ers", ["Raiders", "Giants", "Warriors"], "The 49ers are named for them."),
+    F("Which San Francisco football team is named after the miners?", "49ers", ["Raiders", "Giants", "Warriors"], "San Francisco’s football team is called the 49ers after the prospectors who joined the California Gold Rush."),
   ]),
   T('snakes', 'Snakes', [
     F("How do snakes smell?", "with their tongues", ["with their eyes", "with their tails", "with scales"], "Snakes smell with their tongues."),
@@ -44,7 +44,7 @@ export default [
   T('tulip-mania', 'Tulip Mania', [
     F("Which country had Tulip Mania in the 1630s?", "Netherlands", ["Turkey", "France", "England"], "Tulip Mania gripped the Netherlands."),
     F("Which country did tulips originally come from?", "Turkey", ["Netherlands", "China", "Spain"], "Tulips came from Turkey."),
-    F("What made striped tulips so prized?", "a virus", ["paint", "rare soil", "crossbreeding only"], "The stripes came from a virus."),
+    F("What made striped tulips so prized?", "a virus", ["paint", "rare soil", "crossbreeding only"], "The prized stripes on some tulips during Tulip Mania were caused by a virus."),
     F("Which tulip was the most prized?", "Semper Augustus", ["Black Parrot", "Queen of Night", "Red Emperor"], "Semper Augustus was the prize."),
     F("In which year did the tulip market crash?", "1637", ["1537", "1737", "1837"], "The crash came in 1637."),
     F("What is Tulip Mania often called today?", "the first bubble", ["the first bank", "the first war", "the first fair"], "Tulip Mania is called the first bubble."),

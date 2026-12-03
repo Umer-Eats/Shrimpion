@@ -9,7 +9,7 @@ export default [
     F("Which novel by Rushdie won the 1981 Booker?", "Midnight's Children", ["Shame", "The Moor's Last Sigh", "Fury"], "Salman Rushdie's Midnight's Children won in 1981."),
     F("At what moment are the midnight's children born?", "India's independence", ["New Year", "a solar eclipse", "the moon landing"], "The children in Midnight’s Children are born at India's independence."),
     F("Which children's book did Rushdie write for his son?", "Haroun", ["Luka", "Grimus", "Fury"], "Salman Rushdie wrote Haroun and the Sea of Stories."),
-    F("Which 2024 memoir is about surviving an attack?", "Knife", ["Joseph Anton", "Victory City", "Shame"], "Salman Rushdie’s memoir is Knife."),
+    F("Which 2024 memoir is about surviving an attack?", "Knife", ["Joseph Anton", "Victory City", "Shame"], "Salman Rushdie recounts surviving a stabbing attack in his 2024 memoir Knife."),
     F("Which pen name did Rushdie use in hiding?", "Joseph Anton", ["John Smith", "Saleem Sinai", "Haroun"], "Salman Rushdie used Joseph Anton."),
   ]),
   T('murakami', 'Haruki Murakami', [
@@ -18,7 +18,7 @@ export default [
     F("Which business did Murakami run before writing?", "a jazz bar", ["a bookshop", "a café", "a record store"], "Haruki Murakami ran a jazz bar."),
     F("Which sport does Murakami write a memoir about?", "running", ["swimming", "baseball", "cycling"], "Haruki Murakami wrote about running."),
     F("Which animal appears often in Murakami's books?", "cats", ["dogs", "horses", "fish"], "Lost cats appear often."),
-    F("Which three-volume novel by Murakami echoes Orwell's 1984?", "1Q84", ["Kafka on the Shore", "IQ84", "After Dark"], "Haruki Murakami wrote 1Q84."),
+    F("Which three-volume novel by Murakami echoes Orwell's 1984?", "1Q84", ["Kafka on the Shore", "IQ84", "After Dark"], "Haruki Murakami’s three-volume novel 1Q84 takes its title from George Orwell’s 1984."),
   ]),
   T('candide', 'Candide', [
     F("Who wrote Candide?", "Voltaire", ["Rousseau", "Diderot", "Montesquieu"], "Voltaire wrote Candide."),
@@ -38,8 +38,8 @@ export default [
   ]),
   T('library-of-congress', 'The Library of Congress', [
     F("Which city is the Library of Congress in?", "Washington, D.C.", ["New York", "Boston", "Philadelphia"], "The Library of Congress is in Washington, D.C."),
-    F("Whose personal library restarted it after 1814?", "Thomas Jefferson", ["George Washington", "John Adams", "Ben Franklin"], "Thomas Jefferson sold his library."),
-    F("What destroyed the first collection in 1814?", "British troops", ["a flood", "an earthquake", "termites"], "British troops burned it."),
+    F("Whose personal library restarted it after 1814?", "Thomas Jefferson", ["George Washington", "John Adams", "Ben Franklin"], "After the Library of Congress lost its books in 1814, Thomas Jefferson sold his personal library to rebuild its collection."),
+    F("What destroyed the first collection in 1814?", "British troops", ["a flood", "an earthquake", "termites"], "British troops destroyed the first Library of Congress collection when they burned the Capitol in 1814."),
     F("What is the library's rank among libraries by items?", "largest", ["second", "tenth", "smallest"], "The Library of Congress is the largest library."),
     F("Which famous Bible does it hold?", "Gutenberg Bible", ["King James first", "Book of Kells", "Codex Sinaiticus"], "The Library of Congress holds a Gutenberg Bible."),
     F("Which national poet role does the library appoint?", "Poet Laureate", ["Poet General", "Chief Poet", "Bard"], "The Library of Congress appoints the Poet Laureate."),

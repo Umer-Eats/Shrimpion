@@ -2,7 +2,7 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('euler-identity', "Euler's Identity", [
-    F("Which equation links e, i, pi, 1 and 0?", "Euler's identity", ["Pythagoras's theorem", "Fermat's theorem", "Bayes's rule"], "That is Euler's identity."),
+    F("Which equation links e, i, pi, 1 and 0?", "Euler's identity", ["Pythagoras's theorem", "Fermat's theorem", "Bayes's rule"], "The equation e^(iπ) + 1 = 0 links e, i, and π and is known as Euler's identity."),
     F("What does e to the i pi equal?", "minus 1", ["0", "1", "pi"], "Euler's Identity equals minus 1."),
     F("How many fundamental constants does it contain?", "five", ["three", "four", "seven"], "Euler's Identity contains five constants."),
     F("Which physicist called it our jewel?", "Richard Feynman", ["Albert Einstein", "Stephen Hawking", "Niels Bohr"], "Richard Feynman called it our jewel."),
@@ -20,7 +20,7 @@ export default [
   T('tao', 'Terence Tao', [
     F("Which country is Terence Tao from?", "Australia", ["Canada", "UK", "Singapore"], "Terence Tao is from Australia."),
     F("At what age did Tao win an Olympiad gold medal?", "13", ["10", "16", "18"], "Terence Tao won gold at 13."),
-    F("Which prize did Tao win in 2006?", "Fields Medal", ["Abel Prize", "Nobel Prize", "Wolf Prize"], "Terence Tao won the Fields Medal."),
+    F("Which prize did Tao win in 2006?", "Fields Medal", ["Abel Prize", "Nobel Prize", "Wolf Prize"], "In 2006, Terence Tao won the Fields Medal."),
     F("Which university does Tao teach at?", "UCLA", ["Harvard", "MIT", "Oxford"], "Terence Tao teaches at UCLA."),
     F("What did Tao prove about primes with Ben Green?", "arithmetic progressions", ["infinite twins", "no largest", "all odd"], "Terence Tao and Ben Green proved primes contain arithmetic progressions."),
     F("What is Tao often called?", "the Mozart of Math", ["the Einstein of Numbers", "the Prime King", "the Boy Genius"], "Terence Tao is called the Mozart of Math."),
@@ -35,10 +35,10 @@ export default [
   ]),
   T('pi-history', 'Pi Approximations in History', [
     F("Which fraction did Archimedes use for pi?", "22/7", ["3/1", "355/113", "16/5"], "Archimedes used 22/7 for pi."),
-    F("Which Chinese mathematician found 355/113 for pi?", "Zu Chongzhi", ["Liu Hui", "Sunzi", "Qin Jiushao"], "Zu Chongzhi found it."),
-    F("Which US state almost passed a law making pi 3.2?", "Indiana", ["Ohio", "Texas", "Kansas"], "Indiana almost did."),
-    F("Which Bible verse implies pi is 3?", "1 Kings", ["Genesis 1", "Exodus 3", "Psalm 23"], "A verse in 1 Kings implies it."),
-    F("Which Indian mathematician found fast pi series?", "Srinivasa Ramanujan", ["Brahmagupta", "Aryabhata", "Bhaskara"], "Srinivasa Ramanujan found them."),
+    F("Which Chinese mathematician found 355/113 for pi?", "Zu Chongzhi", ["Liu Hui", "Sunzi", "Qin Jiushao"], "Chinese mathematician Zu Chongzhi found 355/113 as a close approximation of π."),
+    F("Which US state almost passed a law making pi 3.2?", "Indiana", ["Ohio", "Texas", "Kansas"], "Indiana considered a bill in 1897 whose proposed circle geometry implied that π was 3.2."),
+    F("Which Bible verse implies pi is 3?", "1 Kings", ["Genesis 1", "Exodus 3", "Psalm 23"], "The biblical book 1 Kings describes a basin as 10 cubits wide and 30 around, which implies a value of 3 for π from those rounded dimensions."),
+    F("Which Indian mathematician found fast pi series?", "Srinivasa Ramanujan", ["Brahmagupta", "Aryabhata", "Bhaskara"], "Indian mathematician Srinivasa Ramanujan discovered rapidly converging series that can be used to compute π."),
     F("Which day celebrates pi?", "March 14", ["January 31", "July 22", "October 3"], "Pi Day is March 14."),
   ]),
   T('soccer-ball', "The Soccer Ball's Geometry", [
@@ -47,14 +47,14 @@ export default [
     F("How many pentagons are on the classic ball?", "12", ["10", "20", "6"], "The Soccer Ball's Geometry has 12 pentagons."),
     F("How many hexagons are on the classic ball?", "20", ["12", "18", "24"], "The Soccer Ball's Geometry has 20 hexagons."),
     F("What is the classic ball's shape called?", "truncated icosahedron", ["dodecahedron", "cube", "tetrahedron"], "The Soccer Ball's Geometry is a truncated icosahedron."),
-    F("Which carbon molecule has the same shape?", "buckminsterfullerene", ["graphene", "diamond", "benzene"], "C60, buckminsterfullerene, shares it."),
+    F("Which carbon molecule has the same shape?", "buckminsterfullerene", ["graphene", "diamond", "benzene"], "The molecule buckminsterfullerene has 60 carbon atoms in the same arrangement of pentagons and hexagons as a classic soccer ball."),
   ]),
   T('narcissistic-numbers', 'Narcissistic Numbers', [
-    F("Which number equals 1 cubed plus 5 cubed plus 3 cubed?", "153", ["135", "351", "315"], "That number is 153."),
+    F("Which number equals 1 cubed plus 5 cubed plus 3 cubed?", "153", ["135", "351", "315"], "Adding the cubes of 1, 5, and 3 gives 153, a three-digit narcissistic number."),
     F("What are numbers equal to sums of their digits' powers called?", "narcissistic", ["perfect", "happy", "lucky"], "Numbers equal to the sums of their digits each raised to the number of digits are called narcissistic."),
     F("Which other name do they go by?", "Armstrong numbers", ["Lennon numbers", "Neil numbers", "Moon numbers"], "Narcissistic Numbers are also Armstrong numbers."),
     F("How many fish did the disciples catch in John 21?", "153", ["100", "144", "12"], "The disciples in John 21 caught 153 fish."),
-    F("Which is the next three-digit one after 153?", "370", ["371", "407", "250"], "Next comes 370."),
+    F("Which is the next three-digit one after 153?", "370", ["371", "407", "250"], "The next three-digit narcissistic number after 153 is 370."),
     F("How many narcissistic numbers exist in base 10?", "88", ["10", "1,000", "infinite"], "There are exactly 88 base-ten narcissistic numbers."),
   ]),
 ];

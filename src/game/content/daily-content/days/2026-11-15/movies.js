@@ -2,7 +2,7 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('some-like-it-hot', 'Some Like It Hot', [
-    F("Who directed Some Like It Hot?", "Billy Wilder", ["Alfred Hitchcock", "Frank Capra", "John Ford"], "Billy Wilder directed it."),
+    F("Who directed Some Like It Hot?", "Billy Wilder", ["Alfred Hitchcock", "Frank Capra", "John Ford"], "Billy Wilder directed the comedy Some Like It Hot."),
     F("Which actress played Sugar Kane?", "Marilyn Monroe", ["Audrey Hepburn", "Grace Kelly", "Doris Day"], "Marilyn Monroe played Sugar Kane."),
     F("Why do the two musicians dress as women?", "to hide from gangsters", ["for a bet", "for a play", "for a party"], "Some Like It Hot disguise themselves to hide from gangsters."),
     F("Which massacre do the musicians witness?", "St. Valentine's Day", ["Boston Tea Party", "Pearl Harbor", "Wall Street"], "Some Like It Hot witness the St. Valentine's Day massacre."),
@@ -11,7 +11,7 @@ export default [
   ]),
   T('sofia-coppola', 'Sofia Coppola', [
     F("Who is Sofia Coppola's famous director father?", "Francis Ford Coppola", ["George Lucas", "Steven Spielberg", "Martin Scorsese"], "Sofia Coppola’s father is Francis Ford Coppola."),
-    F("Which Sofia Coppola film is set in Tokyo?", "Lost in Translation", ["Marie Antoinette", "Somewhere", "The Bling Ring"], "Lost in Translation is set in Tokyo."),
+    F("Which Sofia Coppola film is set in Tokyo?", "Lost in Translation", ["Marie Antoinette", "Somewhere", "The Bling Ring"], "The Sofia Coppola film Lost in Translation is set in Tokyo."),
     F("Which actor stars as Bob Harris in Lost in Translation?", "Bill Murray", ["Bill Paxton", "Jeff Bridges", "Kevin Costner"], "Bill Murray stars as Bob Harris."),
     F("Which Oscar did Coppola win for Lost in Translation?", "Best Original Screenplay", ["Best Director", "Best Picture", "Best Actress"], "Sofia Coppola won Best Original Screenplay."),
     F("Which French queen did Coppola make a film about?", "Marie Antoinette", ["Catherine de' Medici", "Joan of Arc", "Josephine"], "Sofia Coppola filmed Marie Antoinette."),
@@ -22,7 +22,7 @@ export default [
     F("Which director cast Grace Kelly in three films?", "Alfred Hitchcock", ["Billy Wilder", "John Ford", "Orson Welles"], "Alfred Hitchcock cast her three times."),
     F("Which Hitchcock film stars Kelly and James Stewart?", "Rear Window", ["Vertigo", "The Birds", "Psycho"], "Grace Kelly stars with Stewart in Rear Window."),
     F("For which film did Grace Kelly win an Oscar?", "The Country Girl", ["High Noon", "Mogambo", "To Catch a Thief"], "Grace Kelly won for The Country Girl."),
-    F("Which famous handbag was named after Grace Kelly?", "the Kelly bag", ["the Birkin", "the Speedy", "the Baguette"], "Hermès named the Kelly bag after her."),
+    F("Which famous handbag was named after Grace Kelly?", "the Kelly bag", ["the Birkin", "the Speedy", "the Baguette"], "Hermès named the Kelly bag after actress and princess Grace Kelly."),
     F("What was Grace Kelly's title after marriage?", "Princess Grace", ["Queen Grace", "Duchess Grace", "Lady Grace"], "Grace Kelly became Princess Grace."),
   ]),
   T('mission-impossible', 'Mission: Impossible', [

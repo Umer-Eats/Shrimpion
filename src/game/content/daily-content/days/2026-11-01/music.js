@@ -12,7 +12,7 @@ export default [
   T('queen', 'Queen', [
     F("Who was Queen's lead singer?", "Freddie Mercury", ["Roger Taylor", "Brian May", "John Deacon"], "Freddie Mercury was the flamboyant lead singer of Queen."),
     F("Which 1975 single mixes ballad, opera and hard rock in about six minutes?", "Bohemian Rhapsody", ["We Are the Champions", "Killer Queen", "Somebody to Love"], "The 1975 single Bohemian Rhapsody mixes ballad, opera and hard rock in about six minutes."),
-    F("Which Queen song is built on a stomp-stomp-clap rhythm?", "We Will Rock You", ["Radio Ga Ga", "Under Pressure", "Another One Bites the Dust"], "We Will Rock You is built on a stomp-stomp-clap rhythm that whole stadiums join in."),
+    F("Which Queen song is built on a stomp-stomp-clap rhythm?", "We Will Rock You", ["Radio Ga Ga", "Under Pressure", "Another One Bites the Dust"], "The Queen song We Will Rock You is built on a stomp-stomp-clap rhythm that whole stadiums join in."),
     F("Which Queen guitarist built his Red Special guitar with his father?", "Brian May", ["Roger Taylor", "John Deacon", "Mick Ronson"], "Brian May built his Red Special guitar with his father, partly from an old fireplace."),
     F("In which subject does Brian May hold a doctorate?", "astrophysics", ["chemistry", "geology", "mathematics"], "Brian May earned his PhD in astrophysics in 2007, decades after starting it."),
     F("Which Queen member wrote Another One Bites the Dust?", "John Deacon", ["Roger Taylor", "Brian May", "Freddie Mercury"], "Bassist John Deacon wrote Another One Bites the Dust."),

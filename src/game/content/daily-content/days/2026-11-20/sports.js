@@ -7,15 +7,15 @@ export default [
     F("Who has won the most Ballon d'Or awards?", "Lionel Messi", ["Cristiano Ronaldo", "Michel Platini", "Johan Cruyff"], "Lionel Messi has won the most."),
     F("Who won the first Ballon d'Or in 1956?", "Stanley Matthews", ["Alfredo Di Stéfano", "Pelé", "Lev Yashin"], "Stanley Matthews won the first in 1956."),
     F("Which goalkeeper is the only keeper to win it?", "Lev Yashin", ["Gianluigi Buffon", "Manuel Neuer", "Oliver Kahn"], "Lev Yashin is the only keeper."),
-    F("In which year was the women's Ballon d'Or first awarded?", "2018", ["1998", "2008", "2022"], "The women's award began in 2018."),
+    F("In which year was the women's Ballon d'Or first awarded?", "2018", ["1998", "2008", "2022"], "The first women’s Ballon d’Or was awarded in 2018."),
   ]),
   T('zidane', 'Zinedine Zidane', [
     F("Which country did Zinedine Zidane play for?", "France", ["Algeria", "Spain", "Italy"], "Zinedine Zidane played for France."),
-    F("How many goals did Zidane score in the 1998 World Cup final?", "two", ["one", "three", "none"], "Zinedine Zidane scored two headers in the final."),
-    F("What did Zidane do in the 2006 final that got him sent off?", "headbutt", ["handball", "dive", "punch"], "Zinedine Zidane was sent off for a headbutt."),
+    F("How many goals did Zidane score in the 1998 World Cup final?", "two", ["one", "three", "none"], "Zinédine Zidane scored two goals, both headers, in the 1998 World Cup final against Brazil."),
+    F("What did Zidane do in the 2006 final that got him sent off?", "headbutt", ["handball", "dive", "punch"], "In the 2006 World Cup final, Zinédine Zidane was sent off for a headbutt on Italy’s Marco Materazzi."),
     F("Which Italian player did Zidane headbutt?", "Marco Materazzi", ["Paolo Maldini", "Fabio Cannavaro", "Gennaro Gattuso"], "Zinedine Zidane headbutted Marco Materazzi."),
     F("Which club did Zidane coach to three straight Champions Leagues?", "Real Madrid", ["Juventus", "Barcelona", "PSG"], "Zinedine Zidane coached Real Madrid to three in a row."),
-    F("Which volley goal did Zidane score in the 2002 final?", "a left-foot volley", ["a header", "a penalty", "a free kick"], "Zinedine Zidane scored with a left-foot volley."),
+    F("Which volley goal did Zidane score in the 2002 final?", "a left-foot volley", ["a header", "a penalty", "a free kick"], "Zinédine Zidane scored Real Madrid’s winning goal in the 2002 Champions League final with a left-foot volley."),
   ]),
   T('dakar-rally', 'The Dakar Rally', [
     F("What kind of race is the Dakar Rally?", "off-road rally", ["sailing race", "marathon", "bike sprint"], "The Dakar Rally is an off-road rally."),
@@ -30,7 +30,7 @@ export default [
     F("What do swimmers wear on their noses?", "nose clips", ["goggles", "tape", "masks"], "Swimmers wear nose clips."),
     F("What lets swimmers hear music underwater?", "underwater speakers", ["earphones", "vibrating floors", "lights"], "Synchronized Swimming hear underwater speakers."),
     F("What gel keeps swimmers' hair in place?", "gelatin", ["glue", "wax", "oil"], "Synchronized Swimming slick hair with gelatin."),
-    F("Which nation has dominated Olympic artistic swimming?", "Russia", ["USA", "Japan", "Spain"], "Russia has dominated it."),
+    F("Which nation has dominated Olympic artistic swimming?", "Russia", ["USA", "Japan", "Spain"], "Russia has historically dominated the Olympic sport now called artistic swimming."),
     F("Which 1940s film star made water ballet popular?", "Esther Williams", ["Grace Kelly", "Rita Hayworth", "Ginger Rogers"], "Esther Williams made water ballet popular."),
   ]),
   T('ian-thorpe', 'Ian Thorpe', [
@@ -43,10 +43,10 @@ export default [
   ]),
   T('javelin', 'The Javelin', [
     F("What do javelin throwers throw?", "a spear", ["a disc", "a ball", "a hammer"], "Throwers hurl a spear."),
-    F("Why was the men's javelin redesigned in 1986?", "throws were too long", ["it broke", "too heavy", "too short"], "The Javelin changed because throws were too long."),
-    F("Who threw over 100 m before the redesign?", "Uwe Hohn", ["Jan Železný", "Steve Backley", "Neeraj Chopra"], "Uwe Hohn threw 104.80 m."),
+    F("Why was the men's javelin redesigned in 1986?", "throws were too long", ["it broke", "too heavy", "too short"], "The men’s javelin was redesigned in 1986 partly because throws were too long for many stadiums."),
+    F("Who threw over 100 m before the redesign?", "Uwe Hohn", ["Jan Železný", "Steve Backley", "Neeraj Chopra"], "Uwe Hohn threw the old-design javelin 104.80 meters, the first throw beyond 100 meters in official competition."),
     F("Who holds the men's world record with the new javelin?", "Jan Železný", ["Neeraj Chopra", "Johannes Vetter", "Thomas Röhler"], "Jan Železný holds the record."),
-    F("Which Indian won javelin gold at Tokyo 2020?", "Neeraj Chopra", ["Arshad Nadeem", "Jakub Vadlejch", "Julian Weber"], "Neeraj Chopra won gold."),
+    F("Which Indian won javelin gold at Tokyo 2020?", "Neeraj Chopra", ["Arshad Nadeem", "Jakub Vadlejch", "Julian Weber"], "India’s Neeraj Chopra won the men’s javelin at the Tokyo 2020 Olympics."),
     F("What must touch the ground first for a valid throw?", "the tip", ["the tail", "the middle", "the grip"], "A valid throw lands the tip first."),
   ]),
   T('korfball', 'Korfball', [

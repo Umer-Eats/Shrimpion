@@ -17,7 +17,7 @@ export default [
     F("Which scale rates tornadoes by damage?", "Enhanced Fujita", ["Richter", "Saffir–Simpson", "Beaufort"], "Tornadoes are rated on the Enhanced Fujita scale."),
     F("What is a tornado over water called?", "waterspout", ["sea twister", "typhoon", "maelstrom"], "A tornado over water is called a waterspout."),
     F("Which country has the most tornadoes?", "United States", ["Canada", "Bangladesh", "Argentina"], "The United States has far more tornadoes than any other country."),
-    F("Which 1925 tornado traveled a record 352 kilometers across three states?", "Tri-State Tornado", ["Joplin Tornado", "Moore Tornado", "Super Outbreak"], "The 1925 Tri-State Tornado crossed Missouri, Illinois and Indiana."),
+    F("Which 1925 tornado traveled a record 352 kilometers across three states?", "Tri-State Tornado", ["Joplin Tornado", "Moore Tornado", "Super Outbreak"], "The 1925 Tri-State Tornado crossed Missouri, Illinois, and Indiana along a track often estimated at 352 kilometers."),
   ]),
   T('jupiter', 'Jupiter', [
     F("What is the largest planet in our solar system?", "Jupiter", ["Saturn", "Neptune", "Uranus"], "Jupiter is the largest planet in our solar system."),

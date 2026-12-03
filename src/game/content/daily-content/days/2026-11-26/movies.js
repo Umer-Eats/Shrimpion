@@ -12,10 +12,10 @@ export default [
   T('leone', 'Sergio Leone', [
     F("Which country was Sergio Leone from?", "Italy", ["Spain", "Mexico", "USA"], "Sergio Leone was from Italy."),
     F("What are Italian-made Westerns called?", "spaghetti Westerns", ["pasta Westerns", "Roman Westerns", "euro Westerns"], "Sergio Leone are called spaghetti Westerns."),
-    F("Which composer scored Leone's Westerns?", "Ennio Morricone", ["John Williams", "Nino Rota", "Hans Zimmer"], "Ennio Morricone scored them."),
+    F("Which composer scored Leone's Westerns?", "Ennio Morricone", ["John Williams", "Nino Rota", "Hans Zimmer"], "Ennio Morricone scored Leone's Westerns."),
     F("Which Leone film has a three-way showdown in a cemetery?", "The Good, the Bad", ["A Fistful of Dollars", "Duck, You Sucker", "For a Few Dollars More"], "That is The Good, the Bad and the Ugly."),
     F("Which Leone epic is about Jewish gangsters in New York?", "Once Upon a Time", ["The Godfather", "Goodfellas", "Mean Streets"], "Sergio Leone made Once Upon a Time in America."),
-    F("Which Japanese film did A Fistful of Dollars copy?", "Yojimbo", ["Seven Samurai", "Rashomon", "Ran"], "Sergio Leone copied Yojimbo."),
+    F("Which Japanese film did A Fistful of Dollars copy?", "Yojimbo", ["Seven Samurai", "Rashomon", "Ran"], "Sergio Leone’s A Fistful of Dollars adapted the plot of the Japanese film Yojimbo."),
   ]),
   T('harrison-ford', 'Harrison Ford', [
     F("Which Star Wars smuggler did Harrison Ford play?", "Han Solo", ["Luke Skywalker", "Lando", "Obi-Wan"], "Harrison Ford played Han Solo."),
@@ -27,10 +27,10 @@ export default [
   ]),
   T('avengers', 'The Avengers', [
     F("Who directed the 2012 Avengers?", "Joss Whedon", ["the Russo brothers", "Jon Favreau", "James Gunn"], "Joss Whedon directed the 2012 Avengers."),
-    F("Which city do the Avengers defend in 2012?", "New York", ["Chicago", "Los Angeles", "London"], "The Avengers defend New York."),
+    F("Which city do the Avengers defend in 2012?", "New York", ["Chicago", "Los Angeles", "London"], "In the 2012 film The Avengers, the team defends New York from an alien invasion."),
     F("Which alien army attacks in The Avengers?", "Chitauri", ["Skrulls", "Kree", "Ultrons"], "The Chitauri attack."),
     F("Which god of mischief is the villain?", "Loki", ["Thor", "Odin", "Hela"], "The villain is Loki."),
-    F("Which Avengers film became the top grosser in 2019?", "Endgame", ["Infinity War", "Age of Ultron", "Civil War"], "Endgame became the top grosser."),
+    F("Which Avengers film became the top grosser in 2019?", "Endgame", ["Infinity War", "Age of Ultron", "Civil War"], "Avengers: Endgame became the highest-grossing film worldwide in 2019, a record it later lost."),
     F("What does Tony Stark say before snapping?", "I am Iron Man", ["I love you 3000", "Avengers assemble", "We have a Hulk"], "Tony Stark says I am Iron Man."),
   ]),
   T('your-name', 'Your Name', [
@@ -54,7 +54,7 @@ export default [
     F("What is Venice's top prize?", "Golden Lion", ["Golden Bear", "Palme d'Or", "Golden Globe"], "Venice gives the Golden Lion."),
     F("What is Berlin's top prize?", "Golden Bear", ["Golden Lion", "Silver Shell", "Crystal Globe"], "Berlin gives the Golden Bear."),
     F("Why is a bear Berlin's symbol?", "the city's emblem", ["zoo fame", "a film", "a king"], "The bear is the city's emblem."),
-    F("What is the Berlin festival also called?", "Berlinale", ["Berlinfest", "BerFF", "Bearfest"], "Film Festivals of Venice and Berlin is called the Berlinale."),
-    F("Which Venice island hosts the festival?", "the Lido", ["Murano", "Burano", "Giudecca"], "Film Festivals of Venice and Berlin is held on the Lido."),
+    F("What is the Berlin festival also called?", "Berlinale", ["Berlinfest", "BerFF", "Bearfest"], "The Berlin International Film Festival is also called the Berlinale."),
+    F("Which Venice island hosts the festival?", "the Lido", ["Murano", "Burano", "Giudecca"], "The Venice Film Festival takes place on the Lido, an island in the Venetian Lagoon."),
   ]),
 ];

@@ -25,10 +25,10 @@ export default [
     F("With 70 people, the chance of a shared birthday is about what?", "99.9 percent", ["50 percent", "70 percent", "85 percent"], "With 70 people, the chance rises to about 99.9 percent."),
     F("Why does the result surprise people?", "pairs add up fast", ["birthdays cluster", "leap years", "rounding errors"], "The Birthday Paradox surprises because pairs add up fast: 23 people make 253 pairs."),
     F("Which kind of computer attack is named after the paradox?", "birthday attack", ["leap attack", "party attack", "calendar attack"], "A birthday attack exploits the paradox to find collisions in hash functions."),
-    F("How many people guarantee a shared birthday, counting February 29?", "367", ["365", "366", "400"], "By the pigeonhole principle, 367 people guarantee a shared birthday."),
+    F("How many people guarantee a shared birthday, counting February 29?", "367", ["365", "366", "400"], "Even counting February 29 as a possible birthday, 367 people guarantee that at least two share a birthday by the pigeonhole principle."),
   ]),
   T('babylonian-math', 'Babylonian Mathematics', [
-    F("The Babylonians counted in base 60. Which time unit still reflects this?", "minutes", ["days", "weeks", "years"], "Sixty seconds to a minute and sixty minutes to an hour come from Babylon."),
+    F("The Babylonians counted in base 60. Which time unit still reflects this?", "minutes", ["days", "weeks", "years"], "The Babylonian base-60 counting system is still reflected in the 60 minutes in an hour and 60 seconds in each minute."),
     F("How many degrees are in a circle, a Babylonian legacy?", "360", ["100", "400", "60"], "The circle's 360 degrees are a Babylonian legacy."),
     F("What is the base-60 number system called?", "sexagesimal", ["decimal", "duodecimal", "vigesimal"], "The base-60 number system is called sexagesimal."),
     F("What were Babylonian math records written on?", "clay tablets", ["papyrus", "bamboo", "parchment"], "Babylonian math survives on clay tablets."),

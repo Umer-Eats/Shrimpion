@@ -7,12 +7,12 @@ export default [
   ...lib('tea', 'minttea'),
   ...lib('tea', 'samovar'),
   T('christmas-tea', 'Christmas Spiced Teas', [
-    F("Which bark spice is common in Christmas tea?", "cinnamon", ["nutmeg", "anise", "mace"], "Christmas tea is often flavored with cinnamon."),
-    F("Which nail-shaped spice is in holiday tea?", "clove", ["cardamom", "pepper", "allspice"], "The nail-shaped clove adds warmth."),
-    F("Which star-shaped spice is in spiced tea?", "star anise", ["cumin", "turmeric", "paprika"], "Christmas Spiced Teas’ eight points make star anise easy to spot."),
-    F("Which dried fruit peel is in Christmas tea?", "orange peel", ["apple peel", "pear peel", "plum skin"], "Dried orange peel adds citrus."),
+    F("Which bark spice is common in Christmas tea?", "cinnamon", ["nutmeg", "anise", "mace"], "Christmas tea is often flavored with cinnamon, a spice made from tree bark."),
+    F("Which nail-shaped spice is in holiday tea?", "clove", ["cardamom", "pepper", "allspice"], "The nail-shaped clove is a spice that adds warmth to Christmas tea blends."),
+    F("Which star-shaped spice is in spiced tea?", "star anise", ["cumin", "turmeric", "paprika"], "The spice star anise has pointed pods that give some Christmas teas a licorice-like flavor."),
+    F("Which dried fruit peel is in Christmas tea?", "orange peel", ["apple peel", "pear peel", "plum skin"], "Dried orange peel gives Christmas tea a citrus flavor."),
     F("What is mulled tea heated with?", "spices", ["salt", "ice", "milk only"], "Mulled tea is warmed with spices."),
-    F("Which German spiced winter drink inspires tea blends?", "Glühwein", ["Schnapps", "Radler", "Kölsch"], "Glühwein inspires many tea blends."),
+    F("Which German spiced winter drink inspires tea blends?", "Glühwein", ["Schnapps", "Radler", "Kölsch"], "The German spiced winter drink Glühwein can inspire the flavor of Christmas tea blends."),
   ]),
   T('lychee-tea', 'Lychee Black Tea', [
     F("Which fruit flavors lychee black tea?", "lychee", ["mango", "peach", "plum"], "The tea is flavored with lychee."),
@@ -27,7 +27,7 @@ export default [
     F("How wide is the Toy Train's track?", "2 feet", ["4 feet", "6 feet", "1 foot"], "Darjeeling's Toy Train’s track is just 2 feet wide."),
     F("Which loop is famous on the Darjeeling line?", "Batasia Loop", ["Ghum Loop", "Kurseong Loop", "Tiger Loop"], "The Batasia Loop circles a war memorial."),
     F("What powers the oldest Toy Train engines?", "steam", ["diesel", "electric", "horses"], "The oldest engines run on steam."),
-    F("Which UNESCO list did the railway join in 1999?", "World Heritage", ["Memory of the World", "Biosphere", "Intangible"], "Darjeeling's Toy Train joined the World Heritage list."),
+    F("Which UNESCO list did the railway join in 1999?", "World Heritage", ["Memory of the World", "Biosphere", "Intangible"], "The Darjeeling Himalayan Railway joined UNESCO’s World Heritage List in 1999."),
     F("Which station is the highest on the line?", "Ghum", ["Siliguri", "Kurseong", "Sukna"], "Ghum is the highest station."),
   ]),
 ];

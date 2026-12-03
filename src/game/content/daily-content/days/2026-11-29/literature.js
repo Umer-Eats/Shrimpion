@@ -8,9 +8,9 @@ export default [
     F("Which country was R. K. Narayan from?", "India", ["Sri Lanka", "Pakistan", "Nepal"], "R. K. Narayan was from India."),
     F("Which fictional town are Narayan's stories set in?", "Malgudi", ["Macondo", "Yoknapatawpha", "Wessex"], "R. K. Narayan’s stories are set in Malgudi."),
     F("Which novel by Narayan follows a tour guide?", "The Guide", ["Swami and Friends", "The English Teacher", "Mr. Sampath"], "R. K. Narayan wrote The Guide."),
-    F("Which English novelist helped publish Narayan?", "Graham Greene", ["E. M. Forster", "George Orwell", "Evelyn Waugh"], "Graham Greene helped him."),
-    F("Which cartoonist brother illustrated Narayan's books?", "R. K. Laxman", ["Mario Miranda", "Abu Abraham", "Shankar"], "R. K. Narayan’s brother R. K. Laxman illustrated them."),
-    F("Which TV series adapted Narayan's stories?", "Malgudi Days", ["Swami Days", "Indian Tales", "Village Life"], "Malgudi Days adapted them."),
+    F("Which English novelist helped publish Narayan?", "Graham Greene", ["E. M. Forster", "George Orwell", "Evelyn Waugh"], "English novelist Graham Greene helped R. K. Narayan get his early books published."),
+    F("Which cartoonist brother illustrated Narayan's books?", "R. K. Laxman", ["Mario Miranda", "Abu Abraham", "Shankar"], "R. K. Laxman, a cartoonist and brother of R. K. Narayan, illustrated some of Narayan’s books."),
+    F("Which TV series adapted Narayan's stories?", "Malgudi Days", ["Swami Days", "Indian Tales", "Village Life"], "The TV series Malgudi Days adapted stories by R. K. Narayan."),
   ]),
   T('grass', 'Günter Grass', [
     F("Which country was Günter Grass from?", "Germany", ["Austria", "Poland", "Switzerland"], "Günter Grass was from Germany."),

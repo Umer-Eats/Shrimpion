@@ -7,7 +7,7 @@ export default [
     F("Into which desert does the delta spread?", "Kalahari", ["Sahara", "Namib", "Gobi"], "The delta spreads into the Kalahari."),
     F("What dugout canoes do locals pole through the delta?", "mokoro", ["dhow", "felucca", "kayak"], "Locals pole a mokoro through the delta."),
     F("When does the delta flood most?", "dry season", ["rainy season", "spring", "never"], "The Okavango Delta floods most in the dry season."),
-    F("What status did the delta gain in 2014?", "World Heritage Site", ["national park", "nature reserve", "biosphere"], "The Okavango Delta became the 1,000th World Heritage Site."),
+    F("What status did the delta gain in 2014?", "World Heritage Site", ["national park", "nature reserve", "biosphere"], "The Okavango Delta became UNESCO’s 1,000th World Heritage Site in 2014."),
   ]),
   T('seine', 'The Seine', [
     F("Which capital city does the Seine flow through?", "Paris", ["London", "Brussels", "Lyon"], "The river Seine flows through the heart of Paris."),
@@ -15,7 +15,7 @@ export default [
     F("What are the green boxes of booksellers along the Seine called?", "bouquinistes", ["brocanteurs", "marchands", "libraires"], "The green boxes of booksellers along the Seine called are bouquinistes."),
     F("Which painter painted water lilies near the Seine at Giverny?", "Claude Monet", ["Vincent van Gogh", "Paul Cézanne", "Edgar Degas"], "Claude Monet painted water lilies near the Seine at Giverny."),
     F("Which port city stands at the Seine's mouth?", "Le Havre", ["Calais", "Brest", "Marseille"], "Le Havre stands at the Seine's mouth."),
-    F("Which event used the Seine for its opening ceremony in 2024?", "Paris Olympics", ["World Cup", "Tour de France", "Eurovision"], "The Paris Olympics opened on the Seine."),
+    F("Which event used the Seine for its opening ceremony in 2024?", "Paris Olympics", ["World Cup", "Tour de France", "Eurovision"], "The 2024 Paris Olympics used the Seine for their opening ceremony."),
   ]),
   T('mexico-city', 'Mexico City', [
     F("Which city is the capital of Mexico?", "Mexico City", ["Guadalajara", "Monterrey", "Cancún"], "The capital of Mexico is Mexico City."),
@@ -28,17 +28,17 @@ export default [
   T('mont-blanc', 'Mont Blanc', [
     F("What does Mont Blanc mean?", "White Mountain", ["High Mountain", "Snow Peak", "Cold Hill"], "Mont Blanc means White Mountain."),
     F("Which mountain range is Mont Blanc in?", "Alps", ["Pyrenees", "Andes", "Carpathians"], "Mont Blanc is in the Alps."),
-    F("Which two countries share Mont Blanc's summit?", "France and Italy", ["France and Spain", "Italy and Austria", "Swiss and Germany"], "France and Italy share it."),
-    F("Which French town lies at its foot?", "Chamonix", ["Grenoble", "Annecy", "Lyon"], "Chamonix lies at its foot."),
+    F("Which two countries share Mont Blanc's summit?", "France and Italy", ["France and Spain", "Italy and Austria", "Swiss and Germany"], "France and Italy share the Mont Blanc massif, and their maps differ on how the border crosses the summit area."),
+    F("Which French town lies at its foot?", "Chamonix", ["Grenoble", "Annecy", "Lyon"], "The French town Chamonix lies at its foot."),
     F("In which year was Mont Blanc first climbed?", "1786", ["1686", "1886", "1953"], "Mont Blanc was first climbed in 1786."),
-    F("Which famous pen brand is named after the mountain?", "Montblanc", ["Parker", "Waterman", "Pelikan"], "The pen brand Montblanc is named after it."),
+    F("Which famous pen brand is named after the mountain?", "Montblanc", ["Parker", "Waterman", "Pelikan"], "Luxury pen brand Montblanc takes its name from the mountain Mont Blanc."),
   ]),
   T('zanzibar', 'Zanzibar', [
     F("Which country is Zanzibar part of?", "Tanzania", ["Kenya", "Mozambique", "Madagascar"], "Zanzibar is part of Tanzania."),
     F("Which spice made Zanzibar famous?", "cloves", ["pepper", "saffron", "cinnamon"], "Zanzibar was famous for cloves."),
     F("What is the old town of Zanzibar called?", "Stone Town", ["Old Town", "Medina", "Spice Town"], "The old town of Zanzibar is called Stone Town."),
     F("Which rock singer was born in Zanzibar?", "Freddie Mercury", ["David Bowie", "Elton John", "Mick Jagger"], "Freddie Mercury was born in Zanzibar."),
-    F("What was the shortest war in history, in 1896?", "Anglo-Zanzibar War", ["Football War", "Six-Day War", "Pig War"], "The Anglo-Zanzibar War lasted under an hour."),
+    F("What was the shortest war in history, in 1896?", "Anglo-Zanzibar War", ["Football War", "Six-Day War", "Pig War"], "The 1896 Anglo-Zanzibar War lasted less than an hour and is often cited as the shortest war in history."),
     F("Which ocean surrounds Zanzibar?", "Indian Ocean", ["Atlantic", "Pacific", "Red Sea"], "Zanzibar lies in the Indian Ocean."),
   ]),
   T('dardanelles', 'The Dardanelles', [
@@ -46,7 +46,7 @@ export default [
     F("Which two seas does the Dardanelles link?", "Aegean and Marmara", ["Black and Caspian", "Red and Dead", "Adriatic and Ionian"], "The Dardanelles links the Aegean and Marmara."),
     F("What was the Dardanelles called in ancient times?", "Hellespont", ["Bosporus", "Propontis", "Pontus"], "The Dardanelles was called the Hellespont."),
     F("Which WWI campaign was fought near the Dardanelles?", "Gallipoli", ["Somme", "Verdun", "Ypres"], "The Gallipoli campaign of World War I was fought around the Dardanelles."),
-    F("Which poet swam the Hellespont in 1810?", "Lord Byron", ["Percy Shelley", "John Keats", "Homer"], "Lord Byron swam the Hellespont."),
+    F("Which poet swam the Hellespont in 1810?", "Lord Byron", ["Percy Shelley", "John Keats", "Homer"], "The poet Lord Byron swam across the Hellespont in 1810."),
     F("Which ancient city lies near the Dardanelles?", "Troy", ["Sparta", "Athens", "Carthage"], "The ruins of Troy lie nearby."),
   ]),
   T('disputed-territories', 'Disputed Territories', [

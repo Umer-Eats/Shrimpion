@@ -5,7 +5,7 @@ export default [
   ...lib('literature', 'wuthering'),
   T('journey-to-the-west', 'Journey to the West', [
     F("Which country does Journey to the West come from?", "China", ["Japan", "India", "Korea"], "Journey to the West comes from China."),
-    F("Which monkey hero stars in Journey to the West?", "Sun Wukong", ["Hanuman", "Zhu Bajie", "Sha Wujing"], "The Monkey King Sun Wukong stars in it."),
+    F("Which monkey hero stars in Journey to the West?", "Sun Wukong", ["Hanuman", "Zhu Bajie", "Sha Wujing"], "The Monkey King Sun Wukong is a central hero in Journey to the West."),
     F("Which country does the monk travel to?", "India", ["Tibet", "Japan", "Persia"], "The monk travels to India."),
     F("What does the monk seek in India?", "Buddhist scriptures", ["gold", "a princess", "medicine"], "The monk seeks Buddhist scriptures."),
     F("Which pig character joins the journey?", "Zhu Bajie", ["Sun Wukong", "Sha Wujing", "Tang Sanzang"], "Zhu Bajie, a pig, joins the journey."),
@@ -17,7 +17,7 @@ export default [
     F("To which country did Baldwin move in 1948?", "France", ["England", "Italy", "Mexico"], "James Baldwin moved to France in 1948."),
     F("Which Baldwin book is a letter to his nephew about race?", "The Fire Next Time", ["Notes of a Native Son", "No Name in the Street", "Nobody Knows My Name"], "The Fire Next Time begins with a letter to his nephew."),
     F("Which director adapted Baldwin's If Beale Street Could Talk?", "Barry Jenkins", ["Spike Lee", "Ava DuVernay", "Jordan Peele"], "Barry Jenkins adapted If Beale Street Could Talk in 2018."),
-    F("Which 2016 documentary used Baldwin's unfinished book?", "I Am Not Your Negro", ["13th", "Selma", "Eyes on the Prize"], "I Am Not Your Negro used his unfinished book."),
+    F("Which 2016 documentary used Baldwin's unfinished book?", "I Am Not Your Negro", ["13th", "Selma", "Eyes on the Prize"], "The 2016 documentary I Am Not Your Negro draws on James Baldwin’s unfinished book Remember This House."),
   ]),
   T('importance-of-being-earnest', 'The Importance of Being Earnest', [
     F("Who wrote The Importance of Being Earnest?", "Oscar Wilde", ["George Bernard Shaw", "Noël Coward", "J. M. Barrie"], "Oscar Wilde wrote The Importance of Being Earnest."),

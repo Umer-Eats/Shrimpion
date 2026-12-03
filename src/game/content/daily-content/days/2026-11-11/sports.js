@@ -5,7 +5,7 @@ export default [
     F("How often are the Commonwealth Games held?", "every four years", ["every year", "every two years", "every ten years"], "The Commonwealth Games are held every four years."),
     F("In which country were the first games held in 1930?", "Canada", ["England", "Australia", "New Zealand"], "The first games were held in Canada in 1930."),
     F("Which Canadian city hosted the first games?", "Hamilton", ["Toronto", "Vancouver", "Montreal"], "Hamilton hosted the first games."),
-    F("What were the games called in 1930?", "British Empire Games", ["Empire Olympics", "Royal Games", "Crown Games"], "The Commonwealth Games began as the British Empire Games."),
+    F("What were the games called in 1930?", "British Empire Games", ["Empire Olympics", "Royal Games", "Crown Games"], "The Commonwealth Games began in 1930 under the name British Empire Games."),
     F("What does the Queen's Baton carry?", "a message", ["a flame", "a flag", "a medal"], "The baton carries a message from the monarch."),
     F("Which English city hosted the 2022 games?", "Birmingham", ["London", "Manchester", "Glasgow"], "Birmingham hosted the 2022 games."),
   ]),
@@ -14,7 +14,7 @@ export default [
     F("Which country did Bradman play for?", "Australia", ["England", "New Zealand", "South Africa"], "Don Bradman played for Australia."),
     F("What was Bradman's Test batting average?", "99.94", ["50.5", "75.2", "100.0"], "Don Bradman's Test batting average was 99.94."),
     F("What did Bradman practice with as a boy?", "a stump", ["a cricket bat", "a broom", "a racket"], "Don Bradman hit a golf ball with a stump against a water tank."),
-    F("How many runs did Bradman need in his last innings for a 100 average?", "four", ["one", "ten", "zero"], "Don Bradman needed four runs but was out for a duck."),
+    F("How many runs did Bradman need in his last innings for a 100 average?", "four", ["one", "ten", "zero"], "Don Bradman needed four runs in his last innings to finish with a Test batting average of 100, but he was out for a duck."),
     F("What was Bradman's nickname?", "The Don", ["The Wall", "The Master", "The Boss"], "Bradman was known as The Don."),
   ]),
   T('grand-national', 'The Grand National', [
@@ -23,7 +23,7 @@ export default [
     F("Which horse won the Grand National three times?", "Red Rum", ["Aldaniti", "Tiger Roll", "Foinavon"], "Red Rum won the race three times."),
     F("Which famous fence is named after a brook?", "Becher's Brook", ["The Chair", "Canal Turn", "Valentine's"], "Becher's Brook is a famous fence."),
     F("Which horse won in 1967 after a pile-up at a fence?", "Foinavon", ["Red Rum", "Aldaniti", "Mr Frisk"], "Foinavon won after a pile-up in 1967."),
-    F("Who became the first woman jockey to win, in 2021?", "Rachael Blackmore", ["Katie Walsh", "Hollie Doyle", "Nina Carberry"], "Rachael Blackmore won in 2021."),
+    F("Who became the first woman jockey to win, in 2021?", "Rachael Blackmore", ["Katie Walsh", "Hollie Doyle", "Nina Carberry"], "In 2021, Rachael Blackmore became the first woman jockey to win the Grand National."),
   ]),
   T('sailing', 'Sailing', [
     F("What is the front of a boat called?", "bow", ["stern", "port", "keel"], "The front of a boat is the bow."),
@@ -36,9 +36,9 @@ export default [
   T('carl-lewis', 'Carl Lewis', [
     F("Which country did Carl Lewis compete for?", "United States", ["Canada", "Jamaica", "UK"], "Carl Lewis competed for the United States."),
     F("How many Olympic gold medals did Lewis win?", "nine", ["four", "six", "twelve"], "Carl Lewis won nine Olympic golds."),
-    F("Whose 1936 feat did Lewis match with four golds in 1984?", "Jesse Owens", ["Bob Beamon", "Jim Thorpe", "Edwin Moses"], "Carl Lewis matched Jesse Owens's four golds."),
+    F("Whose 1936 feat did Lewis match with four golds in 1984?", "Jesse Owens", ["Bob Beamon", "Jim Thorpe", "Edwin Moses"], "Carl Lewis won four track-and-field gold medals in 1984, matching Jesse Owens’s achievement at the 1936 Olympics."),
     F("How many Olympic long jump golds did Lewis win in a row?", "four", ["two", "three", "five"], "Carl Lewis won four long jump golds in a row."),
-    F("Which athlete was stripped of 1988 100m gold, giving it to Lewis?", "Ben Johnson", ["Linford Christie", "Donovan Bailey", "Maurice Greene"], "Ben Johnson was stripped, so Carl Lewis got gold."),
+    F("Which athlete was stripped of 1988 100m gold, giving it to Lewis?", "Ben Johnson", ["Linford Christie", "Donovan Bailey", "Maurice Greene"], "After Ben Johnson was disqualified from the men’s 100 meters at the 1988 Olympics, Carl Lewis received the gold medal."),
     F("What was Lewis's nickname?", "King Carl", ["Lightning", "the Bolt", "Flash"], "Lewis was nicknamed King Carl."),
   ]),
   T('triathlon', 'Triathlon', [

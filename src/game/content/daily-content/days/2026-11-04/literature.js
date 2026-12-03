@@ -39,7 +39,7 @@ export default [
     F("What kind of novels did Raymond Chandler write?", "detective", ["romance", "science fiction", "fantasy"], "Raymond Chandler wrote hard-boiled detective novels."),
     F("Who is Chandler's private eye?", "Philip Marlowe", ["Sam Spade", "Mike Hammer", "Lew Archer"], "Raymond Chandler's private eye is Philip Marlowe."),
     F("In which city are most of his novels set?", "Los Angeles", ["New York", "Chicago", "San Francisco"], "Most of Chandler's novels are set in Los Angeles."),
-    F("Which Chandler novel was filmed with Humphrey Bogart in 1946?", "The Big Sleep", ["Farewell, My Lovely", "The Long Goodbye", "The High Window"], "The Big Sleep was filmed with Bogart in 1946."),
+    F("Which Chandler novel was filmed with Humphrey Bogart in 1946?", "The Big Sleep", ["Farewell, My Lovely", "The Long Goodbye", "The High Window"], "Raymond Chandler’s novel The Big Sleep was filmed with Bogart in 1946."),
     F("What job did Chandler have before writing?", "oil executive", ["policeman", "lawyer", "newspaper editor"], "Raymond Chandler was an oil executive before turning to fiction."),
     F("Which Billy Wilder film did Chandler co-write?", "Double Indemnity", ["Sunset Boulevard", "The Apartment", "Some Like It Hot"], "Raymond Chandler co-wrote Double Indemnity with Billy Wilder."),
   ]),

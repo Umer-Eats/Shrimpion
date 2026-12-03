@@ -15,7 +15,7 @@ export default [
     F("Which oxymoron describes a noise with no sound?", "deafening silence", ["quiet roar", "loud whisper", "silent scream"], "A deafening silence is a classic oxymoron."),
     F("In Romeo and Juliet, parting is such sweet what?", "sorrow", ["pain", "regret", "farewell"], "Juliet says parting is such sweet sorrow."),
     F("Which word is itself an oxymoron, since a moron is dull?", "oxymoron", ["sophomore", "pandemonium", "paradox"], "The word oxymoron is itself one, since the Greek oxys means sharp and moros means dull."),
-    F("Which word for a second-year student is a hidden oxymoron, meaning wise fool?", "sophomore", ["freshman", "junior", "senior"], "The word sophomore comes from Greek for wise fool."),
+    F("Which word for a second-year student is a hidden oxymoron, meaning wise fool?", "sophomore", ["freshman", "junior", "senior"], "The term sophomore refers to a second-year student and is often traced to roots interpreted as wise fool."),
   ]),
   T('month-names', 'Month Names', [
     F("Which month is named after the two-faced Roman god of doorways?", "January", ["February", "March", "April"], "January is named after Janus, the two-faced god of doorways."),
@@ -43,10 +43,10 @@ export default [
   ]),
   T('homophones', 'Homophones', [
     F("What are words that sound the same but have different meanings called?", "homophones", ["synonyms", "antonyms", "acronyms"], "Words like to, too and two are homophones."),
-    F("Which word for a male child sounds exactly like sun?", "son", ["sin", "soon", "sung"], "The words son and sun are homophones."),
+    F("Which word for a male child sounds exactly like sun?", "son", ["sin", "soon", "sung"], "The term son means a male child and is pronounced the same as sun."),
     F("Which word sounds like flower?", "flour", ["floor", "flow", "flier"], "The words flour and flower sound the same."),
     F("Which word means to be allowed to, but sounds like the number before three?", "too", ["to", "two", "tow"], "The word too sounds just like two and to."),
-    F("Which word for a tiny insect sounds like a word meaning to run away?", "flea", ["fly", "gnat", "mite"], "The words flea and flee sound alike."),
+    F("Which word for a tiny insect sounds like a word meaning to run away?", "flea", ["fly", "gnat", "mite"], "The word flea names a tiny insect and sounds the same as flee, meaning to run away."),
     F("Which mondegreen turned the line 'kiss the sky' into 'kiss this guy'?", "Purple Haze", ["Bad Moon Rising", "Tiny Dancer", "Blinded by the Light"], "Many listeners hear Purple Haze's 'kiss the sky' as 'kiss this guy'."),
   ]),
   T('rogets-thesaurus', "Roget's Thesaurus", [

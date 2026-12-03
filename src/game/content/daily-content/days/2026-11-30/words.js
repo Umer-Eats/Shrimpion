@@ -12,10 +12,10 @@ export default [
   T('dad-jokes', 'Dad Jokes and Puns', [
     F("What is a joke based on a word's double meaning?", "pun", ["riddle", "limerick", "satire"], "Such a joke is a pun."),
     F("What is a pun so bad it makes people moan called?", "a groaner", ["a zinger", "a quip", "a roast"], "A bad pun is a groaner."),
-    F("What is a pun using similar sounds called?", "homophonic pun", ["visual pun", "running gag", "spoonerism"], "That is a homophonic pun."),
+    F("What is a pun using similar sounds called?", "homophonic pun", ["visual pun", "running gag", "spoonerism"], "A pun using similar sounds is called a homophonic pun."),
     F("Who called the pun the lowest form of wit?", "Samuel Johnson", ["Oscar Wilde", "Mark Twain", "Shakespeare"], "Samuel Johnson is often credited."),
     F("Which reply completes I'm hungry with a classic dad joke?", "Hi Hungry, I'm Dad", ["Eat something", "Me too", "Go to bed"], "The dad says Hi Hungry, I'm Dad."),
-    F("What is swapping first sounds of words called?", "spoonerism", ["pun", "malapropism", "anagram"], "Swapping sounds is a spoonerism."),
+    F("What is swapping first sounds of words called?", "spoonerism", ["pun", "malapropism", "anagram"], "A spoonerism swaps the initial sounds of two words, as in “you have hissed all my mystery lectures.”"),
   ]),
   T('writing-materials', 'Writing Materials', [
     F("Which writing material comes from a reed?", "papyrus", ["parchment", "vellum", "paper"], "Egyptian papyrus comes from a reed."),

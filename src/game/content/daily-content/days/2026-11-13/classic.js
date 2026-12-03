@@ -27,7 +27,7 @@ export default [
   ]),
   T('joan-of-arc', 'Joan of Arc', [
     F("Which country did Joan of Arc fight for?", "France", ["England", "Spain", "Scotland"], "Joan of Arc fought for France."),
-    F("Which city's siege did Joan help lift in 1429?", "Orléans", ["Paris", "Calais", "Reims"], "Joan of Arc helped lift the siege of Orléans."),
+    F("Which city's siege did Joan help lift in 1429?", "Orléans", ["Paris", "Calais", "Reims"], "In 1429, Joan of Arc helped lift the siege of Orléans."),
     F("What was Joan's nickname?", "the Maid", ["the Iron Lady", "the Lionheart", "the Virgin Queen"], "Joan was called the Maid of Orléans."),
     F("What did Joan say guided her?", "voices of saints", ["dreams of gold", "a map", "the stars"], "Joan of Arc said voices of saints guided her."),
     F("How old was Joan when she was executed?", "about 19", ["about 30", "about 45", "about 12"], "Joan was executed at about 19."),

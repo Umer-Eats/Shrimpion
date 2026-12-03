@@ -28,7 +28,7 @@ export default [
   T('napoleon', 'Napoleon Bonaparte', [
     F("Which country did Napoleon rule?", "France", ["Italy", "Spain", "Austria"], "Napoleon ruled France."),
     F("On which island was Napoleon born?", "Corsica", ["Sicily", "Sardinia", "Malta"], "Napoleon was born on Corsica."),
-    F("At which battle was Napoleon finally defeated in 1815?", "Waterloo", ["Austerlitz", "Trafalgar", "Leipzig"], "Napoleon was finally defeated at Waterloo."),
+    F("At which battle was Napoleon finally defeated in 1815?", "Waterloo", ["Austerlitz", "Trafalgar", "Leipzig"], "Napoleon Bonaparte was finally defeated at the Battle of Waterloo in 1815."),
     F("On which remote island did Napoleon die in exile?", "Saint Helena", ["Elba", "Corsica", "Madeira"], "Napoleon died in exile on Saint Helena."),
     F("Which legal code did Napoleon introduce?", "Napoleonic Code", ["Magna Carta", "Code of Hammurabi", "Justinian Code"], "The Napoleonic Code is still the basis of law in many countries."),
     F("Which stone, found during his Egypt campaign, unlocked hieroglyphs?", "Rosetta Stone", ["Moabite Stone", "Behistun Stone", "Palermo Stone"], "French soldiers found the Rosetta Stone in 1799."),
@@ -54,7 +54,7 @@ export default [
     F("Which Chinese official is credited with inventing paper around 105 AD?", "Cai Lun", ["Confucius", "Sun Tzu", "Lu Yu"], "Cai Lun is credited with inventing paper around 105 AD."),
     F("What is most paper made from today?", "wood pulp", ["cotton only", "papyrus", "plastic"], "Most paper today is made from wood pulp."),
     F("Which Egyptian writing material gave paper its name?", "papyrus", ["parchment", "vellum", "linen"], "The word paper comes from papyrus."),
-    F("Which battle in 751 is said to have spread papermaking west?", "Battle of Talas", ["Battle of Hastings", "Battle of Tours", "Battle of Manzikert"], "Papermaking is said to have spread west after the Battle of Talas."),
+    F("Which battle in 751 is said to have spread papermaking west?", "Battle of Talas", ["Battle of Hastings", "Battle of Tours", "Battle of Manzikert"], "The Battle of Talas in 751 is traditionally associated with the westward spread of papermaking."),
     F("What is Japanese paper made from mulberry bark called?", "washi", ["origami", "shoji", "kozo"], "Traditional Japanese washi is made from mulberry bark."),
   ]),
 ];

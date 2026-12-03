@@ -45,8 +45,8 @@ export default [
     F("What is a baby kangaroo called?", "joey", ["kit", "pup", "cub"], "A baby kangaroo is called a joey."),
     F("What is a baby goat called?", "kid", ["calf", "foal", "lamb"], "A baby goat is called a kid."),
     F("What is a baby swan called?", "cygnet", ["gosling", "eyas", "squab"], "A baby swan is called a cygnet."),
-    F("What is a baby hawk or falcon in the nest called?", "eyas", ["eaglet", "owlet", "fledge"], "A young hawk taken from the nest is called an eyas."),
-    F("What is a baby eel called?", "elver", ["fry", "spat", "nymph"], "A young eel heading upriver is called an elver."),
+    F("What is a baby hawk or falcon in the nest called?", "eyas", ["eaglet", "owlet", "fledge"], "A baby hawk or falcon in the nest is called an eyas."),
+    F("What is a baby eel called?", "elver", ["fry", "spat", "nymph"], "A baby eel is called an elver."),
     F("What is a baby echidna or platypus nicknamed?", "puggle", ["joey", "kit", "squeaker"], "A baby echidna or platypus is nicknamed a puggle."),
   ]),
   T('noah-webster', 'Noah Webster', [

@@ -46,7 +46,7 @@ export default [
     F("Which song by Aretha spells out a word?", "Respect", ["Think", "Natural Woman", "Chain of Fools"], "In Respect, Aretha spells out R-E-S-P-E-C-T."),
     F("Who originally wrote and recorded Respect?", "Otis Redding", ["Sam Cooke", "Ray Charles", "James Brown"], "Otis Redding wrote and first recorded Respect."),
     F("Which city did Aretha grow up in?", "Detroit", ["Memphis", "Chicago", "New York"], "Aretha grew up in Detroit."),
-    F("What kind of music did Aretha sing first, in her father's church?", "gospel", ["blues", "jazz", "country"], "Aretha began singing gospel in her father's church."),
+    F("What kind of music did Aretha sing first, in her father's church?", "gospel", ["blues", "jazz", "country"], "Aretha Franklin first sang gospel in her father’s church."),
     F("In 1987 Aretha became the first woman in the ___ Hall of Fame. What fills the blank?", "Rock and Roll", ["Country Music", "Gospel Music", "Blues"], "In 1987 she became the first woman inducted into the Rock and Roll Hall of Fame."),
   ]),
   T('opera', 'Opera', [

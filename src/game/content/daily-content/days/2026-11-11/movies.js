@@ -52,9 +52,9 @@ export default [
   T('imax', 'IMAX', [
     F("What is IMAX known for?", "very large screens", ["silent films", "3D glasses only", "cheap tickets"], "IMAX is known for very large screens."),
     F("Which country developed IMAX?", "Canada", ["USA", "Japan", "UK"], "IMAX was developed in Canada."),
-    F("At which world's fair did IMAX debut in 1970?", "Expo '70 in Osaka", ["Expo 67", "Paris 1889", "New York 1964"], "IMAX debuted at Expo '70 in Osaka."),
+    F("At which world's fair did IMAX debut in 1970?", "Expo '70 in Osaka", ["Expo 67", "Paris 1889", "New York 1964"], "IMAX debuted at the 1970 world’s fair, Expo '70 in Osaka."),
     F("Which director shot Oppenheimer on IMAX film?", "Christopher Nolan", ["James Cameron", "Denis Villeneuve", "Steven Spielberg"], "Christopher Nolan shot Oppenheimer on IMAX film."),
     F("What size of film does IMAX use?", "70mm", ["8mm", "16mm", "35mm"], "IMAX uses large 70mm film."),
-    F("What does the name IMAX stand for?", "Image Maximum", ["International Max", "Imagine More", "Image Matrix"], "IMAX stands for Image Maximum."),
+    F("What does the name IMAX stand for?", "Image Maximum", ["International Max", "Imagine More", "Image Matrix"], "The name IMAX stands for Image Maximum."),
   ]),
 ];

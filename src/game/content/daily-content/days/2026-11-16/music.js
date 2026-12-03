@@ -15,7 +15,7 @@ export default [
     F("Which 1997 Radiohead album is often called a masterpiece?", "OK Computer", ["The Bends", "Kid A", "Pablo Honey"], "The 1997 album OK Computer is often called a masterpiece."),
     F("Which early Radiohead hit has the line I'm a weirdo?", "Creep", ["Karma Police", "Paranoid Android", "No Surprises"], "Creep has that line."),
     F("Which English city did Radiohead form near?", "Oxford", ["Manchester", "Liverpool", "Bristol"], "Radiohead formed near Oxford."),
-    F("How did Radiohead release In Rainbows in 2007?", "pay what you want", ["on vinyl only", "for free on radio", "in secret"], "Fans could pay what you want."),
+    F("How did Radiohead release In Rainbows in 2007?", "pay what you want", ["on vinyl only", "for free on radio", "in secret"], "In 2007, Radiohead released In Rainbows online with an option to pay what you want."),
   ]),
   T('xylophone', 'The Xylophone', [
     F("What are xylophone bars made of?", "wood", ["metal", "glass", "plastic"], "Xylophone bars are made of wood."),
@@ -39,7 +39,7 @@ export default [
     F("Who founded the Proms in 1895?", "Henry Wood", ["Edward Elgar", "Benjamin Britten", "Gustav Holst"], "Henry Wood founded the Proms in 1895."),
     F("What does Proms stand for?", "promenade concerts", ["professional music", "program shows", "prom dances"], "Proms means promenade concerts."),
     F("What is the famous last concert called?", "Last Night of the Proms", ["Grand Finale", "Final Show", "Big Night"], "The Proms ends with the Last Night of the Proms."),
-    F("Which Elgar march is sung on the Last Night?", "Land of Hope and Glory", ["Jerusalem", "Rule Britannia", "Nimrod"], "The Proms sing Land of Hope and Glory."),
+    F("Which Elgar march is sung on the Last Night?", "Land of Hope and Glory", ["Jerusalem", "Rule Britannia", "Nimrod"], "Land of Hope and Glory, set to an Elgar march, is traditionally sung on the Last Night of the Proms."),
   ]),
   T('tina-turner', 'Tina Turner', [
     F("What was Tina Turner's famous nickname?", "Queen of Rock 'n' Roll", ["Queen of Soul", "Queen of Pop", "First Lady"], "Tina Turner was the Queen of Rock 'n' Roll."),

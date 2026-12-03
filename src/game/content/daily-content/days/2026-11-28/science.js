@@ -4,16 +4,16 @@ import { lib } from '../lib.js';
 export default [
   ...lib('science', 'lavoisier'),
   T('wave-particle', 'Wave-Particle Duality', [
-    F("Which experiment shows light acting as a wave?", "double-slit experiment", ["drop test", "pendulum test", "oil drop experiment"], "The double-slit experiment shows it."),
-    F("Who did the first double-slit experiment?", "Thomas Young", ["Isaac Newton", "Michael Faraday", "James Maxwell"], "Thomas Young did it."),
-    F("Which effect showed light acting as particles?", "photoelectric effect", ["Doppler effect", "greenhouse effect", "butterfly effect"], "The photoelectric effect showed it."),
+    F("Which experiment shows light acting as a wave?", "double-slit experiment", ["drop test", "pendulum test", "oil drop experiment"], "The double-slit experiment shows light behaving like a wave by producing an interference pattern."),
+    F("Who did the first double-slit experiment?", "Thomas Young", ["Isaac Newton", "Michael Faraday", "James Maxwell"], "Thomas Young pioneered the double-slit experiment to demonstrate interference in light."),
+    F("Which effect showed light acting as particles?", "photoelectric effect", ["Doppler effect", "greenhouse effect", "butterfly effect"], "The photoelectric effect supports the particle model of light because light transfers energy to electrons in discrete packets."),
     F("What did Einstein's light quanta come to be called?", "photons", ["electrons", "protons", "quarks"], "Light particles are photons."),
     F("Who said matter also has waves?", "Louis de Broglie", ["Werner Heisenberg", "Paul Dirac", "Erwin Schrödinger"], "Louis de Broglie said so."),
-    F("Which microscope relies on electron waves?", "electron microscope", ["light microscope", "telescope", "magnifier"], "The electron microscope relies on them."),
+    F("Which microscope relies on electron waves?", "electron microscope", ["light microscope", "telescope", "magnifier"], "The electron microscope uses the wave properties of electrons to form images of tiny structures."),
   ]),
   T('reflexes-hiccups', 'Reflexes and Hiccups', [
     F("Which muscle spasms when you hiccup?", "diaphragm", ["heart", "stomach", "tongue"], "Hiccups are spasms of the diaphragm."),
-    F("Which reflex is tested by tapping the knee?", "knee-jerk", ["blink", "gag", "startle"], "Reflexes and Hiccups is the knee-jerk reflex."),
+    F("Which reflex is tested by tapping the knee?", "knee-jerk", ["blink", "gag", "startle"], "Tapping the tendon just below the kneecap tests the knee-jerk reflex."),
     F("Where do simple reflexes get processed?", "spinal cord", ["brain cortex", "stomach", "heart"], "Simple reflexes use the spinal cord."),
     F("Who hiccupped for a record 68 years?", "Charles Osborne", ["John Smith", "Jack Daniels", "Fred Brown"], "Charles Osborne hiccupped 68 years."),
     F("What makes the hic sound?", "vocal cords snapping", ["air in the stomach", "the tongue", "the teeth"], "The hic is the vocal cords snapping shut."),
@@ -45,8 +45,8 @@ export default [
   ]),
   T('pauling', 'Linus Pauling', [
     F("How many unshared Nobel Prizes did Linus Pauling win?", "two", ["one", "three", "four"], "Linus Pauling won two unshared Nobels."),
-    F("Which Nobel did Pauling win in 1954?", "Chemistry", ["Physics", "Medicine", "Economics"], "Linus Pauling’s first was in Chemistry."),
-    F("Which Nobel did Pauling win in 1962?", "Peace", ["Chemistry", "Literature", "Physics"], "Linus Pauling’s second was Peace."),
+    F("Which Nobel did Pauling win in 1954?", "Chemistry", ["Physics", "Medicine", "Economics"], "Linus Pauling won the 1954 Nobel Prize in Chemistry for his research into chemical bonds."),
+    F("Which Nobel did Pauling win in 1962?", "Peace", ["Chemistry", "Literature", "Physics"], "Linus Pauling received the 1962 Nobel Peace Prize for campaigning against nuclear weapons testing."),
     F("Which vitamin did Pauling famously promote?", "vitamin C", ["vitamin D", "vitamin B12", "vitamin A"], "Linus Pauling promoted vitamin C."),
     F("What did Pauling campaign against?", "nuclear testing", ["sugar", "smoking", "cars"], "Linus Pauling campaigned against nuclear testing."),
     F("Which chemical bond idea did Pauling explain?", "electronegativity", ["gravity", "magnetism", "fission"], "Linus Pauling explained electronegativity."),

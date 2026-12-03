@@ -2,7 +2,7 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('goodfellas', 'Goodfellas', [
-    F("Who directed Goodfellas?", "Martin Scorsese", ["Francis Coppola", "Brian De Palma", "Sergio Leone"], "Martin Scorsese directed it."),
+    F("Who directed Goodfellas?", "Martin Scorsese", ["Francis Coppola", "Brian De Palma", "Sergio Leone"], "Martin Scorsese directed Goodfellas."),
     F("Which real gangster's life is Goodfellas based on?", "Henry Hill", ["Al Capone", "John Gotti", "Bugsy Siegel"], "Goodfellas follows Henry Hill."),
     F("Which actor plays the explosive Tommy DeVito?", "Joe Pesci", ["Robert De Niro", "Ray Liotta", "Paul Sorvino"], "Joe Pesci plays Tommy."),
     F("Which line asks funny how?", "Funny like a clown?", ["You talkin' to me?", "Say hello", "I'm walking here"], "Tommy asks Funny like a clown?"),
@@ -12,10 +12,10 @@ export default [
   T('bong-joon-ho', 'Bong Joon-ho', [
     F("Which country is director Bong Joon-ho from?", "South Korea", ["Japan", "China", "Taiwan"], "Bong Joon-ho is from South Korea."),
     F("Which Bong monster film is set by Seoul's Han River?", "The Host", ["Okja", "Mother", "Memories of Murder"], "The Host is set by the Han River."),
-    F("Which Bong film is set on a train circling a frozen Earth?", "Snowpiercer", ["Mickey 17", "Okja", "Train to Busan"], "Snowpiercer circles a frozen Earth."),
+    F("Which Bong film is set on a train circling a frozen Earth?", "Snowpiercer", ["Mickey 17", "Okja", "Train to Busan"], "Bong Joon-ho’s film Snowpiercer circles a frozen Earth."),
     F("Which Bong film follows a giant super-pig?", "Okja", ["The Host", "Mother", "Barking Dogs"], "Okja is a giant super-pig."),
     F("Which unsolved serial case inspired Memories of Murder?", "Hwaseong murders", ["Zodiac killings", "Ripper case", "Black Dahlia"], "Bong Joon-ho drew on the Hwaseong murders."),
-    F("Which 2025 Bong sci-fi stars Robert Pattinson?", "Mickey 17", ["Tenet", "The Batman", "Dune"], "Pattinson stars in Mickey 17."),
+    F("Which 2025 Bong sci-fi stars Robert Pattinson?", "Mickey 17", ["Tenet", "The Batman", "Dune"], "Robert Pattinson stars in Bong Joon Ho’s 2025 science-fiction film Mickey 17."),
   ]),
   T('robin-williams', 'Robin Williams', [
     F("Which Aladdin character did Robin Williams voice?", "the Genie", ["Jafar", "Iago", "the Sultan"], "Williams voiced the Genie."),
@@ -26,7 +26,7 @@ export default [
     F("Which radio DJ shouts Good morning, Vietnam?", "Adrian Cronauer", ["Wolfman Jack", "Dr. Johnny Fever", "Howard Stern"], "Robin Williams played DJ Adrian Cronauer."),
   ]),
   T('close-encounters', 'Close Encounters of the Third Kind', [
-    F("Who directed Close Encounters of the Third Kind?", "Steven Spielberg", ["George Lucas", "Ridley Scott", "James Cameron"], "Steven Spielberg directed it in 1977."),
+    F("Who directed Close Encounters of the Third Kind?", "Steven Spielberg", ["George Lucas", "Ridley Scott", "James Cameron"], "Steven Spielberg directed Close Encounters of the Third Kind, released in 1977."),
     F("How many notes is the famous alien greeting tune?", "five", ["three", "four", "seven"], "The alien tune has five notes."),
     F("Which Wyoming rock tower is the landing site?", "Devils Tower", ["Half Dome", "Ship Rock", "Monument Valley"], "Aliens land at Devils Tower."),
     F("What does Roy sculpt from mashed potatoes?", "the mountain", ["a spaceship", "an alien", "his house"], "In Close Encounters of the Third Kind, Roy Neary models the mountain in potatoes."),
@@ -39,10 +39,10 @@ export default [
     F("What animal is Diego?", "saber-toothed tiger", ["lion", "wolf", "leopard"], "Diego is a saber-toothed tiger."),
     F("What does Scrat endlessly chase?", "an acorn", ["a nut cake", "a berry", "a fish"], "Scrat chases an acorn."),
     F("Which studio made Ice Age?", "Blue Sky Studios", ["Pixar", "DreamWorks", "Illumination"], "Blue Sky Studios made Ice Age."),
-    F("What do the heroes return in the first film?", "a human baby", ["a lost egg", "a crown", "a sloth"], "Ice Age return a human baby."),
+    F("What do the heroes return in the first film?", "a human baby", ["a lost egg", "a crown", "a sloth"], "In the first Ice Age film, Manny, Sid, and Diego try to return a human baby to his family."),
   ]),
   T('lagaan', 'Lagaan', [
-    F("Which sport decides the story of Lagaan?", "cricket", ["hockey", "football", "polo"], "A cricket match decides it."),
+    F("Which sport decides the story of Lagaan?", "cricket", ["hockey", "football", "polo"], "A high-stakes cricket match decides the villagers’ fate in the film Lagaan."),
     F("What does lagaan mean?", "tax", ["rain", "land", "war"], "Lagaan means tax."),
     F("Which actor stars as Bhuvan in Lagaan?", "Aamir Khan", ["Shah Rukh Khan", "Salman Khan", "Hrithik Roshan"], "Aamir Khan plays Bhuvan."),
     F("Who do the villagers play against?", "British officers", ["a rival village", "a king's team", "pirates"], "Lagaan play British officers."),
@@ -53,8 +53,8 @@ export default [
     F("Which film is the highest-grossing of all time?", "Avatar", ["Titanic", "Avengers: Endgame", "Star Wars"], "The top earner is Avatar."),
     F("Who directed both Avatar and Titanic?", "James Cameron", ["Steven Spielberg", "Peter Jackson", "Christopher Nolan"], "James Cameron directed both."),
     F("Which 1975 film is called the first summer blockbuster?", "Jaws", ["Star Wars", "Rocky", "Grease"], "The 1975 film Jaws was the first summer blockbuster."),
-    F("Which animated film became the top-grossing animated film in 2025?", "Ne Zha 2", ["Inside Out 2", "Frozen II", "Moana 2"], "China's Ne Zha 2 broke the record."),
+    F("Which animated film became the top-grossing animated film in 2025?", "Ne Zha 2", ["Inside Out 2", "Frozen II", "Moana 2"], "China’s Ne Zha 2 became the highest-grossing animated film worldwide in 2025."),
     F("What term describes a film that earns far less than it cost?", "box office bomb", ["sleeper hit", "blockbuster", "cult classic"], "A huge flop is a box office bomb."),
-    F("Which 2023 double feature was nicknamed Barbenheimer?", "Barbie and Oppenheimer", ["Barbie and Dune", "Oppenheimer and Wonka", "Elemental and Barbie"], "Barbenheimer was Barbie and Oppenheimer."),
+    F("Which 2023 double feature was nicknamed Barbenheimer?", "Barbie and Oppenheimer", ["Barbie and Dune", "Oppenheimer and Wonka", "Elemental and Barbie"], "Barbenheimer was the nickname for seeing Barbie and Oppenheimer together when the films opened on the same day in 2023."),
   ]),
 ];

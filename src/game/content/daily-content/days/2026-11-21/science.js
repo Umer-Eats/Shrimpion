@@ -7,9 +7,9 @@ export default [
     F("Can energy be created or destroyed?", "no", ["yes", "only created", "only destroyed"], "Can energy be created or destroyed? The law of conservation says no, it only changes form."),
     F("Which law of thermodynamics states energy is conserved?", "first law", ["second law", "third law", "zeroth law"], "The Conservation of Energy is the first law."),
     F("What does a falling ball's height energy turn into?", "kinetic energy", ["chemical energy", "nuclear energy", "light"], "Potential turns into kinetic energy."),
-    F("Which English brewer measured heat as a form of energy?", "James Joule", ["James Watt", "Michael Faraday", "Isaac Newton"], "James Joule measured it."),
-    F("Which German doctor first proposed energy conservation?", "Julius Mayer", ["Hermann Helmholtz", "Max Planck", "Robert Koch"], "Julius Mayer proposed it."),
-    F("Which machine that runs forever would break this law?", "perpetual motion", ["windmill", "dynamo", "steam engine"], "A perpetual motion machine would break it."),
+    F("Which English brewer measured heat as a form of energy?", "James Joule", ["James Watt", "Michael Faraday", "Isaac Newton"], "English brewer James Joule carried out experiments measuring the relationship between mechanical work and heat."),
+    F("Which German doctor first proposed energy conservation?", "Julius Mayer", ["Hermann Helmholtz", "Max Planck", "Robert Koch"], "German physician Julius Mayer was one of the first scientists to formulate the principle of conservation of energy."),
+    F("Which machine that runs forever would break this law?", "perpetual motion", ["windmill", "dynamo", "steam engine"], "A perpetual motion machine that produced work indefinitely without an energy source would violate the law of conservation of energy."),
   ]),
   T('allergies', 'Allergies', [
     F("What is an allergy?", "an immune overreaction", ["a virus", "a bacteria", "a vitamin lack"], "An allergy is an immune overreaction."),
@@ -30,7 +30,7 @@ export default [
   T('seeds', 'Seeds', [
     F("What grows inside a seed?", "an embryo plant", ["a fruit", "a flower", "a root only"], "A seed holds an embryo plant."),
     F("What is the sprouting of a seed called?", "germination", ["pollination", "photosynthesis", "fertilization"], "The sprouting of a seed is called germination."),
-    F("Which Arctic vault stores seeds for emergencies?", "Svalbard Seed Vault", ["Kew Seed Bank", "Doomsday Dome", "Arctic Ark"], "The Svalbard Seed Vault stores them."),
+    F("Which Arctic vault stores seeds for emergencies?", "Svalbard Seed Vault", ["Kew Seed Bank", "Doomsday Dome", "Arctic Ark"], "The Arctic Svalbard Seed Vault stores backup seeds in case existing collections are lost or damaged."),
     F("Which plant has the largest seed?", "coco de mer", ["coconut", "avocado", "mango"], "The coco de mer has the largest seed."),
     F("How old was the oldest seed ever sprouted?", "about 2,000 years", ["10 years", "200 years", "1 million years"], "A date palm seed about 2,000 years old sprouted."),
     F("Which seeds spin like helicopters?", "sycamore seeds", ["acorns", "pine nuts", "beans"], "Winged sycamore seeds spin as they fall."),
@@ -41,7 +41,7 @@ export default [
     F("Which noble gas makes balloons float?", "helium", ["neon", "argon", "radon"], "Floating balloons use helium."),
     F("Which noble gas is the most common in air?", "argon", ["neon", "helium", "krypton"], "The most common is argon."),
     F("Which radioactive noble gas can build up in basements?", "radon", ["xenon", "krypton", "neon"], "Radioactive radon can build up indoors."),
-    F("Which Scottish chemist discovered several noble gases?", "William Ramsay", ["Joseph Black", "James Dewar", "John Dalton"], "William Ramsay discovered them."),
+    F("Which Scottish chemist discovered several noble gases?", "William Ramsay", ["Joseph Black", "James Dewar", "John Dalton"], "Scottish chemist William Ramsay helped discover several noble gases, including argon, neon, krypton, and xenon."),
   ]),
   T('dian-fossey', 'Dian Fossey', [
     F("Which animals did Dian Fossey study?", "mountain gorillas", ["chimpanzees", "orangutans", "elephants"], "Primatologist Dian Fossey studied mountain gorillas in the wild."),

@@ -7,7 +7,7 @@ export default [
     F("What ball was first used in basketball?", "a soccer ball", ["a volleyball", "a rugby ball", "a medicine ball"], "The first basketball players used a soccer ball."),
     F("What was banned in the original rules?", "running with the ball", ["passing", "shooting", "jumping"], "Banned in the original rules was running with the ball."),
     F("Where are Naismith's original rules now?", "University of Kansas", ["Smithsonian", "NBA HQ", "Hall of Fame"], "The Naismith Rules are at the University of Kansas."),
-    F("How much did the rules sell for in 2010?", "$4.3 million", ["$43,000", "$430,000", "$43 million"], "The Naismith Rules sold for $4.3 million."),
+    F("How much did the rules sell for in 2010?", "$4.3 million", ["$43,000", "$430,000", "$43 million"], "James Naismith’s original basketball rules sold at auction for $4.3 million in 2010."),
   ]),
   T('james-naismith', 'James Naismith', [
     F("Which country was James Naismith from?", "Canada", ["USA", "Scotland", "Ireland"], "James Naismith was from Canada."),
@@ -19,18 +19,18 @@ export default [
   ]),
   T('fenway', 'Fenway Park', [
     F("Which team plays at Fenway Park?", "Boston Red Sox", ["New York Yankees", "Chicago Cubs", "Boston Celtics"], "The Boston Red Sox play their home games at Fenway Park."),
-    F("What is Fenway's tall left-field wall called?", "Green Monster", ["Big Wall", "Red Barrier", "Fenway Fence"], "Fenway Park is the Green Monster."),
+    F("What is Fenway's tall left-field wall called?", "Green Monster", ["Big Wall", "Red Barrier", "Fenway Fence"], "Fenway Park's tall left-field wall is called the Green Monster."),
     F("In which year did Fenway open?", "1912", ["1902", "1922", "1932"], "Fenway opened in 1912."),
     F("What sank the same week Fenway opened?", "Titanic", ["Lusitania", "Bismarck", "Hindenburg"], "The Titanic sank that week."),
     F("Which red seat marks Ted Williams's longest homer?", "the Red Seat", ["the Gold Seat", "the Blue Seat", "the Lucky Seat"], "Fenway Park is the Red Seat."),
-    F("Which curse did the Red Sox end in 2004?", "Curse of the Bambino", ["Billy Goat Curse", "Black Sox Curse", "Madden Curse"], "The Boston Red Sox ended the Curse of the Bambino."),
+    F("Which curse did the Red Sox end in 2004?", "Curse of the Bambino", ["Billy Goat Curse", "Black Sox Curse", "Madden Curse"], "The Boston Red Sox ended the Curse of the Bambino by winning the World Series in 2004."),
   ]),
   T('ice-climbing', 'Ice Climbing', [
     F("What do ice climbers swing into the ice?", "ice axes", ["hammers", "pitons", "ropes"], "Ice climbers swing ice axes."),
     F("What spiked boots do ice climbers wear?", "crampons", ["cleats", "spikes", "skates"], "Ice climbers wear crampons."),
     F("What frozen features do ice climbers often climb?", "frozen waterfalls", ["icebergs", "glaciers only", "snowmen"], "Ice climbers often climb frozen waterfalls."),
     F("Which screws protect ice climbers?", "ice screws", ["bolts", "nails", "cams"], "Ice climbers are protected by ice screws."),
-    F("Which Olympic Games showcased ice climbing in 2014?", "Sochi", ["Vancouver", "PyeongChang", "Beijing"], "Ice climbers was showcased at Sochi."),
+    F("Which Olympic Games showcased ice climbing in 2014?", "Sochi", ["Vancouver", "PyeongChang", "Beijing"], "Ice climbing was showcased at the Sochi Winter Olympics in 2014."),
     F("What is climbing mixed rock and ice called?", "mixed climbing", ["bouldering", "trad climbing", "free soloing"], "That is mixed climbing."),
   ]),
   T('allyson-felix', 'Allyson Felix', [
@@ -51,10 +51,10 @@ export default [
   ]),
   T('chess-boxing', 'Chess Boxing', [
     F("Which two sports does chess boxing combine?", "chess and boxing", ["chess and judo", "checkers and boxing", "go and karate"], "Chess boxing combines chess and boxing."),
-    F("Which artist imagined chess boxing in a comic?", "Enki Bilal", ["Moebius", "Hergé", "Stan Lee"], "Enki Bilal imagined it."),
+    F("Which artist imagined chess boxing in a comic?", "Enki Bilal", ["Moebius", "Hergé", "Stan Lee"], "Comics artist Enki Bilal depicted chess boxing in his graphic novel Froid Équateur."),
     F("How many rounds does a chess boxing match have?", "11", ["5", "7", "15"], "A chess boxing match has 11 rounds."),
     F("Which round type comes first?", "chess", ["boxing", "both", "neither"], "The first round is chess."),
     F("How can a fighter win besides knockout?", "checkmate", ["points only", "forfeit", "a draw"], "Chess boxing competitors can also win by checkmate."),
-    F("Which city hosted the first chess boxing fight in 2003?", "Amsterdam", ["London", "Berlin", "Moscow"], "Amsterdam hosted it."),
+    F("Which city hosted the first chess boxing fight in 2003?", "Amsterdam", ["London", "Berlin", "Moscow"], "Amsterdam hosted the first chess boxing fight in 2003."),
   ]),
 ];

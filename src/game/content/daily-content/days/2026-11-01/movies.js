@@ -20,8 +20,8 @@ export default [
   T('chaplin', 'Charlie Chaplin', [
     F("What was Charlie Chaplin's bowler-hatted character called?", "the Tramp", ["the Kid", "the Clown", "the Dandy"], "Chaplin's most famous character was the Tramp, with a bowler hat, cane and baggy trousers."),
     F("In which country was Charlie Chaplin born?", "England", ["United States", "France", "Ireland"], "Charlie Chaplin was born in London, England, in 1889."),
-    F("Which 1940 Chaplin film mocked Adolf Hitler?", "The Great Dictator", ["Modern Times", "City Lights", "The Gold Rush"], "In The Great Dictator, Chaplin mocked Adolf Hitler as the dictator Adenoid Hynkel."),
-    F("In which 1925 film does Chaplin's starving character cook and eat a boot?", "The Gold Rush", ["City Lights", "The Kid", "The Circus"], "In The Gold Rush, the starving Tramp cooks and eats his own boot."),
+    F("Which 1940 Chaplin film mocked Adolf Hitler?", "The Great Dictator", ["Modern Times", "City Lights", "The Gold Rush"], "In the 1940 film The Great Dictator, Charlie Chaplin mocked Adolf Hitler through the dictator character Adenoid Hynkel."),
+    F("In which 1925 film does Chaplin's starving character cook and eat a boot?", "The Gold Rush", ["City Lights", "The Kid", "The Circus"], "In Charlie Chaplin’s 1925 film The Gold Rush, the starving Tramp cooks and eats his boot."),
     F("Which studio did Chaplin co-found in 1919 with Mary Pickford and Douglas Fairbanks?", "United Artists", ["Paramount", "Warner Bros.", "MGM"], "In 1919 Chaplin joined Mary Pickford, Douglas Fairbanks and D. W. Griffith to found the studio United Artists."),
     F("In which Swiss village did Chaplin spend his last years?", "Corsier-sur-Vevey", ["Montreux", "Lausanne", "Gstaad"], "Chaplin spent his last years in Corsier-sur-Vevey, Switzerland, where he died in 1977."),
   ]),
@@ -31,7 +31,7 @@ export default [
     F("Which song does Sam play, though no one says play it again, Sam?", "As Time Goes By", ["Night and Day", "Stardust", "Moonlight Serenade"], "The song As Time Goes By is central to Casablanca, though no one ever says play it again, Sam."),
     F("Who won the Best Director Oscar for Casablanca?", "Michael Curtiz", ["William Wyler", "Billy Wilder", "Howard Hawks"], "Michael Curtiz won the Best Director Oscar for Casablanca."),
     F("Which papers, letting their holders leave Casablanca, drive the plot?", "letters of transit", ["coded telegrams", "stolen diamonds", "diplomatic pouches"], "The plot turns on two letters of transit that let their holders leave Casablanca."),
-    F("Rick's last line calls this the beginning of what?", "a beautiful friendship", ["a long war", "a great adventure", "a new life"], "Rick ends the film by telling Captain Renault this is the beginning of a beautiful friendship."),
+    F("Rick's last line calls this the beginning of what?", "a beautiful friendship", ["a long war", "a great adventure", "a new life"], "In Rick’s last line in Casablanca, he tells Captain Renault that this is the beginning of a beautiful friendship."),
   ]),
   T('james-bond', 'James Bond', [
     F("Which author created James Bond?", "Ian Fleming", ["John le Carré", "Len Deighton", "Frederick Forsyth"], "Ian Fleming created James Bond in the 1953 novel Casino Royale."),

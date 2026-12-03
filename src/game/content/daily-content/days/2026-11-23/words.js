@@ -15,7 +15,7 @@ export default [
     F("Why does Xmas use X?", "chi stands for Christ", ["it's shorter", "it's a cross", "it's Latin ten"], "In Greek, chi stands for Christ."),
     F("Which Roman numeral is X?", "10", ["5", "50", "100"], "In Roman numerals X means 10."),
     F("What did illiterate people sign with?", "an X", ["a circle", "a dot", "a star"], "Many signed with an X."),
-    F("Which physicist named X-rays for their mystery?", "Wilhelm Röntgen", ["Marie Curie", "Ernest Rutherford", "Max Planck"], "Wilhelm Röntgen named them."),
+    F("Which physicist named X-rays for their mystery?", "Wilhelm Röntgen", ["Marie Curie", "Ernest Rutherford", "Max Planck"], "Physicist Wilhelm Röntgen called the newly discovered radiation X-rays because its nature was unknown."),
   ]),
   T('semaphore', 'Semaphore and Signal Flags', [
     F("What do semaphore signalers hold?", "two flags", ["one lamp", "a mirror", "a drum"], "Semaphore uses two flags."),
@@ -26,7 +26,7 @@ export default [
     F("Which signal flag means I need help?", "V", ["A", "B", "Q"], "The flag V means I require help."),
   ]),
   T('hobo-codes', 'Hobo and Secret Codes', [
-    F("Who used hobo signs?", "traveling workers", ["sailors", "spies", "monks"], "Hobo and Secret Codes were used by traveling workers."),
+    F("Who used hobo signs?", "traveling workers", ["sailors", "spies", "monks"], "Hobo signs are associated with traveling workers who left marks to share information along their routes."),
     F("What did hobos draw their signs with?", "chalk", ["paint", "blood", "ink"], "Hobos drew signs in chalk."),
     F("What did a drawn cat mean in hobo code?", "a kind lady lives here", ["danger", "no water", "a dog"], "A cat meant a kind lady lives here."),
     F("When were hobos most common in America?", "Great Depression", ["Civil War", "1990s", "1700s"], "Hobo and Secret Codes spread during the Great Depression."),

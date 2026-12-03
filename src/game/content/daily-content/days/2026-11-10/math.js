@@ -22,7 +22,7 @@ export default [
   T('poincare-conjecture', 'The Poincaré Conjecture', [
     F("Which field of math is the Poincaré conjecture in?", "topology", ["algebra", "statistics", "arithmetic"], "The Poincaré conjecture is in topology."),
     F("Who proved the Poincaré conjecture?", "Grigori Perelman", ["Andrew Wiles", "Terence Tao", "John Nash"], "Grigori Perelman proved the Poincaré conjecture."),
-    F("Which prize did Perelman turn down in 2006?", "Fields Medal", ["Nobel Prize", "Abel Prize", "Wolf Prize"], "Perelman turned down the Fields Medal."),
+    F("Which prize did Perelman turn down in 2006?", "Fields Medal", ["Nobel Prize", "Abel Prize", "Wolf Prize"], "Grigori Perelman turned down the Fields Medal in 2006 after proving the Poincaré conjecture."),
     F("How much prize money did Perelman refuse?", "one million dollars", ["ten dollars", "one thousand dollars", "a billion dollars"], "Perelman refused one million dollars."),
     F("What shape does the conjecture concern?", "sphere", ["cube", "torus", "cone"], "The conjecture concerns the sphere."),
     F("Which Millennium Problem is the only one solved?", "Poincaré conjecture", ["Riemann hypothesis", "P vs NP", "Hodge conjecture"], "The Poincaré conjecture is the only one solved."),
@@ -44,7 +44,7 @@ export default [
     F("Which scientist wrote that an arch is a hanging chain upside down?", "Robert Hooke", ["Isaac Newton", "Christopher Wren", "Edmond Halley"], "Robert Hooke said an arch is a hanging chain inverted."),
   ]),
   T('collatz', 'The Collatz Conjecture', [
-    F("In the Collatz rule, what do you do to an even number?", "halve it", ["double it", "add one", "square it"], "For an even number, halve it."),
+    F("In the Collatz rule, what do you do to an even number?", "halve it", ["double it", "add one", "square it"], "If the current number in the Collatz sequence is even, halve it."),
     F("In the Collatz rule, what do you do to an odd number?", "triple it and add one", ["halve it", "add two", "subtract one"], "For an odd number, triple it and add one."),
     F("Which number does the conjecture say you always reach?", "1", ["0", "2", "10"], "The conjecture says you always reach 1."),
     F("What is the Collatz conjecture also called?", "3n + 1 problem", ["2n problem", "odd-even problem", "ladder problem"], "The Collatz Conjecture is also called the 3n + 1 problem."),

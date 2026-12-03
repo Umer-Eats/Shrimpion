@@ -28,7 +28,7 @@ export default [
   T('julius-caesar', 'Julius Caesar', [
     F("On which date was Julius Caesar assassinated?", "the Ides of March", ["the Kalends of April", "New Year's Day", "the Nones of May"], "Caesar was stabbed to death on the Ides of March, 44 BC."),
     F("Which close friend was among Caesar's assassins?", "Brutus", ["Mark Antony", "Pompey", "Crassus"], "Caesar's friend Brutus was among the senators who stabbed him."),
-    F("Which river did Caesar cross in 49 BC, starting a civil war?", "Rubicon", ["Tiber", "Po", "Rhine"], "By crossing the Rubicon with his army, Caesar started a civil war."),
+    F("Which river did Caesar cross in 49 BC, starting a civil war?", "Rubicon", ["Tiber", "Po", "Rhine"], "In 49 BC, Julius Caesar crossed the Rubicon with his army, starting a Roman civil war."),
     F("Which Egyptian queen had a child with Caesar?", "Cleopatra", ["Nefertiti", "Hatshepsut", "Berenice"], "Cleopatra had a son with Julius Caesar, called Caesarion."),
     F("Which three-word Latin phrase did Caesar use to report a quick victory?", "Veni, vidi, vici", ["Alea iacta est", "Et tu, Brute", "Carpe diem"], "After a swift win in 47 BC, Caesar reported Veni, vidi, vici: I came, I saw, I conquered."),
     F("Which calendar, the basis of ours, did Caesar introduce?", "Julian calendar", ["Gregorian calendar", "Roman lunar calendar", "Augustan calendar"], "Caesar introduced the Julian calendar in 46 BC, with a 365-day year and leap years."),

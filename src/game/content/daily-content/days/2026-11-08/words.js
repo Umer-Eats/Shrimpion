@@ -34,7 +34,7 @@ export default [
     F("Which court lady used hiragana to write a famous early novel?", "Murasaki Shikibu", ["Sei Shonagon", "Ono no Komachi", "Izumi Shikibu"], "Lady Murasaki Shikibu wrote The Tale of Genji."),
   ]),
   T('euphemisms', 'Euphemisms', [
-    F("What is a mild word used in place of a harsh one called?", "euphemism", ["insult", "slogan", "oxymoron"], "A mild word in place of a harsh one is a euphemism."),
+    F("What is a mild word used in place of a harsh one called?", "euphemism", ["insult", "slogan", "oxymoron"], "A euphemism is a mild word or phrase used in place of a harsh one."),
     F("Which euphemism means someone has died?", "passed away", ["gone out", "moved on up", "stepped out"], "People say someone passed away instead of died."),
     F("What does kick the bucket mean?", "to die", ["to quit", "to fall", "to win"], "To kick the bucket is a slangy way to say to die."),
     F("What does let go mean in an office?", "fired", ["promoted", "retired", "on holiday"], "Being let go is a polite way of saying fired."),

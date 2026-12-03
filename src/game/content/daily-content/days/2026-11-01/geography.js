@@ -34,7 +34,7 @@ export default [
     F("Which mountain in Tibet, sacred to several religions, has never been climbed?", "Mount Kailash", ["Nanda Devi", "Shishapangma", "Mount Meru"], "Mount Kailash in Tibet, sacred to several religions, has never been climbed."),
   ]),
   T('madagascar', 'Madagascar', [
-    F("Which primates live naturally only on Madagascar?", "lemurs", ["tarsiers", "lorises", "marmosets"], "Madagascar's lemurs are primates found naturally nowhere else."),
+    F("Which primates live naturally only on Madagascar?", "lemurs", ["tarsiers", "lorises", "marmosets"], "In the wild, lemurs are native only to Madagascar and a few nearby islands, where some populations were introduced by humans."),
     F("In which ocean does Madagascar lie?", "Indian Ocean", ["Atlantic Ocean", "Pacific Ocean", "Southern Ocean"], "Madagascar lies in the Indian Ocean off the southeast coast of Africa."),
     F("What is the capital of Madagascar?", "Antananarivo", ["Toamasina", "Mahajanga", "Antsirabe"], "Antananarivo, in the central highlands, is the capital of Madagascar."),
     F("Which giant trees line a famous avenue near Morondava?", "baobab", ["acacia", "dragon blood", "kapok"], "A famous avenue near Morondava is lined with giant baobab trees."),

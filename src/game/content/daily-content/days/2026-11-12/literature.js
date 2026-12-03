@@ -7,9 +7,9 @@ export default [
     F("Which country does the Mahabharata come from?", "India", ["China", "Persia", "Greece"], "The Mahabharata comes from India."),
     F("What makes the Mahabharata famous for its size?", "longest epic poem", ["shortest poem", "oldest book", "first novel"], "The Mahabharata is the world's longest epic poem."),
     F("Which two families fight in the Mahabharata?", "Pandavas and Kauravas", ["Montagues and Capulets", "Greeks and Trojans", "Starks and Lannisters"], "The Pandavas and Kauravas fight."),
-    F("Which sacred text is part of the Mahabharata?", "Bhagavad Gita", ["Rig Veda", "Ramayana", "Upanishads"], "The Bhagavad Gita is part of it."),
+    F("Which sacred text is part of the Mahabharata?", "Bhagavad Gita", ["Rig Veda", "Ramayana", "Upanishads"], "The sacred Hindu text Bhagavad Gita is part of the Mahabharata."),
     F("Which god advises Arjuna in the Gita?", "Krishna", ["Rama", "Shiva", "Indra"], "Krishna advises Arjuna."),
-    F("Which sage is said to have composed the Mahabharata?", "Vyasa", ["Valmiki", "Kalidasa", "Tulsidas"], "The sage Vyasa is said to have composed it."),
+    F("Which sage is said to have composed the Mahabharata?", "Vyasa", ["Valmiki", "Kalidasa", "Tulsidas"], "The sage Vyasa is traditionally credited with composing the Mahabharata."),
   ]),
   T('uncle-toms-cabin', "Uncle Tom's Cabin", [
     F("Who wrote Uncle Tom's Cabin?", "Harriet Beecher Stowe", ["Louisa May Alcott", "Mark Twain", "Frederick Douglass"], "Harriet Beecher Stowe wrote Uncle Tom's Cabin."),
@@ -17,7 +17,7 @@ export default [
     F("In which year was Uncle Tom's Cabin published?", "1852", ["1812", "1882", "1902"], "Uncle Tom's Cabin was published in 1852."),
     F("Which enslaved mother escapes across an icy river?", "Eliza", ["Topsy", "Eva", "Chloe"], "Eliza escapes across the icy Ohio River."),
     F("Which cruel plantation owner buys Tom?", "Simon Legree", ["Augustine St. Clare", "Mr. Shelby", "Haley"], "Simon Legree buys Tom."),
-    F("Which president supposedly called Stowe the little woman who started a war?", "Abraham Lincoln", ["Ulysses Grant", "Andrew Johnson", "James Buchanan"], "Abraham Lincoln supposedly said it."),
+    F("Which president supposedly called Stowe the little woman who started a war?", "Abraham Lincoln", ["Ulysses Grant", "Andrew Johnson", "James Buchanan"], "According to a popular but unverified story, Abraham Lincoln called Harriet Beecher Stowe the little woman who started a war."),
   ]),
   T('tennessee-williams', 'Tennessee Williams', [
     F("What did Tennessee Williams mostly write?", "plays", ["poems", "novels", "songs"], "Tennessee Williams mostly wrote plays."),

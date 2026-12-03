@@ -46,7 +46,7 @@ export default [
     F("What is sliced raw fish served without rice called?", "sashimi", ["nigiri", "maki", "tempura"], "Sliced raw fish served without rice is called sashimi."),
     F("What is the seaweed wrapper on sushi rolls called?", "nori", ["kombu", "wakame", "hijiki"], "Sushi rolls are wrapped in nori."),
     F("What is the hot green paste served with sushi?", "wasabi", ["miso", "pesto", "matcha"], "Sushi is served with hot green wasabi."),
-    F("What is the pink pickled ginger served with sushi called?", "gari", ["umeboshi", "takuan", "tsukemono"], "The pickled ginger served with sushi is gari."),
+    F("What is the pink pickled ginger served with sushi called?", "gari", ["umeboshi", "takuan", "tsukemono"], "The pink pickled ginger served with sushi is called gari."),
     F("What was sushi originally a way to do?", "preserve fish", ["cook rice", "serve guests", "use leftovers"], "Sushi began as a way to preserve fish in fermented rice."),
   ]),
   T('crown-jewels', 'The Crown Jewels', [
@@ -55,6 +55,6 @@ export default [
     F("Which huge diamond is set in the Sovereign's Sceptre?", "Cullinan I", ["Koh-i-Noor", "Hope Diamond", "Regent"], "The Sceptre holds Cullinan I, the Great Star of Africa."),
     F("Which famous diamond from India is in the Queen Mother's crown?", "Koh-i-Noor", ["Cullinan II", "Hope", "Orlov"], "The Koh-i-Noor is set in the Queen Mother's crown."),
     F("Who tried to steal the Crown Jewels in 1671?", "Colonel Blood", ["Guy Fawkes", "Dick Turpin", "Jack Sheppard"], "Colonel Blood tried to steal the jewels in 1671."),
-    F("Who had the old Crown Jewels melted down after 1649?", "Oliver Cromwell", ["Charles II", "James I", "William III"], "After Charles I's execution, Oliver Cromwell had the old regalia melted down."),
+    F("Who had the old Crown Jewels melted down after 1649?", "Oliver Cromwell", ["Charles II", "James I", "William III"], "After Charles I’s execution in 1649, the republican government in which Oliver Cromwell was prominent had the old Crown Jewels broken up or melted down."),
   ]),
 ];

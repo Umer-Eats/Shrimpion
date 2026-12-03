@@ -37,7 +37,7 @@ export default [
     F("Which sport did Martina Navratilova play?", "tennis", ["golf", "squash", "badminton"], "Martina Navratilova played tennis."),
     F("In which country was Navratilova born?", "Czechoslovakia", ["Poland", "Hungary", "Austria"], "Martina Navratilova was born in Czechoslovakia."),
     F("How many Wimbledon singles titles did she win?", "nine", ["five", "seven", "eleven"], "Martina Navratilova won a record nine Wimbledon singles titles."),
-    F("Which American rival did she face in 80 matches?", "Chris Evert", ["Steffi Graf", "Billie Jean King", "Tracy Austin"], "Martina Navratilova’s great rival was Chris Evert."),
+    F("Which American rival did she face in 80 matches?", "Chris Evert", ["Steffi Graf", "Billie Jean King", "Tracy Austin"], "Martina Navratilova faced American rival Chris Evert in eighty professional singles matches."),
     F("To which country did she defect in 1975?", "United States", ["Canada", "UK", "Germany"], "Martina Navratilova defected to the United States in 1975."),
     F("At what age did she win her last Grand Slam title, in mixed doubles?", "49", ["35", "40", "45"], "Martina Navratilova won her last Grand Slam title at 49."),
   ]),

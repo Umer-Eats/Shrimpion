@@ -45,7 +45,7 @@ export default [
     F("What does LOL stand for?", "laughing out loud", ["lots of love", "lost online", "look out left"], "LOL stands for laughing out loud."),
     F("What does BRB stand for?", "be right back", ["bring real bread", "big red button", "by request"], "BRB stands for be right back."),
     F("What does FOMO stand for?", "fear of missing out", ["full of memes online", "find out more", "fan of music"], "FOMO is the fear of missing out."),
-    F("What is a meme originally named by Richard Dawkins in 1976?", "a cultural idea", ["a cat photo", "a joke site", "a font"], "Dawkins coined meme for a cultural idea that spreads."),
+    F("What is a meme originally named by Richard Dawkins in 1976?", "a cultural idea", ["a cat photo", "a joke site", "a font"], "In 1976, Richard Dawkins coined meme for a cultural idea that spreads from person to person."),
     F("What does IRL mean?", "in real life", ["in red letters", "I really like", "in reply later"], "IRL means in real life."),
     F("What is a person who posts to provoke others called?", "troll", ["lurker", "noob", "mod"], "A person posting to provoke is a troll."),
   ]),

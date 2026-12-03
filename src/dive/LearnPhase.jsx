@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { LEVELS } from '../game/content/index.js';
 import { play } from '../audio/sfx.js';
 import { useCardImage } from '../game/cardImages.js';
+import { blankAnswer } from '../game/tests.js';
 
 function Highlight({ fact }) {
   const i = fact.f.indexOf(fact.a);
@@ -106,7 +107,7 @@ export default function LearnPhase({ facts, ascentIdx, testName, onReady, draft,
             <Highlight fact={f} />
           </p>
           <p className="fact-q">
-            <span>Remember:</span> {f.q} → <strong>{f.a}</strong>
+            <span>Remember:</span> {blankAnswer(f)} → <strong>{f.a}</strong>
           </p>
         </div>
       )}

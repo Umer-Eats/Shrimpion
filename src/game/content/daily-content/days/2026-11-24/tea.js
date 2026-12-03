@@ -9,7 +9,7 @@ export default [
     F("Which insect loves lemon balm flowers?", "bees", ["ants", "flies", "beetles"], "Lemon balm is loved by bees."),
     F("What is lemon balm's Latin name?", "Melissa officinalis", ["Mentha piperita", "Citrus limon", "Salvia officinalis"], "Lemon Balm Tea’s name is Melissa officinalis."),
     F("What does Melissa mean in Greek?", "honeybee", ["lemon", "calm", "green"], "Melissa means honeybee in Greek."),
-    F("Which French liqueur includes lemon balm?", "Chartreuse", ["Cointreau", "Pastis", "Absinthe only"], "Chartreuse includes it."),
+    F("Which French liqueur includes lemon balm?", "Chartreuse", ["Cointreau", "Pastis", "Absinthe only"], "The French herbal liqueur Chartreuse is commonly associated with lemon balm, though the complete recipe is secret."),
   ]),
   T('gaba-oolong', 'GABA Oolong', [
     F("Which country invented GABA tea?", "Japan", ["China", "Taiwan", "Korea"], "GABA tea was invented in Japan."),
@@ -23,13 +23,13 @@ export default [
     F("Which country is PG Tips from?", "UK", ["India", "Ireland", "Kenya"], "PG Tips is from the UK."),
     F("What did PG originally stand for?", "Pre-Gest-Tee", ["Pure Gold", "Premium Grade", "Prince George"], "PG stood for Pre-Gest-Tee."),
     F("Which animals starred in PG Tips ads for decades?", "chimpanzees", ["dogs", "cats", "penguins"], "PG Tips’ ads starred chimpanzees."),
-    F("Which knitted puppet later fronted the ads?", "Monkey", ["Bear", "Owl", "Duck"], "A puppet called Monkey fronted them."),
+    F("Which knitted puppet later fronted the ads?", "Monkey", ["Bear", "Owl", "Duck"], "A knitted puppet called Monkey appeared in later PG Tips television ads."),
     F("What shape tea bag did PG Tips introduce?", "pyramid", ["round", "square", "drawstring"], "PG Tips introduced the pyramid bag."),
     F("Why was it called Pre-Gest-Tee?", "aid digestion", ["royal favorite", "pure leaves", "fast brew"], "PG Tips was sold to aid digestion."),
   ]),
   T('tea-break', 'The Tea Break', [
     F("Which country made the tea break a workplace ritual?", "Britain", ["China", "Japan", "India"], "The ritual started in Britain."),
-    F("Which industry popularized tea breaks in factories?", "textile mills", ["coal mines", "banks", "shipyards"], "The textile mills popularized them."),
+    F("Which industry popularized tea breaks in factories?", "textile mills", ["coal mines", "banks", "shipyards"], "Tea breaks became common in workplaces such as British textile mills."),
     F("Which war led factories to add tea breaks for morale?", "World War II", ["Crimean War", "Boer War", "Korean War"], "The Tea Break spread in World War II."),
     F("What is a mid-afternoon tea break called in Australia?", "smoko", ["arvo", "brekkie", "cuppa"], "Australians call it smoko."),
     F("What is a mid-morning break called in Britain?", "elevenses", ["noonsies", "tenners", "brunch"], "A mid-morning break is called elevenses in Britain."),
@@ -38,7 +38,7 @@ export default [
   T('two-leaves-bud', 'Two Leaves and a Bud', [
     F("What is the classic tea pluck?", "two leaves and a bud", ["one leaf", "three stems", "a whole branch"], "The classic pluck is two leaves and a bud."),
     F("Why is the bud prized?", "most flavor", ["most caffeine-free", "the biggest", "the cheapest"], "The bud holds the most flavor."),
-    F("What is a pluck of just buds called?", "tippy tea", ["flat tea", "stem tea", "broken tea"], "Bud-heavy tea is tippy tea."),
+    F("What is a pluck of just buds called?", "tippy tea", ["flat tea", "stem tea", "broken tea"], "A pluck of just buds is called tippy tea."),
     F("Which Fujian white tea uses buds alone?", "Silver Needle", ["White Peony", "Shou Mei", "Gong Mei"], "Silver Needle is only buds."),
     F("Who usually plucks tea by hand?", "tea pluckers", ["farmers' dogs", "machines only", "robots"], "Leaves are picked by tea pluckers."),
     F("Which Mulk Raj Anand novel is titled after the pluck?", "Two Leaves and a Bud", ["Untouchable", "Coolie", "The Sword"], "Mulk Raj Anand wrote Two Leaves and a Bud, a novel titled after the phrase used for plucking the tip of a tea shoot."),

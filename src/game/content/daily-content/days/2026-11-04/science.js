@@ -16,7 +16,7 @@ export default [
     F("What is the point on the surface above an earthquake called?", "epicenter", ["focus", "fault", "core"], "The epicenter is the point on the surface above the quake."),
     F("What is a scientist who studies earthquakes called?", "seismologist", ["volcanologist", "meteorologist", "geographer"], "A seismologist studies earthquakes."),
     F("What is the ring of quakes and volcanoes around the Pacific called?", "Ring of Fire", ["Pacific Belt", "Circle of Ash", "Fault Loop"], "The Ring of Fire circles the Pacific."),
-    F("Which ancient Chinese inventor made the first earthquake detector?", "Zhang Heng", ["Shen Kuo", "Cai Lun", "Bi Sheng"], "Zhang Heng built an earthquake detector with bronze dragons and toads in 132 AD."),
+    F("Which ancient Chinese inventor made the first earthquake detector?", "Zhang Heng", ["Shen Kuo", "Cai Lun", "Bi Sheng"], "In 132 AD, Chinese inventor Zhang Heng built the first known earthquake detector, with bronze dragons and toads."),
     F("Which famous Californian fault runs about 1,200 kilometers?", "San Andreas Fault", ["Hayward Fault", "Garlock Fault", "Cascadia Fault"], "The San Andreas Fault runs about 1,200 kilometers through California."),
   ]),
   T('pluto-dwarf-planets', 'Pluto and the Dwarf Planets', [
@@ -25,7 +25,7 @@ export default [
     F("Which dwarf planet is the largest object in the asteroid belt?", "Ceres", ["Eris", "Makemake", "Haumea"], "Ceres is the largest object in the asteroid belt."),
     F("Which NASA probe flew past Pluto in 2015?", "New Horizons", ["Voyager 2", "Cassini", "Juno"], "New Horizons flew past Pluto in 2015."),
     F("Which heart-shaped plain did New Horizons photograph on Pluto?", "Tombaugh Regio", ["Sputnik Planum only", "Cthulhu Macula", "Lowell Regio"], "New Horizons found a huge heart-shaped plain, Tombaugh Regio."),
-    F("Which 11-year-old schoolgirl suggested the name Pluto?", "Venetia Burney", ["Mary Lowell", "Alice Tombaugh", "Clara Smith"], "The Oxford schoolgirl Venetia Burney suggested the name Pluto."),
+    F("Which 11-year-old schoolgirl suggested the name Pluto?", "Venetia Burney", ["Mary Lowell", "Alice Tombaugh", "Clara Smith"], "Eleven-year-old Oxford schoolgirl Venetia Burney suggested the name Pluto for the newly discovered world."),
   ]),
   T('the-heart', 'The Heart', [
     F("How many chambers does the human heart have?", "four", ["two", "three", "six"], "The human heart has four chambers."),

@@ -13,7 +13,7 @@ export default [
   ]),
   T('gogol', 'Nikolai Gogol', [
     F("Which country was Nikolai Gogol born in, as it is today?", "Ukraine", ["Russia", "Poland", "Belarus"], "Nikolai Gogol was born in Ukraine."),
-    F("Which Gogol novel is about buying dead serfs?", "Dead Souls", ["The Overcoat", "The Nose", "Taras Bulba"], "Dead Souls is about buying dead serfs."),
+    F("Which Gogol novel is about buying dead serfs?", "Dead Souls", ["The Overcoat", "The Nose", "Taras Bulba"], "Nikolai Gogol’s novel Dead Souls is about buying dead serfs."),
     F("Which body part runs away in a Gogol story?", "the nose", ["the ear", "the hand", "the eye"], "In The Nose, the nose runs away."),
     F("Which Gogol story about a clerk's coat inspired many writers?", "The Overcoat", ["The Cloak", "The Hat", "The Scarf"], "Many say they came out of The Overcoat."),
     F("Which Gogol play is about a fake official?", "The Government Inspector", ["The Seagull", "The Bear", "The Proposal"], "The Government Inspector mocks officials."),
@@ -29,7 +29,7 @@ export default [
   ]),
   T('dylan-thomas', 'Dylan Thomas', [
     F("Which country was Dylan Thomas from?", "Wales", ["Ireland", "Scotland", "England"], "Dylan Thomas was from Wales."),
-    F("Which line urges rage against the dying of the light?", "Do not go gentle", ["Fern Hill", "And death shall have", "Poem in October"], "Do not go gentle is addressed to his father."),
+    F("Which line urges rage against the dying of the light?", "Do not go gentle", ["Fern Hill", "And death shall have", "Poem in October"], "Dylan Thomas addresses his dying father in Do not go gentle and urges him to rage against the dying of the light."),
     F("Which radio play is set in a Welsh town called Llareggub?", "Under Milk Wood", ["The Doctor", "Return Journey", "Fern Hill"], "Under Milk Wood is set in Llareggub."),
     F("What does Llareggub spell backwards?", "a rude phrase", ["a place", "his name", "a river"], "The place name Llareggub in Dylan Thomas’s play spells a rude phrase backward."),
     F("In which city did Dylan Thomas die?", "New York", ["London", "Swansea", "Paris"], "Dylan Thomas died in New York in 1953."),
@@ -37,7 +37,7 @@ export default [
   ]),
   T('romanticism', 'Romanticism', [
     F("What did Romantic writers prize above reason?", "emotion", ["logic", "money", "duty"], "Romanticism prized emotion and nature."),
-    F("Which 1798 book by Wordsworth and Coleridge launched English Romanticism?", "Lyrical Ballads", ["Songs of Innocence", "Don Juan", "Endymion"], "The 1798 book Lyrical Ballads launched it."),
+    F("Which 1798 book by Wordsworth and Coleridge launched English Romanticism?", "Lyrical Ballads", ["Songs of Innocence", "Don Juan", "Endymion"], "William Wordsworth and Samuel Taylor Coleridge’s 1798 collection Lyrical Ballads helped launch English Romanticism."),
     F("Which Romantic poet wrote Ode to a Nightingale?", "John Keats", ["Lord Byron", "Percy Shelley", "William Blake"], "John Keats wrote Ode to a Nightingale."),
     F("Which poet wrote Ozymandias?", "Percy Shelley", ["John Keats", "Lord Byron", "Wordsworth"], "Percy Shelley wrote Ozymandias."),
     F("Where did Byron die while helping a war of independence?", "Greece", ["Italy", "Spain", "Turkey"], "Byron died in Greece."),
@@ -45,10 +45,10 @@ export default [
   ]),
   T('night-wiesel', 'Night by Elie Wiesel', [
     F("What is Night about?", "the Holocaust", ["the Blitz", "the gulags", "a shipwreck"], "Night is a memoir of the Holocaust."),
-    F("Which camp was Elie Wiesel sent to first?", "Auschwitz", ["Dachau", "Treblinka", "Belsen"], "Night by Elie Wiesel was sent to Auschwitz."),
+    F("Which camp was Elie Wiesel sent to first?", "Auschwitz", ["Dachau", "Treblinka", "Belsen"], "Elie Wiesel recounts in Night that he was deported first to Auschwitz and later sent to Buchenwald."),
     F("Who was with Elie through the camps?", "his father", ["his mother", "his sister", "his teacher"], "Night by Elie Wiesel stayed with his father."),
     F("Which country was Wiesel's hometown in when he was deported?", "Hungary", ["Poland", "Austria", "Czechia"], "Night by Elie Wiesel’s hometown was then in Hungary."),
-    F("Which prize did Wiesel win in 1986?", "Nobel Peace Prize", ["Booker Prize", "Pulitzer Prize", "Nobel Literature"], "Night by Elie Wiesel won the Nobel Peace Prize."),
+    F("Which prize did Wiesel win in 1986?", "Nobel Peace Prize", ["Booker Prize", "Pulitzer Prize", "Nobel Literature"], "Elie Wiesel, the author of Night, won the Nobel Peace Prize in 1986."),
     F("In what language was Night first written?", "Yiddish", ["English", "French", "Hebrew"], "Night by Elie Wiesel was first written in Yiddish."),
   ]),
 ];

@@ -5,7 +5,7 @@ export default [
   ...lib('math', 'units'),
   T('regression-to-mean', 'Regression to the Mean', [
     F("What does regression to the mean say extreme results tend to do?", "move toward average", ["get more extreme", "stay the same", "disappear"], "Regression to the means move toward average say extreme results tend to do."),
-    F("Who first described regression to the mean?", "Francis Galton", ["Karl Pearson", "Carl Gauss", "Ronald Fisher"], "Francis Galton first described it."),
+    F("Who first described regression to the mean?", "Francis Galton", ["Karl Pearson", "Carl Gauss", "Ronald Fisher"], "Francis Galton described regression to the mean while studying inherited traits such as height."),
     F("What did Galton study when he found it?", "family heights", ["coin flips", "stars", "weather"], "Francis Galton studied family heights across generations."),
     F("Which magazine cover is jokingly said to jinx athletes?", "Sports Illustrated", ["Time", "Vogue", "Rolling Stone"], "The Sports Illustrated jinx is regression at work."),
     F("Very tall parents tend to have children who are...?", "less tall", ["taller", "shorter than average", "the same"], "Very tall parents’ children tend to be less tall."),
@@ -16,7 +16,7 @@ export default [
     F("What branch of math did Cantor create?", "set theory", ["calculus", "geometry", "algebra"], "Georg Cantor created set theory."),
     F("What did Cantor show about infinities?", "some are bigger", ["all are equal", "none exist", "they are small"], "Georg Cantor showed some are bigger than others."),
     F("Which Hebrew letter did Cantor use for infinite sizes?", "aleph", ["beth", "gimel", "shin"], "Georg Cantor used aleph for infinite sizes."),
-    F("Which proof shows real numbers can't be listed?", "diagonal argument", ["pigeonhole proof", "induction", "contradiction table"], "Georg Cantor’s diagonal argument shows it."),
+    F("Which proof shows real numbers can't be listed?", "diagonal argument", ["pigeonhole proof", "induction", "contradiction table"], "Georg Cantor’s diagonal argument proves that the real numbers cannot all be arranged in a list."),
     F("Which mathematician called Cantor's work a paradise?", "David Hilbert", ["Kurt Gödel", "Henri Poincaré", "Leopold Kronecker"], "David Hilbert called it Cantor's paradise."),
   ]),
   T('traveling-salesman', 'The Traveling Salesman Problem', [
@@ -28,8 +28,8 @@ export default [
     F("What kind of answer do most real solvers give?", "a near-best route", ["a random route", "the worst route", "no route"], "Real solvers give a near-best route."),
   ]),
   T('math-symbols', 'Mathematical Symbols', [
-    F("What does the sideways-8 symbol stand for?", "infinity", ["zero", "eight", "a loop"], "John Wallis made the sign for infinity in 1655."),
-    F("Which English mathematician first used ∞ in print?", "John Wallis", ["Isaac Newton", "Leonhard Euler", "René Descartes"], "John Wallis introduced it."),
+    F("What does the sideways-8 symbol stand for?", "infinity", ["zero", "eight", "a loop"], "The sideways-8 symbol ∞ stands for infinity, a notation introduced by John Wallis in 1655."),
+    F("Which English mathematician first used ∞ in print?", "John Wallis", ["Isaac Newton", "Leonhard Euler", "René Descartes"], "English mathematician John Wallis introduced the infinity symbol ∞ in print in 1655."),
     F("Who popularized π for the circle constant?", "Leonhard Euler", ["Archimedes", "Euclid", "Gauss"], "Leonhard Euler popularized π."),
     F("What does the symbol Σ mean in math?", "sum", ["product", "difference", "square root"], "The symbol Σ means sum in math."),
     F("Which operation does the radical sign √ show?", "square root", ["divide", "times", "minus"], "The symbol √ means square root."),
@@ -46,9 +46,9 @@ export default [
   T('amicable-numbers', 'Amicable Numbers', [
     F("Which pair is the smallest pair of amicable numbers?", "220 and 284", ["6 and 28", "12 and 24", "100 and 200"], "The smallest pair is 220 and 284."),
     F("The proper divisors of 220 add up to what?", "284", ["220", "200", "300"], "The divisors of 220 add up to 284."),
-    F("What is a number whose divisors add to itself called?", "perfect", ["amicable", "prime", "square"], "Such a number is perfect."),
+    F("What is a number whose divisors add to itself called?", "perfect", ["amicable", "prime", "square"], "A number whose divisors add to itself is called perfect."),
     F("Which is the smallest perfect number?", "6", ["1", "12", "28"], "The smallest perfect number is 6."),
-    F("Which ancient Greek school studied amicable numbers?", "Pythagoreans", ["Stoics", "Epicureans", "Sophists"], "The Pythagoreans studied them."),
-    F("Which 16-year-old found the pair 1184 and 1210 in 1866?", "Nicolò Paganini", ["Carl Gauss", "Évariste Galois", "Blaise Pascal"], "Teenager Nicolò Paganini found them."),
+    F("Which ancient Greek school studied amicable numbers?", "Pythagoreans", ["Stoics", "Epicureans", "Sophists"], "The ancient Greek Pythagoreans are traditionally associated with the study of amicable numbers."),
+    F("Which 16-year-old found the pair 1184 and 1210 in 1866?", "Nicolò Paganini", ["Carl Gauss", "Évariste Galois", "Blaise Pascal"], "In 1866, the 16-year-old Nicolò Paganini found the amicable pair 1184 and 1210."),
   ]),
 ];

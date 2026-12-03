@@ -30,14 +30,14 @@ export default [
   T('maya-angelou', 'Maya Angelou', [
     F("Angelou's famous memoir is I Know Why the ___ Sings. What fills the blank?", "Caged Bird", ["Mockingbird", "Nightingale", "Blackbird"], "I Know Why the Caged Bird Sings is Angelou's famous memoir."),
     F("Which Angelou poem begins You may write me down in history?", "Still I Rise", ["Phenomenal Woman", "Caged Bird", "Alone"], "Still I Rise begins You may write me down in history."),
-    F("At whose 1993 inauguration did Angelou read a poem?", "Bill Clinton", ["Barack Obama", "Jimmy Carter", "George Bush"], "Angelou read On the Pulse of Morning at Bill Clinton's inauguration."),
-    F("Which job did Angelou do in 1944, becoming San Francisco's first Black woman in that role?", "streetcar conductor", ["firefighter", "police officer", "pilot"], "As a teenager, Angelou became San Francisco's first Black female streetcar conductor."),
+    F("At whose 1993 inauguration did Angelou read a poem?", "Bill Clinton", ["Barack Obama", "Jimmy Carter", "George Bush"], "Maya Angelou read On the Pulse of Morning at Bill Clinton’s 1993 inauguration."),
+    F("Which job did Angelou do in 1944, becoming San Francisco's first Black woman in that role?", "streetcar conductor", ["firefighter", "police officer", "pilot"], "In 1944, Maya Angelou became San Francisco’s first Black woman to work as a streetcar conductor."),
     F("For how many years was Angelou mute as a child?", "about five", ["one", "ten", "fifteen"], "After trauma, Maya Angelou was mute for about five years."),
     F("Which country did Angelou live in during the early 1960s, working as a journalist?", "Ghana", ["Nigeria", "Kenya", "Egypt"], "Angelou lived and worked as a journalist in Ghana in the early 1960s."),
   ]),
   T('stephen-king', 'Stephen King', [
     F("What genre is Stephen King most famous for?", "horror", ["romance", "westerns", "poetry"], "Stephen King is most famous for horror."),
-    F("Which King novel features a clown called Pennywise?", "It", ["Carrie", "Misery", "Cujo"], "Pennywise the clown haunts the town in It."),
+    F("Which King novel features a clown called Pennywise?", "It", ["Carrie", "Misery", "Cujo"], "Stephen King’s horror novel It features a clown named Pennywise who haunts the town of Derry."),
     F("In which US state are many King stories set?", "Maine", ["Vermont", "Ohio", "Oregon"], "Many King stories are set in Maine, his home state."),
     F("What was King's first published novel?", "Carrie", ["The Shining", "Salem's Lot", "The Stand"], "Carrie, from 1974, was King's first published novel."),
     F("Who rescued Carrie from the trash?", "his wife Tabitha", ["his agent", "his mother", "his editor"], "After Stephen King discarded the Carrie manuscript, his wife Tabitha rescued it from the trash."),

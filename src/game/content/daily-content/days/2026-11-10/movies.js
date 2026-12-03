@@ -30,7 +30,7 @@ export default [
     F("What are the artificial humans in Blade Runner called?", "replicants", ["androids", "cylons", "synths"], "The artificial humans in Blade Runner called are replicants."),
     F("In which city is Blade Runner set?", "Los Angeles", ["New York", "Tokyo", "Chicago"], "Blade Runner is set in a future Los Angeles."),
     F("In which year is the original Blade Runner set?", "2019", ["2049", "1999", "2099"], "The original film is set in 2019."),
-    F("What is Roy Batty's famous last speech about?", "tears in rain", ["blood on snow", "dust in wind", "stars in sky"], "Roy Batty speaks of memories lost like tears in rain."),
+    F("What is Roy Batty's famous last speech about?", "tears in rain", ["blood on snow", "dust in wind", "stars in sky"], "In Roy Batty’s final speech in Blade Runner, he says his memories will be lost like tears in rain."),
     F("What test detects replicants?", "Voight-Kampff test", ["Turing test", "Rorschach test", "Baxter test"], "The Voight-Kampff test detects replicants."),
   ]),
   T('aladdin', 'Aladdin', [

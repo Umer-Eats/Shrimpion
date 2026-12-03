@@ -45,7 +45,7 @@ export default [
     F("What backwards technique dominates the high jump?", "Fosbury Flop", ["scissors kick", "straddle", "Western roll"], "Most jumpers use the Fosbury Flop."),
     F("At which Olympics did Dick Fosbury win with his flop?", "Mexico City 1968", ["Tokyo 1964", "Munich 1972", "Rome 1960"], "Fosbury won at Mexico City 1968."),
     F("Who holds the men's world record of 2.45 m?", "Javier Sotomayor", ["Mutaz Barshim", "Dick Fosbury", "Gianmarco Tamberi"], "Javier Sotomayor jumped 2.45 m."),
-    F("Which two jumpers shared gold at Tokyo 2020?", "Barshim and Tamberi", ["Bolt and Blake", "Sotomayor and Fosbury", "Lewis and Powell"], "Barshim and Tamberi chose to share gold."),
+    F("Which two jumpers shared gold at Tokyo 2020?", "Barshim and Tamberi", ["Bolt and Blake", "Sotomayor and Fosbury", "Lewis and Powell"], "Barshim and Tamberi agreed to share men’s high jump gold at the Tokyo 2020 Olympics."),
     F("How many failed attempts at a height knock you out?", "three", ["two", "four", "five"], "Missing three times in a row knocks you out."),
     F("What do high jumpers land on?", "a foam mat", ["sand", "water", "grass"], "The High Jump land on a foam mat."),
   ]),

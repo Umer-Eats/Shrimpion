@@ -2,7 +2,7 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('russian-words', 'Words from Russian', [
-    F("Which Russian word for a satellite entered English in 1957?", "sputnik", ["cosmos", "mir", "soyuz"], "The first satellite, Sputnik, gave us sputnik as a word."),
+    F("Which Russian word for a satellite entered English in 1957?", "sputnik", ["cosmos", "mir", "soyuz"], "The Russian word sputnik, meaning satellite in this context, entered English after the Soviet Union launched its first satellite in 1957."),
     F("Which Russian word means a ruler, later used for any boss?", "tsar", ["khan", "emir", "shah"], "Any powerful boss can be a tsar."),
     F("Which Russian word for openness was a 1980s policy?", "glasnost", ["perestroika", "dacha", "pogrom"], "Gorbachev's openness was glasnost."),
     F("Which Russian country cottage word is used in English?", "dacha", ["izba", "kremlin", "steppe"], "A Russian summer house is a dacha."),
@@ -19,14 +19,14 @@ export default [
   ]),
   T('indo-european', 'The Indo-European Family', [
     F("Which huge language family includes English and Hindi?", "Indo-European", ["Afro-Asiatic", "Uralic", "Sino-Tibetan"], "English and Hindi are Indo-European."),
-    F("Which British judge noticed Sanskrit's link to Greek and Latin in 1786?", "William Jones", ["Samuel Johnson", "Max Müller", "Jacob Grimm"], "William Jones noticed the link."),
+    F("Which British judge noticed Sanskrit's link to Greek and Latin in 1786?", "William Jones", ["Samuel Johnson", "Max Müller", "Jacob Grimm"], "In 1786, British judge and scholar William Jones noted that Sanskrit shares features with Greek and Latin."),
     F("What is the reconstructed ancestor language called?", "Proto-Indo-European", ["Old Sanskrit", "Ur-Latin", "Babylonian"], "The reconstructed ancestor language is called Proto-Indo-European."),
     F("Which ancient Indian language is a key member?", "Sanskrit", ["Tamil", "Telugu", "Pali only"], "Sanskrit is a key member."),
     F("Which European language is NOT Indo-European?", "Basque", ["Greek", "Welsh", "Polish"], "Basque is unrelated to its neighbors."),
     F("Latin pater is a cousin of which English family word?", "father", ["mother", "brother", "son"], "Latin pater and English father are cousins."),
   ]),
   T('grimms-law', "Grimm's Law", [
-    F("Which famous fairy-tale brother described Grimm's Law?", "Jacob Grimm", ["Wilhelm Grimm", "Hans Andersen", "Charles Perrault"], "Jacob Grimm described it."),
+    F("Which famous fairy-tale brother described Grimm's Law?", "Jacob Grimm", ["Wilhelm Grimm", "Hans Andersen", "Charles Perrault"], "Jacob Grimm, one of the fairy-tale-collecting Brothers Grimm, described the sound changes known as Grimm’s Law."),
     F("Which language family's sound shifts does Grimm's Law explain?", "Germanic", ["Romance", "Slavic", "Celtic"], "Grimm's Law explains Germanic sound shifts."),
     F("Latin p often became which sound in English?", "f", ["b", "t", "k"], "So p became an f sound."),
     F("Latin pisces matches which English word?", "fish", ["pig", "peace", "pie"], "Pisces and fish show the shift."),
@@ -43,7 +43,7 @@ export default [
   ]),
   T('hebrew-revival', 'Hebrew Revival', [
     F("Which language was revived as an everyday tongue in modern times?", "Hebrew", ["Latin", "Sanskrit", "Coptic"], "Hebrew was revived for daily life."),
-    F("Who is called the father of modern Hebrew?", "Eliezer Ben-Yehuda", ["Theodor Herzl", "David Ben-Gurion", "Chaim Weizmann"], "Eliezer Ben-Yehuda revived it."),
+    F("Who is called the father of modern Hebrew?", "Eliezer Ben-Yehuda", ["Theodor Herzl", "David Ben-Gurion", "Chaim Weizmann"], "Eliezer Ben-Yehuda helped revive Hebrew as an everyday spoken language and is often called the father of modern Hebrew."),
     F("What did Ben-Yehuda do at home to revive Hebrew?", "spoke only Hebrew", ["banned books", "sang daily", "wrote poems"], "Hebrew Revival’s family spoke only Hebrew."),
     F("What did Ben-Yehuda compile for new words?", "a dictionary", ["a bible", "a map", "a song"], "Hebrew Revival compiled a dictionary."),
     F("Which direction is Hebrew written?", "right to left", ["left to right", "top to bottom", "in circles"], "Hebrew is written right to left."),

@@ -37,7 +37,7 @@ export default [
   ]),
   T('chawan', 'The Matcha Chawan', [
     F("What is a chawan?", "a tea bowl", ["a teapot", "a whisk", "a scoop"], "A chawan is a tea bowl."),
-    F("Which tea is whisked in a chawan?", "matcha", ["sencha", "oolong", "chai"], "Powdered matcha is whisked in it."),
+    F("Which tea is whisked in a chawan?", "matcha", ["sencha", "oolong", "chai"], "Powdered matcha is whisked in a tea bowl called a chawan."),
     F("Which bamboo tool whisks matcha?", "chasen", ["chashaku", "kama", "natsume"], "The whisk is a chasen."),
     F("Which pottery style made from hand-shaped clay is prized for chawan?", "Raku", ["Delft", "Wedgwood", "Meissen"], "Raku bowls are prized."),
     F("Why do guests turn the chawan before drinking?", "to avoid the front", ["to cool it", "to mix it", "to check it"], "Guests turn it to avoid the front, honoring the host."),
@@ -48,7 +48,7 @@ export default [
     F("Which Wolof word for hospitality do attaya sessions embody?", "teranga", ["ubuntu", "harambee", "aloha"], "Senegalese Attaya embodies teranga."),
     F("What is the first round of attaya like?", "very bitter", ["very sweet", "milky", "cold"], "The first round of Senegalese Attaya like is very bitter."),
     F("Which round of attaya is sweetest?", "the third", ["the first", "the second", "none"], "The sweetest is the third."),
-    F("How long can a full attaya session last?", "hours", ["minutes", "days", "seconds"], "A session can take hours."),
+    F("How long can a full attaya session last?", "hours", ["minutes", "days", "seconds"], "A full Senegalese attaya tea session can last for hours over several rounds of pouring."),
     F("What small vessels is attaya drunk from?", "small glasses", ["mugs", "bowls", "cans"], "Senegalese Attaya is sipped from small glasses."),
   ]),
 ];

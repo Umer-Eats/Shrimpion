@@ -3,19 +3,19 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('pulp-fiction', 'Pulp Fiction', [
     F("Who directed Pulp Fiction?", "Quentin Tarantino", ["Martin Scorsese", "Robert Rodriguez", "Guy Ritchie"], "Quentin Tarantino directed Pulp Fiction."),
-    F("Which Pulp Fiction actor dances a twist with Uma Thurman?", "John Travolta", ["Samuel L. Jackson", "Bruce Willis", "Tim Roth"], "John Travolta dances with her."),
+    F("Which Pulp Fiction actor dances a twist with Uma Thurman?", "John Travolta", ["Samuel L. Jackson", "Bruce Willis", "Tim Roth"], "In Pulp Fiction, John Travolta dances the twist with Uma Thurman during a contest."),
     F("What do the French call a Quarter Pounder with Cheese, per Vincent?", "Royale with Cheese", ["Le Big Mac", "Le Burger", "Grand Fromage"], "In Paris it's a Royale with Cheese."),
     F("Which Bible verse does Jules recite?", "Ezekiel 25:17", ["John 3:16", "Psalm 23", "Genesis 1:1"], "Jules quotes Ezekiel 25:17."),
-    F("Which festival prize did Pulp Fiction win in 1994?", "Palme d'Or", ["Golden Lion", "Golden Bear", "Oscar for Best Picture"], "Pulp Fiction won the Palme d'Or."),
+    F("Which festival prize did Pulp Fiction win in 1994?", "Palme d'Or", ["Golden Lion", "Golden Bear", "Oscar for Best Picture"], "In 1994, Pulp Fiction won the Palme d'Or."),
     F("How is the story told?", "out of order", ["backwards only", "in real time", "as a musical"], "Pulp Fiction tells its story out of order."),
   ]),
   T('satoshi-kon', 'Satoshi Kon', [
     F("Which country was director Satoshi Kon from?", "Japan", ["Korea", "China", "Taiwan"], "Satoshi Kon was from Japan."),
     F("Which Kon film follows a pop idol turned actress?", "Perfect Blue", ["Paprika", "Tokyo Godfathers", "Millennium Actress"], "Perfect Blue follows a pop idol."),
-    F("Which Kon film is about a dream-entering device?", "Paprika", ["Perfect Blue", "Akira", "Ghost in the Shell"], "Paprika enters dreams."),
+    F("Which Kon film is about a dream-entering device?", "Paprika", ["Perfect Blue", "Akira", "Ghost in the Shell"], "Satoshi Kon’s film Paprika revolves around a device that lets people enter dreams."),
     F("Which Kon film follows three homeless people finding a baby?", "Tokyo Godfathers", ["Paprika", "Millennium Actress", "Paranoia Agent"], "Tokyo Godfathers finds a baby."),
-    F("Which Christopher Nolan film is often compared to Paprika?", "Inception", ["Memento", "Tenet", "Interstellar"], "Inception is often compared to it."),
-    F("Which Darren Aronofsky film echoes Perfect Blue?", "Black Swan", ["Requiem for a Dream", "The Whale", "Mother!"], "Black Swan echoes it."),
+    F("Which Christopher Nolan film is often compared to Paprika?", "Inception", ["Memento", "Tenet", "Interstellar"], "Christopher Nolan’s Inception is often compared with Satoshi Kon’s animated film Paprika because both explore dreams."),
+    F("Which Darren Aronofsky film echoes Perfect Blue?", "Black Swan", ["Requiem for a Dream", "The Whale", "Mother!"], "Darren Aronofsky’s Black Swan is often compared with Satoshi Kon’s Perfect Blue for its depiction of a performer losing her sense of reality."),
   ]),
   T('morgan-freeman', 'Morgan Freeman', [
     F("Which prison film made Morgan Freeman's Red famous?", "The Shawshank Redemption", ["Green Mile", "Escape from Alcatraz", "Cool Hand Luke"], "Morgan Freeman played Red in The Shawshank Redemption."),
@@ -26,7 +26,7 @@ export default [
     F("Which documentary about birds did Freeman narrate?", "March of the Penguins", ["Winged Migration", "Planet Earth", "The Blue Planet"], "Morgan Freeman narrated March of the Penguins."),
   ]),
   T('blues-brothers', 'The Blues Brothers', [
-    F("Which two comedians played the Blues Brothers?", "Belushi and Aykroyd", ["Murray and Ramis", "Martin and Short", "Chase and Candy"], "Belushi and Aykroyd played them."),
+    F("Which two comedians played the Blues Brothers?", "Belushi and Aykroyd", ["Murray and Ramis", "Martin and Short", "Chase and Candy"], "The comedians Belushi and Aykroyd created and played the Blues Brothers, Jake and Elwood."),
     F("What do the brothers say they are on?", "a mission from God", ["a road trip", "a heist", "a holiday"], "The Blues Brothers are on a mission from God."),
     F("What institution are they trying to save?", "an orphanage", ["a church", "a school", "a hospital"], "The Blues Brothers try to save an orphanage."),
     F("Which TV show did the Blues Brothers start on?", "Saturday Night Live", ["The Tonight Show", "Laugh-In", "SCTV"], "The Blues Brothers began on Saturday Night Live."),
@@ -35,7 +35,7 @@ export default [
   ]),
   T('dumbo', 'Dumbo', [
     F("What makes Dumbo different from other elephants?", "huge ears", ["a long trunk", "pink skin", "no tusks"], "Dumbo has huge ears."),
-    F("What does Dumbo learn to do with his ears?", "fly", ["swim", "hear far", "dance"], "Dumbo learns to fly with them."),
+    F("What does Dumbo learn to do with his ears?", "fly", ["swim", "hear far", "dance"], "In Disney’s Dumbo, the young elephant learns to fly by flapping his unusually large ears."),
     F("Which animal is Dumbo's best friend?", "a mouse", ["a crow", "a stork", "a monkey"], "Dumbo's best friend is a mouse."),
     F("What does Dumbo hold to believe he can fly?", "a magic feather", ["a peanut", "a balloon", "a ribbon"], "Dumbo holds a magic feather."),
     F("Which animal delivers baby Dumbo?", "a stork", ["a crow", "an eagle", "a pelican"], "Dumbo is delivered by a stork."),
@@ -52,7 +52,7 @@ export default [
   T('film-ratings', 'Film Ratings', [
     F("What does the US PG rating stand for?", "parental guidance", ["public grade", "partly graphic", "prime general"], "PG means parental guidance."),
     F("Which rating was created in 1984 after Gremlins and Temple of Doom?", "PG-13", ["R", "NC-17", "G"], "PG-13 created in 1984 after Gremlins and Temple of Doom."),
-    F("Which director pushed for the PG-13 rating?", "Steven Spielberg", ["George Lucas", "Joe Dante", "John Hughes"], "Steven Spielberg pushed for it."),
+    F("Which director pushed for the PG-13 rating?", "Steven Spielberg", ["George Lucas", "Joe Dante", "John Hughes"], "Director Steven Spielberg advocated for an intermediate film rating before the MPAA introduced PG-13."),
     F("What does the UK rating U mean?", "universal", ["under 12", "unrated", "unknown"], "The UK rating U means universal."),
     F("Which old code once controlled Hollywood film content?", "Hays Code", ["Bechdel Test", "Code Noir", "Studio Law"], "The Hays Code controlled content."),
     F("Which board rates films in Britain?", "BBFC", ["MPAA", "Ofcom", "BAFTA"], "Britain's films are rated by the BBFC."),

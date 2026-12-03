@@ -30,7 +30,7 @@ export default [
     F("Which famous philosopher tutored the young Alexander?", "Aristotle", ["Plato", "Socrates", "Pythagoras"], "Aristotle tutored the young Alexander."),
     F("Which great empire did Alexander conquer?", "Persian Empire", ["Roman Empire", "Egyptian Empire", "Chinese Empire"], "Alexander conquered the vast Persian Empire."),
     F("What was the name of Alexander's famous horse?", "Bucephalus", ["Pegasus", "Incitatus", "Marengo"], "The name of Alexander's famous horse was Bucephalus."),
-    F("Which Egyptian city did Alexander found?", "Alexandria", ["Cairo", "Memphis", "Luxor"], "In 331 BC the young conqueror founded Alexandria in Egypt."),
+    F("Which Egyptian city did Alexander found?", "Alexandria", ["Cairo", "Memphis", "Luxor"], "Alexander the Great founded the Egyptian city of Alexandria in 331 BC."),
     F("Which knot did Alexander supposedly cut with his sword?", "Gordian knot", ["Celtic knot", "Hercules knot", "Persian knot"], "Legend says Alexander simply sliced through the Gordian knot."),
   ]),
   T('elephants', 'Elephants', [

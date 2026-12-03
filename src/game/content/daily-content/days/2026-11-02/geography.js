@@ -53,7 +53,7 @@ export default [
     F("Which island country has the largest population?", "Indonesia", ["Japan", "Philippines", "United Kingdom"], "Indonesia, spread over thousands of islands, is the most populous island country."),
     F("Which island nation is located off the southeast coast of Africa?", "Madagascar", ["Sri Lanka", "Cuba", "Iceland"], "The island nation of Madagascar lies off the southeast coast of Africa."),
     F("Which island country in the Mediterranean has Valletta as its capital?", "Malta", ["Cyprus", "Sicily", "Crete"], "Valletta is the capital of Malta, an island country in the Mediterranean."),
-    F("Which Pacific country is made up of more than 300 islands, with Suva as capital?", "Fiji", ["Samoa", "Tonga", "Vanuatu"], "Fiji is made up of more than 300 islands, with Suva as its capital."),
+    F("Which Pacific country is made up of more than 300 islands, with Suva as capital?", "Fiji", ["Samoa", "Tonga", "Vanuatu"], "The Pacific country Fiji is made up of more than 300 islands, with Suva as its capital."),
     F("Which low-lying Indian Ocean nation is the flattest country on Earth?", "Maldives", ["Seychelles", "Mauritius", "Comoros"], "The Maldives, with a highest point under three meters, is the flattest country on Earth."),
     F("Which Pacific island nation is the smallest republic in the world?", "Nauru", ["Tuvalu", "Palau", "Kiribati"], "Nauru, at about 21 square kilometers, is the world's smallest republic."),
   ]),

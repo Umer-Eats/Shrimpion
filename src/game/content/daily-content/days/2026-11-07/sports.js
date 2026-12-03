@@ -12,7 +12,7 @@ export default [
   T('cristiano-ronaldo', 'Cristiano Ronaldo', [
     F("Which country does Cristiano Ronaldo play for?", "Portugal", ["Spain", "Brazil", "Italy"], "Cristiano Ronaldo plays for Portugal."),
     F("On which island was Ronaldo born?", "Madeira", ["Azores", "Sicily", "Mallorca"], "Cristiano Ronaldo was born on the island of Madeira."),
-    F("Which English club did Ronaldo first join in 2003?", "Manchester United", ["Chelsea", "Arsenal", "Liverpool"], "Cristiano Ronaldo joined Manchester United in 2003."),
+    F("Which English club did Ronaldo first join in 2003?", "Manchester United", ["Chelsea", "Arsenal", "Liverpool"], "In 2003, Cristiano Ronaldo joined his first English club, Manchester United."),
     F("Which tournament did Ronaldo win with Portugal in 2016?", "Euro 2016", ["World Cup", "Copa América", "Nations League"], "Cristiano Ronaldo won Euro 2016 with Portugal in 2016."),
     F("What is Ronaldo's famous goal celebration shout?", "Siu", ["Gol", "Vamos", "Olé"], "Cristiano Ronaldo leaps and shouts Siu after scoring."),
     F("Which Saudi club did Ronaldo join in 2023?", "Al Nassr", ["Al Hilal", "Al Ittihad", "Al Ahli"], "Cristiano Ronaldo joined Al Nassr in 2023."),
@@ -23,7 +23,7 @@ export default [
     F("What is said to be inside the tiny Ashes urn?", "a burnt bail", ["a ball", "gold dust", "tea leaves"], "The tiny urn is said to hold a burnt bail."),
     F("Which newspaper's mock obituary of English cricket started the Ashes?", "The Sporting Times", ["The Times", "The Telegraph", "The Guardian"], "The Sporting Times printed a mock obituary in 1882."),
     F("Which Australian batter averaged 99.94 in Tests?", "Don Bradman", ["Steve Waugh", "Ricky Ponting", "Shane Warne"], "Don Bradman's Test average was 99.94."),
-    F("What was England's aggressive bowling tactic of 1932–33 called?", "Bodyline", ["Leg theory", "Chin music", "Bouncer war"], "England's Bodyline tactic nearly caused a diplomatic row."),
+    F("What was England's aggressive bowling tactic of 1932–33 called?", "Bodyline", ["Leg theory", "Chin music", "Bouncer war"], "England’s aggressive Bodyline bowling tactic in the 1932–33 Ashes series nearly caused a diplomatic row with Australia."),
   ]),
   T('skateboarding', 'Skateboarding', [
     F("Where did skateboarding begin?", "California", ["Florida", "Hawaii", "New York"], "Skateboarding began in California."),

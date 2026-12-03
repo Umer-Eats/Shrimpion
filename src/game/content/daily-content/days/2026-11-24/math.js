@@ -6,7 +6,7 @@ export default [
     F("What chart did Nightingale make famous?", "polar area diagram", ["bar chart", "line graph", "scatter plot"], "Florence Nightingale's Statistics made the polar area diagram famous."),
     F("What is her polar chart nicknamed?", "coxcomb", ["rose", "pie", "wheel"], "Florence Nightingale's Statistics is nicknamed the coxcomb."),
     F("What did her charts show killed most soldiers?", "disease", ["bullets", "cold", "hunger"], "Florence Nightingale’s charts showed disease killed most."),
-    F("Which society made Nightingale its first female fellow?", "Royal Statistical", ["Royal Society", "Royal Academy", "Linnean Society"], "Florence Nightingale's Statistics joined the Royal Statistical Society."),
+    F("Which society made Nightingale its first female fellow?", "Royal Statistical", ["Royal Society", "Royal Academy", "Linnean Society"], "Florence Nightingale became the first female member of the Royal Statistical Society."),
     F("What was Nightingale's nickname in the war?", "Lady with the Lamp", ["Angel of Mercy", "Iron Nurse", "White Rose"], "Florence Nightingale's Statistics was the Lady with the Lamp."),
   ]),
   T('apollonius', 'Apollonius of Perga', [
@@ -19,7 +19,7 @@ export default [
   ]),
   T('mirzakhani', 'Maryam Mirzakhani', [
     F("Which country was Maryam Mirzakhani from?", "Iran", ["Turkey", "Iraq", "Egypt"], "Maryam Mirzakhani was from Iran."),
-    F("Which prize did Mirzakhani win in 2014?", "Fields Medal", ["Abel Prize", "Wolf Prize", "Nobel Prize"], "Maryam Mirzakhani won the Fields Medal."),
+    F("Which prize did Mirzakhani win in 2014?", "Fields Medal", ["Abel Prize", "Wolf Prize", "Nobel Prize"], "In 2014, Maryam Mirzakhani won the Fields Medal."),
     F("What was historic about her Fields Medal?", "first woman", ["youngest ever", "shared by two", "refused"], "Maryam Mirzakhani was the first woman to win."),
     F("Which university was she a professor at?", "Stanford", ["Harvard", "MIT", "Oxford"], "Maryam Mirzakhani taught at Stanford."),
     F("What kind of surfaces did she study?", "curved surfaces", ["flat planes", "cubes", "prime numbers"], "Maryam Mirzakhani studied curved surfaces."),
@@ -39,11 +39,11 @@ export default [
     F("Which country was John Charles Fields from?", "Canada", ["UK", "USA", "Australia"], "John Charles Fields was from Canada."),
     F("Which Greek mathematician is on the medal?", "Archimedes", ["Euclid", "Pythagoras", "Thales"], "Archimedes is on the medal."),
     F("In which year was the first Fields Medal given?", "1936", ["1901", "1950", "1966"], "The first was given in 1936."),
-    F("What is the Fields Medal often called?", "Nobel of math", ["Oscar of math", "Crown of math", "Gold of math"], "The Fields Medal is called the Nobel of math."),
+    F("What is the Fields Medal often called?", "Nobel of math", ["Oscar of math", "Crown of math", "Gold of math"], "The Fields Medal often is called the Nobel of math."),
   ]),
   T('klein-bottle', 'The Klein Bottle', [
     F("What is unusual about a Klein bottle's surface?", "only one side", ["no edges and two sides", "it is flat", "it is square"], "The Klein Bottle’s surface has only one side."),
-    F("Which German mathematician described it in 1882?", "Felix Klein", ["Bernhard Riemann", "Carl Gauss", "David Hilbert"], "Felix Klein described it."),
+    F("Which German mathematician described it in 1882?", "Felix Klein", ["Bernhard Riemann", "Carl Gauss", "David Hilbert"], "German mathematician Felix Klein described the surface now called the Klein bottle in 1882."),
     F("How many dimensions does a true Klein bottle need?", "four", ["two", "three", "five"], "A true one needs four dimensions."),
     F("Which one-sided strip is related to the Klein bottle?", "Möbius strip", ["Penrose strip", "Euler strip", "Hilbert strip"], "The Klein Bottle is related to the Möbius strip."),
     F("Two Möbius strips glued at their edges make what?", "a Klein bottle", ["a torus", "a sphere", "a cube"], "Two Möbius strips glued together along their boundaries make a Klein bottle."),
@@ -52,8 +52,8 @@ export default [
   T('cube-numbers', 'Cube Numbers', [
     F("What is 3 cubed?", "27", ["9", "18", "81"], "Three cubed is 27."),
     F("What is the smallest number that is the sum of two cubes in two ways?", "1729", ["1000", "4104", "91"], "The smallest number that is the sum of two cubes in two ways is 1729."),
-    F("Which mathematician noticed 1729 in a taxi?", "Srinivasa Ramanujan", ["G. H. Hardy", "Paul Erdős", "Euler"], "Srinivasa Ramanujan noticed it."),
-    F("What is 1729 nicknamed?", "taxicab number", ["bus number", "cab code", "Hardy prime"], "Cube Numbers is the taxicab number."),
+    F("Which mathematician noticed 1729 in a taxi?", "Srinivasa Ramanujan", ["G. H. Hardy", "Paul Erdős", "Euler"], "Srinivasa Ramanujan noticed that taxi number 1729 was the smallest positive integer expressible as two positive cubes in two different ways."),
+    F("What is 1729 nicknamed?", "taxicab number", ["bus number", "cab code", "Hardy prime"], "The number 1729 is nicknamed the taxicab number because of the story of a taxi ride involving Hardy and Ramanujan."),
     F("What is 10 cubed?", "1,000", ["100", "10,000", "30"], "Ten cubed is 1,000."),
     F("What is the only cube one more than a square?", "27", ["8", "64", "125"], "Only 27 sits right after 26."),
   ]),

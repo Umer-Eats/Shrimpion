@@ -37,7 +37,7 @@ export default [
   ]),
   T('meissen', 'Meissen Porcelain', [
     F("In which country is Meissen?", "Germany", ["Austria", "France", "Italy"], "Meissen is in Germany."),
-    F("What was special about Meissen porcelain in 1710?", "first in Europe", ["cheapest", "largest", "oldest in the world"], "Meissen's Meissen Porcelain was the first in Europe."),
+    F("What was special about Meissen porcelain in 1710?", "first in Europe", ["cheapest", "largest", "oldest in the world"], "Meissen’s hard-paste porcelain factory, established in 1710, was the first in Europe to manufacture that type of porcelain."),
     F("Which alchemist helped discover the porcelain secret?", "Johann Böttger", ["Paracelsus", "Isaac Newton", "Nicolas Flamel"], "Johann Böttger helped discover the secret."),
     F("What is Meissen's famous mark?", "crossed swords", ["a crown", "a lion", "an eagle"], "Meissen's famous mark is crossed swords."),
     F("Which ruler kept Böttger locked up to make gold?", "Augustus the Strong", ["Frederick the Great", "Peter the Great", "Charles V"], "Augustus the Strong locked Böttger up."),

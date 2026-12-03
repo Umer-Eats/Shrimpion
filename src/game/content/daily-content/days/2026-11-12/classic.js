@@ -35,7 +35,7 @@ export default [
   ]),
   T('gorillas', 'Gorillas', [
     F("Which continent do wild gorillas live on?", "Africa", ["Asia", "South America", "Australia"], "Wild gorillas live in Africa."),
-    F("What is an adult male gorilla called?", "silverback", ["alpha", "bull", "greyback"], "An adult male is called a silverback."),
+    F("What is an adult male gorilla called?", "silverback", ["alpha", "bull", "greyback"], "An adult male gorilla is called a silverback."),
     F("What do gorillas mostly eat?", "plants", ["meat", "fish", "insects only"], "Gorillas mostly eat plants."),
     F("Which scientist studied mountain gorillas in Rwanda?", "Dian Fossey", ["Jane Goodall", "Biruté Galdikas", "Rachel Carson"], "Dian Fossey studied mountain gorillas."),
     F("Which famous gorilla learned sign language?", "Koko", ["Harambe", "Bokito", "Kong"], "Koko learned sign language."),
@@ -52,7 +52,7 @@ export default [
   T('postage-stamps', 'Postage Stamps', [
     F("What was the world's first postage stamp called?", "Penny Black", ["Blue Mauritius", "Red Penny", "Inverted Jenny"], "The world's first postage stamp is called Penny Black."),
     F("In which country was the first stamp issued?", "Britain", ["France", "USA", "Germany"], "The first stamp was issued in Britain."),
-    F("Whose head was on the first stamp?", "Queen Victoria", ["King George III", "Queen Elizabeth I", "Prince Albert"], "The Penny Black showed Queen Victoria."),
+    F("Whose head was on the first stamp?", "Queen Victoria", ["King George III", "Queen Elizabeth I", "Prince Albert"], "The Penny Black, the first adhesive postage stamp used in a national postal system, showed Queen Victoria."),
     F("What is stamp collecting called?", "philately", ["numismatics", "vexillology", "cartography"], "Stamp collecting is called philately."),
     F("Who proposed the first postage stamp?", "Rowland Hill", ["Isaac Pitman", "Charles Babbage", "Robert Peel"], "Rowland Hill proposed the first stamp."),
     F("Which US stamp shows an upside-down plane?", "Inverted Jenny", ["Penny Black", "Blue Mauritius", "Z Grill"], "The Inverted Jenny shows an upside-down plane."),

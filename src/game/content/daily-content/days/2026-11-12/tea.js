@@ -14,7 +14,7 @@ export default [
   T('luan-guapian', "Lu'an Guapian", [
     F("What kind of tea is Lu'an Guapian?", "green tea", ["black tea", "oolong", "pu-erh"], "Lu'an Guapian is a green tea."),
     F("What does Guapian mean?", "melon seed", ["dragon well", "silver needle", "iron goddess"], "Guapian means melon seed, for its leaf shape."),
-    F("Which Chinese province makes Lu'an Guapian?", "Anhui", ["Zhejiang", "Fujian", "Yunnan"], "Anhui province makes it."),
+    F("Which Chinese province makes Lu'an Guapian?", "Anhui", ["Zhejiang", "Fujian", "Yunnan"], "China’s Anhui province produces the green tea Lu’an Guapian."),
     F("What is unusual about the leaves used?", "no buds or stems", ["only buds", "only stems", "roasted twice"], "Lu'an Guapian uses leaves with no buds or stems."),
     F("Which list of famous Chinese teas includes Lu'an Guapian?", "Ten Famous Teas", ["Five Great Teas", "Seven Treasures", "Hundred Leaves"], "Lu'an Guapian is on the list of Ten Famous Teas."),
     F("What heat source was traditionally used to finish it?", "charcoal", ["gas", "sunlight", "steam"], "Lu'an Guapian was traditionally finished over charcoal."),
@@ -41,14 +41,14 @@ export default [
     F("What did some people once drink tea from?", "the saucer", ["a spoon", "a shoe", "a hat"], "People once cooled and drank tea from the saucer."),
     F("Which English potter made famous jasperware?", "Josiah Wedgwood", ["Josiah Spode", "Thomas Minton", "John Doulton"], "Josiah Wedgwood made famous jasperware."),
     F("Which German town made Europe's first true porcelain?", "Meissen", ["Dresden", "Berlin", "Munich"], "Meissen made Europe's first true porcelain."),
-    F("What is fine porcelain with animal bone ash called?", "bone china", ["stoneware", "earthenware", "terracotta"], "Teacups and Saucers is called bone china."),
+    F("What is fine porcelain with animal bone ash called?", "bone china", ["stoneware", "earthenware", "terracotta"], "Fine porcelain made with animal bone ash is called bone china."),
   ]),
   T('shan-tuyet', 'Shan Tuyet Tea', [
     F("Which country grows Shan Tuyet tea?", "Vietnam", ["Laos", "Thailand", "China"], "Shan Tuyet tea grows in Vietnam."),
-    F("What does Shan Tuyet mean?", "snow", ["mountain", "jade", "dragon"], "Tuyet means snow, for the white down on buds."),
+    F("What does Shan Tuyet mean?", "snow", ["mountain", "jade", "dragon"], "In the name Shan Tuyet, Tuyet means snow, a reference to the white down on the tea buds."),
     F("Where do Shan Tuyet trees grow?", "high mountains", ["river valleys", "beaches", "cities"], "Shan Tuyet tea trees grow in high mountains."),
     F("How old can wild Shan Tuyet trees be?", "hundreds of years", ["ten years", "fifty years", "two years"], "Wild trees can be hundreds of years old."),
     F("Which ethnic group harvests much Shan Tuyet?", "the Hmong", ["the Kinh", "the Cham", "the Khmer"], "Much is harvested by the Hmong."),
-    F("Which region of Vietnam is known for Shan Tuyet?", "Ha Giang", ["Mekong Delta", "Da Nang", "Hue"], "Ha Giang is known for it."),
+    F("Which region of Vietnam is known for Shan Tuyet?", "Ha Giang", ["Mekong Delta", "Da Nang", "Hue"], "Vietnam’s Ha Giang region is known for producing Shan Tuyet tea."),
   ]),
 ];

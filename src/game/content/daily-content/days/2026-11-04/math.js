@@ -40,7 +40,7 @@ export default [
     F("In which year was the four color theorem proved?", "1976", ["1852", "1931", "1999"], "The four color theorem was proved in 1976."),
     F("What helped prove the theorem, causing controversy?", "a computer", ["a calculator", "a slide rule", "an abacus"], "The 1976 proof relied on a computer checking many cases."),
     F("Who first posed the problem in 1852 while coloring a map of England?", "Francis Guthrie", ["Augustus De Morgan", "Arthur Cayley", "Lewis Carroll"], "Francis Guthrie first posed the four-color problem in 1852 while coloring a map of England’s counties."),
-    F("Which two mathematicians proved the theorem?", "Appel and Haken", ["Hardy and Littlewood", "Erdős and Rényi", "Cayley and Sylvester"], "The proof by Appel and Haken was completed at the University of Illinois."),
+    F("Which two mathematicians proved the theorem?", "Appel and Haken", ["Hardy and Littlewood", "Erdős and Rényi", "Cayley and Sylvester"], "At the University of Illinois, mathematicians Appel and Haken proved the four-color theorem with computer assistance."),
     F("What does the Illinois postmark celebrate?", "Four colors suffice", ["Math is beautiful", "Proof complete", "We did it"], "Illinois franked mail with the words Four colors suffice."),
   ]),
   T('factorials', 'Factorials', [

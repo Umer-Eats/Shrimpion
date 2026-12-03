@@ -45,7 +45,7 @@ export default [
   ]),
   T('konigsberg-bridges', 'The Seven Bridges of Königsberg', [
     F("How many bridges were in the famous Königsberg puzzle?", "seven", ["five", "six", "nine"], "The puzzle asked whether you could cross all seven bridges exactly once."),
-    F("Was it possible to cross every bridge exactly once?", "no", ["yes", "only on foot", "only in winter"], "The answer is no, and proving it started a new branch of math."),
+    F("Was it possible to cross every bridge exactly once?", "no", ["yes", "only on foot", "only in winter"], "Euler showed that the answer to whether a walk could use each of Königsberg’s seven bridges exactly once was no, helping found graph theory."),
     F("Which branch of math did the Königsberg solution found?", "graph theory", ["set theory", "game theory", "number theory"], "The solution founded graph theory, the math of points and connections."),
     F("What is Königsberg called today?", "Kaliningrad", ["Gdańsk", "Riga", "Vilnius"], "Königsberg is today the Russian city of Kaliningrad."),
     F("Which river flows through the city, around its islands?", "Pregel", ["Vistula", "Oder", "Neman"], "The Pregel river divided Königsberg into four land masses joined by bridges."),

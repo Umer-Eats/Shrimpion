@@ -5,9 +5,9 @@ export default [
     F("Which city is the Hockey Hall of Fame in?", "Toronto", ["Montreal", "Ottawa", "Boston"], "The Hockey Hall of Fame is in Toronto."),
     F("Which trophy is displayed there?", "Stanley Cup", ["Grey Cup", "Lombardi Trophy", "Calder Cup"], "The Hockey Hall of Fame displays the Stanley Cup in Toronto."),
     F("What kind of building houses the Hall?", "an old bank", ["a church", "a train station", "a factory"], "The Hockey Hall of Fame is in an old bank."),
-    F("Which player had the waiting period waived in 1999?", "Wayne Gretzky", ["Mario Lemieux", "Gordie Howe", "Bobby Orr"], "Wayne Gretzky's was waived."),
+    F("Which player had the waiting period waived in 1999?", "Wayne Gretzky", ["Mario Lemieux", "Gordie Howe", "Bobby Orr"], "The Hockey Hall of Fame waived its usual waiting period for Wayne Gretzky in 1999."),
     F("What is the Cup's keeper called?", "Keeper of the Cup", ["Cup Guard", "Trophy Master", "Cup Captain"], "The Hockey Hall of Fame’s minder is the Keeper of the Cup."),
-    F("Which governor general donated the Stanley Cup?", "Lord Stanley", ["Lord Elgin", "Lord Grey", "Lord Byng"], "Lord Stanley donated it."),
+    F("Which governor general donated the Stanley Cup?", "Lord Stanley", ["Lord Elgin", "Lord Grey", "Lord Byng"], "Lord Stanley, then governor general of Canada, donated the trophy that became the Stanley Cup."),
   ]),
   T('lemieux', 'Mario Lemieux', [
     F("Which team did Mario Lemieux play for?", "Pittsburgh Penguins", ["Montreal Canadiens", "Boston Bruins", "NY Rangers"], "Mario Lemieux played for the Pittsburgh Penguins."),

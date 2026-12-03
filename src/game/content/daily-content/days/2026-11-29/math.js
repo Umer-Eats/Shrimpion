@@ -4,9 +4,9 @@ export default [
   T('contradiction', 'Proof by Contradiction', [
     F("What is the Latin name for proof by contradiction?", "reductio ad absurdum", ["quod erat", "ad infinitum", "a priori"], "Proof by contradiction is reductio ad absurdum."),
     F("Which number did the Greeks prove irrational by contradiction?", "square root of 2", ["pi", "e", "phi"], "Ancient Greek mathematicians proved the square root of 2 irrational."),
-    F("Which Greek proved there are infinitely many primes?", "Euclid", ["Pythagoras", "Archimedes", "Thales"], "Euclid proved it."),
+    F("Which Greek proved there are infinitely many primes?", "Euclid", ["Pythagoras", "Archimedes", "Thales"], "Greek mathematician Euclid gave an early proof that there are infinitely many primes."),
     F("What does a contradiction proof assume first?", "the opposite", ["the answer", "nothing", "zero"], "Proof by Contradiction first assumes the opposite."),
-    F("Which mathematician called it one of math's finest weapons?", "G. H. Hardy", ["Paul Erdős", "Euler", "Gauss"], "G. H. Hardy called it that."),
+    F("Which mathematician called it one of math's finest weapons?", "G. H. Hardy", ["Paul Erdős", "Euler", "Gauss"], "G. H. Hardy described proof by contradiction as one of mathematics’ finest weapons."),
     F("Which chess move did Hardy compare it to?", "a gambit", ["castling", "checkmate", "en passant"], "Proof by Contradiction compared it to a gambit."),
   ]),
   T('bernoullis', 'The Bernoulli Family', [
@@ -20,10 +20,10 @@ export default [
   T('somerville', 'Mary Somerville', [
     F("Which country was Mary Somerville from?", "Scotland", ["England", "Ireland", "Wales"], "Mary Somerville was from Scotland."),
     F("Which banknote shows Somerville?", "Scottish £10", ["English £5", "Irish £20", "Welsh £1"], "Mary Somerville is on a Scottish £10."),
-    F("Which word was coined to describe Somerville?", "scientist", ["genius", "mathematician", "physicist"], "The word scientist was coined for her."),
+    F("Which word was coined to describe Somerville?", "scientist", ["genius", "mathematician", "physicist"], "William Whewell proposed the word scientist in a review of a book by Mary Somerville."),
     F("Which planet did Somerville's work help predict?", "Neptune", ["Uranus", "Pluto", "Mars"], "Mary Somerville’s work helped predict Neptune."),
     F("Whose daughter did Somerville tutor?", "Lord Byron's", ["Lord Nelson's", "King George's", "Charles Darwin's"], "Mary Somerville tutored Lord Byron's daughter, Ada."),
-    F("Which Oxford college is named after her?", "Somerville College", ["Balliol", "Magdalen", "Merton"], "Somerville College is named after her."),
+    F("Which Oxford college is named after her?", "Somerville College", ["Balliol", "Magdalen", "Merton"], "Somerville College at the University of Oxford was named for the mathematician and writer Mary Somerville."),
   ]),
   T('unexpected-hanging', 'The Unexpected Hanging Paradox', [
     F("What does the judge say about the hanging day?", "it will be a surprise", ["it is Friday", "it is Monday", "it is cancelled"], "The judge says it will be a surprise."),
@@ -45,15 +45,15 @@ export default [
     F("Which insects build hexagonal cells?", "bees", ["ants", "wasps only", "termites"], "Hexagonal cells are built by bees."),
     F("Why are hexagons efficient for honeycombs?", "least wax for most space", ["they look nice", "bees like six", "they're strong only"], "Hexagonal cells in a honeycomb use the least wax for most space."),
     F("Which planet has a hexagon storm at its pole?", "Saturn", ["Jupiter", "Neptune", "Uranus"], "Saturn has a polar hexagon."),
-    F("Which rock forms hexagonal columns when cooling?", "basalt", ["granite", "chalk", "marble"], "Cooling basalt forms them."),
+    F("Which rock forms hexagonal columns when cooling?", "basalt", ["granite", "chalk", "marble"], "Lava made of basalt can crack into roughly hexagonal columns as it cools."),
     F("How many sides do snowflakes usually have?", "six", ["four", "five", "eight"], "Snowflakes usually have six sides."),
     F("Which carbon sheet has a hexagon lattice?", "graphene", ["diamond", "coal", "soot"], "Sheets of graphene have a hexagon lattice."),
   ]),
   T('kaprekar', "Kaprekar's Constant", [
     F("What is Kaprekar's constant?", "6174", ["1729", "4321", "9999"], "Kaprekar's constant is 6174."),
     F("Which country was D. R. Kaprekar from?", "India", ["Pakistan", "Sri Lanka", "Nepal"], "Kaprekar was from India."),
-    F("What do you subtract to reach 6174?", "digits big minus small", ["digits added", "squares", "primes"], "You subtract digits big minus small."),
-    F("At most how many steps reach 6174?", "seven", ["three", "ten", "twelve"], "Kaprekar's Constant takes at most seven steps."),
+    F("What do you subtract to reach 6174?", "digits big minus small", ["digits added", "squares", "primes"], "In the routine leading to 6174, you arrange the same four digits big minus small and repeat the subtraction."),
+    F("At most how many steps reach 6174?", "seven", ["three", "ten", "twelve"], "For any four-digit starting number with at least two distinct digits, Kaprekar’s routine reaches 6174 in at most seven steps."),
     F("Which kind of numbers don't work for the trick?", "all same digits", ["even numbers", "primes", "odd numbers"], "Numbers with all same digits fail."),
     F("What was Kaprekar's job?", "schoolteacher", ["professor", "banker", "engineer"], "Kaprekar's Constant was a schoolteacher."),
   ]),

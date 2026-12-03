@@ -18,7 +18,7 @@ export default [
     F("How do some experts think the moai were moved?", "walked with ropes", ["rolled on logs", "floated", "carried by giants"], "Some researchers propose that the moai were moved upright: they may have been walked with ropes by rocking them side to side."),
   ]),
   T('hot-air-balloons', 'Hot Air Balloons', [
-    F("Which French brothers flew the first hot air balloon?", "Montgolfier", ["Wright", "Lumière", "Michelin"], "The Montgolfier brothers flew it."),
+    F("Which French brothers developed the balloon used for the first untethered human flight?", "Montgolfier", ["Wright", "Lumière", "Michelin"], "The French Montgolfier brothers developed the hot-air balloon used for the first untethered human flight in 1783."),
     F("In which year did the first crewed balloon flight happen?", "1783", ["1683", "1883", "1903"], "The first crewed flight was in 1783."),
     F("Which animals were the first balloon passengers?", "farm animals", ["two dogs", "a cat", "mice"], "A sheep, a duck and a rooster, all farm animals, flew first."),
     F("What makes a hot air balloon rise?", "hot air is lighter", ["helium", "magnets", "wind only"], "Hot Air Balloons rises because hot air is lighter."),
@@ -30,7 +30,7 @@ export default [
     F("Which luxury fabric gave the road its name?", "silk", ["wool", "cotton", "linen"], "The Silk Road is named after silk."),
     F("Which German geographer coined the name Silk Road?", "Ferdinand von Richthofen", ["Alexander von Humboldt", "Carl Ritter", "Sven Hedin"], "Ferdinand von Richthofen coined the name Silk Road."),
     F("Which disease spread along trade routes in the 1340s?", "the Black Death", ["smallpox", "cholera", "measles"], "Along them spread the Black Death."),
-    F("Which Uzbek city was a Silk Road jewel?", "Samarkand", ["Tashkent", "Almaty", "Baku"], "Samarkand was a Silk Road jewel."),
+    F("Which Uzbek city was a Silk Road jewel?", "Samarkand", ["Tashkent", "Almaty", "Baku"], "The Uzbek city Samarkand was a Silk Road jewel."),
     F("What were roadside inns for caravans called?", "caravanserais", ["hostels", "motels", "pagodas"], "Caravans rested in caravanserais."),
   ]),
   T('ants', 'Ants', [
@@ -46,13 +46,13 @@ export default [
     F("What does the symbol Au come from?", "aurum", ["aureus", "aura", "auric"], "Gold comes from Latin aurum."),
     F("Why doesn't gold rust or tarnish?", "it barely reacts", ["it's painted", "it's cold", "it's soft"], "Gold stays shiny because it barely reacts."),
     F("How thin can gold be beaten into leaf?", "see-through thin", ["1 cm", "1 mm", "a coin's width"], "Gold leaf can be see-through thin."),
-    F("What does 24 karat gold mean?", "pure gold", ["half gold", "gold-plated", "gold-colored"], "24 karat means pure gold."),
+    F("What does 24 karat gold mean?", "pure gold", ["half gold", "gold-plated", "gold-colored"], "24 karat gold means pure gold."),
     F("Which country holds the most gold reserves?", "USA", ["Switzerland", "China", "UK"], "The USA holds the most reserves."),
   ]),
   T('pirates', 'Pirates', [
     F("What was Blackbeard's real name?", "Edward Teach", ["William Kidd", "Henry Morgan", "Calico Jack"], "Blackbeard's real name was Edward Teach."),
     F("What is the skull-and-crossbones flag called?", "Jolly Roger", ["Black Jack", "Union Jack", "Red Duster"], "The pirate flag is the Jolly Roger."),
-    F("Which two women pirates sailed with Calico Jack?", "Anne Bonny and Mary Read", ["Grace O'Malley and Ching Shih", "Jane and Mary", "Ann and Kate"], "Anne Bonny and Mary Read sailed with him."),
+    F("Which two women pirates sailed with Calico Jack?", "Anne Bonny and Mary Read", ["Grace O'Malley and Ching Shih", "Jane and Mary", "Ann and Kate"], "Women pirates Anne Bonny and Mary Read sailed with the pirate known as Calico Jack Rackham."),
     F("Which Chinese pirate commanded a fleet of hundreds of ships?", "Ching Shih", ["Zheng He", "Koxinga", "Wang Zhi"], "Ching Shih commanded a vast fleet."),
     F("Which pirate buried treasure, legend says, on Gardiners Island?", "William Kidd", ["Blackbeard", "Henry Morgan", "Bartholomew Roberts"], "According to legend, William Kidd buried treasure on Gardiners Island."),
     F("What were government-licensed pirates called?", "privateers", ["buccaneers", "corsairs", "freebooters"], "Licensed pirates were privateers."),

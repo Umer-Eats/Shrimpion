@@ -7,7 +7,7 @@ export default [
     F("What is the NBA championship trophy named after?", "Larry O'Brien", ["James Naismith", "Bill Russell", "Red Auerbach"], "The trophy is named after Larry O'Brien, a former NBA commissioner."),
     F("Which franchise won eight straight titles from 1959 to 1966?", "Boston Celtics", ["Los Angeles Lakers", "Chicago Bulls", "Philadelphia Warriors"], "The Boston Celtics won eight straight titles from 1959 to 1966."),
     F("Who is the Finals MVP award named after?", "Bill Russell", ["Magic Johnson", "Larry Bird", "Kareem Abdul-Jabbar"], "The Finals MVP award is named after the eleven-time champion Bill Russell."),
-    F("Which rookie played center for the Lakers in game 6 of the 1980 Finals?", "Magic Johnson", ["James Worthy", "Kareem Abdul-Jabbar", "Byron Scott"], "Rookie Magic Johnson filled in at center and scored 42 points to win the 1980 title."),
+    F("Which rookie played center for the Lakers in game 6 of the 1980 Finals?", "Magic Johnson", ["James Worthy", "Kareem Abdul-Jabbar", "Byron Scott"], "Lakers rookie Magic Johnson filled in at center in Game 6 of the 1980 NBA Finals and scored 42 points in the title-clinching win."),
   ]),
   T('michael-jordan', 'Michael Jordan', [
     F("For which team did Michael Jordan win six titles?", "Chicago Bulls", ["Boston Celtics", "Los Angeles Lakers", "Detroit Pistons"], "Michael Jordan won six titles with the Chicago Bulls."),
@@ -44,7 +44,7 @@ export default [
   T('gymnastics', 'Gymnastics', [
     F("Which piece of apparatus is only 10 centimeters wide?", "balance beam", ["vault", "uneven bars", "floor"], "The balance beam is just 10 centimeters wide."),
     F("Who scored the first perfect 10 at the Olympics in 1976?", "Nadia Comăneci", ["Olga Korbut", "Mary Lou Retton", "Larisa Latynina"], "Nadia Comăneci scored the first perfect 10 at the 1976 Olympics."),
-    F("What did the scoreboard show for her perfect 10 because it lacked a fourth digit?", "1.00", ["0.00", "9.99", "10.0"], "The scoreboard could not show 10.00, so it displayed 1.00."),
+    F("What did the scoreboard show for her perfect 10 because it lacked a fourth digit?", "1.00", ["0.00", "9.99", "10.0"], "Nadia Comăneci scored a perfect 10 in gymnastics, but the scoreboard lacked a fourth digit and displayed 1.00."),
     F("Which American gymnast has the most world and Olympic medals?", "Simone Biles", ["Shannon Miller", "Gabby Douglas", "Aly Raisman"], "Simone Biles has won more world and Olympic medals than any other gymnast."),
     F("Which apparatus for men has two handles on top?", "pommel horse", ["parallel bars", "rings", "vault"], "The pommel horse has two handles, called pommels."),
     F("Which Soviet gymnast won 18 Olympic medals, a record for decades?", "Larisa Latynina", ["Olga Korbut", "Ludmilla Tourischeva", "Nellie Kim"], "Larisa Latynina won 18 Olympic medals, a record that stood until 2012."),

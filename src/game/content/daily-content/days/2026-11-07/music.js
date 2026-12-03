@@ -13,9 +13,9 @@ export default [
     F("Which instrument does Bob Dylan play on a neck rack?", "harmonica", ["kazoo", "flute", "ukulele"], "Bob Dylan plays harmonica on a neck rack."),
     F("Which Dylan song asks How many roads must a man walk down?", "Blowin' in the Wind", ["Like a Rolling Stone", "Mr. Tambourine Man", "Knockin' on Heaven's Door"], "Blowin' in the Wind asks How many roads must a man walk down."),
     F("Which prize did Dylan win in 2016?", "Nobel Prize", ["Pulitzer Prize", "Booker Prize", "Polar Music Prize"], "Dylan won the Nobel Prize in Literature in 2016."),
-    F("At which festival did Dylan go electric in 1965?", "Newport Folk Festival", ["Woodstock", "Monterey", "Isle of Wight"], "Bob Dylan went electric at the Newport Folk Festival."),
+    F("At which festival did Dylan go electric in 1965?", "Newport Folk Festival", ["Woodstock", "Monterey", "Isle of Wight"], "Bob Dylan performed with an electric band at the Newport Folk Festival in 1965."),
     F("What was Bob Dylan's birth name?", "Robert Zimmerman", ["Robert Allen", "Bobby Dillon", "Robert Thomas"], "Dylan was born Robert Zimmerman."),
-    F("Which Dylan song was named the greatest song by Rolling Stone?", "Like a Rolling Stone", ["Tangled Up in Blue", "Visions of Johanna", "Hurricane"], "Like a Rolling Stone topped Rolling Stone's greatest songs list in 2004."),
+    F("Which Dylan song was named the greatest song by Rolling Stone?", "Like a Rolling Stone", ["Tangled Up in Blue", "Visions of Johanna", "Hurricane"], "Bob Dylan’s song Like a Rolling Stone topped Rolling Stone's greatest songs list in 2004."),
   ]),
   T('banjo', 'The Banjo', [
     F("How does a banjo's body differ from a guitar's?", "drum-like skin", ["metal plate", "no body", "glass top"], "A banjo has a drum-like skin over its round body."),
@@ -38,7 +38,7 @@ export default [
     F("Which famous stage looks like a pyramid?", "Pyramid Stage", ["Main Stage", "Big Top", "Other Stage"], "The Pyramid Stage is the main stage."),
     F("Who founded Glastonbury Festival on his farm?", "Michael Eavis", ["Richard Branson", "Bob Geldof", "John Peel"], "Michael Eavis founded the festival on his dairy farm."),
     F("In which year was the first Glastonbury Festival?", "1970", ["1960", "1985", "1995"], "The first Glastonbury Festival was in 1970."),
-    F("What did the first festival-goers get free with their ticket?", "milk", ["cider", "a T-shirt", "a tent"], "Early ticket holders got free milk from the farm."),
+    F("What did the first festival-goers get free with their ticket?", "milk", ["cider", "a T-shirt", "a tent"], "Tickets to the first Glastonbury Festival included free milk from the farm."),
     F("Why does the festival take a fallow year every few years?", "to rest the land", ["for money", "for weather", "for law"], "The festival skips a year now and then to rest the land."),
   ]),
   T('louis-armstrong', 'Louis Armstrong', [

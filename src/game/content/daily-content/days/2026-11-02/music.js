@@ -3,7 +3,7 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('beethoven-ninth', "Beethoven's Ninth Symphony", [
     F("Who composed the Ninth Symphony that ends with Ode to Joy?", "Beethoven", ["Mozart", "Haydn", "Brahms"], "Beethoven's Ninth Symphony ends with the famous Ode to Joy."),
-    F("What was unusual about the Ninth Symphony's finale for its time?", "a choir", ["an organ", "a piano solo", "no strings"], "The finale adds a choir and soloists, almost unheard of in a symphony then."),
+    F("What was unusual about the Ninth Symphony's finale for its time?", "a choir", ["an organ", "a piano solo", "no strings"], "The finale of Beethoven’s Ninth Symphony adds a choir and vocal soloists, an unusual choice for a symphony of its time."),
     F("Which poet wrote the words of Ode to Joy?", "Friedrich Schiller", ["Goethe", "Heinrich Heine", "Novalis"], "Beethoven set the words of Friedrich Schiller's poem Ode to Joy."),
     F("Which organization uses Ode to Joy as its anthem?", "European Union", ["United Nations", "NATO", "the Olympics"], "Ode to Joy serves as the anthem of the European Union."),
     F("In which city did the Ninth Symphony premiere in 1824?", "Vienna", ["Bonn", "Berlin", "Prague"], "The Ninth Beethoven's Ninth Symphony premiered in Vienna in 1824."),
@@ -28,9 +28,9 @@ export default [
   T('hip-hop', 'Hip-Hop', [
     F("In which New York borough did hip-hop begin?", "The Bronx", ["Brooklyn", "Queens", "Manhattan"], "Hip-hop began at block parties in The Bronx in the 1970s."),
     F("Which DJ's 1973 back-to-school party is often called hip-hop's birthday?", "DJ Kool Herc", ["Grandmaster Flash", "Afrika Bambaataa", "DJ Jazzy Jeff"], "DJ Kool Herc's party on Sedgwick Avenue in 1973 is often called hip-hop's birthday."),
-    F("Which 1979 song by the Sugarhill Gang was rap's first big hit?", "Rapper's Delight", ["The Message", "Planet Rock", "Walk This Way"], "The Sugarhill Gang's Rapper's Delight was rap's first big hit."),
+    F("Which 1979 song by the Sugarhill Gang was rap's first big hit?", "Rapper's Delight", ["The Message", "Planet Rock", "Walk This Way"], "The Sugarhill Gang’s 1979 song Rapper's Delight was one of rap’s first major commercial hits."),
     F("Which hip-hop group sang Walk This Way with Aerosmith?", "Run-DMC", ["Public Enemy", "Beastie Boys", "N.W.A"], "Run-DMC's Walk This Way with Aerosmith helped bring hip-hop to rock radio."),
-    F("Which rapper won the first Pulitzer Prize for Music given to a non-classical, non-jazz work?", "Kendrick Lamar", ["Jay-Z", "Kanye West", "Eminem"], "Kendrick Lamar won the Pulitzer Prize for Music in 2018 for DAMN."),
+    F("Which rapper won the first Pulitzer Prize for Music given to a non-classical, non-jazz work?", "Kendrick Lamar", ["Jay-Z", "Kanye West", "Eminem"], "Kendrick Lamar made DAMN., the first work outside classical and jazz music to win the Pulitzer Prize for Music."),
     F("What is the technique of isolating and looping a song's drum break called?", "breakbeat", ["sampling", "scratching", "beatboxing"], "Herc looped the drum break of records, creating the breakbeat."),
   ]),
   T('live-aid', 'Live Aid', [
@@ -45,7 +45,7 @@ export default [
     F("What nickname is Madonna often given?", "Queen of Pop", ["Princess of Pop", "Material Queen", "Empress of Dance"], "Madonna is often called the Queen of Pop."),
     F("Which Madonna song asks listeners to strike a pose?", "Vogue", ["Holiday", "Like a Prayer", "Material Girl"], "Madonna's Vogue tells listeners to strike a pose."),
     F("In which US state was Madonna born?", "Michigan", ["New York", "California", "Ohio"], "Madonna was born in Bay City, Michigan, in 1958."),
-    F("Which Argentine first lady did Madonna play in a 1996 film musical?", "Eva Perón", ["Isabel Perón", "Cristina Kirchner", "Frida Kahlo"], "Madonna played Eva Perón in the 1996 film of Evita."),
+    F("Which Argentine first lady did Madonna play in a 1996 film musical?", "Eva Perón", ["Isabel Perón", "Cristina Kirchner", "Frida Kahlo"], "Madonna played Argentine first lady Eva Perón in the 1996 film musical Evita."),
     F("Which 1984 MTV awards moment had Madonna in a wedding dress?", "Like a Virgin", ["Papa Don't Preach", "Lucky Star", "Borderline"], "Madonna performed Like a Virgin in a wedding dress at the first MTV Video Music Awards in 1984."),
     F("Which designer created her famous cone bra corset?", "Jean Paul Gaultier", ["Versace", "Karl Lagerfeld", "Vivienne Westwood"], "Jean Paul Gaultier designed the cone bra corset for her 1990 Blond Ambition tour."),
   ]),

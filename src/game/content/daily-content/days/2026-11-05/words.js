@@ -10,7 +10,7 @@ export default [
     F("Which Norse word for a plundering raid gave us a word for collecting by force?", "ransack", ["pillage", "loot", "sack"], "The word ransack comes from Old Norse rannsaka, to search a house."),
   ]),
   T('pangrams', 'Pangrams', [
-    F("What is a sentence that uses every letter of the alphabet called?", "pangram", ["anagram", "palindrome", "lipogram"], "A sentence using every letter of the alphabet is a pangram."),
+    F("What is a sentence that uses every letter of the alphabet called?", "pangram", ["anagram", "palindrome", "lipogram"], "A sentence that uses every letter of the alphabet is called a pangram."),
     F("Which animal jumps over the lazy dog in the famous pangram?", "fox", ["cat", "frog", "rabbit"], "The quick brown fox jumps over the lazy dog."),
     F("Why was the fox pangram popular with typists?", "tests every key", ["it is short", "it rhymes", "it is funny"], "The quick brown fox pangram was useful to typists because it tests every key for the letters of the alphabet."),
     F("What is a perfect pangram?", "each letter once", ["no vowels", "rhyming", "a palindrome too"], "A perfect pangram uses each letter once, with no repeats."),

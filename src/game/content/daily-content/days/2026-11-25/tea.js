@@ -20,7 +20,7 @@ export default [
     F("What is Ruby 18's other name?", "Hong Yu", ["Hong Cha", "Bai Hao", "Dong Ding"], "Ruby 18 Sun Moon Lake is also called Hong Yu."),
   ]),
   T('yorkshire-tea', 'Yorkshire Tea', [
-    F("Which company makes Yorkshire Tea?", "Taylors of Harrogate", ["Twinings", "Tetley", "Lipton"], "Taylors of Harrogate makes it."),
+    F("Which company makes Yorkshire Tea?", "Taylors of Harrogate", ["Twinings", "Tetley", "Lipton"], "The British company Taylors of Harrogate makes Yorkshire Tea."),
     F("Which famous tea room company is linked to Taylors?", "Bettys", ["Fortnum's", "Harrods", "Lyons"], "Taylors is linked to Bettys."),
     F("In which year was Yorkshire Tea launched?", "1977", ["1907", "1947", "1997"], "Yorkshire Tea launched in 1977."),
     F("What is Yorkshire Tea's motto?", "Let's Have a Proper Brew", ["Keep Calm", "Tea Time", "Strong Stuff"], "Yorkshire Tea’s motto is Let's Have a Proper Brew."),
@@ -28,9 +28,9 @@ export default [
     F("Which blend is Yorkshire Tea's premium?", "Yorkshire Gold", ["Yorkshire Red", "Yorkshire Royal", "Yorkshire Black"], "The premium is Yorkshire Gold."),
   ]),
   T('tea-ww2', 'Tea in World War II', [
-    F("Which country bought nearly all the world's tea in 1942?", "Britain", ["USA", "Germany", "Russia"], "In 1942 Britain bought nearly all of it."),
+    F("Which country bought nearly all the world's tea in 1942?", "Britain", ["USA", "Germany", "Russia"], "Britain bought a large share of the world’s available tea in 1942 to maintain wartime supplies."),
     F("How much tea did a British adult get per week on ration?", "2 ounces", ["1 pound", "10 ounces", "none"], "Adults got 2 ounces a week."),
-    F("Which vehicles served tea to troops and bombed towns?", "tea wagons", ["tea trains", "tea ships", "tea planes"], "Mobile tea wagons served them."),
+    F("Which vehicles served tea to troops and bombed towns?", "tea wagons", ["tea trains", "tea ships", "tea planes"], "Mobile tea wagons served hot drinks to troops and to people in towns damaged by bombing."),
     F("Which charity ran mobile tea canteens?", "the WVS", ["the RSPCA", "Oxfam", "the Scouts"], "Canteens were run by the WVS."),
     F("Which tank feature did the British add to make tea?", "a boiling vessel", ["a kettle drum", "a tea chest", "a samovar"], "British tanks got a boiling vessel."),
     F("In which year did British tea rationing end?", "1952", ["1945", "1948", "1960"], "Rationing ended in 1952."),
@@ -38,7 +38,7 @@ export default [
   T('withering', 'Withering', [
     F("What does withering remove from tea leaves?", "moisture", ["caffeine", "color", "flavor"], "Withering removes moisture."),
     F("Which step usually follows withering?", "rolling", ["drinking", "planting", "bagging"], "Withering is followed by rolling."),
-    F("Why are leaves withered?", "to soften them", ["to color them", "to sweeten them", "to kill bugs"], "Withering is done to soften them."),
+    F("Why are leaves withered?", "to soften them", ["to color them", "to sweeten them", "to kill bugs"], "Tea makers wither freshly picked leaves to soften them by reducing their moisture before further processing."),
     F("Which tea type is withered for the longest?", "white tea", ["green tea", "matcha", "pu-erh"], "Long withering makes white tea."),
     F("Where are leaves spread to wither?", "on racks", ["in pots", "in bags", "on roads"], "Leaves spread to wither are in on racks."),
     F("Which tea skips withering and is steamed instead?", "sencha", ["Assam", "Darjeeling", "Keemun"], "Japanese sencha is steamed fresh."),

@@ -6,7 +6,7 @@ export default [
     F("Which horseshoe-shaped falls are the largest at Niagara?", "Horseshoe Falls", ["American Falls", "Bridal Veil Falls", "Rainbow Falls"], "Horseshoe Falls is the largest of the three Niagara falls."),
     F("Which two Great Lakes does the Niagara River connect?", "Erie and Ontario", ["Huron and Erie", "Superior and Huron", "Michigan and Erie"], "The Niagara River links Lakes Erie and Ontario."),
     F("Which famous boat takes visitors close to the falls?", "Maid of the Mist", ["Queen of the Falls", "Lady of the Lake", "Spirit of Niagara"], "The Maid of the Mist has carried visitors toward the falls since 1846."),
-    F("Who was the first person to go over the falls in a barrel and survive, in 1901?", "Annie Edson Taylor", ["Bobby Leach", "Charles Blondin", "Roger Woodward"], "Annie Edson Taylor survived going over the falls in a barrel in 1901."),
+    F("Who was the first person to go over the falls in a barrel and survive, in 1901?", "Annie Edson Taylor", ["Bobby Leach", "Charles Blondin", "Roger Woodward"], "In 1901, Annie Edson Taylor became the first person to go over Niagara Falls in a barrel and survive."),
     F("Which tightrope walker crossed the Niagara gorge in 1859?", "Charles Blondin", ["Philippe Petit", "Nik Wallenda", "Karl Wallenda"], "Charles Blondin crossed the Niagara gorge on a tightrope in 1859."),
   ]),
   T('mekong', 'The Mekong', [
@@ -50,9 +50,9 @@ export default [
     F("Which failed 1690s scheme tried to found a Scottish colony on the isthmus?", "Darien scheme", ["Panama Company", "Caledonia Trust", "Isthmus Plan"], "The disastrous Darien scheme helped push Scotland into union with England."),
   ]),
   T('double-landlocked', 'Double-Landlocked Countries', [
-    F("What is a country surrounded only by landlocked countries called?", "double-landlocked", ["enclaved", "island-locked", "inland"], "A country ringed only by landlocked countries is double-landlocked."),
-    F("Which European country is double-landlocked?", "Liechtenstein", ["Switzerland", "Austria", "Andorra"], "Liechtenstein is double-landlocked, bordered by Switzerland and Austria."),
-    F("Which Central Asian country is the other double-landlocked one?", "Uzbekistan", ["Kazakhstan", "Mongolia", "Afghanistan"], "Uzbekistan is the world's other double-landlocked country."),
+    F("What is a country surrounded only by landlocked countries called?", "double-landlocked", ["enclaved", "island-locked", "inland"], "A country surrounded only by landlocked countries is called double-landlocked."),
+    F("Which European country is double-landlocked?", "Liechtenstein", ["Switzerland", "Austria", "Andorra"], "The European country Liechtenstein is double-landlocked, bordered by Switzerland and Austria."),
+    F("Which Central Asian country is the other double-landlocked one?", "Uzbekistan", ["Kazakhstan", "Mongolia", "Afghanistan"], "The Central Asian country Uzbekistan is the world's other double-landlocked country."),
     F("How many double-landlocked countries are there in the world?", "two", ["one", "five", "ten"], "There are only two double-landlocked countries in the world."),
     F("Which shrinking inland sea lies partly in Uzbekistan?", "Aral Sea", ["Caspian Sea", "Lake Balkhash", "Black Sea"], "The shrinking Aral Sea is itself landlocked."),
     F("Which country, Liechtenstein's neighbor, uses the same currency, the franc?", "Switzerland", ["Austria", "Germany", "France"], "Liechtenstein uses the franc of Switzerland."),

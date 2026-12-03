@@ -24,7 +24,7 @@ export default [
     F("In which year did Pepys record drinking tea for the first time?", "1660", ["1600", "1700", "1750"], "Pepys recorded his first cup of tea in 1660."),
     F("What did Pepys call tea?", "a China drink", ["an Indian drink", "a leaf soup", "a hot brew"], "Pepys wrote of a cup of tee, a China drink."),
     F("Which disaster of 1666 did Pepys record in his diary?", "the Great Fire", ["the Plague", "the Flood", "the earthquake"], "Pepys recorded the Great Fire of 1666."),
-    F("What did Pepys bury in his garden during the Great Fire?", "parmesan cheese", ["gold coins", "his diary", "wine bottles"], "Pepys buried his parmesan cheese and wine to save them."),
+    F("What did Pepys bury in his garden during the Great Fire?", "parmesan cheese", ["gold coins", "his diary", "wine bottles"], "During the Great Fire of London, Samuel Pepys buried his parmesan cheese and wine in the garden to protect them."),
     F("Why did Pepys's wife drink tea, according to his diary?", "as medicine", ["for fun", "at a party", "to stay awake"], "Samuel Pepys’ wife drank tea as medicine for a cold."),
   ]),
   T('tibetan-butter-tea', 'Tibetan Butter Tea', [

@@ -7,7 +7,7 @@ export default [
     F("Which country's national epic is the Shahnameh?", "Iran", ["India", "Turkey", "Egypt"], "The Shahnameh is Iran's national epic."),
     F("What does Shahnameh mean?", "Book of Kings", ["Book of Songs", "Book of Heroes", "Book of Stars"], "Shahnameh means Book of Kings."),
     F("Who wrote the Shahnameh?", "Ferdowsi", ["Rumi", "Hafez", "Omar Khayyam"], "Ferdowsi wrote the Shahnameh."),
-    F("About how long did Ferdowsi spend writing it?", "30 years", ["3 years", "10 years", "60 years"], "Ferdowsi spent about 30 years writing it."),
+    F("About how long did Ferdowsi spend writing it?", "30 years", ["3 years", "10 years", "60 years"], "Persian poet Ferdowsi spent about 30 years composing the Shahnameh."),
     F("Which great hero of the Shahnameh fights his own son?", "Rostam", ["Sohrab", "Zal", "Kaveh"], "The hero Rostam fights his son."),
     F("Which mythical bird raises the hero Zal?", "Simurgh", ["Phoenix", "Roc", "Griffin"], "The Simurgh raises Zal."),
   ]),
@@ -32,7 +32,7 @@ export default [
     F("Which bird does Coleridge's Ancient Mariner shoot?", "an albatross", ["a gull", "a raven", "a pelican"], "The mariner shoots an albatross and is cursed."),
     F("Which Coleridge poem describes Xanadu?", "Kubla Khan", ["Christabel", "Dejection", "Ode to France"], "Kubla Khan describes Xanadu."),
     F("Who interrupted Coleridge while writing Kubla Khan?", "a person from Porlock", ["his wife", "a postman", "Wordsworth"], "Samuel Taylor Coleridge was interrupted by a person from Porlock."),
-    F("Which poet co-wrote Lyrical Ballads with Coleridge?", "William Wordsworth", ["Lord Byron", "John Keats", "Robert Southey"], "William Wordsworth co-wrote it."),
+    F("Which poet co-wrote Lyrical Ballads with Coleridge?", "William Wordsworth", ["Lord Byron", "John Keats", "Robert Southey"], "William Wordsworth and Samuel Taylor Coleridge collaborated on Lyrical Ballads."),
     F("What line about water comes from the Ancient Mariner?", "nor any drop to drink", ["drink up me hearties", "still waters run deep", "water of life"], "Water, water, every where, nor any drop to drink."),
   ]),
   T('invisible-man', 'The Invisible Man', [
@@ -41,7 +41,7 @@ export default [
     F("What does Griffin wrap his face in?", "bandages", ["a mask", "a scarf", "paint"], "Griffin wraps his face in bandages."),
     F("Who wrote a different 1952 novel called Invisible Man?", "Ralph Ellison", ["James Baldwin", "Richard Wright", "Toni Morrison"], "Ralph Ellison wrote Invisible Man in 1952."),
     F("In which village does Wells's story begin?", "Iping", ["Hogsmeade", "Bree", "Sleepy Hollow"], "The story begins in Iping."),
-    F("Why can't Griffin eat in public?", "food shows inside him", ["he has no mouth", "he is ill", "he is shy"], "Until digested, food shows inside him."),
+    F("Why can't Griffin eat in public?", "food shows inside him", ["he has no mouth", "he is ill", "he is shy"], "In The Invisible Man, Griffin avoids eating in public because undigested food shows inside him."),
   ]),
   T('hungry-caterpillar', 'The Very Hungry Caterpillar', [
     F("Who wrote The Very Hungry Caterpillar?", "Eric Carle", ["Dr. Seuss", "Maurice Sendak", "Beatrix Potter"], "Eric Carle wrote The Very Hungry Caterpillar."),

@@ -6,7 +6,7 @@ export default [
     F("What is a fjord?", "a long sea inlet", ["a mountain", "a lake", "a waterfall"], "A fjord is a long sea inlet between cliffs."),
     F("Which is Norway's longest fjord?", "Sognefjord", ["Geirangerfjord", "Oslofjord", "Hardangerfjord"], "The Sognefjord is Norway's longest."),
     F("Which fjord is famous for the Seven Sisters waterfall?", "Geirangerfjord", ["Sognefjord", "Lysefjord", "Nærøyfjord"], "The Seven Sisters falls into the Geirangerfjord."),
-    F("Which cliff juts 600 m above the Lysefjord?", "Preikestolen", ["Trolltunga", "Kjeragbolten", "Nordkapp"], "Preikestolen, Pulpit Rock, juts over the Lysefjord."),
+    F("Which cliff juts 600 m above the Lysefjord?", "Preikestolen", ["Trolltunga", "Kjeragbolten", "Nordkapp"], "Preikestolen, also called Pulpit Rock, stands about 600 meters above Norway’s Lysefjord."),
     F("Which rock tongue sticks out over a lake in Norway?", "Trolltunga", ["Preikestolen", "Galdhøpiggen", "Lofoten"], "Trolltunga, the troll's tongue, sticks out over a lake."),
   ]),
   T('tigris-euphrates', 'The Tigris and Euphrates', [
@@ -43,8 +43,8 @@ export default [
   ]),
   T('aral-sea', 'The Aral Sea', [
     F("What has happened to the Aral Sea?", "it mostly dried up", ["it froze", "it doubled", "it turned pink"], "Diversion of the Aral Sea’s feeder rivers began in the 1960s, and it mostly dried up."),
-    F("Which country shares the Aral Sea with Uzbekistan?", "Kazakhstan", ["Iran", "Russia", "Turkmenistan"], "Kazakhstan and Uzbekistan share it."),
-    F("What crop's irrigation drained the Aral Sea?", "cotton", ["rice", "wheat", "tea"], "Irrigation for cotton drained it."),
+    F("Which country shares the Aral Sea with Uzbekistan?", "Kazakhstan", ["Iran", "Russia", "Turkmenistan"], "Kazakhstan shares the Aral Sea with Uzbekistan."),
+    F("What crop's irrigation drained the Aral Sea?", "cotton", ["rice", "wheat", "tea"], "Irrigation for cotton diverted water from the rivers that feed the Aral Sea and caused the lake to shrink."),
     F("Which country built a dam to save the north Aral?", "Kazakhstan", ["Uzbekistan", "Russia", "China"], "Kazakhstan built the Kok-Aral Dam."),
     F("What is the new desert on the old seabed called?", "Aralkum", ["Karakum", "Kyzylkum", "Gobi"], "The new desert on the old seabed is called Aralkum."),
     F("What are left stranded in the sand at Moynaq?", "ships", ["trains", "planes", "whales"], "Rusting ships are stranded at Moynaq."),
@@ -53,8 +53,8 @@ export default [
     F("What longitude is the Prime Meridian?", "0 degrees", ["90 degrees", "180 degrees", "45 degrees"], "The Prime Meridian is 0 degrees longitude."),
     F("Which London area does the Prime Meridian pass through?", "Greenwich", ["Westminster", "Camden", "Soho"], "The Prime Meridian passes through Greenwich."),
     F("In which year was Greenwich chosen as the Prime Meridian?", "1884", ["1784", "1914", "1945"], "Greenwich was chosen in 1884."),
-    F("Which time standard is named after Greenwich?", "GMT", ["UTC only", "EST", "CET"], "GMT, Greenwich Mean Time, is named after it."),
-    F("Which country voted against Greenwich in 1884?", "San Domingo", ["France", "Brazil", "Germany"], "San Domingo voted against; France and Brazil abstained."),
+    F("Which time standard is named after Greenwich?", "GMT", ["UTC only", "EST", "CET"], "GMT stands for Greenwich Mean Time, a time standard named after Greenwich."),
+    F("Which country voted against Greenwich in 1884?", "San Domingo", ["France", "Brazil", "Germany"], "At the 1884 International Meridian Conference, San Domingo voted against the Greenwich meridian, and France and Brazil abstained."),
     F("Which line is opposite the Prime Meridian?", "the 180th meridian", ["the Equator", "Tropic of Cancer", "Arctic Circle"], "Opposite it lies the 180th meridian."),
   ]),
 ];

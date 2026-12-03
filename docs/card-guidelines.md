@@ -57,7 +57,7 @@ Format rules (checked by `npm run check:content`):
 
 Every sentence must name the specific person, place, work, event, or concept it teaches. Read the sentence with the topic label, picture, and **Remember** hint hidden. A reader should still know what the fact is about. Name the subject before using a pronoun such as “it,” “they,” or “its.” For example, write “The Coral Triangle has the most coral species of any region on Earth.”
 
-The main card sentence must also state the factual context carried by the **Remember** question. Include material details such as a date, place, role, relationship, or distinguishing trait when they help identify the answer. The hint should ask the player to recall information the card already taught. For example, if the hint asks which Indonesian islands are a diving destination in the Coral Triangle, the sentence should teach that the Indonesian islands of Raja Ampat are a diving destination in the Coral Triangle.
+The main card sentence must also state the factual context needed to answer the quiz question. Include material details such as a date, place, role, relationship, or distinguishing trait when they help identify the answer. **Remember** is generated from the main sentence by blanking the answer. For example, if a quiz asks which Indonesian islands are a diving destination in the Coral Triangle, the sentence should teach that the Indonesian islands of Raja Ampat are a diving destination in the Coral Triangle.
 
 Apply both rules to Daily, Archive, Unlimited, and Krillion study cards. After editing a sentence, make sure the answer still appears exactly once so the game can highlight, replace, or blank it.
 

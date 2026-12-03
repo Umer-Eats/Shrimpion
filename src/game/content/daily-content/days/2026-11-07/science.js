@@ -13,7 +13,7 @@ export default [
   ]),
   T('neanderthals', 'Neanderthals', [
     F("What kind of beings were Neanderthals?", "ancient humans", ["apes", "dinosaurs", "giants"], "Neanderthals were ancient humans."),
-    F("In which German valley were Neanderthals first identified?", "Neander Valley", ["Rhine Valley", "Black Forest", "Danube Valley"], "Neanderthals are named after the Neander Valley in Germany."),
+    F("In which German valley were Neanderthals first identified?", "Neander Valley", ["Rhine Valley", "Black Forest", "Danube Valley"], "The Neander Valley in Germany gave Neanderthals their name after remains found there were recognized as distinct from modern humans."),
     F("About when did Neanderthals die out?", "40,000 years ago", ["4,000 years ago", "1 million years ago", "400 years ago"], "Neanderthals died out about 40,000 years ago."),
     F("About how much of a non-African person's DNA is Neanderthal?", "about 2 percent", ["about 20 percent", "about 50 percent", "none"], "People outside Africa carry about 2 percent Neanderthal DNA."),
     F("Which Swedish scientist won a Nobel for sequencing Neanderthal DNA?", "Svante Pääbo", ["Lars Werner", "Carl Linnaeus", "Anders Celsius"], "Svante Pääbo won the 2022 Nobel for sequencing Neanderthal DNA."),
@@ -37,7 +37,7 @@ export default [
   ]),
   T('ocean-zones', 'Ocean Zones', [
     F("Which ocean zone gets the most sunlight?", "sunlight zone", ["midnight zone", "twilight zone", "abyss"], "The sunlight zone is the top layer of the ocean."),
-    F("Which zone is completely dark, below 1,000 meters?", "midnight zone", ["sunlight zone", "twilight zone", "tidal zone"], "The midnight zone is completely dark."),
+    F("Which zone is completely dark, below 1,000 meters?", "midnight zone", ["sunlight zone", "twilight zone", "tidal zone"], "The midnight zone begins at about 1,000 meters below the ocean surface and receives effectively no sunlight."),
     F("What do many deep-sea animals make to glow?", "bioluminescence", ["fire", "electricity", "reflection"], "Many deep-sea animals make bioluminescence."),
     F("What is the deepest point in the ocean?", "Challenger Deep", ["Puerto Rico Trench", "Java Trench", "Tonga Trench"], "The deepest point in the ocean is Challenger Deep."),
     F("In which trench is the Challenger Deep?", "Mariana Trench", ["Tonga Trench", "Kuril Trench", "Java Trench"], "The Challenger Deep is in the Mariana Trench."),
@@ -49,6 +49,6 @@ export default [
     F("Which gas did Davy test, calling it laughing gas?", "nitrous oxide", ["oxygen", "chlorine", "helium"], "Humphry Davy studied nitrous oxide, laughing gas."),
     F("Which technique did Davy use to isolate sodium and potassium?", "electrolysis", ["distillation", "filtering", "burning"], "Humphry Davy used electrolysis to isolate new elements."),
     F("Which famous scientist began as Davy's assistant?", "Michael Faraday", ["John Dalton", "James Joule", "Charles Darwin"], "Michael Faraday began as Humphry Davy's assistant."),
-    F("How many elements did Davy first isolate in 1807–08?", "about six", ["one", "twenty", "fifty"], "Davy first isolated about six elements, including sodium and calcium."),
+    F("How many elements did Davy first isolate in 1807–08?", "about six", ["one", "twenty", "fifty"], "In 1807–08, Humphry Davy first isolated about six elements, including sodium and calcium."),
   ]),
 ];

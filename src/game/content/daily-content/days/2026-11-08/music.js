@@ -7,10 +7,10 @@ export default [
     F("In which city did Strauss live?", "Vienna", ["Salzburg", "Prague", "Berlin"], "Strauss lived in Vienna."),
     F("Which Strauss operetta is about a masked ball prank?", "Die Fledermaus", ["The Merry Widow", "The Gypsy Baron", "Carmen"], "Die Fledermaus is about a masked ball prank."),
     F("Which New Year's concert plays Strauss music every year?", "Vienna Philharmonic", ["Berlin Philharmonic", "London Symphony", "BBC Proms"], "The Vienna Philharmonic plays Strauss every New Year."),
-    F("Which 1968 film used The Blue Danube for spaceships?", "2001: A Space Odyssey", ["Star Wars", "Solaris", "Alien"], "2001: A Space Odyssey used The Blue Danube."),
+    F("Which 1968 film used The Blue Danube for spaceships?", "2001: A Space Odyssey", ["Star Wars", "Solaris", "Alien"], "The 1968 film 2001: A Space Odyssey uses The Blue Danube to accompany spacecraft in flight."),
   ]),
   T('david-bowie', 'David Bowie', [
-    F("Which Bowie song is about Major Tom?", "Space Oddity", ["Starman", "Heroes", "Changes"], "Space Oddity is about Major Tom."),
+    F("Which Bowie song is about Major Tom?", "Space Oddity", ["Starman", "Heroes", "Changes"], "David Bowie’s song Space Oddity is about Major Tom."),
     F("Which Bowie alter ego had red hair and glam style?", "Ziggy Stardust", ["Aladdin Sane", "Thin White Duke", "Major Tom"], "Ziggy Stardust had red hair and glam style."),
     F("What was David Bowie's birth name?", "David Jones", ["David Smith", "David Brown", "David Bowes"], "Bowie was born David Jones."),
     F("In which city did Bowie record his Berlin trilogy?", "Berlin", ["London", "New York", "Paris"], "David Bowie recorded the trilogy in Berlin."),
@@ -23,7 +23,7 @@ export default [
     F("Which kind of music made the harmonica famous?", "blues", ["opera", "techno", "ballet"], "The blues made the harmonica famous."),
     F("Which German company made harmonicas popular?", "Hohner", ["Steinway", "Yamaha", "Bosch"], "The German company Hohner made them popular."),
     F("What do blues players call the harmonica?", "harp", ["horn", "pipe", "whistle"], "Blues players call the harmonica a harp."),
-    F("Which instrument was the first played in space, in 1965?", "harmonica", ["flute", "guitar", "violin"], "Astronaut Wally Schirra played a harmonica in space in 1965."),
+    F("Which instrument was the first played in space, in 1965?", "harmonica", ["flute", "guitar", "violin"], "Astronaut Wally Schirra played a harmonica aboard Gemini 6A in 1965, making it one of the first musical instruments played in space."),
   ]),
   T('disco', 'Disco', [
     F("In which decade was disco most popular?", "1970s", ["1950s", "1960s", "1990s"], "Disco was most popular in the 1970s."),
@@ -31,7 +31,7 @@ export default [
     F("Which brothers sang Stayin' Alive?", "Bee Gees", ["Jackson 5", "Everly Brothers", "Osmonds"], "The Bee Gees sang Stayin' Alive."),
     F("Which New York nightclub was the heart of disco?", "Studio 54", ["CBGB", "Copacabana", "Cotton Club"], "Studio 54 was the heart of disco."),
     F("Who sang I Will Survive?", "Gloria Gaynor", ["Donna Summer", "Diana Ross", "Chaka Khan"], "Gloria Gaynor sang I Will Survive."),
-    F("What was the 1979 anti-disco event at a Chicago ballpark called?", "Disco Demolition Night", ["Disco Sucks Day", "Rock Revenge", "Vinyl Bonfire"], "Records were blown up at Disco Demolition Night."),
+    F("What was the 1979 anti-disco event at a Chicago ballpark called?", "Disco Demolition Night", ["Disco Sucks Day", "Rock Revenge", "Vinyl Bonfire"], "Disco Demolition Night was a 1979 anti-disco event at a Chicago ballpark where records were blown up."),
   ]),
   T('vienna-state-opera', 'The Vienna State Opera', [
     F("In which city is the Vienna State Opera?", "Vienna", ["Salzburg", "Munich", "Prague"], "The State Opera is in Vienna."),
@@ -44,7 +44,7 @@ export default [
   T('ella-fitzgerald', 'Ella Fitzgerald', [
     F("What is Ella Fitzgerald's nickname?", "First Lady of Song", ["Queen of Soul", "Lady Day", "Empress of the Blues"], "Ella Fitzgerald is the First Lady of Song."),
     F("Which style of improvised singing was Ella famous for?", "scat", ["yodel", "opera", "rap"], "Ella was famous for scat singing."),
-    F("Where did Ella win a famous amateur contest in 1934?", "Apollo Theater", ["Cotton Club", "Carnegie Hall", "Savoy Ballroom"], "Ella won an amateur contest at the Apollo Theater."),
+    F("Where did Ella win a famous amateur contest in 1934?", "Apollo Theater", ["Cotton Club", "Carnegie Hall", "Savoy Ballroom"], "In 1934, Ella Fitzgerald won an amateur contest at the Apollo Theater in Harlem."),
     F("Which series of albums featured songs by great composers?", "Songbook series", ["Ballad series", "Swing series", "Standards series"], "Ella Fitzgerald’s Songbook series honored great composers."),
     F("In which tape brand's ads did Ella's voice shatter a glass?", "Memorex", ["TDK", "Maxell", "BASF"], "In ads for Memorex, Ella's voice shattered a glass."),
     F("How many Grammy Awards did Ella win?", "13", ["3", "8", "20"], "Ella won 13 Grammy Awards."),

@@ -18,7 +18,7 @@ export default [
     F("What does Shakespeare call a foolish person in As You Like It?", "a motley fool", ["a jester", "a dunce", "a clown"], "Jaques meets a motley fool."),
   ]),
   T('text-abbreviations', 'Text Abbreviations', [
-    F("What does the text shorthand TBH mean?", "to be honest", ["talk by home", "too bad, huh", "take a break"], "TBH stands for to be honest."),
+    F("What does the text shorthand TBH mean?", "to be honest", ["talk by home", "too bad, huh", "take a break"], "The text shorthand TBH stands for to be honest."),
     F("What does SMH mean?", "shaking my head", ["so much hate", "see my home", "small mind here"], "SMH means shaking my head."),
     F("What does ICYMI mean?", "in case you missed it", ["I can't, you might", "I see you, my idol", "in class yet?"], "ICYMI means in case you missed it."),
     F("What does AFK mean?", "away from keyboard", ["always free kick", "as far as known", "all fine, kid"], "AFK means away from keyboard."),
@@ -29,8 +29,8 @@ export default [
     F("What does calligraphy mean in Greek?", "beautiful writing", ["fast writing", "ink drawing", "art letters"], "Calligraphy means beautiful writing."),
     F("Which tool do Chinese calligraphers use?", "brush", ["quill", "pencil", "chisel"], "Chinese calligraphers use a brush."),
     F("Which Islamic calligraphy style is angular?", "Kufic", ["Naskh", "Thuluth", "Diwani"], "The angular style is Kufic."),
-    F("What is the Japanese calligraphy art called?", "shodō", ["ikebana", "origami", "kintsugi"], "Japanese calligraphy is shodō."),
-    F("Which pen tip style gives thick and thin strokes?", "broad nib", ["ballpoint", "felt tip", "rollerball"], "A broad nib gives them."),
+    F("What is the Japanese calligraphy art called?", "shodō", ["ikebana", "origami", "kintsugi"], "The Japanese calligraphy art is called shodō."),
+    F("Which pen tip style gives thick and thin strokes?", "broad nib", ["ballpoint", "felt tip", "rollerball"], "A calligraphy pen with a broad nib can produce both thick and thin strokes depending on its angle."),
     F("Which class did Steve Jobs credit for Mac fonts?", "calligraphy class", ["art class", "design class", "math class"], "Calligraphy credited a calligraphy class."),
   ]),
   T('measurement-words', 'Measurement Words', [
@@ -38,7 +38,7 @@ export default [
     F("Which horse power unit did James Watt coin?", "horsepower", ["watt", "joule", "newton"], "Watt coined horsepower."),
     F("Which unit is the width of a hand for horses?", "hand", ["span", "foot", "palm"], "Horses are measured in hands."),
     F("Which word for 1,000 comes from Greek?", "kilo", ["mega", "milli", "centi"], "Greek for thousand gave us kilo."),
-    F("Which unit is named after Celsius?", "degree Celsius", ["kelvin", "joule", "watt"], "The degree Celsius honors him."),
+    F("Which unit is named after Celsius?", "degree Celsius", ["kelvin", "joule", "watt"], "The degree Celsius is named after Swedish astronomer Anders Celsius."),
     F("Which unit of land was what an ox could plow in a day?", "acre", ["hectare", "rod", "furlong"], "An acre was a day's plowing."),
   ]),
   T('element-names', 'Element Names', [
@@ -47,7 +47,7 @@ export default [
     F("Which element is named after a planet beyond Saturn?", "uranium", ["plutonium", "neptunium", "saturnium"], "The metal uranium is named after Uranus."),
     F("Which element is named after a Swedish village?", "ytterbium", ["swedium", "nobelium", "osmium"], "Ytterby village gave ytterbium."),
     F("Which element's name means stinky?", "bromine", ["sulfur", "chlorine", "fluorine"], "The name bromine means stench in Greek."),
-    F("Which element is named after Albert Einstein?", "einsteinium", ["fermium", "bohrium", "curium"], "Element 99, einsteinium, is named after him."),
+    F("Which element is named after Albert Einstein?", "einsteinium", ["fermium", "bohrium", "curium"], "Element 99, einsteinium, was named in honor of physicist Albert Einstein."),
   ]),
   T('dog-breeds', 'Dog Breed Names', [
     F("Which dog's name means badger dog in German?", "dachshund", ["schnauzer", "poodle", "boxer"], "The dachshund means badger dog."),

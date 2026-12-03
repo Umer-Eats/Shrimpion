@@ -15,7 +15,7 @@ export default [
     F("What is writing in all capitals online seen as?", "shouting", ["whispering", "joking", "spelling"], "Writing in all caps online is seen as shouting."),
     F("What are small capital letters, used in some books, called?", "small caps", ["mini caps", "half caps", "low caps"], "Some books use small caps for style."),
     F("What is writing with capitals in the middle of words, like iPhone, called?", "camel case", ["snake case", "title case", "kebab case"], "Capitals inside words, like iPhone, are camel case."),
-    F("Which emperor's court standardized the small letters we use, around 800?", "Charlemagne", ["Augustus", "Justinian", "Alfred"], "Under Charlemagne, Carolingian minuscule shaped our small letters."),
+    F("Which emperor's court standardized the small letters we use, around 800?", "Charlemagne", ["Augustus", "Justinian", "Alfred"], "Around 800, Charlemagne’s court promoted Carolingian minuscule, a script that helped shape modern lowercase letters."),
   ]),
   T('esperanto', 'Esperanto', [
     F("What kind of language is Esperanto?", "invented language", ["dead language", "dialect", "sign language"], "Esperanto is an invented language."),
@@ -29,12 +29,12 @@ export default [
     F("Which ancient people created the Phoenician alphabet?", "Phoenicians", ["Egyptians", "Greeks", "Romans"], "The Phoenicians created their alphabet."),
     F("What did the Phoenician alphabet lack?", "vowels", ["consonants", "numbers", "punctuation"], "The Phoenician alphabet had no vowels."),
     F("Which later alphabet added vowels to the Phoenician one?", "Greek", ["Latin", "Arabic", "Hebrew"], "The Greek alphabet added vowels."),
-    F("What did the first Phoenician letter, aleph, mean?", "ox", ["house", "water", "camel"], "Aleph meant ox, and its shape was a bull's head."),
+    F("What did the first Phoenician letter, aleph, mean?", "ox", ["house", "water", "camel"], "Aleph, the first letter of the Phoenician alphabet, meant ox and had a shape resembling a bull’s head."),
     F("What did the letter beth mean?", "house", ["ox", "door", "fish"], "Beth meant house."),
     F("For which skill were the Phoenicians famous?", "sea trading", ["farming", "pyramid building", "horse riding"], "The Phoenicians were famous for sea trading."),
   ]),
   T('calques', 'Calques', [
-    F("What is a word translated piece by piece from another language called?", "calque", ["loanword", "pun", "anagram"], "A piece-by-piece translation is a calque."),
+    F("What is a word translated piece by piece from another language called?", "calque", ["loanword", "pun", "anagram"], "A word translated piece by piece from another language is called a calque."),
     F("Which English word is a calque of German Wolkenkratzer?", "skyscraper", ["cloudbuster", "tower", "highrise"], "German Wolkenkratzer, cloud-scraper, mirrors skyscraper."),
     F("Which English phrase is a calque of French marché aux puces?", "flea market", ["bug bazaar", "thrift shop", "jumble sale"], "Marché aux puces became flea market."),
     F("Which English word is a calque of German Übermensch?", "superman", ["overlord", "hero", "giant"], "German Übermensch was calqued as superman."),

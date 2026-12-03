@@ -41,7 +41,7 @@ export default [
     F("What is a tea cosy usually made of?", "fabric", ["metal", "glass", "wood"], "A tea cosy is usually made of fabric."),
     F("In which century did tea cosies become popular?", "19th century", ["15th century", "17th century", "21st century"], "Tea cosies became popular in the 19th century."),
     F("Which knitted style is common for tea cosies?", "wool", ["silk", "leather", "nylon"], "Many tea cosies are knitted from wool."),
-    F("What do tea purists say a cosy can do to tea?", "stew it", ["freeze it", "sweeten it", "clear it"], "Purists say a cosy can stew it."),
+    F("What do tea purists say a cosy can do to tea?", "stew it", ["freeze it", "sweeten it", "clear it"], "Some tea purists say keeping brewed tea too hot under a cosy can stew it."),
   ]),
   T('lotus-tea', 'Vietnamese Lotus Tea', [
     F("Which country is famous for lotus tea?", "Vietnam", ["Thailand", "Japan", "India"], "Vietnam is famous for lotus tea."),

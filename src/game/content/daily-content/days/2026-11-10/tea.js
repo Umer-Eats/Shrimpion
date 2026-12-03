@@ -48,7 +48,7 @@ export default [
     F("How do many Iranians sweeten tea?", "sugar cube in the mouth", ["honey", "syrup", "no sugar"], "Many hold a sugar cube in the mouth."),
     F("Which northern Iranian province grows tea?", "Gilan", ["Fars", "Kerman", "Isfahan"], "Gilan province grows tea."),
     F("Which sea lies near Iran's tea gardens?", "Caspian Sea", ["Persian Gulf", "Red Sea", "Arabian Sea"], "The tea gardens lie near the Caspian Sea."),
-    F("Who brought tea growing to Iran in 1900?", "Kashef al-Saltaneh", ["Reza Shah", "Nasir al-Din", "Abbas Mirza"], "Kashef al-Saltaneh brought tea growing to Iran."),
+    F("Who brought tea growing to Iran in 1900?", "Kashef al-Saltaneh", ["Reza Shah", "Nasir al-Din", "Abbas Mirza"], "Around 1900, Kashef al-Saltaneh helped establish tea cultivation in Iran."),
     F("What is the saffron rock sugar served with tea called?", "nabat", ["gaz", "sohan", "baklava"], "The saffron rock sugar served with tea is called nabat."),
   ]),
 ];

@@ -2,7 +2,7 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('bayeux-tapestry', 'The Bayeux Tapestry', [
-    F("Which 1066 event does the Bayeux Tapestry show?", "Norman Conquest", ["Black Death", "Magna Carta", "the Crusades"], "The Bayeux Tapestry shows the Norman Conquest of England."),
+    F("Which 1066 event does the Bayeux Tapestry show?", "Norman Conquest", ["Black Death", "Magna Carta", "the Crusades"], "The Bayeux Tapestry depicts events surrounding the Norman Conquest of England in 1066."),
     F("Which battle is the climax of the tapestry?", "Battle of Hastings", ["Battle of Agincourt", "Battle of Bosworth", "Battle of Waterloo"], "The climax is the Battle of Hastings."),
     F("Is the Bayeux Tapestry woven or embroidered?", "embroidered", ["woven", "painted", "printed"], "Despite its name, the Bayeux Tapestry is embroidered."),
     F("About how long is the Bayeux Tapestry?", "70 meters", ["7 meters", "20 meters", "200 meters"], "The Bayeux Tapestry is about 70 meters long."),
@@ -31,11 +31,11 @@ export default [
     F("Which Spanish fleet was defeated in her reign?", "Spanish Armada", ["Spanish Fleet", "Spanish Navy", "Grand Fleet"], "The Spanish Armada was defeated in 1588."),
     F("Who was Elizabeth I's mother?", "Anne Boleyn", ["Catherine of Aragon", "Jane Seymour", "Catherine Parr"], "Elizabeth I’s mother was Anne Boleyn."),
     F("Which famous playwright worked in her reign?", "William Shakespeare", ["Charles Dickens", "Oscar Wilde", "John Milton"], "William Shakespeare worked in her reign."),
-    F("Which royal house ended with Elizabeth I?", "Tudor", ["Stuart", "Plantagenet", "Windsor"], "The Tudor line ended with her."),
+    F("Which royal house ended with Elizabeth I?", "Tudor", ["Stuart", "Plantagenet", "Windsor"], "England’s Tudor dynasty ended with the death of Elizabeth I."),
   ]),
   T('kangaroos', 'Kangaroos', [
     F("Which country do wild kangaroos live in?", "Australia", ["New Zealand", "South Africa", "Brazil"], "Wild kangaroos live in Australia."),
-    F("What is a young kangaroo still in the pouch called?", "joey", ["kit", "cub", "calf"], "A pouch-dwelling young kangaroo is a joey."),
+    F("What is a young kangaroo still in the pouch called?", "joey", ["kit", "cub", "calf"], "A young kangaroo still in the pouch is called a joey."),
     F("Where does a joey live?", "in a pouch", ["in a nest", "in a burrow", "in a tree"], "A joey lives in a pouch."),
     F("What kind of mammal is a kangaroo?", "marsupial", ["primate", "rodent", "placental"], "Each kangaroo is a marsupial."),
     F("How do kangaroos move fast?", "hopping", ["running", "crawling", "swimming"], "Kangaroos move fast by hopping."),

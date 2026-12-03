@@ -5,7 +5,7 @@ export default [
     F("Which city was Gustav Klimt from?", "Vienna", ["Paris", "Berlin", "Prague"], "Gustav Klimt was from Vienna."),
     F("Which Klimt painting shows a couple embracing in gold?", "The Kiss", ["The Scream", "Judith", "Danaë"], "Gustav Klimt’s painting The Kiss shows a couple in gold."),
     F("Which precious material did Klimt use in his paintings?", "gold leaf", ["silver paint", "diamonds", "pearls"], "Gustav Klimt famously used gold leaf."),
-    F("Which art group did Klimt help found in 1897?", "Vienna Secession", ["Bauhaus", "Blue Rider", "Die Brücke"], "Gustav Klimt helped found the Vienna Secession."),
+    F("Which art group did Klimt help found in 1897?", "Vienna Secession", ["Bauhaus", "Blue Rider", "Die Brücke"], "Gustav Klimt helped found the Vienna Secession art group in 1897."),
     F("Whose golden portrait was the subject of the film Woman in Gold?", "Adele Bloch-Bauer", ["Emilie Flöge", "Alma Mahler", "Sonja Knips"], "Adele Bloch-Bauer's portrait is the Woman in Gold."),
     F("Which young painter did Klimt mentor?", "Egon Schiele", ["Oskar Kokoschka", "Paul Klee", "Franz Marc"], "Gustav Klimt mentored Egon Schiele."),
   ]),
@@ -28,9 +28,9 @@ export default [
   T('henry-viii', 'Henry VIII', [
     F("How many wives did Henry VIII have?", "six", ["two", "four", "eight"], "Henry VIII had six wives."),
     F("Which church did Henry VIII break from?", "Roman Catholic", ["Greek Orthodox", "Lutheran", "Baptist"], "Henry VIII broke from the Roman Catholic Church."),
-    F("Which wife's marriage did Henry want annulled first?", "Catherine of Aragon", ["Anne Boleyn", "Jane Seymour", "Anne of Cleves"], "Henry VIII wanted to annul Catherine of Aragon's marriage."),
+    F("Which wife's marriage did Henry want annulled first?", "Catherine of Aragon", ["Anne Boleyn", "Jane Seymour", "Anne of Cleves"], "Henry VIII first sought to annul his marriage to Catherine of Aragon."),
     F("Which royal house did Henry VIII belong to?", "Tudor", ["Stuart", "York", "Windsor"], "Henry VIII was a Tudor."),
-    F("Which warship of Henry's sank in 1545 and was raised in 1982?", "Mary Rose", ["Golden Hind", "Victory", "Revenge"], "The Mary Rose sank in 1545."),
+    F("Which warship of Henry's sank in 1545 and was raised in 1982?", "Mary Rose", ["Golden Hind", "Victory", "Revenge"], "Henry VIII’s warship the Mary Rose sank in 1545 and was raised from the seabed in 1982."),
     F("How does the rhyme end: divorced, beheaded, died, divorced, beheaded...?", "survived", ["remarried", "escaped", "forgiven"], "The rhyme ends with survived."),
   ]),
   T('platypuses', 'Platypuses', [

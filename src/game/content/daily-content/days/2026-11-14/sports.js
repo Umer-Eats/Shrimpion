@@ -3,10 +3,10 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('asian-games', 'The Asian Games', [
     F("How often are the Asian Games held?", "every four years", ["every year", "every two years", "every ten years"], "The Asian Games are held every four years."),
-    F("Which city hosted the first Asian Games in 1951?", "New Delhi", ["Tokyo", "Manila", "Bangkok"], "New Delhi hosted the first games."),
+    F("Which city hosted the first Asian Games in 1951?", "New Delhi", ["Tokyo", "Manila", "Bangkok"], "New Delhi hosted the first Asian Games in 1951."),
     F("Which country has won the most Asian Games medals?", "China", ["Japan", "South Korea", "India"], "China has won the most medals."),
     F("Which mind sport has been included at the Asian Games?", "chess", ["poker", "bridge only", "checkers"], "Mind sports like chess have been included."),
-    F("Which Chinese city hosted the 2022 games, held in 2023?", "Hangzhou", ["Guangzhou", "Beijing", "Shanghai"], "Hangzhou hosted them in 2023."),
+    F("Which Chinese city hosted the 2022 games, held in 2023?", "Hangzhou", ["Guangzhou", "Beijing", "Shanghai"], "The Chinese city of Hangzhou hosted the 2022 Asian Games, which were held in 2023 after a postponement."),
     F("Which video game contests became medal events in 2022?", "esports", ["drone racing", "breakdancing", "parkour"], "In 2022, esports became medal events."),
   ]),
   T('sergey-bubka', 'Sergey Bubka', [
@@ -22,7 +22,7 @@ export default [
     F("In which US state is Daytona?", "Florida", ["Texas", "California", "Georgia"], "Daytona is in Florida."),
     F("How many laps of the 2.5-mile oval make up the race?", "200", ["100", "300", "500"], "The race is 200 laps of a 2.5-mile oval."),
     F("What is the Daytona 500 nicknamed?", "Great American Race", ["Indy", "Big One", "Daytona Dash"], "The Daytona 500 is the Great American Race."),
-    F("Which driver won the Daytona 500 seven times?", "Richard Petty", ["Dale Earnhardt", "Jeff Gordon", "Jimmie Johnson"], "Richard Petty won seven times."),
+    F("Which driver won the Daytona 500 seven times?", "Richard Petty", ["Dale Earnhardt", "Jeff Gordon", "Jimmie Johnson"], "Richard Petty won the Daytona 500 seven times."),
     F("Before the speedway, where did Daytona racers race?", "on the beach", ["on ice", "in the desert", "on roads"], "Early Daytona racing was on the beach."),
   ]),
   T('biathlon', 'Biathlon', [

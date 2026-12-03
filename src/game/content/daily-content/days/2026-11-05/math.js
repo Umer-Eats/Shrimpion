@@ -8,7 +8,7 @@ export default [
     F("What is i squared?", "negative one", ["zero", "ten", "i"], "By definition, i squared equals negative one."),
     F("What is a number with a real and an imaginary part called?", "complex number", ["irrational number", "prime number", "transcendental number"], "A complex number has a real part and an imaginary part."),
     F("Who coined the term imaginary, meaning it as an insult?", "René Descartes", ["Isaac Newton", "Euler", "Gauss"], "René Descartes coined the term imaginary, meaning it dismissively."),
-    F("Which Italian first used imaginary numbers to solve cubics in 1545?", "Gerolamo Cardano", ["Niccolò Tartaglia", "Rafael Bombelli", "Fibonacci"], "Gerolamo Cardano used them in his 1545 book Ars Magna."),
+    F("Which Italian first used imaginary numbers to solve cubics in 1545?", "Gerolamo Cardano", ["Niccolò Tartaglia", "Rafael Bombelli", "Fibonacci"], "Italian mathematician Gerolamo Cardano used imaginary numbers in his discussion of cubic equations in Ars Magna in 1545."),
     F("Which letter do electrical engineers use instead, to avoid confusion with current?", "j", ["k", "z", "q"], "Engineers write j, since i already stands for electric current."),
   ]),
   T('descartes', 'René Descartes', [
@@ -17,7 +17,7 @@ export default [
     F("What nationality was Descartes?", "French", ["Dutch", "Swiss", "Italian"], "René Descartes was a French philosopher and mathematician."),
     F("Which insect on his ceiling is said to have inspired coordinates?", "a fly", ["a spider", "a bee", "a moth"], "Legend says watching a fly on the ceiling inspired his coordinates."),
     F("For which queen did Descartes move to Stockholm?", "Christina of Sweden", ["Elizabeth I", "Catherine the Great", "Anne of Austria"], "Descartes moved to Stockholm to tutor Queen Christina of Sweden."),
-    F("What early-morning duty may have hastened Descartes's death in 1650?", "5 a.m. lessons", ["night watch", "cold baths", "mass at dawn"], "Teaching the queen at 5 a.m. lessons in winter may have hastened his death."),
+    F("What early-morning duty may have hastened Descartes's death in 1650?", "5 a.m. lessons", ["night watch", "cold baths", "mass at dawn"], "Giving Sweden’s Queen Christina 5 a.m. lessons during the winter may have contributed to René Descartes’s death in 1650."),
   ]),
   T('game-theory', 'Game Theory', [
     F("What does game theory study?", "strategic decisions", ["board game history", "video games", "sports rules"], "Game theory studies strategic decisions between players."),
@@ -25,7 +25,7 @@ export default [
     F("Which mathematician, subject of A Beautiful Mind, won a Nobel for game theory?", "John Nash", ["John von Neumann", "Alan Turing", "Kurt Gödel"], "John Nash won the 1994 Nobel in economics for game theory."),
     F("What is a game where one player's gain is another's loss called?", "zero-sum", ["fixed-sum", "positive-sum", "equal-sum"], "In a zero-sum game, one player's gain is another's loss."),
     F("Which mathematician co-wrote the 1944 book founding game theory?", "John von Neumann", ["John Nash", "Claude Shannon", "Norbert Wiener"], "John von Neumann co-wrote Theory of Games and Economic Behavior in 1944."),
-    F("Which simple strategy won Robert Axelrod's 1980 tournaments?", "tit for tat", ["always cheat", "always cooperate", "random"], "The strategy tit for tat won Axelrod's computer tournaments."),
+    F("Which simple strategy won Robert Axelrod's 1980 tournaments?", "tit for tat", ["always cheat", "always cooperate", "random"], "The strategy tit for tat won both of Robert Axelrod’s computer tournaments reported in 1980."),
   ]),
   T('rhind-papyrus', 'The Rhind Papyrus', [
     F("Which ancient civilization made the Rhind Papyrus?", "Egypt", ["Babylon", "Greece", "China"], "The Rhind Papyrus comes from ancient Egypt."),

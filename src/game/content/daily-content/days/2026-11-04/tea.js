@@ -9,7 +9,7 @@ export default [
     F("Peppermint is a natural hybrid of watermint and which other mint?", "spearmint", ["catmint", "apple mint", "pennyroyal"], "Peppermint is a hybrid of watermint and spearmint."),
     F("Does peppermint tea contain caffeine?", "no caffeine", ["lots of caffeine", "a little caffeine", "as much as coffee"], "Peppermint tea has no caffeine."),
     F("What is peppermint tea traditionally drunk to help?", "digestion", ["sleep only", "hair growth", "eyesight"], "Peppermint tea is traditionally drunk to aid digestion."),
-    F("Which English town became famous for peppermint oil in the 1700s?", "Mitcham", ["Bath", "Dorking", "Cheltenham"], "Mitcham in Surrey was famous for its peppermint fields."),
+    F("Which English town became famous for peppermint oil in the 1700s?", "Mitcham", ["Bath", "Dorking", "Cheltenham"], "The English town Mitcham in Surrey was famous for its peppermint fields."),
   ]),
   T('tamaryokucha', 'Tamaryokucha', [
     F("In which country is tamaryokucha made?", "Japan", ["China", "Korea", "Taiwan"], "Tamaryokucha is a green tea from Japan."),

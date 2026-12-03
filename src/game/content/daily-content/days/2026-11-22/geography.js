@@ -14,7 +14,7 @@ export default [
     F("What do Mexicans call the Rio Grande?", "Río Bravo", ["Río Verde", "Río Negro", "Río Lerma"], "In Mexico it is the Río Bravo."),
     F("Which US state does the Rio Grande start in?", "Colorado", ["Texas", "New Mexico", "Arizona"], "The Rio Grande starts in Colorado."),
     F("Into which gulf does the Rio Grande flow?", "Gulf of Mexico", ["Gulf of California", "Persian Gulf", "Hudson Bay"], "The Rio Grande flows into the Gulf of Mexico."),
-    F("Which national park sits on a big bend of the river?", "Big Bend", ["Yosemite", "Zion", "Grand Teton"], "Big Bend National Park sits on it."),
+    F("Which national park sits on a big bend of the river?", "Big Bend", ["Yosemite", "Zion", "Grand Teton"], "Big Bend National Park in Texas sits along the pronounced bend of the Rio Grande for which it is named."),
     F("What does Rio Grande mean?", "big river", ["red river", "long river", "wild river"], "Rio Grande means big river."),
   ]),
   T('cape-town', 'Cape Town', [

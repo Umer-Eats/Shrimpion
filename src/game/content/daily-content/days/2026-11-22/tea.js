@@ -20,9 +20,9 @@ export default [
     F("Which other fruit orchards grow on Lishan?", "apples and pears", ["bananas", "mangoes", "coconuts"], "Lishan Oolong’s slopes grow apples and pears."),
   ]),
   T('wedgwood', 'Wedgwood', [
-    F("Which English potter founded Wedgwood?", "Josiah Wedgwood", ["Thomas Minton", "Josiah Spode", "John Doulton"], "Josiah Wedgwood founded it."),
+    F("Which English potter founded Wedgwood?", "Josiah Wedgwood", ["Thomas Minton", "Josiah Spode", "John Doulton"], "English potter Josiah Wedgwood founded the company that bears his surname."),
     F("Which blue stoneware with white reliefs made Wedgwood famous?", "Jasperware", ["Delftware", "Blue Willow", "Majolica"], "Wedgwood is famous for Jasperware."),
-    F("Which Russian empress ordered a 944-piece Wedgwood set?", "Catherine the Great", ["Elizabeth", "Anna", "Alexandra"], "Catherine the Great ordered the Frog Service."),
+    F("Which Russian empress ordered a 944-piece Wedgwood set?", "Catherine the Great", ["Elizabeth", "Anna", "Alexandra"], "Russian empress Catherine the Great ordered Wedgwood’s Frog Service, a set often counted as 944 pieces."),
     F("Which famous scientist was Josiah Wedgwood's grandson?", "Charles Darwin", ["Isaac Newton", "Michael Faraday", "Joseph Lister"], "Charles Darwin was his grandson."),
     F("Which anti-slavery medallion did Wedgwood make?", "Am I Not a Man", ["Free at Last", "Liberty Now", "Abolition"], "Wedgwood made the Am I Not a Man medallion."),
     F("Which Staffordshire area is called the Potteries?", "Stoke-on-Trent", ["Birmingham", "Leeds", "Bristol"], "Wedgwood worked in Stoke-on-Trent."),
@@ -37,7 +37,7 @@ export default [
   ]),
   T('bing-cha', 'Bing Cha Tea Cakes', [
     F("What shape is a bing cha tea cake?", "round disc", ["square", "ball", "triangle"], "Bing cha is a round disc."),
-    F("Which tea is most often pressed into bing cha?", "pu-erh", ["sencha", "Earl Grey", "chamomile"], "Bing Cha Tea Cakes is usually pu-erh."),
+    F("Which tea is most often pressed into bing cha?", "pu-erh", ["sencha", "Earl Grey", "chamomile"], "The round compressed tea cakes called bing cha are commonly made with pu-erh."),
     F("How much does a standard bing cha weigh?", "357 grams", ["10 grams", "100 grams", "1 kilogram"], "A standard cake is 357 grams."),
     F("How many cakes are wrapped together in a tong?", "seven", ["three", "ten", "twelve"], "A tong bundles seven cakes."),
     F("What is the paper slip inside a tea cake called?", "neifei", ["menu", "label", "receipt"], "The inner slip is the neifei."),

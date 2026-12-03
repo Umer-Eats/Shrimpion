@@ -42,7 +42,7 @@ const BOOKS = [
     ['What is the name of Don Quixote’s horse?', 'Rocinante', ['Bucephalus', 'Babieca', 'Shadowfax'], 'Don Quixote rides a bony horse named Rocinante.']],
   ['warpeace', 'War and Peace', 'Leo Tolstoy', 1869, ['awkward hero of', 'Pierre Bezukhov'], 'Russia',
     ['Which French emperor invades Russia in War and Peace?', 'Napoleon', ['Louis XIV', 'Charlemagne', 'Louis XVI'], 'In War and Peace, Napoleon invades Russia.'],
-    ['Which battle of 1812 is a centerpiece of War and Peace?', 'Borodino', ['Waterloo', 'Leipzig', 'Trafalgar'], 'The Battle of Borodino is a centerpiece of War and Peace.']],
+    ['Which battle of 1812 is a centerpiece of War and Peace?', 'Borodino', ['Waterloo', 'Leipzig', 'Trafalgar'], 'The 1812 Battle of Borodino is a centerpiece of Leo Tolstoy’s War and Peace.']],
   ['crime', 'Crime and Punishment', 'Fyodor Dostoevsky', 1866, ['troubled student at the heart of', 'Raskolnikov'], 'Russia',
     ['In which city is Crime and Punishment set?', 'Saint Petersburg', ['Moscow', 'Kyiv', 'Novgorod'], 'Crime and Punishment is set in Saint Petersburg.'],
     ['What weapon does Raskolnikov use in Crime and Punishment?', 'an axe', ['a knife', 'a pistol', 'a rope'], 'In Crime and Punishment, Raskolnikov kills with an axe.']],

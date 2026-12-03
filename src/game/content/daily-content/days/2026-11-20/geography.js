@@ -6,7 +6,7 @@ export default [
     F("What does Pamukkale mean?", "cotton castle", ["white hill", "hot spring", "salt city"], "Pamukkale’s name means cotton castle."),
     F("What are its white terraces made of?", "travertine", ["salt", "snow", "marble"], "The terraces are travertine."),
     F("What flows over the terraces?", "hot springs", ["melted snow", "seawater", "lava"], "Warm water from hot springs flows over."),
-    F("Which ancient city sits above Pamukkale?", "Hierapolis", ["Ephesus", "Troy", "Pergamon"], "Hierapolis sits above it."),
+    F("Which ancient city sits above Pamukkale?", "Hierapolis", ["Ephesus", "Troy", "Pergamon"], "The ancient city of Hierapolis sits above the travertine terraces at Pamukkale in Türkiye."),
     F("Which queen is said to have bathed in a pool there?", "Cleopatra", ["Nefertiti", "Helen", "Dido"], "A pool is named for Cleopatra."),
   ]),
   T('dnieper', 'The Dnieper', [
@@ -19,9 +19,9 @@ export default [
   ]),
   T('buenos-aires', 'Buenos Aires', [
     F("Which country is Buenos Aires the capital of?", "Argentina", ["Uruguay", "Chile", "Paraguay"], "Buenos Aires is Argentina's capital."),
-    F("What does Buenos Aires mean?", "good airs", ["blue skies", "fine winds", "kind people"], "The name means good airs."),
-    F("Which wide river estuary does the city sit on?", "Río de la Plata", ["Amazon", "Orinoco", "Paraná only"], "Buenos Aires sits on the Río de la Plata."),
-    F("What are people from Buenos Aires called?", "porteños", ["gauchos", "limeños", "cariocas"], "Locals are called porteños."),
+    F("What does Buenos Aires mean?", "good airs", ["blue skies", "fine winds", "kind people"], "Buenos Aires means good airs."),
+    F("Which wide river estuary does the city sit on?", "Río de la Plata", ["Amazon", "Orinoco", "Paraná only"], "Buenos Aires sits on the Río de la Plata, a wide river estuary on the Atlantic coast."),
+    F("What are people from Buenos Aires called?", "porteños", ["gauchos", "limeños", "cariocas"], "People from Buenos Aires are called porteños, a word linked to the city’s port."),
     F("Which colorful neighborhood has painted tin houses?", "La Boca", ["Palermo", "Recoleta", "San Telmo"], "La Boca has painted houses."),
     F("Which avenue is among the widest in the world?", "9 de Julio", ["Corrientes", "Santa Fe", "Rivadavia"], "Avenida 9 de Julio is very wide."),
   ]),
@@ -31,7 +31,7 @@ export default [
     F("What is the cloud over the mountain called?", "tablecloth", ["blanket", "veil", "napkin"], "The cloud over the Table Mountain is called tablecloth."),
     F("Which plant kingdom grows on and around it?", "fynbos", ["rainforest", "tundra", "savanna"], "Table Mountain is rich in fynbos plants."),
     F("Which small furry animal lives on its slopes?", "rock hyrax", ["meerkat", "rabbit", "squirrel"], "The small, furry rock hyrax lives on the slopes of Table Mountain."),
-    F("Which cableway carries visitors to the top?", "rotating cable car", ["funicular", "chairlift", "train"], "A rotating cable car carries them."),
+    F("Which cableway carries visitors to the top?", "rotating cable car", ["funicular", "chairlift", "train"], "A rotating cable car carries visitors to the top of Table Mountain in Cape Town."),
   ]),
   T('canary-islands', 'The Canary Islands', [
     F("Which country do the Canary Islands belong to?", "Spain", ["Portugal", "Morocco", "France"], "The Canaries belong to Spain."),
@@ -45,7 +45,7 @@ export default [
     F("What kind of current is the Gulf Stream?", "warm ocean current", ["cold river", "wind", "tide"], "The Gulf Stream is a warm ocean current."),
     F("Which gulf does the Gulf Stream start near?", "Gulf of Mexico", ["Persian Gulf", "Gulf of Aden", "Gulf of Guinea"], "The Gulf Stream starts near the Gulf of Mexico."),
     F("Which continent does it help keep mild?", "Europe", ["Africa", "Asia", "Australia"], "The Gulf Stream keeps Europe milder."),
-    F("Which American mapped the Gulf Stream in 1770?", "Benjamin Franklin", ["Thomas Jefferson", "George Washington", "John Adams"], "Benjamin Franklin mapped it."),
+    F("Which American mapped the Gulf Stream in 1770?", "Benjamin Franklin", ["Thomas Jefferson", "George Washington", "John Adams"], "American Benjamin Franklin worked with Timothy Folger on a chart of the Gulf Stream published around 1770."),
     F("Why did Franklin map it?", "to speed up mail ships", ["for fishing", "for war", "for fun"], "Benjamin Franklin wanted to speed up mail ships."),
     F("Which palm-growing Scottish garden owes its warmth to the current?", "Inverewe", ["Kew", "Eden", "Wisley"], "Inverewe Garden grows exotic plants."),
   ]),
@@ -54,7 +54,7 @@ export default [
     F("Which country has the most islands?", "Sweden", ["Indonesia", "Philippines", "Japan"], "Sweden has the most islands."),
     F("Which is the largest archipelago country?", "Indonesia", ["Japan", "Philippines", "UK"], "The largest is Indonesia."),
     F("Which sea was first called the archipelago?", "Aegean Sea", ["Baltic Sea", "North Sea", "Red Sea"], "The word first meant the Aegean Sea."),
-    F("Which Ecuadorian islands inspired Darwin?", "Galápagos", ["Azores", "Canaries", "Falklands"], "The Galápagos inspired him."),
+    F("Which Ecuadorian islands inspired Darwin?", "Galápagos", ["Azores", "Canaries", "Falklands"], "The Ecuadorian islands of the Galápagos helped shape Charles Darwin’s thinking about evolution."),
     F("Which country is made of over 7,000 islands?", "Philippines", ["Fiji", "Malta", "Cuba"], "The Philippines has over 7,000 islands."),
   ]),
 ];

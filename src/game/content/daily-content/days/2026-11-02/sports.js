@@ -26,7 +26,7 @@ export default [
     F("What was the brutal combat sport mixing boxing and wrestling called?", "pankration", ["pygmachia", "pale", "agon"], "The pankration mixed boxing and wrestling, with only biting and eye-gouging banned."),
   ]),
   T('formula-one', 'Formula One', [
-    F("Which Italian team is the oldest and most successful in Formula One?", "Ferrari", ["Lamborghini", "Maserati", "Alfa Romeo"], "Ferrari has raced in every Formula One season since the first in 1950."),
+    F("Which Italian team is the oldest and most successful in Formula One?", "Ferrari", ["Lamborghini", "Maserati", "Alfa Romeo"], "The Italian team Ferrari has raced in every Formula One season since the first in 1950."),
     F("Which tiny country hosts a famous street race on its harbor?", "Monaco", ["Andorra", "Liechtenstein", "San Marino"], "The Monaco Grand Prix winds through the streets around the harbor."),
     F("What does a waved checkered flag mean?", "end of the race", ["start of the race", "danger ahead", "pit stop"], "A waved checkered flag signals the end of the race."),
     F("Which German driver won five straight titles with Ferrari from 2000 to 2004?", "Michael Schumacher", ["Sebastian Vettel", "Nico Rosberg", "Niki Lauda"], "Michael Schumacher won five straight titles with Ferrari from 2000 to 2004."),
@@ -39,7 +39,7 @@ export default [
     F("How old was Pelé when he won his first World Cup in 1958?", "17", ["16", "19", "21"], "Pelé was just 17 when he won his first World Cup in 1958."),
     F("Which Brazilian club did Pelé play for for most of his career?", "Santos", ["Flamengo", "Corinthians", "Palmeiras"], "Pelé spent nearly two decades at the Brazilian club Santos."),
     F("For which New York club did Pelé play in the 1970s?", "New York Cosmos", ["New York Red Bulls", "New York Stars", "Brooklyn Kings"], "Pelé helped popularize soccer in the US with the New York Cosmos."),
-    F("What was Pelé's real first name?", "Edson", ["Ronaldo", "Arthur", "Carlos"], "Pelé was born Edson Arantes do Nascimento and was named after Thomas Edison."),
+    F("What was Pelé's real first name?", "Edson", ["Ronaldo", "Arthur", "Carlos"], "Pelé’s full birth name was Edson Arantes do Nascimento, and his first name was chosen in honor of Thomas Edison."),
   ]),
   T('swimming', 'Competitive Swimming', [
     F("Which is usually the fastest swimming stroke?", "freestyle", ["butterfly", "backstroke", "breaststroke"], "Swimmers almost always choose front crawl in freestyle races, the fastest stroke."),

@@ -3,15 +3,15 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('greek-roots', 'Words from Greek Roots', [
     F("What does the Greek root tele mean, as in telephone?", "far", ["near", "sound", "small"], "The root tele means far."),
-    F("What does the Greek root bio mean?", "life", ["book", "body", "light"], "The root bio means life."),
-    F("What does the Greek root graph mean?", "write", ["see", "hear", "count"], "The root graph means write."),
+    F("What does the Greek root bio mean?", "life", ["book", "body", "light"], "The Greek root bio means life."),
+    F("What does the Greek root graph mean?", "write", ["see", "hear", "count"], "The Greek root graph means write."),
     F("What does the Greek root chrono mean, as in chronology?", "time", ["color", "earth", "order"], "The root chrono means time."),
-    F("What does the Greek root phobia mean?", "fear", ["love", "study", "sickness"], "The root phobia means fear."),
+    F("What does the Greek root phobia mean?", "fear", ["love", "study", "sickness"], "The Greek root phobia means fear."),
     F("What does the Greek root hippo mean, as in hippopotamus?", "horse", ["river", "big", "fat"], "The root hippo means horse, so the hippopotamus is the river one."),
   ]),
   T('rhetoric', 'Rhetoric', [
     F("What is rhetoric the art of?", "persuasion", ["painting", "counting", "cooking"], "Rhetoric is the art of persuasion."),
-    F("Which Greek philosopher wrote a famous book on rhetoric?", "Aristotle", ["Socrates", "Homer", "Pythagoras"], "Aristotle wrote a famous book on it."),
+    F("Which Greek philosopher wrote a famous book on rhetoric?", "Aristotle", ["Socrates", "Homer", "Pythagoras"], "Greek philosopher Aristotle wrote the influential treatise Rhetoric."),
     F("What is an appeal to emotion called?", "pathos", ["logos", "ethos", "kairos"], "An appeal to emotion is pathos."),
     F("What is an appeal to logic called?", "logos", ["pathos", "ethos", "mythos"], "An appeal to logic is logos."),
     F("What is an appeal to the speaker's character called?", "ethos", ["pathos", "logos", "chaos"], "An appeal to the speaker's character is called ethos."),
@@ -31,7 +31,7 @@ export default [
     F("Which sounds changed in the shift?", "long vowels", ["consonants", "short vowels", "tones"], "The long vowels changed."),
     F("How did Chaucer's word mouse sound?", "like moose", ["like mice", "like mass", "like moss"], "Chaucer's mouse sounded like moose."),
     F("Why is English spelling odd for vowels?", "spelling froze first", ["typos", "French rule", "printing errors"], "English spelling froze first, then sounds moved."),
-    F("Which Danish linguist named the Great Vowel Shift?", "Otto Jespersen", ["Rasmus Rask", "Ferdinand de Saussure", "Noam Chomsky"], "Otto Jespersen named it."),
+    F("Which Danish linguist named the Great Vowel Shift?", "Otto Jespersen", ["Rasmus Rask", "Ferdinand de Saussure", "Noam Chomsky"], "Danish linguist Otto Jespersen named the Great Vowel Shift, a major change in English pronunciation."),
   ]),
   T('doublets', 'Doublets', [
     F("What are two words from the same root by different paths called?", "doublets", ["twins", "synonyms", "anagrams"], "Such pairs are doublets."),
@@ -51,7 +51,7 @@ export default [
   ]),
   T('computer-words', 'Computer Words', [
     F("What is a computer error often called after an insect?", "bug", ["moth", "beetle", "fly"], "A computer error is called a bug."),
-    F("Which pioneer found a real moth in a computer in 1947?", "Grace Hopper", ["Ada Lovelace", "Alan Turing", "Bill Gates"], "Grace Hopper's team found a moth."),
+    F("Which pioneer found a real moth in a computer in 1947?", "Grace Hopper", ["Ada Lovelace", "Alan Turing", "Bill Gates"], "In 1947, Grace Hopper’s colleagues found a moth in a relay of the Harvard Mark II computer."),
     F("What does the term byte mean?", "8 bits", ["2 bits", "16 bits", "100 bits"], "A byte is 8 bits."),
     F("What does Wi-Fi refer to?", "wireless networking", ["wide fiber", "wired files", "web filters"], "Wi-Fi refers to wireless networking."),
     F("What was spam named after?", "a Monty Python sketch", ["a disease", "a robot", "a company"], "Spam was named after a Monty Python sketch."),

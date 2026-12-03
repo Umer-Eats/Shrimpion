@@ -39,7 +39,7 @@ export default [
     F("Which novel is often called the first Gothic novel?", "The Castle of Otranto", ["Dracula", "Frankenstein", "Rebecca"], "The Castle of Otranto is often called the first."),
     F("Which Irish author wrote Dracula in 1897?", "Bram Stoker", ["Mary Shelley", "Edgar Allan Poe", "Robert Louis Stevenson"], "Bram Stoker wrote Dracula in 1897."),
     F("Which settings are typical of Gothic fiction?", "castles and ruins", ["beaches", "offices", "spaceships"], "Gothic tales favor castles and ruins."),
-    F("Which Ann Radcliffe novel is a Gothic classic?", "The Mysteries of Udolpho", ["Emma", "Evelina", "Pamela"], "The Mysteries of Udolpho is a classic."),
+    F("Which Ann Radcliffe novel is a Gothic classic?", "The Mysteries of Udolpho", ["Emma", "Evelina", "Pamela"], "The Ann Radcliffe novel The Mysteries of Udolpho is a classic."),
     F("Which Jane Austen novel spoofs Gothic fiction?", "Northanger Abbey", ["Persuasion", "Emma", "Mansfield Park"], "Northanger Abbey spoofs Gothic fiction."),
     F("Which American wrote The Fall of the House of Usher?", "Edgar Allan Poe", ["Washington Irving", "Nathaniel Hawthorne", "H. P. Lovecraft"], "Edgar Allan Poe wrote The Fall of the House of Usher."),
   ]),

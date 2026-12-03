@@ -6,7 +6,7 @@ export default [
   T('ginseng-tea', 'Ginseng Tea', [
     F("Which part of the ginseng plant is used for tea?", "the root", ["the leaf", "the flower", "the seed"], "Ginseng tea uses the root."),
     F("Which country is most famous for ginseng?", "Korea", ["Brazil", "Egypt", "Italy"], "Korea is most famous for ginseng."),
-    F("What does ginseng's name roughly mean?", "person root", ["gold root", "life leaf", "red stem"], "Ginseng means person root, for its shape."),
+    F("What does ginseng's name roughly mean?", "person root", ["gold root", "life leaf", "red stem"], "Ginseng's name roughly means person root, for its shape."),
     F("What is steamed and dried ginseng called?", "red ginseng", ["white ginseng", "blue ginseng", "black tea"], "Steamed, dried ginseng is red ginseng."),
     F("Which North American state grows much ginseng?", "Wisconsin", ["Florida", "Arizona", "Texas"], "Wisconsin grows much ginseng."),
     F("What flavor does ginseng tea have?", "earthy and bitter", ["sweet and fruity", "sour", "salty"], "Ginseng tea tastes earthy and bitter."),
@@ -39,7 +39,7 @@ export default [
     F("What is a chasen used for?", "whisking matcha", ["stirring soup", "brushing hair", "painting"], "A chasen is used for whisking matcha."),
     F("What is a chasen made from?", "bamboo", ["metal", "plastic", "wood"], "A chasen is made from one piece of bamboo."),
     F("Which country uses the chasen in its tea ceremony?", "Japan", ["China", "India", "Korea"], "Japan uses the chasen in its tea ceremony."),
-    F("Which Japanese town is famous for making chasen?", "Takayama", ["Kyoto", "Osaka", "Nara"], "Takayama in Nara is famous for chasen."),
+    F("Which Japanese town is famous for making chasen?", "Takayama", ["Kyoto", "Osaka", "Nara"], "The Japanese town Takayama in Nara is famous for chasen."),
     F("About how many tines does a common chasen have?", "80 to 100", ["5", "20", "500"], "A common chasen has 80 to 100 tines."),
     F("In what motion is matcha whisked?", "a W or M shape", ["a circle", "a straight line", "a figure 8"], "Matcha is whisked in a W or M shape."),
   ]),

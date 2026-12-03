@@ -36,7 +36,7 @@ export default [
   T('simone-biles', 'Simone Biles', [
     F("Which sport does Simone Biles compete in?", "gymnastics", ["diving", "figure skating", "track"], "Simone Biles is a star of gymnastics."),
     F("Which country does Biles represent?", "United States", ["Canada", "Russia", "China"], "Simone Biles represents the United States."),
-    F("What do gymnasts call skills named after Biles?", "the Biles", ["the Simone", "the Twister", "the American"], "Several skills are named the Biles after her."),
+    F("What do gymnasts call skills named after Biles?", "the Biles", ["the Simone", "the Twister", "the American"], "Gymnastics skills that Simone Biles first performed in international competition include several named the Biles."),
     F("At which 2016 Olympics did Biles win four golds?", "Rio de Janeiro", ["London", "Tokyo", "Beijing"], "Biles won four golds at the 2016 Rio de Janeiro Olympics."),
     F("What term did Biles use for losing her sense of position in the air in 2021?", "the twisties", ["the spins", "the jitters", "the drops"], "At the Tokyo Olympics in 2021, Simone Biles withdrew from events after getting the twisties and losing her sense of position in the air."),
     F("How tall is Biles?", "about 142 cm", ["about 160 cm", "about 175 cm", "about 130 cm"], "Biles stands about 142 cm tall, or 4 feet 8 inches."),

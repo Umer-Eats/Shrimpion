@@ -10,7 +10,7 @@ export default [
     F("Where was Chopin's heart secretly taken after his death?", "Warsaw", ["Paris", "Kraków", "Vienna"], "Chopin's heart was smuggled to Warsaw and placed in a church pillar."),
   ]),
   T('led-zeppelin', 'Led Zeppelin', [
-    F("Which Led Zeppelin song is about a lady buying a staircase?", "Stairway to Heaven", ["Kashmir", "Whole Lotta Love", "Black Dog"], "Stairway to Heaven tells of a lady buying a stairway to heaven."),
+    F("Which Led Zeppelin song is about a lady buying a staircase?", "Stairway to Heaven", ["Kashmir", "Whole Lotta Love", "Black Dog"], "The Led Zeppelin song Stairway to Heaven tells of a lady buying a stairway to heaven."),
     F("Who was Led Zeppelin's lead singer?", "Robert Plant", ["Ozzy Osbourne", "Roger Daltrey", "Ian Gillan"], "Robert Plant was Led Zeppelin's lead singer."),
     F("Which guitarist founded Led Zeppelin?", "Jimmy Page", ["Jeff Beck", "Eric Clapton", "Ritchie Blackmore"], "Jimmy Page founded Led Zeppelin."),
     F("Which drummer's death in 1980 ended the band?", "John Bonham", ["Keith Moon", "Ginger Baker", "Bill Ward"], "The band broke up after drummer John Bonham died in 1980."),
@@ -55,6 +55,6 @@ export default [
     F("What does LP stand for?", "long-playing", ["low pitch", "large platter", "loud play"], "LP stands for long-playing."),
     F("At what speed do 7-inch singles spin?", "45", ["33⅓", "78", "120"], "Seven-inch singles spin at 45 rpm."),
     F("Which company introduced the LP in 1948?", "Columbia", ["RCA Victor", "Decca", "EMI"], "Columbia introduced the LP in 1948."),
-    F("Which material were 78 rpm records mostly made of?", "shellac", ["vinyl", "rubber", "wax"], "Old 78s were made of brittle shellac, a resin from insects."),
+    F("Which material were 78 rpm records mostly made of?", "shellac", ["vinyl", "rubber", "wax"], "Older 78-rpm records were mostly made of shellac, a brittle resin produced by insects."),
   ]),
 ];

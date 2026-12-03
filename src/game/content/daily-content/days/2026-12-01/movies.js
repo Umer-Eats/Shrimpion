@@ -11,7 +11,7 @@ export default [
   ]),
   T('david-lynch', 'David Lynch', [
     F("Which TV series did David Lynch co-create?", "Twin Peaks", ["The X-Files", "Lost", "Fargo"], "David Lynch co-created Twin Peaks."),
-    F("Which 1984 desert-planet epic did Lynch direct?", "Dune", ["Avatar", "Tron", "Krull"], "David Lynch's Dune flopped but gained a cult."),
+    F("Which 1984 desert-planet epic did Lynch direct?", "Dune", ["Avatar", "Tron", "Krull"], "David Lynch directed the 1984 desert-planet epic Dune, which gained a cult following after disappointing at the box office."),
     F("Which film is set in a mysterious Los Angeles road?", "Mulholland Drive", ["Sunset Boulevard", "Lost Highway", "Chinatown"], "That is Mulholland Drive."),
     F("Which Lynch film is about John Merrick?", "The Elephant Man", ["Eraserhead", "Blue Velvet", "Dune"], "David Lynch is The Elephant Man."),
     F("Which drink does Agent Cooper love?", "coffee", ["tea", "milk", "soda"], "Cooper loves damn fine coffee."),
@@ -19,7 +19,7 @@ export default [
   ]),
   T('bette-davis', 'Bette Davis', [
     F("Which film says Fasten your seatbelts?", "All About Eve", ["Jezebel", "Now, Voyager", "Dark Victory"], "That line is from All About Eve."),
-    F("Which 1981 Kim Carnes hit named the star?", "Bette Davis Eyes", ["Pretty Woman", "Lady in Red", "Brown Eyed Girl"], "Davis loved Bette Davis Eyes and thanked Carnes."),
+    F("Which 1981 Kim Carnes hit named the star?", "Bette Davis Eyes", ["Pretty Woman", "Lady in Red", "Brown Eyed Girl"], "Kim Carnes’s 1981 hit Bette Davis Eyes named the film star, who thanked Carnes for the song."),
     F("Who was Bette Davis's famous rival?", "Joan Crawford", ["Katharine Hepburn", "Greta Garbo", "Vivien Leigh"], "Bette Davis’ rival was Joan Crawford."),
     F("Which film paired Davis and Crawford as sisters?", "Baby Jane", ["Hush Hush", "Sisters", "Grey Gardens"], "Bette Davis and Joan Crawford starred in What Ever Happened to Baby Jane?"),
     F("How many Best Actress Oscars did Davis win?", "two", ["one", "three", "four"], "Bette Davis won two."),
@@ -42,16 +42,16 @@ export default [
     F("What does Jack call Santa?", "Sandy Claws", ["Father Frost", "Saint Nick", "Mr. Claus"], "Jack calls him Sandy Claws."),
   ]),
   T('rashomon', 'Rashomon', [
-    F("Who directed Rashomon?", "Akira Kurosawa", ["Yasujiro Ozu", "Kenji Mizoguchi", "Hayao Miyazaki"], "Akira Kurosawa directed it."),
+    F("Who directed Rashomon?", "Akira Kurosawa", ["Yasujiro Ozu", "Kenji Mizoguchi", "Hayao Miyazaki"], "Akira Kurosawa directed Rashomon."),
     F("What makes Rashomon's story unusual?", "conflicting accounts", ["no dialogue", "it's in reverse", "one shot"], "Rashomon tells conflicting accounts."),
     F("What is the Rashomon effect?", "clashing memories", ["film flicker", "time loops", "lens flares"], "The Rashomon names clashing memories of one event."),
-    F("Which actor plays the bandit?", "Toshiro Mifune", ["Takashi Shimura", "Tatsuya Nakadai", "Ken Watanabe"], "Toshiro Mifune plays him."),
-    F("Which festival prize did Rashomon win in 1951?", "Golden Lion", ["Palme d'Or", "Golden Bear", "Oscar only"], "Rashomon won the Golden Lion."),
+    F("Which actor plays the bandit?", "Toshiro Mifune", ["Takashi Shimura", "Tatsuya Nakadai", "Ken Watanabe"], "Toshiro Mifune plays the bandit Tajōmaru in Akira Kurosawa’s Rashomon."),
+    F("Which festival prize did Rashomon win in 1951?", "Golden Lion", ["Palme d'Or", "Golden Bear", "Oscar only"], "In 1951, Rashomon won the Golden Lion."),
     F("Where do the storytellers shelter from rain?", "a city gate", ["a temple", "a cave", "a teahouse"], "The storytellers in Rashomon shelter under a city gate."),
   ]),
   T('aspect-ratio', 'The Academy Ratio and Widescreen', [
     F("What is the classic Academy ratio?", "1.37:1", ["16:9", "2.39:1", "4:3 only"], "The Academy ratio is 1.37:1."),
-    F("Which widescreen format did Fox launch in 1953?", "CinemaScope", ["Cinerama", "VistaVision", "IMAX"], "Fox launched CinemaScope."),
+    F("Which widescreen format did Fox launch in 1953?", "CinemaScope", ["Cinerama", "VistaVision", "IMAX"], "20th Century Fox introduced the widescreen film format CinemaScope in 1953."),
     F("Why did studios push widescreen in the 1950s?", "to beat television", ["cheaper film", "new laws", "bigger stars"], "In the 1950s, studios promoted widescreen films to beat television by offering a bigger picture."),
     F("Which three-projector format curved around the audience?", "Cinerama", ["CinemaScope", "Todd-AO", "IMAX"], "Cinerama used three projectors."),
     F("Which shape is HDTV?", "16:9", ["4:3", "1:1", "2:1"], "HDTV is 16:9."),

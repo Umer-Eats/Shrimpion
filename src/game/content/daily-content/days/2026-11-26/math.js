@@ -4,9 +4,9 @@ export default [
   T('correlation', 'Correlation and Causation', [
     F("What does correlation not imply?", "causation", ["coincidence", "chance", "error"], "Correlation does not imply causation."),
     F("Which summer pair famously correlates without one causing the other?", "ice cream and drownings", ["rain and umbrellas", "snow and skiing", "sun and tans"], "Sales and deaths, ice cream and drownings, both rise in summer."),
-    F("What is the hidden cause behind a false link called?", "confounding variable", ["null value", "outlier", "median"], "Correlation and Causation is a confounding variable."),
+    F("What is the hidden cause behind a false link called?", "confounding variable", ["null value", "outlier", "median"], "A confounding variable can produce an apparent link between two things without either directly causing the other."),
     F("What range does a correlation coefficient take?", "-1 to 1", ["0 to 100", "0 to 1", "-10 to 10"], "Correlation and Causation runs from -1 to 1."),
-    F("Which website charts silly correlations?", "Spurious Correlations", ["False Links", "Fake Stats", "Odd Data"], "Spurious Correlations charts them."),
+    F("Which website charts silly correlations?", "Spurious Correlations", ["False Links", "Fake Stats", "Odd Data"], "The website Spurious Correlations charts amusing statistical relationships that do not imply a causal link."),
     F("Which statistician developed the correlation coefficient?", "Karl Pearson", ["Ronald Fisher", "Francis Galton", "Florence Nightingale"], "Karl Pearson developed the correlation coefficient."),
   ]),
   T('tartaglia', 'Niccolò Tartaglia', [
@@ -15,15 +15,15 @@ export default [
     F("Why did Tartaglia stammer?", "a sword wound", ["a fever", "a fall", "birth"], "Niccolò Tartaglia stammered from a sword wound."),
     F("Which equations did Tartaglia solve?", "cubic", ["quadratic", "linear", "quartic"], "Niccolò Tartaglia solved cubic equations."),
     F("Who published Tartaglia's method, breaking a promise?", "Gerolamo Cardano", ["Galileo", "Fibonacci", "Bombelli"], "Gerolamo Cardano published Niccolò Tartaglia's method, breaking a promise."),
-    F("Which number triangle is called Tartaglia's triangle in Italy?", "Pascal's triangle", ["Sierpinski triangle", "Penrose triangle", "Reuleaux triangle"], "Italians name Pascal's triangle after him."),
+    F("Which number triangle is called Tartaglia's triangle in Italy?", "Pascal's triangle", ["Sierpinski triangle", "Penrose triangle", "Reuleaux triangle"], "In Italy, the number pattern known as Pascal's triangle is often called Tartaglia’s triangle."),
   ]),
   T('mandelbrot', 'Benoit Mandelbrot', [
     F("Which word did Benoit Mandelbrot coin?", "fractal", ["algorithm", "topology", "chaos"], "Mandelbrot coined fractal."),
-    F("Which famous fractal is named after him?", "Mandelbrot set", ["Julia set", "Koch snowflake", "Cantor set"], "The Benoit Mandelbrot set is named for him."),
+    F("Which famous fractal is named after him?", "Mandelbrot set", ["Julia set", "Koch snowflake", "Cantor set"], "The Mandelbrot set is a fractal named after mathematician Benoit Mandelbrot."),
     F("Which company did Mandelbrot work for?", "IBM", ["Apple", "Bell Labs", "Xerox"], "Benoit Mandelbrot worked for IBM."),
-    F("Which question about a coastline did Mandelbrot ask?", "How long is it?", ["How old is it?", "How deep is it?", "How wide is it?"], "Benoit Mandelbrot asked How long is it?"),
+    F("Which question about a coastline did Mandelbrot ask?", "How long is it?", ["How old is it?", "How deep is it?", "How wide is it?"], "Benoit Mandelbrot illustrated the coastline paradox by asking about a coastline, “How long is it?”"),
     F("What is a fractal's key property?", "self-similarity", ["symmetry only", "straight edges", "fixed size"], "A fractal shows self-similarity."),
-    F("Which vegetable shows fractal spirals?", "Romanesco broccoli", ["carrot", "potato", "onion"], "Romanesco broccoli shows them."),
+    F("Which vegetable shows fractal spirals?", "Romanesco broccoli", ["carrot", "potato", "onion"], "The pointed florets of Romanesco broccoli form repeating spiral patterns that resemble fractals."),
   ]),
   T('banach-tarski', 'The Banach-Tarski Paradox', [
     F("What does Banach-Tarski say you can make from one ball?", "two identical balls", ["a cube", "nothing", "a ring"], "You can make two identical balls."),
@@ -35,7 +35,7 @@ export default [
   ]),
   T('pocket-calculator', 'The Pocket Calculator', [
     F("Which company made the first handheld calculator prototype?", "Texas Instruments", ["Casio", "HP", "Sharp"], "Texas Instruments made the first handheld calculator prototype."),
-    F("What upside-down calculator word is 07734?", "hello", ["help", "hole", "shell"], "Upside down it reads hello."),
+    F("What upside-down calculator word is 07734?", "hello", ["help", "hole", "shell"], "On a seven-segment calculator display, 07734 reads hello when turned upside down."),
     F("What powered many 1980s calculators with light?", "solar cells", ["batteries only", "cranks", "springs"], "Many ran on solar cells."),
     F("Which Japanese company made cheap calculators famous?", "Casio", ["Sony", "Nintendo", "Canon"], "Casio made them famous."),
     F("Which ancient tool is an early calculator?", "abacus", ["sundial", "astrolabe", "compass"], "The abacus is an early calculator."),
@@ -53,8 +53,8 @@ export default [
     F("Which country do tangrams come from?", "China", ["Japan", "India", "Korea"], "Tangrams come from China."),
     F("How many pieces are in a tangram?", "seven", ["five", "six", "nine"], "A tangram has seven pieces."),
     F("How many tangram pieces are triangles?", "five", ["three", "four", "six"], "Of the seven pieces, five are triangles."),
-    F("Which piece is the only one that must be flipped for some shapes?", "parallelogram", ["square", "large triangle", "small triangle"], "The parallelogram must sometimes be flipped."),
+    F("Which piece is the only one that must be flipped for some shapes?", "parallelogram", ["square", "large triangle", "small triangle"], "The parallelogram is the only tangram piece that may have to be flipped over to make certain figures."),
     F("What is the Chinese name for tangrams?", "seven boards of skill", ["magic squares", "dragon puzzle", "jade tiles"], "Tangrams are the seven boards of skill."),
-    F("Which emperor-era craze swept Europe in 1817?", "tangram craze", ["chess craze", "sudoku craze", "domino craze"], "The tangram craze swept Europe."),
+    F("Which emperor-era craze swept Europe in 1817?", "tangram craze", ["chess craze", "sudoku craze", "domino craze"], "The tangram craze reached Europe in 1817, when books of the Chinese shape puzzles began circulating widely."),
   ]),
 ];

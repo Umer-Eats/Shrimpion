@@ -30,7 +30,7 @@ export default [
     F("Which Paris prison was stormed on July 14, 1789?", "the Bastille", ["the Conciergerie", "the Louvre", "the Temple"], "Crowds stormed the Bastille on July 14, 1789."),
     F("Which king was executed in 1793?", "Louis XVI", ["Louis XIV", "Louis XV", "Charles X"], "King Louis XVI was executed in 1793."),
     F("Which device was used for executions during the Revolution?", "guillotine", ["gallows", "firing squad", "axe"], "Thousands died by the guillotine during the Revolution."),
-    F("What was the bloody period of 1793–94 called?", "the Reign of Terror", ["the Great Fear", "the Directory", "the Consulate"], "Thousands were executed during the Reign of Terror."),
+    F("What was the bloody period of 1793–94 called?", "the Reign of Terror", ["the Great Fear", "the Directory", "the Consulate"], "Thousands were executed during the Reign of Terror, a violent period of the French Revolution in 1793–94."),
     F("Which revolutionary leader of the Terror was himself guillotined in 1794?", "Robespierre", ["Danton", "Marat", "Lafayette"], "Maximilien Robespierre led the Terror and was guillotined in 1794."),
   ]),
   T('butterflies', 'Butterflies', [
@@ -52,7 +52,7 @@ export default [
   T('coins-money', 'Coins and Money', [
     F("Which kingdom in modern Turkey made some of the first coins?", "Lydia", ["Troy", "Persia", "Phrygia"], "The kingdom of Lydia made some of the first coins."),
     F("Which country first used paper money?", "China", ["Italy", "England", "India"], "Paper money was first used in China over a thousand years ago."),
-    F("What is the study and collecting of coins called?", "numismatics", ["philately", "heraldry", "cartography"], "Collecting and studying coins is numismatics."),
+    F("What is the study and collecting of coins called?", "numismatics", ["philately", "heraldry", "cartography"], "The study and collecting of coins is called numismatics."),
     F("Why do many coins have ridged edges?", "to stop clipping", ["for grip", "for the blind", "for decoration"], "Ridged edges were made to stop clipping silver off coins."),
     F("Which scientist ran England's Royal Mint and chased forgers?", "Isaac Newton", ["Robert Hooke", "Edmond Halley", "Robert Boyle"], "Isaac Newton ran the Royal Mint and chased forgers."),
     F("What huge stone money was used on the Pacific island of Yap?", "rai stones", ["cowrie shells", "jade discs", "copper rings"], "Yap islanders used giant rai stones as money."),

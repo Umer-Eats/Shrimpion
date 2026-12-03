@@ -6,7 +6,7 @@ export default [
   T('hibiscus-tea', 'Hibiscus Tea', [
     F("What color is hibiscus tea?", "deep red", ["pale green", "golden", "brown"], "Hibiscus tea brews a deep red."),
     F("What does hibiscus tea taste like?", "tart", ["smoky", "bitter", "salty"], "Hibiscus tea tastes tart, like cranberry."),
-    F("Which part of the hibiscus is used for tea?", "calyces", ["roots", "leaves", "stems"], "The tea is made from the plant's dried calyces, the cups around the flower."),
+    F("Which part of the hibiscus is used for tea?", "calyces", ["roots", "leaves", "stems"], "Hibiscus tea is usually brewed from dried calyces, the cup-like structures that surround the flowers of roselle."),
     F("What is hibiscus tea called in Egypt?", "karkadé", ["shai", "sahlab", "qamar"], "In Egypt, chilled hibiscus tea is called karkadé."),
     F("What is chilled hibiscus drink called in Mexico?", "agua de jamaica", ["horchata", "tamarindo", "atole"], "In Mexico, chilled hibiscus is sold as agua de jamaica."),
     F("What is the hibiscus species used for tea?", "Hibiscus sabdariffa", ["Hibiscus rosa-sinensis", "Hibiscus syriacus", "Hibiscus tiliaceus"], "Tea is made from Hibiscus sabdariffa, also called roselle."),
@@ -36,7 +36,7 @@ export default [
     F("Which Hong Kong cultural inventory added milk tea making in 2014?", "intangible heritage", ["World Heritage", "Food Hall of Fame", "Michelin Guide"], "Milk tea making joined Hong Kong's first intangible heritage inventory in 2014."),
   ]),
   T('tea-smuggling', 'Tea Smuggling in Britain', [
-    F("Why did tea smuggling boom in 18th-century Britain?", "high taxes", ["bad weather", "low demand", "no ships"], "Because of high taxes, smuggled tea was far cheaper."),
+    F("Why did tea smuggling boom in 18th-century Britain?", "high taxes", ["bad weather", "low demand", "no ships"], "In eighteenth-century Britain, high taxes made legal tea expensive and helped tea smuggling flourish."),
     F("From which countries was much smuggled tea brought?", "Netherlands and France", ["Spain and Italy", "Russia and Sweden", "Ireland and Scotland"], "Smugglers ran tea in from the Netherlands and France."),
     F("Which act of 1784 cut tea tax and ended mass smuggling?", "Commutation Act", ["Tea Act", "Navigation Act", "Corn Law"], "The Commutation Act of 1784 slashed the tea tax."),
     F("Which prime minister passed the 1784 tax cut?", "William Pitt the Younger", ["Lord North", "Robert Walpole", "Lord Bute"], "In 1784, Prime Minister William Pitt the Younger cut the tea tax from 119 to 12.5 percent."),

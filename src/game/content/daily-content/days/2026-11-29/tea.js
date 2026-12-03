@@ -39,7 +39,7 @@ export default [
   T('hawaii-tea', 'Hawaii-Grown Tea', [
     F("Which US state grows tea commercially besides South Carolina?", "Hawaii", ["Florida", "California", "Texas"], "Hawaii also grows tea."),
     F("Which Hawaiian island has the most tea farms?", "Big Island", ["Oahu", "Maui", "Kauai"], "The Big Island has the most."),
-    F("What soil helps Hawaiian tea?", "volcanic soil", ["sandy soil", "clay", "peat"], "Hawaii-Grown Tea is helped by volcanic soil."),
+    F("What soil helps Hawaiian tea?", "volcanic soil", ["sandy soil", "clay", "peat"], "Some tea gardens in Hawaii grow their plants in volcanic soil."),
     F("Which volcano village is known for tea farms?", "Volcano", ["Hilo", "Kona", "Lahaina"], "The village of Volcano has farms."),
     F("Why is Hawaiian tea expensive?", "small hand-picked lots", ["import taxes", "gold flakes", "rare animals"], "Hawaii-Grown Tea comes in small hand-picked lots."),
     F("Which famous Hawaiian crop grows near the tea?", "Kona coffee", ["pineapple only", "sugarcane", "vanilla"], "Kona coffee grows nearby."),

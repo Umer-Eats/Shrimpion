@@ -2,8 +2,8 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('oppenheimer', 'Oppenheimer', [
-    F("Who directed Oppenheimer?", "Christopher Nolan", ["Denis Villeneuve", "Steven Spielberg", "Ridley Scott"], "Christopher Nolan directed it."),
-    F("Which actor played J. Robert Oppenheimer?", "Cillian Murphy", ["Matt Damon", "Robert Downey Jr.", "Tom Hardy"], "Cillian Murphy played him."),
+    F("Who directed Oppenheimer?", "Christopher Nolan", ["Denis Villeneuve", "Steven Spielberg", "Ridley Scott"], "Christopher Nolan directed Oppenheimer."),
+    F("Which actor played J. Robert Oppenheimer?", "Cillian Murphy", ["Matt Damon", "Robert Downey Jr.", "Tom Hardy"], "Cillian Murphy played J. Robert Oppenheimer."),
     F("Which actor played Lewis Strauss and won an Oscar?", "Robert Downey Jr.", ["Matt Damon", "Gary Oldman", "Kenneth Branagh"], "Robert Downey Jr. won for Strauss."),
     F("Which secret New Mexico lab is the film's setting?", "Los Alamos", ["Area 51", "Oak Ridge", "Sandia"], "The lab is at Los Alamos."),
     F("What was the first atomic bomb test called?", "Trinity", ["Fat Man", "Little Boy", "Castle Bravo"], "The first atomic bomb test is called Trinity."),
@@ -13,16 +13,16 @@ export default [
     F("Which country is Peter Jackson from?", "New Zealand", ["Australia", "UK", "Ireland"], "Peter Jackson is from New Zealand."),
     F("Which trilogy did Jackson direct from Tolkien?", "The Lord of the Rings", ["The Chronicles of Narnia", "His Dark Materials", "Harry Potter"], "Peter Jackson directed The Lord of the Rings."),
     F("How many Oscars did The Return of the King win?", "11", ["5", "8", "14"], "Peter Jackson won 11 Oscars."),
-    F("Which giant ape did Jackson remake in 2005?", "King Kong", ["Mighty Joe Young", "Godzilla", "Tarzan"], "Peter Jackson remade King Kong."),
+    F("Which giant ape did Jackson remake in 2005?", "King Kong", ["Mighty Joe Young", "Godzilla", "Tarzan"], "In 2005, Peter Jackson directed a remake of King Kong, the classic film about a giant ape."),
     F("Which WWI documentary did Jackson colorize?", "They Shall Not Grow Old", ["1917", "Paths of Glory", "War Horse"], "Peter Jackson colorized They Shall Not Grow Old."),
     F("Which Beatles documentary did Jackson make?", "Get Back", ["Help!", "Yellow Submarine", "Let It Be"], "Peter Jackson made Get Back."),
   ]),
   T('day-lewis', 'Daniel Day-Lewis', [
     F("How many Best Actor Oscars has Daniel Day-Lewis won?", "three", ["one", "two", "four"], "Daniel Day-Lewis has won three Best Actor Oscars."),
-    F("Which president did Day-Lewis play in 2012?", "Abraham Lincoln", ["George Washington", "Thomas Jefferson", "JFK"], "Daniel Day-Lewis played Abraham Lincoln."),
+    F("Which president did Day-Lewis play in 2012?", "Abraham Lincoln", ["George Washington", "Thomas Jefferson", "JFK"], "Daniel Day-Lewis played President Abraham Lincoln in Steven Spielberg’s 2012 film Lincoln."),
     F("Which oil-man film says I drink your milkshake?", "There Will Be Blood", ["Giant", "Chinatown", "No Country"], "The line comes from There Will Be Blood."),
     F("Which acting method is Day-Lewis known for?", "method acting", ["improv", "mime", "puppetry"], "Daniel Day-Lewis is known for method acting."),
-    F("Which film had him paint and write with only his left foot?", "My Left Foot", ["The Boxer", "In the Name of the Father", "Phantom Thread"], "Daniel Day-Lewis played Christy Brown in My Left Foot."),
+    F("Which film had him paint and write with only his left foot?", "My Left Foot", ["The Boxer", "In the Name of the Father", "Phantom Thread"], "In My Left Foot, Daniel Day-Lewis plays Christy Brown, who learns to paint and write with his left foot."),
     F("Which fashion designer did he play in Phantom Thread?", "Reynolds Woodcock", ["Christian Dior", "Coco Chanel", "Yves Saint Laurent"], "Daniel Day-Lewis played Reynolds Woodcock."),
   ]),
   T('dark-knight', 'The Dark Knight', [
@@ -37,7 +37,7 @@ export default [
     F("Which country does Paddington Bear come from?", "Peru", ["Bolivia", "Chile", "Brazil"], "Paddington comes from darkest Peru."),
     F("What is Paddington's favorite food?", "marmalade", ["honey", "jam", "porridge"], "Paddington loves marmalade."),
     F("Which London station was the bear found at?", "Paddington", ["Victoria", "King's Cross", "Waterloo"], "The Brown family found the young bear at Paddington station in London and named him after it."),
-    F("Who wrote the original Paddington books?", "Michael Bond", ["A. A. Milne", "Roald Dahl", "Beatrix Potter"], "Michael Bond wrote them."),
+    F("Who wrote the original Paddington books?", "Michael Bond", ["A. A. Milne", "Roald Dahl", "Beatrix Potter"], "Michael Bond wrote the original Paddington books."),
     F("What does Paddington keep under his hat?", "a sandwich", ["a key", "a letter", "money"], "Paddington keeps a sandwich there for emergencies."),
     F("Which actor played the villain in Paddington 2?", "Hugh Grant", ["Hugh Bonneville", "Colin Firth", "Jim Broadbent"], "Hugh Grant played the villain in Paddington 2."),
   ]),
@@ -53,7 +53,7 @@ export default [
     F("Why are they called trailers?", "shown after the film", ["shown on trucks", "followed actors", "very long"], "Movie Trailers were first shown after the film, trailing it."),
     F("Which famous voice said In a world...?", "Don LaFontaine", ["Morgan Freeman", "James Earl Jones", "Hal Douglas"], "Don LaFontaine said In a world."),
     F("Which loud sound became a cliché in 2010s trailers?", "the braam", ["a whistle", "a gong", "a bell"], "A deep horn, the braam, became a cliché."),
-    F("Which 2010 film popularized the braam?", "Inception", ["Avatar", "Tron", "Iron Man"], "The 2010 film Inception popularized it."),
+    F("Which 2010 film popularized the braam?", "Inception", ["Avatar", "Tron", "Iron Man"], "The 2010 film Inception helped popularize the deep, loud brass-like sound nicknamed the braam."),
     F("Which kind of trailer is very short and early?", "teaser", ["spoiler", "featurette", "promo reel"], "A short early one is a teaser."),
     F("Which Star Wars trailer had fans buying tickets just to see it?", "The Phantom Menace", ["A New Hope", "Rogue One", "The Force Awakens"], "Fans paid to see The Phantom Menace trailer."),
   ]),

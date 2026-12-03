@@ -5,19 +5,19 @@ export default [
   ...lib('science', 'bohr'),
   T('xray-crystallography', 'X-Ray Crystallography', [
     F("What does X-ray crystallography reveal?", "atomic structure", ["temperature", "color", "age"], "X-ray crystallography reveals atomic structure."),
-    F("Which father and son won the 1915 Nobel for it?", "the Braggs", ["the Curies", "the Huxleys", "the Darwins"], "The Nobel went to the Braggs."),
+    F("Which father and son won the 1915 Nobel for it?", "the Braggs", ["the Curies", "the Huxleys", "the Darwins"], "In 1915, the Braggs, a father and son, shared the Nobel Prize in Physics for using X-rays to analyze crystal structures."),
     F("Whose Photo 51 showed DNA's shape?", "Rosalind Franklin", ["Dorothy Hodgkin", "Marie Curie", "Lise Meitner"], "Rosalind Franklin took Photo 51."),
-    F("Which shape did Photo 51 reveal?", "double helix", ["single strand", "triple helix", "ring"], "X-Ray Crystallography revealed the double helix."),
+    F("Which shape did Photo 51 reveal?", "double helix", ["single strand", "triple helix", "ring"], "Photo 51 was an X-ray diffraction image that provided evidence for DNA’s double helix shape."),
     F("Who solved insulin's structure with it?", "Dorothy Hodgkin", ["Rosalind Franklin", "Barbara McClintock", "Gertrude Elion"], "Dorothy Hodgkin solved insulin."),
     F("What pattern do X-rays make through a crystal?", "diffraction pattern", ["rainbow", "shadow", "hologram"], "X-Ray Crystallography make a diffraction pattern."),
   ]),
   T('fever', 'Fever', [
     F("What is normal body temperature in Celsius?", "37", ["35", "39", "40"], "Normal is about 37 °C."),
-    F("Which part of the brain sets body temperature?", "hypothalamus", ["cerebellum", "cortex", "brainstem"], "The hypothalamus sets it."),
+    F("Which part of the brain sets body temperature?", "hypothalamus", ["cerebellum", "cortex", "brainstem"], "The hypothalamus helps regulate body temperature and can raise the temperature set point during a fever."),
     F("Why does the body raise its temperature?", "fight infection", ["burn fat", "grow faster", "sleep better"], "Fever helps fight infection."),
     F("What are fever-causing substances called?", "pyrogens", ["antigens", "enzymes", "hormones"], "Fever are called pyrogens."),
     F("Why do you shiver when a fever starts?", "to make heat", ["to cool down", "from fear", "from hunger"], "You shiver to make heat."),
-    F("Which German doctor made 37 °C the standard?", "Carl Wunderlich", ["Robert Koch", "Rudolf Virchow", "Paul Ehrlich"], "Carl Wunderlich set it."),
+    F("Which German doctor made 37 °C the standard?", "Carl Wunderlich", ["Robert Koch", "Rudolf Virchow", "Paul Ehrlich"], "German physician Carl Wunderlich helped establish 37 °C as the traditional reference for normal body temperature."),
   ]),
   T('tereshkova', 'Valentina Tereshkova', [
     F("What was Valentina Tereshkova the first woman to do?", "fly in space", ["walk on the Moon", "command the ISS", "spacewalk"], "Valentina Tereshkova was the first woman to fly in space."),
@@ -36,7 +36,7 @@ export default [
     F("What do fungi release to reproduce?", "spores", ["seeds", "eggs", "pollen"], "Fungi release spores."),
   ]),
   T('fireworks-chemistry', 'Fireworks Chemistry', [
-    F("Which element makes fireworks red?", "strontium", ["sodium", "copper", "barium"], "Red comes from strontium."),
+    F("Which element makes fireworks red?", "strontium", ["sodium", "copper", "barium"], "Fireworks get their red color from compounds of the element strontium."),
     F("Which element makes fireworks green?", "barium", ["copper", "strontium", "calcium"], "Green comes from barium."),
     F("Which element makes fireworks blue?", "copper", ["cobalt", "sodium", "lithium"], "Blue comes from copper."),
     F("Which element makes yellow?", "sodium", ["sulfur", "gold", "zinc"], "Yellow comes from sodium."),

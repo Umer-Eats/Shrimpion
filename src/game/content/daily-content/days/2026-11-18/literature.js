@@ -23,7 +23,7 @@ export default [
     F("Which play by Marlowe has a man sell his soul?", "Doctor Faustus", ["Tamburlaine", "Edward II", "The Jew of Malta"], "Doctor Faustus sells his soul."),
     F("Which Greek beauty's face launched a thousand ships, in Marlowe?", "Helen", ["Medea", "Penelope", "Cassandra"], "Helen's face launched a thousand ships."),
     F("Which playwright was Marlowe's rival and contemporary?", "Shakespeare", ["Ben Jonson", "Thomas Kyd", "John Webster"], "Christopher Marlowe was a rival of Shakespeare."),
-    F("How did Marlowe die in 1593?", "stabbed in a tavern", ["of plague", "in battle", "hanged"], "Christopher Marlowe was stabbed in a tavern."),
+    F("How did Marlowe die in 1593?", "stabbed in a tavern", ["of plague", "in battle", "hanged"], "In 1593, Christopher Marlowe was fatally stabbed in a tavern or private lodging in Deptford."),
     F("Which secret job may Marlowe have had?", "spy", ["pirate", "monk", "banker"], "Christopher Marlowe may have worked as a spy."),
     F("Which Mongol-style conqueror stars in a Marlowe play?", "Tamburlaine", ["Genghis", "Attila", "Kublai"], "Tamburlaine conquers in his play."),
   ]),
@@ -32,7 +32,7 @@ export default [
     F("Which Donne line says no man is an island?", "No man is an island", ["Death be not proud", "Go and catch", "Batter my heart"], "John Donne wrote No man is an island."),
     F("For whom does the bell toll, according to Donne?", "it tolls for thee", ["for the king", "for the dead", "for the church"], "The bell, it tolls for thee."),
     F("Which London cathedral was Donne dean of?", "St Paul's", ["Westminster", "Canterbury", "York Minster"], "John Donne was dean of St Paul's."),
-    F("Which insect unites lovers in a Donne poem?", "a flea", ["a bee", "a moth", "an ant"], "In The Flea, a flea unites them."),
+    F("Which insect unites lovers in a Donne poem?", "a flea", ["a bee", "a moth", "an ant"], "In John Donne’s poem The Flea, a flea bites both lovers, and the speaker argues that their blood mingles inside the insect."),
     F("Which compass image did Donne use for lovers?", "a drawing compass", ["a ship's compass", "a map", "a clock"], "Lovers are like a drawing compass."),
   ]),
   T('modernism', 'Modernism', [
@@ -45,10 +45,10 @@ export default [
   ]),
   T('maus', 'Maus', [
     F("What form is Maus told in?", "graphic novel", ["poem", "play", "film"], "Maus is a graphic novel."),
-    F("Who created Maus?", "Art Spiegelman", ["Alan Moore", "Neil Gaiman", "Marjane Satrapi"], "Art Spiegelman created it."),
+    F("Who created Maus?", "Art Spiegelman", ["Alan Moore", "Neil Gaiman", "Marjane Satrapi"], "Art Spiegelman created Maus."),
     F("Which animals represent Jews in Maus?", "mice", ["cats", "pigs", "dogs"], "Jews are drawn as mice."),
     F("Which animals represent Nazis in Maus?", "cats", ["mice", "frogs", "dogs"], "Nazis are drawn as cats."),
     F("Whose story does Maus tell?", "the author's father", ["a soldier", "a king", "a spy"], "Maus tells the author's father's survival."),
-    F("Which prize did Maus win in 1992?", "Pulitzer Prize", ["Booker Prize", "Nobel Prize", "Hugo Award"], "Maus won a special Pulitzer Prize."),
+    F("Which prize did Maus win in 1992?", "Pulitzer Prize", ["Booker Prize", "Nobel Prize", "Hugo Award"], "In 1992, Maus won a special Pulitzer Prize."),
   ]),
 ];

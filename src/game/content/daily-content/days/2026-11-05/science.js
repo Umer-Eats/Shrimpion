@@ -17,7 +17,7 @@ export default [
     F("When did the last glacial period end?", "about 11,700 years ago", ["about 1,000 years ago", "about 1 million years ago", "about 100 years ago"], "The last glacial period ended about 11,700 years ago."),
     F("Which cycles in Earth's orbit help trigger ice ages?", "Milankovitch cycles", ["sunspot cycles", "El Niño cycles", "lunar cycles"], "The Milankovitch cycles in Earth's orbit help trigger ice ages."),
     F("Which land bridge did ice-age sea levels open between Asia and America?", "Beringia", ["Doggerland", "Sundaland", "Sahul"], "Low seas opened Beringia, a land bridge from Asia to America."),
-    F("Which Swiss-born scientist first argued for a great ice age, in 1837?", "Louis Agassiz", ["Jean de Charpentier", "Horace de Saussure", "Charles Lyell"], "Louis Agassiz argued for a great ice age in 1837."),
+    F("Which Swiss-born scientist first argued for a great ice age, in 1837?", "Louis Agassiz", ["Jean de Charpentier", "Horace de Saussure", "Charles Lyell"], "Swiss-born scientist Louis Agassiz presented his theory of a great ice age in 1837."),
   ]),
   T('comets-meteors', 'Comets and Meteor Showers', [
     F("What are comets mostly made of?", "ice and dust", ["iron", "gas only", "lava"], "Comets are mostly made of ice and dust."),

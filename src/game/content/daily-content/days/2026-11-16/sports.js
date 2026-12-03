@@ -6,7 +6,7 @@ export default [
     F("Which country hosted the first Women's World Cup?", "China", ["USA", "Sweden", "Germany"], "China hosted the first one."),
     F("Which country has won the most Women's World Cups?", "USA", ["Germany", "Norway", "Japan"], "The USA has won the most Women's World Cups."),
     F("Which country won the 2023 Women's World Cup?", "Spain", ["England", "USA", "Sweden"], "Spain won in 2023."),
-    F("Which country co-hosted the 2023 tournament with Australia?", "New Zealand", ["Fiji", "Japan", "Indonesia"], "Australia and New Zealand co-hosted."),
+    F("Which country co-hosted the 2023 tournament with Australia?", "New Zealand", ["Fiji", "Japan", "Indonesia"], "Australia and New Zealand co-hosted the 2023 FIFA Women’s World Cup."),
     F("Which Brazilian has scored the most Women's World Cup goals?", "Marta", ["Formiga", "Sissi", "Cristiane"], "Marta has scored the most goals."),
   ]),
   T('mia-hamm', 'Mia Hamm', [
@@ -31,7 +31,7 @@ export default [
     F("What power source does kitesurfing need?", "wind", ["waves", "engine", "current"], "Kitesurfing needs wind."),
     F("At which Olympics did kitesurfing debut?", "Paris 2024", ["Tokyo 2020", "Rio 2016", "London 2012"], "Kitesurfing debuted at Paris 2024."),
     F("Which French brothers helped invent inflatable kites?", "the Legaignoux", ["the Montgolfiers", "the Lumières", "the Michelins"], "Inflatable kites came from the Legaignoux brothers."),
-    F("What is a kitesurfing jump with spin called?", "a rotation", ["a hang ten", "a barrel", "a cutback"], "A spinning jump is a rotation."),
+    F("What is a kitesurfing jump with spin called?", "a rotation", ["a hang ten", "a barrel", "a cutback"], "A kitesurfing jump with spin is called a rotation."),
   ]),
   T('ayrton-senna', 'Ayrton Senna', [
     F("Which country was Ayrton Senna from?", "Brazil", ["Argentina", "Portugal", "Spain"], "Ayrton Senna was from Brazil."),
@@ -47,7 +47,7 @@ export default [
     F("Whose 1968 jump of 8.90 m stunned the world?", "Bob Beamon", ["Carl Lewis", "Jesse Owens", "Mike Powell"], "Bob Beamon jumped 8.90 m in 1968."),
     F("Who holds the men's long jump world record?", "Mike Powell", ["Bob Beamon", "Carl Lewis", "Ivan Pedroso"], "Mike Powell holds the record."),
     F("In which city did Beamon set his record?", "Mexico City", ["Rome", "Tokyo", "Munich"], "Beamon jumped in Mexico City."),
-    F("Why did thin air help Beamon?", "high altitude", ["strong wind", "cold weather", "soft sand"], "The high altitude helped him."),
+    F("Why did thin air help Beamon?", "high altitude", ["strong wind", "cold weather", "soft sand"], "The high altitude of Mexico City reduced air resistance during Bob Beamon’s record long jump."),
   ]),
   T('pickleball', 'Pickleball', [
     F("Which country invented pickleball?", "USA", ["Canada", "UK", "Australia"], "Pickleball was invented in the USA."),

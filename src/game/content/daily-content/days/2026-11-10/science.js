@@ -13,7 +13,7 @@ export default [
   ]),
   T('origin-of-life', 'The Origin of Life', [
     F("About how old is life on Earth?", "about 3.5 billion years", ["about 6,000 years", "about 1 million years", "about 100 billion years"], "Life on Earth is about 3.5 billion years old."),
-    F("Which 1952 experiment made amino acids from simple chemicals?", "Miller–Urey", ["Michelson–Morley", "Avery", "Meselson–Stahl"], "The Miller–Urey experiment made amino acids."),
+    F("Which 1952 experiment made amino acids from simple chemicals?", "Miller–Urey", ["Michelson–Morley", "Avery", "Meselson–Stahl"], "The Miller–Urey experiment, begun in 1952, produced amino acids from simple starting chemicals."),
     F("What did Darwin imagine life began in?", "a warm little pond", ["a volcano", "the sky", "a cave"], "Darwin imagined a warm little pond."),
     F("What are the layered rock mounds made by ancient microbes called?", "stromatolites", ["stalactites", "geodes", "fossils"], "Ancient microbes built stromatolites."),
     F("Which molecule may have come before DNA, in the RNA world idea?", "RNA", ["protein", "fat", "sugar"], "Some think RNA came before DNA."),
@@ -48,7 +48,7 @@ export default [
     F("In which year did Röntgen discover X-rays?", "1895", ["1855", "1915", "1935"], "Wilhelm Röntgen discovered X-rays in 1895."),
     F("Whose hand appeared in the first X-ray photo?", "his wife's", ["his own", "his son's", "a patient's"], "The first X-ray photo showed his wife's hand."),
     F("What did his wife say on seeing her X-ray?", "I have seen my death", ["How beautiful", "Is that me?", "Take another"], "Wilhelm Röntgen said I have seen my death."),
-    F("Which prize did Röntgen win first, in 1901?", "Nobel Prize in Physics", ["Copley Medal", "Rumford Medal", "Fields Medal"], "Wilhelm Röntgen won the first Nobel Prize in Physics."),
+    F("Which prize did Röntgen win first, in 1901?", "Nobel Prize in Physics", ["Copley Medal", "Rumford Medal", "Fields Medal"], "Wilhelm Röntgen received the first Nobel Prize in Physics in 1901 for his discovery of X-rays."),
     F("Why did Röntgen call them X-rays?", "they were unknown", ["for his name", "they crossed", "they were tenth"], "Wilhelm Röntgen called them X because they were unknown."),
   ]),
 ];

@@ -19,8 +19,8 @@ export default [
   ]),
   T('dead-languages', 'Dead Languages', [
     F("Which language of ancient Rome has no native speakers today?", "Latin", ["Greek", "Italian", "Romani"], "Latin has no native speakers."),
-    F("Which stone helped decode Egyptian hieroglyphs?", "Rosetta Stone", ["Moabite Stone", "Behistun Rock", "Ishtar Gate"], "The Rosetta Stone helped decode them."),
-    F("Who deciphered hieroglyphs in 1822?", "Champollion", ["Thomas Young", "Howard Carter", "Napoleon"], "Jean-François Champollion did it."),
+    F("Which stone helped decode Egyptian hieroglyphs?", "Rosetta Stone", ["Moabite Stone", "Behistun Rock", "Ishtar Gate"], "The Rosetta Stone helped scholars decipher Egyptian hieroglyphs by preserving the same decree in Greek and two Egyptian scripts."),
+    F("Who deciphered hieroglyphs in 1822?", "Champollion", ["Thomas Young", "Howard Carter", "Napoleon"], "In 1822, Jean-François Champollion announced his breakthrough in deciphering Egyptian hieroglyphs."),
     F("Which ancient script was written with wedges on clay?", "cuneiform", ["hieroglyphs", "Linear B", "runes"], "Wedge script is cuneiform."),
     F("Which Mycenaean script was decoded by Michael Ventris?", "Linear B", ["Linear A", "Rongorongo", "Indus script"], "Michael Ventris decoded Linear B."),
     F("Which language did Jesus most likely speak?", "Aramaic", ["Latin", "Greek", "Arabic"], "Dead Languages most likely spoke Aramaic."),
@@ -43,9 +43,9 @@ export default [
   ]),
   T('tagalog', 'Tagalog', [
     F("Which country speaks Tagalog?", "Philippines", ["Indonesia", "Malaysia", "Thailand"], "Tagalog is spoken in the Philippines."),
-    F("What is the standardized form of Tagalog called?", "Filipino", ["Cebuano", "Ilocano", "Malay"], "Standard Tagalog is called Filipino."),
+    F("What is the standardized form of Tagalog called?", "Filipino", ["Cebuano", "Ilocano", "Malay"], "The standardized form of Tagalog is called Filipino."),
     F("Which toy's name comes from Tagalog?", "yo-yo", ["kite", "top", "marble"], "The yo-yo has a Tagalog name."),
-    F("Which language gave Tagalog many words during 300 years of rule?", "Spanish", ["English", "Chinese", "Dutch"], "Many words come from Spanish."),
+    F("Which language gave Tagalog many words during 300 years of rule?", "Spanish", ["English", "Chinese", "Dutch"], "Tagalog borrowed many terms from Spanish during more than 300 years of colonial rule."),
     F("What does salamat mean?", "thank you", ["hello", "goodbye", "please"], "Salamat means thank you."),
     F("Which ancient script was used for Tagalog?", "Baybayin", ["Devanagari", "Jawi", "Hangul"], "Tagalog was written in Baybayin."),
   ]),

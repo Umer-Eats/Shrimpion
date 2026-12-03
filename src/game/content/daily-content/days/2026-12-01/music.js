@@ -11,11 +11,11 @@ export default [
   ]),
   T('carpenters', 'The Carpenters', [
     F("How are Karen and Richard Carpenter related?", "brother and sister", ["husband and wife", "cousins", "twins"], "The Carpenters were brother and sister."),
-    F("Which instrument did Karen Carpenter first play on stage?", "drums", ["guitar", "piano", "bass"], "Karen started out on drums."),
+    F("Which instrument did Karen Carpenter first play on stage?", "drums", ["guitar", "piano", "bass"], "Karen Carpenter of the Carpenters started out on stage playing drums."),
     F("Which song begins Why do birds suddenly appear?", "Close to You", ["Superstar", "Yesterday Once More", "Top of the World"], "That line opens Close to You."),
     F("Who wrote Close to You?", "Bacharach and David", ["Lennon and McCartney", "Simon and Garfunkel", "Goffin and King"], "Bacharach and David wrote Close to You."),
     F("Which illness took Karen Carpenter's life?", "anorexia", ["cancer", "pneumonia", "diabetes"], "Karen Carpenter’s death raised anorexia awareness."),
-    F("Which hit is about remembering old radio songs?", "Yesterday Once More", ["Close to You", "Superstar", "Rainy Days"], "Yesterday Once More looks back at oldies."),
+    F("Which hit is about remembering old radio songs?", "Yesterday Once More", ["Close to You", "Superstar", "Rainy Days"], "The Carpenters’ hit Yesterday Once More looks back nostalgically at songs heard on the radio."),
   ]),
   T('oud', 'The Oud', [
     F("Which European instrument descends from the oud?", "lute", ["violin", "harp", "banjo"], "The lute descends from the oud."),
@@ -27,14 +27,14 @@ export default [
   ]),
   T('mariachi', 'Mariachi', [
     F("Which country is mariachi from?", "Mexico", ["Spain", "Cuba", "Peru"], "Mariachi comes from Mexico."),
-    F("Which Mexican state is mariachi's home?", "Jalisco", ["Oaxaca", "Sonora", "Yucatán"], "Jalisco is its home."),
+    F("Which Mexican state is mariachi's home?", "Jalisco", ["Oaxaca", "Sonora", "Yucatán"], "The Mexican state Jalisco is its home."),
     F("Which big bass guitar keeps mariachi rhythm?", "guitarrón", ["requinto", "vihuela", "bajo sexto"], "The guitarrón gives the bass."),
     F("What outfit do mariachi musicians wear?", "charro suit", ["poncho", "tuxedo", "guayabera"], "Mariachi musicians wear the charro suit."),
     F("Which Mexico City square is famous for mariachis?", "Plaza Garibaldi", ["Zócalo", "Alameda", "Coyoacán"], "Plaza Garibaldi is full of mariachis."),
-    F("Which UNESCO list added mariachi in 2011?", "Intangible Heritage", ["World Heritage", "Memory of the World", "Biosphere"], "Mariachi joined the Intangible Heritage list."),
+    F("Which UNESCO list added mariachi in 2011?", "Intangible Heritage", ["World Heritage", "Memory of the World", "Biosphere"], "In 2011, UNESCO added mariachi to its Representative List of the Intangible Heritage of Humanity."),
   ]),
   T('vienna-new-year', "Vienna's New Year's Concert", [
-    F("Which orchestra plays the New Year's Concert?", "Vienna Philharmonic", ["Berlin Philharmonic", "London Symphony", "Royal Concertgebouw"], "The Vienna Philharmonic plays it."),
+    F("Which orchestra plays the New Year's Concert?", "Vienna Philharmonic", ["Berlin Philharmonic", "London Symphony", "Royal Concertgebouw"], "The Vienna Philharmonic performs Vienna’s annual New Year’s Concert."),
     F("Which family's waltzes dominate the program?", "Strauss", ["Mozart", "Haydn", "Brahms"], "The Strauss family dominates."),
     F("Which march ends the concert with clapping?", "Radetzky March", ["Blue Danube", "Pomp and Circumstance", "Wedding March"], "The audience claps along to the Radetzky March."),
     F("Which hall hosts the concert?", "Musikverein", ["Staatsoper", "Konzerthaus", "Burgtheater"], "Vienna's New Year's Concert takes place in the Musikverein."),
@@ -44,10 +44,10 @@ export default [
   T('marvin-gaye', 'Marvin Gaye', [
     F("Which label was Marvin Gaye signed to?", "Motown", ["Stax", "Atlantic", "Chess"], "Marvin Gaye recorded for Motown."),
     F("Which 1971 album asked about war and poverty?", "What's Going On", ["Let's Get It On", "Here, My Dear", "Songs in the Key"], "Marvin Gaye's 1971 album What's Going On addressed social problems including war and poverty."),
-    F("Which singer duetted with Gaye on Ain't No Mountain?", "Tammi Terrell", ["Diana Ross", "Kim Weston", "Mary Wells"], "Tammi Terrell sang it with him."),
-    F("In Gaye's 1968 hit, what did he hear it through?", "the grapevine", ["the wall", "the radio", "the door"], "Marvin Gaye heard it through the grapevine."),
-    F("Which 1982 hit won Gaye his first Grammys?", "Sexual Healing", ["Let's Get It On", "Got to Give It Up", "Mercy Mercy Me"], "Sexual Healing won him Grammys."),
-    F("Which anthem did Gaye sing at the 1983 NBA All-Star Game?", "national anthem", ["America the Beautiful", "God Bless America", "Lift Every Voice"], "Marvin Gaye’s slow national anthem became legendary."),
+    F("Which singer duetted with Gaye on Ain't No Mountain?", "Tammi Terrell", ["Diana Ross", "Kim Weston", "Mary Wells"], "Tammi Terrell sang the duet Ain’t No Mountain High Enough with Marvin Gaye."),
+    F("In Gaye's 1968 hit, what did he hear it through?", "the grapevine", ["the wall", "the radio", "the door"], "Marvin Gaye sings of hearing the news through the grapevine in his hit version of I Heard It Through the Grapevine from 1968."),
+    F("Which 1982 hit won Gaye his first Grammys?", "Sexual Healing", ["Let's Get It On", "Got to Give It Up", "Mercy Mercy Me"], "Marvin Gaye’s 1982 hit Sexual Healing earned him his first Grammy Awards."),
+    F("Which anthem did Gaye sing at the 1983 NBA All-Star Game?", "national anthem", ["America the Beautiful", "God Bless America", "Lift Every Voice"], "Marvin Gaye performed a slow, soulful version of the US national anthem at the 1983 NBA All-Star Game."),
   ]),
   T('silent-night', 'Silent Night', [
     F("Which country is Silent Night from?", "Austria", ["Germany", "Switzerland", "England"], "Silent Night is from Austria."),
