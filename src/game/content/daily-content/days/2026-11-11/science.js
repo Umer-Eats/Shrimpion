@@ -9,7 +9,7 @@ export default [
     F("What letter stands for the speed of light in E = mc²?", "c", ["e", "m", "s"], "Einstein used the letter c for light's speed."),
     F("What is the distance light travels in a year called?", "light-year", ["parsec", "astronomical unit", "light-mile"], "The distance light travels in a year is a light-year."),
     F("Which Danish astronomer first measured light's speed using Jupiter's moons?", "Ole Rømer", ["Tycho Brahe", "Niels Bohr", "Hans Ørsted"], "Danish astronomer Ole Rømer made the first quantitative estimate of light’s speed by timing eclipses of Jupiter’s moon Io."),
-    F("Can anything with mass travel at the speed of light?", "no", ["yes", "only electrons", "only in space"], "Nothing with mass can reach it, so the answer is no."),
+    F("Can anything with mass travel at the speed of light?", "no", ["yes", "only electrons", "only in space"], "Nothing with mass can travel at the speed of light, so the answer is no."),
   ]),
   T('dolly-the-sheep', 'Dolly the Sheep', [
     F("What was Dolly the first of?", "cloned mammal", ["robot animal", "talking animal", "space animal"], "Dolly was the first cloned mammal from an adult cell."),

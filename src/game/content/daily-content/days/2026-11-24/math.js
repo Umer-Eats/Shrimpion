@@ -28,7 +28,7 @@ export default [
   T('fair-division', 'Fair Division', [
     F("What is the classic fair way for two to split a cake?", "I cut, you choose", ["flip a coin", "measure it", "split by weight"], "The rule is I cut, you choose."),
     F("Why is cut-and-choose fair?", "the cutter cuts evenly", ["the chooser is kind", "luck", "rules forbid cheating"], "Fair Division works because the cutter cuts evenly."),
-    F("What is a split where nobody wants another's share called?", "envy-free", ["equal", "random", "greedy"], "That split is envy-free."),
+    F("What is a split where nobody wants another's share called?", "envy-free", ["equal", "random", "greedy"], "In fair division, a split where nobody wants another’s share is called envy-free."),
     F("Which Polish mathematician studied fair division in the 1940s?", "Hugo Steinhaus", ["Stefan Banach", "Marian Rejewski", "Alfred Tarski"], "Hugo Steinhaus studied fair division in the 1940s."),
     F("Which problem splits rent among roommates fairly?", "rent division", ["rent control", "rent lottery", "rent auction"], "Fair Division is the rent division problem."),
     F("Which method divides inheritance by sealed bids?", "Knaster's procedure", ["Dutch auction", "Monte Carlo", "Hare method"], "Fair Division is Knaster's procedure."),
@@ -38,7 +38,7 @@ export default [
     F("What age must Fields winners be under?", "40", ["30", "50", "60"], "Winners must be under 40."),
     F("Which country was John Charles Fields from?", "Canada", ["UK", "USA", "Australia"], "John Charles Fields was from Canada."),
     F("Which Greek mathematician is on the medal?", "Archimedes", ["Euclid", "Pythagoras", "Thales"], "Archimedes is on the medal."),
-    F("In which year was the first Fields Medal given?", "1936", ["1901", "1950", "1966"], "The first was given in 1936."),
+    F("In which year was the first Fields Medal given?", "1936", ["1901", "1950", "1966"], "The first Fields Medal was given in 1936."),
     F("What is the Fields Medal often called?", "Nobel of math", ["Oscar of math", "Crown of math", "Gold of math"], "The Fields Medal often is called the Nobel of math."),
   ]),
   T('klein-bottle', 'The Klein Bottle', [
@@ -55,6 +55,6 @@ export default [
     F("Which mathematician noticed 1729 in a taxi?", "Srinivasa Ramanujan", ["G. H. Hardy", "Paul Erdős", "Euler"], "Srinivasa Ramanujan noticed that taxi number 1729 was the smallest positive integer expressible as two positive cubes in two different ways."),
     F("What is 1729 nicknamed?", "taxicab number", ["bus number", "cab code", "Hardy prime"], "The number 1729 is nicknamed the taxicab number because of the story of a taxi ride involving Hardy and Ramanujan."),
     F("What is 10 cubed?", "1,000", ["100", "10,000", "30"], "Ten cubed is 1,000."),
-    F("What is the only cube one more than a square?", "27", ["8", "64", "125"], "Only 27 sits right after 26."),
+    F("Which cube sits right after 26, the only number between a square and a cube?", "27", ["8", "64", "125"], "The cube 27 sits right after 26, the only number squeezed between a square (25) and a cube."),
   ]),
 ];

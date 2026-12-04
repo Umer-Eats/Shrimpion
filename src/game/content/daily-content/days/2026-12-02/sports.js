@@ -23,14 +23,14 @@ export default [
     F("Which NHL team plays at the Garden?", "Rangers", ["Islanders", "Devils", "Bruins"], "The NHL’s Rangers play their home games at Madison Square Garden."),
     F("Which 1971 fight at the Garden was the Fight of the Century?", "Ali vs Frazier", ["Ali vs Foreman", "Tyson vs Spinks", "Louis vs Schmeling"], "The 1971 bout Ali vs Frazier at Madison Square Garden was billed as the Fight of the Century."),
     F("Which train station is under the Garden?", "Penn Station", ["Grand Central", "Union Station", "Port Authority"], "Penn Station, a major New York rail station, is beneath Madison Square Garden."),
-    F("Which version of the Garden is today's arena?", "the fourth", ["the first", "the second", "the tenth"], "Today's building is the fourth."),
+    F("Which version of the Garden is today's arena?", "the fourth", ["the first", "the second", "the tenth"], "Today’s Madison Square Garden is the fourth arena of that name."),
   ]),
   T('hang-gliding', 'Hang Gliding', [
     F("Which German glider pioneer is called the Glider King?", "Otto Lilienthal", ["Orville Wright", "Ferdinand von Zeppelin", "Igor Sikorsky"], "German aviation pioneer Otto Lilienthal was called the Glider King for his experiments with gliders."),
     F("Which NASA engineer designed the wing used for hang gliders?", "Francis Rogallo", ["Wernher von Braun", "John Glenn", "Robert Goddard"], "Francis Rogallo designed the wing used for hang gliders."),
     F("What lifts hang gliders upward?", "thermals", ["engines", "balloons", "magnets"], "Hang gliders gain altitude by circling in rising columns of warm air called thermals."),
     F("How does a hang glider pilot steer?", "shifting weight", ["pedals", "a wheel", "a motor"], "Pilots steer by shifting weight."),
-    F("What kind of wing does a hang glider use?", "a delta wing", ["two wings", "rotor blades", "a balloon"], "Most use a delta wing."),
+    F("What kind of wing does a hang glider use?", "a delta wing", ["two wings", "rotor blades", "a balloon"], "Most hang gliders use a delta wing."),
     F("What is the place to take off from called?", "launch", ["dock", "pad", "pit"], "In hang gliding, a launch is a place where pilots take off."),
   ]),
   T('blankers-koen', 'Fanny Blankers-Koen', [

@@ -32,7 +32,7 @@ const requiredTeachingDetails = new Map([
   ['tea.lychee-tea.3', [/\bLychee Black Tea\b/i]],
 ]);
 // Rotating categories (Tea, Math, Science, Literature) reuse topics across dates, so count each topic once.
-const ROTATING = new Set(['tea', 'math', 'science', 'literature']);
+const ROTATING = new Set(['tea', 'math', 'science', 'literature', 'art']);
 const MIN_ROTATION_GAP_DAYS = 7;
 const topics = [...new Map([...ALL_TOPICS, ...Object.values(DAILY_TOPICS_BY_DATE).flat()].map((t) => [t.key, t])).values()];
 const topicIds = new Set();

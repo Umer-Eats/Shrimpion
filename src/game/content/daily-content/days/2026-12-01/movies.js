@@ -35,7 +35,7 @@ export default [
   ]),
   T('nightmare-before-christmas', 'The Nightmare Before Christmas', [
     F("Who is the Pumpkin King?", "Jack Skellington", ["Oogie Boogie", "Lock", "Dr. Finkelstein"], "The Pumpkin King is Jack Skellington."),
-    F("Which town is Jack from?", "Halloween Town", ["Christmas Town", "Spooky Town", "Ghost Town"], "Jack is from Halloween Town."),
+    F("Which town is Jack from?", "Halloween Town", ["Christmas Town", "Spooky Town", "Ghost Town"], "In The Nightmare Before Christmas, Jack Skellington is from Halloween Town."),
     F("Which rag doll loves Jack?", "Sally", ["Emily", "Coraline", "Wednesday"], "Sally loves Jack."),
     F("Who directed The Nightmare Before Christmas?", "Henry Selick", ["Tim Burton", "Wes Anderson", "Travis Knight"], "Henry Selick directed The Nightmare Before Christmas."),
     F("Which ghost dog leads Jack's sleigh?", "Zero", ["Scraps", "Sparky", "Ghosty"], "Zero is the ghost dog who leads Jack Skellington's sleigh in The Nightmare Before Christmas."),
@@ -54,7 +54,7 @@ export default [
     F("Which widescreen format did Fox launch in 1953?", "CinemaScope", ["Cinerama", "VistaVision", "IMAX"], "20th Century Fox introduced the widescreen film format CinemaScope in 1953."),
     F("Why did studios push widescreen in the 1950s?", "to beat television", ["cheaper film", "new laws", "bigger stars"], "In the 1950s, studios promoted widescreen films to beat television by offering a bigger picture."),
     F("Which three-projector format curved around the audience?", "Cinerama", ["CinemaScope", "Todd-AO", "IMAX"], "Cinerama used three projectors."),
-    F("Which shape is HDTV?", "16:9", ["4:3", "1:1", "2:1"], "HDTV is 16:9."),
+    F("Which shape is HDTV?", "16:9", ["4:3", "1:1", "2:1"], "HDTV screens use the widescreen ratio 16:9."),
     F("What are black bars on widescreen TV called?", "letterboxing", ["pillarboxing", "masking", "framing"], "The black bars above and below a wide image fitted onto a narrower screen are called letterboxing."),
   ]),
 ];

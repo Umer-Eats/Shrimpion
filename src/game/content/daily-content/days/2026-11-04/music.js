@@ -30,7 +30,7 @@ export default [
     F("Which country star wrote Jolene and 9 to 5?", "Dolly Parton", ["Loretta Lynn", "Reba McEntire", "Patsy Cline"], "Dolly Parton wrote Jolene and 9 to 5."),
     F("Which singer was known as the Man in Black?", "Johnny Cash", ["Willie Nelson", "Hank Williams", "Merle Haggard"], "Johnny Cash was known as the Man in Black."),
     F("Which 1927 recording sessions are called the big bang of country music?", "Bristol Sessions", ["Nashville Sessions", "Sun Sessions", "Texas Sessions"], "The 1927 Bristol Sessions are called the big bang of country music."),
-    F("Which instrument with a resonator is common in bluegrass?", "banjo", ["harp", "oboe", "trumpet"], "The banjo rings out in bluegrass."),
+    F("Which instrument with a resonator is common in bluegrass?", "banjo", ["harp", "oboe", "trumpet"], "In country music, the resonator banjo rings out in bluegrass bands."),
     F("Which singer recorded At Folsom Prison live in 1968?", "Johnny Cash", ["Glen Campbell", "Kris Kristofferson", "Waylon Jennings"], "Johnny Cash recorded live at Folsom Prison in 1968."),
   ]),
   T('motown', 'Motown', [
@@ -52,7 +52,7 @@ export default [
   T('vinyl-record', 'The Vinyl Record', [
     F("What does a record player use to read a record?", "a needle", ["a laser", "a magnet", "a lens"], "A record player uses a needle, or stylus, in the groove."),
     F("At what speed in rpm does a full-length LP spin?", "33⅓", ["45", "78", "16"], "An LP spins at 33⅓ revolutions per minute."),
-    F("What does LP stand for?", "long-playing", ["low pitch", "large platter", "loud play"], "LP stands for long-playing."),
+    F("What does LP stand for?", "long-playing", ["low pitch", "large platter", "loud play"], "On a vinyl record sleeve, LP stands for long-playing."),
     F("At what speed do 7-inch singles spin?", "45", ["33⅓", "78", "120"], "Seven-inch singles spin at 45 rpm."),
     F("Which company introduced the LP in 1948?", "Columbia", ["RCA Victor", "Decca", "EMI"], "Columbia introduced the LP in 1948."),
     F("Which material were 78 rpm records mostly made of?", "shellac", ["vinyl", "rubber", "wax"], "Older 78-rpm records were mostly made of shellac, a brittle resin produced by insects."),

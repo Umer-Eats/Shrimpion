@@ -15,7 +15,7 @@ export default [
     F("Which country was Thomas Mann from?", "Germany", ["Austria", "Switzerland", "Czechia"], "Thomas Mann was from Germany."),
     F("Which novel by Mann is set in a Swiss sanatorium?", "The Magic Mountain", ["Buddenbrooks", "Doctor Faustus", "Death in Venice"], "Thomas Mann wrote The Magic Mountain."),
     F("Which novella by Mann is set in Venice?", "Death in Venice", ["The Magic Mountain", "Tonio Kröger", "Mario"], "Thomas Mann wrote Death in Venice."),
-    F("Which family saga won Mann fame?", "Buddenbrooks", ["The Forsytes", "Middlemarch", "The Leopard"], "Buddenbrooks won him fame."),
+    F("Which family saga won Mann fame?", "Buddenbrooks", ["The Forsytes", "Middlemarch", "The Leopard"], "Thomas Mann’s family saga Buddenbrooks made him famous."),
     F("In which year did Mann win the Nobel Prize?", "1929", ["1909", "1949", "1959"], "Thomas Mann won in 1929."),
     F("Which country did Mann flee to from the Nazis?", "USA", ["UK", "Sweden", "Brazil"], "Thomas Mann fled to the USA."),
   ]),
@@ -28,7 +28,7 @@ export default [
     F("Which French playwright rewrote Antigone in 1944?", "Jean Anouilh", ["Jean Cocteau", "Jean Racine", "Jean Genet"], "French playwright Jean Anouilh’s adaptation of Antigone premiered in 1944."),
   ]),
   T('mabinogion', 'The Mabinogion', [
-    F("Which country's tales are in the Mabinogion?", "Wales", ["Ireland", "Scotland", "Brittany"], "The tales come from Wales."),
+    F("Which country's tales are in the Mabinogion?", "Wales", ["Ireland", "Scotland", "Brittany"], "The tales of the Mabinogion come from Wales."),
     F("Which legendary king appears in the Mabinogion?", "Arthur", ["Lear", "Macbeth", "Cole"], "King Arthur appears."),
     F("Who translated the Mabinogion into English in the 1840s?", "Lady Charlotte Guest", ["Lady Gregory", "Lady Wilde", "Lady Byron"], "Lady Charlotte Guest translated the Mabinogion into English in the 1840s."),
     F("Which woman is made from flowers in the tales?", "Blodeuwedd", ["Rhiannon", "Branwen", "Arianrhod"], "Blodeuwedd made from flowers in the tales."),

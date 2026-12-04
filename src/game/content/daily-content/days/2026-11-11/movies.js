@@ -4,7 +4,7 @@ export default [
   T('shawshank', 'The Shawshank Redemption', [
     F("Who wrote the novella behind The Shawshank Redemption?", "Stephen King", ["John Grisham", "Elmore Leonard", "Dean Koontz"], "Stephen King wrote the novella behind The Shawshank Redemption."),
     F("Which actor played Andy Dufresne?", "Tim Robbins", ["Morgan Freeman", "Kevin Spacey", "Tom Hanks"], "Tim Robbins played Andy Dufresne."),
-    F("Which actor played Red and narrated the film?", "Morgan Freeman", ["Denzel Washington", "Samuel L. Jackson", "Danny Glover"], "Morgan Freeman played Red."),
+    F("Which actor played Red and narrated the film?", "Morgan Freeman", ["Denzel Washington", "Samuel L. Jackson", "Danny Glover"], "Morgan Freeman played Red and narrated The Shawshank Redemption."),
     F("What does Andy use to dig his escape tunnel?", "a rock hammer", ["a spoon", "a shovel", "a knife"], "Andy digs his tunnel with a rock hammer."),
     F("Behind which poster does Andy hide the tunnel?", "Rita Hayworth", ["Marilyn Monroe", "Betty Grable", "Jane Russell"], "At first the poster shows Rita Hayworth."),
     F("To which Mexican town does Andy escape?", "Zihuatanejo", ["Acapulco", "Cancún", "Tijuana"], "Andy escapes to Zihuatanejo."),

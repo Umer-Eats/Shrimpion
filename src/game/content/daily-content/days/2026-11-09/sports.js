@@ -47,7 +47,7 @@ export default [
     F("Which event ends the decathlon?", "1500 meters", ["100 meters", "javelin", "pole vault"], "The decathlon ends with the 1500 meters."),
     F("What title does the Olympic decathlon champion often get?", "world's greatest athlete", ["fastest man", "strongest man", "king of sport"], "The champion is often called the world's greatest athlete."),
     F("Which American won the 1912 decathlon but was later stripped of it?", "Jim Thorpe", ["Jesse Owens", "Bob Mathias", "Bruce Jenner"], "Jim Thorpe won in 1912 and had his medals restored later."),
-    F("What is the women's seven-event version called?", "heptathlon", ["pentathlon", "triathlon", "hexathlon"], "Women compete in the heptathlon."),
+    F("What is the women's seven-event version called?", "heptathlon", ["pentathlon", "triathlon", "hexathlon"], "Women compete in the heptathlon, the seven-event version of the decathlon."),
   ]),
   T('darts', 'Darts', [
     F("What is the highest score with three darts?", "180", ["150", "160", "200"], "The highest score with three darts is 180."),

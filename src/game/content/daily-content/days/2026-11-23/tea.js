@@ -29,8 +29,8 @@ export default [
   ]),
   T('bettys', 'Bettys Café Tea Rooms', [
     F("Which English county is Bettys from?", "Yorkshire", ["Kent", "Devon", "Cornwall"], "Bettys is in Yorkshire."),
-    F("Which town has the original Bettys?", "Harrogate", ["York", "Leeds", "Bath"], "The original is in Harrogate."),
-    F("Which country was Bettys' founder from?", "Switzerland", ["France", "Austria", "Germany"], "The founder came from Switzerland."),
+    F("Which town has the original Bettys?", "Harrogate", ["York", "Leeds", "Bath"], "The original Bettys Café Tea Rooms is in Harrogate."),
+    F("Which country was Bettys' founder from?", "Switzerland", ["France", "Austria", "Germany"], "Bettys’ founder, Frederick Belmont, came from Switzerland."),
     F("In which year did Bettys open?", "1919", ["1819", "1869", "1969"], "Bettys opened in 1919."),
     F("Which famous liner inspired Bettys York café design?", "Queen Mary", ["Titanic", "Lusitania", "Mauretania"], "Queen Mary inspired Bettys York café design."),
     F("Which giant teapot-shaped cake is a Bettys classic?", "Fat Rascal", ["Eccles cake", "Bakewell tart", "Victoria sponge"], "The Fat Rascal is a Bettys classic."),
@@ -38,7 +38,7 @@ export default [
   T('aged-tea', 'Aged Tea', [
     F("Which Chinese tea is famous for aging like wine?", "pu-erh", ["sencha", "jasmine", "matcha"], "Good pu-erh ages like wine."),
     F("Which Yunnan city gave pu-erh its name?", "Pu'er", ["Kunming", "Dali", "Lijiang"], "The Yunnan city of Pu'er gave its name to pu-erh tea."),
-    F("What shapes is pu-erh often pressed into?", "cakes", ["balls only", "sticks", "sheets"], "Pu-erh is pressed into cakes."),
+    F("What shapes is pu-erh often pressed into?", "cakes", ["balls only", "sticks", "sheets"], "Aged pu-erh tea is often pressed into cakes."),
     F("Which aged white tea is prized in China?", "aged Shou Mei", ["aged sencha", "aged Earl Grey", "aged chai"], "Old aged Shou Mei is prized."),
     F("Which tea is aged inside a hollowed citrus?", "tangerine pu-erh", ["lemon chai", "orange sencha", "lime oolong"], "Citrus-cased tangerine pu-erh is aged in the fruit."),
     F("Which aged oolong is re-roasted over years?", "aged Tieguanyin", ["aged Assam", "aged Darjeeling", "aged gyokuro"], "Oolong like aged Tieguanyin is re-roasted."),
@@ -47,7 +47,7 @@ export default [
     F("Which country is billy tea linked to?", "Australia", ["Canada", "Ireland", "India"], "Billy tea is linked to Australia."),
     F("What is a billy?", "a tin can pot", ["a teapot", "a mug", "a kettle drum"], "A billy is a tin can pot."),
     F("Where is billy tea brewed?", "over a campfire", ["on a stove", "in a microwave", "in the sun"], "Billy tea is brewed over a campfire."),
-    F("Which leaf is sometimes added to billy tea?", "gum leaf", ["mint leaf", "bay leaf", "basil leaf"], "Bushmen added a gum leaf."),
+    F("Which leaf is sometimes added to billy tea?", "gum leaf", ["mint leaf", "bay leaf", "basil leaf"], "Australian bushmen sometimes added a gum leaf to billy tea."),
     F("Which song mentions waiting till his billy boiled?", "Waltzing Matilda", ["Advance Australia Fair", "Home Among the Gum Trees", "Down Under"], "The Australian song Waltzing Matilda includes a line about waiting until a billy, or camp kettle, boils."),
     F("How do bushmen mix the leaves without a spoon?", "swinging the billy", ["shaking a bag", "blowing", "stirring with a stick only"], "Australian bushmen mix by swinging the billy."),
   ]),

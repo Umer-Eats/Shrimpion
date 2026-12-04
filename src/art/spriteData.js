@@ -525,6 +525,20 @@ export const SPRITES = {
     ],
     pal: { o: '#2a2a5a', w: '#fff0f7', g: '#7bd389', b: '#cfe9ff' },
   },
+  'icon-palette': {
+    rows: [
+      '..ooooo..',
+      '.owwwwwo.',
+      'owrwwwywo',
+      'owwwwwwwo',
+      'owgww..wo',
+      'owwww..o.',
+      'owwbwwwo.',
+      '.owwwwwo.',
+      '..ooooo..',
+    ],
+    pal: { o: '#5a3a1a', w: '#e8c48a', r: '#ff4f6a', y: '#ffd84f', g: '#4fd88a', b: '#4fa0ff' },
+  },
   'icon-quill': {
     rows: [
       '.......ff',

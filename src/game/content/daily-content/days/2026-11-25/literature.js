@@ -25,7 +25,7 @@ export default [
     F("Which dance does Salome perform?", "Dance of the Seven Veils", ["Tarantella", "Can-can", "Bolero"], "Salome performs the Dance of the Seven Veils."),
     F("Whose head does Salome demand?", "John the Baptist", ["Herod", "Pilate", "Judas"], "Salome demands John the Baptist's head."),
     F("Which artist illustrated Wilde's Salome?", "Aubrey Beardsley", ["Gustav Klimt", "Alphonse Mucha", "William Morris"], "Aubrey Beardsley illustrated Wilde's Salome."),
-    F("Which composer turned Salome into an opera?", "Richard Strauss", ["Giacomo Puccini", "Richard Wagner", "Claude Debussy"], "Richard Strauss made the opera."),
+    F("Which composer turned Salome into an opera?", "Richard Strauss", ["Giacomo Puccini", "Richard Wagner", "Claude Debussy"], "Richard Strauss turned Oscar Wilde’s Salome into an opera."),
   ]),
   T('mistral', 'Gabriela Mistral', [
     F("Which country was Gabriela Mistral from?", "Chile", ["Argentina", "Peru", "Mexico"], "Gabriela Mistral was from Chile."),
@@ -38,9 +38,9 @@ export default [
   T('pulitzer', 'The Pulitzer Prize', [
     F("Which publisher founded the Pulitzer Prize?", "Joseph Pulitzer", ["William Hearst", "Henry Luce", "Adolph Ochs"], "Joseph Pulitzer founded the Pulitzer Prize."),
     F("Which university runs the Pulitzer Prize?", "Columbia", ["Harvard", "Yale", "Princeton"], "Columbia runs the Pulitzer Prize."),
-    F("In which year was the first Pulitzer given?", "1917", ["1901", "1927", "1937"], "The first was given in 1917."),
-    F("Which rapper won a Pulitzer for music?", "Kendrick Lamar", ["Jay-Z", "Kanye West", "Drake"], "Kendrick Lamar won one."),
-    F("Who won four Pulitzers for poetry?", "Robert Frost", ["Emily Dickinson", "Walt Whitman", "Langston Hughes"], "Robert Frost won four."),
+    F("In which year was the first Pulitzer given?", "1917", ["1901", "1927", "1937"], "The first Pulitzer Prize was given in 1917."),
+    F("Which rapper won a Pulitzer for music?", "Kendrick Lamar", ["Jay-Z", "Kanye West", "Drake"], "Kendrick Lamar won a Pulitzer Prize for music."),
+    F("Who won four Pulitzers for poetry?", "Robert Frost", ["Emily Dickinson", "Walt Whitman", "Langston Hughes"], "Robert Frost is the only poet to win four Pulitzer Prizes for poetry."),
     F("Which Hemingway novel won the 1953 Pulitzer?", "The Old Man and the Sea", ["The Sun Also Rises", "A Farewell to Arms", "For Whom the Bell Tolls"], "Ernest Hemingway’s novel The Old Man and the Sea won the 1953 Pulitzer Prize for Fiction."),
   ]),
   T('utopia', 'Utopia by Thomas More', [
@@ -48,7 +48,7 @@ export default [
     F("In which year was Utopia published?", "1516", ["1416", "1616", "1716"], "Utopia by Thomas More was published in 1516."),
     F("Which language was Utopia written in?", "Latin", ["English", "Greek", "French"], "Utopia by Thomas More was written in Latin."),
     F("What does utopia mean in Greek?", "no place", ["good land", "perfect city", "far island"], "Utopia means no place in Greek."),
-    F("Which king had Thomas More executed?", "Henry VIII", ["Henry VII", "Edward VI", "James I"], "Henry VIII had him executed."),
+    F("Which king had Thomas More executed?", "Henry VIII", ["Henry VII", "Edward VI", "James I"], "Henry VIII had Thomas More, author of Utopia, executed."),
     F("What is an imagined bad society called?", "dystopia", ["utopia", "arcadia", "Eden"], "An imagined bad society is called dystopia."),
   ]),
 ];

@@ -8,7 +8,7 @@ export default [
     F("Which Greek thinker linked music to number ratios?", "Pythagoras", ["Euclid", "Plato", "Archimedes"], "Pythagoras linked music to ratios."),
     F("What ratio gives a perfect fifth?", "3 to 2", ["2 to 1", "5 to 3", "9 to 8"], "A perfect fifth is 3 to 2."),
     F("How many semitones are in an octave?", "12", ["7", "8", "10"], "An octave has 12 semitones."),
-    F("What tuning splits the octave into equal steps?", "equal temperament", ["just tuning", "mean tone", "Pythagorean"], "Equal steps come from equal temperament."),
+    F("What tuning splits the octave into equal steps?", "equal temperament", ["just tuning", "mean tone", "Pythagorean"], "In music, splitting the octave into equal steps is called equal temperament."),
     F("What frequency is the tuning note A above middle C?", "440 Hz", ["220 Hz", "261 Hz", "512 Hz"], "The tuning note A is 440 Hz."),
   ]),
   T('fourier', 'Joseph Fourier', [
@@ -22,7 +22,7 @@ export default [
   T('hilberts-problems', "Hilbert's 23 Problems", [
     F("How many problems did Hilbert list in 1900?", "23", ["7", "10", "100"], "David Hilbert’s famous list of mathematical problems from 1900 contains 23 entries."),
     F("In which city did Hilbert present his problems?", "Paris", ["Berlin", "Vienna", "London"], "Hilbert's 23 Problems presented them in Paris."),
-    F("Which of Hilbert's problems is still unsolved and famous?", "Riemann hypothesis", ["Fermat's theorem", "four color", "Poincaré"], "The Riemann hypothesis remains unsolved."),
+    F("Which of Hilbert's problems is still unsolved and famous?", "Riemann hypothesis", ["Fermat's theorem", "four color", "Poincaré"], "The Riemann hypothesis, one of Hilbert’s 23 problems, remains unsolved."),
     F("Who showed Hilbert's dream of complete math was impossible?", "Kurt Gödel", ["Alan Turing", "Emmy Noether", "John von Neumann"], "Kurt Gödel showed it was impossible."),
     F("Which German city was Hilbert's home university?", "Göttingen", ["Munich", "Heidelberg", "Bonn"], "Hilbert worked at Göttingen."),
     F("What is engraved on Hilbert's tombstone?", "We must know", ["Eureka", "QED", "I think"], "Hilbert's 23 Problems says We must know, we will know."),
@@ -49,6 +49,6 @@ export default [
     F("What do you get by adding odd numbers starting from 1?", "square numbers", ["primes", "cubes", "evens"], "Adding consecutive odd numbers starting with 1 produces square numbers."),
     F("What is a number that is both a square and a cube, after 1?", "64", ["16", "27", "100"], "The number 64 is the first positive integer after 1 that is both a perfect square and a perfect cube."),
     F("Which square number is the first that has three digits?", "100", ["81", "121", "99"], "The first three-digit square is 100."),
-    F("Who proved every number is a sum of four squares?", "Joseph-Louis Lagrange", ["Euler", "Fermat", "Gauss"], "Joseph-Louis Lagrange proved it in 1770."),
+    F("Who proved every number is a sum of four squares?", "Joseph-Louis Lagrange", ["Euler", "Fermat", "Gauss"], "Joseph-Louis Lagrange proved in 1770 that every whole number is a sum of four squares."),
   ]),
 ];

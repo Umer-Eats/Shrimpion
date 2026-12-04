@@ -46,7 +46,7 @@ export default [
   T('wild-things', 'Where the Wild Things Are', [
     F("Who wrote Where the Wild Things Are?", "Maurice Sendak", ["Dr. Seuss", "Eric Carle", "Shel Silverstein"], "Maurice Sendak wrote Where the Wild Things Are."),
     F("What is the boy's name?", "Max", ["Sam", "Jack", "Tom"], "The boy at the center of Where the Wild Things Are is named Max."),
-    F("What costume does Max wear?", "a wolf suit", ["a bear suit", "a lion suit", "a dragon suit"], "Max wears a wolf suit."),
+    F("What costume does Max wear?", "a wolf suit", ["a bear suit", "a lion suit", "a dragon suit"], "In Where the Wild Things Are, Max wears a wolf suit."),
     F("What do the Wild Things make Max?", "their king", ["their dinner", "their slave", "their prisoner"], "The Wild Things make Max their king."),
     F("What is waiting for Max when he returns home?", "his supper", ["his mother", "a present", "a dog"], "When Max returns, his supper is still hot."),
     F("What do the Wild Things start at Max's command?", "the wild rumpus", ["a war", "a feast", "a race"], "Max orders the wild rumpus to start."),

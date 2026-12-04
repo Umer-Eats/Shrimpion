@@ -12,7 +12,7 @@ export default [
   T('st-lawrence', 'The St. Lawrence', [
     F("Which country is the St. Lawrence River mainly in?", "Canada", ["USA", "Mexico", "Greenland"], "The St. Lawrence is mainly in Canada."),
     F("Which lakes does the St. Lawrence drain?", "Great Lakes", ["Finger Lakes", "Lake Winnipeg", "Lake Superior only"], "The St. Lawrence drains the Great Lakes."),
-    F("Which French city on the river is Canada's oldest?", "Quebec City", ["Montreal", "Ottawa", "Toronto"], "Quebec City is among the oldest."),
+    F("Which French city on the river is Canada's oldest?", "Quebec City", ["Montreal", "Ottawa", "Toronto"], "Quebec City, on the St. Lawrence River, is among Canada’s oldest cities."),
     F("Which explorer sailed up the St. Lawrence in 1535?", "Jacques Cartier", ["Samuel de Champlain", "John Cabot", "Henry Hudson"], "French explorer Jacques Cartier sailed up the St. Lawrence River in 1535."),
     F("Which shipping route lets big ships reach the Great Lakes?", "St. Lawrence Seaway", ["Erie Canal", "Panama Canal", "Rideau Canal"], "The St. Lawrence Seaway lets big ships through."),
     F("Which white whales live in the St. Lawrence?", "belugas", ["orcas", "narwhals", "humpbacks"], "White belugas live in Canada's St. Lawrence River estuary."),
@@ -28,7 +28,7 @@ export default [
   T('vesuvius', 'Mount Vesuvius', [
     F("In which country is Mount Vesuvius?", "Italy", ["Greece", "Spain", "France"], "Mount Vesuvius is in Italy."),
     F("Which Roman town did Vesuvius bury in 79 AD?", "Pompeii", ["Rome", "Ostia", "Capua"], "Mount Vesuvius buried the Roman town of Pompeii during its eruption in 79 AD."),
-    F("Which other town was buried with Pompeii?", "Herculaneum", ["Naples", "Sorrento", "Amalfi"], "Herculaneum was also buried."),
+    F("Which other town was buried with Pompeii?", "Herculaneum", ["Naples", "Sorrento", "Amalfi"], "The eruption of Mount Vesuvius buried Herculaneum along with Pompeii."),
     F("Which big city lies near Vesuvius?", "Naples", ["Milan", "Venice", "Florence"], "Naples lies near Vesuvius."),
     F("Who wrote an eyewitness letter about the eruption?", "Pliny the Younger", ["Julius Caesar", "Virgil", "Cicero"], "Pliny the Younger wrote an eyewitness letter about the eruption."),
     F("What type of eruption is named after Pliny?", "Plinian", ["Hawaiian", "Strombolian", "Vulcanian"], "Huge explosive blasts are called Plinian eruptions."),

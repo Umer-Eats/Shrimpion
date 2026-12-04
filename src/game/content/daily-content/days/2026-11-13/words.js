@@ -43,7 +43,7 @@ export default [
   ]),
   T('words-of-year', 'Words of the Year', [
     F("Which dictionary picks an annual Word of the Year in Britain?", "Oxford", ["Collins only", "Chambers", "Webster"], "Oxford picks a Word of the Year."),
-    F("Which pandemic-era word was popular in 2020?", "lockdown", ["staycation", "selfie", "vape"], "Collins chose lockdown in 2020."),
+    F("Which pandemic-era word was popular in 2020?", "lockdown", ["staycation", "selfie", "vape"], "Collins Dictionary chose lockdown as its word of the year in 2020."),
     F("Which photo word was Oxford's 2013 Word of the Year?", "selfie", ["emoji", "hashtag", "meme"], "Oxford picked selfie in 2013."),
     F("Which word was Oxford's 2016 choice after big votes?", "post-truth", ["Brexit", "fake news", "woke"], "Oxford chose post-truth in 2016."),
     F("Which internet word was Oxford's 2024 pick?", "brain rot", ["rizz", "goblin mode", "slay"], "Oxford chose brain rot in 2024."),

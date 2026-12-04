@@ -15,7 +15,7 @@ export default [
     F("Which city was the band from?", "Chicago", ["Detroit", "Memphis", "Los Angeles"], "Earth, Wind & Fire came from Chicago."),
     F("Which African instrument did Maurice White play?", "kalimba", ["djembe", "kora", "balafon"], "Earth, Wind & Fire played the kalimba."),
     F("Which singer's falsetto defined the band?", "Philip Bailey", ["Maurice White", "Al McKay", "Larry Dunn"], "Singer Philip Bailey’s falsetto helped define the sound of Earth, Wind & Fire."),
-    F("What is the band name based on?", "astrology", ["a film", "a book", "a song"], "The name is based on astrology."),
+    F("What is the band name based on?", "astrology", ["a film", "a book", "a song"], "The band name Earth, Wind & Fire is based on astrology."),
   ]),
   T('celesta', 'The Celesta', [
     F("What kind of instrument is the celesta?", "keyboard", ["string", "wind", "drum"], "The celesta is a keyboard."),
@@ -31,7 +31,7 @@ export default [
     F("Which two islands have the main gamelan styles?", "Java and Bali", ["Sumatra and Borneo", "Lombok and Timor", "Bali and Sulawesi"], "The main styles are Java and Bali."),
     F("Which French composer was inspired by gamelan in 1889?", "Claude Debussy", ["Maurice Ravel", "Erik Satie", "Hector Berlioz"], "Claude Debussy inspired by gamelan in 1889."),
     F("Where was Debussy's gamelan moment?", "Paris World's Fair", ["Java", "London", "Bali"], "Gamelan heard it at the Paris World's Fair."),
-    F("Which gong is the biggest in a gamelan?", "gong ageng", ["bonang", "kenong", "saron"], "The biggest is the gong ageng."),
+    F("Which gong is the biggest in a gamelan?", "gong ageng", ["bonang", "kenong", "saron"], "The biggest gong in a gamelan is the gong ageng."),
   ]),
   T('nutcracker', 'The Nutcracker', [
     F("Who composed The Nutcracker?", "Tchaikovsky", ["Stravinsky", "Prokofiev", "Rachmaninoff"], "Tchaikovsky composed The Nutcracker."),
@@ -50,10 +50,10 @@ export default [
     F("Which bandleader did Cruz often record with?", "Tito Puente", ["Desi Arnaz", "Pérez Prado", "Xavier Cugat"], "Celia Cruz recorded with Tito Puente."),
   ]),
   T('lullabies', 'Lullabies', [
-    F("Which composer's Wiegenlied is a famous lullaby?", "Brahms", ["Mozart", "Bach", "Chopin"], "The famous one is by Brahms."),
+    F("Which composer's Wiegenlied is a famous lullaby?", "Brahms", ["Mozart", "Bach", "Chopin"], "The famous lullaby Wiegenlied is by Brahms."),
     F("Which nursery lullaby ends with the cradle falling?", "Rock-a-bye Baby", ["Hush Little Baby", "Twinkle Twinkle", "Brahms Lullaby"], "Rock-a-bye Baby has the fall."),
-    F("Which lullaby promises a mockingbird?", "Hush, Little Baby", ["Rock-a-bye Baby", "All the Pretty Horses", "Sleep Baby Sleep"], "Hush, Little Baby promises one."),
-    F("Which time signature do many lullabies use?", "6/8", ["4/4", "2/4", "5/4"], "Many use a rocking 6/8."),
+    F("Which lullaby promises a mockingbird?", "Hush, Little Baby", ["Rock-a-bye Baby", "All the Pretty Horses", "Sleep Baby Sleep"], "The lullaby Hush, Little Baby promises a mockingbird."),
+    F("Which time signature do many lullabies use?", "6/8", ["4/4", "2/4", "5/4"], "Many lullabies rock gently in 6/8 time."),
     F("Which word does lullaby come from?", "lulla and bye", ["lull and baby", "lily and by", "lute and ballad"], "Lullabies comes from lulla and bye."),
     F("Which Spanish word means lullaby?", "nana", ["canción", "cuna", "arrorró only"], "In Spanish a lullaby is a nana."),
   ]),

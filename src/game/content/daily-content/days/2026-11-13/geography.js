@@ -47,7 +47,7 @@ export default [
     F("What was the Dardanelles called in ancient times?", "Hellespont", ["Bosporus", "Propontis", "Pontus"], "The Dardanelles was called the Hellespont."),
     F("Which WWI campaign was fought near the Dardanelles?", "Gallipoli", ["Somme", "Verdun", "Ypres"], "The Gallipoli campaign of World War I was fought around the Dardanelles."),
     F("Which poet swam the Hellespont in 1810?", "Lord Byron", ["Percy Shelley", "John Keats", "Homer"], "The poet Lord Byron swam across the Hellespont in 1810."),
-    F("Which ancient city lies near the Dardanelles?", "Troy", ["Sparta", "Athens", "Carthage"], "The ruins of Troy lie nearby."),
+    F("Which ancient city lies near the Dardanelles?", "Troy", ["Sparta", "Athens", "Carthage"], "The ruins of Troy lie near the Dardanelles."),
   ]),
   T('disputed-territories', 'Disputed Territories', [
     F("Which region is disputed by India and Pakistan?", "Kashmir", ["Tibet", "Punjab", "Bengal"], "Kashmir is disputed by India and Pakistan."),
@@ -55,6 +55,6 @@ export default [
     F("What do Argentines call the Falklands?", "Las Malvinas", ["Las Canarias", "Tierra del Fuego", "Las Islas"], "Argentines call them Las Malvinas."),
     F("Which territory in North Africa is claimed by Morocco?", "Western Sahara", ["Libya", "Tunisia", "Mauritania"], "Morocco claims Western Sahara."),
     F("Which tiny rock did Canada and Denmark once argue over?", "Hans Island", ["Ellesmere", "Baffin", "Rockall"], "Disputed Territories argued over Hans Island with flags and whisky."),
-    F("How was the Hans Island dispute settled in 2022?", "split in half", ["sold", "flooded", "a duel"], "In 2022 it was split in half."),
+    F("How was the Hans Island dispute settled in 2022?", "split in half", ["sold", "flooded", "a duel"], "In 2022, Canada and Denmark settled the Hans Island dispute when the island was split in half."),
   ]),
 ];

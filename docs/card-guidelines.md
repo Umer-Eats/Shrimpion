@@ -6,7 +6,7 @@ Every info card belongs to a **topic**: a theme with six facts, ordered from Com
 
 Pick themes a curious person would be glad to learn about:
 
-- art, artists, famous paintings, sculpture and architecture
+- art, artists, famous paintings, sculpture and architecture (Art topics: one piece per topic, see [Art](#art))
 - geography: places, landmarks, rivers, straits, deserts, islands, borders
 - specific historical events, empires, expeditions, inventions and the people behind them
 - engineering designs and their history (bridges, canals, engines, ships, aircraft)
@@ -78,6 +78,48 @@ Before adding a date to the schedule, read each quiz question beside its main te
 - Check the image itself, its source description, and its relationship to the card. An automatic title match is a candidate, not proof of an editorial review. Keep unresolved matches visible in the image audit rather than counting category placeholders as reviewed photographs.
 - When checking a photo, also reread the main sentence beside the quiz. Name the specific tea, language, work, person, or process in that sentence. A photograph, topic heading, or caption cannot repair an unnamed subject or supply a missing quiz clue.
 - Treat rankings and origin stories carefully: date a changing ranking and label a legend or traditional explanation as such. Distinguish a film adaptation from the original book when a scene or custom occurs only in the adaptation.
+
+### Picture rules by category
+
+These rules decide *what* a card's picture shows. `scripts/apply-category-image-rules.mjs` applies them after `fill-card-images.mjs` (both run with `npm run find:images`).
+
+Check a card's existing picture before replacing it. A picture that already shows the card's specific subject stays, even if its title differs from the answer (a photo of *Dodonaea viscosa* on the card for "aalii"). Replace a picture only when it is missing, generic (a "supporting image" or a picture merely "related to" the topic), off-topic (a song, film or band that shares the name), or breaks the rule for its category below. Add a picture where a card has none.
+
+| Category | The picture shows |
+| --- | --- |
+| **Words** | A specific picture of what the word names, when the card already has one. Otherwise, the place where the word comes from: a map or view of the region of its origin language (Latin → the Roman world, Old Norse → Scandinavia, Nahuatl → the Aztec heartland). Do not use a picture of a loosely related object, a namesake, or a similarly spelled subject. A screenshot of the definition on a dictionary website is the only alternative: a definition card whose origin is unknown shows the category's dictionary picture. |
+| **Literature** | The author's portrait, the work's front cover or title page, or a character or scene from the work. Every topic must picture both its author and its cover: in a one-book topic, one card shows the author and another shows the cover; in a topic of several works, each card shows its own work's cover and the first card shows that work's author. Never an adaptation poster or an unrelated "supporting" picture. |
+| **Science** | A diagram of the concept, or a picture that directly shows the topic. A scientist's card shows the scientist. An animal card shows the animal itself, never its range map, its country, or its habitat. |
+| **Math** | An image of the formula, theorem or diagram the card uses. A mathematician's card shows the mathematician. Do not use a photo of the setting of a worked case (a bakery, an aquarium). |
+| **Tea** | The named tea itself (its leaves, liquor or a picked sample of that style). Use a generic process or teaware picture only when the card names no tea. |
+| **Animals, anywhere** | A photograph of the animal itself, never a location. |
+| **Art** | The art piece itself, its place of origin or current home, or its creator. |
+
+Pictures may come from any source and under any license. Look past Wikipedia lead images: the scripts try a specialist source first and fall back to Wikipedia, then to a Wikimedia Commons file search (`scripts/lib/image-sources.mjs`):
+
+| Subject | First source |
+| --- | --- |
+| Art pieces | Museum open-access collections: Art Institute of Chicago, The Metropolitan Museum of Art, Cleveland Museum of Art |
+| Books | Open Library cover images |
+| Animals | iNaturalist taxon photos, matched on the scientific name |
+| Everything else | The Wikipedia lead image of the subject's article |
+
+### Definition cards
+
+A definition card teaches what a word means ("The noun bear means …"). Every definition card must also teach the word's origin in its main sentence, for example "Word origin: Old English." Use the earliest attested language in the word's etymology (skip reconstructed proto-languages), checked against [Wiktionary](https://en.wiktionary.org/) or a dictionary. For a word formed in English from existing English parts, say so. The picture shows the place of that origin (see the Words row above). The origin must not repeat the answer, so the answer still appears exactly once.
+
+## Art
+
+Art is a rotating category, like Literature: each topic is one art piece (a painting, sculpture, building, mosaic, print or tapestry), and its six cards build from the famous to the specific. Every art topic covers:
+
+1. **Creator**: who made the piece (or the culture that made it, if the maker is unknown).
+2. **Where it is**: the museum, church, site or city that holds the piece today.
+3. **Origin**: when and where the piece was made, or what it was made for.
+4. **Relevance**: why the piece matters: the movement it started, the record it holds, the influence it had.
+5. **Specific detail**: a material, technique, hidden feature, size, or story about the piece.
+6. **Deep cut**: something about the creator, the piece's history (a theft, a restoration, a rediscovery) or the place it came from that a fan would know.
+
+Pictures for Art show the piece itself, the place where it was made or is kept, or its creator, matched to what each card teaches: the creator card shows the creator, the location card shows the museum or site, and the other cards show the piece. Art topics live in `src/game/content/daily-content/art/index.js`; their pictures are found by `scripts/find-art-images.mjs`. Art subjects belong to Art: Classic no longer adds new art topics.
 
 ## Uniqueness
 

@@ -4,7 +4,7 @@ export default [
   T('saint-saens', 'Camille Saint-Saëns', [
     F("Which country was Camille Saint-Saëns from?", "France", ["Belgium", "Germany", "Italy"], "Camille Saint-Saëns was from France."),
     F("Which Saint-Saëns suite features many animals?", "Carnival of the Animals", ["Peter and the Wolf", "The Firebird", "Pictures at an Exhibition"], "Camille Saint-Saëns’s suite Carnival of the Animals depicts different creatures through musical portraits."),
-    F("Which graceful bird is the cello solo in that suite?", "The Swan", ["The Cuckoo", "The Hen", "The Peacock"], "The cello plays The Swan."),
+    F("Which graceful bird is the cello solo in that suite?", "The Swan", ["The Cuckoo", "The Hen", "The Peacock"], "In Saint-Saëns’s Carnival of the Animals, the cello plays The Swan."),
     F("Which giant instrument stars in his Symphony No. 3?", "organ", ["harp", "piano", "tuba"], "The organ is featured in Camille Saint-Saëns’s Symphony No. 3, often called the Organ Symphony."),
     F("Which pig film used his Symphony No. 3 theme?", "Babe", ["Shrek", "Up", "Bambi"], "The film Babe uses a theme from Camille Saint-Saëns’s Symphony No. 3."),
     F("What did Saint-Saëns forbid during his lifetime?", "publishing Carnival", ["playing organ", "recording", "travel"], "Camille Saint-Saëns forbade publishing Carnival while alive."),
@@ -53,8 +53,8 @@ export default [
     F("What does a cappella singing leave out?", "instruments", ["words", "melody", "harmony"], "A Cappella is sung without instruments."),
     F("What does a cappella mean in Italian?", "in the chapel style", ["with voices", "without music", "in the street"], "A cappella means in the chapel style in Italian."),
     F("Which film franchise made college a cappella famous?", "Pitch Perfect", ["Glee", "Sister Act", "High School Musical"], "Pitch Perfect made college a cappella famous."),
-    F("Which group had a hit with The Lion Sleeps Tonight?", "The Tokens", ["Pentatonix", "The Beach Boys", "The Platters"], "The Tokens had the hit."),
-    F("What is vocal percussion called?", "beatboxing", ["scatting", "humming", "yodeling"], "Vocal drumming is beatboxing."),
-    F("Which group won The Sing-Off and became YouTube stars?", "Pentatonix", ["Straight No Chaser", "Home Free", "Take 6"], "Pentatonix won The Sing-Off."),
+    F("Which group had a hit with The Lion Sleeps Tonight?", "The Tokens", ["Pentatonix", "The Beach Boys", "The Platters"], "The Tokens had a hit with The Lion Sleeps Tonight."),
+    F("What is vocal percussion called?", "beatboxing", ["scatting", "humming", "yodeling"], "Vocal drumming in a cappella music is beatboxing."),
+    F("Which group won The Sing-Off and became YouTube stars?", "Pentatonix", ["Straight No Chaser", "Home Free", "Take 6"], "The a cappella group Pentatonix won The Sing-Off."),
   ]),
 ];

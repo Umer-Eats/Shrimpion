@@ -4,7 +4,7 @@ export default [
   T('satie', 'Erik Satie', [
     F("Which country was Erik Satie from?", "France", ["Belgium", "Spain", "Italy"], "Erik Satie was from France."),
     F("Which gentle piano pieces made Satie famous?", "Gymnopédies", ["Nocturnes", "Preludes", "Etudes"], "Erik Satie’s Gymnopédies made him famous."),
-    F("Which piece is meant to be played 840 times?", "Vexations", ["Gnossiennes", "Parade", "Socrate"], "Vexations repeats 840 times."),
+    F("Which piece is meant to be played 840 times?", "Vexations", ["Gnossiennes", "Parade", "Socrate"], "Erik Satie’s Vexations is meant to be played 840 times."),
     F("What did Satie call music meant to be ignored?", "furniture music", ["wallpaper music", "elevator music", "silent music"], "Erik Satie coined the term furniture music for pieces intended to blend into the background."),
     F("Which Montmartre cabaret did Satie play piano in?", "Le Chat Noir", ["Moulin Rouge", "Folies Bergère", "Lapin Agile"], "Erik Satie played at Le Chat Noir."),
     F("Which ballet did Satie create with Picasso?", "Parade", ["Firebird", "Rite of Spring", "Petrushka"], "Satie and Picasso made Parade."),
@@ -12,7 +12,7 @@ export default [
   T('rhcp', 'Red Hot Chili Peppers', [
     F("Which city did the Red Hot Chili Peppers form in?", "Los Angeles", ["San Francisco", "Seattle", "New York"], "The Red Hot Chili Peppers formed in Los Angeles."),
     F("Which bassist is famous for slap bass in the band?", "Flea", ["Krist Novoselic", "Les Claypool", "Geddy Lee"], "Red Hot Chili Peppers bassist Flea is known for his slap bass technique."),
-    F("Who is the band's lead singer?", "Anthony Kiedis", ["Eddie Vedder", "Chris Cornell", "Scott Weiland"], "Anthony Kiedis sings."),
+    F("Who is the band's lead singer?", "Anthony Kiedis", ["Eddie Vedder", "Chris Cornell", "Scott Weiland"], "Anthony Kiedis is the lead singer of the Red Hot Chili Peppers."),
     F("Which song says I don't ever want to feel like I did that day?", "Under the Bridge", ["Scar Tissue", "Otherside", "Californication"], "Red Hot Chili Peppers' Under the Bridge includes the line I don't ever want to feel like I did that day."),
     F("Which album shares its name with a song about Hollywood dreams?", "Californication", ["Stadium Arcadium", "By the Way", "Freaky Styley"], "Red Hot Chili Peppers released the album Californication."),
     F("Which guitarist rejoined the band in 2019?", "John Frusciante", ["Josh Klinghoffer", "Dave Navarro", "Hillel Slovak"], "Guitarist John Frusciante rejoined the Red Hot Chili Peppers in 2019."),

@@ -26,7 +26,7 @@ export default [
     F("Which Oxford college is named after her?", "Somerville College", ["Balliol", "Magdalen", "Merton"], "Somerville College at the University of Oxford was named for the mathematician and writer Mary Somerville."),
   ]),
   T('unexpected-hanging', 'The Unexpected Hanging Paradox', [
-    F("What does the judge say about the hanging day?", "it will be a surprise", ["it is Friday", "it is Monday", "it is cancelled"], "The judge says it will be a surprise."),
+    F("What does the judge say about the hanging day?", "it will be a surprise", ["it is Friday", "it is Monday", "it is cancelled"], "In the unexpected hanging paradox, the judge tells the prisoner the day of his hanging: it will be a surprise."),
     F("Which day does the prisoner first rule out?", "Friday", ["Monday", "Wednesday", "Sunday"], "The prisoner in the unexpected hanging paradox first rules out Friday."),
     F("What does the prisoner conclude?", "it can't happen", ["it's Monday", "it's Friday", "he is free"], "The prisoner in the unexpected hanging paradox concludes it can't happen."),
     F("What happens in the end?", "it is a surprise anyway", ["he escapes", "the judge resigns", "it's cancelled"], "In the unexpected hanging paradox, the prisoner rules out every date, yet in the end it is a surprise anyway."),
@@ -39,7 +39,7 @@ export default [
     F("What does Plimpton 322 list?", "Pythagorean triples", ["prime numbers", "star positions", "tax records"], "Plimpton 322 lists Pythagorean triples."),
     F("About how old is Plimpton 322?", "3,800 years", ["800 years", "2,000 years", "10,000 years"], "Plimpton 322 is about 3,800 years old."),
     F("Which university library holds it?", "Columbia", ["Yale", "Oxford", "Harvard"], "Plimpton 322 is held at Columbia."),
-    F("Which number base did Babylonians use?", "base 60", ["base 10", "base 2", "base 12"], "Babylonian scribes used base 60."),
+    F("Which number base did Babylonians use?", "base 60", ["base 10", "base 2", "base 12"], "The Babylonian scribes who wrote Plimpton 322 counted in base 60."),
   ]),
   T('hexagons-nature', 'The Hexagon in Nature', [
     F("Which insects build hexagonal cells?", "bees", ["ants", "wasps only", "termites"], "Hexagonal cells are built by bees."),
@@ -54,7 +54,7 @@ export default [
     F("Which country was D. R. Kaprekar from?", "India", ["Pakistan", "Sri Lanka", "Nepal"], "Kaprekar was from India."),
     F("What do you subtract to reach 6174?", "digits big minus small", ["digits added", "squares", "primes"], "In the routine leading to 6174, you arrange the same four digits big minus small and repeat the subtraction."),
     F("At most how many steps reach 6174?", "seven", ["three", "ten", "twelve"], "For any four-digit starting number with at least two distinct digits, Kaprekar’s routine reaches 6174 in at most seven steps."),
-    F("Which kind of numbers don't work for the trick?", "all same digits", ["even numbers", "primes", "odd numbers"], "Numbers with all same digits fail."),
+    F("Which kind of numbers don't work for the trick?", "all same digits", ["even numbers", "primes", "odd numbers"], "Kaprekar’s trick fails for numbers made of all same digits, like 3333."),
     F("What was Kaprekar's job?", "schoolteacher", ["professor", "banker", "engineer"], "Kaprekar's Constant was a schoolteacher."),
   ]),
 ];

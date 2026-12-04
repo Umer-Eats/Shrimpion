@@ -1,0 +1,732 @@
+{
+  "words.idioms.2": {
+    "titles": [
+      "Spilling the beans"
+    ]
+  },
+  "words.idioms.6": {
+    "titles": [
+      "The whole nine yards"
+    ]
+  },
+  "words.latin-phrases.1": {
+    "titles": [
+      "Et cetera"
+    ]
+  },
+  "words.words-from-japanese.6": {
+    "titles": [
+      "Squad leader"
+    ]
+  },
+  "words.acronyms.3": {
+    "titles": [
+      "Scuba diving"
+    ]
+  },
+  "words.words-from-nahuatl.4": {
+    "titles": [
+      "Chili pepper"
+    ]
+  },
+  "words.month-names.1": {
+    "titles": [
+      "Janus"
+    ]
+  },
+  "words.words-from-norse.3": {
+    "titles": [
+      "Berserker"
+    ]
+  },
+  "words.pangrams.4": {
+    "titles": [
+      "Pangram"
+    ]
+  },
+  "words.tongue-twisters.1": {
+    "titles": [
+      "She Sells Seashells"
+    ]
+  },
+  "words.tongue-twisters.6": {
+    "titles": [
+      "Tongue twister"
+    ]
+  },
+  "words.heteronyms.3": {
+    "titles": [
+      "Tear (cloth)"
+    ]
+  },
+  "words.heteronyms.6": {
+    "titles": [
+      "Heteronym (linguistics)"
+    ]
+  },
+  "words.long-words.1": {
+    "titles": [
+      "Sesquipedalianism"
+    ]
+  },
+  "words.long-words.5": {
+    "titles": [
+      "Floccinaucinihilipilification"
+    ]
+  },
+  "words.mondegreens.1": {
+    "titles": [
+      "Mondegreen"
+    ]
+  },
+  "words.mondegreens.2": {
+    "titles": [
+      "Sylvia Wright"
+    ]
+  },
+  "words.mondegreens.5": {
+    "titles": [
+      "Mondegreen"
+    ]
+  },
+  "words.contronyms.4": {
+    "titles": [
+      "Auto-antonym"
+    ]
+  },
+  "words.contronyms.5": {
+    "titles": [
+      "Auto-antonym"
+    ]
+  },
+  "words.spelling-bees.3": {
+    "titles": [
+      "92nd Scripps National Spelling Bee"
+    ]
+  },
+  "words.words-from-dutch.5": {
+    "titles": [
+      "Ice skate"
+    ]
+  },
+  "words.lost-letters.2": {
+    "titles": [
+      "Thorn (letter)"
+    ]
+  },
+  "words.lost-letters.4": {
+    "titles": [
+      "Æ"
+    ]
+  },
+  "words.place-name-endings.1": {
+    "titles": [
+      "Burgh"
+    ]
+  },
+  "words.place-name-endings.2": {
+    "titles": [
+      "Castra"
+    ]
+  },
+  "words.place-name-endings.4": {
+    "titles": [
+      "Ford (crossing)"
+    ]
+  },
+  "words.place-name-endings.6": {
+    "titles": [
+      "Glade (geography)"
+    ]
+  },
+  "words.nato-alphabet.5": {
+    "titles": [
+      "NATO phonetic alphabet"
+    ]
+  },
+  "words.nato-alphabet.6": {
+    "titles": [
+      "NATO phonetic alphabet"
+    ]
+  },
+  "words.words-changed-meaning.6": {
+    "titles": [
+      "Semantic change"
+    ]
+  },
+  "words.kennings.1": {
+    "titles": [
+      "Kenning"
+    ]
+  },
+  "words.latin-mottos.5": {
+    "titles": [
+      "Semper fidelis"
+    ]
+  },
+  "words.legal-latin.1": {
+    "titles": [
+      "Habeas corpus"
+    ]
+  },
+  "words.legal-latin.2": {
+    "titles": [
+      "Pro bono"
+    ]
+  },
+  "words.legal-latin.4": {
+    "titles": [
+      "Subpoena"
+    ]
+  },
+  "words.legal-latin.6": {
+    "titles": [
+      "In loco parentis"
+    ]
+  },
+  "words.yiddish-words.3": {
+    "titles": [
+      "Snack"
+    ]
+  },
+  "words.tolkien-languages.6": {
+    "titles": [
+      "Khuzdul"
+    ]
+  },
+  "words.medical-terms.2": {
+    "titles": [
+      "Surgery"
+    ]
+  },
+  "words.malay-words.3": {
+    "titles": [
+      "Running amok"
+    ]
+  },
+  "words.malay-words.6": {
+    "titles": [
+      "Junk (ship)"
+    ]
+  },
+  "words.neologisms.1": {
+    "titles": [
+      "Neologism"
+    ]
+  },
+  "words.persian-words.5": {
+    "titles": [
+      "Caravan (travellers)"
+    ]
+  },
+  "words.back-formations.5": {
+    "titles": [
+      "Pea"
+    ]
+  },
+  "words.computer-words.1": {
+    "titles": [
+      "Software bug"
+    ]
+  },
+  "words.computer-words.3": {
+    "titles": [
+      "Byte"
+    ]
+  },
+  "words.afrikaans-zulu.2": {
+    "titles": [
+      "Great Trek"
+    ]
+  },
+  "words.afrikaans-zulu.4": {
+    "titles": [
+      "Animal track"
+    ]
+  },
+  "words.hyperbole-litotes.1": {
+    "titles": [
+      "Hyperbole"
+    ]
+  },
+  "words.hyperbole-litotes.2": {
+    "titles": [
+      "Hyperbole"
+    ]
+  },
+  "words.hyperbole-litotes.3": {
+    "titles": [
+      "Litotes"
+    ]
+  },
+  "words.hyperbole-litotes.4": {
+    "titles": [
+      "Litotes"
+    ]
+  },
+  "words.scots.4": {
+    "titles": [
+      "Kirk"
+    ]
+  },
+  "words.gaelic-words.3": {
+    "titles": [
+      "Bog"
+    ]
+  },
+  "words.icelandic.4": {
+    "titles": [
+      "Thorn (letter)"
+    ]
+  },
+  "words.icelandic.6": {
+    "titles": [
+      "Sagas of Icelanders"
+    ]
+  },
+  "words.clipped-words.5": {
+    "titles": [
+      "Taxicab"
+    ]
+  },
+  "words.ballet-terms.3": {
+    "titles": [
+      "Plié"
+    ]
+  },
+  "words.finnish-hungarian.3": {
+    "titles": [
+      "Finnic languages"
+    ]
+  },
+  "words.finnish-hungarian.6": {
+    "titles": [
+      "Hungarian noun phrase"
+    ]
+  },
+  "words.norman-english.6": {
+    "titles": [
+      "Influence of French on English"
+    ]
+  },
+  "words.hawaiian.6": {
+    "titles": [
+      "ʻOkina"
+    ]
+  },
+  "words.retronyms.6": {
+    "titles": [
+      "Frank Mankiewicz"
+    ]
+  },
+  "words.maori.6": {
+    "titles": [
+      "Kiwi (bird)"
+    ]
+  },
+  "words.italian-music-words.4": {
+    "titles": [
+      "Tempo"
+    ]
+  },
+  "words.italian-music-words.5": {
+    "titles": [
+      "Dynamics (music)"
+    ]
+  },
+  "words.italian-music-words.6": {
+    "titles": [
+      "Staccato"
+    ]
+  },
+  "words.russian-words.3": {
+    "titles": [
+      "Mikhail Gorbachev"
+    ]
+  },
+  "words.number-words.3": {
+    "titles": [
+      "Googol"
+    ]
+  },
+  "words.number-words.5": {
+    "titles": [
+      "Kilo-"
+    ]
+  },
+  "words.indo-european.5": {
+    "titles": [
+      "Basque language"
+    ]
+  },
+  "words.colour-words.1": {
+    "titles": [
+      "Orange (fruit)"
+    ]
+  },
+  "words.colour-words.6": {
+    "titles": [
+      "Shades of blue"
+    ]
+  },
+  "words.sports-words.2": {
+    "titles": [
+      "Links (golf)"
+    ]
+  },
+  "words.sports-words.3": {
+    "titles": [
+      "Tennis scoring system"
+    ]
+  },
+  "words.sports-words.6": {
+    "titles": [
+      "Golf scoring"
+    ]
+  },
+  "words.portuguese-words.3": {
+    "titles": [
+      "Fetishism"
+    ]
+  },
+  "words.pig-latin.2": {
+    "titles": [
+      "Verlan"
+    ]
+  },
+  "words.pig-latin.3": {
+    "titles": [
+      "Verlan"
+    ]
+  },
+  "words.animal-idioms.1": {
+    "titles": [
+      "Letting the cat out of the bag"
+    ]
+  },
+  "words.animal-idioms.4": {
+    "titles": [
+      "Idiom"
+    ]
+  },
+  "words.animal-idioms.5": {
+    "titles": [
+      "Elephant in the room"
+    ]
+  },
+  "words.tagalog.2": {
+    "titles": [
+      "Filipino language"
+    ]
+  },
+  "words.tagalog.3": {
+    "titles": [
+      "Yo-yo"
+    ]
+  },
+  "words.tagalog.4": {
+    "titles": [
+      "Spanish influence on Filipino culture"
+    ]
+  },
+  "words.military-words.1": {
+    "titles": [
+      "Leave (military)"
+    ]
+  },
+  "words.military-words.3": {
+    "titles": [
+      "Feint"
+    ]
+  },
+  "words.tamil-words.5": {
+    "titles": [
+      "Sangam literature"
+    ]
+  },
+  "words.endangered-languages.1": {
+    "titles": [
+      "Endangered language"
+    ]
+  },
+  "words.endangered-languages.3": {
+    "titles": [
+      "Cornish language"
+    ]
+  },
+  "words.endangered-languages.4": {
+    "titles": [
+      "Manx language"
+    ]
+  },
+  "words.accents-dialects.2": {
+    "titles": [
+      "Received Pronunciation"
+    ]
+  },
+  "words.accents-dialects.6": {
+    "titles": [
+      "Henry Higgins"
+    ]
+  },
+  "words.body-idioms.1": {
+    "titles": [
+      "An arm and a leg"
+    ]
+  },
+  "words.body-idioms.4": {
+    "titles": [
+      "Leg-pulling"
+    ]
+  },
+  "words.body-idioms.5": {
+    "titles": [
+      "Agreement"
+    ]
+  },
+  "words.tok-pisin.2": {
+    "titles": [
+      "Tok Pisin"
+    ]
+  },
+  "words.tok-pisin.3": {
+    "titles": [
+      "Creole language"
+    ]
+  },
+  "words.legal-words.1": {
+    "titles": [
+      "Habeas corpus"
+    ]
+  },
+  "words.legal-words.2": {
+    "titles": [
+      "Pro bono"
+    ]
+  },
+  "words.polynesian-words.6": {
+    "titles": [
+      "Mana (Oceanian cultures)"
+    ]
+  },
+  "words.hobo-codes.1": {
+    "titles": [
+      "Hobo"
+    ]
+  },
+  "words.hobo-codes.3": {
+    "titles": [
+      "Hobo"
+    ]
+  },
+  "words.hobo-codes.5": {
+    "titles": [
+      "Follow the Drinkin' Gourd"
+    ]
+  },
+  "words.hobo-codes.6": {
+    "titles": [
+      "Big Dipper"
+    ]
+  },
+  "words.weather-idioms.4": {
+    "titles": [
+      "John Dennis (dramatist)"
+    ]
+  },
+  "words.toponyms.1": {
+    "titles": [
+      "Toponymy"
+    ]
+  },
+  "words.emoticons.2": {
+    "titles": [
+      "Emoticon"
+    ]
+  },
+  "words.printers-case.3": {
+    "titles": [
+      "Printer's devil"
+    ]
+  },
+  "words.money-words.5": {
+    "titles": [
+      "Nickel (United States coin)"
+    ]
+  },
+  "words.plant-names.2": {
+    "titles": [
+      "Bellis perennis"
+    ]
+  },
+  "words.plant-names.6": {
+    "titles": [
+      "Aster (genus)"
+    ]
+  },
+  "words.ship-words.3": {
+    "titles": [
+      "Bow (watercraft)"
+    ]
+  },
+  "words.celtic-words.5": {
+    "titles": [
+      "Cockle (bivalve)"
+    ]
+  },
+  "words.literary-words.3": {
+    "titles": [
+      "Big Brother (Nineteen Eighty-Four)"
+    ]
+  },
+  "words.time-words.1": {
+    "titles": [
+      "Thor"
+    ]
+  },
+  "words.time-words.4": {
+    "titles": [
+      "12-hour clock"
+    ]
+  },
+  "words.mythical-creatures.3": {
+    "titles": [
+      "Phoenix (mythology)"
+    ]
+  },
+  "words.shakespeare-insults.5": {
+    "titles": [
+      "Cur"
+    ]
+  },
+  "words.text-abbreviations.2": {
+    "titles": [
+      "Shaking my head"
+    ]
+  },
+  "words.text-abbreviations.3": {
+    "titles": [
+      "Internet slang"
+    ]
+  },
+  "words.text-abbreviations.4": {
+    "titles": [
+      "AFK"
+    ]
+  },
+  "words.text-abbreviations.5": {
+    "titles": [
+      "TL;DR"
+    ]
+  },
+  "words.text-abbreviations.6": {
+    "titles": [
+      "Laughter"
+    ]
+  },
+  "words.measurement-words.4": {
+    "titles": [
+      "Kilo-"
+    ]
+  },
+  "words.dog-breeds.2": {
+    "titles": [
+      "Chihuahua (dog breed)"
+    ]
+  },
+  "words.book-parts.3": {
+    "titles": [
+      "Index (publishing)"
+    ]
+  },
+  "words.book-parts.5": {
+    "titles": [
+      "Epigraph (literature)"
+    ]
+  },
+  "words.book-parts.6": {
+    "titles": [
+      "Colophon (publishing)"
+    ]
+  },
+  "words.word-building.2": {
+    "titles": [
+      "Suffix"
+    ]
+  },
+  "words.word-building.4": {
+    "titles": [
+      "Morpheme"
+    ]
+  },
+  "words.noun-grammar.6": {
+    "titles": [
+      "Apposition"
+    ]
+  },
+  "words.storytelling.1": {
+    "titles": [
+      "Setting (narrative)"
+    ]
+  },
+  "words.storytelling.6": {
+    "titles": [
+      "In medias res"
+    ]
+  },
+  "words.sentence-patterns.1": {
+    "titles": [
+      "Adjective"
+    ]
+  },
+  "words.sentence-patterns.4": {
+    "titles": [
+      "Independent clause"
+    ]
+  },
+  "words.dictionary-reading.5": {
+    "titles": [
+      "Etymology"
+    ]
+  },
+  "words.accent-marks.1": {
+    "titles": [
+      "Diaeresis (diacritic)"
+    ]
+  },
+  "words.accent-marks.2": {
+    "titles": [
+      "Cedilla"
+    ]
+  },
+  "words.accent-marks.3": {
+    "titles": [
+      "Tilde"
+    ]
+  },
+  "words.accent-marks.5": {
+    "titles": [
+      "Caron"
+    ]
+  },
+  "words.ciphers.2": {
+    "titles": [
+      "Enigma machine"
+    ]
+  },
+  "words.royal-words.2": {
+    "titles": [
+      "Royal we"
+    ]
+  },
+  "words.royal-words.3": {
+    "titles": [
+      "Reign"
+    ]
+  },
+  "words.royal-words.6": {
+    "titles": [
+      "Monarchy"
+    ]
+  }
+}

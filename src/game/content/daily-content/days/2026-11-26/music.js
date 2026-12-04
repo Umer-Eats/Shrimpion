@@ -4,7 +4,7 @@ export default [
   T('philip-glass', 'Philip Glass', [
     F("Which style of music is Philip Glass known for?", "minimalism", ["serialism", "jazz", "baroque"], "Philip Glass is known for minimalism."),
     F("Which opera by Glass is about Einstein?", "Einstein on the Beach", ["Satyagraha", "Akhnaten", "Nixon in China"], "Philip Glass wrote Einstein on the Beach."),
-    F("Which Glass opera is about Gandhi?", "Satyagraha", ["Akhnaten", "Einstein on the Beach", "The Voyage"], "Satyagraha is about Gandhi."),
+    F("Which Glass opera is about Gandhi?", "Satyagraha", ["Akhnaten", "Einstein on the Beach", "The Voyage"], "Philip Glass’s opera Satyagraha is about Gandhi."),
     F("Which wordless film did Glass score in 1982?", "Koyaanisqatsi", ["Fantasia", "Baraka", "Samsara"], "Philip Glass scored Koyaanisqatsi, a wordless film in 1982."),
     F("Which Indian musician influenced Glass?", "Ravi Shankar", ["A. R. Rahman", "Zakir Hussain", "Ali Akbar Khan"], "Indian musician Ravi Shankar influenced Philip Glass’s approach to rhythm and repetition."),
     F("What job did Glass do while composing early on?", "taxi driver", ["teacher", "chef", "mailman"], "Philip Glass worked as a taxi driver."),
@@ -12,7 +12,7 @@ export default [
   T('kraftwerk', 'Kraftwerk', [
     F("Which country is Kraftwerk from?", "Germany", ["Netherlands", "Austria", "Sweden"], "Kraftwerk is from Germany."),
     F("What does Kraftwerk mean?", "power station", ["machine", "robot", "music"], "Kraftwerk means power station."),
-    F("Which song is about a long German highway?", "Autobahn", ["Trans-Europe Express", "The Model", "Computer Love"], "Autobahn is about the highway."),
+    F("Which song is about a long German highway?", "Autobahn", ["Trans-Europe Express", "The Model", "Computer Love"], "Kraftwerk’s song Autobahn is about the long German highway."),
     F("Which album has the song The Robots?", "The Man-Machine", ["Autobahn", "Radio-Activity", "Tour de France"], "Kraftwerk is on The Man-Machine."),
     F("Which genre did Kraftwerk pioneer?", "electronic music", ["punk", "reggae", "grunge"], "Kraftwerk pioneered electronic music."),
     F("Which German city is Kraftwerk's home?", "Düsseldorf", ["Berlin", "Munich", "Hamburg"], "Kraftwerk are from Düsseldorf."),
@@ -22,12 +22,12 @@ export default [
     F("How many strings does a kora usually have?", "21", ["6", "12", "40"], "A kora has 21 strings."),
     F("What is a kora's body made from?", "a gourd", ["a log", "a shell", "metal"], "A kora’s resonating body is traditionally made from a gourd."),
     F("Which hereditary musicians play the kora?", "griots", ["shamans", "bards", "monks"], "The Kora is played by griots."),
-    F("Which Malian kora master is famous worldwide?", "Toumani Diabaté", ["Ali Farka Touré", "Salif Keita", "Youssou N'Dour"], "Toumani Diabaté is famous."),
+    F("Which Malian kora master is famous worldwide?", "Toumani Diabaté", ["Ali Farka Touré", "Salif Keita", "Youssou N'Dour"], "The Malian kora master Toumani Diabaté is famous worldwide."),
     F("Which instrument family is the kora in?", "harp-lute", ["drum", "flute", "horn"], "The kora is a harp-lute."),
   ]),
   T('klezmer', 'Klezmer', [
     F("Which community created klezmer music?", "Ashkenazi Jews", ["Roma", "Basques", "Celts"], "Klezmer was created by Ashkenazi Jews."),
-    F("Which instrument often leads klezmer?", "clarinet", ["piano", "harp", "tuba"], "The clarinet often leads."),
+    F("Which instrument often leads klezmer?", "clarinet", ["piano", "harp", "tuba"], "In klezmer, the clarinet often leads the band."),
     F("What does klezmer mean in Hebrew roots?", "vessels of song", ["dance music", "happy sound", "wedding band"], "Klezmer means vessels of song."),
     F("At which events was klezmer traditionally played?", "weddings", ["funerals only", "battles", "markets"], "Klezmer was played at weddings."),
     F("Which language were klezmer songs sung in?", "Yiddish", ["Hebrew", "Polish", "German"], "Klezmer were sung in Yiddish."),
@@ -36,7 +36,7 @@ export default [
   T('thriller', 'Thriller the Album', [
     F("Who released Thriller?", "Michael Jackson", ["Prince", "Madonna", "Stevie Wonder"], "Thriller is by Michael Jackson."),
     F("Which producer worked on Thriller?", "Quincy Jones", ["Nile Rodgers", "Rick Rubin", "Babyface"], "Quincy Jones produced Michael Jackson’s album Thriller."),
-    F("Which horror actor narrates part of Thriller?", "Vincent Price", ["Boris Karloff", "Christopher Lee", "Bela Lugosi"], "Vincent Price narrates."),
+    F("Which horror actor narrates part of Thriller?", "Vincent Price", ["Boris Karloff", "Christopher Lee", "Bela Lugosi"], "Horror actor Vincent Price narrates part of Michael Jackson’s Thriller."),
     F("Which Thriller song has a famous moonwalk debut?", "Billie Jean", ["Beat It", "Thriller", "Bad"], "Michael Jackson's Thriller debuted the moonwalk to Billie Jean."),
     F("Which guitarist played the Beat It solo?", "Eddie Van Halen", ["Slash", "Jimi Hendrix", "Eric Clapton"], "Guitarist Eddie Van Halen played the solo on Michael Jackson’s Beat It."),
     F("What is Thriller's place among all-time albums by sales?", "best-selling", ["second", "tenth", "unranked"], "Thriller the Album is the best-selling album ever."),

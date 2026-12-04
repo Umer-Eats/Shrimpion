@@ -49,6 +49,6 @@ export default [
     F("Which fizzy drink did Priestley invent?", "soda water", ["lemonade", "ginger beer", "cola"], "Priestley invented soda water in 1767."),
     F("Which material did Priestley name for rubbing out pencil marks?", "rubber", ["eraser", "gum", "latex"], "Priestley named rubber for its use rubbing out pencil marks."),
     F("To which country did Priestley flee in 1794?", "United States", ["France", "Canada", "Netherlands"], "Joseph Priestley fled to the United States in 1794."),
-    F("What happened to Priestley's Birmingham home in 1791?", "a mob burned it", ["a flood", "an earthquake", "a fire from lab work"], "During the 1791 riots, a mob burned it down."),
+    F("What happened to Priestley's Birmingham home in 1791?", "a mob burned it", ["a flood", "an earthquake", "a fire from lab work"], "During Birmingham’s 1791 riots, Joseph Priestley lost his home when a mob burned it down."),
   ]),
 ];

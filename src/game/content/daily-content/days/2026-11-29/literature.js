@@ -26,7 +26,7 @@ export default [
     F("Whom does Werther love?", "Lotte", ["Gretchen", "Effi", "Clara"], "Werther loves Lotte."),
     F("Which color outfit became a fashion craze?", "blue coat, yellow vest", ["red cloak", "black suit", "green hat"], "Fans wore a blue coat, yellow vest."),
     F("Which literary movement is Werther part of?", "Sturm und Drang", ["Romanticism only", "Realism", "Modernism"], "The Sorrows of Young Werther is part of Sturm und Drang."),
-    F("How old was Goethe when Werther was published?", "24", ["18", "35", "50"], "Goethe was 24."),
+    F("How old was Goethe when Werther was published?", "24", ["18", "35", "50"], "Goethe was 24 when The Sorrows of Young Werther was published."),
   ]),
   T('rossetti', 'Christina Rossetti', [
     F("Which poem by Christina Rossetti features goblin fruit sellers?", "Goblin Market", ["The Goblin King", "Fairy Fruit", "The Orchard"], "Christina Rossetti wrote Goblin Market."),
@@ -40,7 +40,7 @@ export default [
     F("Who wrote The Hunchback of Notre-Dame?", "Victor Hugo", ["Alexandre Dumas", "Émile Zola", "Gustave Flaubert"], "Victor Hugo wrote The Hunchback of Notre-Dame."),
     F("What is the hunchback's name?", "Quasimodo", ["Frollo", "Phoebus", "Clopin"], "The hunchback's name is Quasimodo."),
     F("Which dancer does Quasimodo love?", "Esmeralda", ["Fleur", "Cosette", "Fantine"], "Quasimodo loves Esmeralda."),
-    F("What is Quasimodo's job?", "bell-ringer", ["gardener", "priest", "guard"], "Quasimodo's job is bell-ringer."),
+    F("What is Quasimodo's job?", "bell-ringer", ["gardener", "priest", "guard"], "In The Hunchback of Notre-Dame, Quasimodo is the cathedral’s bell-ringer."),
     F("What is the novel's French title?", "Notre-Dame de Paris", ["Le Bossu", "La Cathédrale", "Les Cloches"], "The Hunchback of Notre-Dame’s French title is Notre-Dame de Paris."),
     F("What did Hugo's novel help save?", "the cathedral", ["the Seine", "the Louvre", "Versailles"], "The Hunchback of Notre-Dame helped save the cathedral."),
   ]),

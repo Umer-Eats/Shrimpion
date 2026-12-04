@@ -42,10 +42,10 @@ export default [
     F("Which shoe company did Felix start?", "Saysh", ["Felix Run", "Allyson", "Sprint Co"], "Allyson Felix started Saysh."),
   ]),
   T('sports-mascots', 'Sports Mascots', [
-    F("Which Philadelphia mascot is a fuzzy green creature?", "Phillie Phanatic", ["Gritty", "Mr. Met", "Youppi!"], "The Phillie Phanatic is green."),
+    F("Which Philadelphia mascot is a fuzzy green creature?", "Phillie Phanatic", ["Gritty", "Mr. Met", "Youppi!"], "The Phillie Phanatic is Philadelphia’s fuzzy green mascot."),
     F("Which orange NHL mascot became an internet star?", "Gritty", ["Youppi!", "Bailey", "Carlton"], "Gritty became an internet star."),
-    F("Which mascot was the first Olympic mascot?", "Waldi", ["Misha", "Sam", "Cobi"], "Waldi the dachshund was first."),
-    F("What animal was Waldi?", "a dachshund", ["a bear", "an eagle", "a lion"], "Waldi was a dachshund."),
+    F("Which mascot was the first Olympic mascot?", "Waldi", ["Misha", "Sam", "Cobi"], "Waldi, at the 1972 Munich Games, was the first official Olympic mascot."),
+    F("What animal was Waldi?", "a dachshund", ["a bear", "an eagle", "a lion"], "Waldi, the first Olympic mascot, was a dachshund."),
     F("Which bear was the 1980 Moscow mascot?", "Misha", ["Waldi", "Hodori", "Sam"], "Misha was the 1980 mascot."),
     F("Which baseball-headed mascot plays for the Mets?", "Mr. Met", ["Mr. Red", "Mr. Ball", "Slider"], "Mr. Met is the Mets' mascot."),
   ]),

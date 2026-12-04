@@ -43,7 +43,7 @@ export default [
   ]),
   T('frank-sinatra', 'Frank Sinatra', [
     F("What was Frank Sinatra's nickname?", "Ol' Blue Eyes", ["the King", "the Boss", "Satchmo"], "Frank Sinatra was nicknamed Ol' Blue Eyes."),
-    F("Which Sinatra song ends a life with I did it my way?", "My Way", ["New York, New York", "Fly Me to the Moon", "That's Life"], "My Way ends I did it my way."),
+    F("Which Sinatra song ends a life with I did it my way?", "My Way", ["New York, New York", "Fly Me to the Moon", "That's Life"], "Frank Sinatra’s signature song My Way ends with the line I did it my way."),
     F("What was Sinatra's group of entertainer friends called?", "the Rat Pack", ["the Crew", "the Gang", "the Club"], "Sinatra led the Rat Pack."),
     F("Which film won Sinatra an Oscar in 1954?", "From Here to Eternity", ["Ocean's 11", "Guys and Dolls", "High Society"], "From Here to Eternity won him an Oscar in 1954."),
     F("In which New Jersey city was Sinatra born?", "Hoboken", ["Newark", "Trenton", "Jersey City"], "Frank Sinatra was born in Hoboken."),

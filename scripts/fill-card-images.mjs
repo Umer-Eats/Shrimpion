@@ -24,6 +24,7 @@ for (const [id, picture] of Object.entries(overrides)) {
   if ([403, 404, 410].includes(overrideChecks[picture.u]?.status) || isGeneratedImageSource(picture)) delete overrides[id];
 }
 const captions = read(new URL('./', import.meta.url), 'card-image-captions');
+const remainingSubjects = read(new URL('./', import.meta.url), 'card-image-remaining-subjects');
 const onlineReferences = read(new URL('./', import.meta.url), 'card-image-online-references');
 const bookCovers = read(cache, 'book-covers');
 const nasaIllustrations = read(cache, 'nasa-illustrations');
@@ -286,6 +287,7 @@ function sentenceSubjects(topic,fact) {
   if(title?.length>2 && title.length<160) entries.push({title:cleanTitle(title),kind,context});
  };
  const sentence=fact.f;
+ for (const title of remainingSubjects[fact.id]?.titles || []) put(title, /^The noun /.test(sentence) ? 'definition-reference' : 'detail', topic.name);
  // These flags were in use during the fixture years. Keep historical teams
  // explicit: the 1960 Taiwan fixture uses the Republic of China flag.
  const fixtureFlags = {

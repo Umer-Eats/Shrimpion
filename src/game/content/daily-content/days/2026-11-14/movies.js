@@ -14,7 +14,7 @@ export default [
     F("For which film did Bigelow win her Oscar?", "The Hurt Locker", ["Zero Dark Thirty", "Point Break", "Detroit"], "Kathryn Bigelow won for The Hurt Locker."),
     F("What job do the soldiers do in The Hurt Locker?", "bomb disposal", ["sniping", "flying", "medics"], "Kathryn Bigelow do bomb disposal in Iraq."),
     F("Which surfing bank-robber film did Bigelow make?", "Point Break", ["Blue Crush", "Speed", "Heat"], "Kathryn Bigelow made Point Break."),
-    F("Which hunt for bin Laden did Bigelow film?", "Zero Dark Thirty", ["Black Hawk Down", "Lone Survivor", "Argo"], "Zero Dark Thirty follows that hunt."),
+    F("Which hunt for bin Laden did Bigelow film?", "Zero Dark Thirty", ["Black Hawk Down", "Lone Survivor", "Argo"], "Kathryn Bigelow’s Zero Dark Thirty follows the hunt for Osama bin Laden."),
     F("Which director, her ex-husband, did she beat at the Oscars?", "James Cameron", ["Steven Spielberg", "Quentin Tarantino", "Ridley Scott"], "Kathryn Bigelow beat James Cameron, her ex-husband."),
   ]),
   T('cary-grant', 'Cary Grant', [
@@ -23,7 +23,7 @@ export default [
     F("What was Cary Grant's real name?", "Archibald Leach", ["Bernard Schwartz", "Marion Morrison", "Issur Danielovitch"], "Cary Grant’s real name was Archibald Leach."),
     F("Which comedy features Grant, Katharine Hepburn and a leopard?", "Bringing Up Baby", ["The Philadelphia Story", "His Girl Friday", "Charade"], "Bringing Up Baby features Cary Grant, Katharine Hepburn and a leopard."),
     F("What did Grant work as before films?", "acrobat", ["miner", "sailor", "banker"], "Cary Grant worked as an acrobat."),
-    F("On which monument does North by Northwest end?", "Mount Rushmore", ["Statue of Liberty", "Golden Gate Bridge", "Hoover Dam"], "The chase ends on Mount Rushmore."),
+    F("On which monument does North by Northwest end?", "Mount Rushmore", ["Statue of Liberty", "Golden Gate Bridge", "Hoover Dam"], "Cary Grant’s chase in North by Northwest ends on Mount Rushmore."),
   ]),
   T('die-hard', 'Die Hard', [
     F("Which actor played John McClane?", "Bruce Willis", ["Arnold Schwarzenegger", "Sylvester Stallone", "Mel Gibson"], "Bruce Willis played John McClane."),
@@ -38,7 +38,7 @@ export default [
     F("What happens to Pinocchio's nose when he lies?", "it grows", ["it glows", "it shrinks", "it sneezes"], "Pinocchio’s nose changes when he lies: it grows."),
     F("Who carved Pinocchio?", "Geppetto", ["Stromboli", "Jiminy", "Figaro"], "The woodcarver Geppetto carved the puppet Pinocchio."),
     F("Who wrote the original Pinocchio?", "Carlo Collodi", ["Italo Calvino", "Hans Andersen", "Gianni Rodari"], "Carlo Collodi wrote the original Pinocchio."),
-    F("Which insect is Pinocchio's conscience in Disney's film?", "Jiminy Cricket", ["Bugsy Bee", "Freddy Fly", "Larry Ladybug"], "Jiminy Cricket is his conscience."),
+    F("Which insect is Pinocchio's conscience in Disney's film?", "Jiminy Cricket", ["Bugsy Bee", "Freddy Fly", "Larry Ladybug"], "In Disney’s Pinocchio, Jiminy Cricket is the puppet’s conscience."),
     F("What swallows Geppetto at sea?", "a giant whale", ["a shark", "a squid", "a storm"], "In Disney’s Pinocchio, Geppetto is swallowed at sea by a giant whale named Monstro."),
   ]),
   T('caligari', 'The Cabinet of Dr. Caligari', [

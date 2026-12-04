@@ -5,7 +5,7 @@ export default [
   ...lib('tea', 'baimudan'),
   T('butterfly-pea', 'Butterfly Pea Flower Tea', [
     F("What color is butterfly pea flower tea?", "blue", ["red", "yellow", "green"], "Butterfly pea flower tea brews a vivid blue."),
-    F("What happens when you add lemon to butterfly pea tea?", "it turns purple", ["it turns green", "it fizzes", "it clears"], "Add lemon and it turns purple as the acid changes its pigments."),
+    F("What happens when you add lemon to butterfly pea tea?", "it turns purple", ["it turns green", "it fizzes", "it clears"], "Add lemon to butterfly pea tea and it turns purple as the acid changes the flower’s pigments."),
     F("Which pigments cause the color change?", "anthocyanins", ["chlorophylls", "carotenes", "tannins"], "The anthocyanins in the petals change color with acidity."),
     F("In which region is butterfly pea tea traditional?", "Southeast Asia", ["Scandinavia", "South America", "the Middle East"], "Butterfly pea tea is traditional in Southeast Asia."),
     F("What is the tea called in Thailand?", "nam dok anchan", ["cha yen", "nam manao", "bai toey"], "In Thailand, butterfly pea flower tea is called nam dok anchan."),

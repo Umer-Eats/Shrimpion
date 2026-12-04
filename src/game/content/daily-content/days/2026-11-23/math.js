@@ -54,7 +54,7 @@ export default [
     F("What is the square root of 2 to three decimals?", "1.414", ["1.141", "1.732", "2.236"], "Root 2 is about 1.414."),
     F("Which German introduced the radical sign in 1525?", "Christoff Rudolff", ["Martin Luther", "Johannes Kepler", "Albrecht Dürer"], "Christoff Rudolff introduced the radical sign in 1525."),
     F("Which ancient method finds square roots by averaging?", "Babylonian method", ["Roman method", "Greek method", "Egyptian method"], "Square roots is the Babylonian method."),
-    F("Which famous Quake game code used a fast inverse square root trick?", "Quake III", ["Doom", "Tetris", "Pac-Man"], "Quake III used the trick."),
+    F("Which famous Quake game code used a fast inverse square root trick?", "Quake III", ["Doom", "Tetris", "Pac-Man"], "Quake III’s code used a famous fast inverse square root trick."),
     F("What is the square root of 1 million?", "1,000", ["100", "10,000", "500"], "The positive square root of 1 million is 1,000."),
   ]),
 ];

@@ -15,16 +15,16 @@ export default [
     F("What did the Human Genome Project map?", "human DNA", ["the brain", "the stars", "bones"], "The Human Genome Project mapped human DNA."),
     F("In which year was the project declared complete?", "2003", ["1983", "1993", "2013"], "The Human Genome Project was declared complete in 2003."),
     F("About how many genes do humans have?", "20,000", ["2,000", "200,000", "2 million"], "Humans have about 20,000 genes."),
-    F("What are the four DNA letters?", "A, C, G, T", ["A, B, C, D", "W, X, Y, Z", "A, E, I, O"], "DNA uses A, C, G, T."),
+    F("What are the four DNA letters?", "A, C, G, T", ["A, B, C, D", "W, X, Y, Z", "A, E, I, O"], "The Human Genome Project read DNA’s four letters: A, C, G, T."),
     F("Which private company raced the public project?", "Celera", ["Google", "IBM", "Pfizer"], "Celera competed with the publicly funded Human Genome Project to sequence the human genome."),
-    F("Who led Celera's effort?", "Craig Venter", ["Francis Collins", "James Watson", "Eric Lander"], "Craig Venter led Celera."),
+    F("Who led Celera's effort?", "Craig Venter", ["Francis Collins", "James Watson", "Eric Lander"], "Craig Venter led the private company Celera in the race to read the human genome."),
   ]),
   T('gravitational-waves', 'Gravitational Waves', [
     F("What are gravitational waves ripples in?", "spacetime", ["water", "air", "light"], "Gravitational waves are ripples in spacetime."),
     F("Who predicted gravitational waves in 1916?", "Albert Einstein", ["Isaac Newton", "Stephen Hawking", "Max Planck"], "Albert Einstein predicted gravitational waves in 1916 from general relativity."),
     F("Which observatory first detected them in 2015?", "LIGO", ["Hubble", "Arecibo", "Kepler"], "In 2015, LIGO made the first direct detection of gravitational waves."),
     F("What crash caused the first detected waves?", "two black holes", ["two stars", "a comet", "a supernova"], "The first directly detected gravitational waves came from two black holes merging."),
-    F("What sound did scientists turn the signal into?", "a chirp", ["a bang", "a hum", "a click"], "The signal became a chirp."),
+    F("What sound did scientists turn the signal into?", "a chirp", ["a bang", "a hum", "a click"], "Scientists turned the first gravitational-wave signal into a sound: a chirp."),
     F("In which year did the discovery win a Nobel Prize?", "2017", ["2015", "2020", "2010"], "Gravitational Waves won the Nobel Prize in 2017."),
   ]),
   T('organ-transplants', 'Organ Transplants', [
@@ -38,7 +38,7 @@ export default [
   T('rubber', 'Rubber', [
     F("Where does natural rubber come from?", "tree sap", ["oil", "rocks", "seaweed"], "Natural rubber comes from tree sap."),
     F("Which continent did rubber trees come from?", "South America", ["Africa", "Asia", "Australia"], "Rubber trees came from South America."),
-    F("What process makes rubber strong, using sulfur?", "vulcanization", ["fermentation", "distillation", "oxidation"], "Heating with sulfur is vulcanization."),
+    F("What process makes rubber strong, using sulfur?", "vulcanization", ["fermentation", "distillation", "oxidation"], "Heating rubber with sulfur to make it strong is called vulcanization."),
     F("Who discovered vulcanization?", "Charles Goodyear", ["Henry Ford", "John Dunlop", "Thomas Hancock"], "Charles Goodyear discovered vulcanization."),
     F("Which ancient people played a game with rubber balls?", "Olmecs", ["Romans", "Vikings", "Celts"], "The Olmecs played with rubber balls."),
     F("What did early rubber get used for that gave it its English name?", "erasing pencil", ["tires", "boots", "balls"], "Rubber could rub out marks, erasing pencil."),

@@ -27,7 +27,7 @@ export default [
   ]),
   T('ski-jumping', 'Ski Jumping', [
     F("Which season's Olympics include ski jumping?", "Winter", ["Summer", "Youth only", "Paralympic only"], "Ski jumping is in the Winter Olympics."),
-    F("What V-shape do jumpers make with their skis?", "V-style", ["X-style", "parallel", "A-frame"], "Jumpers fly in the V-style."),
+    F("What V-shape do jumpers make with their skis?", "V-style", ["X-style", "parallel", "A-frame"], "Ski jumpers fly in the V-style, spreading their skis into a V."),
     F("Which country invented ski jumping?", "Norway", ["Austria", "Finland", "Switzerland"], "Ski jumping was invented in Norway."),
     F("What is the very large hill used for record jumps called?", "ski flying", ["big air", "slalom", "mogul"], "The biggest hills are for ski flying."),
     F("Which British jumper became famous as Eddie the Eagle?", "Michael Edwards", ["Steve Redgrave", "Jonathan Edwards", "Eddie Murphy"], "Eddie the Eagle is Michael Edwards."),
@@ -53,7 +53,7 @@ export default [
     F("Which country plays hurling as a national sport?", "Ireland", ["Scotland", "Wales", "England"], "Hurling is a national sport in Ireland."),
     F("What is the hurling stick called?", "hurley", ["shinty", "crook", "mallet"], "The hurling stick is a hurley."),
     F("What is the hurling ball called?", "sliotar", ["puck", "bola", "camogie"], "The hurling ball is called sliotar."),
-    F("What is the women's version of hurling called?", "camogie", ["shinty", "lacrosse", "hurley"], "Women play camogie."),
+    F("What is the women's version of hurling called?", "camogie", ["shinty", "lacrosse", "hurley"], "Women play camogie, the women’s version of hurling."),
     F("Which Dublin stadium hosts the All-Ireland final?", "Croke Park", ["Aviva Stadium", "Thomond Park", "Semple Stadium"], "The final is held at Croke Park."),
     F("How many points is a goal worth in hurling?", "three", ["one", "two", "five"], "A goal is worth three points."),
   ]),

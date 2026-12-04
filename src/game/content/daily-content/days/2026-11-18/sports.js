@@ -19,18 +19,18 @@ export default [
   ]),
   T('henley-regatta', 'Henley Royal Regatta', [
     F("Which sport is the Henley Royal Regatta for?", "rowing", ["sailing", "swimming", "canoeing"], "Henley is a rowing Henley Royal Regatta."),
-    F("Which river is Henley held on?", "Thames", ["Severn", "Cam", "Avon"], "Crews race on the Thames."),
+    F("Which river is Henley held on?", "Thames", ["Severn", "Cam", "Avon"], "At the Henley Royal Regatta, crews race on the Thames."),
     F("How many crews race at once at Henley?", "two", ["four", "six", "eight"], "Only two crews race side by side."),
     F("In which year was the first Henley regatta?", "1839", ["1739", "1900", "1950"], "Henley Royal Regatta began in 1839."),
     F("Which famous eights event is the top prize at Henley?", "Grand Challenge Cup", ["Boat Race", "Diamond Sculls", "Ladies' Plate"], "The Grand Challenge Cup is the top eights prize."),
-    F("What dress is required in the Stewards' Enclosure?", "jackets and ties", ["swimsuits", "tracksuits", "costumes"], "Men must wear jackets and ties."),
+    F("What dress is required in the Stewards' Enclosure?", "jackets and ties", ["swimsuits", "tracksuits", "costumes"], "In Henley’s Stewards’ Enclosure, men must wear jackets and ties."),
   ]),
   T('seven-summits', 'The Seven Summits', [
     F("What are the Seven Summits?", "continental high points", ["seven Alps","seven volcanoes","seven Himalayas"], "The Seven Summits are the continental high points, meaning the highest mountain on each continent."),
     F("Which is Africa's summit?", "Kilimanjaro", ["Mount Kenya", "Atlas", "Rwenzori"], "Africa's summit is Kilimanjaro."),
     F("Which is South America's summit?", "Aconcagua", ["Chimborazo", "Huascarán", "Illimani"], "South America's top is Aconcagua."),
-    F("Which is Antarctica's summit?", "Vinson", ["Erebus", "Kirkpatrick", "Terror"], "Antarctica's top is Vinson."),
-    F("Who first climbed all Seven Summits, in 1985?", "Dick Bass", ["Reinhold Messner", "Edmund Hillary", "George Mallory"], "Dick Bass did it first in 1985."),
+    F("Which is Antarctica's summit?", "Vinson", ["Erebus", "Kirkpatrick", "Terror"], "Among the Seven Summits, Antarctica’s top is Vinson."),
+    F("Who first climbed all Seven Summits, in 1985?", "Dick Bass", ["Reinhold Messner", "Edmund Hillary", "George Mallory"], "Dick Bass first climbed all Seven Summits in 1985."),
     F("Which is North America's summit?", "Denali", ["Whitney", "Logan", "Rainier"], "North America's top is Denali."),
   ]),
   T('lewis-hamilton', 'Lewis Hamilton', [
@@ -52,7 +52,7 @@ export default [
   T('aussie-rules', 'Australian Rules Football', [
     F("Which shape is an Aussie Rules field?", "oval", ["rectangle", "circle", "square"], "Australian Rules Football is played on an oval."),
     F("How many players per side are on the field?", "18", ["11", "13", "15"], "Each side fields 18 players."),
-    F("Which city is the heartland of Aussie Rules?", "Melbourne", ["Sydney", "Brisbane", "Perth"], "Melbourne is its heartland."),
+    F("Which city is the heartland of Aussie Rules?", "Melbourne", ["Sydney", "Brisbane", "Perth"], "Melbourne is the heartland of Australian rules football."),
     F("What is a spectacular leap onto others to catch called?", "a speccy", ["a smother", "a handball", "a behind"], "A spectacular leap onto others to catch is called a speccy."),
     F("How many points is a goal worth?", "six", ["one", "three", "seven"], "A goal is worth six points."),
     F("What is the biggest match of the season called?", "AFL Grand Final", ["Super Bowl", "State of Origin", "Big Bash"], "The season ends with the AFL Grand Final."),

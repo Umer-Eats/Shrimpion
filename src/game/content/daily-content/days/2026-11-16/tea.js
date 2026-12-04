@@ -15,8 +15,8 @@ export default [
     F("What kind of tea is Lushan Yunwu?", "green tea", ["black tea", "white tea", "oolong"], "Lushan Yunwu is a green tea."),
     F("What does Yunwu mean?", "cloud and mist", ["jade dew", "dragon well", "silver tip"], "Lushan Yunwu means cloud and mist."),
     F("Which mountain is Lushan Yunwu grown on?", "Mount Lu", ["Mount Tai", "Mount Huang", "Mount Wuyi"], "Lushan Yunwu is grown on Mount Lu."),
-    F("Which province is Mount Lu in?", "Jiangxi", ["Fujian", "Yunnan", "Zhejiang"], "Mount Lu is in Jiangxi."),
-    F("Why are misty mountains good for tea?", "shade and moisture", ["cold air", "strong winds", "snow"], "Mist brings shade and moisture."),
+    F("Which province is Mount Lu in?", "Jiangxi", ["Fujian", "Yunnan", "Zhejiang"], "Mount Lu, home of Lushan Yunwu tea, is in Jiangxi."),
+    F("Why are misty mountains good for tea?", "shade and moisture", ["cold air", "strong winds", "snow"], "On Mount Lu, mist brings Lushan Yunwu tea shade and moisture."),
     F("Which famous poet wrote about Mount Lu's waterfall?", "Li Bai", ["Du Fu", "Lu Tong", "Su Shi"], "Li Bai wrote about Mount Lu's waterfall."),
   ]),
   T('kukai-saicho', 'Kūkai and Saichō', [

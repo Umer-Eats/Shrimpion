@@ -3,7 +3,7 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('bengali-words', 'Words from Bengali and Indian English', [
     F("Which word for a small house comes from Bengali?", "bungalow", ["cottage", "cabin", "hut"], "The word bungalow means Bengal-style house."),
-    F("Which word for a raw sugar comes from Hindi?", "jaggery", ["molasses", "treacle", "syrup"], "Raw cane sugar is jaggery."),
+    F("Which word for a raw sugar comes from Hindi?", "jaggery", ["molasses", "treacle", "syrup"], "The word jaggery, for raw cane sugar, comes from Hindi."),
     F("Which Indian English word means to move a meeting earlier?", "prepone", ["postpone", "forward", "advance"], "Indian English coined prepone as the opposite of postpone."),
     F("Which word for loose sleepwear trousers comes from Hindi?", "pajamas", ["khakis", "jodhpurs", "slacks"], "Hindi gave us pajamas, meaning leg garment."),
     F("Which hair-washing word comes from Hindi champo, to press?", "shampoo", ["lather", "rinse", "soap"], "The word shampoo first meant a head massage."),
@@ -21,7 +21,7 @@ export default [
     F("Which gesture means OK in America but is rude elsewhere?", "OK sign", ["thumbs up", "peace sign", "wave"], "The OK sign can be rude elsewhere."),
     F("Which two-finger gesture did Churchill make famous?", "V for victory", ["peace sign", "horns", "crossed fingers"], "Churchill made V for victory famous."),
     F("What do crossed fingers wish for?", "good luck", ["silence", "peace", "money"], "Crossed fingers wish for good luck."),
-    F("Which gesture did Italians make famous with pinched fingers?", "ma che vuoi", ["bella", "ciao", "basta"], "The pinch means ma che vuoi."),
+    F("Which gesture did Italians make famous with pinched fingers?", "ma che vuoi", ["bella", "ciao", "basta"], "The Italian pinched-fingers hand gesture means ma che vuoi."),
     F("Which hand sign became a heavy metal salute?", "devil horns", ["thumbs up", "fist", "peace"], "The metal salute is devil horns."),
     F("Which hand sign is a Hawaiian greeting?", "shaka", ["aloha", "hula", "lei"], "The Hawaiian greeting is the shaka."),
   ]),
@@ -44,17 +44,17 @@ export default [
   T('mountain-words', 'Mountain and Valley Words', [
     F("Which Scottish word means a mountain?", "ben", ["glen", "loch", "brae"], "In Scotland a mountain is a ben."),
     F("Which Scottish word means a valley?", "glen", ["ben", "loch", "moor"], "A Scottish valley is a glen."),
-    F("Which word for a high flat area comes from French?", "plateau", ["mesa", "butte", "ridge"], "French gave us plateau."),
-    F("Which word for a flat-topped hill is Spanish?", "mesa", ["butte", "sierra", "cerro"], "Spanish mesa means table."),
+    F("Which word for a high flat area comes from French?", "plateau", ["mesa", "butte", "ridge"], "The word plateau, for a high flat area, comes from French."),
+    F("Which word for a flat-topped hill is Spanish?", "mesa", ["butte", "sierra", "cerro"], "The word mesa, for a flat-topped hill, is Spanish for table."),
     F("Which French word means a mountain pass, used in cycling?", "col", ["gap", "notch", "saddle"], "Tour de France climbs often end at a col."),
     F("Which Spanish word means saw-toothed mountain range?", "sierra", ["cordillera", "mesa", "montaña"], "Spanish sierra means saw."),
   ]),
   T('bird-names', 'Bird Names', [
-    F("Which bird's name means sea-diver in old Norse?", "loon", ["gull", "puffin", "tern"], "The loon dives in the sea."),
+    F("Which bird's name means sea-diver in old Norse?", "loon", ["gull", "puffin", "tern"], "The bird name loon may come from Old Norse, the bird being a sea-diver."),
     F("Which bird is named after Saint Peter walking on water?", "petrel", ["pelican", "puffin", "penguin"], "The petrel honors Saint Peter."),
     F("Which bird's name comes from Welsh for white head?", "penguin", ["puffin", "pelican", "petrel"], "The word penguin may mean white head."),
-    F("Which extinct bird's name may come from Portuguese for fool?", "dodo", ["moa", "auk", "kiwi"], "Sailors called the dodo a fool for its tameness."),
-    F("Which bird's name comes from Greek for axe?", "pelican", ["heron", "stork", "crane"], "The pelican may be named for its axe-like bill."),
+    F("Which extinct bird's name may come from Portuguese for fool?", "dodo", ["moa", "auk", "kiwi"], "The extinct bird name dodo may come from Portuguese for fool, for the bird’s tameness."),
+    F("Which bird's name comes from Greek for axe?", "pelican", ["heron", "stork", "crane"], "The bird name pelican may come from Greek for axe, for its axe-like bill."),
     F("Which bird is named after its call cu-coo?", "cuckoo", ["owl", "dove", "robin"], "The cuckoo is named for its call."),
   ]),
 ];

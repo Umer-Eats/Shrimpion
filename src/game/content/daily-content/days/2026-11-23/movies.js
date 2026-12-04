@@ -4,10 +4,10 @@ export default [
   T('oppenheimer', 'Oppenheimer', [
     F("Who directed Oppenheimer?", "Christopher Nolan", ["Denis Villeneuve", "Steven Spielberg", "Ridley Scott"], "Christopher Nolan directed Oppenheimer."),
     F("Which actor played J. Robert Oppenheimer?", "Cillian Murphy", ["Matt Damon", "Robert Downey Jr.", "Tom Hardy"], "Cillian Murphy played J. Robert Oppenheimer."),
-    F("Which actor played Lewis Strauss and won an Oscar?", "Robert Downey Jr.", ["Matt Damon", "Gary Oldman", "Kenneth Branagh"], "Robert Downey Jr. won for Strauss."),
-    F("Which secret New Mexico lab is the film's setting?", "Los Alamos", ["Area 51", "Oak Ridge", "Sandia"], "The lab is at Los Alamos."),
+    F("Which actor played Lewis Strauss and won an Oscar?", "Robert Downey Jr.", ["Matt Damon", "Gary Oldman", "Kenneth Branagh"], "Robert Downey Jr. won an Oscar for playing Lewis Strauss in Oppenheimer."),
+    F("Which secret New Mexico lab is the film's setting?", "Los Alamos", ["Area 51", "Oak Ridge", "Sandia"], "Oppenheimer is set largely at the secret Los Alamos lab in New Mexico."),
     F("What was the first atomic bomb test called?", "Trinity", ["Fat Man", "Little Boy", "Castle Bravo"], "The first atomic bomb test is called Trinity."),
-    F("How was the Trinity explosion filmed without CGI?", "practical effects", ["real bomb", "animation", "stock footage"], "Nolan used practical effects."),
+    F("How was the Trinity explosion filmed without CGI?", "practical effects", ["real bomb", "animation", "stock footage"], "Christopher Nolan filmed Oppenheimer’s Trinity explosion with practical effects instead of CGI."),
   ]),
   T('peter-jackson', 'Peter Jackson', [
     F("Which country is Peter Jackson from?", "New Zealand", ["Australia", "UK", "Ireland"], "Peter Jackson is from New Zealand."),
@@ -29,7 +29,7 @@ export default [
     F("Who played the Joker in The Dark Knight?", "Heath Ledger", ["Jared Leto", "Joaquin Phoenix", "Jack Nicholson"], "Heath Ledger played the Joker in The Dark Knight."),
     F("Who played Batman in The Dark Knight?", "Christian Bale", ["Ben Affleck", "Michael Keaton", "George Clooney"], "Christian Bale played Batman in The Dark Knight."),
     F("Which district attorney becomes Two-Face?", "Harvey Dent", ["Jim Gordon", "Alfred", "Lucius Fox"], "Harvey Dent becomes Two-Face."),
-    F("What does the Joker famously ask?", "Why so serious?", ["Who am I?", "Are you afraid?", "Do you bleed?"], "The Joker asks Why so serious?"),
+    F("What does the Joker famously ask?", "Why so serious?", ["Who am I?", "Are you afraid?", "Do you bleed?"], "In The Dark Knight, the Joker famously asks, “Why so serious?”"),
     F("Which real vehicle did they flip in Chicago for a stunt?", "a semi truck", ["a bus", "a tank", "a train"], "The Dark Knight stunt crew flipped a semi truck for a stunt on a Chicago street."),
     F("Which award did Heath Ledger win posthumously?", "Oscar", ["Emmy", "Grammy", "Tony"], "Heath Ledger won the Oscar for supporting actor posthumously for playing the Joker in The Dark Knight."),
   ]),
@@ -42,7 +42,7 @@ export default [
     F("Which actor played the villain in Paddington 2?", "Hugh Grant", ["Hugh Bonneville", "Colin Firth", "Jim Broadbent"], "Hugh Grant played the villain in Paddington 2."),
   ]),
   T('roman-holiday', 'Roman Holiday', [
-    F("Which actress starred in Roman Holiday?", "Audrey Hepburn", ["Grace Kelly", "Marilyn Monroe", "Sophia Loren"], "Audrey Hepburn starred."),
+    F("Which actress starred in Roman Holiday?", "Audrey Hepburn", ["Grace Kelly", "Marilyn Monroe", "Sophia Loren"], "Audrey Hepburn starred in Roman Holiday and won an Oscar for the role."),
     F("What kind of royal does Hepburn play?", "a princess", ["a queen", "a duchess", "a countess"], "Roman Holiday plays a princess."),
     F("Which actor played the reporter Joe?", "Gregory Peck", ["Cary Grant", "James Stewart", "William Holden"], "Gregory Peck played the reporter Joe."),
     F("Which Roman stone face bites liars' hands in the film?", "Mouth of Truth", ["Trevi Fountain", "Spanish Steps", "Colosseum"], "Roman Holiday visit the Mouth of Truth."),

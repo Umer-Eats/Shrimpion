@@ -20,7 +20,7 @@ export default [
   T('open-championship', 'The Open Championship', [
     F("Which sport is The Open Championship in?", "golf", ["tennis", "cricket", "snooker"], "The Open is a golf major."),
     F("What makes The Open special among golf majors?", "the oldest", ["the newest", "the shortest", "the richest"], "The Open is the oldest major."),
-    F("What trophy does the Open winner get?", "Claret Jug", ["Green Jacket", "Wanamaker Trophy", "Ryder Cup"], "The winner gets the Claret Jug."),
+    F("What trophy does the Open winner get?", "Claret Jug", ["Green Jacket", "Wanamaker Trophy", "Ryder Cup"], "The winner of golf’s Open Championship gets the Claret Jug."),
     F("Which Scottish course is called the home of golf?", "St Andrews", ["Carnoustie", "Muirfield", "Troon"], "St Andrews is the home of golf."),
     F("In which year was the first Open held?", "1860", ["1760", "1900", "1950"], "The first Open was held in 1860."),
     F("What kind of seaside course is The Open always played on?", "links", ["parkland", "desert", "mountain"], "The Open is always played on a links course."),
@@ -54,7 +54,7 @@ export default [
     F("In which year was pickleball invented?", "1965", ["1925", "1985", "2005"], "Pickleball was invented in 1965."),
     F("What kind of ball is used in pickleball?", "plastic with holes", ["felt-covered rubber", "feathered cork", "solid leather"], "Pickleball uses a ball of plastic with holes."),
     F("What is the no-volley zone near the net called?", "the kitchen", ["the pit", "the box", "the moat"], "The no-volley zone near the net is called the kitchen."),
-    F("What do players hit the ball with?", "paddles", ["rackets", "bats", "hands"], "Players hit with paddles."),
+    F("What do players hit the ball with?", "paddles", ["rackets", "bats", "hands"], "Pickleball players hit the ball with paddles."),
     F("Which US state named pickleball its official sport?", "Washington", ["Florida", "Texas", "Arizona"], "Washington named pickleball its official state sport."),
   ]),
 ];

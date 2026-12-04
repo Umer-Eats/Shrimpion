@@ -4,14 +4,14 @@ export default [
   T('sanskrit-words', 'Words from Sanskrit in English', [
     F("Which word for fate comes from Sanskrit for action?", "karma", ["dharma", "mantra", "yoga"], "The word karma means action."),
     F("Which word for a repeated phrase is Sanskrit?", "mantra", ["karma", "guru", "chakra"], "A repeated phrase is a mantra."),
-    F("Which word for a teacher is Sanskrit?", "guru", ["swami", "yogi", "sage"], "A teacher is a guru."),
+    F("Which word for a teacher is Sanskrit?", "guru", ["swami", "yogi", "sage"], "The word guru, meaning teacher, comes from Sanskrit."),
     F("Which word for a god's earthly form became internet slang?", "avatar", ["icon", "emoji", "idol"], "A god's earthly form is an avatar."),
     F("Which word means union in Sanskrit?", "yoga", ["zen", "tai chi", "pilates"], "Sanskrit for yoke or union is yoga."),
     F("Which word for a wheel of energy in the body is Sanskrit?", "chakra", ["aura", "mandala", "lotus"], "Sanskrit for wheel is chakra."),
   ]),
   T('toponyms', 'Toponyms', [
     F("What is a toponym?", "a place name", ["a plant name", "a pet name", "a nickname"], "A toponym is a place name."),
-    F("Which place has the longest name in English, in Wales?", "Llanfairpwll", ["Aberystwyth", "Cardiff", "Swansea"], "Llanfairpwll has the longest name."),
+    F("Which place has the longest name in English, in Wales?", "Llanfairpwll", ["Aberystwyth", "Cardiff", "Swansea"], "The Welsh village known as Llanfairpwll has one of the world’s longest place names."),
     F("Which New Zealand hill has an 85-letter name?", "Taumata", ["Rotorua", "Aoraki", "Tongariro"], "The New Zealand hill whose full Māori name has 85 letters is often shortened to Taumata."),
     F("What does Los Angeles mean in Spanish?", "the angels", ["the saints", "the hills", "the sun"], "Toponyms means the angels."),
     F("What does Argentina's name come from?", "silver", ["gold", "copper", "salt"], "Argentina takes its name from the Latin word argentum, meaning silver."),
@@ -23,7 +23,7 @@ export default [
     F("Which board did Fahlman post his smiley on?", "Carnegie Mellon", ["MIT", "Stanford", "Harvard"], "Scott Fahlman posted it at Carnegie Mellon."),
     F("Which emoji was the Oxford Word of the Year 2015?", "tears of joy", ["heart", "thumbs up", "smiley"], "Oxford Dictionaries selected the face with tears of joy emoji as its 2015 Word of the Year."),
     F("Which yellow smiley was designed by Harvey Ball?", "smiley face", ["emoji", "Pac-Man", "happy sun"], "Harvey Ball drew the smiley face."),
-    F("Which Japanese-style emoticons are read upright?", "kaomoji", ["emoji", "manga", "kanji"], "Upright faces are kaomoji."),
+    F("Which Japanese-style emoticons are read upright?", "kaomoji", ["emoji", "manga", "kanji"], "Japanese-style emoticons read upright, like (^_^), are called kaomoji."),
   ]),
   T('printers-case', "The Printer's Case", [
     F("Which case held capital letters?", "upper case", ["lower case", "top case", "big case"], "Capitals were kept in the upper case."),
@@ -38,7 +38,7 @@ export default [
     F("Which word comes from the Roman temple of Juno Moneta?", "money", ["cash", "coin", "mint"], "Juno Moneta's temple gave us money."),
     F("Which word for a bank comes from Italian for bench?", "bank", ["vault", "safe", "till"], "Moneylenders' benches gave us bank."),
     F("Which word for being broke comes from a broken bench?", "bankrupt", ["penniless", "insolvent", "skint"], "A broken bench meant bankrupt."),
-    F("Which US coin is nicknamed a nickel?", "five cents", ["one cent", "ten cents", "25 cents"], "A nickel is worth five cents."),
+    F("Which US coin is nicknamed a nickel?", "five cents", ["one cent", "ten cents", "25 cents"], "The US nickel coin is worth five cents."),
     F("Which slang word for money also means bread dough?", "dough", ["cheddar", "bacon", "lettuce"], "Money is also called dough."),
   ]),
   T('plant-names', 'Plant Names', [
@@ -46,7 +46,7 @@ export default [
     F("Which flower's name means day's eye?", "daisy", ["dandelion", "rose", "poppy"], "The daisy is the day's eye."),
     F("Which flower's name means little nail in French?", "clove", ["pink", "aster", "violet"], "French clou, nail, gave us clove."),
     F("Which flower is named after the Greek rainbow goddess?", "iris", ["violet", "rose", "lily"], "The iris flower is named after Iris, the Greek goddess of the rainbow."),
-    F("Which plant's name means sea dew in Latin?", "rosemary", ["sage", "thyme", "basil"], "Latin ros marinus gave rosemary."),
+    F("Which plant's name means sea dew in Latin?", "rosemary", ["sage", "thyme", "basil"], "The herb rosemary takes its name from the Latin ros marinus, sea dew."),
     F("Which flower's name means star in Greek?", "aster", ["lily", "tulip", "daisy"], "Greek for star gave us aster."),
   ]),
   T('ship-words', 'Ship Words', [
@@ -54,7 +54,7 @@ export default [
     F("Which word for the right side comes from steering board?", "starboard", ["port", "bow", "aft"], "Steering board became starboard."),
     F("What is the front of a ship called?", "bow", ["stern", "keel", "hull"], "The front of a ship is called the bow."),
     F("Which nautical speed unit was measured with a knotted rope?", "knot", ["mile", "fathom", "league"], "Speed is measured in knots."),
-    F("Which depth unit is six feet?", "fathom", ["knot", "league", "cubit"], "A fathom is six feet."),
+    F("Which depth unit is six feet?", "fathom", ["knot", "league", "cubit"], "The depth unit fathom equals six feet."),
     F("Which phrase from ships means unsure?", "at sea", ["on deck", "ahoy", "aboard"], "To be at sea means unsure."),
   ]),
 ];

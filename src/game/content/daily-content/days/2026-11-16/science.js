@@ -14,7 +14,7 @@ export default [
   T('semmelweis', 'Ignaz Semmelweis', [
     F("Which country was Ignaz Semmelweis from?", "Hungary", ["Austria", "Germany", "Poland"], "Ignaz Semmelweis was from Hungary."),
     F("What did Semmelweis urge doctors to do?", "wash their hands", ["wear masks", "use gloves", "boil water"], "Ignaz Semmelweis urged doctors to wash their hands."),
-    F("Which disease of new mothers did handwashing cut?", "childbed fever", ["smallpox", "cholera", "typhus"], "Handwashing cut childbed fever."),
+    F("Which disease of new mothers did handwashing cut?", "childbed fever", ["smallpox", "cholera", "typhus"], "Ignaz Semmelweis showed that doctors’ handwashing cut childbed fever."),
     F("What did Semmelweis have doctors wash with?", "chlorine solution", ["soap only", "vinegar", "alcohol"], "Ignaz Semmelweis used a chlorine solution."),
     F("How did other doctors react to his idea?", "they rejected it", ["they loved it", "they ignored germs", "they gave prizes"], "When Ignaz Semmelweis advocated handwashing, many other doctors reacted badly: they rejected it."),
     F("What is rejecting new evidence by habit now called?", "Semmelweis reflex", ["Pasteur effect", "Lister rule", "Koch shift"], "Ignaz Semmelweis is called the Semmelweis reflex."),
@@ -39,7 +39,7 @@ export default [
     F("What do optical fibers carry?", "light", ["water", "sound", "electricity"], "Optical fibers carry light."),
     F("What are optical fibers mostly made of?", "glass", ["copper", "steel", "rubber"], "Optical fibers are mostly made of glass."),
     F("Which effect keeps light inside the fiber?", "internal reflection", ["diffraction", "refraction only", "absorption"], "Total internal reflection keeps light in."),
-    F("Who won a Nobel in 2009 for fiber optics?", "Charles Kao", ["Tim Berners-Lee", "Alexander Bell", "Claude Shannon"], "Charles Kao won in 2009."),
+    F("Who won a Nobel in 2009 for fiber optics?", "Charles Kao", ["Tim Berners-Lee", "Alexander Bell", "Claude Shannon"], "Charles Kao won the 2009 Nobel Prize for work on fiber optics."),
     F("What do undersea fiber cables carry?", "internet data", ["oil", "power only", "water"], "Undersea cables carry internet data."),
     F("Which medical tool uses fibers to see inside the body?", "endoscope", ["stethoscope", "thermometer", "X-ray"], "An endoscope uses fibers to see inside the body."),
   ]),

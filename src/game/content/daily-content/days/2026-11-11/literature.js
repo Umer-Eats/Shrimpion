@@ -16,7 +16,7 @@ export default [
     F("Who wrote On the Road?", "Jack Kerouac", ["Allen Ginsberg", "William S. Burroughs", "Neal Cassady"], "Jack Kerouac wrote On the Road."),
     F("Which Beat poem begins I saw the best minds of my generation?", "Howl", ["Kaddish", "America", "Sunflower Sutra"], "Howl begins I saw the best minds of my generation."),
     F("Who wrote Howl?", "Allen Ginsberg", ["Jack Kerouac", "Gregory Corso", "Lawrence Ferlinghetti"], "Allen Ginsberg wrote Howl."),
-    F("On what did Kerouac type On the Road in one go?", "a scroll", ["napkins", "postcards", "a notebook"], "Kerouac typed it on a scroll of taped paper."),
+    F("On what did Kerouac type On the Road in one go?", "a scroll", ["napkins", "postcards", "a notebook"], "Jack Kerouac typed On the Road in one go on a scroll of taped paper."),
     F("Which San Francisco bookstore published Howl?", "City Lights", ["Strand", "Powell's", "Shakespeare and Company"], "City Lights published Howl."),
   ]),
   T('pygmalion', 'Pygmalion', [

@@ -53,8 +53,8 @@ export default [
     F("Which country is Silent Night from?", "Austria", ["Germany", "Switzerland", "England"], "Silent Night is from Austria."),
     F("In which year was Silent Night first sung?", "1818", ["1718", "1868", "1918"], "Silent Night was first sung in 1818."),
     F("Which instrument first accompanied it?", "guitar", ["organ", "piano", "violin"], "Silent Night was first played on guitar."),
-    F("Who wrote the music for Silent Night?", "Franz Xaver Gruber", ["Franz Schubert", "Joseph Mohr", "Johann Strauss"], "Franz Xaver Gruber wrote the tune."),
+    F("Who wrote the music for Silent Night?", "Franz Xaver Gruber", ["Franz Schubert", "Joseph Mohr", "Johann Strauss"], "Franz Xaver Gruber wrote the music for Silent Night."),
     F("Who wrote Silent Night's words?", "Joseph Mohr", ["Martin Luther", "Franz Gruber", "Isaac Watts"], "The priest Joseph Mohr wrote the words."),
-    F("When did troops sing it across the trenches?", "1914 truce", ["1918 armistice", "1940 blitz", "1944 bulge"], "Soldiers sang it during the 1914 truce."),
+    F("When did troops sing it across the trenches?", "1914 truce", ["1918 armistice", "1940 blitz", "1944 bulge"], "Troops sang Silent Night across the trenches during the 1914 truce."),
   ]),
 ];

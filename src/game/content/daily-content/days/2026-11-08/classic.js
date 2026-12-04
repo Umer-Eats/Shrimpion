@@ -39,7 +39,7 @@ export default [
     F("What do owls cough up after eating?", "pellets", ["seeds", "stones", "feathers only"], "Owls cough up pellets of bone and fur."),
     F("Which Greek goddess had an owl as her symbol?", "Athena", ["Artemis", "Hera", "Aphrodite"], "The owl was the symbol of Athena."),
     F("What makes owls fly almost silently?", "soft-edged feathers", ["small wings", "light bones", "slow speed"], "Owls’ soft-edged feathers muffle the sound of flight."),
-    F("Which owl lives in burrows on the ground?", "burrowing owl", ["snowy owl", "barn owl", "eagle owl"], "The burrowing owl nests underground."),
+    F("Which owl lives in burrows on the ground?", "burrowing owl", ["snowy owl", "barn owl", "eagle owl"], "The burrowing owl nests underground, in burrows dug by prairie dogs and other animals."),
   ]),
   T('sushi', 'Sushi', [
     F("From which country does sushi come?", "Japan", ["China", "Korea", "Thailand"], "Sushi comes from Japan."),

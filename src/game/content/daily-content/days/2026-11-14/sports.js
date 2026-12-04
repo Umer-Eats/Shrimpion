@@ -4,7 +4,7 @@ export default [
   T('asian-games', 'The Asian Games', [
     F("How often are the Asian Games held?", "every four years", ["every year", "every two years", "every ten years"], "The Asian Games are held every four years."),
     F("Which city hosted the first Asian Games in 1951?", "New Delhi", ["Tokyo", "Manila", "Bangkok"], "New Delhi hosted the first Asian Games in 1951."),
-    F("Which country has won the most Asian Games medals?", "China", ["Japan", "South Korea", "India"], "China has won the most medals."),
+    F("Which country has won the most Asian Games medals?", "China", ["Japan", "South Korea", "India"], "China has won the most medals at the Asian Games."),
     F("Which mind sport has been included at the Asian Games?", "chess", ["poker", "bridge only", "checkers"], "Mind sports like chess have been included."),
     F("Which Chinese city hosted the 2022 games, held in 2023?", "Hangzhou", ["Guangzhou", "Beijing", "Shanghai"], "The Chinese city of Hangzhou hosted the 2022 Asian Games, which were held in 2023 after a postponement."),
     F("Which video game contests became medal events in 2022?", "esports", ["drone racing", "breakdancing", "parkour"], "In 2022, esports became medal events."),
@@ -28,7 +28,7 @@ export default [
   T('biathlon', 'Biathlon', [
     F("Which two sports make up biathlon?", "skiing and shooting", ["skating and archery", "running and swimming", "skiing and skating"], "Biathlon mixes skiing and shooting."),
     F("What kind of skiing is used in biathlon?", "cross-country", ["downhill", "slalom", "ski jumping"], "Biathletes use cross-country skiing."),
-    F("What happens if a biathlete misses a target?", "penalty loop", ["disqualified", "extra shot", "nothing"], "A miss means a penalty loop."),
+    F("What happens if a biathlete misses a target?", "penalty loop", ["disqualified", "extra shot", "nothing"], "In biathlon, a missed target means a penalty loop."),
     F("Which military patrol was biathlon's ancestor?", "Norwegian ski troops", ["Roman legions", "US Marines", "Swiss guards"], "Biathlon comes from Norwegian ski troops."),
     F("Which Norwegian is the most decorated biathlete?", "Ole Einar Bjørndalen", ["Johannes Bø", "Marit Bjørgen", "Kjetil Jansrud"], "Ole Einar Bjørndalen is the most decorated."),
     F("How far away are the biathlon targets?", "50 meters", ["10 meters", "100 meters", "500 meters"], "The targets are 50 meters away."),
@@ -52,9 +52,9 @@ export default [
   T('gaelic-football', 'Gaelic Football', [
     F("Which country plays Gaelic football?", "Ireland", ["Scotland", "Wales", "Iceland"], "Gaelic football is played in Ireland."),
     F("How many players are on a Gaelic football team?", "15", ["11", "13", "18"], "A team has 15 players."),
-    F("What shape is the Gaelic football?", "round", ["oval", "square", "egg"], "The ball is round."),
+    F("What shape is the Gaelic football?", "round", ["oval", "square", "egg"], "The ball used in Gaelic football is round."),
     F("Which body governs Gaelic games?", "GAA", ["FAI", "IRFU", "FIFA"], "The GAA governs Gaelic games."),
     F("What is the top prize in Gaelic football?", "Sam Maguire Cup", ["Liam MacCarthy Cup", "Webb Ellis Cup", "Ryder Cup"], "The top prize in Gaelic football is Sam Maguire Cup."),
-    F("What move lets a player bounce the ball off their foot to hand?", "solo", ["dribble", "punt", "flick"], "Kicking it to your own hand is a solo."),
+    F("What move lets a player bounce the ball off their foot to hand?", "solo", ["dribble", "punt", "flick"], "In Gaelic football, kicking the ball to your own hand is a solo."),
   ]),
 ];

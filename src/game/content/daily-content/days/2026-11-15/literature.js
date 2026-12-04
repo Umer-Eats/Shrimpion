@@ -28,7 +28,7 @@ export default [
     F("How did Molière die?", "after playing a sick man", ["in a duel", "at sea", "in prison"], "Molière fell ill and died after playing a sick man on stage."),
   ]),
   T('ts-eliot', 'T. S. Eliot', [
-    F("Which long Eliot poem begins April is the cruellest month?", "The Waste Land", ["Four Quartets", "Prufrock", "The Hollow Men"], "The Waste Land begins that way."),
+    F("Which long Eliot poem begins April is the cruellest month?", "The Waste Land", ["Four Quartets", "Prufrock", "The Hollow Men"], "T. S. Eliot’s The Waste Land begins April is the cruellest month."),
     F("Which hit musical is based on Eliot's cat poems?", "Cats", ["Les Misérables", "Evita", "Chicago"], "The musical Cats is based on his poems."),
     F("In which country was Eliot born?", "USA", ["England", "Ireland", "Canada"], "T. S. Eliot was born in the USA."),
     F("Which country did Eliot move to and become a citizen of?", "England", ["France", "Ireland", "Scotland"], "Eliot became a citizen of England."),
@@ -46,8 +46,8 @@ export default [
   T('the-giver', 'The Giver', [
     F("Who wrote The Giver?", "Lois Lowry", ["Suzanne Collins", "Madeleine L'Engle", "Katherine Paterson"], "Lois Lowry wrote The Giver."),
     F("What is the boy hero of The Giver called?", "Jonas", ["Gabriel", "Asher", "Thomas"], "The boy hero of The Giver is called Jonas."),
-    F("What job is Jonas given?", "Receiver of Memory", ["Nurturer", "Pilot", "Elder"], "Jonas becomes the Receiver of Memory."),
-    F("What can't most people in Jonas's community see?", "colors", ["faces", "the sky", "words"], "Most people cannot see colors."),
+    F("What job is Jonas given?", "Receiver of Memory", ["Nurturer", "Pilot", "Elder"], "In The Giver, Jonas becomes the Receiver of Memory."),
+    F("What can't most people in Jonas's community see?", "colors", ["faces", "the sky", "words"], "In The Giver, most people in Jonas’s community cannot see colors."),
     F("What is the word for being sent away, really death?", "release", ["retire", "rest", "relocate"], "Being sent away is called release."),
     F("Which baby does Jonas save?", "Gabriel", ["Lily", "Fiona", "Rosemary"], "Jonas saves baby Gabriel."),
   ]),

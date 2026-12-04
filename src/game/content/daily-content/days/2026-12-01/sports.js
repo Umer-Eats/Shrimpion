@@ -3,11 +3,11 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('baseball-hof', 'The Baseball Hall of Fame', [
     F("Which town is the Baseball Hall of Fame in?", "Cooperstown", ["Chicago", "Boston", "St. Louis"], "The Baseball Hall of Fame is in Cooperstown."),
-    F("Which US state is Cooperstown in?", "New York", ["Ohio", "Pennsylvania", "Massachusetts"], "Cooperstown is in New York."),
+    F("Which US state is Cooperstown in?", "New York", ["Ohio", "Pennsylvania", "Massachusetts"], "The Baseball Hall of Fame’s home, Cooperstown, is in New York."),
     F("In which year did the Hall of Fame open?", "1939", ["1909", "1959", "1979"], "The Baseball Hall of Fame opened in 1939."),
     F("Who was in the first Hall of Fame class with Ruth?", "Ty Cobb", ["Lou Gehrig", "Jackie Robinson", "Willie Mays"], "Ty Cobb and Babe Ruth were among the first five players elected to the Baseball Hall of Fame."),
-    F("Which myth says baseball was invented in Cooperstown?", "Abner Doubleday", ["Babe Ruth", "Alexander Cartwright", "Henry Chadwick"], "The myth credits Abner Doubleday."),
-    F("What do players wear on their plaque?", "a cap", ["a glove", "a jersey", "nothing"], "Each plaque shows a cap."),
+    F("Which myth says baseball was invented in Cooperstown?", "Abner Doubleday", ["Babe Ruth", "Alexander Cartwright", "Henry Chadwick"], "A myth credits Abner Doubleday with inventing baseball in Cooperstown."),
+    F("What do players wear on their plaque?", "a cap", ["a glove", "a jersey", "nothing"], "Each Baseball Hall of Fame plaque shows the player wearing a cap."),
   ]),
   T('hank-aaron', 'Hank Aaron', [
     F("Whose home run record did Hank Aaron break in 1974?", "Babe Ruth", ["Lou Gehrig", "Willie Mays", "Mickey Mantle"], "In 1974, Hank Aaron broke Babe Ruth’s career home run record."),
@@ -26,27 +26,27 @@ export default [
     F("Which Olympics used the Maracanã for ceremonies?", "Rio 2016", ["London 2012", "Tokyo 2020", "Paris 2024"], "The Maracanã hosted opening and closing ceremonies for the Rio 2016 Olympics."),
   ]),
   T('dog-sledding', 'Dog Sledding', [
-    F("Which Alaska race is the most famous sled dog race?", "Iditarod", ["Yukon Quest", "Beargrease", "Finnmarkslopet"], "The Iditarod is most famous."),
+    F("Which Alaska race is the most famous sled dog race?", "Iditarod", ["Yukon Quest", "Beargrease", "Finnmarkslopet"], "Alaska’s Iditarod is the most famous sled dog race."),
     F("Which 1925 medicine run inspired the Iditarod?", "serum run to Nome", ["gold run", "mail run", "rescue run"], "The 1925 serum run to Nome, which carried lifesaving medicine by dog sled, helped inspire the Iditarod race."),
-    F("Which dog led the final leg of the serum run?", "Balto", ["Togo", "Buck", "White Fang"], "Balto led the final leg."),
+    F("Which dog led the final leg of the serum run?", "Balto", ["Togo", "Buck", "White Fang"], "The sled dog Balto led the final leg of the 1925 serum run to Nome."),
     F("What does a musher shout to make dogs go?", "Hike!", ["Whoa!", "Gee!", "Haw!"], "Mushers shout Hike!"),
     F("What does Gee mean to sled dogs?", "turn right", ["turn left", "stop", "go"], "Gee means turn right to sled dogs."),
-    F("Which dog breed is most used for racing sleds?", "Alaskan husky", ["Saint Bernard", "Labrador", "Poodle"], "The Alaskan husky is most used."),
+    F("Which dog breed is most used for racing sleds?", "Alaskan husky", ["Saint Bernard", "Labrador", "Poodle"], "The Alaskan husky is the breed most used for racing sleds."),
   ]),
   T('garrincha', 'Garrincha', [
     F("Which country did Garrincha play for?", "Brazil", ["Argentina", "Uruguay", "Portugal"], "Garrincha played for Brazil."),
     F("What does Garrincha mean?", "little bird", ["little king", "fast feet", "golden boy"], "Garrincha means little bird."),
-    F("What was unusual about Garrincha's legs?", "they were bent", ["very long", "very short", "both left"], "Polio left his legs so they were bent."),
+    F("What was unusual about Garrincha's legs?", "they were bent", ["very long", "very short", "both left"], "Polio left Garrincha’s legs crooked: they were bent in opposite directions."),
     F("Which World Cup did Garrincha lead Brazil to win?", "1962", ["1958 only", "1970", "1950"], "Garrincha led Brazil to win in 1962."),
     F("What was Garrincha's nickname besides little bird?", "Joy of the People", ["King", "Phenomenon", "Divine"], "Garrincha was the Joy of the People."),
     F("Which position did Garrincha play?", "right winger", ["goalkeeper", "defender", "striker"], "Garrincha played right winger."),
   ]),
   T('tug-of-war', 'Tug of War', [
     F("Was tug of war ever an Olympic sport?", "yes", ["no", "only demo", "planned"], "Tug of war was, so yes, from 1900 to 1920."),
-    F("Which country won the most Olympic tug-of-war medals?", "Great Britain", ["USA", "Sweden", "Germany"], "Great Britain won the most."),
+    F("Which country won the most Olympic tug-of-war medals?", "Great Britain", ["USA", "Sweden", "Germany"], "Great Britain won the most Olympic tug-of-war medals."),
     F("What is the person at the back of the rope called?", "anchor", ["captain", "tail", "base"], "The person at the back of the rope is called anchor."),
     F("How many pullers are on a standard team?", "eight", ["five", "six", "ten"], "A team has eight pullers."),
-    F("Which police force won Olympic tug-of-war gold?", "City of London Police", ["NYPD", "Scotland Yard", "Paris Police"], "The City of London Police won."),
+    F("Which police force won Olympic tug-of-war gold?", "City of London Police", ["NYPD", "Scotland Yard", "Paris Police"], "The City of London Police won Olympic tug-of-war gold."),
     F("What do teams pull?", "a rope", ["a chain", "a cart", "a log"], "Teams pull a rope."),
   ]),
   T('elephant-polo', 'Elephant Polo', [

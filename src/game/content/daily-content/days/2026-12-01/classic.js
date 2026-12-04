@@ -28,14 +28,14 @@ export default [
   T('mughal', 'The Mughal Empire', [
     F("Who founded the Mughal Empire?", "Babur", ["Akbar", "Humayun", "Aurangzeb"], "Babur founded the Mughal Empire."),
     F("Which emperor built a tomb for Mumtaz Mahal?", "Shah Jahan", ["Akbar", "Jahangir", "Babur"], "Shah Jahan built a tomb for Mumtaz Mahal."),
-    F("Which Mughal emperor was called the Great?", "Akbar", ["Babur", "Aurangzeb", "Humayun"], "Akbar was called the Great."),
+    F("Which Mughal emperor was called the Great?", "Akbar", ["Babur", "Aurangzeb", "Humayun"], "The Mughal emperor Akbar was called the Great."),
     F("Which Delhi fortress did the Mughals build?", "Red Fort", ["Amber Fort", "Golconda", "Mehrangarh"], "The Mughal Empire built the Red Fort."),
     F("Which famous throne did the Mughals lose to Persia?", "Peacock Throne", ["Lion Throne", "Golden Throne", "Sun Throne"], "The Mughal Empire lost the Peacock Throne."),
     F("Which famous diamond did the Mughals once own?", "Koh-i-Noor", ["Hope", "Cullinan", "Regent"], "The Mughal Empire owned the Koh-i-Noor."),
   ]),
   T('horses', 'Horses', [
     F("How is a horse's height measured?", "in hands", ["in feet", "in yards", "in spans"], "A horse is measured in hands."),
-    F("Can horses sleep standing up?", "yes", ["no", "only foals", "only in rain"], "Thanks to locking legs, yes."),
+    F("Can horses sleep standing up?", "yes", ["no", "only foals", "only in rain"], "Can horses sleep standing up? Thanks to locking leg joints, yes."),
     F("Which breed is famous for racing?", "Thoroughbred", ["Clydesdale", "Shetland", "Percheron"], "The Thoroughbred is famous for racing."),
     F("Which giant draft horse pulls Budweiser wagons?", "Clydesdale", ["Shire", "Percheron", "Belgian"], "Budweiser’s parade wagons are pulled by the Clydesdale, a large Scottish draft horse breed."),
     F("Which wild horse was never domesticated?", "Przewalski's horse", ["Mustang", "Brumby", "Arabian"], "Przewalski's horse is truly wild."),

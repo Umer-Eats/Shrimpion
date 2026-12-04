@@ -42,7 +42,7 @@ export default [
     F("How tall is Biles?", "about 142 cm", ["about 160 cm", "about 175 cm", "about 130 cm"], "Biles stands about 142 cm tall, or 4 feet 8 inches."),
   ]),
   T('fencing', 'Fencing', [
-    F("What do fencers use?", "swords", ["sticks", "bows", "spears"], "Fencers duel with swords."),
+    F("What do fencers use?", "swords", ["sticks", "bows", "spears"], "In fencing, competitors duel with swords."),
     F("Which three weapons are used in modern fencing?", "foil, épée and sabre", ["foil, cutlass and rapier", "épée, katana and sabre", "rapier, foil and dagger"], "Modern fencing uses the foil, épée and sabre."),
     F("Which weapon lets fencers hit the whole body?", "épée", ["foil", "sabre", "rapier"], "With the épée, the whole body is a valid target."),
     F("What do fencers say to acknowledge a hit?", "touché", ["en garde", "allez", "prêt"], "Fencers say touché, French for touched, to admit a hit."),

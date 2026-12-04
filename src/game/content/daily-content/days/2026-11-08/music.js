@@ -51,7 +51,7 @@ export default [
   ]),
   T('metronome', 'The Metronome', [
     F("What does a metronome keep?", "a steady beat", ["the key", "the volume", "the lyrics"], "A metronome keeps a steady beat."),
-    F("What does BPM stand for?", "beats per minute", ["bars per measure", "bass per music", "bells per minute"], "BPM means beats per minute."),
+    F("What does BPM stand for?", "beats per minute", ["bars per measure", "bass per music", "bells per minute"], "On a metronome, BPM means beats per minute."),
     F("Who patented the metronome in 1815?", "Johann Maelzel", ["Beethoven", "Mozart", "Haydn"], "Johann Maelzel patented the metronome in 1815."),
     F("Which composer was among the first to mark metronome speeds?", "Beethoven", ["Bach", "Vivaldi", "Handel"], "Beethoven was among the first to mark metronome speeds."),
     F("What swings back and forth on a mechanical metronome?", "a pendulum", ["a spring", "a bell", "a wheel"], "On a mechanical metronome, a pendulum swings."),

@@ -46,7 +46,7 @@ export default [
     F("In Old English poetry, what is the whale-road?", "the sea", ["the sky", "a river", "a beach"], "The whale-road is the sea."),
     F("Which famous Old English poem uses many kennings?", "Beowulf", ["The Canterbury Tales", "Paradise Lost", "The Odyssey"], "Beowulf uses many kennings."),
     F("What is a bone-house in a kenning?", "a body", ["a grave", "a castle", "a cave"], "A bone-house in a kenning is a body."),
-    F("What is a sky-candle?", "the sun", ["a star", "a comet", "lightning"], "A sky-candle is the sun."),
+    F("What is a sky-candle?", "the sun", ["a star", "a comet", "lightning"], "In Old English kennings, a sky-candle is the sun."),
     F("Which language's poetry is most famous for kennings?", "Old Norse", ["Latin", "Greek", "French"], "Old Norse poetry is famous for kennings."),
   ]),
   T('latin-mottos', 'Latin Mottos', [

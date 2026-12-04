@@ -5,9 +5,9 @@ export default [
     F("Which faded silent star does Gloria Swanson play in Sunset Boulevard?", "Norma Desmond", ["Margo Channing", "Blanche DuBois", "Mildred Pierce"], "Gloria Swanson plays Norma Desmond."),
     F("Who directed Sunset Boulevard in 1950?", "Billy Wilder", ["John Huston", "Howard Hawks", "George Cukor"], "Billy Wilder directed the Hollywood noir in 1950."),
     F("Who narrates the film, though he is already dead?", "the screenwriter Joe", ["the butler", "the director", "the starlet"], "Sunset Boulevard is narrated by the screenwriter Joe from a pool."),
-    F("Which line ends the film?", "ready for my close-up", ["here's looking at you", "frankly my dear", "rosebud"], "Norma says she is ready for my close-up."),
+    F("Which line ends the film?", "ready for my close-up", ["here's looking at you", "frankly my dear", "rosebud"], "Sunset Boulevard ends with Norma Desmond saying she is ready for my close-up."),
     F("Which pet does Norma hold a funeral for?", "a chimpanzee", ["a dog", "a parrot", "a cat"], "Sunset Boulevard holds a funeral for a chimpanzee."),
-    F("Which real silent director plays the butler Max?", "Erich von Stroheim", ["Cecil B. DeMille", "D. W. Griffith", "Buster Keaton"], "Erich von Stroheim plays Max."),
+    F("Which real silent director plays the butler Max?", "Erich von Stroheim", ["Cecil B. DeMille", "D. W. Griffith", "Buster Keaton"], "Erich von Stroheim, a real silent-film director, plays the butler Max in Sunset Boulevard."),
   ]),
   T('zhang-yimou', 'Zhang Yimou', [
     F("Which country is director Zhang Yimou from?", "China", ["Japan", "Korea", "Taiwan"], "Zhang Yimou is from China."),
@@ -27,7 +27,7 @@ export default [
   ]),
   T('spider-man-film', 'Spider-Man on Film', [
     F("Who played Spider-Man in Sam Raimi's 2002 film?", "Tobey Maguire", ["Andrew Garfield", "Tom Holland", "Jake Gyllenhaal"], "Tobey Maguire played him in 2002."),
-    F("Which famous line does Uncle Ben teach?", "great responsibility", ["with great speed", "never give up", "be yourself"], "Great power comes with great responsibility."),
+    F("Which famous line does Uncle Ben teach?", "great responsibility", ["with great speed", "never give up", "be yourself"], "In Spider-Man, Uncle Ben teaches Peter that great power comes with great responsibility."),
     F("Which villain throws pumpkin bombs?", "Green Goblin", ["Venom", "Doc Ock", "Sandman"], "The Green Goblin throws pumpkin bombs."),
     F("Which 2018 animated film follows Miles Morales?", "Into the Spider-Verse", ["Homecoming", "No Way Home", "Far From Home"], "The 2018 animated film Spider-Man: Into the Spider-Verse follows Miles Morales as he becomes Spider-Man."),
     F("Which villain has four mechanical arms?", "Doctor Octopus", ["Electro", "Vulture", "Lizard"], "Doctor Octopus has four metal arms."),
@@ -37,9 +37,9 @@ export default [
     F("What is the panda hero of Kung Fu Panda called?", "Po", ["Tai Lung", "Shifu", "Oogway"], "The panda hero of Kung Fu Panda is called Po."),
     F("What is Po's adoptive father's business?", "noodle shop", ["bakery", "tea house", "dojo"], "Kung Fu Panda’s goose father runs a noodle shop."),
     F("Which animal is Master Shifu?", "red panda", ["raccoon", "fox", "monkey"], "Master Shifu is a red panda."),
-    F("Which actor voices Po?", "Jack Black", ["Seth Rogen", "Jim Carrey", "Adam Sandler"], "Jack Black voices Po."),
-    F("What is the title Po is chosen for?", "Dragon Warrior", ["Kung Fu Master", "Jade Emperor", "Furious Five"], "Po is named the Dragon Warrior."),
-    F("What blank item is the Dragon Scroll revealed to be?", "a mirror", ["a map", "a poem", "a recipe"], "The scroll acts as a mirror."),
+    F("Which actor voices Po?", "Jack Black", ["Seth Rogen", "Jim Carrey", "Adam Sandler"], "Jack Black voices Po in Kung Fu Panda."),
+    F("What is the title Po is chosen for?", "Dragon Warrior", ["Kung Fu Master", "Jade Emperor", "Furious Five"], "In Kung Fu Panda, Po is named the Dragon Warrior."),
+    F("What blank item is the Dragon Scroll revealed to be?", "a mirror", ["a map", "a poem", "a recipe"], "In Kung Fu Panda, the blank Dragon Scroll acts as a mirror."),
   ]),
   T('muybridge', 'Eadweard Muybridge', [
     F("Which animal did Muybridge photograph to settle a bet?", "a galloping horse", ["a flying bird", "a running dog", "a jumping cat"], "Eadweard Muybridge photographed a galloping horse."),

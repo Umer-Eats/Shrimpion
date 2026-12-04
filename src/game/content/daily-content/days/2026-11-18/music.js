@@ -14,8 +14,8 @@ export default [
     F("Which Coldplay song says look at the stars?", "Yellow", ["Clocks", "Fix You", "Paradise"], "Yellow says look at the stars."),
     F("Which Coldplay song has a famous piano riff and mentions clocks?", "Clocks", ["Yellow", "Trouble", "Speed of Sound"], "The Coldplay song Clocks has that piano riff."),
     F("Which London university did Coldplay meet at?", "UCL", ["Oxford", "Cambridge", "LSE"], "Coldplay met at UCL."),
-    F("Which song about a fallen king begins I used to rule the world?", "Viva la Vida", ["Paradise", "Fix You", "Magic"], "Viva la Vida opens that way."),
-    F("What do fans wear that light up at Coldplay concerts?", "wristbands", ["hats", "glasses", "rings"], "Glowing wristbands light the crowd."),
+    F("Which song about a fallen king begins I used to rule the world?", "Viva la Vida", ["Paradise", "Fix You", "Magic"], "Coldplay’s Viva la Vida opens with I used to rule the world."),
+    F("What do fans wear that light up at Coldplay concerts?", "wristbands", ["hats", "glasses", "rings"], "At Coldplay concerts, glowing wristbands light the crowd."),
   ]),
   T('mandolin', 'The Mandolin', [
     F("Which country did the mandolin come from?", "Italy", ["Spain", "Greece", "Ireland"], "The mandolin came from Italy."),

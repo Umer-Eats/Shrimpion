@@ -13,16 +13,16 @@ export default [
     F("Which country does the Po flow through?", "Italy", ["France", "Spain", "Austria"], "The Po flows through Italy."),
     F("What is the Po's rank among Italian rivers by length?", "longest", ["second", "third", "shortest"], "The Po is Italy's longest river."),
     F("Which sea does the Po empty into?", "Adriatic", ["Tyrrhenian", "Ionian", "Ligurian"], "The Po empties into the Adriatic."),
-    F("Which grain is grown widely in the Po Valley?", "rice", ["wheat only", "barley", "rye"], "The valley grows rice for risotto."),
+    F("Which grain is grown widely in the Po Valley?", "rice", ["wheat only", "barley", "rye"], "The Po Valley grows rice for risotto."),
     F("Which mountains does the Po rise in?", "Alps", ["Apennines", "Dolomites", "Pyrenees"], "The Po rises in the Alps."),
     F("Which famous cheese comes from the Po Valley?", "Parmigiano Reggiano", ["Mozzarella", "Pecorino", "Feta"], "Parmigiano Reggiano is a cheese made in a designated part of Italy’s Po Valley."),
   ]),
   T('havana', 'Havana', [
     F("Which country's capital is Havana?", "Cuba", ["Puerto Rico", "Jamaica", "Dominican Republic"], "Havana is the capital of Cuba."),
-    F("What are Havana's old American cars nicknamed?", "almendrones", ["cubanitos", "classics", "yank tanks only"], "Old cars are called almendrones."),
-    F("What is Havana's famous seaside walkway?", "Malecón", ["Rambla", "Promenade", "Corniche"], "The Malecón runs along the sea."),
+    F("What are Havana's old American cars nicknamed?", "almendrones", ["cubanitos", "classics", "yank tanks only"], "Havana’s old American cars are nicknamed almendrones."),
+    F("What is Havana's famous seaside walkway?", "Malecón", ["Rambla", "Promenade", "Corniche"], "The Malecón is Havana’s famous seaside walkway."),
     F("Which American writer lived near Havana?", "Ernest Hemingway", ["Mark Twain", "Jack Kerouac", "John Steinbeck"], "Ernest Hemingway lived nearby."),
-    F("Which cocktail was popular at El Floridita?", "daiquiri", ["mojito", "piña colada", "margarita"], "El Floridita served the daiquiri."),
+    F("Which cocktail was popular at El Floridita?", "daiquiri", ["mojito", "piña colada", "margarita"], "El Floridita in Havana made the daiquiri famous."),
     F("Which fortress guards Havana's harbor?", "El Morro", ["Alcatraz", "La Fortaleza", "San Juan"], "El Morro guards the harbor."),
   ]),
   T('carpathians', 'The Carpathians', [
@@ -30,7 +30,7 @@ export default [
     F("What shape do the Carpathians form?", "an arc", ["a straight line", "a circle", "a square"], "The Carpathians form an arc."),
     F("Which region inside the arc is famous for Dracula?", "Transylvania", ["Moldova", "Wallachia", "Bukovina"], "Transylvania lies within the arc of the Carpathians and is famously associated with the fictional Count Dracula."),
     F("Which big predators are common in the Carpathians?", "brown bears", ["polar bears", "tigers", "lions"], "Many brown bears roam the Carpathian Mountains, where they are among the largest predators."),
-    F("Which castle is marketed as Dracula's Castle?", "Bran Castle", ["Peleș Castle", "Corvin Castle", "Poenari"], "Bran Castle is marketed that way."),
+    F("Which castle is marketed as Dracula's Castle?", "Bran Castle", ["Peleș Castle", "Corvin Castle", "Poenari"], "Bran Castle in the Carpathians is marketed as Dracula’s Castle."),
     F("Which famous road crosses the Romanian Carpathians?", "Transfăgărășan", ["Stelvio", "Route 66", "Atlantic Road"], "The Transfăgărășan highway crosses the southern Carpathians in Romania."),
   ]),
   T('hokkaido', 'Hokkaido', [
@@ -38,7 +38,7 @@ export default [
     F("What is Hokkaido's rank among Japan's main islands by size?", "second", ["largest", "smallest", "third"], "Hokkaido is Japan's second largest."),
     F("Which city hosts the Snow Festival?", "Sapporo", ["Tokyo", "Osaka", "Kyoto"], "The Japanese city of Sapporo hosts an annual Snow Festival on the island of Hokkaido."),
     F("Which Indigenous people live in Hokkaido?", "Ainu", ["Maori", "Inuit", "Sami"], "Hokkaido is one of the homelands of the Indigenous Ainu people."),
-    F("Which purple flower fills Furano's fields?", "lavender", ["violet", "lilac", "iris"], "Furano is famous for lavender."),
+    F("Which purple flower fills Furano's fields?", "lavender", ["violet", "lilac", "iris"], "Furano in Hokkaido is famous for its fields of lavender."),
     F("Which tunnel links Hokkaido to Honshu?", "Seikan Tunnel", ["Channel Tunnel", "Gotthard Tunnel", "Kanmon Tunnel"], "The Seikan Tunnel carries trains between Hokkaido and Honshu in Japan."),
   ]),
   T('gulf-of-aden', 'The Gulf of Aden', [
@@ -47,7 +47,7 @@ export default [
     F("Which narrow strait connects it to the Red Sea?", "Bab-el-Mandeb", ["Hormuz", "Gibraltar", "Malacca"], "The Gulf of Aden connects via Bab-el-Mandeb."),
     F("What does Bab-el-Mandeb mean?", "Gate of Grief", ["Gate of Gold", "Gate of Sand", "Gate of Kings"], "The Gulf of Aden means Gate of Grief."),
     F("Which small country sits at the gulf's western end?", "Djibouti", ["Eritrea", "Oman", "Qatar"], "Djibouti sits at the western end of the Gulf of Aden."),
-    F("Which canal makes the gulf a key shipping lane?", "Suez Canal", ["Panama Canal", "Kiel Canal", "Corinth Canal"], "Ships use it to reach the Suez Canal."),
+    F("Which canal makes the gulf a key shipping lane?", "Suez Canal", ["Panama Canal", "Kiel Canal", "Corinth Canal"], "Ships cross the Gulf of Aden on their way to the Suez Canal."),
   ]),
   T('borders', 'Borders', [
     F("Which two countries share the longest border?", "Canada and the USA", ["Russia and China","Chile and Argentina","India and China"], "Canada and the USA share the world's longest international border."),

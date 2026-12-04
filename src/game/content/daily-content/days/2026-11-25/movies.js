@@ -6,15 +6,15 @@ export default [
     F("Who directed the 1984 Dune?", "David Lynch", ["Alejandro Jodorowsky", "Ridley Scott", "John Carpenter"], "The 1984 film was by David Lynch."),
     F("Which actor plays Paul Atreides in the new films?", "Timothée Chalamet", ["Tom Holland", "Austin Butler", "Oscar Isaac"], "Timothée Chalamet plays Paul."),
     F("What is the desert planet called?", "Arrakis", ["Tatooine", "Jakku", "Caladan"], "On screen, the desert world is Arrakis."),
-    F("What precious substance comes from Arrakis?", "spice", ["water", "gold", "crystal"], "Arrakis produces spice."),
+    F("What precious substance comes from Arrakis?", "spice", ["water", "gold", "crystal"], "In Dune, the precious spice comes from the desert planet Arrakis."),
     F("Whose failed Dune film became a famous documentary?", "Jodorowsky's", ["Lynch's", "Kubrick's", "Scott's"], "The documentary is Jodorowsky's Dune."),
   ]),
   T('eastwood', 'Clint Eastwood', [
     F("Which cop did Clint Eastwood play?", "Dirty Harry", ["Mad Max", "RoboCop", "John McClane"], "Clint Eastwood played Dirty Harry."),
     F("Which 2008 film has Eastwood guarding his Ford car?", "Gran Torino", ["The Mule", "Cry Macho", "Mystic River"], "Clint Eastwood guards his car in the 2008 film Gran Torino."),
     F("Which Western won Eastwood Best Picture in 1993?", "Unforgiven", ["Pale Rider", "The Outlaw Josey Wales", "Hang 'Em High"], "Unforgiven won Best Picture in 1993."),
-    F("Which boxing film won Eastwood another Best Picture?", "Million Dollar Baby", ["Rocky", "Raging Bull", "Cinderella Man"], "Million Dollar Baby won."),
-    F("Which Italian director made Eastwood a Western star?", "Sergio Leone", ["Federico Fellini", "Sergio Corbucci", "Vittorio De Sica"], "Sergio Leone made him a star."),
+    F("Which boxing film won Eastwood another Best Picture?", "Million Dollar Baby", ["Rocky", "Raging Bull", "Cinderella Man"], "Clint Eastwood’s Million Dollar Baby won Best Picture."),
+    F("Which Italian director made Eastwood a Western star?", "Sergio Leone", ["Federico Fellini", "Sergio Corbucci", "Vittorio De Sica"], "Sergio Leone made Clint Eastwood a Western star."),
     F("What was Eastwood's nameless gunfighter called?", "Man with No Name", ["The Stranger", "The Drifter", "The Kid"], "Clint Eastwood's nameless gunfighter was called the Man with No Name."),
   ]),
   T('judi-dench', 'Judi Dench', [
@@ -30,7 +30,7 @@ export default [
     F("What is Black Panther's nation called?", "Wakanda", ["Zamunda", "Genovia", "Latveria"], "Black Panther’s nation is Wakanda."),
     F("Which metal is Wakanda rich in?", "vibranium", ["adamantium", "titanium", "uranium"], "Wakanda is rich in vibranium."),
     F("Who directed Black Panther?", "Ryan Coogler", ["Jordan Peele", "Barry Jenkins", "Spike Lee"], "Ryan Coogler directed Black Panther."),
-    F("What salute do Wakandans give?", "Wakanda Forever", ["Long Live", "Hail Wakanda", "Panther Strong"], "Fans say Wakanda Forever."),
+    F("What salute do Wakandans give?", "Wakanda Forever", ["Long Live", "Hail Wakanda", "Panther Strong"], "In Black Panther, Wakandans salute with crossed arms and the words Wakanda Forever."),
     F("Which villain did Michael B. Jordan play?", "Killmonger", ["Klaue", "M'Baku", "Zemo"], "Black Panther played Killmonger."),
   ]),
   T('akira', 'Akira', [
@@ -39,7 +39,7 @@ export default [
     F("What does Kaneda ride?", "a red motorcycle", ["a skateboard", "a car", "a jet"], "Kaneda rides a red motorcycle."),
     F("Who created Akira?", "Katsuhiro Otomo", ["Hayao Miyazaki", "Osamu Tezuka", "Mamoru Oshii"], "Katsuhiro Otomo created Akira."),
     F("In which year was the Akira film released?", "1988", ["1978", "1998", "2008"], "The Akira was released in 1988."),
-    F("Which famous scene is copied in many films?", "the bike slide", ["the train jump", "the rooftop run", "the flood"], "Many films copy the bike slide."),
+    F("Which famous scene is copied in many films?", "the bike slide", ["the train jump", "the rooftop run", "the flood"], "Many films copy the bike slide from Akira."),
   ]),
   T('dolly-zoom', 'The Dolly Zoom', [
     F("Which Hitchcock film made the dolly zoom famous?", "Vertigo", ["Psycho", "Rear Window", "The Birds"], "Vertigo made the dolly zoom famous."),
@@ -50,11 +50,11 @@ export default [
     F("Which camera operator invented the dolly zoom?", "Irmin Roberts", ["Gregg Toland", "Roger Deakins", "Saul Bass"], "Irmin Roberts invented the dolly zoom."),
   ]),
   T('christmas-movies', 'Christmas Movies', [
-    F("Which film features an angel named Clarence?", "It's a Wonderful Life", ["Miracle on 34th Street", "Elf", "Home Alone"], "Clarence is in It's a Wonderful Life."),
+    F("Which film features an angel named Clarence?", "It's a Wonderful Life", ["Miracle on 34th Street", "Elf", "Home Alone"], "The angel Clarence appears in the Christmas movie It's a Wonderful Life."),
     F("Which film has a boy defending his house from burglars?", "Home Alone", ["Elf", "The Grinch", "Polar Express"], "In Home Alone, Kevin McCallister defends his house from burglars after his family leaves for vacation without him."),
     F("Which film features Buddy raised by elves?", "Elf", ["The Santa Clause", "Jingle All the Way", "Arthur Christmas"], "Elf features Buddy raised by elves."),
     F("Which film is set in Nakatomi Plaza on Christmas Eve?", "Die Hard", ["Lethal Weapon", "Speed", "Gremlins"], "Die Hard takes place at Los Angeles's Nakatomi Plaza on Christmas Eve."),
-    F("Which film asks if Santa is real in court?", "Miracle on 34th Street", ["The Santa Clause", "Elf", "Klaus"], "Miracle on 34th Street does."),
+    F("Which film asks if Santa is real in court?", "Miracle on 34th Street", ["The Santa Clause", "Elf", "Klaus"], "The Christmas movie Miracle on 34th Street puts Santa on trial in court."),
     F("Which film has a kid wanting a Red Ryder BB gun?", "A Christmas Story", ["Home Alone", "Elf", "Polar Express"], "In A Christmas Story, Ralphie Parker hopes to get a Red Ryder BB gun for Christmas."),
   ]),
 ];

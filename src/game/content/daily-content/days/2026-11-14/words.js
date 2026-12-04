@@ -10,12 +10,12 @@ export default [
     F("What do you say when the king is trapped, from Persian shah mat?", "checkmate", ["stalemate", "check", "game over"], "From shah mat, the king is helpless, comes checkmate."),
   ]),
   T('ipa', 'The International Phonetic Alphabet', [
-    F("What does the IPA show?", "speech sounds", ["word meanings", "spellings", "grammar"], "The IPA shows speech sounds."),
+    F("What does the IPA show?", "speech sounds", ["word meanings", "spellings", "grammar"], "The International Phonetic Alphabet, or IPA, shows speech sounds."),
     F("What does the P in IPA stand for?", "Phonetic", ["Phrase", "Print", "Pronoun"], "The P in IPA stands for Phonetic."),
     F("In which decade was the IPA created?", "1880s", ["1780s", "1920s", "1960s"], "The IPA was created in the 1880s."),
     F("What is the upside-down e symbol for the unstressed uh sound?", "schwa", ["eth", "thorn", "ash"], "The upside-down e symbol for the unstressed uh sound is schwa."),
-    F("Which symbol shows the th sound in this?", "eth", ["schwa", "ash", "eng"], "The th in this is shown by eth, ð."),
-    F("Where do dictionaries put IPA symbols?", "between slashes", ["in red", "upside down", "in bold only"], "Dictionaries write them between slashes."),
+    F("Which symbol shows the th sound in this?", "eth", ["schwa", "ash", "eng"], "In the International Phonetic Alphabet, the th sound in this is shown by eth, ð."),
+    F("Where do dictionaries put IPA symbols?", "between slashes", ["in red", "upside down", "in bold only"], "Dictionaries write International Phonetic Alphabet symbols between slashes."),
   ]),
   T('latin', 'Latin', [
     F("Which ancient people spoke Latin?", "Romans", ["Greeks", "Egyptians", "Persians"], "The Romans spoke Latin."),

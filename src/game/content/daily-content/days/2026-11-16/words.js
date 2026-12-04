@@ -26,9 +26,9 @@ export default [
     F("Which Basque city has the Guggenheim Museum?", "Bilbao", ["San Sebastián", "Pamplona", "Vitoria"], "The Basque city Bilbao has the Guggenheim Museum."),
   ]),
   T('old-english', 'Old English', [
-    F("Which epic poem is the most famous in Old English?", "Beowulf", ["The Canterbury Tales", "Paradise Lost", "Le Morte d'Arthur"], "Beowulf is the most famous."),
+    F("Which epic poem is the most famous in Old English?", "Beowulf", ["The Canterbury Tales", "Paradise Lost", "Le Morte d'Arthur"], "Beowulf is the most famous poem in Old English."),
     F("Which peoples brought Old English to Britain?", "Anglo-Saxons", ["Normans", "Romans", "Celts"], "The Anglo-Saxons brought Old English."),
-    F("Which runic letter þ made the th sound?", "thorn", ["eth", "wynn", "ash"], "The letter þ is called thorn."),
+    F("Which runic letter þ made the th sound?", "thorn", ["eth", "wynn", "ash"], "The Old English letter þ is called thorn."),
     F("What did Old English cyning become?", "king", ["queen", "kin", "knight"], "Old English cyning became king."),
     F("Whose mother does Beowulf fight in her underwater lair?", "Grendel", ["Hrothgar", "Wiglaf", "Unferth"], "Beowulf fights Grendel's mother in her lair."),
     F("Which king of Wessex promoted English writing?", "Alfred the Great", ["Canute", "Harold", "Edward"], "Alfred the Great promoted Old English writing."),
@@ -46,7 +46,7 @@ export default [
     F("What does the Scots word bairn mean?", "child", ["barn", "bear", "beer"], "The Scots word bairn means child."),
     F("What does the Scots word loch mean?", "lake", ["hill", "lock", "castle"], "The Scots word loch means lake."),
     F("What does the Scots word kirk mean?", "church", ["kitchen", "king", "castle"], "The Scots word kirk means church."),
-    F("What does the Scots word dreich mean?", "dull and wet", ["sunny", "windy", "snowy"], "Dreich weather is dull and wet."),
+    F("What does the Scots word dreich mean?", "dull and wet", ["sunny", "windy", "snowy"], "In Scots, dreich weather is dull and wet."),
     F("Which poet wrote famously in Scots?", "Robert Burns", ["Walter Scott", "Lord Byron", "Robert Frost"], "Robert Burns wrote in Scots."),
   ]),
   T('space-words', 'Space Words', [

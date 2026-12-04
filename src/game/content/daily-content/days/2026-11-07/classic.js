@@ -44,7 +44,7 @@ export default [
   T('egyptian-gods', 'Egyptian Gods', [
     F("Which god of the dead had a jackal head?", "Anubis", ["Horus", "Sobek", "Bastet"], "The jackal-headed Anubis watched over the dead."),
     F("Which god had the head of a falcon?", "Horus", ["Anubis", "Thoth", "Ptah"], "The falcon-headed god was Horus."),
-    F("Which goddess had the form of a cat?", "Bastet", ["Isis", "Hathor", "Sekhmet"], "The cat goddess was Bastet."),
+    F("Which goddess had the form of a cat?", "Bastet", ["Isis", "Hathor", "Sekhmet"], "Among the Egyptian gods, the cat goddess was Bastet."),
     F("Which god of the underworld was killed by his brother Set?", "Osiris", ["Horus", "Ra", "Amun"], "Set killed his brother Osiris, who became god of the underworld."),
     F("Which ibis-headed god invented writing?", "Thoth", ["Ptah", "Khnum", "Sobek"], "The ibis-headed Thoth was god of writing and wisdom."),
     F("Which crocodile-headed god ruled the Nile's waters?", "Sobek", ["Khnum", "Apep", "Hapi"], "The crocodile-headed Sobek was linked to the Nile."),

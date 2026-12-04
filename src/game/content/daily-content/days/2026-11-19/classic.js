@@ -19,10 +19,10 @@ export default [
   ]),
   T('submarines', 'Submarines', [
     F("Which American Civil War sub first sank a warship?", "H. L. Hunley", ["Turtle", "Nautilus", "Holland"], "In 1864, the American Civil War submarine H. L. Hunley became the first submarine to sink an enemy warship in combat."),
-    F("What device lets submariners see above water?", "periscope", ["telescope", "sonar", "radar"], "A periscope looks above the waves."),
-    F("What do subs use sound waves for?", "sonar", ["radio", "lights", "lasers"], "Subs navigate by sonar."),
+    F("What device lets submariners see above water?", "periscope", ["telescope", "sonar", "radar"], "A submarine’s periscope looks above the waves."),
+    F("What do subs use sound waves for?", "sonar", ["radio", "lights", "lasers"], "Submarines navigate by sonar, using sound waves."),
     F("Which tanks let a sub dive and surface?", "ballast tanks", ["fuel tanks", "air bags", "water wings"], "A submarine fills its ballast tanks with water to dive and expels that water to surface."),
-    F("What was the first nuclear sub called?", "USS Nautilus", ["USS Enterprise", "USS Hunley", "USS Seawolf"], "USS Nautilus was first, in 1954."),
+    F("What was the first nuclear sub called?", "USS Nautilus", ["USS Enterprise", "USS Hunley", "USS Seawolf"], "The USS Nautilus became the first nuclear submarine in 1954."),
     F("Which Jules Verne captain commanded the Nautilus?", "Captain Nemo", ["Captain Ahab", "Captain Hook", "Captain Flint"], "In Jules Verne’s Twenty Thousand Leagues Under the Seas, Captain Nemo commands the submarine Nautilus."),
   ]),
   T('magellan', 'Ferdinand Magellan', [
@@ -39,11 +39,11 @@ export default [
     F("How many humps does a dromedary have?", "one", ["two", "three", "none"], "A dromedary has one hump."),
     F("How much water can a thirsty camel drink at once?", "over 100 liters", ["5 liters", "20 liters", "1 liter"], "A camel can drink over 100 liters."),
     F("What protects camels' eyes from sand?", "long eyelashes", ["goggles", "fur hoods", "scales"], "Two rows of long eyelashes help shield a camel’s eyes from blowing sand."),
-    F("Which South American cousins are related to camels?", "llamas", ["tapirs", "capybaras", "deer"], "Andean llamas and alpacas are cousins."),
+    F("Which South American cousins are related to camels?", "llamas", ["tapirs", "capybaras", "deer"], "Andean llamas and alpacas are South American cousins of camels."),
   ]),
   T('greek-monsters', 'Medusa and Greek Monsters', [
     F("What happened to anyone who looked at Medusa?", "turned to stone", ["fell asleep","went blind","turned to gold"], "According to Greek mythology, anyone who looked at Medusa was turned to stone."),
-    F("Which hero cut off Medusa's head?", "Perseus", ["Heracles", "Theseus", "Jason"], "Perseus cut off her head."),
+    F("Which hero cut off Medusa's head?", "Perseus", ["Heracles", "Theseus", "Jason"], "The Greek hero Perseus cut off Medusa’s head."),
     F("What did Perseus use to look at Medusa safely?", "a mirrored shield", ["a helmet", "a blindfold", "a window"], "Perseus watched her in a mirrored shield."),
     F("Which winged horse sprang from Medusa's neck?", "Pegasus", ["Arion", "Bucephalus", "Sleipnir"], "Pegasus sprang from her neck."),
     F("Which three-headed dog guards the underworld?", "Cerberus", ["Orthrus", "Ladon", "Typhon"], "Cerberus guards the underworld."),
@@ -52,7 +52,7 @@ export default [
   T('diamonds', 'Diamonds', [
     F("Which element are diamonds made of?", "carbon", ["silicon", "iron", "quartz"], "Diamonds are pure carbon."),
     F("What scale ranks diamond as the hardest mineral?", "Mohs scale", ["Richter scale", "Kelvin scale", "pH scale"], "On the Mohs scale, diamond scores 10."),
-    F("What unit measures a diamond's weight?", "carat", ["gram", "ounce", "karat"], "One carat equals 0.2 grams."),
+    F("What unit measures a diamond's weight?", "carat", ["gram", "ounce", "karat"], "A diamond’s weight is measured by the carat, equal to 0.2 grams."),
     F("Which giant diamond was found in South Africa in 1905?", "Cullinan", ["Hope", "Koh-i-Noor", "Regent"], "The Cullinan was found in 1905."),
     F("Which famous blue diamond is said to be cursed?", "Hope Diamond", ["Cullinan", "Koh-i-Noor", "Orlov"], "The Hope Diamond is said to be cursed."),
     F("Which country mined most diamonds before 1700?", "India", ["Brazil", "Russia", "Botswana"], "Before 1700, India was the world’s principal source of mined diamonds."),

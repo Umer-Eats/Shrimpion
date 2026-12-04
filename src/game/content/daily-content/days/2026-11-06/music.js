@@ -55,6 +55,6 @@ export default [
     F("Which composer is called the father of the symphony?", "Joseph Haydn", ["Mozart", "Bach", "Handel"], "Joseph Haydn is called the father of the symphony."),
     F("How many symphonies did Haydn write?", "104", ["9", "41", "250"], "Haydn wrote 104 numbered symphonies."),
     F("Which Haydn symphony has a sudden loud chord to wake the audience?", "Surprise Symphony", ["Clock Symphony", "Farewell Symphony", "Military Symphony"], "The Surprise Symphony has a sudden loud chord."),
-    F("In Haydn's Farewell Symphony, what do players do at the end?", "leave one by one", ["sing", "stand up", "stop together"], "Players leave one by one, hinting their employer should let them go home."),
+    F("In Haydn's Farewell Symphony, what do players do at the end?", "leave one by one", ["sing", "stand up", "stop together"], "At the end of Haydn’s Farewell Symphony, players leave one by one, hinting their employer should let them go home."),
   ]),
 ];

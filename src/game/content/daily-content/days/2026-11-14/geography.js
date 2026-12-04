@@ -37,7 +37,7 @@ export default [
     F("Which country do the Azores belong to?", "Portugal", ["Spain", "France", "UK"], "The Azores belong to Portugal."),
     F("In which ocean are the Azores?", "Atlantic", ["Pacific", "Indian", "Arctic"], "The Azores are in the Atlantic."),
     F("How many main islands make up the Azores?", "nine", ["three", "five", "twelve"], "The Azores have nine main islands."),
-    F("What formed the Azores?", "volcanoes", ["coral", "glaciers", "sand"], "The islands were formed by volcanoes."),
+    F("What formed the Azores?", "volcanoes", ["coral", "glaciers", "sand"], "The Azores islands were formed by volcanoes in the Atlantic."),
     F("Which bird gave the Azores their name, by mistake?", "goshawk", ["eagle", "gull", "parrot"], "The Azores were named for a goshawk, açor, maybe mistaken buzzards."),
     F("Which European tea plantation is on the Azores?", "Gorreana", ["Darjeeling", "Assam", "Cornwall"], "Gorreana is Europe's oldest tea plantation."),
   ]),

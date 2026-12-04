@@ -1,0 +1,5749 @@
+{
+ "aalii": {
+  "code": "haw",
+  "language": "Hawaiian",
+  "hedged": false
+ },
+ "aardwolf": {
+  "code": "nl",
+  "language": "Dutch",
+  "hedged": false
+ },
+ "abacus": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "abandonment": {
+  "code": "la-med",
+  "language": "Medieval Latin",
+  "hedged": false
+ },
+ "abashment": {
+  "code": "frm",
+  "language": "Middle French",
+  "hedged": false
+ },
+ "abatement": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "abator": {
+  "code": "xno",
+  "language": "Anglo-Norman",
+  "hedged": false
+ },
+ "abattoir": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "abbe": {
+  "missing": true
+ },
+ "abbess": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "abbey": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "abbot": {
+  "code": "arc",
+  "language": "Aramaic",
+  "hedged": false
+ },
+ "abbreviator": {
+  "code": "la-ecc",
+  "language": "Ecclesiastical Latin",
+  "hedged": false
+ },
+ "abdicator": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from abdicate + -or"
+ },
+ "abdominocentesis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from abdomino + centesis"
+ },
+ "abdominoplasty": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from abdomino + plasty"
+ },
+ "abelmosk": {
+  "code": "ar",
+  "language": "Arabic",
+  "hedged": false
+ },
+ "abhorrence": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from abhorrent + -ence"
+ },
+ "abidance": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "abiotrophy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from abio + trophy"
+ },
+ "ablation": {
+  "code": "la-lat",
+  "language": "Late Latin",
+  "hedged": false
+ },
+ "ableism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from able + -ism"
+ },
+ "abortus": {
+  "code": "la-new",
+  "language": "New Latin",
+  "hedged": false
+ },
+ "abrachia": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "abrader": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from abrade + -er"
+ },
+ "abrasion": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "abrocome": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "abrogator": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from abrogate + -or"
+ },
+ "abscess": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "absconder": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from abscond + -er"
+ },
+ "absence": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "absentee": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from absent + -ee"
+ },
+ "absolution": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "absolutism": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "absolutist": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from absolute + -ist + :der + fr:absolutiste"
+ },
+ "absolver": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from absolve + -er"
+ },
+ "abstainer": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "abuse": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "abvolt": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from ab- + volt"
+ },
+ "abyssinian": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from Abyssinia + n"
+ },
+ "academicianship": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from academician + -ship"
+ },
+ "acanthopterygian": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "acarophobia": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from acaro- + -phobia"
+ },
+ "acarus": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "acathexia": {
+  "missing": true
+ },
+ "accelerator": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from accelerate + or"
+ },
+ "accelerometer": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from accelerate + -o- + -meter"
+ },
+ "accenting": {
+  "missing": true
+ },
+ "acceptation": {
+  "code": "la-lat",
+  "language": "Late Latin",
+  "hedged": false
+ },
+ "accompaniment": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "accomplishment": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "accord": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "accountancy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from account + -ancy"
+ },
+ "accountantship": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from accountant + -ship"
+ },
+ "acerola": {
+  "code": "es",
+  "language": "Spanish",
+  "hedged": false
+ },
+ "acetonemia": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from acetone + emia"
+ },
+ "acetonuria": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from acetone + uria"
+ },
+ "achene": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "achira": {
+  "code": "qu",
+  "language": "Quechua",
+  "hedged": false
+ },
+ "acinus": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "acorn": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "acquittal": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from acquit + -al"
+ },
+ "acrobatics": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from acrobat + -ics + :af + acrobatic + -s"
+ },
+ "acropolis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from acro- + -polis"
+ },
+ "acting": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from act + -ing"
+ },
+ "actinomycin": {
+  "missing": true
+ },
+ "actinopod": {
+  "missing": true
+ },
+ "activating": {
+  "missing": true
+ },
+ "activewear": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from active + -wear"
+ },
+ "activity": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "actualisation": {
+  "missing": true
+ },
+ "actuator": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from actuate + -or"
+ },
+ "aculea": {
+  "missing": true
+ },
+ "aculeus": {
+  "missing": true
+ },
+ "acumen": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "adam": {
+  "code": "hbo",
+  "language": "Biblical Hebrew",
+  "hedged": false
+ },
+ "addax": {
+  "code": "ar",
+  "language": "Arabic",
+  "hedged": false
+ },
+ "addition": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "additive": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "addressograph": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from address + -o- + -graph"
+ },
+ "adelgid": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "adenoma": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from aden- + -oma"
+ },
+ "adenomegaly": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from adeno + megaly"
+ },
+ "adenosis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from aden + osis"
+ },
+ "adhd": {
+  "missing": true
+ },
+ "adit": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "adjunction": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "adjuvant": {
+  "missing": true
+ },
+ "admiration": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "admission": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "admixture": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "adoration": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "adornment": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from adorn + -ment"
+ },
+ "adoxography": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "adps": {
+  "missing": true
+ },
+ "adrenalectomy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from adrenal + ectomy"
+ },
+ "adrenarche": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from adren- + -arche"
+ },
+ "adulting": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from adult + ing"
+ },
+ "advance": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "adversity": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "adze": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "aeciospore": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from aecium + spore"
+ },
+ "aecium": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "aegis": {
+  "missing": true
+ },
+ "aerial": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "aerobatics": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from aeronautic + acrobatics"
+ },
+ "aerobics": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from aerobic + -s"
+ },
+ "aerodrome": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "aerogenerator": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from aero + generator"
+ },
+ "aerophilately": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from aero- + philately"
+ },
+ "aeroplane": {
+  "code": "fr",
+  "language": "French",
+  "hedged": true
+ },
+ "aertex": {
+  "missing": true
+ },
+ "aetiology": {
+  "missing": true
+ },
+ "affect": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "affectation": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "affection": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "affenpinscher": {
+  "code": "de",
+  "language": "German",
+  "hedged": false
+ },
+ "affront": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "afropavo": {
+  "missing": true
+ },
+ "afterburner": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from after- + burner"
+ },
+ "agama": {
+  "missing": true
+ },
+ "agamete": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from a + gamete"
+ },
+ "agamid": {
+  "missing": true
+ },
+ "agency": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "agglomeration": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "aggregation": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "agitation": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "agnathan": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "agnosia": {
+  "missing": true
+ },
+ "agon": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "agora": {
+  "missing": true
+ },
+ "agraphia": {
+  "missing": true
+ },
+ "agribusiness": {
+  "missing": true
+ },
+ "ague": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "aiguillette": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "aikido": {
+  "code": "ja",
+  "language": "Japanese",
+  "hedged": false
+ },
+ "aileron": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "ailurophobia": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "airbrake": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from air + brake"
+ },
+ "airbrush": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from air + brush"
+ },
+ "airburst": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from air + burst"
+ },
+ "airbus": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from air + bus"
+ },
+ "aircraft": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from air + -craft"
+ },
+ "aircrew": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from air + crew"
+ },
+ "airdrop": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from air + drop"
+ },
+ "airedale": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from Aire + dale"
+ },
+ "airflow": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from air + flow"
+ },
+ "airforce": {
+  "missing": true
+ },
+ "airstrip": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from air + strip"
+ },
+ "airworthiness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from airworthy + -ness"
+ },
+ "akhbari": {
+  "missing": true
+ },
+ "albino": {
+  "code": "es",
+  "language": "Spanish",
+  "hedged": false
+ },
+ "alcazar": {
+  "code": "ar",
+  "language": "Arabic",
+  "hedged": false
+ },
+ "alcove": {
+  "code": "ar",
+  "language": "Arabic",
+  "hedged": false
+ },
+ "alderfly": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from alder + fly"
+ },
+ "aldosteronism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from aldosterone + ism"
+ },
+ "alehouse": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "alert": {
+  "code": "it",
+  "language": "Italian",
+  "hedged": false
+ },
+ "alerting": {
+  "missing": true
+ },
+ "alexia": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "algidity": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from algid + ity"
+ },
+ "algometer": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from algo + meter"
+ },
+ "algometry": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from algo + metry"
+ },
+ "algophobia": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "aliquant": {
+  "missing": true
+ },
+ "aliquot": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "aliveness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from alive + -ness"
+ },
+ "alkalimetry": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from alkali + -metry"
+ },
+ "alkaptonuria": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from alkapton + uria"
+ },
+ "alleviant": {
+  "missing": true
+ },
+ "alliance": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "alligatorfish": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from alligator + fish"
+ },
+ "allmouth": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from all + mouth"
+ },
+ "allogamy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from allo + gamy"
+ },
+ "allopatry": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "ally": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "alphavirus": {
+  "code": "mul-tax",
+  "unknownCode": true
+ },
+ "alteration": {
+  "code": "la-med",
+  "language": "Medieval Latin",
+  "hedged": false
+ },
+ "altogether": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "alula": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from la:ala + -ula"
+ },
+ "amadavat": {
+  "missing": true
+ },
+ "amberfish": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from amber + fish"
+ },
+ "ambiance": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "amphibian": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "amphotericin": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from amphoteric + in"
+ },
+ "amplifier": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from amplify + -er"
+ },
+ "amyxia": {
+  "missing": true
+ },
+ "anaemia": {
+  "missing": true
+ },
+ "anaesthesia": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from an- + -aesthesia"
+ },
+ "anaglyph": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "analbuminemia": {
+  "missing": true
+ },
+ "analeptic": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from ana + leptic"
+ },
+ "analgesia": {
+  "missing": true
+ },
+ "analgesic": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from analgesia + -ic"
+ },
+ "anarthria": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from an- + -arthria"
+ },
+ "ancestry": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "anemograph": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anemo + graph"
+ },
+ "anemography": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anemo- + -graphy"
+ },
+ "anemometer": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anemo + meter"
+ },
+ "anemometry": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anemo + metry"
+ },
+ "aneroid": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "anfo": {
+  "missing": true
+ },
+ "angiocarp": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from angio + carp"
+ },
+ "angiogram": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from angio + gram"
+ },
+ "angioplasty": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from angio + plasty"
+ },
+ "angiopteris": {
+  "missing": true
+ },
+ "angioscope": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from angio- + -scope"
+ },
+ "angiosperm": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "angledozer": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from angle + bulldozer"
+ },
+ "angulation": {
+  "code": "la-ren",
+  "unknownCode": true
+ },
+ "animalisation": {
+  "missing": true
+ },
+ "animalization": {
+  "missing": true
+ },
+ "aniseikonia": {
+  "missing": true
+ },
+ "anisometropia": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from an- + iso- + metr- + -opia"
+ },
+ "anklet": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from ankle + et"
+ },
+ "anklets": {
+  "missing": true
+ },
+ "ankus": {
+  "code": "sa",
+  "language": "Sanskrit",
+  "hedged": false
+ },
+ "ankylosis": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "anna": {
+  "code": "sa",
+  "language": "Sanskrit",
+  "hedged": false
+ },
+ "annalism": {
+  "missing": true
+ },
+ "annex": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "annoyance": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "annulment": {
+  "code": "frm",
+  "language": "Middle French",
+  "hedged": false
+ },
+ "anole": {
+  "code": "sai-car",
+  "unknownCode": true
+ },
+ "anomalousness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anomalous + -ness"
+ },
+ "anopheline": {
+  "missing": true
+ },
+ "antbird": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from ant + bird"
+ },
+ "antheridiophore": {
+  "missing": true
+ },
+ "antherozoid": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "anthropolatry": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anthropo + latry"
+ },
+ "anthropometry": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "anthurium": {
+  "missing": true
+ },
+ "antic": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": true
+ },
+ "anticlimax": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anti- + climax"
+ },
+ "anticoagulant": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anti- + coagulant"
+ },
+ "antidote": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "antifeminism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anti- + feminism"
+ },
+ "antiflatulent": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anti + flatulent"
+ },
+ "antifungal": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anti- + fungal"
+ },
+ "antimacassar": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anti + macassar"
+ },
+ "antimycin": {
+  "missing": true
+ },
+ "antipyresis": {
+  "missing": true
+ },
+ "antitussive": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anti- + tussive"
+ },
+ "antler": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "antlion": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from ant + lion"
+ },
+ "anvil": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "anxiolytic": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from anxio + lytic"
+ },
+ "aoudad": {
+  "code": "shi",
+  "unknownCode": true
+ },
+ "apadana": {
+  "code": "peo",
+  "language": "Old Persian",
+  "hedged": false
+ },
+ "aperture": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "aphonia": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "apiary": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "apiculture": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from api- + culture"
+ },
+ "apishamore": {
+  "code": "alg",
+  "unknownCode": true
+ },
+ "aplasia": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from a + plasia"
+ },
+ "apnea": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "apocalypse": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "apomict": {
+  "missing": true
+ },
+ "apothecium": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": true
+ },
+ "appalling": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from appall + -ing"
+ },
+ "apparatus": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "apparel": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "appendicitis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from appendic + itis"
+ },
+ "appendicle": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "applewood": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from apple + wood"
+ },
+ "appliance": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from apply + ance"
+ },
+ "applicator": {
+  "missing": true
+ },
+ "applique": {
+  "missing": true
+ },
+ "approaching": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from approach + -ing"
+ },
+ "approbation": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "approval": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from approve + -al"
+ },
+ "appurtenance": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "apraxia": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "apricot": {
+  "code": "la-lat",
+  "language": "Late Latin",
+  "hedged": false
+ },
+ "apron": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "aquaculture": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from aqua- + culture"
+ },
+ "aquaphobia": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from aqua- + -phobia"
+ },
+ "aquaplane": {
+  "missing": true
+ },
+ "aquarium": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "aquatic": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "aquatics": {
+  "missing": true
+ },
+ "aquatint": {
+  "code": "it",
+  "language": "Italian",
+  "hedged": false
+ },
+ "aqueduct": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "arachnophobia": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "arariba": {
+  "code": "tpw",
+  "language": "Old Tupi",
+  "hedged": false
+ },
+ "araroba": {
+  "missing": true
+ },
+ "arbalest": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "arboretum": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "arboriculture": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "arborolatry": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "arbour": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "arcade": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "arcdegree": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arc + degree"
+ },
+ "archery": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "archidiaconate": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from archi + diaconate"
+ },
+ "architecture": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "architrave": {
+  "code": "it",
+  "language": "Italian",
+  "hedged": false
+ },
+ "archive": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "archway": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arch + way"
+ },
+ "arcminute": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arc + minute"
+ },
+ "arcsecond": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arc + second"
+ },
+ "arctic": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "ardeb": {
+  "code": "arz",
+  "unknownCode": true
+ },
+ "areaway": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from area + way"
+ },
+ "arena": {
+  "code": "ett",
+  "language": "Etruscan",
+  "hedged": false
+ },
+ "argentinosaur": {
+  "code": "en",
+  "language": "English",
+  "formed": "shortened in English from mul-tax:Argentinosaurus"
+ },
+ "argosy": {
+  "code": "it",
+  "language": "Italian",
+  "hedged": false
+ },
+ "arista": {
+  "code": "la-new",
+  "language": "New Latin",
+  "hedged": false
+ },
+ "aristocracy": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "armadillo": {
+  "code": "es",
+  "language": "Spanish",
+  "hedged": false
+ },
+ "armageddon": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "armament": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "armamentarium": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "armature": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "armchair": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arm + chair"
+ },
+ "armet": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "armful": {
+  "missing": true
+ },
+ "armguard": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arm + guard"
+ },
+ "armhole": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "arming": {
+  "missing": true
+ },
+ "armistice": {
+  "missing": true
+ },
+ "armlet": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arm + let"
+ },
+ "armor": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "armour": {
+  "missing": true
+ },
+ "armrest": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arm + rest"
+ },
+ "arms": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "armyworm": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from army + worm"
+ },
+ "aromatherapy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from aroma + therapy"
+ },
+ "arousal": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arouse + -al"
+ },
+ "arras": {
+  "code": "frm",
+  "language": "Middle French",
+  "hedged": false
+ },
+ "array": {
+  "code": "xno",
+  "language": "Anglo-Norman",
+  "hedged": false
+ },
+ "arrears": {
+  "missing": true
+ },
+ "arrester": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arrest + -er"
+ },
+ "arrhythmia": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "arrival": {
+  "code": "frm",
+  "language": "Middle French",
+  "hedged": false
+ },
+ "arroba": {
+  "code": "ar",
+  "language": "Arabic",
+  "hedged": false
+ },
+ "arrogation": {
+  "missing": true
+ },
+ "arrowhead": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "arsenal": {
+  "code": "ar",
+  "language": "Arabic",
+  "hedged": false
+ },
+ "arson": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "arteriogram": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arterio + gram"
+ },
+ "arteriography": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arterio + graphy"
+ },
+ "arthrocentesis": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "arthrodesis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arthro- + -desis"
+ },
+ "arthrogram": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arthro + gram"
+ },
+ "arthroplasty": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arthro + plasty"
+ },
+ "arthropod": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "arthroscope": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from arthro- + -scope"
+ },
+ "artichoke": {
+  "code": "osp",
+  "language": "Old Spanish",
+  "hedged": false
+ },
+ "artillery": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "artiodactyl": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "artworld": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from art + world"
+ },
+ "arugula": {
+  "missing": true
+ },
+ "arum": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "asarabacca": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "ascending": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from ascend + -ing"
+ },
+ "asclepiad": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "ascocarp": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from asco- + carp"
+ },
+ "asia": {
+  "code": "akk",
+  "language": "Akkadian",
+  "hedged": false
+ },
+ "assemblage": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "association": {
+  "code": "es",
+  "language": "Spanish",
+  "hedged": true
+ },
+ "assortment": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from assort + -ment"
+ },
+ "assuagement": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from assuage + -ment"
+ },
+ "astonishment": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from astonish + -ment"
+ },
+ "asylum": {
+  "missing": true
+ },
+ "ataraxis": {
+  "missing": true
+ },
+ "atavism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from at- + la:avus + -ism"
+ },
+ "atelier": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "atmometer": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from atmo- + -meter"
+ },
+ "atmoradiograph": {
+  "missing": true
+ },
+ "atmospherics": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from atmosphere + -ics"
+ },
+ "attachment": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "attenuation": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "attenuator": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from attenuate + -or"
+ },
+ "attire": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "auberge": {
+  "code": "frk",
+  "unknownCode": true
+ },
+ "audiocassette": {
+  "missing": true
+ },
+ "audiogram": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from audio + gram"
+ },
+ "audiometer": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from audio + meter"
+ },
+ "audiotape": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from audio + tape"
+ },
+ "audiovisual": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from audio- + visual"
+ },
+ "auditorium": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "auger": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "augmentation": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "augury": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "auspice": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "autoalarm": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from auto + alarm"
+ },
+ "autobahn": {
+  "missing": true
+ },
+ "autocue": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from auto- + cue"
+ },
+ "autofocus": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from auto- + focus"
+ },
+ "autogamy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from auto + gamy"
+ },
+ "autogenics": {
+  "missing": true
+ },
+ "autoinjector": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from auto + injector"
+ },
+ "autolatry": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from auto + latry"
+ },
+ "autoloader": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from auto + loader"
+ },
+ "automat": {
+  "code": "de",
+  "language": "German",
+  "hedged": false
+ },
+ "autoradiograph": {
+  "missing": true
+ },
+ "autostrada": {
+  "missing": true
+ },
+ "autosuggestion": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from auto- + suggestion"
+ },
+ "avalanche": {
+  "code": "la-vul",
+  "language": "Vulgar Latin",
+  "hedged": false
+ },
+ "aventail": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "avenue": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "aversion": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "averting": {
+  "missing": true
+ },
+ "aviary": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "avifauna": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "avocation": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "awayness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from away + ness"
+ },
+ "awning": {
+  "code": "cel-gau",
+  "language": "Gaulish",
+  "hedged": false
+ },
+ "axis": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "axle": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "axletree": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "azeri": {
+  "code": "tr",
+  "language": "Turkish",
+  "hedged": false
+ },
+ "azoturia": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from azote + -uria"
+ },
+ "azymia": {
+  "missing": true
+ },
+ "babygram": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from baby + -gram"
+ },
+ "baccy": {
+  "missing": true
+ },
+ "backache": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from back + ache"
+ },
+ "backfield": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from back + field"
+ },
+ "backfire": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from back + fire"
+ },
+ "backflow": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from back + flow"
+ },
+ "backhander": {
+  "missing": true
+ },
+ "backing": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from back + -ing"
+ },
+ "backpacking": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from backpack + -ing"
+ },
+ "backseat": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from back + seat"
+ },
+ "backsliding": {
+  "missing": true
+ },
+ "backstairs": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from back + stairs"
+ },
+ "backstay": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from back + stay"
+ },
+ "backstitch": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from back + stitch"
+ },
+ "backstroke": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from back + stroke"
+ },
+ "backsword": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from back + sword"
+ },
+ "backyard": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from back + yard"
+ },
+ "badgering": {
+  "missing": true
+ },
+ "badminton": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": true
+ },
+ "baffle": {
+  "missing": true
+ },
+ "baffled": {
+  "missing": true
+ },
+ "bagful": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "baggage": {
+  "code": "gmq",
+  "unknownCode": true
+ },
+ "bagging": {
+  "missing": true
+ },
+ "bagnio": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "bagwig": {
+  "missing": true
+ },
+ "baht": {
+  "code": "sa",
+  "language": "Sanskrit",
+  "hedged": false
+ },
+ "bailey": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "bailiffship": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bailiff + ship"
+ },
+ "bailment": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bail + -ment"
+ },
+ "baisa": {
+  "missing": true
+ },
+ "baiting": {
+  "missing": true
+ },
+ "baking": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "balaclava": {
+  "code": "ota",
+  "language": "Ottoman Turkish",
+  "hedged": false
+ },
+ "balalaika": {
+  "code": "ru",
+  "language": "Russian",
+  "hedged": false
+ },
+ "balancing": {
+  "missing": true
+ },
+ "balanitis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from balanus + -itis"
+ },
+ "balanoposthitis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from balano- + posthitis"
+ },
+ "balbriggan": {
+  "code": "ga",
+  "language": "Irish",
+  "hedged": false
+ },
+ "balcony": {
+  "code": "it",
+  "language": "Italian",
+  "hedged": false
+ },
+ "baldness": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "bale": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "ball": {
+  "code": "kw",
+  "language": "Cornish",
+  "hedged": false
+ },
+ "ballast": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "ballet": {
+  "missing": true
+ },
+ "ballgame": {
+  "missing": true
+ },
+ "ballooning": {
+  "missing": true
+ },
+ "balloting": {
+  "missing": true
+ },
+ "ballup": {
+  "missing": true
+ },
+ "balminess": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from balmy + -ness"
+ },
+ "band": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "bandaging": {
+  "missing": true
+ },
+ "banditry": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bandit + -ry"
+ },
+ "bane": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "bankruptcy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bankrupt + cy"
+ },
+ "banquet": {
+  "code": "lng",
+  "unknownCode": true
+ },
+ "baptists": {
+  "missing": true
+ },
+ "barbasco": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": true
+ },
+ "bareboating": {
+  "missing": true
+ },
+ "bareness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bare + -ness"
+ },
+ "baring": {
+  "missing": true
+ },
+ "bark": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "barn": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "barnful": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "barnyard": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from barn + yard"
+ },
+ "barometer": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from baro- + -meter"
+ },
+ "baronage": {
+  "code": "xno",
+  "language": "Anglo-Norman",
+  "hedged": false
+ },
+ "baronetage": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from baronet + age"
+ },
+ "baronetcy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from baronet + -cy"
+ },
+ "barosaurus": {
+  "missing": true
+ },
+ "barrack": {
+  "code": "qsb-ibe",
+  "unknownCode": true
+ },
+ "barracking": {
+  "missing": true
+ },
+ "barracouta": {
+  "missing": true
+ },
+ "barratry": {
+  "code": "cel",
+  "unknownCode": true
+ },
+ "barrel": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "barrelfish": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from barrel + fish"
+ },
+ "barrelhouse": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from barrel + house"
+ },
+ "barrette": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "barrier": {
+  "code": "xno",
+  "language": "Anglo-Norman",
+  "hedged": false
+ },
+ "barring": {
+  "missing": true
+ },
+ "barroom": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bar + room"
+ },
+ "barrowful": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from barrow + ful"
+ },
+ "bars": {
+  "code": "ru",
+  "language": "Russian",
+  "hedged": false
+ },
+ "barter": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "bartonia": {
+  "missing": true
+ },
+ "barunduki": {
+  "missing": true
+ },
+ "barye": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "base": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "baseboard": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from base + board"
+ },
+ "basenji": {
+  "code": "ln",
+  "language": "Lingala",
+  "hedged": false
+ },
+ "basidiocarp": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from basidium + -carp"
+ },
+ "basidiolichen": {
+  "missing": true
+ },
+ "basidiomycete": {
+  "missing": true
+ },
+ "basidiospore": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from basidium + -o- + spore"
+ },
+ "basil": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "basinful": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "basketry": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from basket + -ry"
+ },
+ "basset": {
+  "code": "it",
+  "language": "Italian",
+  "hedged": false
+ },
+ "bassine": {
+  "missing": true
+ },
+ "bast": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "bastardisation": {
+  "missing": true
+ },
+ "bastardy": {
+  "code": "frm",
+  "language": "Middle French",
+  "hedged": false
+ },
+ "bastion": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "batch": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": true
+ },
+ "bathe": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "bathing": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "bathymetry": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bathy + metry"
+ },
+ "bathyscaphe": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "baton": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "battalion": {
+  "code": "frm",
+  "language": "Middle French",
+  "hedged": false
+ },
+ "batten": {
+  "code": "non",
+  "language": "Old Norse",
+  "hedged": false
+ },
+ "battering": {
+  "missing": true
+ },
+ "battery": {
+  "code": "cel-gau",
+  "language": "Gaulish",
+  "hedged": false
+ },
+ "battledore": {
+  "code": "pro",
+  "language": "Old Occitan",
+  "hedged": true
+ },
+ "battlement": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "battleship": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from battle + ship"
+ },
+ "baya": {
+  "missing": true
+ },
+ "beagle": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": true
+ },
+ "beanfeast": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bean + feast"
+ },
+ "beanstalk": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bean + stalk"
+ },
+ "bear": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "bearcat": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bear + cat"
+ },
+ "beatification": {
+  "code": "la-med",
+  "language": "Medieval Latin",
+  "hedged": false
+ },
+ "beaugregory": {
+  "missing": true
+ },
+ "bedbug": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bed + bug"
+ },
+ "bedder": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bed + -er"
+ },
+ "bedframe": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bed + frame"
+ },
+ "bedpan": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bed + pan"
+ },
+ "bedpost": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bed + post"
+ },
+ "bedroll": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bed + roll"
+ },
+ "bedroom": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bed + room"
+ },
+ "bedspread": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bed + spread"
+ },
+ "bedstraw": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "beebalm": {
+  "missing": true
+ },
+ "beef": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "beefwood": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from beef + wood"
+ },
+ "befoulment": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from befoul + ment"
+ },
+ "beggarweed": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from beggar + weed"
+ },
+ "being": {
+  "missing": true
+ },
+ "belch": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "belching": {
+  "missing": true
+ },
+ "beleaguering": {
+  "missing": true
+ },
+ "belittlement": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from belittle + -ment"
+ },
+ "bellbird": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bell + bird"
+ },
+ "bellflower": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bell + flower"
+ },
+ "bellwort": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bell + wort"
+ },
+ "benediction": {
+  "code": "la-ecc",
+  "language": "Ecclesiastical Latin",
+  "hedged": false
+ },
+ "benelux": {
+  "missing": true
+ },
+ "benevolence": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "bennet": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "bergall": {
+  "code": "no",
+  "language": "Norwegian",
+  "hedged": false
+ },
+ "berit": {
+  "missing": true
+ },
+ "beroe": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "bettong": {
+  "code": "xdk",
+  "language": "Dharug",
+  "hedged": false
+ },
+ "bevy": {
+  "code": "xno",
+  "language": "Anglo-Norman",
+  "hedged": true
+ },
+ "bibliotheca": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "biddy": {
+  "missing": true
+ },
+ "bignoniad": {
+  "missing": true
+ },
+ "bilberry": {
+  "code": "gmq",
+  "unknownCode": true
+ },
+ "bilimbi": {
+  "code": "ms",
+  "language": "Malay",
+  "hedged": false
+ },
+ "biliousness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bilious + -ness"
+ },
+ "bilsted": {
+  "missing": true
+ },
+ "bimli": {
+  "missing": true
+ },
+ "biogeny": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bio- + -geny"
+ },
+ "biohazard": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bio- + hazard"
+ },
+ "biologism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from biology + -ism"
+ },
+ "biosafety": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bio- + safety"
+ },
+ "bioterrorism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bio- + terrorism"
+ },
+ "birdnesting": {
+  "missing": true
+ },
+ "bisection": {
+  "missing": true
+ },
+ "bishopry": {
+  "missing": true
+ },
+ "bison": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "bitch": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "bite": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "bitterness": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "blackbeetle": {
+  "missing": true
+ },
+ "blackbird": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "blackbuck": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from black + buck"
+ },
+ "blackburn": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "blackcock": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from black + cock"
+ },
+ "blackfish": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from black + fish"
+ },
+ "blackfly": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from black + fly"
+ },
+ "blackheart": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from black + heart"
+ },
+ "blackpoll": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from black + poll"
+ },
+ "blacksnake": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from black + snake"
+ },
+ "blacktail": {
+  "missing": true
+ },
+ "bladderwrack": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bladder + wrack"
+ },
+ "blahs": {
+  "missing": true
+ },
+ "blastodisc": {
+  "missing": true
+ },
+ "blastomere": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blasto- + -mere"
+ },
+ "blastopore": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blasto- + pore"
+ },
+ "blennioid": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blenny + -oid"
+ },
+ "blitheness": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "bloodhound": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "bloodiness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bloody + -ness"
+ },
+ "bloodleaf": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blood + leaf"
+ },
+ "bloodlust": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blood + lust"
+ },
+ "bloodsucker": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blood + sucker"
+ },
+ "bloomer": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "blossom": {
+  "missing": true
+ },
+ "bluebell": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blue + bell"
+ },
+ "blueberry": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blue + berry"
+ },
+ "bluebill": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blue + bill"
+ },
+ "bluebird": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blue + bird"
+ },
+ "bluefish": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blue + fish"
+ },
+ "bluegill": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blue + gill"
+ },
+ "bluegrass": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blue + grass"
+ },
+ "bluehead": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blue + head"
+ },
+ "bluestem": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blue + stem"
+ },
+ "bluethroat": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blue + throat"
+ },
+ "bluetongue": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blue + tongue"
+ },
+ "blusher": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from blush + -er"
+ },
+ "bluster": {
+  "code": "gml",
+  "language": "Middle Low German",
+  "hedged": false
+ },
+ "board": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "boarfish": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from boar + fish"
+ },
+ "boarhound": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from boar + hound"
+ },
+ "boatbill": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from boat + bill"
+ },
+ "boatload": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from boat + load"
+ },
+ "bobcat": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bob + cat"
+ },
+ "bobolink": {
+  "missing": true
+ },
+ "bobtail": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bob + tail"
+ },
+ "boccie": {
+  "missing": true
+ },
+ "bocconia": {
+  "missing": true
+ },
+ "boding": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bode + -ing"
+ },
+ "bodybuilding": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from body + building"
+ },
+ "bogginess": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from boggy + -ness"
+ },
+ "bohemianism": {
+  "missing": true
+ },
+ "boil": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "boisterousness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from boisterous + -ness"
+ },
+ "bolete": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "bolivia": {
+  "code": "eu",
+  "language": "Basque",
+  "hedged": false
+ },
+ "boll": {
+  "code": "frk",
+  "unknownCode": true
+ },
+ "bollworm": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from boll + worm"
+ },
+ "bollywood": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from Bombay + Hollywood"
+ },
+ "bolshevism": {
+  "code": "ru",
+  "language": "Russian",
+  "hedged": false
+ },
+ "bolti": {
+  "missing": true
+ },
+ "bombing": {
+  "missing": true
+ },
+ "bombycid": {
+  "missing": true
+ },
+ "bonefish": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bone + fish"
+ },
+ "boner": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bone + -er"
+ },
+ "bonsai": {
+  "code": "ltc",
+  "unknownCode": true
+ },
+ "bonxie": {
+  "code": "non",
+  "language": "Old Norse",
+  "hedged": false
+ },
+ "booboisie": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from boob + bourgeoisie"
+ },
+ "bookbinding": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from book + binding"
+ },
+ "bookclub": {
+  "missing": true
+ },
+ "bookfair": {
+  "missing": true
+ },
+ "booking": {
+  "missing": true
+ },
+ "bookkeeping": {
+  "missing": true
+ },
+ "booklouse": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from book + louse"
+ },
+ "boondoggle": {
+  "missing": true
+ },
+ "boost": {
+  "missing": true
+ },
+ "bootlegging": {
+  "missing": true
+ },
+ "booyong": {
+  "missing": true
+ },
+ "borecole": {
+  "code": "nl",
+  "language": "Dutch",
+  "hedged": false
+ },
+ "boredom": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bore + dom"
+ },
+ "bosk": {
+  "missing": true
+ },
+ "botany": {
+  "code": "en",
+  "language": "English",
+  "formed": "back-formed in English from botanic"
+ },
+ "bottleful": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bottle + ful"
+ },
+ "bottler": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "bough": {
+  "missing": true
+ },
+ "bourgeoisie": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "bovine": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "bowdlerism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from Bowdler + ism"
+ },
+ "bowdlerization": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bowdlerize + -ation"
+ },
+ "bowhead": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bow + head"
+ },
+ "bowlful": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bowl + ful"
+ },
+ "bowls": {
+  "missing": true
+ },
+ "boxberry": {
+  "missing": true
+ },
+ "boxfish": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from box + fish"
+ },
+ "boxful": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from box + ful"
+ },
+ "boxing": {
+  "missing": true
+ },
+ "boxthorn": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from box + thorn"
+ },
+ "boycott": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": true
+ },
+ "brachiation": {
+  "missing": true
+ },
+ "bracket": {
+  "code": "xtg",
+  "language": "Gaulish",
+  "hedged": false
+ },
+ "bract": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "bradycardia": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "brahmanism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from brahman + ism"
+ },
+ "brainstorming": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from brainstorm + -ing"
+ },
+ "brainwashing": {
+  "code": "zh",
+  "language": "Chinese",
+  "hedged": false
+ },
+ "braising": {
+  "missing": true
+ },
+ "brambling": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "branchia": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "branding": {
+  "missing": true
+ },
+ "brant": {
+  "code": "non",
+  "language": "Old Norse",
+  "hedged": false
+ },
+ "brattiness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bratty + ness"
+ },
+ "brawl": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": true
+ },
+ "bray": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "breach": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "break": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "breakage": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from break + -age"
+ },
+ "breakaway": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from break + away"
+ },
+ "breakers": {
+  "missing": true
+ },
+ "breathlessness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from breathless + -ness"
+ },
+ "breeziness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from breezy + -ness"
+ },
+ "bronchiolitis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bronchiole + -itis"
+ },
+ "bronchitis": {
+  "code": "la-lat",
+  "language": "Late Latin",
+  "hedged": false
+ },
+ "broody": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "broomcorn": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from broom + corn"
+ },
+ "broomweed": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from broom + weed"
+ },
+ "brotula": {
+  "missing": true
+ },
+ "brouhaha": {
+  "code": "he",
+  "language": "Hebrew",
+  "hedged": true
+ },
+ "bruin": {
+  "code": "dum",
+  "language": "Middle Dutch",
+  "hedged": false
+ },
+ "bryanthus": {
+  "missing": true
+ },
+ "bryophyte": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "bucketful": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bucket + ful"
+ },
+ "buckskin": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "buddleia": {
+  "missing": true
+ },
+ "buffalo": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "buffeting": {
+  "missing": true
+ },
+ "buffoonery": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from buffoon + -ery"
+ },
+ "buggery": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bugger + y"
+ },
+ "bugloss": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "buildup": {
+  "missing": true
+ },
+ "bulbul": {
+  "code": "ar",
+  "language": "Arabic",
+  "hedged": false
+ },
+ "bullbat": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bull + bat"
+ },
+ "bullfighting": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bull + fighting"
+ },
+ "bullfinch": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bull + finch"
+ },
+ "bullhead": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bull + head"
+ },
+ "bullterrier": {
+  "missing": true
+ },
+ "bullying": {
+  "missing": true
+ },
+ "bumblebee": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "bummer": {
+  "missing": true
+ },
+ "bump": {
+  "code": "gmq",
+  "unknownCode": true
+ },
+ "bunco": {
+  "code": "es",
+  "language": "Spanish",
+  "hedged": false
+ },
+ "bunion": {
+  "code": "frk",
+  "unknownCode": true
+ },
+ "buoyancy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from buoyant + cy"
+ },
+ "burbot": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "bureaucratism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bureaucrat + -ism"
+ },
+ "burial": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "burn": {
+  "code": "non",
+  "language": "Old Norse",
+  "hedged": false
+ },
+ "burnup": {
+  "missing": true
+ },
+ "bushel": {
+  "code": "cel-gau",
+  "language": "Gaulish",
+  "hedged": false
+ },
+ "business": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "businessmen": {
+  "missing": true
+ },
+ "busload": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from bus + load"
+ },
+ "bust": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "bustle": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": true
+ },
+ "busyness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from busy + ness"
+ },
+ "busywork": {
+  "missing": true
+ },
+ "butat": {
+  "missing": true
+ },
+ "butcherbird": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from butcher + bird"
+ },
+ "butchering": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from butcher + -ing"
+ },
+ "buteonine": {
+  "missing": true
+ },
+ "butterfly": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "buyback": {
+  "missing": true
+ },
+ "buyout": {
+  "missing": true
+ },
+ "buzz": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "buzzard": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "bycatch": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from by- + catch"
+ },
+ "byplay": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from by- + play"
+ },
+ "byssus": {
+  "code": "sem",
+  "unknownCode": true
+ },
+ "caboodle": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from kit + boodle"
+ },
+ "cackle": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": true
+ },
+ "cacogenesis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from caco + genesis"
+ },
+ "cacophony": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "cadre": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "caffeinism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from caffeine + -ism"
+ },
+ "callathump": {
+  "missing": true
+ },
+ "callowness": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "camelpox": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from camel + pox"
+ },
+ "cancroid": {
+  "missing": true
+ },
+ "candelilla": {
+  "code": "es",
+  "language": "Spanish",
+  "hedged": false
+ },
+ "candidature": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "candleberry": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from candle + berry"
+ },
+ "candlepins": {
+  "missing": true
+ },
+ "candlewood": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from candle + wood"
+ },
+ "candyweed": {
+  "missing": true
+ },
+ "canfield": {
+  "code": "nrf",
+  "language": "Norman",
+  "hedged": false
+ },
+ "canful": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from can + ful"
+ },
+ "canistel": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "canker": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "cannibalism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cannibal + -ism"
+ },
+ "cannonade": {
+  "code": "it",
+  "language": "Italian",
+  "hedged": false
+ },
+ "cannulation": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cannula + ation"
+ },
+ "cantaloup": {
+  "missing": true
+ },
+ "canvass": {
+  "missing": true
+ },
+ "capful": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cap + ful"
+ },
+ "capiz": {
+  "code": "ceb",
+  "unknownCode": true
+ },
+ "caprice": {
+  "code": "it",
+  "language": "Italian",
+  "hedged": false
+ },
+ "capsid": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "captivity": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "carabao": {
+  "code": "ms",
+  "language": "Malay",
+  "hedged": false
+ },
+ "caracal": {
+  "code": "fa-cls",
+  "unknownCode": true
+ },
+ "caracara": {
+  "code": "tup",
+  "unknownCode": true
+ },
+ "carageen": {
+  "missing": true
+ },
+ "carat": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "carcinosarcoma": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from carcino + sarcoma"
+ },
+ "cardigan": {
+  "code": "cy",
+  "language": "Welsh",
+  "hedged": false
+ },
+ "cardinalfish": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cardinal + fish"
+ },
+ "cardiomegaly": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cardio- + -megaly"
+ },
+ "cardiopathy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cardio + pathy"
+ },
+ "carditis": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "careen": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "career": {
+  "code": "pro",
+  "language": "Old Occitan",
+  "hedged": false
+ },
+ "careerism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from career + -ism"
+ },
+ "carefreeness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from carefree + -ness"
+ },
+ "carful": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "caribe": {
+  "code": "es",
+  "language": "Spanish",
+  "hedged": false
+ },
+ "carinate": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "caring": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from care + ing"
+ },
+ "carjacking": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from car + hijacking"
+ },
+ "carnage": {
+  "code": "la-vul",
+  "language": "Vulgar Latin",
+  "hedged": false
+ },
+ "carnival": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "carnivore": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "carnosaur": {
+  "missing": true
+ },
+ "carpospore": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from carpo- + spore"
+ },
+ "cartload": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "cartonful": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from carton + ful"
+ },
+ "caryopsis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from caryo- + -opsis"
+ },
+ "casava": {
+  "missing": true
+ },
+ "cascarilla": {
+  "code": "es",
+  "language": "Spanish",
+  "hedged": false
+ },
+ "caseful": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from case + ful"
+ },
+ "cashew": {
+  "code": "tpw",
+  "language": "Old Tupi",
+  "hedged": false
+ },
+ "caskful": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cask + ful"
+ },
+ "caste": {
+  "code": "got",
+  "language": "Gothic",
+  "hedged": false
+ },
+ "catalepsy": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "cataphasia": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cata + phasia"
+ },
+ "cataract": {
+  "missing": true
+ },
+ "catarrh": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "catathymia": {
+  "missing": true
+ },
+ "catchfly": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from catch + fly"
+ },
+ "cathartid": {
+  "missing": true
+ },
+ "catkin": {
+  "code": "dum",
+  "language": "Middle Dutch",
+  "hedged": true
+ },
+ "catostomid": {
+  "missing": true
+ },
+ "caudex": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "cauliflower": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "cavalry": {
+  "code": "it",
+  "language": "Italian",
+  "hedged": false
+ },
+ "cavy": {
+  "missing": true
+ },
+ "cayuse": {
+  "code": "fr",
+  "language": "French",
+  "hedged": true
+ },
+ "cazique": {
+  "missing": true
+ },
+ "cecity": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "cedarbird": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cedar + bird"
+ },
+ "cedi": {
+  "code": "ak",
+  "unknownCode": true
+ },
+ "ceibo": {
+  "code": "es",
+  "language": "Spanish",
+  "hedged": false
+ },
+ "celeriac": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from celery + -ac"
+ },
+ "celery": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "celibacy": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "celioma": {
+  "missing": true
+ },
+ "cellularity": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cellular + -ity"
+ },
+ "celtuce": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from celery + lettuce"
+ },
+ "centaury": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "centimetre": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "centimo": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "centner": {
+  "code": "nds",
+  "language": "Low German",
+  "hedged": true
+ },
+ "cephalalgia": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "cephalaspid": {
+  "missing": true
+ },
+ "cephalochordate": {
+  "code": "mul-tax",
+  "unknownCode": true
+ },
+ "cephalopod": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "ceramics": {
+  "missing": true
+ },
+ "cerastes": {
+  "missing": true
+ },
+ "ceratodus": {
+  "missing": true
+ },
+ "cere": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "cereal": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "cero": {
+  "code": "es",
+  "language": "Spanish",
+  "hedged": false
+ },
+ "ceroplastics": {
+  "missing": true
+ },
+ "certification": {
+  "missing": true
+ },
+ "cervicitis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cervix + itis"
+ },
+ "cervid": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from la:cervus + -id"
+ },
+ "cession": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "cestode": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "chacma": {
+  "missing": true
+ },
+ "chadlock": {
+  "missing": true
+ },
+ "chaenactis": {
+  "missing": true
+ },
+ "chaeta": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "chafe": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "chafeweed": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chafe + weed"
+ },
+ "chaffinch": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "chafing": {
+  "missing": true
+ },
+ "chagrin": {
+  "code": "frm",
+  "language": "Middle French",
+  "hedged": false
+ },
+ "chain": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "chairmanship": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chairman + -ship"
+ },
+ "chalazion": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "challenge": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "championship": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from champion + -ship"
+ },
+ "chance": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "chancellorship": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chancellor + -ship"
+ },
+ "chancery": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "chancroid": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chancre + -oid"
+ },
+ "changeover": {
+  "missing": true
+ },
+ "chaos": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "chaparral": {
+  "code": "eu",
+  "language": "Basque",
+  "hedged": false
+ },
+ "chaplainship": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chaplain + ship"
+ },
+ "charades": {
+  "missing": true
+ },
+ "charge": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "charlatanism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from charlatan + -ism"
+ },
+ "chase": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "chastisement": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "chattering": {
+  "missing": true
+ },
+ "cheatgrass": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cheat + grass"
+ },
+ "cheating": {
+  "missing": true
+ },
+ "checkerbloom": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from checker + bloom"
+ },
+ "checkmate": {
+  "code": "fa-cls",
+  "unknownCode": true
+ },
+ "checkout": {
+  "missing": true
+ },
+ "cheep": {
+  "missing": true
+ },
+ "cheerlessness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cheerless + -ness"
+ },
+ "cheesing": {
+  "missing": true
+ },
+ "cheiloscopy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cheilo + scopy"
+ },
+ "chemoautotroph": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "chemotaxis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chemo- + taxis"
+ },
+ "cherimoya": {
+  "code": "qu",
+  "language": "Quechua",
+  "hedged": false
+ },
+ "chess": {
+  "code": "peo",
+  "language": "Old Persian",
+  "hedged": false
+ },
+ "chewing": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "chicane": {
+  "missing": true
+ },
+ "chichipe": {
+  "missing": true
+ },
+ "chiliad": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": true
+ },
+ "chinchillon": {
+  "missing": true
+ },
+ "chiralgia": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chir + algia"
+ },
+ "chirp": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "chirrup": {
+  "missing": true
+ },
+ "chlamyphore": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "chlorenchyma": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "chlorofucin": {
+  "missing": true
+ },
+ "choir": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "cholangitis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cholangio + itis"
+ },
+ "cholecystitis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cholecyst + -itis"
+ },
+ "cholelithiasis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chole- + lithiasis"
+ },
+ "choler": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "cholera": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "chondrichthian": {
+  "missing": true
+ },
+ "chondroma": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chondr + oma"
+ },
+ "chondrosarcoma": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chondro + sarcoma"
+ },
+ "choppiness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from choppy + -ness"
+ },
+ "chordamesoderm": {
+  "missing": true
+ },
+ "chordate": {
+  "missing": true
+ },
+ "chorditis": {
+  "missing": true
+ },
+ "choriomeningitis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chorio- + meningitis"
+ },
+ "chorioretinitis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chorio + retinitis"
+ },
+ "chromatism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chromato + ism"
+ },
+ "chromoplast": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from chromo + plast"
+ },
+ "chufa": {
+  "code": "egy",
+  "language": "Egyptian",
+  "hedged": true
+ },
+ "chunk": {
+  "missing": true
+ },
+ "church": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "chyloderma": {
+  "missing": true
+ },
+ "cicero": {
+  "missing": true
+ },
+ "cilantro": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": true
+ },
+ "cineraria": {
+  "missing": true
+ },
+ "cinnamon": {
+  "code": "phn",
+  "language": "Phoenician",
+  "hedged": false
+ },
+ "cinque": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "circumstance": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "citizenry": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from citizen + ry"
+ },
+ "citizenship": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from citizen + -ship"
+ },
+ "clade": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "cladophyll": {
+  "missing": true
+ },
+ "clamminess": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from clammy + -ness"
+ },
+ "clammyweed": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from clammy + weed"
+ },
+ "clan": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "claque": {
+  "missing": true
+ },
+ "class": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "claudication": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "claustrophobia": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "clavicipitaceae": {
+  "missing": true
+ },
+ "clearweed": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from clear + weed"
+ },
+ "clementine": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "clerisy": {
+  "code": "la-lat",
+  "language": "Late Latin",
+  "hedged": false
+ },
+ "clew": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "clientele": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "climber": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "clinic": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "clinodactyly": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from clino- + dactyly"
+ },
+ "clique": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "clonus": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "closeness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from close + -ness"
+ },
+ "clotbur": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from clote + burr"
+ },
+ "cloudberry": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cloud + berry"
+ },
+ "cloudiness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cloudy + -ness"
+ },
+ "clover": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "cloveroot": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from clove + root"
+ },
+ "clusterfuck": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cluster + fuck"
+ },
+ "clutter": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "cobnut": {
+  "missing": true
+ },
+ "coccidiomycosis": {
+  "missing": true
+ },
+ "cocklebur": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cockle + bur"
+ },
+ "cocoyam": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from coco + yam"
+ },
+ "cocozelle": {
+  "missing": true
+ },
+ "cocuswood": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cocus + wood"
+ },
+ "coefficient": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "coffeeberry": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from coffee + berry"
+ },
+ "cohosh": {
+  "code": "aaq",
+  "unknownCode": true
+ },
+ "cohune": {
+  "code": "miq",
+  "unknownCode": true
+ },
+ "coldheartedness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from coldhearted + ness"
+ },
+ "coliphage": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from coli + -phage"
+ },
+ "collapse": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "collectibility": {
+  "missing": true
+ },
+ "collie": {
+  "missing": true
+ },
+ "colligation": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "colobus": {
+  "code": "mul",
+  "unknownCode": true
+ },
+ "colpitis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from colpo + itis"
+ },
+ "colpocele": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from colpo + cele"
+ },
+ "colpocystitis": {
+  "missing": true
+ },
+ "colubrid": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "commensal": {
+  "code": "la-med",
+  "language": "Medieval Latin",
+  "hedged": false
+ },
+ "commiseration": {
+  "code": "frm",
+  "language": "Middle French",
+  "hedged": false
+ },
+ "commons": {
+  "missing": true
+ },
+ "communism": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "community": {
+  "missing": true
+ },
+ "company": {
+  "code": "la-lat",
+  "language": "Late Latin",
+  "hedged": false
+ },
+ "compsognathus": {
+  "missing": true
+ },
+ "conclave": {
+  "missing": true
+ },
+ "concourse": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "condor": {
+  "code": "qwc",
+  "unknownCode": true
+ },
+ "conenose": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cone + nose"
+ },
+ "coney": {
+  "missing": true
+ },
+ "confederacy": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "congeries": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "congregation": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "congress": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "conodont": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "conservancy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from conservant + cy"
+ },
+ "conservatory": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "consistory": {
+  "code": "fro-nor",
+  "language": "Old Northern French",
+  "hedged": false
+ },
+ "consortium": {
+  "missing": true
+ },
+ "conspecific": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from con- + specific"
+ },
+ "conspicuousness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from conspicuous + -ness"
+ },
+ "constabulary": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "constance": {
+  "missing": true
+ },
+ "constituency": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from constituent + -ency"
+ },
+ "constraint": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "constrictor": {
+  "missing": true
+ },
+ "contagion": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "containerful": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from container + ful"
+ },
+ "contamination": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "contemporaries": {
+  "missing": true
+ },
+ "contentedness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from contented + -ness"
+ },
+ "contingent": {
+  "code": "la-med",
+  "language": "Medieval Latin",
+  "hedged": false
+ },
+ "continuity": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "conventicle": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "convention": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "convictfish": {
+  "missing": true
+ },
+ "convocation": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "convoy": {
+  "code": "la-vul",
+  "language": "Vulgar Latin",
+  "hedged": false
+ },
+ "coondog": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from coon + dog"
+ },
+ "coonhound": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from coon + hound"
+ },
+ "coot": {
+  "code": "dum",
+  "language": "Middle Dutch",
+  "hedged": true
+ },
+ "cooter": {
+  "code": "gul",
+  "unknownCode": true
+ },
+ "cootie": {
+  "code": "mi",
+  "language": "Maori",
+  "hedged": true
+ },
+ "copartnership": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from copartner + ship"
+ },
+ "copeck": {
+  "missing": true
+ },
+ "copperhead": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from copper + head"
+ },
+ "corbina": {
+  "missing": true
+ },
+ "cordage": {
+  "missing": true
+ },
+ "corgi": {
+  "missing": true
+ },
+ "corncrake": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from corn + crake"
+ },
+ "cornetfish": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cornet + fish"
+ },
+ "cornsmut": {
+  "missing": true
+ },
+ "cornstalk": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from corn + stalk"
+ },
+ "corruptness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from corrupt + -ness"
+ },
+ "cortina": {
+  "code": "la-lat",
+  "language": "Late Latin",
+  "hedged": false
+ },
+ "corythosaur": {
+  "missing": true
+ },
+ "cosiness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cosy + ness"
+ },
+ "costalgia": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from costo + algia"
+ },
+ "costiasis": {
+  "missing": true
+ },
+ "costochondritis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from costo + chondritis"
+ },
+ "cottonweed": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cotton + weed"
+ },
+ "cottonwood": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cotton + wood"
+ },
+ "cotyledon": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "cougar": {
+  "code": "tpw",
+  "language": "Old Tupi",
+  "hedged": false
+ },
+ "countercheck": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from counter + check"
+ },
+ "couplet": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "courgette": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "courlan": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "covert": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "covey": {
+  "missing": true
+ },
+ "cowbird": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cow + bird"
+ },
+ "cowfish": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cow + fish"
+ },
+ "cowslip": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "coxsackievirus": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from Coxsackie + virus"
+ },
+ "coydog": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from coyote + dog"
+ },
+ "coyol": {
+  "missing": true
+ },
+ "crampbark": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cramp + bark"
+ },
+ "cran": {
+  "code": "cel-gae",
+  "unknownCode": true
+ },
+ "cranberry": {
+  "code": "nds-de",
+  "language": "Low German",
+  "hedged": false
+ },
+ "cranesbill": {
+  "code": "nl",
+  "language": "Dutch",
+  "hedged": false
+ },
+ "craps": {
+  "code": "en",
+  "language": "English",
+  "hedged": false
+ },
+ "crateful": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from crate + ful"
+ },
+ "crazyweed": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from crazy + weed"
+ },
+ "cream": {
+  "code": "cel-gau",
+  "language": "Gaulish",
+  "hedged": false
+ },
+ "creamcups": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cream + cups"
+ },
+ "cress": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "crinkleroot": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from crinkle + root"
+ },
+ "crop": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "crossroads": {
+  "missing": true
+ },
+ "crosstalk": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cross- + talk"
+ },
+ "crotal": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "crowd": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "crumb": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "cubism": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "cubit": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "cuckooflower": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cuckoo + flower"
+ },
+ "cucurbit": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "culm": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": true
+ },
+ "cult": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "cultivar": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cultivated + variety + :blend + cultigen + variety"
+ },
+ "culturati": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from culture + literati"
+ },
+ "culture": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "cumin": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "cumulation": {
+  "missing": true
+ },
+ "cupful": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "cupule": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cup + -ule"
+ },
+ "cutch": {
+  "missing": true
+ },
+ "cutoff": {
+  "missing": true
+ },
+ "cyanosis": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cyano + osis"
+ },
+ "cyberphobia": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cyber + phobia"
+ },
+ "cyclopia": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "cyclothymia": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cyclo- + -thymia"
+ },
+ "cyme": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "cymule": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "cynophobia": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cyno + phobia"
+ },
+ "cypher": {
+  "code": "de",
+  "language": "German",
+  "hedged": false
+ },
+ "cypripedia": {
+  "missing": true
+ },
+ "cyrilliaceae": {
+  "missing": true
+ },
+ "cyst": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "cytotoxicity": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from cyto- + toxicity"
+ },
+ "czechness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from Czech + -ness"
+ },
+ "dagame": {
+  "missing": true
+ },
+ "dagestani": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from Dagestan + i"
+ },
+ "dail": {
+  "code": "ga",
+  "language": "Irish",
+  "hedged": false
+ },
+ "daktylos": {
+  "missing": true
+ },
+ "dalasi": {
+  "code": "mnk",
+  "unknownCode": true
+ },
+ "damage": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "damned": {
+  "missing": true
+ },
+ "daraf": {
+  "missing": true
+ },
+ "data": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "dead": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "deaf": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "death": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "debacle": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": true
+ },
+ "debilitation": {
+  "code": "frm",
+  "language": "Middle French",
+  "hedged": false
+ },
+ "decaliter": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from deca- + liter"
+ },
+ "decathlon": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from dec- + -athlon"
+ },
+ "deconstructivism": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from deconstructive + ism"
+ },
+ "deformation": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "deliquium": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "demolition": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "denouement": {
+  "missing": true
+ },
+ "densification": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from dense + -ification"
+ },
+ "derailment": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from derail + -ment"
+ },
+ "devotion": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "diarchy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from di + archy"
+ },
+ "dictyostelium": {
+  "missing": true
+ },
+ "diffidence": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "dill": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "dipterocarp": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from di- + ptero- + -carp"
+ },
+ "directorate": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from director + -ate"
+ },
+ "disabled": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from disable + -ed"
+ },
+ "disaffection": {
+  "missing": true
+ },
+ "disappointment": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from disappoint + -ment"
+ },
+ "disapproval": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from disapprove + -al"
+ },
+ "discombobulation": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from discombobulate + -ion"
+ },
+ "discomfited": {
+  "missing": true
+ },
+ "discomycete": {
+  "code": "mul-tax",
+  "unknownCode": true
+ },
+ "dittany": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "division": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "diwan": {
+  "missing": true
+ },
+ "dogwood": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from dag + wood"
+ },
+ "dread": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "dreaminess": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from dreamy + -ness"
+ },
+ "dyne": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "dysphoria": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "eagerness": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "earnestness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from earnest + -ness"
+ },
+ "easiness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from easy + -ness"
+ },
+ "ebit": {
+  "missing": true
+ },
+ "economy": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "ecosystem": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from eco + system"
+ },
+ "edginess": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from edgy + -ness"
+ },
+ "eibit": {
+  "missing": true
+ },
+ "eighteen": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "eighter": {
+  "missing": true
+ },
+ "eightsome": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from eight + -some"
+ },
+ "eighty": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "elderly": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from elder + -ly"
+ },
+ "elect": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "elite": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "embarrassment": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from embarrass + -ment"
+ },
+ "emotion": {
+  "code": "frm",
+  "language": "Middle French",
+  "hedged": false
+ },
+ "emotionlessness": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from emotionless + -ness"
+ },
+ "empathy": {
+  "code": "de",
+  "language": "German",
+  "hedged": false
+ },
+ "emulation": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "endospore": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from endo- + spore"
+ },
+ "enemy": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "enlightened": {
+  "missing": true
+ },
+ "ensemble": {
+  "missing": true
+ },
+ "entente": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "entourage": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "ephedra": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "ephesus": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "epicalyx": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from epi- + calyx"
+ },
+ "epicarp": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "epidendron": {
+  "missing": true
+ },
+ "epilith": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from epi + lith"
+ },
+ "episcopacy": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from episcopate + -acy"
+ },
+ "escadrille": {
+  "code": "fr",
+  "language": "French",
+  "hedged": false
+ },
+ "ethnos": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "faithful": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "falange": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "family": {
+  "missing": true
+ },
+ "fellowship": {
+  "code": "non",
+  "language": "Old Norse",
+  "hedged": true
+ },
+ "fhlmc": {
+  "missing": true
+ },
+ "filmdom": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from film + dom"
+ },
+ "findings": {
+  "missing": true
+ },
+ "firm": {
+  "code": "de",
+  "language": "German",
+  "hedged": false
+ },
+ "flagging": {
+  "missing": true
+ },
+ "following": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from follow + -ing"
+ },
+ "forest": {
+  "code": "la-eme",
+  "unknownCode": true
+ },
+ "formation": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "forum": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "foursome": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from four + -some"
+ },
+ "frat": {
+  "missing": true
+ },
+ "furlong": {
+  "missing": true
+ },
+ "fuzz": {
+  "code": "gem",
+  "unknownCode": true
+ },
+ "gain": {
+  "code": "non",
+  "language": "Old Norse",
+  "hedged": false
+ },
+ "galangal": {
+  "code": "zh",
+  "language": "Chinese",
+  "hedged": false
+ },
+ "galbulus": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "galingale": {
+  "code": "zh",
+  "language": "Chinese",
+  "hedged": false
+ },
+ "gallberry": {
+  "missing": true
+ },
+ "gallon": {
+  "code": "fro-nor",
+  "language": "Old Northern French",
+  "hedged": false
+ },
+ "gametangium": {
+  "missing": true
+ },
+ "gauss": {
+  "code": "de",
+  "language": "German",
+  "hedged": false
+ },
+ "gigatonne": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from giga + tonne"
+ },
+ "gilbert": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "government": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "grade": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "grandstand": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from grand + stand"
+ },
+ "gridlock": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from grid + lock"
+ },
+ "grove": {
+  "code": "ang",
+  "language": "Old English",
+  "hedged": false
+ },
+ "guild": {
+  "code": "non",
+  "language": "Old Norse",
+  "hedged": false
+ },
+ "hebraism": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "hegemon": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "hegemony": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "heller": {
+  "code": "de",
+  "language": "German",
+  "hedged": false
+ },
+ "heptad": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from hepta + ad"
+ },
+ "herbarium": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "herrenvolk": {
+  "code": "de",
+  "language": "German",
+  "hedged": false
+ },
+ "hexad": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from hex + ad"
+ },
+ "hierarchy": {
+  "code": "grc",
+  "language": "Ancient Greek",
+  "hedged": false
+ },
+ "hodgepodge": {
+  "code": "fro",
+  "language": "Old French",
+  "hedged": false
+ },
+ "hogshead": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ },
+ "hohenzollern": {
+  "code": "de",
+  "language": "German",
+  "hedged": false
+ },
+ "hollywood": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from holly + wood"
+ },
+ "homebound": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from home + bound"
+ },
+ "horde": {
+  "code": "ru",
+  "language": "Russian",
+  "hedged": false
+ },
+ "horsepower": {
+  "code": "en",
+  "language": "English",
+  "formed": "formed in English from horse + power"
+ },
+ "hostile": {
+  "code": "la",
+  "language": "Latin",
+  "hedged": false
+ },
+ "houseful": {
+  "code": "enm",
+  "language": "Middle English",
+  "hedged": false
+ }
+}

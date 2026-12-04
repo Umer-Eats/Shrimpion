@@ -6,7 +6,7 @@ export default [
   T('mahabharata', 'The Mahabharata', [
     F("Which country does the Mahabharata come from?", "India", ["China", "Persia", "Greece"], "The Mahabharata comes from India."),
     F("What makes the Mahabharata famous for its size?", "longest epic poem", ["shortest poem", "oldest book", "first novel"], "The Mahabharata is the world's longest epic poem."),
-    F("Which two families fight in the Mahabharata?", "Pandavas and Kauravas", ["Montagues and Capulets", "Greeks and Trojans", "Starks and Lannisters"], "The Pandavas and Kauravas fight."),
+    F("Which two families fight in the Mahabharata?", "Pandavas and Kauravas", ["Montagues and Capulets", "Greeks and Trojans", "Starks and Lannisters"], "In the Mahabharata, the Pandavas and Kauravas fight."),
     F("Which sacred text is part of the Mahabharata?", "Bhagavad Gita", ["Rig Veda", "Ramayana", "Upanishads"], "The sacred Hindu text Bhagavad Gita is part of the Mahabharata."),
     F("Which god advises Arjuna in the Gita?", "Krishna", ["Rama", "Shiva", "Indra"], "Krishna advises Arjuna."),
     F("Which sage is said to have composed the Mahabharata?", "Vyasa", ["Valmiki", "Kalidasa", "Tulsidas"], "The sage Vyasa is traditionally credited with composing the Mahabharata."),
@@ -22,7 +22,7 @@ export default [
   T('tennessee-williams', 'Tennessee Williams', [
     F("What did Tennessee Williams mostly write?", "plays", ["poems", "novels", "songs"], "Tennessee Williams mostly wrote plays."),
     F("Which Williams play features Blanche DuBois?", "A Streetcar Named Desire", ["The Glass Menagerie", "Summer and Smoke", "Orpheus Descending"], "Blanche appears in A Streetcar Named Desire."),
-    F("Which Williams play has glass animal figurines?", "The Glass Menagerie", ["Cat on a Hot Tin Roof", "Sweet Bird of Youth", "Baby Doll"], "The Glass Menagerie has glass animals."),
+    F("Which Williams play has glass animal figurines?", "The Glass Menagerie", ["Cat on a Hot Tin Roof", "Sweet Bird of Youth", "Baby Doll"], "Tennessee Williams’s play The Glass Menagerie has glass animal figurines."),
     F("Which play features Maggie the Cat?", "Cat on a Hot Tin Roof", ["The Rose Tattoo", "Suddenly, Last Summer", "Camino Real"], "Maggie appears in Cat on a Hot Tin Roof."),
     F("What was Tennessee Williams's real first name?", "Thomas", ["Tennyson", "William", "Theodore"], "Tennessee Williams’ real first name was Thomas."),
     F("In which city is A Streetcar Named Desire set?", "New Orleans", ["Memphis", "St. Louis", "Atlanta"], "A Streetcar Named Desire is set in New Orleans."),

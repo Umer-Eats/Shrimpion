@@ -14,7 +14,7 @@ export default [
     F("Who lived in the Forbidden City?", "emperors", ["monks", "merchants", "generals"], "The Forbidden City was home to emperors."),
     F("Which two dynasties ruled from the Forbidden City?", "Ming and Qing", ["Han and Tang", "Song and Yuan", "Qin and Zhou"], "China’s Ming and Qing dynasties ruled from Beijing’s Forbidden City."),
     F("What color are the Forbidden City's roof tiles?", "yellow", ["red", "blue", "green"], "The Forbidden City’s roofs are imperial yellow."),
-    F("Who was the last emperor to live there?", "Puyi", ["Kangxi", "Qianlong", "Yongle"], "The last was Puyi."),
+    F("Who was the last emperor to live there?", "Puyi", ["Kangxi", "Qianlong", "Yongle"], "Puyi was the last emperor to live in the Forbidden City."),
     F("What is the Forbidden City now?", "the Palace Museum", ["a hotel", "a school", "a barracks"], "Today, the Forbidden City is the Palace Museum."),
   ]),
   T('elevator', 'The Elevator', [
@@ -27,7 +27,7 @@ export default [
   ]),
   T('lincoln', 'Abraham Lincoln', [
     F("What number president was Abraham Lincoln?", "16th", ["14th", "18th", "20th"], "Abraham Lincoln was the 16th president."),
-    F("Which speech begins Four score and seven years ago?", "Gettysburg Address", ["Inaugural Address", "Farewell Address", "Emancipation"], "That opens the Gettysburg Address."),
+    F("Which speech begins Four score and seven years ago?", "Gettysburg Address", ["Inaugural Address", "Farewell Address", "Emancipation"], "Abraham Lincoln’s Gettysburg Address begins Four score and seven years ago."),
     F("Which 1863 proclamation freed enslaved people in rebel states?", "Emancipation", ["Bill of Rights", "Homestead Act", "Monroe Doctrine"], "Abraham Lincoln’s 1863 Emancipation Proclamation declared enslaved people free in areas still in rebellion against the United States."),
     F("Who assassinated Lincoln?", "John Wilkes Booth", ["Lee Harvey Oswald", "Charles Guiteau", "Leon Czolgosz"], "John Wilkes Booth assassinated President Abraham Lincoln at Ford’s Theatre."),
     F("Which theater was Lincoln shot in?", "Ford's Theatre", ["Globe Theatre", "Lincoln Center", "Majestic Theatre"], "Abraham Lincoln was shot at Ford's Theatre."),

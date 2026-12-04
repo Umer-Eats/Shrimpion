@@ -7,7 +7,7 @@ export default [
     F("Which mountain appears small in the background of The Great Wave?", "Mount Fuji", ["Mount Aso", "Mount Tate", "Mount Ontake"], "A tiny Mount Fuji sits beneath the giant wave."),
     F("What printing method was used for The Great Wave?", "woodblock", ["etching", "lithograph", "screen print"], "Each copy was made from a carved woodblock."),
     F("Which imported blue pigment made the print striking?", "Prussian blue", ["ultramarine", "indigo", "cobalt"], "The print uses imported Prussian blue."),
-    F("What is the Japanese art style of such prints called?", "ukiyo-e", ["sumi-e", "manga", "kabuki"], "Japanese woodblock art like this is called ukiyo-e."),
+    F("What is the Japanese art style of such prints called?", "ukiyo-e", ["sumi-e", "manga", "kabuki"], "Japanese woodblock prints like Hokusai’s Great Wave belong to the style called ukiyo-e."),
   ]),
   T('parthenon', 'The Parthenon', [
     F("In which city is the Parthenon?", "Athens", ["Sparta", "Rome", "Corinth"], "The Parthenon stands in Athens."),
@@ -15,7 +15,7 @@ export default [
     F("Which goddess was the Parthenon built for?", "Athena", ["Hera", "Aphrodite", "Artemis"], "The Parthenon was built for the goddess Athena."),
     F("Which style of column does the Parthenon use?", "Doric", ["Ionic", "Corinthian", "Tuscan"], "The Parthenon uses Doric columns."),
     F("Which statesman led the building of the Parthenon?", "Pericles", ["Solon", "Themistocles", "Cleisthenes"], "The Athenian statesman Pericles led the building program that included construction of the Parthenon."),
-    F("Which sculptures taken to Britain are disputed today?", "Elgin Marbles", ["Lewis Chessmen", "Benin Bronzes", "Rosetta Stone"], "Greece wants back the Elgin Marbles."),
+    F("Which sculptures taken to Britain are disputed today?", "Elgin Marbles", ["Lewis Chessmen", "Benin Bronzes", "Rosetta Stone"], "Greece wants back the Elgin Marbles, sculptures taken from the Parthenon to Britain."),
   ]),
   T('golden-gate', 'The Golden Gate Bridge', [
     F("In which city is the Golden Gate Bridge?", "San Francisco", ["Los Angeles", "Seattle", "San Diego"], "The Golden Gate Bridge stands in San Francisco."),
@@ -43,7 +43,7 @@ export default [
   ]),
   T('cheese', 'Cheese', [
     F("Which animal's milk is used for most cheese?", "cow", ["camel", "horse", "pig"], "Most cheese is made from cow milk."),
-    F("Which Italian cheese is used on pizza?", "mozzarella", ["parmesan", "gorgonzola", "ricotta"], "Pizza is topped with mozzarella."),
+    F("Which Italian cheese is used on pizza?", "mozzarella", ["parmesan", "gorgonzola", "ricotta"], "Italian pizza is topped with mozzarella cheese."),
     F("Which Swiss cheese has holes?", "Emmental", ["Gruyère", "Raclette", "Tilsit"], "Emmental is known for its holes."),
     F("Which blue cheese is aged in French caves?", "Roquefort", ["Stilton", "Gorgonzola", "Danish Blue"], "Roquefort is aged in caves in France."),
     F("Which English cheese is named after a village in Somerset?", "Cheddar", ["Stilton", "Wensleydale", "Cheshire"], "Cheddar is named after a village in Somerset."),

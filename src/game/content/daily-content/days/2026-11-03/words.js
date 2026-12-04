@@ -11,8 +11,8 @@ export default [
   ]),
   T('onomatopoeia', 'Onomatopoeia', [
     F("What is a word that imitates a sound, like buzz or bang, called?", "onomatopoeia", ["alliteration", "metaphor", "oxymoron"], "Words like buzz and bang are examples of onomatopoeia."),
-    F("Which sound does a dog make in English?", "woof", ["meow", "moo", "oink"], "English dogs say woof."),
-    F("In Japanese, what sound does a dog make?", "wan wan", ["bow wow", "guau guau", "hav hav"], "A Japanese dog says wan wan."),
+    F("Which sound does a dog make in English?", "woof", ["meow", "moo", "oink"], "In English, the sound a dog makes is written woof."),
+    F("In Japanese, what sound does a dog make?", "wan wan", ["bow wow", "guau guau", "hav hav"], "In Japanese, the sound a dog makes is written wan wan."),
     F("In which language does a rooster crow cocorico?", "French", ["Spanish", "German", "Italian"], "A French rooster cries cocorico."),
     F("What does the word onomatopoeia mean in Greek?", "name making", ["sound copying", "noise word", "echo speech"], "Onomatopoeia comes from the Greek for name making."),
     F("Which comic-book sound word did the 1960s Batman TV show splash on screen?", "Kapow", ["Thwip", "Snikt", "Bamf"], "The 1960s Batman show splashed words like Kapow across fight scenes."),

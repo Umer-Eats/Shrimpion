@@ -6,7 +6,7 @@ export default [
     F("Who gave the first widely accepted proof in 1799?", "Carl Friedrich Gauss", ["Euler", "Newton", "Leibniz"], "Carl Friedrich Gauss presented an early widely accepted proof of the fundamental theorem of algebra in his 1799 dissertation."),
     F("Which kind of numbers must you allow for all roots?", "complex numbers", ["whole numbers", "fractions", "primes"], "You must allow complex numbers."),
     F("How many roots does x squared plus 1 have?", "two", ["none", "one", "four"], "The equation x² + 1 = 0 has two complex roots, i and −i."),
-    F("How old was Gauss when he proved it?", "22", ["15", "30", "45"], "Gauss was 22."),
+    F("How old was Gauss when he proved it?", "22", ["15", "30", "45"], "Gauss was 22 when he proved the fundamental theorem of algebra."),
     F("Which branch of math gives the easiest proof today?", "complex analysis", ["geometry", "statistics", "logic"], "Today complex analysis gives the shortest proof."),
   ]),
   T('riemann', 'Bernhard Riemann', [
@@ -39,7 +39,7 @@ export default [
     F("Which tablet shows root 2 to six decimals?", "YBC 7289", ["Plimpton 322", "Rhind Papyrus", "Moscow Papyrus"], "The Babylonian clay tablet YBC 7289 records an approximation to the square root of 2 that is accurate to six decimal places."),
     F("What shape is drawn on YBC 7289?", "a square", ["a circle", "a triangle", "a star"], "The Babylonian tablet YBC 7289 shows a square with diagonals drawn across it."),
     F("Which units of time still use base 60?", "minutes and seconds", ["days and weeks", "months", "years"], "The ancient base-60 system survives in how we count minutes and seconds."),
-    F("What tool pressed wedge marks into clay?", "a stylus", ["a brush", "a chisel", "a quill"], "Scribes used a stylus."),
+    F("What tool pressed wedge marks into clay?", "a stylus", ["a brush", "a chisel", "a quill"], "Scribes pressed cuneiform math into clay with a stylus."),
   ]),
   T('soap-films', 'Soap Films and Minimal Surfaces', [
     F("What do soap films naturally minimize?", "surface area", ["volume", "weight", "color"], "Soap films minimize surface area."),
@@ -50,7 +50,7 @@ export default [
     F("What shape is a lone soap bubble?", "sphere", ["cube", "cylinder", "cone"], "A lone bubble is a sphere."),
   ]),
   T('look-and-say', 'The Look-and-Say Sequence', [
-    F("What comes after 1 in the look-and-say sequence?", "11", ["2", "12", "21"], "One 1 gives 11."),
+    F("What comes after 1 in the look-and-say sequence?", "11", ["2", "12", "21"], "In the look-and-say sequence, 1 is read as one 1, giving 11."),
     F("What comes after 11?", "21", ["12", "111", "22"], "In the look-and-say sequence, 11 is read as “two ones,” so the next term is 21."),
     F("What comes after 21?", "1211", ["2111", "1221", "22"], "In the look-and-say sequence, 21 is read as “one two, one one,” giving 1211 as the next term."),
     F("Who studied the sequence's growth?", "John Conway", ["Paul Erdős", "Martin Gardner", "Donald Knuth"], "John Conway studied the sequence's growth."),

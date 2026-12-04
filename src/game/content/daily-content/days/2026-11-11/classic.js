@@ -39,7 +39,7 @@ export default [
     F("What is the smallest bird in the world?", "bee hummingbird", ["wren", "sparrow", "kinglet"], "The smallest bird in the world is bee hummingbird."),
     F("On which island does the bee hummingbird live?", "Cuba", ["Jamaica", "Hawaii", "Madagascar"], "The bee hummingbird lives in Cuba."),
     F("Why do hummingbirds hum?", "fast wingbeats", ["they sing", "their throats", "their tails"], "Hummingbirds’ fast wingbeats make the hum."),
-    F("What deep sleep-like state do hummingbirds enter at night?", "torpor", ["hibernation", "coma", "trance"], "At night they drop into torpor to save energy."),
+    F("What deep sleep-like state do hummingbirds enter at night?", "torpor", ["hibernation", "coma", "trance"], "At night, hummingbirds drop into torpor to save energy."),
   ]),
   T('dragons-myth', 'Dragons in Myth', [
     F("Which saint is famous for slaying a dragon?", "St. George", ["St. Patrick", "St. Peter", "St. Nicholas"], "St. George is famous for slaying a dragon."),
@@ -53,7 +53,7 @@ export default [
     F("What color is the Hope Diamond?", "blue", ["red", "clear", "pink"], "The Hope Diamond is deep blue."),
     F("Where is the Hope Diamond displayed?", "Smithsonian", ["Louvre", "Tower of London", "Vatican"], "The Hope Diamond is in the Smithsonian."),
     F("In which country was the diamond mined?", "India", ["South Africa", "Brazil", "Russia"], "The Hope Diamond was mined in India."),
-    F("What is the Hope Diamond said to carry?", "a curse", ["a blessing", "a map", "a message"], "Legend says it carries a curse."),
+    F("What is the Hope Diamond said to carry?", "a curse", ["a blessing", "a map", "a message"], "Legend says the Hope Diamond carries a curse."),
     F("How did jeweler Harry Winston send the diamond to the Smithsonian?", "by regular mail", ["by armored car", "by plane", "in person"], "Harry Winston sent it by regular mail in 1958."),
     F("What color does the diamond glow under ultraviolet light?", "red", ["green", "blue", "white"], "The Hope Diamond glows red after exposure to ultraviolet light."),
   ]),

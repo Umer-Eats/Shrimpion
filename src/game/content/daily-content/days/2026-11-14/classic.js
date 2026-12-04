@@ -3,7 +3,7 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('botticelli', 'Sandro Botticelli', [
     F("Which Italian city was Botticelli from?", "Florence", ["Venice", "Rome", "Milan"], "Sandro Botticelli was from Florence."),
-    F("Which Botticelli painting shows a goddess on a scallop shell?", "The Birth of Venus", ["Primavera", "Mona Lisa", "The Last Supper"], "In The Birth of Venus she rides a shell."),
+    F("Which Botticelli painting shows a goddess on a scallop shell?", "The Birth of Venus", ["Primavera", "Mona Lisa", "The Last Supper"], "In Botticelli’s The Birth of Venus, the goddess rides ashore on a scallop shell."),
     F("Which Botticelli painting shows a garden of spring?", "Primavera", ["Venus and Mars", "The Annunciation", "Pallas"], "Sandro Botticelli’s Primavera shows a spring garden."),
     F("Which powerful banking family supported Botticelli?", "the Medici", ["the Borgias", "the Sforzas", "the Este"], "Sandro Botticelli was supported by the Medici."),
     F("In which Florence gallery hangs The Birth of Venus?", "Uffizi", ["Louvre", "Prado", "Accademia"], "Sandro Botticelli hangs in the Uffizi Gallery."),
@@ -23,7 +23,7 @@ export default [
     F("What new method made the Model T cheap?", "moving assembly line", ["robots", "3D printing", "hand building"], "A moving assembly line lowered the cost of building Ford's Model T."),
     F("Which color could you buy, as Ford joked, any color as long as it was?", "black", ["red", "blue", "white"], "Any color, so long as it was black."),
     F("In which year did the Model T launch?", "1908", ["1888", "1928", "1948"], "The Model T launched in 1908."),
-    F("About how many Model Ts were built?", "15 million", ["1 million", "100,000", "100 million"], "About 15 million were built."),
+    F("About how many Model Ts were built?", "15 million", ["1 million", "100,000", "100 million"], "About 15 million Ford Model Ts were built."),
   ]),
   T('byzantine-empire', 'The Byzantine Empire', [
     F("What was the Byzantine Empire's capital?", "Constantinople", ["Rome", "Athens", "Alexandria"], "The Byzantine Empire’s capital was Constantinople."),

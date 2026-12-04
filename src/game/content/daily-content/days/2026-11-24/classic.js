@@ -28,10 +28,10 @@ export default [
   T('industrial-revolution', 'The Industrial Revolution', [
     F("Which country did the Industrial Revolution begin in?", "Britain", ["France", "Germany", "USA"], "The Industrial Revolution began in Britain."),
     F("Whose improved steam engine powered the revolution?", "James Watt", ["Thomas Newcomen", "George Stephenson", "Isaac Newton"], "James Watt improved the engine."),
-    F("Which industry mechanized first?", "textiles", ["steel", "cars", "oil"], "The first to mechanize was textiles."),
+    F("Which industry mechanized first?", "textiles", ["steel", "cars", "oil"], "In the Industrial Revolution, textiles were the first industry to mechanize."),
     F("Who invented the spinning jenny?", "James Hargreaves", ["Richard Arkwright", "Eli Whitney", "John Kay"], "James Hargreaves invented the spinning jenny."),
     F("Who were the machine-smashing protesters?", "Luddites", ["Chartists", "Levellers", "Diggers"], "The Luddites smashed machines."),
-    F("Which town was called Cottonopolis?", "Manchester", ["Leeds", "Glasgow", "Birmingham"], "Manchester was called Cottonopolis."),
+    F("Which town was called Cottonopolis?", "Manchester", ["Leeds", "Glasgow", "Birmingham"], "During the Industrial Revolution, Manchester was called Cottonopolis."),
   ]),
   T('dodos', 'Dodos and Lost Species', [
     F("Which island was the dodo's only home?", "Mauritius", ["Madagascar", "Réunion", "Sri Lanka"], "The dodo lived only on Mauritius."),
@@ -43,7 +43,7 @@ export default [
   ]),
   T('tomatoes', 'Tomatoes', [
     F("Which continent do tomatoes come from?", "South America", ["Europe", "Asia", "Africa"], "Tomatoes come from South America."),
-    F("Botanically, what is a tomato?", "a fruit", ["a vegetable", "a root", "a nut"], "Botanically it is a fruit."),
+    F("Botanically, what is a tomato?", "a fruit", ["a vegetable", "a root", "a nut"], "Botanically, a tomato is a fruit."),
     F("Why did some Europeans fear tomatoes?", "thought poisonous", ["too sour", "too big", "too costly"], "Tomatoes were thought poisonous."),
     F("Which Spanish town throws tomatoes in a festival?", "Buñol", ["Seville", "Pamplona", "Valencia"], "Buñol holds La Tomatina."),
     F("What did the 1893 US Supreme Court call tomatoes?", "vegetables", ["fruits", "berries", "herbs"], "In 1893, the US Supreme Court treated tomatoes as vegetables for tariff purposes."),

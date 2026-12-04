@@ -6,7 +6,7 @@ export default [
     F("How many main lakes are at Plitvice?", "16", ["4", "8", "40"], "There are 16 main Plitvice Lakes."),
     F("What rock barriers separate the lakes?", "travertine", ["granite", "basalt", "ice"], "Natural barriers of travertine separate the lakes in Croatia’s Plitvice Lakes National Park."),
     F("What connects the lakes in steps?", "waterfalls", ["canals", "tunnels", "pipes"], "The Plitvice Lakes step down via waterfalls."),
-    F("What do visitors walk on above the water?", "wooden boardwalks", ["ropes", "rafts", "stepping stones"], "Visitors use wooden boardwalks."),
+    F("What do visitors walk on above the water?", "wooden boardwalks", ["ropes", "rafts", "stepping stones"], "At Plitvice Lakes, visitors walk above the water on wooden boardwalks."),
     F("Why is swimming banned at Plitvice?", "to protect it", ["sharks", "cold", "depth"], "Swimming is forbidden at Plitvice Lakes National Park to protect its fragile lake ecosystem."),
   ]),
   T('mackenzie', 'The Mackenzie', [
@@ -19,11 +19,11 @@ export default [
   ]),
   T('marrakech', 'Marrakech', [
     F("Which country is Marrakech in?", "Morocco", ["Algeria", "Tunisia", "Egypt"], "Marrakech is in Morocco."),
-    F("Which great square fills with storytellers and snake charmers?", "Jemaa el-Fnaa", ["Tahrir", "Taksim", "Naqsh-e Jahan"], "Jemaa el-Fnaa fills each evening."),
+    F("Which great square fills with storytellers and snake charmers?", "Jemaa el-Fnaa", ["Tahrir", "Taksim", "Naqsh-e Jahan"], "Marrakech’s great square, Jemaa el-Fnaa, fills each evening with storytellers and snake charmers."),
     F("What is Marrakech's nickname, from its walls?", "Red City", ["White City", "Blue City", "Gold City"], "Marrakech’s walls earn the name Red City."),
     F("Which mountain range rises behind Marrakech?", "Atlas", ["Rif", "Alps", "Zagros"], "Morocco’s Atlas Mountains rise south of Marrakech."),
     F("Which blue garden did Yves Saint Laurent restore there?", "Jardin Majorelle", ["Menara", "Agdal", "Le Jardin Secret"], "Marrakech restored the Jardin Majorelle."),
-    F("What are the maze-like old markets called?", "souks", ["bazaars only", "malls", "plazas"], "Shoppers wander the souks."),
+    F("What are the maze-like old markets called?", "souks", ["bazaars only", "malls", "plazas"], "In Marrakech, shoppers wander the maze-like souks."),
   ]),
   T('tibetan-plateau', 'The Tibetan Plateau', [
     F("What is the Tibetan Plateau nicknamed?", "Roof of the World", ["Top of Asia", "Sky Land", "Cloud Kingdom"], "The Tibetan Plateau is the Roof of the World."),
@@ -47,12 +47,12 @@ export default [
     F("Which Russian port lies on it?", "Vladivostok", ["Murmansk", "Sochi", "Kaliningrad"], "Vladivostok is a Russian port on the Sea of Japan."),
     F("Which warm current flows into it?", "Tsushima Current", ["Gulf Stream", "Humboldt", "Kuroshio only"], "The warm Tsushima Current flows into the Sea of Japan through the Korea Strait."),
     F("Which 1905 naval battle was fought nearby?", "Tsushima", ["Midway", "Jutland", "Leyte"], "Japan won at Tsushima in 1905."),
-    F("Which squid fleets light up its waters at night?", "squid boats", ["whalers", "tankers", "ferries"], "Bright squid boats glow at night."),
+    F("Which squid fleets light up its waters at night?", "squid boats", ["whalers", "tankers", "ferries"], "On the Sea of Japan, bright squid boats glow at night."),
   ]),
   T('deserts-world', 'Deserts of the World', [
     F("Which is the largest desert of all?", "Antarctica", ["Sahara", "Gobi", "Arabian"], "The largest desert is Antarctica."),
     F("Which is the largest hot desert?", "Sahara", ["Kalahari", "Gobi", "Mojave"], "The largest hot desert is Sahara."),
-    F("Which Chilean desert is the driest non-polar place?", "Atacama", ["Sechura", "Patagonian", "Monte"], "The Atacama is the driest."),
+    F("Which Chilean desert is the driest non-polar place?", "Atacama", ["Sechura", "Patagonian", "Monte"], "Chile’s Atacama is the driest non-polar place on Earth."),
     F("Which desert holds Death Valley?", "Mojave", ["Sonoran", "Chihuahuan", "Great Basin"], "The hottest spot of the Mojave is Death Valley."),
     F("Which cold Asian desert has dinosaur fossils?", "Gobi", ["Thar", "Karakum", "Taklamakan"], "The Gobi is rich in dinosaur fossils."),
     F("What defines a desert?", "very little rain", ["sand", "heat", "camels"], "A desert gets very little rain."),

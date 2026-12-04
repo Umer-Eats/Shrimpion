@@ -9,16 +9,16 @@ export default [
     F("Which US state is most famous for sinkholes?", "Florida", ["Arizona", "Maine", "Ohio"], "Florida is a US state well known for sinkholes, which form where water dissolves underground limestone."),
     F("What is a water-filled sinkhole in Mexico called?", "cenote", ["lagoon", "fjord", "oasis"], "A natural sinkhole filled with groundwater is called a cenote in Mexico’s Yucatán Peninsula."),
     F("Which huge sinkhole in Belize is a dive site?", "Great Blue Hole", ["Devil's Pit", "Dean's Hole", "Big Dip"], "The Great Blue Hole is a dive site."),
-    F("Which car museum lost Corvettes to a sinkhole?", "National Corvette Museum", ["Petersen Museum", "Ford Museum", "Porsche Museum"], "The National Corvette Museum did."),
+    F("Which car museum lost Corvettes to a sinkhole?", "National Corvette Museum", ["Petersen Museum", "Ford Museum", "Porsche Museum"], "A 2014 sinkhole swallowed eight Corvettes at the National Corvette Museum."),
     F("What is a landscape full of sinkholes called?", "karst", ["tundra", "steppe", "savanna"], "A landscape full of sinkholes is called karst."),
   ]),
   T('hibernation', 'Hibernation', [
     F("What drops sharply during hibernation?", "body temperature", ["weight only", "hair", "eyesight"], "In hibernation, body temperature drops sharply."),
     F("Which small mammal is a classic hibernator?", "dormouse", ["rabbit", "squirrel only", "rat"], "The dormouse is a classic hibernator."),
-    F("Do bears truly hibernate?", "a lighter torpor", ["yes, deeply", "no sleep at all", "only cubs"], "Bears enter a lighter torpor."),
+    F("Do bears truly hibernate?", "a lighter torpor", ["yes, deeply", "no sleep at all", "only cubs"], "Bears do not truly hibernate; they enter a lighter torpor."),
     F("Which bird is known to hibernate?", "common poorwill", ["robin", "penguin", "eagle"], "The common poorwill hibernates."),
     F("What is summer dormancy called?", "estivation", ["hibernation", "migration", "torpor"], "Summer dormancy is estivation."),
-    F("Which tiny animal survives freezing as a tun?", "tardigrade", ["ant", "spider", "snail"], "The tardigrade survives as a tun."),
+    F("Which tiny animal survives freezing as a tun?", "tardigrade", ["ant", "spider", "snail"], "The tardigrade survives freezing by curling into a dried-out tun."),
   ]),
   T('annie-jump-cannon', 'Annie Jump Cannon', [
     F("Which university's observatory did Annie Jump Cannon work at?", "Harvard", ["Yale", "Princeton", "Columbia"], "Annie Jump Cannon worked at Harvard."),
@@ -33,7 +33,7 @@ export default [
     F("Which molecule makes living light?", "luciferin", ["chlorophyll", "melanin", "keratin"], "Living light comes from luciferin."),
     F("Which deep-sea fish uses a glowing lure?", "anglerfish", ["tuna", "cod", "salmon"], "The anglerfish uses a glowing lure."),
     F("Which plankton make waves glow blue at night?", "dinoflagellates", ["krill", "copepods", "diatoms"], "Glowing waves come from dinoflagellates."),
-    F("Which New Zealand caves are lit by glowing larvae?", "Waitomo Caves", ["Jenolan Caves", "Mammoth Cave", "Blue Grotto"], "The Waitomo Caves glow."),
+    F("Which New Zealand caves are lit by glowing larvae?", "Waitomo Caves", ["Jenolan Caves", "Mammoth Cave", "Blue Grotto"], "New Zealand’s Waitomo Caves are lit by bioluminescent larvae."),
     F("Which color is most common in sea bioluminescence?", "blue", ["red", "yellow", "white"], "The most common color of marine bioluminescence is blue."),
   ]),
   T('boltzmann', 'Ludwig Boltzmann', [

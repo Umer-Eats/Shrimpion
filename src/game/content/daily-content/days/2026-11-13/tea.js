@@ -5,7 +5,7 @@ export default [
   ...lib('tea', 'houkui'),
   T('ginger-tea', 'Ginger Tea', [
     F("What root is ginger tea made from?", "ginger", ["turmeric", "ginseng", "licorice"], "Ginger tea is made by steeping fresh ginger root in water."),
-    F("Which common illness is ginger tea often used to ease?", "nausea", ["broken bones", "toothache", "sunburn"], "People drink it to ease nausea."),
+    F("Which common illness is ginger tea often used to ease?", "nausea", ["broken bones", "toothache", "sunburn"], "People drink ginger tea to ease nausea."),
     F("What is ginger tea called in Korea?", "saenggang-cha", ["boricha", "yuja-cha", "omija-cha"], "Ginger tea is called saenggang-cha in Korea."),
     F("Which fruit is often added to ginger tea?", "lemon", ["banana", "apple", "grape"], "A slice of lemon is often added."),
     F("Which sweetener often goes into ginger tea?", "honey", ["salt", "vinegar", "soy"], "Many add honey to ginger tea."),
@@ -38,17 +38,17 @@ export default [
   T('tea-infusers', 'Tea Infusers', [
     F("What does a tea infuser hold?", "loose leaves", ["sugar", "milk", "lemon"], "An infuser holds loose leaves."),
     F("What shape are many classic infusers?", "a ball", ["a cube", "a star", "a ring"], "Many classic Tea Infusers are a ball."),
-    F("Why do experts prefer big infusers?", "room to expand", ["prettier", "cheaper", "heavier"], "Leaves need room to expand."),
+    F("Why do experts prefer big infusers?", "room to expand", ["prettier", "cheaper", "heavier"], "Experts prefer big tea infusers because the leaves need room to expand."),
     F("What is a tea bag partly an accidental version of?", "an infuser", ["a teapot", "a strainer", "a cup"], "A tea bag works as a throwaway version of an infuser."),
     F("Who is credited with accidentally inventing tea bags?", "Thomas Sullivan", ["Thomas Lipton", "Earl Grey", "Thomas Twining"], "Thomas Sullivan is credited with tea bags."),
-    F("Which material are the best infusers often made of?", "stainless steel", ["plastic", "paper", "wood"], "The best are often stainless steel."),
+    F("Which material are the best infusers often made of?", "stainless steel", ["plastic", "paper", "wood"], "The best tea infusers are often stainless steel."),
   ]),
   T('doodh-patti', 'Doodh Patti', [
     F("Which country is doodh patti most associated with?", "Pakistan", ["Japan", "China", "Turkey"], "Doodh patti is popular in Pakistan."),
     F("What does doodh patti mean?", "milk and leaves", ["sweet tea", "hot water", "red tea"], "Doodh patti means milk and leaves."),
     F("How is doodh patti made?", "tea boiled in milk", ["tea with ice", "tea with lemon", "tea with butter"], "Doodh patti is tea boiled in milk, with little water."),
     F("How is doodh patti different from regular chai?", "no water", ["no tea", "no sugar", "no heat"], "Doodh patti uses no water, just milk."),
-    F("Which spice is often added?", "cardamom", ["cumin", "turmeric", "pepper"], "Crushed cardamom is often added."),
+    F("Which spice is often added?", "cardamom", ["cumin", "turmeric", "pepper"], "Crushed cardamom is often added to doodh patti, Pakistan’s milky tea."),
     F("Where is doodh patti often sold?", "roadside dhabas", ["tea houses only", "airports", "temples"], "Doodh patti is often sold at roadside dhabas."),
   ]),
 ];

@@ -6,7 +6,7 @@ export default [
     F("What are Cappadocia's tall rock towers called?", "fairy chimneys", ["hoodoos", "mesas", "stacks"], "Cappadocia's tall rock towers called are fairy chimneys."),
     F("What do tourists ride over Cappadocia at sunrise?", "hot air balloons", ["helicopters", "zip lines", "gliders"], "Tourists ride hot air balloons."),
     F("What did people carve deep into the ground there?", "underground cities", ["mines", "tombs only", "wells"], "People carved underground cities."),
-    F("Which is the biggest underground city in Cappadocia?", "Derinkuyu", ["Kaymaklı", "Göreme", "Ürgüp"], "Derinkuyu is the biggest."),
+    F("Which is the biggest underground city in Cappadocia?", "Derinkuyu", ["Kaymaklı", "Göreme", "Ürgüp"], "Derinkuyu is the biggest underground city in Cappadocia."),
     F("What soft volcanic rock shaped Cappadocia?", "tuff", ["granite", "marble", "slate"], "The soft rock is tuff."),
   ]),
   T('amur', 'The Amur', [
@@ -22,7 +22,7 @@ export default [
     F("What is Barcelona's famous tree-lined street?", "La Rambla", ["Gran Vía", "Champs-Élysées", "Las Ramblas Sur"], "Barcelona's famous tree-lined street is La Rambla."),
     F("Which Gaudí park has a colorful mosaic lizard?", "Park Güell", ["Retiro", "Montjuïc", "Ciutadella"], "Park Güell has the mosaic lizard."),
     F("In which year did Barcelona host the Olympics?", "1992", ["1972", "1982", "2002"], "Barcelona hosted the 1992 Olympics."),
-    F("What language besides Spanish is spoken in Barcelona?", "Catalan", ["Basque", "Portuguese", "French"], "Many there speak Catalan."),
+    F("What language besides Spanish is spoken in Barcelona?", "Catalan", ["Basque", "Portuguese", "French"], "Many people in Barcelona speak Catalan as well as Spanish."),
     F("Which football club's stadium is the Camp Nou?", "FC Barcelona", ["Real Madrid", "Espanyol", "Valencia"], "The Camp Nou is FC Barcelona's stadium."),
   ]),
   T('pyrenees', 'The Pyrenees', [
@@ -46,7 +46,7 @@ export default [
     F("Which explorer is Hudson Bay named after?", "Henry Hudson", ["John Cabot", "Jacques Cartier", "James Cook"], "Hudson Bay is named after Henry Hudson."),
     F("Which fur-trading company was named after the bay?", "Hudson's Bay Company", ["East India Company", "North West Company", "Royal African"], "The fur-trading Hudson's Bay Company was named for Hudson Bay."),
     F("Which town is called the polar bear capital?", "Churchill", ["Iqaluit", "Yellowknife", "Nome"], "Churchill is the polar bear capital."),
-    F("What happened to Henry Hudson in 1611?", "set adrift by his crew", ["became king", "found gold", "drowned in a storm"], "In 1611 he was set adrift by his crew."),
+    F("What happened to Henry Hudson in 1611?", "set adrift by his crew", ["became king", "found gold", "drowned in a storm"], "In 1611 Henry Hudson was set adrift by his crew in Hudson Bay."),
     F("Which whales gather at Churchill in summer?", "belugas", ["blue whales", "humpbacks", "orcas"], "Thousands of belugas gather near Churchill on Hudson Bay in summer."),
   ]),
   T('renamed-countries', 'Countries That Changed Their Names', [
@@ -55,6 +55,6 @@ export default [
     F("What was Iran called in the West until 1935?", "Persia", ["Babylon", "Assyria", "Media"], "Iran was commonly called Persia in the West until 1935, when the country asked foreign governments to use Iran."),
     F("What is Myanmar's old name?", "Burma", ["Siam", "Ceylon", "Bengal"], "Myanmar's old name is Burma."),
     F("Which country requested the United Nations use the name Türkiye in 2022?", "Turkey", ["Tunisia","Turkmenistan","Tuvalu"], "In 2022, Turkey requested that the United Nations use Türkiye as the country's name."),
-    F("What was Ghana called before independence?", "Gold Coast", ["Ivory Coast", "Slave Coast", "Grain Coast"], "Ghana was once the Gold Coast."),
+    F("What was Ghana called before independence?", "Gold Coast", ["Ivory Coast", "Slave Coast", "Grain Coast"], "Before independence, Ghana was the Gold Coast."),
   ]),
 ];

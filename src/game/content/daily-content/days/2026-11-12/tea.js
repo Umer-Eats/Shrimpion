@@ -6,10 +6,10 @@ export default [
   T('oksusu-cha', 'Oksusu-cha', [
     F("What is oksusu-cha made from?", "roasted corn", ["roasted rice", "barley", "ginseng"], "Oksusu-cha is made from roasted corn."),
     F("Which country drinks oksusu-cha?", "Korea", ["Japan", "China", "Mongolia"], "Oksusu-cha is drunk in Korea."),
-    F("Does oksusu-cha contain caffeine?", "no caffeine", ["lots", "a little", "as much as coffee"], "Corn tea has no caffeine."),
+    F("Does oksusu-cha contain caffeine?", "no caffeine", ["lots", "a little", "as much as coffee"], "Oksusu-cha, Korean corn tea, has no caffeine."),
     F("What does oksusu mean in Korean?", "corn", ["tea", "barley", "water"], "In Korean, oksusu means corn."),
     F("What is a related tea made from corn silk called?", "oksusu-suyeom-cha", ["boricha", "hyeonmi-cha", "yuja-cha"], "A related tea made from corn silk is called oksusu-suyeom-cha."),
-    F("What flavor does corn tea have?", "sweet and nutty", ["sour", "salty", "spicy"], "Corn tea tastes sweet and nutty."),
+    F("What flavor does corn tea have?", "sweet and nutty", ["sour", "salty", "spicy"], "Oksusu-cha, Korean corn tea, tastes sweet and nutty."),
   ]),
   T('luan-guapian', "Lu'an Guapian", [
     F("What kind of tea is Lu'an Guapian?", "green tea", ["black tea", "oolong", "pu-erh"], "Lu'an Guapian is a green tea."),
@@ -48,7 +48,7 @@ export default [
     F("What does Shan Tuyet mean?", "snow", ["mountain", "jade", "dragon"], "In the name Shan Tuyet, Tuyet means snow, a reference to the white down on the tea buds."),
     F("Where do Shan Tuyet trees grow?", "high mountains", ["river valleys", "beaches", "cities"], "Shan Tuyet tea trees grow in high mountains."),
     F("How old can wild Shan Tuyet trees be?", "hundreds of years", ["ten years", "fifty years", "two years"], "Wild trees can be hundreds of years old."),
-    F("Which ethnic group harvests much Shan Tuyet?", "the Hmong", ["the Kinh", "the Cham", "the Khmer"], "Much is harvested by the Hmong."),
+    F("Which ethnic group harvests much Shan Tuyet?", "the Hmong", ["the Kinh", "the Cham", "the Khmer"], "Much Shan Tuyet tea is harvested by the Hmong in Vietnam’s northern mountains."),
     F("Which region of Vietnam is known for Shan Tuyet?", "Ha Giang", ["Mekong Delta", "Da Nang", "Hue"], "Vietnam’s Ha Giang region is known for producing Shan Tuyet tea."),
   ]),
 ];

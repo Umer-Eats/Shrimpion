@@ -21,10 +21,10 @@ export default [
   ]),
   T('a-dolls-house', "A Doll's House", [
     F("Who wrote A Doll's House?", "Henrik Ibsen", ["August Strindberg", "Anton Chekhov", "George Bernard Shaw"], "Henrik Ibsen wrote A Doll's House."),
-    F("Which country was Ibsen from?", "Norway", ["Sweden", "Denmark", "Finland"], "Ibsen was from Norway."),
-    F("What is the heroine's name?", "Nora", ["Hedda", "Ellida", "Rebecca"], "The heroine is Nora Helmer."),
+    F("Which country was Ibsen from?", "Norway", ["Sweden", "Denmark", "Finland"], "Henrik Ibsen, author of A Doll’s House, was from Norway."),
+    F("What is the heroine's name?", "Nora", ["Hedda", "Ellida", "Rebecca"], "The heroine of A Doll’s House is Nora Helmer."),
     F("What does Nora do at the end of the play?", "leaves her family", ["dies", "marries again", "becomes rich"], "Nora leaves her family at the end."),
-    F("What is the famous final sound of the play?", "a door slamming", ["a gunshot", "a scream", "a bell"], "The play ends with a door slamming."),
+    F("What is the famous final sound of the play?", "a door slamming", ["a gunshot", "a scream", "a bell"], "A Doll’s House ends with a door slamming as Nora leaves her husband."),
     F("Which Ibsen play features Hedda, who burns a manuscript?", "Hedda Gabler", ["Ghosts", "Peer Gynt", "The Wild Duck"], "Hedda Gabler burns a manuscript."),
   ]),
   T('john-keats', 'John Keats', [

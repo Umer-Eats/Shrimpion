@@ -2,7 +2,7 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('breakfast-club', 'The Breakfast Club', [
-    F("On which day is The Breakfast Club detention?", "Saturday", ["Monday", "Friday", "Sunday"], "Detention is on Saturday."),
+    F("On which day is The Breakfast Club detention?", "Saturday", ["Monday", "Friday", "Sunday"], "The Breakfast Club’s detention takes place on a Saturday."),
     F("How many students are in the detention?", "five", ["three", "four", "six"], "The students in The Breakfast Club brings together five students."),
     F("Which Simple Minds song ends the film?", "Don't You", ["Alive and Kicking", "Belfast Child", "Promised You"], "The students in The Breakfast Club ends with Don't You (Forget About Me)."),
     F("Which actor played the rebel John Bender?", "Judd Nelson", ["Emilio Estevez", "Anthony Michael Hall", "Rob Lowe"], "Judd Nelson played the rebel John Bender."),

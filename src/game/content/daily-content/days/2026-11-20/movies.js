@@ -3,11 +3,11 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('the-shining', 'The Shining', [
     F("Who wrote the novel The Shining?", "Stephen King", ["Peter Straub", "Dean Koontz", "Clive Barker"], "Stephen King wrote the novel The Shining."),
-    F("What is the snowbound hotel in The Shining called?", "Overlook Hotel", ["Bates Motel", "Grand Budapest", "Stanley Hotel"], "The family minds the Overlook Hotel."),
+    F("What is the snowbound hotel in The Shining called?", "Overlook Hotel", ["Bates Motel", "Grand Budapest", "Stanley Hotel"], "In The Shining, Jack Torrance’s family minds the snowbound Overlook Hotel."),
     F("Which line does Jack shout through the broken door?", "Here's Johnny", ["Hello Clarice", "I'm the king", "Hi there"], "In The Shining, Jack Torrance shouts “Here's Johnny” through the broken door."),
     F("Which room number must Danny avoid?", "237", ["101", "13", "666"], "Danny must avoid room 237."),
     F("What does Jack type over and over?", "all work and no play", ["redrum", "help me", "Here's Johnny"], "In The Shining, Jack Torrance types all work and no play over and over."),
-    F("What word does Danny write that reads murder backwards?", "redrum", ["murder", "tony", "shine"], "In the mirror, redrum spells murder."),
+    F("What word does Danny write that reads murder backwards?", "redrum", ["murder", "tony", "shine"], "In The Shining, Danny writes redrum, which spells murder in the mirror."),
   ]),
   T('ridley-scott', 'Ridley Scott', [
     F("Which 1979 sci-fi horror did Ridley Scott direct?", "Alien", ["The Thing", "Predator", "The Fly"], "Alien was Ridley Scott's 1979 breakthrough."),
@@ -27,7 +27,7 @@ export default [
   ]),
   T('fast-furious', 'The Fast and the Furious', [
     F("Which actor plays Dominic Toretto?", "Vin Diesel", ["Dwayne Johnson", "Jason Statham", "Paul Walker"], "Vin Diesel plays Dom Toretto."),
-    F("Which word does Dom keep saying matters most?", "family", ["speed", "money", "cars"], "For Dom it's all about family."),
+    F("Which word does Dom keep saying matters most?", "family", ["speed", "money", "cars"], "For Dom in The Fast and the Furious, it’s all about family."),
     F("Which actor played Brian O'Conner?", "Paul Walker", ["Tyrese Gibson", "Ludacris", "John Cena"], "Paul Walker played Brian O'Conner."),
     F("What kind of racing does the first film feature?", "street racing", ["Formula One", "drag boats", "rally"], "The first film in the Fast and Furious series centers on illegal street racing."),
     F("Which city's drift racing does Tokyo Drift show?", "Tokyo", ["Seoul", "Osaka", "Shanghai"], "Racers drift in Tokyo."),
@@ -43,7 +43,7 @@ export default [
   ]),
   T('rrr', 'RRR', [
     F("Which country made the film RRR?", "India", ["Pakistan", "Nepal", "Sri Lanka"], "RRR is from India."),
-    F("Which RRR song won the Oscar for Best Original Song?", "Naatu Naatu", ["Jai Ho", "Kesariya", "Chaiyya Chaiyya"], "Naatu Naatu won the Oscar."),
+    F("Which RRR song won the Oscar for Best Original Song?", "Naatu Naatu", ["Jai Ho", "Kesariya", "Chaiyya Chaiyya"], "Naatu Naatu from RRR won the Oscar for Best Original Song."),
     F("Who directed RRR?", "S. S. Rajamouli", ["Karan Johar", "Mani Ratnam", "Sanjay Bhansali"], "S. S. Rajamouli directed RRR."),
     F("Which language was RRR mainly filmed in?", "Telugu", ["Hindi", "Tamil", "Bengali"], "RRR was filmed in Telugu."),
     F("Which empire do the heroes fight?", "British Raj", ["Mughal Empire", "Portuguese", "French"], "RRR fight the British Raj."),
@@ -53,8 +53,8 @@ export default [
     F("What does a Steadicam do?", "steadies handheld shots", ["zooms", "records sound", "adds color"], "The Steadicam steadies handheld shots."),
     F("Who invented the Steadicam?", "Garrett Brown", ["George Lucas", "Stanley Kubrick", "James Cameron"], "Garrett Brown invented the Steadicam."),
     F("Which boxing film used a Steadicam for steps in Philadelphia?", "Rocky", ["Raging Bull", "Creed", "Million Dollar Baby"], "Rocky runs up steps on Steadicam."),
-    F("What does the operator wear to hold a Steadicam?", "a vest", ["a helmet", "gloves", "a backpack"], "The rig attaches to a vest."),
-    F("Which hotel film tracks a tricycle through halls on Steadicam?", "The Shining", ["Psycho", "Barton Fink", "Room 237"], "The tricycle glides in The Shining."),
+    F("What does the operator wear to hold a Steadicam?", "a vest", ["a helmet", "gloves", "a backpack"], "A Steadicam rig attaches to a vest the operator wears."),
+    F("Which hotel film tracks a tricycle through halls on Steadicam?", "The Shining", ["Psycho", "Barton Fink", "Room 237"], "On Steadicam, Danny’s tricycle glides through the hotel halls in The Shining."),
     F("In which year did the Steadicam debut in films?", "1976", ["1956", "1966", "1986"], "The Steadicam debuted in 1976."),
   ]),
 ];

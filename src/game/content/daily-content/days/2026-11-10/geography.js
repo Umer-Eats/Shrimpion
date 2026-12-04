@@ -13,7 +13,7 @@ export default [
     F("Which famous canyon did the Colorado River carve?", "Grand Canyon", ["Bryce Canyon", "Zion Canyon", "Copper Canyon"], "The Colorado River carved the Grand Canyon."),
     F("Which huge dam on the Colorado made Lake Mead?", "Hoover Dam", ["Glen Canyon Dam", "Grand Coulee", "Shasta Dam"], "The Hoover Dam made Lake Mead."),
     F("Which lake behind Glen Canyon Dam lies on the Colorado?", "Lake Powell", ["Lake Tahoe", "Lake Mead", "Great Salt Lake"], "Lake Powell lies behind Glen Canyon Dam."),
-    F("Which famous horseshoe-shaped bend is on the Colorado?", "Horseshoe Bend", ["Hairpin Turn", "Snake Loop", "Ox Bow"], "Horseshoe Bend is in Arizona."),
+    F("Which famous horseshoe-shaped bend is on the Colorado?", "Horseshoe Bend", ["Hairpin Turn", "Snake Loop", "Ox Bow"], "Horseshoe Bend, a famous bend of the Colorado River, is in Arizona."),
     F("Which one-armed explorer ran the river in 1869?", "John Wesley Powell", ["Lewis and Clark", "Zebulon Pike", "John Frémont"], "John Wesley Powell, a one-armed explorer, led an 1869 expedition down the Colorado River."),
     F("Why does the Colorado often not reach the sea?", "used up for water", ["frozen", "blocked by sand", "goes underground"], "The Colorado River is so used up for water that it often runs dry before reaching the sea."),
   ]),

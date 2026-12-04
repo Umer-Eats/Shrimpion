@@ -6,7 +6,7 @@ export default [
     F("What kind of canyon is Antelope Canyon?", "slot canyon", ["box canyon", "rift valley", "gorge"], "Antelope Canyon is a narrow slot canyon."),
     F("What carved Antelope Canyon's wavy walls?", "flash floods", ["glaciers", "wind only", "earthquakes"], "Antelope Canyon’s walls were carved by flash floods."),
     F("Which Native American nation manages the canyon?", "Navajo", ["Hopi", "Apache", "Zuni"], "Antelope Canyon lies on Navajo land."),
-    F("What rock are its swirling walls made of?", "sandstone", ["granite", "basalt", "marble"], "The walls are red sandstone."),
+    F("What rock are its swirling walls made of?", "sandstone", ["granite", "basalt", "marble"], "Antelope Canyon’s swirling walls are carved from red sandstone."),
     F("What beams of light are photographers chasing there?", "light shafts", ["rainbows", "auroras", "lightning"], "Midday light shafts pierce the Antelope Canyon."),
   ]),
   T('rio-grande', 'The Rio Grande', [
@@ -19,7 +19,7 @@ export default [
   ]),
   T('cape-town', 'Cape Town', [
     F("Which country is Cape Town in?", "South Africa", ["Namibia", "Botswana", "Mozambique"], "Cape Town is in South Africa."),
-    F("On which island was Nelson Mandela imprisoned off Cape Town?", "Robben Island", ["Seal Island", "Dassen Island", "Bird Island"], "Mandela was held on Robben Island."),
+    F("On which island was Nelson Mandela imprisoned off Cape Town?", "Robben Island", ["Seal Island", "Dassen Island", "Bird Island"], "Nelson Mandela was imprisoned on Robben Island, off Cape Town."),
     F("Which colorful neighborhood has bright painted houses?", "Bo-Kaap", ["Soweto", "Sea Point", "Camps Bay"], "Bo-Kaap has bright houses."),
     F("Which birds live on Boulders Beach near Cape Town?", "penguins", ["flamingos", "pelicans", "puffins"], "African penguins live at Boulders Beach near Cape Town."),
     F("Which cape lies south of Cape Town?", "Cape of Good Hope", ["Cape Horn", "Cape Agulhas", "Cape Verde"], "Cape of Good Hope lies south of Cape Town."),
@@ -46,7 +46,7 @@ export default [
     F("Why is the Great Salt Lake salty?", "it has no outlet", ["seawater flows in", "salt mines", "it's ancient ocean"], "The Great Salt Lake is salty because it has no outlet."),
     F("Which tiny creatures thrive in its salty water?", "brine shrimp", ["trout", "frogs", "turtles"], "The Great Salt Lake’s waters teem with brine shrimp."),
     F("Which ancient giant lake was it once part of?", "Lake Bonneville", ["Lake Agassiz", "Lake Lahontan", "Lake Missoula"], "The Great Salt Lake is a remnant of Lake Bonneville."),
-    F("Which famous land art spiral juts into the lake?", "Spiral Jetty", ["Sun Tunnels", "Lightning Field", "Roden Crater"], "Robert Smithson built the Spiral Jetty."),
+    F("Which famous land art spiral juts into the lake?", "Spiral Jetty", ["Sun Tunnels", "Lightning Field", "Roden Crater"], "Robert Smithson built the Spiral Jetty out into the Great Salt Lake in 1970."),
     F("Which city lies near its shore?", "Salt Lake City", ["Las Vegas", "Denver", "Boise"], "Salt Lake City lies nearby."),
   ]),
   T('peninsulas', 'Peninsulas', [

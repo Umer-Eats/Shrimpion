@@ -4,8 +4,8 @@ export default [
   T('salar-de-uyuni', 'Salar de Uyuni', [
     F("Which country is Salar de Uyuni in?", "Bolivia", ["Chile", "Peru", "Argentina"], "Salar de Uyuni is in Bolivia."),
     F("What is Salar de Uyuni?", "a salt flat", ["a lake", "a desert dune", "a glacier"], "Salar de Uyuni is a salt flat, the world's largest."),
-    F("What happens when rain covers the salt flat?", "it becomes a mirror", ["it dissolves", "it turns red", "it freezes"], "After rain it becomes a mirror."),
-    F("Which battery metal lies under the salt flat?", "lithium", ["cobalt", "nickel", "lead"], "Huge lithium reserves lie beneath."),
+    F("What happens when rain covers the salt flat?", "it becomes a mirror", ["it dissolves", "it turns red", "it freezes"], "When rain covers the Salar de Uyuni, it becomes a mirror of the sky."),
+    F("Which battery metal lies under the salt flat?", "lithium", ["cobalt", "nickel", "lead"], "Huge lithium reserves lie under the Salar de Uyuni."),
     F("What is the nearby hotel built from?", "salt blocks", ["ice", "mud", "glass"], "The hotel is built from salt blocks."),
     F("What do satellites use the flat for?", "calibration", ["landing", "fuel", "signals"], "Salar de Uyuni’s flatness makes it ideal for calibration."),
   ]),
@@ -18,7 +18,7 @@ export default [
     F("Which delta do the Ganges and Brahmaputra form?", "Sundarbans", ["Nile Delta", "Mekong Delta", "Okavango"], "Together they form the Sundarbans delta."),
   ]),
   T('athens', 'Athens', [
-    F("Which hill in Athens holds the Parthenon?", "Acropolis", ["Olympus", "Palatine", "Agora"], "The Parthenon is on the Acropolis."),
+    F("Which hill in Athens holds the Parthenon?", "Acropolis", ["Olympus", "Palatine", "Agora"], "In Athens, the Parthenon stands on the Acropolis."),
     F("Which goddess is Athens named after?", "Athena", ["Hera", "Aphrodite", "Artemis"], "Athens is named after Athena."),
     F("Which tree did Athena give the city in myth?", "olive tree", ["fig tree", "oak tree", "laurel"], "Athens gave an olive tree."),
     F("Where did Athenians meet to trade and talk?", "Agora", ["Forum", "Bazaar", "Plaza"], "Ancient Athenians met in the Agora."),
@@ -28,7 +28,7 @@ export default [
   T('sierra-nevada', 'The Sierra Nevada', [
     F("Which US state holds most of the Sierra Nevada?", "California", ["Nevada", "Oregon", "Arizona"], "Most of the Sierra Nevada is in California."),
     F("What does Sierra Nevada mean?", "snowy range", ["sunny peaks", "rocky hills", "high desert"], "The Sierra Nevada means snowy range."),
-    F("Which famous valley is in the Sierra Nevada?", "Yosemite", ["Death Valley", "Napa", "Monument Valley"], "Yosemite is in the range."),
+    F("Which famous valley is in the Sierra Nevada?", "Yosemite", ["Death Valley", "Napa", "Monument Valley"], "Yosemite Valley lies in California’s Sierra Nevada."),
     F("Which is the tallest peak in the lower 48 states?", "Mount Whitney", ["Mount Rainier", "Pikes Peak", "Mount Shasta"], "In the Sierra Nevada, Mount Whitney is the tallest peak in the lower 48 US states."),
     F("Which giant trees grow in the Sierra Nevada?", "sequoias", ["redwoods only", "baobabs", "oaks"], "Giant sequoias grow naturally on the western slopes of California’s Sierra Nevada."),
     F("Which pioneer party was trapped by snow there in 1846?", "Donner Party", ["Lewis and Clark", "Mormon trek", "Oregon party"], "The Donner Party became trapped by snow in the Sierra Nevada in 1846."),
@@ -46,7 +46,7 @@ export default [
     F("What is the Loch Ness monster's nickname?", "Nessie", ["Lochy", "Bessie", "Ness"], "The Loch Ness monster's nickname is Nessie."),
     F("Which hoax photo became famous in 1934?", "Surgeon's Photograph", ["Doctor's Snap", "Priest's Photo", "Tourist Pic"], "The hoax image of the Loch Ness Monster known as the Surgeon's Photograph was published in 1934."),
     F("Which loch holds more water than all English lakes?", "Loch Ness", ["Loch Lomond", "Loch Tay", "Loch Awe"], "Loch Ness holds the most."),
-    F("Which castle ruin sits on Loch Ness?", "Urquhart Castle", ["Eilean Donan", "Stirling Castle", "Dunnottar"], "Urquhart Castle sits on its shore."),
+    F("Which castle ruin sits on Loch Ness?", "Urquhart Castle", ["Eilean Donan", "Stirling Castle", "Dunnottar"], "The ruins of Urquhart Castle sit on the shore of Loch Ness."),
     F("What did a 2018 DNA survey suggest Nessie might be?", "a giant eel", ["a plesiosaur", "a seal", "a sturgeon"], "A 2018 survey found plenty of eel DNA in Loch Ness, leaving open the possibility that some sightings could involve a giant eel."),
   ]),
   T('volcanic-islands', 'Volcanic Islands', [

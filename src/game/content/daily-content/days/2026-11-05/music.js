@@ -6,7 +6,7 @@ export default [
     F("Which country was Tchaikovsky from?", "Russia", ["Poland", "Ukraine", "Austria"], "Pyotr Tchaikovsky was from Russia."),
     F("Which Tchaikovsky ballet features a princess turned into a swan?", "Swan Lake", ["Sleeping Beauty", "Giselle", "La Sylphide"], "In Swan Lake, Odette is turned into a swan."),
     F("Which overture ends with cannon fire?", "1812 Overture", ["Romeo and Juliet", "Capriccio Italien", "Marche Slave"], "The 1812 Overture ends with cannon fire and bells."),
-    F("Which wealthy widow supported Tchaikovsky for 13 years without meeting him?", "Nadezhda von Meck", ["Catherine the Great", "Anna Pavlova", "Countess Tolstoy"], "Nadezhda von Meck supported him for 13 years, writing over a thousand letters."),
+    F("Which wealthy widow supported Tchaikovsky for 13 years without meeting him?", "Nadezhda von Meck", ["Catherine the Great", "Anna Pavlova", "Countess Tolstoy"], "Nadezhda von Meck supported Pyotr Tchaikovsky for 13 years without meeting him, writing over a thousand letters."),
     F("At which new New York hall's opening did Tchaikovsky conduct in 1891?", "Carnegie Hall", ["Metropolitan Opera", "Lincoln Center", "Radio City"], "Tchaikovsky conducted at the opening of Carnegie Hall in 1891."),
   ]),
   T('pink-floyd', 'Pink Floyd', [

@@ -30,14 +30,14 @@ export default [
   T('math-symbols', 'Mathematical Symbols', [
     F("What does the sideways-8 symbol stand for?", "infinity", ["zero", "eight", "a loop"], "The sideways-8 symbol ∞ stands for infinity, a notation introduced by John Wallis in 1655."),
     F("Which English mathematician first used ∞ in print?", "John Wallis", ["Isaac Newton", "Leonhard Euler", "René Descartes"], "English mathematician John Wallis introduced the infinity symbol ∞ in print in 1655."),
-    F("Who popularized π for the circle constant?", "Leonhard Euler", ["Archimedes", "Euclid", "Gauss"], "Leonhard Euler popularized π."),
+    F("Who popularized π for the circle constant?", "Leonhard Euler", ["Archimedes", "Euclid", "Gauss"], "Leonhard Euler popularized π as the symbol for the circle constant."),
     F("What does the symbol Σ mean in math?", "sum", ["product","difference","square root"], "The uppercase Greek letter sigma (Σ) means sum when adding a series of terms."),
     F("Which operation does the radical sign √ show?", "square root", ["divide", "times", "minus"], "The symbol √ means square root."),
     F("Which comparison does the arrow-like symbol > show?", "greater than", ["less than", "equal to", "not equal"], "The open side faces the bigger number, so > means greater than."),
   ]),
   T('symmetry', 'Symmetry', [
     F("How many lines of symmetry does a square have?", "4", ["2", "6", "8"], "A square has 4 lines of symmetry."),
-    F("How many lines of symmetry does a circle have?", "infinitely many", ["one", "two", "four"], "A circle has infinitely many."),
+    F("How many lines of symmetry does a circle have?", "infinitely many", ["one", "two", "four"], "A circle has infinitely many lines of symmetry."),
     F("What is symmetry where a shape looks the same after turning called?", "rotational", ["reflective", "sliding", "mirror"], "Turning symmetry is rotational."),
     F("Which kind of symmetry does a butterfly have?", "bilateral", ["radial", "rotational", "none"], "A butterfly has bilateral symmetry."),
     F("Which kind of symmetry does a starfish have?", "radial", ["bilateral", "none", "spiral"], "A starfish has radial symmetry."),

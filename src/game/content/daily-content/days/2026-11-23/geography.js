@@ -3,11 +3,11 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('giants-causeway', "The Giant's Causeway", [
     F("Which part of the UK is the Giant's Causeway in?", "Northern Ireland", ["Scotland", "Wales", "Cornwall"], "The Causeway is in Northern Ireland."),
-    F("What shape are most Causeway columns?", "hexagonal", ["round", "square", "triangular"], "Most columns are hexagonal."),
-    F("What rock forms the columns?", "basalt", ["granite", "marble", "chalk"], "The columns are basalt."),
+    F("What shape are most Causeway columns?", "hexagonal", ["round", "square", "triangular"], "Most of the Giant’s Causeway columns are hexagonal."),
+    F("What rock forms the columns?", "basalt", ["granite", "marble", "chalk"], "The Giant’s Causeway columns are made of basalt."),
     F("Which legendary giant supposedly built the Causeway?", "Finn McCool", ["Goliath", "Paul Bunyan", "Cú Chulainn"], "According to Irish legend, the giant Finn McCool built the Giant’s Causeway."),
     F("About how many columns make up the Causeway?", "40,000", ["400", "4,000", "4 million"], "The Giant’s Causeway has about 40,000 basalt columns."),
-    F("Which Scottish island cave has matching columns?", "Fingal's Cave", ["Smoo Cave", "Wemyss Caves", "Cave of Gold"], "Fingal's Cave on Staffa has them too."),
+    F("Which Scottish island cave has matching columns?", "Fingal's Cave", ["Smoo Cave", "Wemyss Caves", "Cave of Gold"], "Fingal's Cave on Staffa has columns matching those of the Giant’s Causeway."),
   ]),
   T('loire', 'The Loire', [
     F("Which country does the Loire flow through?", "France", ["Belgium", "Spain", "Switzerland"], "The Loire flows through France."),
@@ -23,11 +23,11 @@ export default [
     F("What is Swayambhunath's nickname?", "Monkey Temple", ["Tiger Temple", "Golden Temple", "Lotus Temple"], "Kathmandu is called the Monkey Temple."),
     F("Which living girl goddess lives in Kathmandu?", "the Kumari", ["the Devi", "the Rani", "the Lama"], "Kathmandu is home to a living girl goddess known as the Kumari."),
     F("Which 2015 disaster damaged Kathmandu's temples?", "an earthquake", ["a flood", "a fire", "a cyclone"], "In 2015, an earthquake damaged temples and other historic buildings in Kathmandu."),
-    F("Which backpacker area of Kathmandu is famous?", "Thamel", ["Patan", "Bhaktapur", "Lalitpur"], "Thamel is the backpacker hub."),
+    F("Which backpacker area of Kathmandu is famous?", "Thamel", ["Patan", "Bhaktapur", "Lalitpur"], "Thamel is Kathmandu’s famous backpacker area."),
   ]),
   T('western-ghats', 'The Western Ghats', [
     F("Which country are the Western Ghats in?", "India", ["Sri Lanka", "Pakistan", "Nepal"], "The Western Ghats are in India."),
-    F("Which hill station in the Ghats is famous for tea?", "Munnar", ["Shimla", "Darjeeling", "Manali"], "Munnar is famous for tea."),
+    F("Which hill station in the Ghats is famous for tea?", "Munnar", ["Shimla", "Darjeeling", "Manali"], "Munnar, a hill station in the Western Ghats, is famous for tea."),
     F("Which flower blooms in the Ghats only every 12 years?", "Neelakurinji", ["lotus", "orchid", "jasmine"], "In the Western Ghats, the Neelakurinji flower blooms only about once every 12 years."),
     F("Which monkey with a lion-like mane lives in the Ghats?", "lion-tailed macaque", ["langur", "rhesus macaque", "gibbon"], "The lion-tailed macaque, named for the tuft on its tail, lives in the Western Ghats."),
     F("Which monsoon do the Ghats block, soaking the coast?", "southwest monsoon", ["northeast monsoon", "winter monsoon", "dry monsoon"], "The Western Ghats block the southwest monsoon."),
@@ -47,7 +47,7 @@ export default [
     F("Which great river flows out of Lake Victoria?", "White Nile", ["Congo", "Zambezi", "Niger"], "The White Nile system starts at Lake Victoria’s outlet, where the river is initially called the Victoria Nile."),
     F("Which British explorer named it in 1858?", "John Hanning Speke", ["David Livingstone", "Henry Stanley", "Richard Burton"], "In 1858, British explorer John Hanning Speke gave Lake Victoria its English name in honor of Queen Victoria."),
     F("Which big invasive fish changed the lake?", "Nile perch", ["tilapia", "catfish", "carp"], "The invasive Nile perch changed Lake Victoria’s ecosystem after it was introduced there."),
-    F("Which Ugandan town marks the Nile's source?", "Jinja", ["Kampala", "Entebbe", "Gulu"], "The source is at Jinja."),
+    F("Which Ugandan town marks the Nile's source?", "Jinja", ["Kampala", "Entebbe", "Gulu"], "The Nile leaves Lake Victoria at Jinja in Uganda."),
   ]),
   T('highest-capitals', 'Highest Capital Cities', [
     F("Which is the highest official national capital?", "Quito", ["Bogotá", "Lima", "Mexico City"], "Quito is the highest official capital."),

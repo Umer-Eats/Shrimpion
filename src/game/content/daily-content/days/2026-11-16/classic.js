@@ -12,7 +12,7 @@ export default [
   T('sagrada-familia', 'Sagrada Família', [
     F("In which city is the Sagrada Família?", "Barcelona", ["Madrid", "Seville", "Valencia"], "The Sagrada Família is in Barcelona."),
     F("Which architect designed the Sagrada Família?", "Antoni Gaudí", ["Le Corbusier", "Frank Gehry", "Santiago Calatrava"], "Antoni Gaudí designed the Sagrada Família."),
-    F("In which year did construction begin?", "1882", ["1782", "1922", "1962"], "Construction began in 1882."),
+    F("In which year did construction begin?", "1882", ["1782", "1922", "1962"], "Construction of the Sagrada Família in Barcelona began in 1882."),
     F("What did Gaudí joke his client, God, was?", "not in a hurry", ["very patient", "always late", "rich"], "Sagrada Família said his client, God, was not in a hurry."),
     F("What inspired many of Gaudí's shapes?", "nature", ["machines", "cars", "math tables"], "Many of his shapes were inspired by nature."),
     F("Which tower, finished in 2021, is topped by a glowing star?", "Tower of the Virgin Mary", ["Tower of Jesus", "Tower of Luke", "Tower of John"], "The Tower of the Virgin Mary was finished in 2021."),
@@ -51,7 +51,7 @@ export default [
   ]),
   T('board-games', 'Board Games', [
     F("Which board game has properties like Boardwalk?", "Monopoly", ["Clue", "Risk", "Sorry!"], "Monopoly has properties like Boardwalk."),
-    F("How much do you collect for passing GO in US Monopoly?", "$200", ["$100", "$500", "$50"], "Passing GO pays you $200."),
+    F("How much do you collect for passing GO in US Monopoly?", "$200", ["$100", "$500", "$50"], "In US Monopoly, passing GO pays you $200."),
     F("Which ancient game is played on a board of 19 by 19 lines?", "Go", ["chess", "checkers", "backgammon"], "Go played on a board of 19 by 19 lines."),
     F("Which murder mystery game asks who, where and with what?", "Clue", ["Risk", "Monopoly", "Trivial Pursuit"], "Clue asks who, where and with what."),
     F("Which ancient Egyptian board game was played by pharaohs?", "Senet", ["Mancala", "Ludo", "Go"], "Pharaohs played Senet."),

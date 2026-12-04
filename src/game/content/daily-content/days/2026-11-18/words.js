@@ -3,10 +3,10 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('turkish-words', 'Words from Turkish', [
     F("Which drink's name came to English through Turkish kahve?", "coffee", ["cocoa", "tea", "sherbet"], "English got coffee from Turkish kahve."),
-    F("Which spring flower's name comes from Turkish for turban?", "tulip", ["lily", "iris", "rose"], "The tulip looks like a turban."),
+    F("Which spring flower's name comes from Turkish for turban?", "tulip", ["lily", "iris", "rose"], "The tulip got its name from the Turkish word for turban."),
     F("Which fermented milk food has a Turkish name?", "yogurt", ["kefir", "curd", "skyr"], "Even the word yogurt is Turkish."),
-    F("Which word for a small newsstand booth is Turkish?", "kiosk", ["booth", "kiosque", "stand"], "A garden pavilion gave us kiosk."),
-    F("Which Turkish dish of spit-roasted meat is popular worldwide?", "döner kebab", ["moussaka", "falafel", "paella"], "A rotating spit cooks döner kebab."),
+    F("Which word for a small newsstand booth is Turkish?", "kiosk", ["booth", "kiosque", "stand"], "A Turkish garden pavilion gave English the word kiosk."),
+    F("Which Turkish dish of spit-roasted meat is popular worldwide?", "döner kebab", ["moussaka", "falafel", "paella"], "A rotating spit cooks the Turkish dish döner kebab."),
     F("Which word for a long sofa came from Turkish?", "divan", ["settee", "couch", "futon"], "A council room's seat gave us divan."),
   ]),
   T('irony', 'Irony', [
@@ -28,9 +28,9 @@ export default [
   T('norman-english', 'The Norman Conquest and English', [
     F("Which language did the Norman rulers speak?", "Norman French", ["Latin", "Old Norse", "Breton"], "After the Norman Conquest, England’s Norman rulers spoke Norman French."),
     F("Which English word for the meat of a cow came from French?", "beef", ["cow", "ox", "calf"], "The farm animal stayed English, but beef is French."),
-    F("Which French-derived word names the meat of a pig?", "pork", ["swine", "hog", "boar"], "French gave us pork."),
+    F("Which French-derived word names the meat of a pig?", "pork", ["swine", "hog", "boar"], "After the Norman Conquest, French gave English the word pork."),
     F("Which Norman survey of England was finished in 1086?", "Domesday Book", ["Magna Carta", "Pipe Roll", "Anglo-Saxon Chronicle"], "The Domesday Book, a Norman survey of landholding in England, was completed in 1086."),
-    F("Which language did English law courts use for centuries after?", "Law French", ["Old English", "Latin only", "Welsh"], "Courts used Law French."),
+    F("Which language did English law courts use for centuries after?", "Law French", ["Old English", "Latin only", "Welsh"], "After the Norman Conquest, English courts used Law French for centuries."),
     F("Which pair shows English versus French origin?", "ask and inquire", ["sun and moon", "run and walk", "red and blue"], "The pair ask and inquire shows the split."),
   ]),
   T('reduplication', 'Reduplication', [
@@ -38,23 +38,23 @@ export default [
     F("Which word means a messy jumble, like hodge-podge?", "mishmash", ["fiddle", "riddle", "bungle"], "The word mishmash means a messy jumble, like hodge-podge."),
     F("Which word means to dither indecisively?", "shilly-shally", ["hurry-scurry", "hocus-pocus", "tip-top"], "The word shilly-shally means to dither indecisively."),
     F("Which rule makes us say tick-tock, not tock-tick?", "vowel order", ["spelling", "rhythm", "length"], "A vowel order rule puts i before o."),
-    F("Which Malay language uses reduplication for plurals?", "Indonesian", ["Thai", "Japanese", "Hindi"], "In Indonesian, orang-orang means people."),
-    F("Which reduplicated word names a magician's nonsense?", "hocus-pocus", ["hanky-panky", "helter-skelter", "hurly-burly"], "A magician says hocus-pocus."),
+    F("Which Malay language uses reduplication for plurals?", "Indonesian", ["Thai", "Japanese", "Hindi"], "In Indonesian, reduplication makes plurals: orang-orang means people."),
+    F("Which reduplicated word names a magician's nonsense?", "hocus-pocus", ["hanky-panky", "helter-skelter", "hurly-burly"], "A magician’s nonsense word hocus-pocus is a reduplication."),
   ]),
   T('hawaiian', 'Hawaiian', [
     F("How many letters are in the Hawaiian alphabet?", "13", ["8", "21", "26"], "The Hawaiian alphabet has 13 letters."),
     F("What does the Hawaiian word wiki mean?", "quick", ["know", "page", "help"], "Wiki means quick in Hawaiian."),
     F("Which Hawaiian word means both hello and love?", "aloha", ["mahalo", "ohana", "lanai"], "An aloha means both hello and love."),
-    F("Which Hawaiian word means thank you?", "mahalo", ["aloha", "pono", "keiki"], "To say thanks, use mahalo."),
+    F("Which Hawaiian word means thank you?", "mahalo", ["aloha", "pono", "keiki"], "To say thanks in Hawaiian, use mahalo."),
     F("Which Hawaiian word means family?", "ohana", ["kai", "lei", "hale"], "Family is ohana, as in Lilo & Stitch."),
     F("Which mark shows a glottal stop in Hawaiian?", "ʻokina", ["kahakō", "umlaut", "tilde"], "The ʻokina marks a glottal stop."),
   ]),
   T('cooking-terms', 'Cooking Terms', [
     F("What does al dente mean for pasta?", "firm to the bite", ["very soft", "overcooked", "cold"], "Pasta al dente is firm to the bite."),
     F("What is briefly boiling then chilling vegetables called?", "blanching", ["braising", "basting", "brining"], "Briefly boiling vegetables and then chilling them in ice water is a cooking technique called blanching."),
-    F("Which French term means everything in its place?", "mise en place", ["à la carte", "sous vide", "bon appétit"], "Chefs prep with mise en place."),
-    F("What is cooking food sealed in a bag in warm water?", "sous vide", ["en papillote", "flambé", "confit"], "The bag method is sous vide."),
-    F("What is setting alcohol alight in a pan called?", "flambé", ["sauté", "julienne", "glaze"], "Lighting the pan is flambé."),
-    F("What are thin matchstick-cut vegetables called?", "julienne", ["brunoise", "chiffonade", "dice"], "Matchsticks are julienne."),
+    F("Which French term means everything in its place?", "mise en place", ["à la carte", "sous vide", "bon appétit"], "In cooking, chefs prep with mise en place."),
+    F("What is cooking food sealed in a bag in warm water?", "sous vide", ["en papillote", "flambé", "confit"], "Cooking food sealed in a bag in warm water is sous vide."),
+    F("What is setting alcohol alight in a pan called?", "flambé", ["sauté", "julienne", "glaze"], "Setting alcohol alight in a pan is flambé."),
+    F("What are thin matchstick-cut vegetables called?", "julienne", ["brunoise", "chiffonade", "dice"], "In cooking, matchstick-cut vegetables are julienne."),
   ]),
 ];

@@ -31,7 +31,7 @@ export default [
     F("In which Olympics did BMX racing debut?", "Beijing 2008", ["Sydney 2000", "London 2012", "Tokyo 2020"], "BMX debuted at Beijing 2008."),
     F("Which BMX event debuted at Tokyo 2020?", "freestyle", ["racing", "slalom", "downhill"], "BMX freestyle debuted as an Olympic event at Tokyo 2020."),
     F("What is a no-hands BMX trick called?", "no-hander", ["tailwhip", "barspin", "manual"], "A no-hands BMX trick is called a no-hander."),
-    F("Which BMX legend is called the Miracle Boy?", "Dave Mirra", ["Mat Hoffman", "Tony Hawk", "Ryan Nyquist"], "Dave Mirra was the Miracle Boy."),
+    F("Which BMX legend is called the Miracle Boy?", "Dave Mirra", ["Mat Hoffman", "Tony Hawk", "Ryan Nyquist"], "BMX legend Dave Mirra was nicknamed the Miracle Boy."),
   ]),
   T('stenmark', 'Ingemar Stenmark', [
     F("Which country was Ingemar Stenmark from?", "Sweden", ["Norway", "Austria", "Switzerland"], "Ingemar Stenmark was from Sweden."),
@@ -42,9 +42,9 @@ export default [
     F("Who finally broke Stenmark's record in 2023?", "Mikaela Shiffrin", ["Lindsey Vonn", "Marcel Hirscher", "Hermann Maier"], "In 2023, Mikaela Shiffrin broke Ingemar Stenmark’s record of 86 Alpine Ski World Cup race wins."),
   ]),
   T('marathon-origins', "The Marathon's Origins", [
-    F("Which messenger legend inspired the marathon?", "Pheidippides", ["Achilles", "Leonidas", "Hermes"], "The legend is of Pheidippides."),
+    F("Which messenger legend inspired the marathon?", "Pheidippides", ["Achilles", "Leonidas", "Hermes"], "The marathon was inspired by the legend of the messenger Pheidippides."),
     F("Which battle victory did he announce?", "Marathon", ["Thermopylae", "Salamis", "Troy"], "In the legend, Pheidippides announced the Greek victory at Marathon."),
-    F("Which city did he run to?", "Athens", ["Sparta", "Corinth", "Delphi"], "Pheidippides ran to Athens."),
+    F("Which city did he run to?", "Athens", ["Sparta", "Corinth", "Delphi"], "In the marathon legend, the messenger ran from Marathon to Athens."),
     F("Who won the first Olympic marathon in 1896?", "Spyridon Louis", ["Abebe Bikila", "Emil Zátopek", "Paavo Nurmi"], "Greek runner Spyridon Louis won the first modern Olympic marathon in 1896."),
     F("Why is the marathon 26.2 miles?", "the 1908 London route", ["the Greek road", "a king's rule", "a mistake"], "The modern marathon distance of 26.2 miles was based on the 1908 London route from Windsor Castle to White City Stadium."),
     F("Where did the 1908 marathon finish?", "the royal box", ["Big Ben", "Buckingham Palace", "Tower Bridge"], "The 1908 London Olympic marathon ended at the royal box in White City Stadium."),
@@ -55,6 +55,6 @@ export default [
     F("What does cochonnet mean?", "piglet", ["little ball", "cherry", "stone"], "Cochonnet means piglet."),
     F("What does petanque mean in Provençal?", "feet together", ["throw far", "iron ball", "village game"], "Petanque means feet together."),
     F("Which town claims to have invented petanque?", "La Ciotat", ["Marseille", "Nice", "Lyon"], "The French town of La Ciotat is widely credited as the birthplace of modern pétanque."),
-    F("What are petanque balls made of?", "steel", ["wood", "rubber", "stone"], "The balls are steel."),
+    F("What are petanque balls made of?", "steel", ["wood", "rubber", "stone"], "Petanque balls are made of steel."),
   ]),
 ];

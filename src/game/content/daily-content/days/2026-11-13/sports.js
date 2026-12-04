@@ -4,7 +4,7 @@ export default [
   T('copa-america', 'The Copa América', [
     F("Which continent's football championship is the Copa América?", "South America", ["Europe", "Africa", "Asia"], "The Copa América is South America's football championship."),
     F("When was the first Copa América held?", "1916", ["1930", "1950", "1966"], "The first Copa América was held in 1916."),
-    F("Which country has won the most Copa Américas?", "Argentina", ["Brazil", "Uruguay", "Chile"], "Argentina has won the most titles."),
+    F("Which country has won the most Copa Américas?", "Argentina", ["Brazil", "Uruguay", "Chile"], "Argentina has won the most Copa América titles."),
     F("Which star finally won his first Copa with Argentina in 2021?", "Lionel Messi", ["Diego Maradona", "Sergio Agüero", "Ángel Di María"], "Lionel Messi won his first Copa América with Argentina in 2021."),
     F("Which famous stadium hosted the 2021 final?", "Maracanã", ["Monumental", "Centenario", "Azteca"], "The 2021 final was at the Maracanã."),
     F("Which country hosted the 2024 Copa América?", "USA", ["Brazil", "Mexico", "Argentina"], "The 2024 edition was held in the USA."),
@@ -20,10 +20,10 @@ export default [
   T('iditarod', 'The Iditarod', [
     F("What kind of race is the Iditarod?", "sled dog race", ["car race", "horse race", "ski race"], "The Iditarod is a sled dog race."),
     F("In which US state is the Iditarod?", "Alaska", ["Montana", "Maine", "Minnesota"], "The Iditarod is in Alaska."),
-    F("Which town is the finish line?", "Nome", ["Anchorage", "Fairbanks", "Juneau"], "The race finishes in Nome."),
+    F("Which town is the finish line?", "Nome", ["Anchorage", "Fairbanks", "Juneau"], "The Iditarod sled dog race finishes in Nome, Alaska."),
     F("Which 1925 serum run inspired the race?", "diphtheria", ["measles", "flu", "polio"], "The 1925 run carrying diphtheria serum to Nome helped inspire the Iditarod sled-dog race."),
     F("Which famous dog led the last leg of the 1925 run?", "Balto", ["Togo", "Laika", "Rin Tin Tin"], "Balto led the final dog-sled leg of the 1925 serum run to Nome, Alaska."),
-    F("What is the sled driver called?", "musher", ["jockey", "skipper", "rider"], "The driver is called a musher."),
+    F("What is the sled driver called?", "musher", ["jockey", "skipper", "rider"], "In the Iditarod, the sled driver is called a musher."),
   ]),
   T('speed-skating', 'Speed Skating', [
     F("Which season's Olympics include speed skating?", "Winter Olympics", ["Summer Olympics", "Youth Games", "Paralympics only"], "Speed skating is in the Winter Olympics."),
@@ -54,7 +54,7 @@ export default [
     F("Can netball players run with the ball?", "not allowed", ["yes", "only defenders", "for 3 steps"], "Running with the ball is not allowed."),
     F("Which sport was netball adapted from?", "basketball", ["volleyball", "handball", "korfball"], "Netball was adapted from basketball."),
     F("Does a netball hoop have a backboard?", "no backboard", ["yes", "only indoors", "a glass one"], "A netball hoop has no backboard."),
-    F("Which two positions can score goals?", "GS and GA", ["WA and WD", "C and GD", "GK and GD"], "Only GS and GA can score."),
-    F("Which country has won the most Netball World Cups?", "Australia", ["New Zealand", "England", "Jamaica"], "Australia has won the most."),
+    F("Which two positions can score goals?", "GS and GA", ["WA and WD", "C and GD", "GK and GD"], "In netball, only GS and GA can score goals."),
+    F("Which country has won the most Netball World Cups?", "Australia", ["New Zealand", "England", "Jamaica"], "Australia has won the most Netball World Cups."),
   ]),
 ];

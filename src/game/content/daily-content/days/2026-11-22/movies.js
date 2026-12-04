@@ -4,8 +4,8 @@ export default [
   T('pulp-fiction', 'Pulp Fiction', [
     F("Who directed Pulp Fiction?", "Quentin Tarantino", ["Martin Scorsese", "Robert Rodriguez", "Guy Ritchie"], "Quentin Tarantino directed Pulp Fiction."),
     F("Which Pulp Fiction actor dances a twist with Uma Thurman?", "John Travolta", ["Samuel L. Jackson", "Bruce Willis", "Tim Roth"], "In Pulp Fiction, John Travolta dances the twist with Uma Thurman during a contest."),
-    F("What do the French call a Quarter Pounder with Cheese, per Vincent?", "Royale with Cheese", ["Le Big Mac", "Le Burger", "Grand Fromage"], "In Paris it's a Royale with Cheese."),
-    F("Which Bible verse does Jules recite?", "Ezekiel 25:17", ["John 3:16", "Psalm 23", "Genesis 1:1"], "Jules quotes Ezekiel 25:17."),
+    F("What do the French call a Quarter Pounder with Cheese, per Vincent?", "Royale with Cheese", ["Le Big Mac", "Le Burger", "Grand Fromage"], "In Pulp Fiction, Vincent says that in Paris a Quarter Pounder with Cheese is called a Royale with Cheese."),
+    F("Which Bible verse does Jules recite?", "Ezekiel 25:17", ["John 3:16", "Psalm 23", "Genesis 1:1"], "In Pulp Fiction, Jules recites a version of Ezekiel 25:17 before shooting."),
     F("Which festival prize did Pulp Fiction win in 1994?", "Palme d'Or", ["Golden Lion", "Golden Bear", "Oscar for Best Picture"], "In 1994, Pulp Fiction won the Palme d'Or."),
     F("How is the story told?", "out of order", ["backwards only", "in real time", "as a musical"], "Pulp Fiction tells its story out of order."),
   ]),
@@ -13,7 +13,7 @@ export default [
     F("Which country was director Satoshi Kon from?", "Japan", ["Korea", "China", "Taiwan"], "Satoshi Kon was from Japan."),
     F("Which Kon film follows a pop idol turned actress?", "Perfect Blue", ["Paprika", "Tokyo Godfathers", "Millennium Actress"], "Perfect Blue follows a pop idol."),
     F("Which Kon film is about a dream-entering device?", "Paprika", ["Perfect Blue", "Akira", "Ghost in the Shell"], "Satoshi Kon’s film Paprika revolves around a device that lets people enter dreams."),
-    F("Which Kon film follows three homeless people finding a baby?", "Tokyo Godfathers", ["Paprika", "Millennium Actress", "Paranoia Agent"], "Tokyo Godfathers finds a baby."),
+    F("Which Kon film follows three homeless people finding a baby?", "Tokyo Godfathers", ["Paprika", "Millennium Actress", "Paranoia Agent"], "Satoshi Kon’s Tokyo Godfathers follows three homeless people who find an abandoned baby."),
     F("Which Christopher Nolan film is often compared to Paprika?", "Inception", ["Memento", "Tenet", "Interstellar"], "Christopher Nolan’s Inception is often compared with Satoshi Kon’s animated film Paprika because both explore dreams."),
     F("Which Darren Aronofsky film echoes Perfect Blue?", "Black Swan", ["Requiem for a Dream", "The Whale", "Mother!"], "Darren Aronofsky’s Black Swan is often compared with Satoshi Kon’s Perfect Blue for its depiction of a performer losing her sense of reality."),
   ]),
@@ -31,7 +31,7 @@ export default [
     F("What institution are they trying to save?", "an orphanage", ["a church", "a school", "a hospital"], "The Blues Brothers try to save an orphanage."),
     F("Which TV show did the Blues Brothers start on?", "Saturday Night Live", ["The Tonight Show", "Laugh-In", "SCTV"], "The Blues Brothers began on Saturday Night Live."),
     F("Which soul queen sings Think in the film?", "Aretha Franklin", ["Tina Turner", "Diana Ross", "Gladys Knight"], "Aretha Franklin sings Think."),
-    F("Which city's streets host the big car chase?", "Chicago", ["Detroit", "New York", "Memphis"], "The chase tears through Chicago."),
+    F("Which city's streets host the big car chase?", "Chicago", ["Detroit", "New York", "Memphis"], "The Blues Brothers’ big car chase tears through the streets of Chicago."),
   ]),
   T('dumbo', 'Dumbo', [
     F("What makes Dumbo different from other elephants?", "huge ears", ["a long trunk", "pink skin", "no tusks"], "Dumbo has huge ears."),

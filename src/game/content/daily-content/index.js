@@ -10,6 +10,7 @@ import { teaSchedule, TEA_STATIC_IDS } from './tea/index.js';
 import { mathSchedule, MATH_STATIC_IDS } from './math/index.js';
 import { scienceSchedule, SCIENCE_STATIC_IDS } from './science/index.js';
 import { literatureSchedule, LITERATURE_STATIC_IDS } from './literature/index.js';
+import { artSchedule, ART_STATIC_IDS } from './art/index.js';
 import { DAYS } from './days/index.js';
 
 // Append new dates with fresh topics. Published packs are used to rebuild Archive reviews.
@@ -38,8 +39,11 @@ const MATH = mathSchedule(...rotating('math', MATH_STATIC_IDS));
 const SCIENCE = scienceSchedule(...rotating('science', SCIENCE_STATIC_IDS));
 const LITERATURE = literatureSchedule(...rotating('literature', LITERATURE_STATIC_IDS));
 
+// Art joined on December 5, 2026; every scheduled date gets a rotation so Archive and Unlimited work.
+const ART = artSchedule(...rotating('art', ART_STATIC_IDS));
+
 const legacyPacks = (date) => ({
-  ...LEGACY_CONTENT[date], tea: TEA[date], math: MATH[date], science: SCIENCE[date], literature: LITERATURE[date],
+  ...LEGACY_CONTENT[date], tea: TEA[date], math: MATH[date], science: SCIENCE[date], literature: LITERATURE[date], art: ART[date],
 });
 
 // Saved runs store their topic IDs. Keep replaced packs resolvable for those runs.

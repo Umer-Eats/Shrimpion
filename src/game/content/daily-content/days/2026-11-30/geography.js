@@ -2,9 +2,9 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('geysers', 'Geysers', [
-    F("Which Icelandic geyser gave all geysers their name?", "Geysir", ["Strokkur", "Hekla", "Katla"], "All are named after Geysir."),
-    F("Which national park has the most geysers?", "Yellowstone", ["Yosemite", "Zion", "Glacier"], "Yellowstone has the most."),
-    F("Which Yellowstone geyser erupts on a predictable schedule?", "Old Faithful", ["Steamboat", "Castle", "Grand"], "Old Faithful is predictable."),
+    F("Which Icelandic geyser gave all geysers their name?", "Geysir", ["Strokkur", "Hekla", "Katla"], "Geysers are named after Iceland’s Geysir."),
+    F("Which national park has the most geysers?", "Yellowstone", ["Yosemite", "Zion", "Glacier"], "Yellowstone National Park has more geysers than anywhere else."),
+    F("Which Yellowstone geyser erupts on a predictable schedule?", "Old Faithful", ["Steamboat", "Castle", "Grand"], "Yellowstone’s Old Faithful geyser erupts on a predictable schedule."),
     F("Which is the world's tallest active geyser?", "Steamboat Geyser", ["Old Faithful", "Strokkur", "Pohutu"], "Steamboat Geyser is tallest."),
     F("What heats the water in a geyser?", "magma", ["the Sun", "friction", "lightning"], "Underground magma heats water that can erupt from a geyser."),
     F("Which Russian valley holds many geysers?", "Kamchatka", ["Ural", "Volga", "Altai"], "Kamchatka's valley holds many."),
@@ -22,11 +22,11 @@ export default [
     F("Which river flows through Vienna?", "Danube", ["Rhine", "Elbe", "Vltava"], "The Danube flows through Vienna."),
     F("Which palace was the Habsburg summer home?", "Schönbrunn", ["Hofburg", "Belvedere", "Versailles"], "Schönbrunn was their summer home."),
     F("Which Viennese cake is a famous chocolate torte?", "Sachertorte", ["Linzer torte", "Black Forest", "Strudel"], "The famous torte is Sachertorte."),
-    F("Which giant Ferris wheel is a Vienna landmark?", "Riesenrad", ["London Eye", "Wiener Rad", "Prater Ring"], "The Riesenrad is a landmark."),
+    F("Which giant Ferris wheel is a Vienna landmark?", "Riesenrad", ["London Eye", "Wiener Rad", "Prater Ring"], "The Riesenrad Ferris wheel is a Vienna landmark."),
     F("Which psychoanalyst lived and worked in Vienna?", "Sigmund Freud", ["Carl Jung", "Alfred Adler", "Jean Piaget"], "Psychoanalyst Sigmund Freud lived and worked in Vienna."),
   ]),
   T('hindu-kush', 'The Hindu Kush', [
-    F("Which country holds most of the Hindu Kush?", "Afghanistan", ["India", "Nepal", "Iran"], "Most lies in Afghanistan."),
+    F("Which country holds most of the Hindu Kush?", "Afghanistan", ["India", "Nepal", "Iran"], "Most of the Hindu Kush lies in Afghanistan."),
     F("Which pass in the region links Afghanistan and Pakistan?", "Khyber Pass", ["Bolan Pass", "Salang Pass", "Wakhan Pass"], "The Khyber Pass links Afghanistan and Pakistan through mountains near the eastern Hindu Kush."),
     F("Which blue gemstone is mined in the Hindu Kush?", "lapis lazuli", ["sapphire", "turquoise", "aquamarine"], "Blue lapis lazuli is mined in the Hindu Kush region."),
     F("Which giant Buddhas were destroyed there in 2001?", "Bamiyan Buddhas", ["Leshan Buddha", "Tian Tan", "Kamakura"], "The Taliban destroyed the giant Bamiyan Buddhas in Afghanistan’s Hindu Kush region in 2001."),

@@ -4,7 +4,7 @@ export default [
   T('ballon-dor', "The Ballon d'Or", [
     F("What does Ballon d'Or mean?", "Golden Ball", ["Golden Boot", "Golden Cup", "Golden Star"], "Ballon d'Or means Golden Ball."),
     F("Which magazine created the Ballon d'Or?", "France Football", ["L'Équipe", "World Soccer", "Kicker"], "France Football created the Ballon d'Or."),
-    F("Who has won the most Ballon d'Or awards?", "Lionel Messi", ["Cristiano Ronaldo", "Michel Platini", "Johan Cruyff"], "Lionel Messi has won the most."),
+    F("Who has won the most Ballon d'Or awards?", "Lionel Messi", ["Cristiano Ronaldo", "Michel Platini", "Johan Cruyff"], "Lionel Messi has won the most Ballon d’Or awards."),
     F("Who won the first Ballon d'Or in 1956?", "Stanley Matthews", ["Alfredo Di Stéfano", "Pelé", "Lev Yashin"], "Stanley Matthews won the first in 1956."),
     F("Which goalkeeper is the only keeper to win it?", "Lev Yashin", ["Gianluigi Buffon", "Manuel Neuer", "Oliver Kahn"], "Lev Yashin is the only keeper."),
     F("In which year was the women's Ballon d'Or first awarded?", "2018", ["1998", "2008", "2022"], "The first women’s Ballon d’Or was awarded in 2018."),
@@ -51,10 +51,10 @@ export default [
   ]),
   T('korfball', 'Korfball', [
     F("Which country invented korfball?", "Netherlands", ["Belgium", "Germany", "Denmark"], "Korfball was invented in the Netherlands."),
-    F("What is special about korfball teams?", "mixed men and women", ["only women", "only men", "only children"], "Teams are mixed men and women."),
+    F("What is special about korfball teams?", "mixed men and women", ["only women", "only men", "only children"], "Korfball teams are mixed men and women."),
     F("What does korf mean in Dutch?", "basket", ["ball", "net", "pole"], "Korf means basket in Dutch."),
     F("What is the basket attached to?", "a tall pole", ["a wall", "a backboard", "a tree"], "The basket sits on a tall pole."),
-    F("Can you run while holding the ball in korfball?", "no", ["yes", "only defenders", "only in finals"], "Like netball, the answer is no."),
+    F("Can you run while holding the ball in korfball?", "no", ["yes", "only defenders", "only in finals"], "Like netball, korfball forbids running with the ball, so the answer is no."),
     F("Which teacher invented korfball in 1902?", "Nico Broekhuysen", ["James Naismith", "William Morgan", "Pierre de Coubertin"], "Nico Broekhuysen invented korfball in 1902."),
   ]),
 ];

@@ -21,7 +21,7 @@ export default [
     F("Which country hosts the Monte Carlo Rally's finish?", "Monaco", ["France", "Italy", "Switzerland"], "The Monte Carlo Rally finishes in Monaco."),
     F("In which year was the first Monte Carlo Rally?", "1911", ["1891", "1951", "1971"], "The Monte Carlo Rally began in 1911."),
     F("Which famous mountain pass is a rally highlight?", "Col de Turini", ["Stelvio", "Gotthard", "Mont Cenis"], "The Col de Turini is a highlight."),
-    F("What makes this rally tricky for tires?", "ice and snow", ["sand", "mud only", "water"], "Drivers face ice and snow."),
+    F("What makes this rally tricky for tires?", "ice and snow", ["sand", "mud only", "water"], "Drivers in the Monte Carlo Rally must pick tires for ice and snow on Alpine roads."),
     F("Which championship does the rally open each year?", "World Rally Championship", ["Formula One", "Le Mans", "Dakar"], "The Monte Carlo Rally opens the World Rally Championship."),
     F("Which French driver won the rally nine times?", "Sébastien Ogier", ["Sébastien Loeb", "Carlos Sainz", "Colin McRae"], "Sébastien Ogier won nine times."),
   ]),
@@ -31,7 +31,7 @@ export default [
     F("Which reflex slows the heart when the face hits cold water?", "mammalian dive reflex", ["knee reflex", "gag reflex", "startle reflex"], "The mammalian dive reflex slows the heart."),
     F("Which Austrian holds the no-limits freediving record?", "Herbert Nitsch", ["Jacques Mayol", "Enzo Maiorca", "William Trubridge"], "Austrian freediver Herbert Nitsch is known for his record-setting dives in the no-limits discipline."),
     F("Which French diver inspired The Big Blue?", "Jacques Mayol", ["Jacques Cousteau", "Philippe Croizon", "Guillaume Néry"], "Jacques Mayol inspired The Big Blue."),
-    F("Which deep blue hole in the Bahamas hosts freediving contests?", "Dean's Blue Hole", ["Great Blue Hole", "Dragon Hole", "Blue Grotto"], "Contests use Dean's Blue Hole."),
+    F("Which deep blue hole in the Bahamas hosts freediving contests?", "Dean's Blue Hole", ["Great Blue Hole", "Dragon Hole", "Blue Grotto"], "Freediving contests such as Vertical Blue are held at Dean's Blue Hole in the Bahamas."),
   ]),
   T('kipchoge', 'Eliud Kipchoge', [
     F("Which country is Eliud Kipchoge from?", "Kenya", ["Ethiopia", "Uganda", "Tanzania"], "Eliud Kipchoge is from Kenya."),
@@ -51,7 +51,7 @@ export default [
   ]),
   T('bossaball', 'Bossaball', [
     F("Which country invented bossaball?", "Belgium", ["Brazil", "Spain", "Netherlands"], "Bossaball was invented in Belgium."),
-    F("What is the court made of?", "inflatables", ["sand", "grass", "wood"], "The court is built from inflatables."),
+    F("What is the court made of?", "inflatables", ["sand", "grass", "wood"], "A bossaball court is built from inflatables, with a trampoline on each side."),
     F("Which sports does bossaball mix?", "volleyball and football", ["golf and tennis", "rugby and baseball", "chess and boxing"], "Bossaball mixes volleyball and football."),
     F("Which Brazilian music style gives bossaball part of its name?", "bossa nova", ["samba", "forró", "axé"], "Bossaball’s name nods to bossa nova."),
     F("Who is called the samba referee in bossaball?", "the DJ", ["the coach", "the captain", "the umpire"], "The samba referee is the DJ with music."),

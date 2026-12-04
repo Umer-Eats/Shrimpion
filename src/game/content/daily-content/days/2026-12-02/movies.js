@@ -31,7 +31,7 @@ export default [
     F("Who played Edward Cullen?", "Robert Pattinson", ["Taylor Lautner", "Zac Efron", "Ian Somerhalder"], "Robert Pattinson played Edward Cullen."),
     F("Which rainy Washington town is Twilight set in?", "Forks", ["Seattle", "Tacoma", "Olympia"], "Twilight is set in Forks."),
     F("What does Edward's skin do in sunlight?", "sparkle", ["burn", "melt", "glow red"], "Edward's skin starts to sparkle."),
-    F("What creature is Jacob Black?", "werewolf", ["vampire", "ghost", "witch"], "Jacob is a werewolf."),
+    F("What creature is Jacob Black?", "werewolf", ["vampire", "ghost", "witch"], "In Twilight, Jacob Black is a werewolf."),
   ]),
   T('polar-express', 'The Polar Express', [
     F("Who wrote the book The Polar Express?", "Chris Van Allsburg", ["Dr. Seuss", "Maurice Sendak", "Roald Dahl"], "Chris Van Allsburg wrote the book The Polar Express."),

@@ -5,8 +5,8 @@ export default [
   ...lib('tea', 'fuzhuan'),
   T('chrysanthemum-tea', 'Chrysanthemum Tea', [
     F("What is chrysanthemum tea made from?", "dried flowers", ["roots", "seeds", "bark"], "Chrysanthemum tea is made from dried flowers."),
-    F("Which country drinks the most chrysanthemum tea?", "China", ["France", "Mexico", "Kenya"], "China drinks the most."),
-    F("Which sweetener is often added to chrysanthemum tea?", "rock sugar", ["honey only", "maple syrup", "salt"], "People often add rock sugar."),
+    F("Which country drinks the most chrysanthemum tea?", "China", ["France", "Mexico", "Kenya"], "China drinks the most chrysanthemum tea."),
+    F("Which sweetener is often added to chrysanthemum tea?", "rock sugar", ["honey only", "maple syrup", "salt"], "People often add rock sugar to chrysanthemum tea."),
     F("Which fruit is often paired with chrysanthemum in tea?", "goji berries", ["bananas", "grapes", "apples"], "Chrysanthemum Tea is often paired with goji berries."),
     F("Which flower is Japan's imperial symbol?", "chrysanthemum", ["cherry blossom", "lotus", "plum"], "Japan's imperial seal is a chrysanthemum."),
     F("Which Chinese city's chrysanthemums are most prized?", "Hangzhou", ["Beijing", "Harbin", "Lhasa"], "Hangzhou's chrysanthemums are prized."),
@@ -22,7 +22,7 @@ export default [
   T('james-taylor', 'James Taylor of Loolecondera', [
     F("Which country did James Taylor start tea growing in?", "Sri Lanka", ["India", "Kenya", "China"], "James Taylor of Loolecondera started tea growing in Sri Lanka."),
     F("What was Sri Lanka called in Taylor's day?", "Ceylon", ["Siam", "Burma", "Formosa"], "James Taylor was then called Ceylon."),
-    F("Which crop did tea replace in Ceylon?", "coffee", ["rice", "cotton", "rubber"], "Tea replaced coffee after a blight."),
+    F("Which crop did tea replace in Ceylon?", "coffee", ["rice", "cotton", "rubber"], "In Ceylon, James Taylor’s tea replaced coffee after a leaf blight wiped out the island’s plantations."),
     F("What disease destroyed Ceylon's coffee?", "coffee rust", ["blight", "mildew", "locusts"], "The fungal disease coffee rust devastated Ceylon’s coffee plantations, encouraging a shift to tea."),
     F("Which country was James Taylor from?", "Scotland", ["England", "Ireland", "Wales"], "James Taylor was from Scotland."),
     F("In which year did Taylor plant his first tea field?", "1867", ["1767", "1907", "1947"], "James Taylor planted his first field in 1867."),
@@ -39,7 +39,7 @@ export default [
     F("What is a chashaku used for?", "scooping matcha", ["stirring", "pouring", "cutting"], "A chashaku is for scooping matcha."),
     F("What is a chashaku usually made of?", "bamboo", ["metal", "plastic", "stone"], "The Chashaku Scoop is usually made of bamboo."),
     F("Which country's tea ceremony uses the chashaku?", "Japan", ["China", "India", "Turkey"], "The chashaku bamboo scoop is used in Japan’s tea ceremony."),
-    F("Which tea master is said to have carved his own chashaku?", "Sen no Rikyū", ["Lu Yu", "Eisai", "Kūkai"], "Sen no Rikyū carved his own."),
+    F("Which tea master is said to have carved his own chashaku?", "Sen no Rikyū", ["Lu Yu", "Eisai", "Kūkai"], "The tea master Sen no Rikyū is said to have carved his own chashaku scoop."),
     F("What is a poetic name given to a chashaku called?", "a mei", ["a haiku", "a kanji", "a koan"], "Each chashaku can be given a mei."),
     F("About how many scoops of matcha go into a usucha bowl?", "one and a half", ["five", "ten", "half"], "About one and a half scoops go into usucha."),
   ]),

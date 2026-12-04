@@ -39,7 +39,7 @@ export default [
     F("Which method for solving equations appears there early?", "elimination", ["calculus", "logarithms", "matrices only"], "The Nine Chapters on the Mathematical Art uses elimination, centuries before Gauss."),
     F("Which kind of numbers did it use long before Europe?", "negative numbers", ["complex numbers", "irrationals", "binary"], "The Nine Chapters on the Mathematical Art used negative numbers, red and black rods."),
     F("Who wrote a famous commentary on it in 263 AD?", "Liu Hui", ["Zu Chongzhi", "Qin Jiushao", "Yang Hui"], "Chinese mathematician Liu Hui wrote a commentary on The Nine Chapters on the Mathematical Art in 263 AD."),
-    F("What tools were used for calculating?", "counting rods", ["abacus only", "pens", "fingers only"], "Calculations used counting rods."),
+    F("What tools were used for calculating?", "counting rods", ["abacus only", "pens", "fingers only"], "Calculations in The Nine Chapters on the Mathematical Art used counting rods."),
   ]),
   T('golden-angle', 'The Golden Angle in Plants', [
     F("About how many degrees is the golden angle?", "137.5", ["90", "120", "180"], "The golden angle is about 137.5 degrees."),
@@ -52,7 +52,7 @@ export default [
   T('irrational-numbers', 'Irrational Numbers', [
     F("Which number was the first known irrational?", "√2", ["π", "3", "½"], "The first known irrational was √2."),
     F("What can't an irrational number be written as?", "a fraction", ["a decimal", "a word", "a symbol"], "Irrational Numbers can't be written as a fraction."),
-    F("Which Pythagorean is said to have drowned for revealing irrationals?", "Hippasus", ["Euclid", "Zeno", "Thales"], "Legend says Hippasus drowned."),
+    F("Which Pythagorean is said to have drowned for revealing irrationals?", "Hippasus", ["Euclid", "Zeno", "Thales"], "Legend says Hippasus drowned for revealing irrational numbers."),
     F("What do irrational decimals never do?", "repeat", ["start", "end in 1", "use 0"], "Irrational Numbers’ decimals never repeat."),
     F("Can π be written as a fraction?", "no", ["yes", "only in base 10", "sometimes"], "Since π is irrational, the answer is no."),
     F("Who proved π irrational in 1761?", "Johann Lambert", ["Leonhard Euler", "Isaac Newton", "Carl Gauss"], "Johann Lambert proved π irrational in 1761."),

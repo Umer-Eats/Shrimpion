@@ -6,8 +6,8 @@ export default [
     F("Who directed It's a Wonderful Life?", "Frank Capra", ["John Ford", "Billy Wilder", "Orson Welles"], "Frank Capra directed It's a Wonderful Life."),
     F("What is the name of George's guardian angel?", "Clarence", ["Gabriel", "Michael", "Harold"], "Clarence is George Bailey’s guardian angel in It’s a Wonderful Life."),
     F("What does an angel get when a bell rings?", "wings", ["a halo", "a harp", "a star"], "Every bell means an angel gets wings."),
-    F("What is George's hometown called?", "Bedford Falls", ["Pottersville", "Springfield", "Hill Valley"], "George lives in Bedford Falls."),
-    F("Why did the film become a TV Christmas staple?", "its copyright lapsed", ["it won Oscars", "it was banned", "it was in color"], "TV stations aired it free after its copyright lapsed."),
+    F("What is George's hometown called?", "Bedford Falls", ["Pottersville", "Springfield", "Hill Valley"], "George Bailey, hero of the film It’s a Wonderful Life, lives in Bedford Falls."),
+    F("Why did the film become a TV Christmas staple?", "its copyright lapsed", ["it won Oscars", "it was banned", "it was in color"], "TV stations aired It’s a Wonderful Life for free each Christmas after its copyright lapsed."),
   ]),
   T('greta-gerwig', 'Greta Gerwig', [
     F("Which 2023 film did Greta Gerwig direct?", "Barbie", ["Oppenheimer", "Wonka", "Wicked"], "Greta Gerwig directed Barbie, a 2023 film."),
@@ -44,17 +44,17 @@ export default [
   T('sholay', 'Sholay', [
     F("Which country made the film Sholay?", "India", ["Pakistan", "Bangladesh", "Sri Lanka"], "Sholay is from India."),
     F("In which year was Sholay released?", "1975", ["1955", "1965", "1985"], "Sholay came out in 1975."),
-    F("Which bandit is the villain of Sholay?", "Gabbar Singh", ["Mogambo", "Shakaal", "Kancha Cheena"], "The villain is Gabbar Singh."),
-    F("Which two friends are the heroes?", "Jai and Veeru", ["Ram and Shyam", "Karan and Arjun", "Amar and Akbar"], "The heroes are Jai and Veeru."),
+    F("Which bandit is the villain of Sholay?", "Gabbar Singh", ["Mogambo", "Shakaal", "Kancha Cheena"], "The villain of Sholay is Gabbar Singh."),
+    F("Which two friends are the heroes?", "Jai and Veeru", ["Ram and Shyam", "Karan and Arjun", "Amar and Akbar"], "The heroes of Sholay are Jai and Veeru."),
     F("Which Western genre is Sholay often compared to?", "curry Western", ["spaghetti Western", "space Western", "acid Western"], "Sholay is called a curry Western."),
-    F("Which superstar played Jai?", "Amitabh Bachchan", ["Shah Rukh Khan", "Dharmendra", "Rajesh Khanna"], "Amitabh Bachchan played Jai."),
+    F("Which superstar played Jai?", "Amitabh Bachchan", ["Shah Rukh Khan", "Dharmendra", "Rajesh Khanna"], "Amitabh Bachchan played Jai in Sholay."),
   ]),
   T('macguffin', 'The MacGuffin', [
     F("What is a MacGuffin in a film plot?", "a plot device", ["a twist ending", "a villain", "a flashback"], "A MacGuffin is a plot device everyone chases."),
     F("Which director made the term MacGuffin popular?", "Alfred Hitchcock", ["Steven Spielberg", "Orson Welles", "Stanley Kubrick"], "Director Alfred Hitchcock popularized MacGuffin as a term for an object or goal that drives a story."),
     F("Which glowing case in Pulp Fiction is a famous MacGuffin?", "the briefcase", ["the watch", "the car", "the gun"], "Nobody learns what is in the briefcase."),
-    F("Which statue is the MacGuffin of The Maltese Falcon?", "a falcon", ["a cat", "a horse", "an eagle"], "Everyone hunts a falcon statue."),
+    F("Which statue is the MacGuffin of The Maltese Falcon?", "a falcon", ["a cat", "a horse", "an eagle"], "In The Maltese Falcon, everyone hunts a falcon statue, the film’s MacGuffin."),
     F("What is the Ark the MacGuffin of?", "Raiders of the Lost Ark", ["The Mummy", "National Treasure", "Tomb Raider"], "The Ark drives Raiders of the Lost Ark."),
-    F("Which item is the MacGuffin in Mission: Impossible III?", "the Rabbit's Foot", ["the NOC list", "the Entity", "the chimera"], "Nobody explains the Rabbit's Foot."),
+    F("Which item is the MacGuffin in Mission: Impossible III?", "the Rabbit's Foot", ["the NOC list", "the Entity", "the chimera"], "In Mission: Impossible III, nobody explains the Rabbit's Foot."),
   ]),
 ];

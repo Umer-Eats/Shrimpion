@@ -48,7 +48,7 @@ export default [
     F("What is often eaten with Azerbaijani tea instead of sugar in it?", "jam", ["bread","cheese","olives"], "Azerbaijani tea is often accompanied by jam eaten separately rather than stirred into the drink."),
     F("What is the Azerbaijani tea house called?", "chaykhana", ["dacha", "kafe", "samovar"], "The Azerbaijani tea house is called chaykhana."),
     F("Which region of Azerbaijan grows tea?", "Lankaran", ["Baku","Ganja","Shaki"], "Azerbaijani tea is grown in the Lankaran region."),
-    F("Which sea does Lankaran lie on?", "Caspian Sea", ["Black Sea", "Aral Sea", "Red Sea"], "Lankaran lies on the Caspian Sea."),
+    F("Which sea does Lankaran lie on?", "Caspian Sea", ["Black Sea", "Aral Sea", "Red Sea"], "Lankaran, the heart of Azerbaijani tea growing, lies on the Caspian Sea."),
     F("What does serving tea mean in an Azerbaijani matchmaking visit?", "an answer", ["a greeting","goodbye","a gift"], "During traditional Azerbaijani matchmaking visits, serving sweet tea can mean yes and plain tea can mean no, giving an answer to the marriage proposal."),
   ]),
 ];

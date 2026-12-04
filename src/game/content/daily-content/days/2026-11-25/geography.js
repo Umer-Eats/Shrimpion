@@ -22,7 +22,7 @@ export default [
     F("Which extinct volcano overlooks Edinburgh?", "Arthur's Seat", ["Ben Nevis", "Castle Rock", "Calton Hill"], "Arthur's Seat is an extinct volcano that overlooks Edinburgh."),
     F("Which giant arts festival is in Edinburgh each August?", "the Fringe", ["Glastonbury", "Hay Festival", "Proms"], "Each August brings the Fringe."),
     F("Which street links the castle to Holyrood?", "Royal Mile", ["Princes Street", "High Road", "Grand Way"], "Edinburgh’s Royal Mile runs from Edinburgh Castle to the Palace of Holyroodhouse."),
-    F("Which loyal dog has a statue in Edinburgh?", "Greyfriars Bobby", ["Lassie", "Hachiko", "Balto"], "Greyfriars Bobby has a statue."),
+    F("Which loyal dog has a statue in Edinburgh?", "Greyfriars Bobby", ["Lassie", "Hachiko", "Balto"], "Greyfriars Bobby, Edinburgh’s loyal dog, has a statue in the city."),
     F("What is Edinburgh's nickname?", "Auld Reekie", ["Granite City", "Dear Green Place", "Big Smoke"], "Edinburgh’s nickname is Auld Reekie."),
   ]),
   T('denali', 'Denali', [
@@ -37,7 +37,7 @@ export default [
     F("What does Tierra del Fuego mean?", "Land of Fire", ["Land of Ice", "Land of Wind", "Land of Gold"], "Tierra del Fuego means Land of Fire."),
     F("Which two countries share Tierra del Fuego?", "Argentina and Chile", ["Chile and Peru", "Argentina and Uruguay", "Brazil and Chile"], "Argentina and Chile share the main island of Tierra del Fuego."),
     F("Which explorer named it after seeing campfires?", "Magellan", ["Columbus", "Drake", "Cook"], "Ferdinand Magellan’s expedition gave Tierra del Fuego its name after seeing fires onshore."),
-    F("Which city claims to be the world's southernmost?", "Ushuaia", ["Punta Arenas", "Río Grande", "Puerto Williams"], "Ushuaia claims the title."),
+    F("Which city claims to be the world's southernmost?", "Ushuaia", ["Punta Arenas", "Río Grande", "Puerto Williams"], "Ushuaia in Tierra del Fuego claims to be the world’s southernmost city."),
     F("Which famous cape lies south of Tierra del Fuego?", "Cape Horn", ["Cape Town", "Cape Cod", "Cape Verde"], "Cape Horn lies to the south."),
     F("Which channel did Darwin's ship sail through?", "Beagle Channel", ["Drake Passage", "Panama Canal", "Strait of Hormuz"], "Darwin sailed the Beagle Channel."),
   ]),

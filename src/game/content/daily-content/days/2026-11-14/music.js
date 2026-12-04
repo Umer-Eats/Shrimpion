@@ -15,7 +15,7 @@ export default [
     F("Where did the band's name come from?", "a book by Aldous Huxley", ["a song", "a street", "a movie"], "The Doors came from a book by Aldous Huxley."),
     F("What did The Doors lack that most rock bands had?", "bass player", ["drummer", "singer", "guitarist"], "The Doors had no bass player."),
     F("In which Paris cemetery is Jim Morrison buried?", "Père Lachaise", ["Montmartre", "Montparnasse", "Passy"], "Morrison is buried in Père Lachaise."),
-    F("At what age did Jim Morrison die?", "27", ["21", "33", "40"], "Morrison died at 27."),
+    F("At what age did Jim Morrison die?", "27", ["21", "33", "40"], "Jim Morrison of The Doors died at 27."),
   ]),
   T('pipe-organ', 'The Pipe Organ', [
     F("Where are pipe organs most often found?", "churches", ["schools", "stadiums", "trains"], "Pipe organs are most often found in churches."),
@@ -53,7 +53,7 @@ export default [
     F("Which Swedish streaming service launched in 2008?", "Spotify", ["Apple Music", "Tidal", "Deezer"], "Spotify launched in Sweden in 2008."),
     F("Which file-sharing service shook the music industry in 1999?", "Napster", ["LimeWire", "Kazaa", "eMule"], "Napster shook the industry in 1999."),
     F("What do services pay artists for?", "each stream", ["each download only","each fan","each concert"], "Music streaming services generate royalty payments for rights holders for each stream played by listeners."),
-    F("Which streaming service is owned by Jay-Z, at first?", "Tidal", ["Spotify", "Pandora", "Deezer"], "Jay-Z bought Tidal in 2015."),
+    F("Which streaming service is owned by Jay-Z, at first?", "Tidal", ["Spotify", "Pandora", "Deezer"], "Jay-Z bought the music streaming service Tidal in 2015."),
     F("Which app made a music service out of iTunes in 2015?", "Apple Music", ["YouTube", "Napster", "Amazon"], "Apple Music launched in 2015."),
     F("What does a streaming algorithm suggest?", "new songs", ["concert tickets", "lyrics only", "instruments"], "Algorithms suggest new songs you might like."),
   ]),

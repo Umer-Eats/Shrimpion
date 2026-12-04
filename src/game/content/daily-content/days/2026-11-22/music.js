@@ -52,7 +52,7 @@ export default [
   T('broadway-musicals', 'Broadway Musicals', [
     F("Which New York street gives Broadway its name?", "Broadway", ["Fifth Avenue", "Wall Street", "Madison Avenue"], "The theaters are along Broadway."),
     F("Which musical is Broadway's longest-running show?", "The Phantom of the Opera", ["Cats", "Chicago", "Les Misérables"], "The record goes to The Phantom of the Opera."),
-    F("Which musical tells of a founding father through hip-hop?", "Hamilton", ["1776", "Rent", "Wicked"], "Hamilton uses hip-hop."),
+    F("Which musical tells of a founding father through hip-hop?", "Hamilton", ["1776", "Rent", "Wicked"], "The Broadway musical Hamilton tells a founding father’s story through hip-hop."),
     F("What are Broadway's top awards called?", "Tony Awards", ["Oscars", "Emmys", "Grammys"], "Broadway's top awards are the Tony Awards."),
     F("Which musical follows the witches of Oz?", "Wicked", ["Matilda", "Annie", "Into the Woods"], "The witches of Oz star in Wicked."),
     F("Which Rodgers and Hammerstein show was the first big book musical?", "Oklahoma!", ["Carousel", "South Pacific", "The King and I"], "Rodgers and Hammerstein’s Oklahoma!, which opened in 1943, was an early landmark in the development of the integrated Broadway book musical."),

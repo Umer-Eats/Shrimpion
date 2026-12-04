@@ -5,7 +5,7 @@ export default [
   ...lib('tea', 'ceylon'),
   T('rose-hip', 'Rose Hip Tea', [
     F("What is a rose hip?", "the rose's fruit", ["the rose's root", "a thorn", "a petal"], "A rose hip is the rose's fruit."),
-    F("Which vitamin made rose hip syrup a wartime staple?", "vitamin C", ["vitamin A", "vitamin D", "vitamin K"], "Syrup was valued for vitamin C."),
+    F("Which vitamin made rose hip syrup a wartime staple?", "vitamin C", ["vitamin A", "vitamin D", "vitamin K"], "Rose hip syrup was a wartime staple because it is rich in vitamin C."),
     F("Why did Britain collect rose hips in WWII?", "citrus shortages", ["for perfume", "for dye", "for medals"], "Rose hips were collected due to citrus shortages."),
     F("What color is rose hip tea?", "red", ["green", "blue", "yellow"], "Rose hip tea is red."),
     F("Which itchy prank used rose hip seeds?", "itching powder", ["sneezing powder", "stink bombs", "whoopee cushions"], "Rose hips’ seed hairs made itching powder."),

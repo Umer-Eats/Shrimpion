@@ -7,7 +7,7 @@ export default [
     F("In which year were the first X Games held?", "1995", ["1985", "2005", "1975"], "The X Games began in 1995."),
     F("Which snowboarder won many X Games golds and Olympic golds?", "Shaun White", ["Chloe Kim", "Travis Rice", "Mark McMorris"], "Shaun White won many golds."),
     F("What are winter X Games medals made of?", "gold, silver, bronze", ["wood", "glass", "plastic"], "The X Games are gold, silver, bronze like others."),
-    F("Which motorbike trick event features huge backflips?", "freestyle motocross", ["drag racing", "enduro", "trials"], "Backflips star in freestyle motocross."),
+    F("Which motorbike trick event features huge backflips?", "freestyle motocross", ["drag racing", "enduro", "trials"], "At the X Games, huge backflips star in freestyle motocross."),
   ]),
   T('tony-hawk', 'Tony Hawk', [
     F("Which sport is Tony Hawk famous for?", "skateboarding", ["surfing", "snowboarding", "BMX"], "Tony Hawk is famous for skateboarding."),
@@ -22,16 +22,16 @@ export default [
     F("Which two teams play for the Calcutta Cup?", "England and Scotland", ["England and Wales", "Ireland and France", "Scotland and Wales"], "England and Scotland compete for the Calcutta Cup in rugby union."),
     F("What is the Calcutta Cup made from?", "melted silver rupees", ["gold bars", "bronze", "old trophies"], "The Calcutta Cup was made from melted silver rupees."),
     F("Which city's club gave the cup its name?", "Calcutta", ["Bombay", "Delhi", "Madras"], "The rugby trophy contested by England and Scotland takes its name from the Calcutta Football Club."),
-    F("Which animal sits on top of the cup's lid?", "an elephant", ["a lion", "a tiger", "a horse"], "On the lid sits an elephant."),
+    F("Which animal sits on top of the cup's lid?", "an elephant", ["a lion", "a tiger", "a horse"], "On the lid of rugby’s Calcutta Cup sits an elephant."),
     F("In which tournament is the match played?", "Six Nations", ["World Cup", "Rugby Championship", "Heineken Cup"], "The Calcutta Cup is played in the Six Nations."),
   ]),
   T('bodybuilding', 'Bodybuilding', [
     F("Which bodybuilder became governor of California?", "Arnold Schwarzenegger", ["Lou Ferrigno", "Ronnie Coleman", "Franco Columbu"], "Arnold Schwarzenegger became governor."),
     F("What is bodybuilding's top title?", "Mr. Olympia", ["Mr. Universe", "Mr. World", "Iron Man"], "Bodybuilding's top title is Mr. Olympia."),
     F("How many times did Arnold win Mr. Olympia?", "seven", ["three", "five", "eight"], "Arnold won seven times."),
-    F("Who is called the father of modern bodybuilding?", "Eugen Sandow", ["Charles Atlas", "Joe Weider", "Steve Reeves"], "Eugen Sandow is the father."),
+    F("Who is called the father of modern bodybuilding?", "Eugen Sandow", ["Charles Atlas", "Joe Weider", "Steve Reeves"], "Eugen Sandow is the father of modern bodybuilding."),
     F("Which 1977 documentary made Arnold famous?", "Pumping Iron", ["Iron Man", "Muscle Beach", "The Last Rep"], "The 1977 bodybuilding documentary Pumping Iron helped make Arnold Schwarzenegger famous beyond the sport."),
-    F("Which California beach is called bodybuilding's birthplace?", "Muscle Beach", ["Venice Pier", "Malibu", "Santa Monica Pier"], "Muscle Beach was its birthplace."),
+    F("Which California beach is called bodybuilding's birthplace?", "Muscle Beach", ["Venice Pier", "Malibu", "Santa Monica Pier"], "California’s Muscle Beach was bodybuilding’s birthplace."),
   ]),
   T('gebrselassie', 'Haile Gebrselassie', [
     F("Which country is Haile Gebrselassie from?", "Ethiopia", ["Kenya", "Eritrea", "Uganda"], "Haile Gebrselassie is from Ethiopia."),
@@ -39,7 +39,7 @@ export default [
     F("How did Gebrselassie run to school as a boy?", "carrying his books", ["barefoot only", "on a bike", "with his dog"], "Haile Gebrselassie ran carrying his books, giving him a bent arm."),
     F("How far did he run to school each way?", "10 km", ["1 km", "50 km", "100 m"], "Haile Gebrselassie ran 10 km each way."),
     F("Which marathon world record did he set in 2008?", "Berlin", ["London", "Boston", "Chicago"], "Haile Gebrselassie set it in Berlin in 2008."),
-    F("Who was his great Kenyan rival on the track?", "Paul Tergat", ["Eliud Kipchoge", "David Rudisha", "Kenenisa Bekele"], "Paul Tergat was his rival."),
+    F("Who was his great Kenyan rival on the track?", "Paul Tergat", ["Eliud Kipchoge", "David Rudisha", "Kenenisa Bekele"], "Paul Tergat was Haile Gebrselassie’s great Kenyan rival."),
   ]),
   T('steeplechase', 'The Steeplechase', [
     F("What is the standard Olympic steeplechase distance?", "3,000 m", ["1,500 m", "5,000 m", "10,000 m"], "The Olympic steeplechase is a 3,000 m race with barriers and water jumps."),
@@ -47,7 +47,7 @@ export default [
     F("Which country has dominated men's Olympic steeplechase?", "Kenya", ["Ethiopia", "Morocco", "USA"], "Kenya has long been a dominant country in the men’s Olympic steeplechase."),
     F("How many water jumps are in each lap?", "one", ["two", "three", "none"], "Each lap has one water jump."),
     F("Do steeplechase barriers fall when hit?", "no", ["yes", "sometimes", "only in heats"], "Steeplechase barriers differ from ordinary hurdles: no, they stay put when hit."),
-    F("Which famous horse steeplechase is run at Aintree?", "Grand National", ["Derby", "Gold Cup", "Belmont"], "The Grand National is at Aintree."),
+    F("Which famous horse steeplechase is run at Aintree?", "Grand National", ["Derby", "Gold Cup", "Belmont"], "The Grand National horse steeplechase is run at Aintree."),
   ]),
   T('shinty', 'Shinty', [
     F("Which country plays shinty?", "Scotland", ["Ireland", "Wales", "Canada"], "Shinty is played in Scotland."),
@@ -55,6 +55,6 @@ export default [
     F("What is a shinty stick called?", "caman", ["hurley", "club", "bat"], "A shinty stick is called a caman."),
     F("What is the top shinty cup called?", "Camanachd Cup", ["Liam MacCarthy", "Sam Maguire", "Highland Cup"], "The top shinty cup is called the Camanachd Cup."),
     F("Which region is shinty's heartland?", "the Highlands", ["the Lowlands", "the Borders", "the islands"], "Shinty’s heartland is the Highlands."),
-    F("Can players hit the ball in the air in shinty?", "yes", ["no", "only goalies", "only once"], "Players may hit it in the air, so yes."),
+    F("Can players hit the ball in the air in shinty?", "yes", ["no", "only goalies", "only once"], "Shinty players may hit the ball in the air, so the answer is yes."),
   ]),
 ];

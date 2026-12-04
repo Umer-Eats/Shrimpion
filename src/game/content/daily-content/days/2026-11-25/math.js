@@ -12,7 +12,7 @@ export default [
   T('chinese-remainder', 'The Chinese Remainder Theorem', [
     F("Which ancient Chinese mathematician posed the problem?", "Sunzi", ["Confucius", "Liu Hui", "Zu Chongzhi"], "The Chinese mathematician Sunzi recorded a remainder problem that illustrates the Chinese Remainder Theorem."),
     F("What does the theorem find from remainders?", "an unknown number", ["a square root", "an angle", "a prime"], "The Chinese Remainder Theorem finds an unknown number."),
-    F("Which army trick is said to use the theorem?", "counting soldiers", ["sending messages", "building walls", "aiming arrows"], "Generals used it for counting soldiers."),
+    F("Which army trick is said to use the theorem?", "counting soldiers", ["sending messages", "building walls", "aiming arrows"], "Ancient generals are said to have used the Chinese remainder theorem for counting soldiers."),
     F("What is the smallest number leaving remainders 2, 3, 2 by 3, 5, 7?", "23", ["13", "33", "53"], "The smallest positive integer leaving remainders 2, 3, and 2 when divided by 3, 5, and 7, respectively, is 23."),
     F("Which modern field uses the theorem heavily?", "cryptography", ["botany", "geology", "astronomy"], "The Chinese Remainder Theorem is used in cryptography."),
     F("Which kind of arithmetic does it involve?", "modular arithmetic", ["fractions", "logarithms", "calculus"], "The Chinese Remainder Theorem uses modular arithmetic."),
@@ -36,7 +36,7 @@ export default [
   T('abel-prize', 'The Abel Prize', [
     F("Which country awards the Abel Prize?", "Norway", ["Sweden", "Denmark", "Finland"], "Norway awards the Abel Prize."),
     F("Which mathematician is the prize named after?", "Niels Henrik Abel", ["Sophus Lie", "Carl Gauss", "Évariste Galois"], "The Abel Prize honors Niels Henrik Abel."),
-    F("In which year was the first Abel Prize given?", "2003", ["1903", "1953", "2013"], "The first came in 2003."),
+    F("In which year was the first Abel Prize given?", "2003", ["1903", "1953", "2013"], "The first Abel Prize was given in 2003."),
     F("Who won the 2016 Abel for proving Fermat's Last Theorem?", "Andrew Wiles", ["Terence Tao", "Grigori Perelman", "John Nash"], "Andrew Wiles received the 2016 Abel Prize for his proof of Fermat's Last Theorem."),
     F("Who became the first woman to win the Abel, in 2019?", "Karen Uhlenbeck", ["Maryam Mirzakhani", "Emmy Noether", "Ingrid Daubechies"], "In 2019, Karen Uhlenbeck became the first woman to win the Abel Prize in mathematics."),
     F("At what age did Niels Abel die?", "26", ["36", "46", "56"], "Abel died at just 26."),
@@ -53,7 +53,7 @@ export default [
     F("Which country named Sudoku?", "Japan", ["China", "USA", "Korea"], "Sudoku was named in Japan."),
     F("What does Sudoku mean roughly?", "single number", ["nine boxes", "puzzle game", "brain test"], "Sudoku means single number."),
     F("Under which name did Sudoku first appear in the US?", "Number Place", ["Magic Grid", "Nine Square", "Digit Box"], "Sudoku first appeared as Number Place."),
-    F("What is the fewest clues a valid Sudoku can have?", "17", ["9", "21", "25"], "The minimum is 17 clues."),
+    F("What is the fewest clues a valid Sudoku can have?", "17", ["9", "21", "25"], "A valid Sudoku needs at least 17 clues."),
     F("Which 18th-century mathematician studied Latin squares?", "Leonhard Euler", ["Gauss", "Fermat", "Pascal"], "The 18th-century mathematician Leonhard Euler studied Latin squares, which resemble one part of Sudoku’s structure."),
     F("How many cells does a standard Sudoku have?", "81", ["64", "100", "72"], "A standard grid has 81 cells."),
   ]),

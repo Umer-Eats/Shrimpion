@@ -19,10 +19,10 @@ export default [
   ]),
   T('isle-of-man-tt', 'The Isle of Man TT', [
     F("What kind of race is the Isle of Man TT?", "motorcycle race", ["car race", "bike race", "horse race"], "The Isle of Man TT is a motorcycle race."),
-    F("What does TT stand for?", "Tourist Trophy", ["Total Time", "Twin Track", "Top Turn"], "TT means Tourist Trophy."),
+    F("What does TT stand for?", "Tourist Trophy", ["Total Time", "Twin Track", "Top Turn"], "In the Isle of Man TT, the letters TT stand for Tourist Trophy."),
     F("What kind of roads is the TT raced on?", "public roads", ["a track", "sand", "ice"], "The Isle of Man TT is raced on closed public roads."),
-    F("About how long is the TT Mountain Course?", "37 miles", ["3 miles", "10 miles", "100 miles"], "The course is about 37 miles."),
-    F("Which Northern Irish rider won the TT a record 26 times?", "Joey Dunlop", ["Michael Dunlop", "John McGuinness", "Guy Martin"], "Joey Dunlop won 26 times."),
+    F("About how long is the TT Mountain Course?", "37 miles", ["3 miles", "10 miles", "100 miles"], "The Isle of Man TT Mountain Course is about 37 miles long."),
+    F("Which Northern Irish rider won the TT a record 26 times?", "Joey Dunlop", ["Michael Dunlop", "John McGuinness", "Guy Martin"], "Joey Dunlop won the Isle of Man TT a record 26 times."),
     F("Do TT riders start together or one at a time?", "one at a time", ["all together", "in pairs", "in teams"], "Riders start one at a time."),
   ]),
   T('paragliding', 'Paragliding', [
@@ -30,7 +30,7 @@ export default [
     F("What rising warm air do paragliders ride?", "thermals", ["jet streams", "tornadoes", "fog"], "Paragliders ride thermals."),
     F("How do paragliders usually take off?", "running off a slope", ["from a plane", "from a boat", "by rocket"], "Paragliders take off running off a slope."),
     F("What is a motorized paraglider called?", "paramotor", ["microlight", "drone", "gyrocopter"], "A motorized paraglider is called a paramotor."),
-    F("Which instrument tells paragliders if they're rising?", "variometer", ["barometer", "compass", "altimeter only"], "A variometer beeps when rising."),
+    F("Which instrument tells paragliders if they're rising?", "variometer", ["barometer", "compass", "altimeter only"], "A paraglider’s variometer beeps when the glider is rising."),
     F("Which famous Nepal lake town is a paragliding hub?", "Pokhara", ["Kathmandu", "Lhasa", "Thimphu"], "Pokhara is a paragliding hub."),
   ]),
   T('kelly-slater', 'Kelly Slater', [
@@ -45,8 +45,8 @@ export default [
     F("What is the hammer in the hammer throw?", "a ball on a wire", ["a real hammer", "a mallet", "a club"], "The Hammer Throw is a ball on a wire."),
     F("Which country's Highland Games have hammer throwing?", "Scotland", ["Ireland", "Wales", "England"], "The Highland Games in Scotland include a traditional hammer throw."),
     F("How many spins do throwers usually make?", "three or four", ["one", "ten", "none"], "Throwers spin three or four times."),
-    F("Who holds the men's hammer world record?", "Yuriy Sedykh", ["Sergey Litvinov", "Pawel Fajdek", "Ethan Katzberg"], "Yuriy Sedykh holds it since 1986."),
-    F("Which Polish woman dominated women's hammer?", "Anita Włodarczyk", ["Kamila Skolimowska", "Betty Heidler", "Gwen Berry"], "Anita Włodarczyk dominated."),
+    F("Who holds the men's hammer world record?", "Yuriy Sedykh", ["Sergey Litvinov", "Pawel Fajdek", "Ethan Katzberg"], "Yuriy Sedykh has held the men’s hammer throw world record since 1986."),
+    F("Which Polish woman dominated women's hammer?", "Anita Włodarczyk", ["Kamila Skolimowska", "Betty Heidler", "Gwen Berry"], "Poland’s Anita Włodarczyk dominated the women’s hammer throw, winning three Olympic golds."),
     F("How much does a men's hammer weigh?", "7.26 kg", ["2 kg", "4 kg", "12 kg"], "The Hammer Throw weighs 7.26 kg."),
   ]),
   T('buzkashi', 'Buzkashi', [
@@ -54,7 +54,7 @@ export default [
     F("What animal do riders play buzkashi on?", "horses", ["camels", "yaks", "donkeys"], "Riders play on horses."),
     F("What do players fight over in buzkashi?", "a goat carcass", ["a ball", "a flag", "a stick"], "Buzkashi fight over a goat carcass."),
     F("What does buzkashi mean?", "goat pulling", ["horse race", "sheep game", "wild ride"], "Buzkashi means goat pulling."),
-    F("What are expert buzkashi riders called?", "chapandaz", ["gaucho", "cossack", "samurai"], "Experts are called chapandaz."),
+    F("What are expert buzkashi riders called?", "chapandaz", ["gaucho", "cossack", "samurai"], "Expert buzkashi riders are called chapandaz."),
     F("Which Rambo film features buzkashi?", "Rambo III", ["First Blood", "Rambo II", "Last Blood"], "Rambo III includes a game of buzkashi in Afghanistan."),
   ]),
 ];

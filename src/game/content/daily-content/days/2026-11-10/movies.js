@@ -15,7 +15,7 @@ export default [
     F("Which Bergman film follows an old professor on a road trip?", "Wild Strawberries", ["Persona", "Fanny and Alexander", "Autumn Sonata"], "Wild Strawberries follows an old professor."),
     F("On which Baltic island did Bergman live?", "Fårö", ["Gotland", "Öland", "Bornholm"], "Ingmar Bergman lived on the island of Fårö."),
     F("Which Bergman film won an Oscar in 1984?", "Fanny and Alexander", ["Persona", "Scenes from a Marriage", "The Virgin Spring"], "Fanny and Alexander won an Oscar in 1984."),
-    F("Which Bergman film shows two women's faces merging?", "Persona", ["Cries and Whispers", "Shame", "Hour of the Wolf"], "Faces famously merge in Persona."),
+    F("Which Bergman film shows two women's faces merging?", "Persona", ["Cries and Whispers", "Shame", "Hour of the Wolf"], "In Ingmar Bergman’s Persona, two women’s faces famously merge."),
   ]),
   T('tom-hanks', 'Tom Hanks', [
     F("In which film does Tom Hanks talk to a volleyball named Wilson?", "Cast Away", ["Big", "Splash", "The Terminal"], "Tom Hanks talks to Wilson in Cast Away."),

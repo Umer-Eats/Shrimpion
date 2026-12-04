@@ -9,7 +9,7 @@ export default [
     F("Who wrote the Shahnameh?", "Ferdowsi", ["Rumi", "Hafez", "Omar Khayyam"], "Ferdowsi wrote the Shahnameh."),
     F("About how long did Ferdowsi spend writing it?", "30 years", ["3 years", "10 years", "60 years"], "Persian poet Ferdowsi spent about 30 years composing the Shahnameh."),
     F("Which great hero of the Shahnameh fights his own son?", "Rostam", ["Sohrab", "Zal", "Kaveh"], "The hero Rostam fights his son."),
-    F("Which mythical bird raises the hero Zal?", "Simurgh", ["Phoenix", "Roc", "Griffin"], "The Simurgh raises Zal."),
+    F("Which mythical bird raises the hero Zal?", "Simurgh", ["Phoenix", "Roc", "Griffin"], "In the Shahnameh, the mythical bird Simurgh raises the hero Zal."),
   ]),
   T('thomas-hardy', 'Thomas Hardy', [
     F("Which English region did Hardy call Wessex?", "the South West", ["the North", "London", "East Anglia"], "Wessex is his name for the South West."),
@@ -46,9 +46,9 @@ export default [
   T('hungry-caterpillar', 'The Very Hungry Caterpillar', [
     F("Who wrote The Very Hungry Caterpillar?", "Eric Carle", ["Dr. Seuss", "Maurice Sendak", "Beatrix Potter"], "Eric Carle wrote The Very Hungry Caterpillar."),
     F("What does the caterpillar turn into?", "a butterfly", ["a moth", "a bee", "a beetle"], "The hungry caterpillar becomes a butterfly at the end of the book."),
-    F("On which day does the caterpillar eat through one apple?", "Monday", ["Sunday", "Friday", "Tuesday"], "On Monday he eats one apple."),
+    F("On which day does the caterpillar eat through one apple?", "Monday", ["Sunday", "Friday", "Tuesday"], "In The Very Hungry Caterpillar, on Monday he eats through one apple."),
     F("What does the caterpillar build before changing?", "a cocoon", ["a nest", "a web", "a house"], "In The Very Hungry Caterpillar, the caterpillar builds a cocoon before becoming a butterfly."),
-    F("What makes the book's pages special?", "holes", ["pop-ups", "sounds", "smells"], "The pages have holes eaten through."),
+    F("What makes the book's pages special?", "holes", ["pop-ups", "sounds", "smells"], "The pages of The Very Hungry Caterpillar have holes eaten through them."),
     F("What does the caterpillar eat to feel better on Sunday?", "a green leaf", ["a cake", "a pear", "a pickle"], "On Sunday, a green leaf makes him feel better."),
   ]),
 ];

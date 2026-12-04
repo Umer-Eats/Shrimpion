@@ -46,7 +46,7 @@ export default [
   T('ataya', 'Mauritanian Ataya', [
     F("Which region drinks ataya tea?", "West Africa", ["East Asia", "Scandinavia", "South America"], "Mauritanian Ataya is drunk across West Africa."),
     F("Which tea is used for ataya?", "gunpowder green", ["Earl Grey", "matcha", "rooibos"], "Mauritanian Ataya uses gunpowder green tea."),
-    F("Which herb is often added to ataya?", "mint", ["basil", "thyme", "sage"], "Fresh mint is often added."),
+    F("Which herb is often added to ataya?", "mint", ["basil", "thyme", "sage"], "Fresh mint is often added to Mauritanian ataya."),
     F("How many rounds of ataya are traditionally served?", "three", ["one", "two", "seven"], "Mauritanian Ataya comes in three rounds."),
     F("How is ataya poured to make foam?", "from high up", ["through a cloth", "very slowly", "into bowls"], "Mauritanian Ataya is poured from high up."),
     F("What do the three rounds of ataya represent?", "life, love and death", ["sun, moon and stars", "past, now and future", "earth, sea and sky"], "The rounds stand for life, love and death."),

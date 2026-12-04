@@ -13,7 +13,7 @@ export default [
     F("What genre of music do Metallica play?", "heavy metal", ["jazz", "country", "reggae"], "Metallica play heavy metal."),
     F("Which country are Metallica from?", "USA", ["UK", "Germany", "Australia"], "Metallica are from the USA."),
     F("Which Metallica album is known as the Black Album?", "Metallica", ["Master of Puppets", "Ride the Lightning", "Kill 'Em All"], "The self-titled Metallica is the Black Album."),
-    F("Which Metallica song begins Exit light, enter night?", "Enter Sandman", ["One", "Nothing Else Matters", "Fade to Black"], "Enter Sandman begins that way."),
+    F("Which Metallica song begins Exit light, enter night?", "Enter Sandman", ["One", "Nothing Else Matters", "Fade to Black"], "Metallica’s Enter Sandman begins with the line Exit light, enter night."),
     F("Who is Metallica's singer and rhythm guitarist?", "James Hetfield", ["Lars Ulrich", "Kirk Hammett", "Ozzy Osbourne"], "James Hetfield sings for Metallica."),
     F("On which continent did Metallica play a concert in 2013?", "Antarctica", ["Africa", "Asia", "Oceania"], "Metallica played in Antarctica in 2013."),
   ]),
@@ -37,8 +37,8 @@ export default [
     F("In which New York neighborhood is the Apollo?", "Harlem", ["Brooklyn", "SoHo", "Queens"], "The Apollo is in Harlem."),
     F("Which famous talent contest is held at the Apollo?", "Amateur Night", ["Talent Show", "Open Mic", "Star Search"], "The Apollo holds Amateur Night."),
     F("Which singer won Amateur Night in 1934 at 17?", "Ella Fitzgerald", ["Billie Holiday", "Sarah Vaughan", "Nina Simone"], "Ella Fitzgerald won Amateur Night at the Apollo Theater in 1934 at age 17."),
-    F("What do performers rub for luck at the Apollo?", "the Tree of Hope", ["a horseshoe", "a coin", "a statue"], "Performers rub the Tree of Hope."),
-    F("Which young brothers' group won at the Apollo in 1967?", "the Jackson 5", ["the Temptations", "the Four Tops", "the Isley Brothers"], "In 1967, the Jackson 5 won."),
+    F("What do performers rub for luck at the Apollo?", "the Tree of Hope", ["a horseshoe", "a coin", "a statue"], "Performers at the Apollo Theater rub the Tree of Hope for luck."),
+    F("Which young brothers' group won at the Apollo in 1967?", "the Jackson 5", ["the Temptations", "the Four Tops", "the Isley Brothers"], "In 1967, the Jackson 5 won Amateur Night at the Apollo Theater."),
     F("Which singer recorded a famous live album there in 1962?", "James Brown", ["Ray Charles", "Sam Cooke", "Otis Redding"], "James Brown's Live at the Apollo was recorded in 1962."),
   ]),
   T('jimi-hendrix', 'Jimi Hendrix', [
@@ -51,7 +51,7 @@ export default [
   ]),
   T('jukebox', 'The Jukebox', [
     F("What does a jukebox play?", "chosen records", ["videos", "radio", "games"], "A jukebox plays chosen records."),
-    F("What do you put in a jukebox to play a song?", "a coin", ["a ticket", "a card", "a token only"], "You put in a coin."),
+    F("What do you put in a jukebox to play a song?", "a coin", ["a ticket", "a card", "a token only"], "To play a song on a jukebox, you put in a coin."),
     F("Which company made the classic bubble jukeboxes?", "Wurlitzer", ["Sony", "RCA", "Philips"], "Wurlitzer made the classic jukeboxes."),
     F("Where were jukeboxes popular?", "diners and bars", ["churches", "libraries", "schools"], "Jukeboxes were popular in diners and bars."),
     F("What was a juke joint?", "a music bar", ["a prison", "a dance shoe", "a car part"], "A juke joint was a music bar, often in the South."),

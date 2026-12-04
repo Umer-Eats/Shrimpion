@@ -77,7 +77,7 @@ export function buildTopicPools({ elements, planets, quakes, movies, baseball, s
     const subject = `the film “${name}”`;
     return topic(`film-${index + 1}`, name, [
       stat(subject, 'release year in The Numbers dataset', year, [Number(year) - 1, Number(year) - 4, Number(year) + 2]),
-      fact(`Who directed “${name}”?`, director, movies.map((row) => row[2]), (a) => `${a} directed “${name}.”`),
+      fact(`Who directed “${name}”?`, director, movies.map((row) => row[2]), (a) => `${a} directed “${name}${name.endsWith('.') ? '' : '.'}”`),
       stat(subject, 'primary genre in The Numbers dataset', genre, movies.map((row) => row[3])),
       stat(subject, 'U.S. theatrical rating', rating, ['G', 'PG', 'PG-13', 'R', 'NC-17']),
       measurement(subject, 'listed running time', runtime, 'minutes'),

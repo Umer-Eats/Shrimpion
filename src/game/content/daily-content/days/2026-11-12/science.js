@@ -21,7 +21,7 @@ export default [
   ]),
   T('dark-matter', 'Dark Matter', [
     F("Does dark matter give off or reflect light?", "neither", ["both", "only gives off", "only reflects"], "Dark matter does neither, so it is invisible."),
-    F("How do we know dark matter exists?", "its gravity", ["its light", "its sound", "its smell"], "We detect it by its gravity."),
+    F("How do we know dark matter exists?", "its gravity", ["its light", "its sound", "its smell"], "Astronomers detect dark matter by its gravity, since it gives off no light."),
     F("Which astronomer found that galaxies spin too fast?", "Vera Rubin", ["Edwin Hubble", "Carl Sagan", "Henrietta Leavitt"], "Vera Rubin found galaxies spin too fast."),
     F("Who first proposed dark matter in 1933?", "Fritz Zwicky", ["Albert Einstein", "Edwin Hubble", "Stephen Hawking"], "In 1933, Fritz Zwicky proposed that unseen mass, now called dark matter, could account for the motions of galaxies in the Coma Cluster."),
     F("About how much of all matter is dark matter?", "85 percent", ["5 percent", "25 percent", "50 percent"], "Dark matter is about 85 percent of all matter."),

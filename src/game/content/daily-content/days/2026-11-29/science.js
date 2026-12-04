@@ -10,7 +10,7 @@ export default [
     F("When is ball lightning usually seen?", "during thunderstorms", ["on sunny days", "in snow", "at sunrise"], "Ball lightning is seen during thunderstorms."),
     F("Which Russian scientist died studying lightning?", "Georg Richmann", ["Mikhail Lomonosov", "Dmitri Mendeleev", "Ivan Pavlov"], "Physicist Georg Richmann was killed in St. Petersburg while conducting an experiment involving atmospheric electricity."),
     F("Where was ball lightning first recorded on spectrometer?", "China", ["USA", "Russia", "Brazil"], "Ball lightning was first recorded in China."),
-    F("Which element showed up in that ball lightning?", "silicon", ["gold", "neon", "helium"], "The spectrum showed silicon from soil."),
+    F("Which element showed up in that ball lightning?", "silicon", ["gold", "neon", "helium"], "The recorded spectrum of ball lightning showed silicon from the soil."),
   ]),
   T('monarch-migration', 'Monarch Butterfly Migration', [
     F("Which country do eastern monarchs winter in?", "Mexico", ["Brazil", "Cuba", "Canada"], "Eastern monarchs winter in Mexico."),
@@ -25,7 +25,7 @@ export default [
     F("What did Rubin measure in galaxies?", "rotation speeds", ["colors", "ages", "temperatures"], "Vera Rubin measured rotation speeds."),
     F("Which giant telescope in Chile is named after her?", "Rubin Observatory", ["Rubin Array", "Vera Telescope", "Rubin Dish"], "A major astronomical observatory in Chile, the Vera C. Rubin Observatory, is named for the astronomer Vera Rubin."),
     F("Which college refused Rubin because she was a woman?", "Princeton", ["Harvard", "Yale", "MIT"], "Princeton did not accept women into its graduate astronomy program when Vera Rubin was seeking admission."),
-    F("Why did galaxy edges puzzle Rubin?", "they spun too fast", ["they were empty", "they were hot", "they were blue"], "Stars at the edges: they spun too fast."),
+    F("Why did galaxy edges puzzle Rubin?", "they spun too fast", ["they were empty", "they were hot", "they were blue"], "Vera Rubin was puzzled that stars at galaxy edges orbited as if they spun too fast."),
     F("Which scientist gave Rubin her first telescope interest?", "her father", ["Einstein", "Hubble", "Sagan"], "Astronomer Vera Rubin became interested in telescopes as a child with encouragement from her father."),
   ]),
   T('chlorophyll', 'Chlorophyll', [

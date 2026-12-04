@@ -14,14 +14,14 @@ export default [
   T('chekhov', 'Anton Chekhov', [
     F("Which country was Anton Chekhov from?", "Russia", ["Poland", "Ukraine", "Austria"], "Anton Chekhov was from Russia."),
     F("What was Chekhov's other profession?", "doctor", ["lawyer", "soldier", "priest"], "Chekhov was also a doctor."),
-    F("Which Chekhov play ends with an orchard being cut down?", "The Cherry Orchard", ["The Seagull", "Uncle Vanya", "Three Sisters"], "The Cherry Orchard ends that way."),
+    F("Which Chekhov play ends with an orchard being cut down?", "The Cherry Orchard", ["The Seagull", "Uncle Vanya", "Three Sisters"], "Anton Chekhov’s The Cherry Orchard ends with the orchard being cut down."),
     F("Which Chekhov play features a stuffed bird?", "The Seagull", ["Ivanov", "The Bear", "The Proposal"], "The Seagull features a stuffed bird."),
     F("What is Chekhov's gun?", "a rule of storytelling", ["a real weapon", "a play", "a toy"], "Anton Chekhov's gun is a rule of storytelling."),
     F("Which three women long to go to Moscow?", "Three Sisters", ["Little Women", "Pride and Prejudice", "Lady Macbeth"], "The Three Sisters long for Moscow."),
   ]),
   T('greek-tragedy', 'Greek Tragedy', [
     F("Which city was the home of Greek tragedy?", "Athens", ["Sparta", "Rome", "Troy"], "Greek tragedy was born in Athens."),
-    F("Which god's festival hosted the tragedy contests?", "Dionysus", ["Zeus", "Apollo", "Athena"], "Contests were held for Dionysus."),
+    F("Which god's festival hosted the tragedy contests?", "Dionysus", ["Zeus", "Apollo", "Athena"], "Greek tragedy contests were held at the festival of Dionysus."),
     F("Which group sang and commented in Greek tragedy?", "the chorus", ["the band", "the crowd", "the priests"], "In each play, the chorus sang and commented."),
     F("Who wrote Antigone?", "Sophocles", ["Euripides", "Aeschylus", "Aristophanes"], "Sophocles wrote Antigone about a defiant sister."),
     F("Who wrote Medea?", "Euripides", ["Sophocles", "Aeschylus", "Homer"], "Euripides wrote Medea."),

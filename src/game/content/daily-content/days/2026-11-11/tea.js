@@ -7,7 +7,7 @@ export default [
     F("What is sobacha made from?", "roasted buckwheat", ["rice", "barley", "green tea"], "Sobacha is made from roasted buckwheat."),
     F("Which country drinks sobacha?", "Japan", ["China", "Korea", "Vietnam"], "Sobacha is drunk in Japan."),
     F("Which noodles are made from the same grain?", "soba", ["udon", "ramen", "somen"], "Japanese soba noodles use buckwheat too."),
-    F("Does sobacha contain caffeine?", "none", ["a lot", "a little", "same as coffee"], "Buckwheat tea contains none."),
+    F("Does sobacha contain caffeine?", "none", ["a lot", "a little", "same as coffee"], "Sobacha, Japanese buckwheat tea, contains none of the caffeine in tea leaves."),
     F("What kind of flavor does sobacha have?", "nutty", ["sour", "salty", "bitter"], "Sobacha has a nutty flavor."),
     F("Which variety, called dattan, gives a bright yellow tea?", "Tartary buckwheat", ["common buckwheat", "wild barley", "brown rice"], "Tartary buckwheat gives a bright yellow tea."),
   ]),

@@ -39,7 +39,7 @@ export default [
     F("Which city is Shakespeare and Company in?", "Paris", ["London", "Dublin", "New York"], "Shakespeare and Company is in Paris."),
     F("Who founded the original shop in 1919?", "Sylvia Beach", ["Gertrude Stein", "Anaïs Nin", "Djuna Barnes"], "Sylvia Beach founded the original shop in 1919."),
     F("Which novel did Sylvia Beach first publish?", "Ulysses", ["The Sun Also Rises", "Nightwood", "Tropic of Cancer"], "Sylvia Beach published Ulysses."),
-    F("What are guests who sleep in the shop called?", "Tumbleweeds", ["Bookworms", "Drifters", "Pilgrims"], "Guests are called Tumbleweeds."),
+    F("What are guests who sleep in the shop called?", "Tumbleweeds", ["Bookworms", "Drifters", "Pilgrims"], "Guests who sleep in Shakespeare and Company are called Tumbleweeds."),
     F("Who reopened the shop under the name in 1951?", "George Whitman", ["Walt Whitman", "Ernest Hemingway", "Henry Miller"], "George Whitman opened his Paris bookshop in 1951 and later renamed it Shakespeare and Company."),
     F("Which cathedral faces the shop?", "Notre-Dame", ["Sacré-Cœur", "Chartres", "Saint-Denis"], "Shakespeare and Company faces Notre-Dame."),
   ]),
@@ -48,7 +48,7 @@ export default [
     F("Which forged diaries fooled a magazine in 1983?", "Hitler Diaries", ["Napoleon Diaries", "Lincoln Diaries", "Stalin Diaries"], "In 1983, the German magazine Stern published the forged Hitler Diaries as if they were authentic."),
     F("Which Scottish poet faked the epics of Ossian?", "James Macpherson", ["Walter Scott", "Robert Burns", "James Hogg"], "Scottish poet James Macpherson presented his Ossian poems as translations of ancient Gaelic epics."),
     F("Who forged Shakespeare plays in the 1790s?", "William Henry Ireland", ["John Payne Collier", "Thomas Wise", "Edmond Malone"], "William Henry Ireland forged documents and plays he attributed to Shakespeare in the 1790s."),
-    F("Who faked a Howard Hughes autobiography and was jailed?", "Clifford Irving", ["Truman Capote", "Gore Vidal", "Norman Mailer"], "Clifford Irving was jailed."),
+    F("Who faked a Howard Hughes autobiography and was jailed?", "Clifford Irving", ["Truman Capote", "Gore Vidal", "Norman Mailer"], "Clifford Irving faked a Howard Hughes autobiography and was jailed."),
     F("Which fake Aboriginal memoir was exposed in 1997?", "My Own Sweet Time", ["The Songlines", "Follow the Rabbit-Proof Fence", "Mutant Message"], "My Own Sweet Time, marketed as an Aboriginal woman’s memoir, was exposed as a fabrication in 1997."),
   ]),
 ];

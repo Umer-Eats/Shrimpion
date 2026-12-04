@@ -45,7 +45,7 @@ export default [
     F("In which of these words is the first letter silent?", "knife", ["kite", "kettle", "kitten"], "In knife, the first letter is silent."),
     F("Which of these words has a silent b?", "doubt", ["bubble", "about", "rabbit"], "In doubt, the middle consonant is silent."),
     F("Which of these words has a silent w?", "wrist", ["water", "swim", "wave"], "In wrist, the opening consonant makes no sound."),
-    F("Why did scholars add a silent consonant to debt and doubt?", "to match Latin", ["for rhyme", "by mistake", "to look fancy"], "Scholars added it to match Latin debitum and dubitare."),
+    F("Why did scholars add a silent consonant to debt and doubt?", "to match Latin", ["for rhyme", "by mistake", "to look fancy"], "Scholars added a silent b to debt and doubt to match Latin debitum and dubitare."),
     F("Which word got its silent s from a false link to Latin insula?", "island", ["aisle", "isle", "islet"], "Scholars wrongly linked island to Latin insula and added a silent letter."),
     F("Which military rank is pronounced just like kernel?", "colonel", ["captain", "corporal", "general"], "The rank of colonel is pronounced just like kernel, a leftover of an old spelling fight."),
   ]),

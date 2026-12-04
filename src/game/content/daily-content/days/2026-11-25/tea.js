@@ -5,11 +5,11 @@ export default [
   ...lib('tea', 'nilgiri'),
   T('lemongrass', 'Lemongrass Tea', [
     F("What kind of plant is lemongrass?", "a grass", ["a tree", "a vine", "a herb bush"], "Lemongrass is a grass."),
-    F("Which cuisine uses lemongrass most?", "Thai", ["French", "Mexican", "Greek"], "Thai cooking uses it most."),
+    F("Which cuisine uses lemongrass most?", "Thai", ["French", "Mexican", "Greek"], "Thai cooking uses lemongrass more than any other cuisine."),
     F("Which compound gives lemongrass its lemon smell?", "citral", ["menthol", "caffeine", "tannin"], "The compound citral gives it the lemon smell."),
     F("Which insect repellent oil comes from a lemongrass relative?", "citronella", ["neem", "tea tree", "eucalyptus"], "Repellent citronella comes from a relative."),
     F("Which part of lemongrass is used for tea?", "stalks and leaves", ["roots", "flowers", "seeds"], "Tea uses stalks and leaves."),
-    F("Which Brazilian name does lemongrass tea go by?", "capim-santo", ["mate", "guaraná", "boldo"], "In Brazil it is capim-santo."),
+    F("Which Brazilian name does lemongrass tea go by?", "capim-santo", ["mate", "guaraná", "boldo"], "In Brazil, lemongrass tea is called capim-santo."),
   ]),
   T('ruby-18', 'Ruby 18 Sun Moon Lake', [
     F("Which island is Ruby 18 tea from?", "Taiwan", ["Japan", "Sri Lanka", "Java"], "Ruby 18 comes from Taiwan."),

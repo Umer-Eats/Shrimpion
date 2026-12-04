@@ -28,7 +28,7 @@ export default [
   T('snowboarding', 'Snowboarding', [
     F("Which sports inspired snowboarding?", "surfing and skating", ["skiing and golf", "rowing", "cycling"], "Snowboarding grew from surfing and skating."),
     F("In which Winter Olympics did snowboarding debut?", "Nagano 1998", ["Calgary 1988", "Lillehammer 1994", "Salt Lake 2002"], "Snowboarding debuted at Nagano 1998."),
-    F("What is a U-shaped snow ramp called?", "halfpipe", ["quarterpipe", "kicker", "rail"], "Riders do tricks in a halfpipe."),
+    F("What is a U-shaped snow ramp called?", "halfpipe", ["quarterpipe", "kicker", "rail"], "Snowboarders do tricks in a halfpipe, a U-shaped snow ramp."),
     F("Which American rider won three Olympic halfpipe golds?", "Shaun White", ["Tony Hawk", "Chloe Kim", "Jake Burton"], "Shaun White won three Olympic halfpipe golds."),
     F("Riding with your right foot forward is called what?", "goofy", ["regular", "switch", "fakie"], "Right foot forward is called goofy."),
     F("Who founded Burton Snowboards in 1977?", "Jake Burton Carpenter", ["Tom Sims", "Sherman Poppen", "Shaun White"], "Jake Burton Carpenter founded Burton Snowboards in 1977."),

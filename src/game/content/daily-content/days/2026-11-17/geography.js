@@ -3,16 +3,16 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('great-rift-valley', 'The Great Rift Valley', [
     F("On which continent is most of the Great Rift Valley?", "Africa", ["Asia", "South America", "Europe"], "Most of the rift runs through Africa."),
-    F("What is slowly splitting apart along the rift?", "tectonic plates", ["glaciers", "rivers", "deserts"], "Here, tectonic plates are pulling apart."),
+    F("What is slowly splitting apart along the rift?", "tectonic plates", ["glaciers", "rivers", "deserts"], "Along the Great Rift Valley, tectonic plates are pulling apart."),
     F("Which deep rift lake is the world's second deepest?", "Lake Tanganyika", ["Lake Victoria", "Lake Chad", "Lake Malawi"], "Lake Tanganyika is the second deepest lake."),
     F("Which famous early human fossil was found in Ethiopia's rift?", "Lucy", ["Ötzi", "Turkana Boy", "Peking Man"], "The fossil called Lucy came from the rift."),
-    F("Which Tanzanian gorge is called the cradle of mankind?", "Olduvai Gorge", ["Ngorongoro", "Fish River", "Blyde River"], "Olduvai Gorge yielded many early tools."),
+    F("Which Tanzanian gorge is called the cradle of mankind?", "Olduvai Gorge", ["Ngorongoro", "Fish River", "Blyde River"], "Olduvai Gorge in Tanzania, the cradle of mankind, yielded many early human tools."),
     F("Which sea in the north may become part of the rift?", "Red Sea", ["Black Sea", "Caspian Sea", "Dead Sea"], "The Red Sea fills an active rift between the African and Arabian tectonic plates north of the East African Rift."),
   ]),
   T('orinoco', 'The Orinoco', [
     F("Which country does most of the Orinoco flow through?", "Venezuela", ["Brazil", "Peru", "Ecuador"], "The Orinoco crosses Venezuela."),
-    F("Which world's tallest waterfall drains toward the Orinoco?", "Angel Falls", ["Iguazu Falls", "Kaieteur Falls", "Victoria Falls"], "Angel Falls drains into its basin."),
-    F("Which natural canal links the Orinoco to the Amazon?", "Casiquiare", ["Panama", "Suez", "Magdalena"], "The Casiquiare links two great rivers."),
+    F("Which world's tallest waterfall drains toward the Orinoco?", "Angel Falls", ["Iguazu Falls", "Kaieteur Falls", "Victoria Falls"], "Angel Falls, the world’s tallest waterfall, drains toward the Orinoco."),
+    F("Which natural canal links the Orinoco to the Amazon?", "Casiquiare", ["Panama", "Suez", "Magdalena"], "The Casiquiare, a natural canal, links the Orinoco to the Amazon."),
     F("Which pink river mammal lives in the Orinoco?", "river dolphin", ["manatee", "otter", "seal"], "The pink river dolphin swims in the Orinoco River."),
     F("Which explorer described the Casiquiare in 1800?", "Alexander von Humboldt", ["Charles Darwin", "Francisco Pizarro", "David Livingstone"], "In 1800, explorer Alexander von Humboldt described the Casiquiare waterway that links the Orinoco and Amazon river systems."),
     F("Which grassy plains does the Orinoco flood?", "the Llanos", ["the Pampas", "the Steppes", "the Outback"], "The Orinoco floods the Llanos each year."),
@@ -23,7 +23,7 @@ export default [
     F("Which giant art museum is in the Winter Palace?", "Hermitage", ["Louvre", "Prado", "Uffizi"], "The Hermitage fills the Winter Palace."),
     F("Which river flows through Saint Petersburg?", "Neva", ["Volga", "Don", "Dnieper"], "The Neva runs through Saint Petersburg in Russia."),
     F("What are summer nights there called, when it barely gets dark?", "White Nights", ["Polar Days", "Silver Nights", "Long Dusk"], "Saint Petersburg are the White Nights."),
-    F("For about how long was the city besieged in WWII?", "872 days", ["90 days", "300 days", "five years"], "The siege lasted about 872 days."),
+    F("For about how long was the city besieged in WWII?", "872 days", ["90 days", "300 days", "five years"], "In World War II, the siege of Saint Petersburg, then Leningrad, lasted about 872 days."),
   ]),
   T('arabian-desert', 'The Arabian Desert', [
     F("Which peninsula does the Arabian Desert cover?", "Arabian Peninsula", ["Sinai", "Anatolia", "Iberia"], "The Arabian Desert covers the Arabian Peninsula."),
@@ -31,7 +31,7 @@ export default [
     F("Which animal is called the ship of the desert?", "camel", ["horse", "donkey", "oryx"], "The camel is the ship of the desert."),
     F("Which white antelope is the symbol of Arabian deserts?", "Arabian oryx", ["gazelle", "ibex", "addax"], "The Arabian oryx survives without drinking for weeks."),
     F("Which liquid resource lies beneath much of the desert?", "oil", ["gold", "water only", "salt"], "Large reserves of oil lie beneath parts of the Arabian Desert."),
-    F("What is a green fertile spot in the desert called?", "oasis", ["wadi", "dune", "erg"], "A spring creates an oasis."),
+    F("What is a green fertile spot in the desert called?", "oasis", ["wadi", "dune", "erg"], "In the Arabian Desert, a spring creates an oasis."),
   ]),
   T('corsica', 'Corsica', [
     F("Which country does Corsica belong to?", "France", ["Italy", "Spain", "Greece"], "Corsica belongs to France."),

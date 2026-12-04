@@ -21,10 +21,10 @@ export default [
   ]),
   T('millennium-prizes', 'The Millennium Prize Problems', [
     F("How many Millennium Prize Problems are there?", "seven", ["three", "ten", "twenty-three"], "There are seven Millennium Prize Problems."),
-    F("Which institute set the problems in 2000?", "Clay Institute", ["MIT", "Fields Institute", "Royal Society"], "The Clay Institute set them in 2000."),
-    F("How many have been solved?", "one", ["none", "three", "all"], "Only one has been solved."),
+    F("Which institute set the problems in 2000?", "Clay Institute", ["MIT", "Fields Institute", "Royal Society"], "The Clay Institute set the Millennium Prize Problems in 2000."),
+    F("How many have been solved?", "one", ["none", "three", "all"], "Only one of the Millennium Prize Problems has been solved."),
     F("Which problem was solved by Grigori Perelman?", "Poincaré conjecture", ["P vs NP", "Riemann hypothesis", "Hodge conjecture"], "Perelman solved the Poincaré conjecture."),
-    F("What did Perelman do with the prize money?", "turned it down", ["donated it", "spent it", "lost it"], "Perelman turned it down."),
+    F("What did Perelman do with the prize money?", "turned it down", ["donated it", "spent it", "lost it"], "Grigori Perelman solved the Poincaré conjecture but turned it down when offered the Millennium Prize money."),
     F("Which problem is about fluid flow equations?", "Navier-Stokes", ["Yang-Mills", "Birch-Swinnerton-Dyer", "Hodge"], "Navier-Stokes is about fluid flow."),
   ]),
   T('negative-numbers', 'Negative Numbers', [
@@ -39,7 +39,7 @@ export default [
     F("How many Archimedean solids are there?", "13", ["5", "7", "20"], "There are 13 Archimedean solids."),
     F("Which classic ball is like a truncated icosahedron?", "soccer ball", ["tennis ball", "golf ball", "rugby ball"], "A soccer ball is like a truncated icosahedron."),
     F("What shapes make a truncated icosahedron?", "pentagons and hexagons", ["squares only", "triangles only", "circles"], "A truncated icosahedron has faces made of pentagons and hexagons."),
-    F("Which carbon molecule has the soccer ball shape?", "buckminsterfullerene", ["graphite", "diamond", "graphene"], "C60, buckminsterfullerene, has that shape."),
+    F("Which carbon molecule has the soccer ball shape?", "buckminsterfullerene", ["graphite", "diamond", "graphene"], "The carbon molecule C60, buckminsterfullerene, has the soccer ball shape of a truncated icosahedron."),
     F("Who rediscovered all 13 solids in 1619?", "Johannes Kepler", ["Euclid", "Leonardo da Vinci", "Galileo"], "In 1619, Johannes Kepler published a description of all 13 Archimedean solids."),
     F("Which solid has 6 squares and 8 triangles?", "cuboctahedron", ["icosahedron", "octahedron", "dodecahedron"], "The cuboctahedron has 6 squares and 8 triangles."),
   ]),

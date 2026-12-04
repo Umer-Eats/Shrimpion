@@ -4,7 +4,7 @@ export default [
   T('matisse', 'Henri Matisse', [
     F("Which country was Henri Matisse from?", "France", ["Spain", "Belgium", "Italy"], "Henri Matisse was from France."),
     F("Which wild-color movement did Matisse lead?", "Fauvism", ["Cubism", "Dadaism", "Futurism"], "Henri Matisse led Fauvism, the wild beasts."),
-    F("What does Fauves mean in French?", "wild beasts", ["bright lights", "loud colors", "free spirits"], "Critics called them wild beasts."),
+    F("What does Fauves mean in French?", "wild beasts", ["bright lights", "loud colors", "free spirits"], "Critics called Henri Matisse and his circle Fauves, French for wild beasts."),
     F("What did Matisse make late in life with scissors?", "paper cut-outs", ["sculptures", "quilts", "masks"], "Henri Matisse made paper cut-outs."),
     F("Which Matisse painting shows five figures dancing in a ring?", "Dance", ["Music", "Joy of Life", "The Red Studio"], "Henri Matisse’s painting Dance shows a ring of dancers."),
     F("Which painter was Matisse's friendly rival?", "Pablo Picasso", ["Claude Monet", "Paul Cézanne", "Georges Braque"], "Pablo Picasso was his rival and friend."),
@@ -14,7 +14,7 @@ export default [
     F("Which ocean is Easter Island in?", "Pacific", ["Atlantic", "Indian", "Southern"], "Easter Island lies in the Pacific."),
     F("Which country does Easter Island belong to?", "Chile", ["Peru", "New Zealand", "France"], "The Moai of Easter Island belongs to Chile."),
     F("What is the island's native name?", "Rapa Nui", ["Tahiti", "Aotearoa", "Hawaiki"], "Easter Island is also known by its Indigenous name Rapa Nui."),
-    F("Which way do most moai face?", "inland", ["out to sea", "north", "upward"], "Most face inland, toward villages."),
+    F("Which way do most moai face?", "inland", ["out to sea", "north", "upward"], "Most of Easter Island’s moai face inland, toward villages."),
     F("How do some experts think the moai were moved?", "walked with ropes", ["rolled on logs", "floated", "carried by giants"], "Some researchers propose that the moai were moved upright: they may have been walked with ropes by rocking them side to side."),
   ]),
   T('hot-air-balloons', 'Hot Air Balloons', [
@@ -22,7 +22,7 @@ export default [
     F("In which year did the first crewed balloon flight happen?", "1783", ["1683", "1883", "1903"], "The first crewed flight was in 1783."),
     F("Which animals were the first balloon passengers?", "farm animals", ["two dogs", "a cat", "mice"], "A sheep, a duck and a rooster, all farm animals, flew first."),
     F("What makes a hot air balloon rise?", "hot air is lighter", ["helium", "magnets", "wind only"], "Hot Air Balloons rises because hot air is lighter."),
-    F("What is the balloon's basket made of traditionally?", "wicker", ["steel", "plastic", "glass"], "The basket is woven wicker."),
+    F("What is the balloon's basket made of traditionally?", "wicker", ["steel", "plastic", "glass"], "A hot air balloon’s basket is traditionally woven wicker."),
     F("Which Turkish region is famous for balloon rides at dawn?", "Cappadocia", ["Antalya", "Bodrum", "Izmir"], "Cappadocia fills with balloons at dawn."),
   ]),
   T('silk-road', 'The Silk Road', [
@@ -31,7 +31,7 @@ export default [
     F("Which German geographer coined the name Silk Road?", "Ferdinand von Richthofen", ["Alexander von Humboldt", "Carl Ritter", "Sven Hedin"], "Ferdinand von Richthofen coined the name Silk Road."),
     F("Which disease spread along trade routes in the 1340s?", "the Black Death", ["smallpox", "cholera", "measles"], "Along them spread the Black Death."),
     F("Which Uzbek city was a Silk Road jewel?", "Samarkand", ["Tashkent", "Almaty", "Baku"], "The Uzbek city Samarkand was a Silk Road jewel."),
-    F("What were roadside inns for caravans called?", "caravanserais", ["hostels", "motels", "pagodas"], "Caravans rested in caravanserais."),
+    F("What were roadside inns for caravans called?", "caravanserais", ["hostels", "motels", "pagodas"], "On the Silk Road, caravans rested in caravanserais."),
   ]),
   T('ants', 'Ants', [
     F("What is the egg-laying leader of an ant colony called?", "queen", ["king", "chief", "mother"], "The colony's eggs come from the queen."),

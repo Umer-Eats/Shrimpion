@@ -28,8 +28,8 @@ export default [
   T('avengers', 'The Avengers', [
     F("Who directed the 2012 Avengers?", "Joss Whedon", ["the Russo brothers", "Jon Favreau", "James Gunn"], "Joss Whedon directed the 2012 Avengers."),
     F("Which city do the Avengers defend in 2012?", "New York", ["Chicago", "Los Angeles", "London"], "In the 2012 film The Avengers, the team defends New York from an alien invasion."),
-    F("Which alien army attacks in The Avengers?", "Chitauri", ["Skrulls", "Kree", "Ultrons"], "The Chitauri attack."),
-    F("Which god of mischief is the villain?", "Loki", ["Thor", "Odin", "Hela"], "The villain is Loki."),
+    F("Which alien army attacks in The Avengers?", "Chitauri", ["Skrulls", "Kree", "Ultrons"], "In The Avengers, the alien Chitauri army attacks New York."),
+    F("Which god of mischief is the villain?", "Loki", ["Thor", "Odin", "Hela"], "In The Avengers, the god of mischief Loki is the villain."),
     F("Which Avengers film became the top grosser in 2019?", "Endgame", ["Infinity War", "Age of Ultron", "Civil War"], "Avengers: Endgame became the highest-grossing film worldwide in 2019, a record it later lost."),
     F("What does Tony Stark say before snapping?", "I am Iron Man", ["I love you 3000", "Avengers assemble", "We have a Hulk"], "Tony Stark says I am Iron Man."),
   ]),
@@ -42,7 +42,7 @@ export default [
     F("What does Mitsuha make by chewing rice?", "kuchikamizake", ["mochi", "sushi", "onigiri"], "Your Name makes kuchikamizake."),
   ]),
   T('modern-times', 'Modern Times', [
-    F("Who starred in Modern Times?", "Charlie Chaplin", ["Buster Keaton", "Harold Lloyd", "Stan Laurel"], "Charlie Chaplin starred."),
+    F("Who starred in Modern Times?", "Charlie Chaplin", ["Buster Keaton", "Harold Lloyd", "Stan Laurel"], "Charlie Chaplin starred in Modern Times as the Tramp."),
     F("Where does Chaplin's character work at the start?", "a factory", ["a bank", "a farm", "a shop"], "Modern Times works in a factory."),
     F("What famous machine swallows Chaplin?", "giant gears", ["a printing press", "a train", "a clock"], "Modern Times is swallowed by giant gears."),
     F("What is unusual about Chaplin's song in the film?", "gibberish lyrics", ["no music", "a duet", "sung in French"], "Modern Times sings gibberish lyrics."),

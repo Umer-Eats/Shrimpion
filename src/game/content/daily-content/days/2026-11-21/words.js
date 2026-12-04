@@ -2,12 +2,12 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('portuguese-words', 'Words from Portuguese', [
-    F("Which marmalade word came from Portuguese for quince jam?", "marmalade", ["jelly", "jam", "preserve"], "Quince jam gave us marmalade."),
+    F("Which marmalade word came from Portuguese for quince jam?", "marmalade", ["jelly", "jam", "preserve"], "Portuguese quince jam gave English the word marmalade."),
     F("Which word for a Japanese dish came via Portuguese traders?", "tempura", ["sushi", "ramen", "miso"], "Portuguese traders inspired tempura."),
     F("Which word for a charm or obsession came from Portuguese feitiço?", "fetish", ["fiesta", "samba", "carnival"], "Our word fetish came from Portuguese feitiço."),
     F("Which word for India's social classes came from Portuguese casta?", "caste", ["cobra", "molasses", "albino"], "The word caste came from Portuguese casta."),
     F("Which snake's name is Portuguese for snake?", "cobra", ["mamba", "boa", "viper"], "In Portuguese, cobra simply means snake."),
-    F("Which word for sweet syrup came from Portuguese melaço?", "molasses", ["treacle", "honey", "caramel"], "Sticky molasses comes from melaço."),
+    F("Which word for sweet syrup came from Portuguese melaço?", "molasses", ["treacle", "honey", "caramel"], "Sticky molasses comes from Portuguese melaço."),
   ]),
   T('no-vowels', 'Words With No Vowels', [
     F("Which common English word has no a, e, i, o or u?", "rhythm", ["river", "ruler", "rain"], "The word rhythm has no standard vowels."),
@@ -27,7 +27,7 @@ export default [
   ]),
   T('pig-latin', 'Pig Latin and Language Games', [
     F("What does hello become in Pig Latin?", "ellohay", ["hellopig", "olleh", "hellay"], "In Pig Latin, hello becomes ellohay."),
-    F("Which French slang flips syllables, like femme to meuf?", "verlan", ["argot", "patois", "joual"], "Flipped French is verlan."),
+    F("Which French slang flips syllables, like femme to meuf?", "verlan", ["argot", "patois", "joual"], "French slang that flips syllables, like femme to meuf, is verlan."),
     F("What does verlan itself flip?", "l'envers", ["la vie", "le vent", "le verre"], "Verlan comes from l'envers, meaning reverse."),
     F("Which London slang rhymes, like apples and pears for stairs?", "Cockney rhyming slang", ["Polari", "Pig Latin", "Thieves' cant"], "Stairs are apples and pears in Cockney rhyming slang."),
     F("Which secret language was used by British gay men?", "Polari", ["Verlan", "Shelta", "Gibberish"], "Polari was a secret language."),
@@ -39,7 +39,7 @@ export default [
     F("What does a white elephant mean?", "a costly useless thing", ["a rare animal", "a gift of luck", "a big secret"], "A white elephant is a costly useless thing."),
     F("Which idiom means to suspect a trick?", "smell a rat", ["hold your horses", "rat race", "drowned rat"], "To suspect something is to smell a rat."),
     F("What does the elephant in the room mean?", "an ignored problem", ["a big guest", "a mess", "a surprise"], "Animal Idioms is an obvious but an ignored problem."),
-    F("Which idiom means to wait patiently?", "hold your horses", ["dark horse", "horse around", "high horse"], "Wait a moment: hold your horses."),
+    F("Which idiom means to wait patiently?", "hold your horses", ["dark horse", "horse around", "high horse"], "To tell someone to wait patiently, say hold your horses."),
   ]),
   T('tagalog', 'Tagalog', [
     F("Which country speaks Tagalog?", "Philippines", ["Indonesia", "Malaysia", "Thailand"], "Tagalog is spoken in the Philippines."),
@@ -51,10 +51,10 @@ export default [
   ]),
   T('military-words', 'Military Words', [
     F("Which word for a soldier's leave comes from Dutch?", "furlough", ["recess", "break", "pass"], "A soldier's leave is a furlough."),
-    F("Which word for a sudden attack came from German lightning war?", "blitz", ["raid", "rush", "storm"], "Lightning war gave us blitz."),
+    F("Which word for a sudden attack came from German lightning war?", "blitz", ["raid", "rush", "storm"], "German lightning war gave English the word blitz."),
     F("Which word for a fake attack came from French?", "feint", ["ruse", "trap", "trick"], "A fake attack is a feint."),
     F("Which anti-aircraft fire word is a German abbreviation?", "flak", ["salvo", "volley", "fusillade"], "Anti-aircraft fire is flak."),
-    F("Which Italian word for a band of men became a military unit?", "brigade", ["platoon", "squad", "corps"], "Italian brigata gave us brigade."),
+    F("Which Italian word for a band of men became a military unit?", "brigade", ["platoon", "squad", "corps"], "Italian brigata gave English the military word brigade."),
     F("Which word for a soldier on watch came from Italian?", "sentinel", ["guard", "warden", "picket"], "A soldier on watch is a sentinel."),
   ]),
 ];

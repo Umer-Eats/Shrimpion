@@ -3,11 +3,11 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('march-madness', 'March Madness', [
     F("Which sport is March Madness?", "college basketball", ["college football", "baseball", "ice hockey"], "March Madness is a college basketball tournament."),
-    F("How many teams start the men's tournament?", "68", ["32", "64", "100"], "The field has 68 teams."),
-    F("What is a filled-out tournament prediction sheet called?", "a bracket", ["a ladder", "a slate", "a draw"], "Fans fill out a bracket."),
+    F("How many teams start the men's tournament?", "68", ["32", "64", "100"], "The men’s March Madness tournament starts with 68 teams."),
+    F("What is a filled-out tournament prediction sheet called?", "a bracket", ["a ladder", "a slate", "a draw"], "During March Madness, fans fill out a bracket of predictions."),
     F("What are the last four teams called?", "Final Four", ["Elite Eight", "Sweet Sixteen", "Top Four"], "The last four are the Final Four."),
     F("What do winners traditionally cut down?", "the nets", ["the ropes", "the banners", "the hoops"], "Winners cut down the nets."),
-    F("Which school has won the most men's titles?", "UCLA", ["Duke", "Kentucky", "Kansas"], "UCLA has won the most titles."),
+    F("Which school has won the most men's titles?", "UCLA", ["Duke", "Kentucky", "Kansas"], "UCLA has won the most men’s March Madness titles."),
   ]),
   T('kareem', 'Kareem Abdul-Jabbar', [
     F("What was Kareem Abdul-Jabbar's signature shot?", "skyhook", ["jump hook", "fadeaway", "dunk"], "Kareem Abdul-Jabbar’s signature shot was the skyhook."),
@@ -21,7 +21,7 @@ export default [
     F("Which country hosts the Calgary Stampede?", "Canada", ["USA", "Mexico", "Australia"], "The Stampede is in Canada."),
     F("What kind of event is the Stampede?", "rodeo", ["marathon", "car race", "horse show"], "The Calgary Stampede is a huge rodeo."),
     F("What is the Stampede nicknamed?", "Greatest Outdoor Show", ["Wild West Week", "Big Roundup", "Cowboy Cup"], "The Calgary Stampede calls itself the Greatest Outdoor Show on Earth."),
-    F("Which race uses horse-drawn wagons?", "chuckwagon racing", ["harness racing", "barrel racing", "steeplechase"], "Fans love chuckwagon racing."),
+    F("Which race uses horse-drawn wagons?", "chuckwagon racing", ["harness racing", "barrel racing", "steeplechase"], "At the Calgary Stampede, fans love chuckwagon racing."),
     F("How long does the Stampede last?", "ten days", ["one day", "three days", "a month"], "The Calgary Stampede lasts ten days in July."),
     F("Which hat does almost everyone wear at the Stampede?", "cowboy hat", ["top hat", "beret", "baseball cap"], "Everyone wears a cowboy hat."),
   ]),
@@ -43,7 +43,7 @@ export default [
   ]),
   T('high-jump', 'The High Jump', [
     F("What backwards technique dominates the high jump?", "Fosbury Flop", ["scissors kick", "straddle", "Western roll"], "Most jumpers use the Fosbury Flop."),
-    F("At which Olympics did Dick Fosbury win with his flop?", "Mexico City 1968", ["Tokyo 1964", "Munich 1972", "Rome 1960"], "Fosbury won at Mexico City 1968."),
+    F("At which Olympics did Dick Fosbury win with his flop?", "Mexico City 1968", ["Tokyo 1964", "Munich 1972", "Rome 1960"], "Dick Fosbury won the high jump with his flop at Mexico City 1968."),
     F("Who holds the men's world record of 2.45 m?", "Javier Sotomayor", ["Mutaz Barshim", "Dick Fosbury", "Gianmarco Tamberi"], "Javier Sotomayor jumped 2.45 m."),
     F("Which two jumpers shared gold at Tokyo 2020?", "Barshim and Tamberi", ["Bolt and Blake", "Sotomayor and Fosbury", "Lewis and Powell"], "Barshim and Tamberi agreed to share men’s high jump gold at the Tokyo 2020 Olympics."),
     F("How many failed attempts at a height knock you out?", "three", ["two", "four", "five"], "Missing three times in a row knocks you out."),
@@ -55,6 +55,6 @@ export default [
     F("Which country dominates bandy?", "Sweden", ["Canada", "USA", "Japan"], "Sweden and Russia dominate bandy."),
     F("How many players per side in bandy?", "11", ["5", "6", "9"], "Each side has 11 players."),
     F("Which sport is bandy often called a cousin of?", "field hockey", ["curling", "lacrosse", "polo"], "Bandy is a cousin of field hockey on ice."),
-    F("What color is the bandy ball?", "orange", ["black", "white", "green"], "The ball is bright orange."),
+    F("What color is the bandy ball?", "orange", ["black", "white", "green"], "The ball in bandy is bright orange."),
   ]),
 ];

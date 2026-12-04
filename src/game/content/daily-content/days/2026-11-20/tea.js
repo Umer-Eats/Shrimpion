@@ -20,7 +20,7 @@ export default [
     F("Which famous Liu'an green tea is unrelated?", "Liu'an Guapian", ["Longjing", "Biluochun", "Huangshan Maofeng"], "Liu'an Guapian is a green tea."),
   ]),
   T('twinings', 'Twinings on the Strand', [
-    F("In which city is the Twinings shop on the Strand?", "London", ["Bath", "Edinburgh", "Dublin"], "The shop is in London."),
+    F("In which city is the Twinings shop on the Strand?", "London", ["Bath", "Edinburgh", "Dublin"], "The Twinings tea shop on the Strand is in London."),
     F("In which year did Thomas Twining open his shop?", "1706", ["1606", "1806", "1906"], "Thomas Twining opened in 1706."),
     F("What did the shop first sell besides tea?", "coffee", ["beer", "wine", "chocolate only"], "The Twinings shop on the Strand began as a coffee house before becoming known for tea."),
     F("What is special about the shop's logo?", "oldest in continuous use", ["it's a lion", "it's gold", "it moves"], "Twinings on the Strand’s logo is the oldest in continuous use."),
@@ -32,7 +32,7 @@ export default [
     F("Which dance craze from Argentina drove tea dances in 1913?", "tango", ["waltz", "polka", "salsa"], "In 1913, tango teas swept London."),
     F("Which London hotel was famous for tea dances?", "the Waldorf", ["the Savoy only", "the Hilton", "the Ritz Carlton"], "London's tea dances thrived at the Waldorf."),
     F("What was served with music at a tea dance?", "tea and cakes", ["wine and cheese", "beer", "nothing"], "Guests had tea and cakes."),
-    F("Which French word is used for a tea dance?", "thé dansant", ["bal masqué", "soirée", "café"], "In French it is a thé dansant."),
+    F("Which French word is used for a tea dance?", "thé dansant", ["bal masqué", "soirée", "café"], "In French, a tea dance is a thé dansant."),
     F("Which instrument group often played tea dances?", "a palm court orchestra", ["a rock band", "a brass band", "a DJ"], "Music came from a palm court orchestra."),
   ]),
   T('tenmoku', 'Tenmoku Bowls', [
@@ -47,7 +47,7 @@ export default [
     F("Which country is Rize in?", "Turkey", ["Georgia", "Iran", "Greece"], "Rize is in Turkey."),
     F("Which sea coast is Rize on?", "Black Sea", ["Mediterranean", "Aegean", "Caspian"], "Rize sits on the Black Sea."),
     F("What kind of glass is Turkish tea served in?", "tulip-shaped glass", ["mug", "bowl", "teacup"], "Turkish black tea, including tea grown in Rize, is commonly served in a tulip-shaped glass."),
-    F("Which double teapot is used in Turkey?", "çaydanlık", ["samovar", "kyusu", "gaiwan"], "Turks brew in a çaydanlık."),
+    F("Which double teapot is used in Turkey?", "çaydanlık", ["samovar", "kyusu", "gaiwan"], "In Turkey, tea is brewed in a çaydanlık, a double teapot."),
     F("Which country drinks the most tea per person?", "Turkey", ["UK", "China", "India"], "Per person, Turkey drinks the most."),
     F("In which decade did Rize's tea industry take off?", "1940s", ["1840s", "1890s", "1990s"], "Rize Tea Gardens took off in the 1940s."),
   ]),

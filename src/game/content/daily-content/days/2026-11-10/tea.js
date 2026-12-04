@@ -31,8 +31,8 @@ export default [
     F("What is the duck marinated in before smoking?", "spices and wine", ["milk", "honey only", "vinegar"], "The bird is marinated in spices and wine first."),
     F("Which Chinese province is tea-smoked duck from?", "Sichuan", ["Guangdong", "Fujian", "Hunan"], "Tea-smoked duck is from Sichuan."),
     F("Which two things are burned to smoke the duck?", "tea leaves and wood", ["coal", "paper", "straw"], "The Tea-Smoked Duck is smoked over tea leaves and wood."),
-    F("What kind of wood is often used?", "camphor wood", ["oak", "pine", "maple"], "Cooks often use camphor wood."),
-    F("What is the Chinese name of the dish?", "zhangcha ya", ["peking ya", "jiang ya", "kao ya"], "The dish is called zhangcha ya."),
+    F("What kind of wood is often used?", "camphor wood", ["oak", "pine", "maple"], "Cooks smoking tea-smoked duck often use camphor wood with the tea leaves."),
+    F("What is the Chinese name of the dish?", "zhangcha ya", ["peking ya", "jiang ya", "kao ya"], "In Chinese, tea-smoked duck is called zhangcha ya."),
     F("After smoking, how is the duck finished?", "steamed and fried", ["boiled", "raw", "baked only"], "The Tea-Smoked Duck is then steamed and fried."),
   ]),
   T('brown-betty', 'The Brown Betty Teapot', [

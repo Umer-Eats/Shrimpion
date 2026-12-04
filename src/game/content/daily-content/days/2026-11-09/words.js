@@ -22,8 +22,8 @@ export default [
     F("Which word stands for B?", "Bravo", ["Baker", "Boy", "Beta"], "In the NATO alphabet, B is Bravo."),
     F("Which word stands for Z?", "Zulu", ["Zebra", "Zero", "Zeta"], "In the NATO alphabet, Z is Zulu."),
     F("Which word stands for the letter X?", "X-ray", ["Xylophone", "Xerox", "Xenon"], "In the NATO alphabet, X is X-ray."),
-    F("Which word for C names a South American nation?", "Charlie", ["Chile", "Cuba", "Colombia"], "C is Charlie, not a country."),
-    F("Why is Alfa spelled with an f?", "so all can say it", ["a typo", "for French", "to save ink"], "Alfa uses an f so all can say it, since ph confuses many speakers."),
+    F("Which word for C names a South American nation?", "Charlie", ["Chile", "Cuba", "Colombia"], "In the NATO phonetic alphabet, C is Charlie, not the South American nation."),
+    F("Why is Alfa spelled with an f?", "so all can say it", ["a typo", "for French", "to save ink"], "The NATO phonetic alphabet spells Alfa with an f so all can say it, since ph confuses many speakers."),
   ]),
   T('arabic-script', 'Arabic Script', [
     F("In which direction is Arabic written?", "right to left", ["left to right", "top to bottom", "in a spiral"], "Arabic is written right to left."),

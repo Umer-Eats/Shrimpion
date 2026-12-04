@@ -4,7 +4,7 @@ export default [
   T('vectors', 'Vectors', [
     F("What two things does a vector have?", "size and direction", ["color and shape", "mass and age", "length only"], "A vector has size and direction."),
     F("What is a quantity with size but no direction called?", "a scalar", ["a vector", "a tensor", "a matrix"], "A quantity with size but no direction is called a scalar."),
-    F("Which is a vector: speed or velocity?", "velocity", ["speed", "both", "neither"], "Speed with direction is velocity."),
+    F("Which is a vector: speed or velocity?", "velocity", ["speed", "both", "neither"], "Speed with a direction is velocity, a vector."),
     F("What is a vector usually drawn as?", "an arrow", ["a circle", "a dot", "a square"], "A vector is drawn as an arrow."),
     F("Which rule adds vectors tip to tail?", "triangle rule", ["square rule", "circle rule", "zigzag rule"], "Tip to tail is the triangle rule."),
     F("Which physicist helped develop modern vector notation?", "Josiah Gibbs", ["Isaac Newton", "Galileo", "Kepler"], "American physicist Josiah Gibbs helped develop modern vector notation and vector calculus."),
@@ -26,7 +26,7 @@ export default [
     F("Which party trick was von Neumann known for as a boy?", "dividing big numbers", ["juggling", "magic tricks", "singing"], "John von Neumann was dividing big numbers in his head at six."),
   ]),
   T('gamblers-fallacy', "The Gambler's Fallacy", [
-    F("After five heads, what are the odds of tails on a fair coin?", "50 percent", ["higher", "lower", "zero"], "Each flip is still 50 percent."),
+    F("After five heads, what are the odds of tails on a fair coin?", "50 percent", ["higher", "lower", "zero"], "After five heads, each flip of a fair coin is still 50 percent tails."),
     F("Which casino gave its name to the fallacy in 1913?", "Monte Carlo", ["Las Vegas", "Macau", "Atlantic City"], "The gambler’s fallacy is also called the Monte Carlo fallacy after a long roulette streak reported at the casino in 1913."),
     F("What color came up 26 times in a row?", "black", ["red", "green", "white"], "The roulette ball landed on black 26 times."),
     F("What are fair coin flips called because they don't affect each other?", "independent", ["linked", "dependent", "biased"], "Successive flips of a fair coin are independent events: an earlier result does not change the probability on the next flip."),
@@ -42,7 +42,7 @@ export default [
     F("Which device later replaced counting rods in China?", "the abacus", ["the slide rule", "the calculator", "paper"], "In China, the abacus gradually replaced counting rods for many everyday calculations."),
   ]),
   T('origami-math', 'Origami Mathematics', [
-    F("Which task, impossible with ruler and compass, can folding do?", "angle trisection", ["bisection", "a square", "a circle"], "Folding allows angle trisection."),
+    F("Which task, impossible with ruler and compass, can folding do?", "angle trisection", ["bisection", "a square", "a circle"], "Origami folding allows angle trisection, impossible with ruler and compass."),
     F("Which space telescope's mirror folds like origami?", "James Webb", ["Hubble", "Kepler", "Spitzer"], "The James Webb mirror folds up."),
     F("Which Japanese fold packs maps and solar panels?", "Miura fold", ["crane fold", "boat fold", "fan fold"], "The Miura fold packs solar panels."),
     F("How many times can you fold paper in half, the myth says?", "seven", ["three", "twelve", "a hundred"], "A common paper-folding myth claimed a sheet could be folded in half only seven times, but Britney Gallivan disproved that limit."),
@@ -55,6 +55,6 @@ export default [
     F("Who proved π transcendental in 1882?", "Ferdinand Lindemann", ["Georg Cantor", "David Hilbert", "Carl Gauss"], "Ferdinand Lindemann proved π transcendental in 1882."),
     F("Which old puzzle did π's transcendence settle?", "squaring the circle", ["the bridges", "four colors", "Fermat's theorem"], "Transcendental Numbers proved squaring the circle impossible."),
     F("Who built the first known transcendental number?", "Joseph Liouville", ["Leonhard Euler", "Isaac Newton", "Euclid"], "In 1844, Joseph Liouville proved that numbers could be transcendental and gave the first explicit examples."),
-    F("Are most real numbers transcendental?", "yes, almost all", ["no, few", "none are", "half"], "Cantor showed yes, almost all are."),
+    F("Are most real numbers transcendental?", "yes, almost all", ["no, few", "none are", "half"], "Are most real numbers transcendental? Georg Cantor’s answer: yes, almost all of them are."),
   ]),
 ];

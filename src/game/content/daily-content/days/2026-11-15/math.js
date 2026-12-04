@@ -29,7 +29,7 @@ export default [
   ]),
   T('equals-sign', 'The Equals Sign', [
     F("Who invented the equals sign?", "Robert Recorde", ["Isaac Newton", "René Descartes", "Euclid"], "Robert Recorde invented the equals sign."),
-    F("In which year was the equals sign introduced?", "1557", ["1057", "1757", "1857"], "Robert Recorde was introduced in 1557."),
+    F("In which year was the equals sign introduced?", "1557", ["1057", "1757", "1857"], "Robert Recorde introduced the equals sign in 1557."),
     F("Why did Recorde choose two parallel lines?", "nothing is more equal", ["they looked nice", "for speed", "by accident"], "Robert Recorde said nothing is more equal than two parallels."),
     F("Which country was Robert Recorde from?", "Wales", ["Scotland", "Ireland", "France"], "Robert Recorde was from Wales."),
     F("How long were Recorde's first equals signs?", "very long", ["very short", "dotted", "curved"], "Robert Recorde’s first signs were very long."),

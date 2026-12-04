@@ -29,7 +29,7 @@ export default [
   ]),
   T('sleep', 'Sleep', [
     F("About how many hours of sleep do adults need?", "7 to 9", ["3 to 4", "5 to 6", "11 to 12"], "Adults need about 7 to 9 hours of sleep."),
-    F("What does REM stand for?", "rapid eye movement", ["rest every minute", "real energy mode", "relaxed eye muscles"], "REM means rapid eye movement."),
+    F("What does REM stand for?", "rapid eye movement", ["rest every minute", "real energy mode", "relaxed eye muscles"], "In sleep science, REM means rapid eye movement."),
     F("In which sleep stage do most vivid dreams happen?", "REM sleep", ["deep sleep", "light sleep", "awake"], "Most vivid dreams happen in REM sleep."),
     F("Which hormone makes us sleepy at night?", "melatonin", ["adrenaline", "insulin", "cortisol"], "The hormone melatonin makes us sleepy."),
     F("What is the body's daily clock called?", "circadian rhythm", ["heartbeat", "metabolism", "pulse"], "The body's daily clock is the circadian rhythm."),

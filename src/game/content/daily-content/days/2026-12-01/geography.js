@@ -12,7 +12,7 @@ export default [
   T('shannon', 'The Shannon', [
     F("Which country's longest river is the Shannon?", "Ireland", ["Scotland", "Wales", "Iceland"], "The Shannon is the longest river in Ireland."),
     F("Which pot-shaped pool is the Shannon's traditional source?", "Shannon Pot", ["Shannon Well", "Lough Ree", "Shannon Spring"], "Legend puts its source at the Shannon Pot."),
-    F("Which goddess gave the Shannon its name in legend?", "Sionnan", ["Brigid", "Danu", "Macha"], "Legend says Sionnan drowned seeking wisdom."),
+    F("Which goddess gave the Shannon its name in legend?", "Sionnan", ["Brigid", "Danu", "Macha"], "In legend, the River Shannon is named after Sionnan, who drowned seeking wisdom."),
     F("Which city stands at the Shannon's estuary?", "Limerick", ["Galway", "Cork", "Sligo"], "Limerick sits where the Shannon widens to the sea."),
     F("Which 1920s power plant dammed the Shannon?", "Ardnacrusha", ["Poolbeg", "Moneypoint", "Turlough"], "Ardnacrusha was a huge project for the young state."),
     F("Which airport near the river pioneered duty-free shopping?", "Shannon Airport", ["Dublin Airport", "Knock Airport", "Cork Airport"], "The first duty-free shop opened at Shannon Airport in 1947."),

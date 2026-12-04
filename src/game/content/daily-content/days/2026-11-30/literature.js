@@ -17,7 +17,7 @@ export default [
     F("Which Murakami novel is named after a Beatles song?", "Norwegian Wood", ["Hey Jude", "Yesterday", "Let It Be"], "Haruki Murakami wrote Norwegian Wood."),
     F("Which business did Murakami run before writing?", "a jazz bar", ["a bookshop", "a café", "a record store"], "Haruki Murakami ran a jazz bar."),
     F("Which sport does Murakami write a memoir about?", "running", ["swimming", "baseball", "cycling"], "Haruki Murakami wrote about running."),
-    F("Which animal appears often in Murakami's books?", "cats", ["dogs", "horses", "fish"], "Lost cats appear often."),
+    F("Which animal appears often in Murakami's books?", "cats", ["dogs", "horses", "fish"], "Lost cats appear often in Haruki Murakami’s books."),
     F("Which three-volume novel by Murakami echoes Orwell's 1984?", "1Q84", ["Kafka on the Shore", "IQ84", "After Dark"], "Haruki Murakami’s three-volume novel 1Q84 takes its title from George Orwell’s 1984."),
   ]),
   T('candide', 'Candide', [
@@ -25,7 +25,7 @@ export default [
     F("Which tutor says all is for the best?", "Pangloss", ["Martin", "Cacambo", "Cunégonde"], "Pangloss says all is for the best."),
     F("Which philosophy does Candide mock?", "optimism", ["stoicism", "nihilism", "cynicism"], "Candide mocks optimism."),
     F("What is Candide's final advice?", "cultivate our garden", ["love your enemy", "seek gold", "trust no one"], "Candide says we must cultivate our garden."),
-    F("Which real disaster appears in Candide?", "Lisbon earthquake", ["Great Fire of London", "Black Death", "Vesuvius"], "The Lisbon earthquake appears."),
+    F("Which real disaster appears in Candide?", "Lisbon earthquake", ["Great Fire of London", "Black Death", "Vesuvius"], "Voltaire’s Candide includes the real Lisbon earthquake of 1755."),
     F("Which golden land does Candide visit?", "El Dorado", ["Atlantis", "Shangri-La", "Utopia"], "Candide visits El Dorado."),
   ]),
   T('ebb', 'Elizabeth Barrett Browning', [
@@ -33,7 +33,7 @@ export default [
     F("Which poet did Elizabeth Barrett marry?", "Robert Browning", ["Lord Byron", "Percy Shelley", "John Keats"], "Elizabeth Barrett Browning married Robert Browning."),
     F("Which Italian city did the Brownings settle in?", "Florence", ["Rome", "Venice", "Naples"], "Elizabeth and Robert Browning settled in Florence."),
     F("What were Sonnets from the Portuguese really?", "love poems to Robert", ["translations", "travel diaries", "songs"], "Elizabeth Barrett Browning’s Sonnets from the Portuguese were love poems to Robert."),
-    F("Which dog did Virginia Woolf write a biography of?", "Flush", ["Fido", "Max", "Rover"], "Woolf wrote about Flush, her spaniel."),
+    F("Which dog did Virginia Woolf write a biography of?", "Flush", ["Fido", "Max", "Rover"], "Virginia Woolf wrote a biography of Flush, Elizabeth Barrett Browning’s spaniel."),
     F("Why did the couple elope?", "her father forbade it", ["poverty", "war", "illness"], "Elizabeth Barrett Browning eloped with Robert Browning because her father forbade it."),
   ]),
   T('library-of-congress', 'The Library of Congress', [

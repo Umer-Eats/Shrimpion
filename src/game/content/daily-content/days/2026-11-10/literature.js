@@ -23,7 +23,7 @@ export default [
     F("Who wrote The Importance of Being Earnest?", "Oscar Wilde", ["George Bernard Shaw", "Noël Coward", "J. M. Barrie"], "Oscar Wilde wrote The Importance of Being Earnest."),
     F("In what object was baby Jack found?", "a handbag", ["a basket", "a box", "a trunk"], "Jack was found in a handbag."),
     F("At which London station was the handbag left?", "Victoria Station", ["Paddington", "King's Cross", "Waterloo"], "The handbag was left at Victoria Station."),
-    F("Which formidable aunt says A handbag?", "Lady Bracknell", ["Miss Prism", "Gwendolen", "Cecily"], "Lady Bracknell exclaims A handbag?"),
+    F("Which formidable aunt says A handbag?", "Lady Bracknell", ["Miss Prism", "Gwendolen", "Cecily"], "In The Importance of Being Earnest, Lady Bracknell exclaims A handbag?"),
     F("What is Algernon's imaginary sick friend called?", "Bunbury", ["Earnest", "Jack", "Chasuble"], "Algernon's imaginary sick friend is called Bunbury."),
     F("What kind of sandwiches does Algernon eat?", "cucumber", ["ham", "egg", "cheese"], "Algernon eats all the cucumber sandwiches."),
   ]),

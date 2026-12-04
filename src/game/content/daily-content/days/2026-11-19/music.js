@@ -4,7 +4,7 @@ export default [
   T('haydn', 'Joseph Haydn', [
     F("Which country was Joseph Haydn from?", "Austria", ["Germany", "Hungary", "Italy"], "Joseph Haydn was from Austria."),
     F("What is Haydn often called for his many symphonies?", "Father of the Symphony", ["King of Waltz", "Prince of Opera", "Master of Fugue"], "Joseph Haydn is the Father of the Symphony."),
-    F("Which Haydn symphony has a sudden loud chord?", "Surprise Symphony", ["Clock Symphony", "Farewell Symphony", "Military Symphony"], "The Surprise Symphony jolts listeners."),
+    F("Which Haydn symphony has a sudden loud chord?", "Surprise Symphony", ["Clock Symphony", "Farewell Symphony", "Military Symphony"], "Joseph Haydn’s Surprise Symphony jolts listeners with a sudden loud chord."),
     F("In which symphony do players leave one by one?", "Farewell Symphony", ["Surprise Symphony", "London Symphony", "Oxford Symphony"], "Players leave during the Farewell Symphony."),
     F("Which noble family employed Haydn for decades?", "Esterházy", ["Habsburg", "Medici", "Bourbon"], "Joseph Haydn served the Esterházy family."),
     F("Which national anthem uses a Haydn melody?", "Germany's", ["Austria's", "Britain's", "France's"], "The tune is now Germany's anthem."),
@@ -12,7 +12,7 @@ export default [
   T('daft-punk', 'Daft Punk', [
     F("Which country were Daft Punk from?", "France", ["Belgium", "Germany", "UK"], "Daft Punk were from France."),
     F("What did Daft Punk wear to hide their faces?", "robot helmets", ["masks", "hoods", "sunglasses"], "Daft Punk wore robot helmets."),
-    F("Which Daft Punk hit features Pharrell?", "Get Lucky", ["One More Time", "Around the World", "Digital Love"], "Pharrell sings on Get Lucky."),
+    F("Which Daft Punk hit features Pharrell?", "Get Lucky", ["One More Time", "Around the World", "Digital Love"], "Pharrell sings on Daft Punk’s Get Lucky."),
     F("Which Disney film did Daft Punk score in 2010?", "Tron: Legacy", ["Wall-E", "Bolt", "Frozen"], "In 2010, Daft Punk scored Tron: Legacy."),
     F("Which 2013 album won Album of the Year Grammy?", "Random Access Memories", ["Discovery", "Homework", "Human After All"], "The 2013 album Random Access Memories won."),
     F("Which song repeats its title 144 times?", "Around the World", ["One More Time", "Robot Rock", "Aerodynamic"], "Around the World repeats its title 144 times."),
@@ -22,16 +22,16 @@ export default [
     F("How many strings does a standard koto have?", "13", ["6", "21", "4"], "A standard koto has 13 strings."),
     F("What animal is the koto said to resemble?", "a dragon", ["a horse", "a snake", "a crane"], "The Koto’s body is likened to a dragon."),
     F("What do players wear on their fingers?", "picks", ["rings", "gloves", "thimbles"], "Players wear finger picks."),
-    F("What tree's wood is the koto body made from?", "paulownia", ["oak", "pine", "maple"], "The body is made from paulownia."),
-    F("Which famous koto piece evokes spring sea?", "Haru no Umi", ["Sakura", "Rokudan", "Chidori"], "Haru no Umi means spring sea."),
+    F("What tree's wood is the koto body made from?", "paulownia", ["oak", "pine", "maple"], "The body of the Japanese koto is made from paulownia wood."),
+    F("Which famous koto piece evokes spring sea?", "Haru no Umi", ["Sakura", "Rokudan", "Chidori"], "The famous koto piece Haru no Umi means spring sea."),
   ]),
   T('edm', 'Electronic Dance Music', [
     F("Which city is the birthplace of house music?", "Chicago", ["Detroit", "London", "Berlin"], "House Electronic Dance Music began in Chicago."),
-    F("Which city gave birth to techno?", "Detroit", ["Chicago", "Ibiza", "Paris"], "Techno was born in Detroit."),
-    F("What is the moment before a big beat returns called?", "the drop", ["the fade", "the loop", "the hook"], "Crowds wait for the drop."),
+    F("Which city gave birth to techno?", "Detroit", ["Chicago", "Ibiza", "Paris"], "Techno, a style of electronic dance music, was born in Detroit."),
+    F("What is the moment before a big beat returns called?", "the drop", ["the fade", "the loop", "the hook"], "In electronic dance music, crowds wait for the drop."),
     F("Which Spanish island is famous for clubbing?", "Ibiza", ["Mallorca", "Tenerife", "Menorca"], "The Spanish island Ibiza is famous for clubbing."),
-    F("Which French DJ made Titanium with Sia?", "David Guetta", ["Avicii", "Tiësto", "Skrillex"], "Titanium came from David Guetta."),
-    F("Which Swedish DJ made Levels?", "Avicii", ["Kygo", "Calvin Harris", "Tiësto"], "Avicii made Levels."),
+    F("Which French DJ made Titanium with Sia?", "David Guetta", ["Avicii", "Tiësto", "Skrillex"], "The French DJ David Guetta made Titanium with Sia."),
+    F("Which Swedish DJ made Levels?", "Avicii", ["Kygo", "Calvin Harris", "Tiësto"], "The Swedish DJ Avicii made Levels."),
   ]),
   T('bayreuth', 'The Bayreuth Festival', [
     F("Which composer's operas are played at Bayreuth?", "Richard Wagner", ["Mozart", "Verdi", "Beethoven"], "Bayreuth plays only Richard Wagner."),
@@ -43,7 +43,7 @@ export default [
   ]),
   T('ed-sheeran', 'Ed Sheeran', [
     F("Which country is Ed Sheeran from?", "England", ["Ireland", "Scotland", "Australia"], "Ed Sheeran is from England."),
-    F("Which Sheeran song begins The club isn't the best place?", "Shape of You", ["Perfect", "Photograph", "Thinking Out Loud"], "Shape of You opens that way."),
+    F("Which Sheeran song begins The club isn't the best place?", "Shape of You", ["Perfect", "Photograph", "Thinking Out Loud"], "Ed Sheeran’s Shape of You opens with The club isn’t the best place."),
     F("What do his album titles use?", "maths symbols", ["colors", "animals", "numbers spelled"], "Ed Sheeran’s albums use maths symbols."),
     F("Which looping device does Sheeran use on stage?", "a loop pedal", ["a band", "a choir", "a laptop only"], "Ed Sheeran builds songs with a loop pedal."),
     F("Which TV fantasy did Sheeran cameo in?", "Game of Thrones", ["The Witcher", "Lord of the Rings", "Merlin"], "Ed Sheeran cameoed in Game of Thrones."),
@@ -54,7 +54,7 @@ export default [
     F("Which language is Gregorian chant sung in?", "Latin", ["Greek", "English", "French"], "Gregorian chant is sung in Latin."),
     F("Which pope is the chant named after?", "Gregory the Great", ["Leo X", "Pius II", "Urban II"], "Gregorian Chant is named for Gregory the Great."),
     F("How many melody lines does chant have?", "one", ["two", "four", "eight"], "Gregorian Chant has just one melody line."),
-    F("What is singing in one voice line called?", "monophony", ["polyphony", "harmony", "counterpoint"], "Single-line music is monophony."),
+    F("What is singing in one voice line called?", "monophony", ["polyphony", "harmony", "counterpoint"], "Gregorian chant is monophony: music sung in one voice line."),
     F("What square notes were used to write chant?", "neumes", ["staves", "tabs", "clefs"], "Gregorian Chant was written in neumes."),
   ]),
 ];

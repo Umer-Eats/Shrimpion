@@ -19,10 +19,10 @@ export default [
   ]),
   T('shamisen', 'The Shamisen', [
     F("Which country is the shamisen from?", "Japan", ["China", "Korea", "Vietnam"], "The shamisen is from Japan."),
-    F("What is the shamisen's neck made without?", "frets", ["strings", "pegs", "a bridge"], "The neck has no frets."),
+    F("What is the shamisen's neck made without?", "frets", ["strings", "pegs", "a bridge"], "The shamisen’s neck has no frets."),
     F("What is used to pluck the shamisen?", "a bachi", ["a bow", "fingers only", "a pick"], "The Shamisen is played with a bachi."),
     F("Which theater uses the shamisen?", "kabuki", ["opera", "ballet", "musical"], "The shamisen is played in the musical accompaniment for Japanese kabuki theater."),
-    F("Which loud folk style comes from northern Japan?", "Tsugaru-jamisen", ["enka", "J-pop", "gagaku"], "That style is Tsugaru-jamisen."),
+    F("Which loud folk style comes from northern Japan?", "Tsugaru-jamisen", ["enka", "J-pop", "gagaku"], "The loud shamisen folk style from northern Japan is Tsugaru-jamisen."),
     F("Which skin traditionally covered the shamisen?", "cat or dog skin", ["cow skin", "snake skin", "fish skin"], "The Shamisen used cat or dog skin."),
   ]),
   T('throat-singing', 'Throat Singing', [
@@ -42,7 +42,7 @@ export default [
     F("Which country was Handel born in?", "Germany", ["England", "Austria", "Italy"], "Handel, born in Halle, came from Germany."),
   ]),
   T('mariah-carey', 'Mariah Carey', [
-    F("Which Christmas song by Mariah Carey returns every year?", "All I Want for Christmas", ["Last Christmas", "Jingle Bell Rock", "Santa Baby"], "All I Want for Christmas returns."),
+    F("Which Christmas song by Mariah Carey returns every year?", "All I Want for Christmas", ["Last Christmas", "Jingle Bell Rock", "Santa Baby"], "Mariah Carey’s All I Want for Christmas returns to the charts every year."),
     F("Which vocal register is Mariah famous for?", "whistle register", ["bass", "baritone", "falsetto only"], "Mariah Carey is famous for the whistle register."),
     F("How many octaves is Mariah's range said to be?", "five", ["two", "three", "seven"], "Mariah Carey’s range is said to be five octaves."),
     F("What is Mariah's nickname from fans?", "Songbird Supreme", ["Queen B", "Material Girl", "Diva Supreme"], "Mariah Carey is the Songbird Supreme."),
@@ -52,7 +52,7 @@ export default [
   T('salieri', 'Antonio Salieri', [
     F("Which country was Antonio Salieri from?", "Italy", ["Austria", "Germany", "France"], "Antonio Salieri was from Italy."),
     F("Which city did Salieri work in as court composer?", "Vienna", ["Paris", "Rome", "Prague"], "Antonio Salieri worked in Vienna."),
-    F("Which film made Salieri famous as Mozart's rival?", "Amadeus", ["Immortal Beloved", "Farinelli", "Copying Beethoven"], "Amadeus made him famous."),
+    F("Which film made Salieri famous as Mozart's rival?", "Amadeus", ["Immortal Beloved", "Farinelli", "Copying Beethoven"], "The film Amadeus made Antonio Salieri famous as Mozart’s rival."),
     F("Which famous students did Salieri teach?", "Beethoven and Schubert", ["Bach and Handel", "Chopin and Liszt", "Verdi and Puccini"], "Antonio Salieri taught Beethoven and Schubert."),
     F("Did Salieri really poison Mozart?", "no evidence", ["yes", "confessed", "proven"], "There is no evidence that Antonio Salieri poisoned Mozart, despite the famous story."),
     F("Which piece did Salieri and Mozart co-write?", "a cantata", ["an opera", "a symphony", "a mass"], "Antonio Salieri and Wolfgang Amadeus Mozart co-wrote a cantata."),
