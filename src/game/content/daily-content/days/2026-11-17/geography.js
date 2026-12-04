@@ -53,8 +53,8 @@ export default [
     F("Which country's name means silver?", "Argentina", ["Chile", "Peru", "Bolivia"], "Argentina comes from the Latin for silver."),
     F("Which country is named after a line on the globe?", "Ecuador", ["Colombia", "Panama", "Guyana"], "Ecuador is named for the equator."),
     F("Which country is named after Simón Bolívar?", "Bolivia", ["Venezuela", "Colombia", "Ecuador"], "Bolivia is named for Bolívar."),
-    F("Which country's name means land of the Franks?", "France", ["Germany", "Belgium", "Andorra"], "France was land of the Franks."),
+    F("Which country's name means land of the Franks?", "France", ["Germany","Belgium","Andorra"], "The country name France derives from a name meaning land of the Franks."),
     F("Which country's name comes from Portuguese for little Venice?", "Venezuela", ["Venice", "Uruguay", "Paraguay"], "The name Venezuela means little Venice."),
-    F("Which country's name means low lands?", "Netherlands", ["Belgium", "Denmark", "Poland"], "The Netherlands are the low lands."),
+    F("Which country's name means low lands?", "Netherlands", ["Belgium","Denmark","Poland"], "The country name Netherlands means low lands."),
   ]),
 ];

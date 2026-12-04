@@ -25,7 +25,7 @@ export default [
     F("Which prize did Perelman turn down in 2006?", "Fields Medal", ["Nobel Prize", "Abel Prize", "Wolf Prize"], "Grigori Perelman turned down the Fields Medal in 2006 after proving the Poincaré conjecture."),
     F("How much prize money did Perelman refuse?", "one million dollars", ["ten dollars", "one thousand dollars", "a billion dollars"], "Perelman refused one million dollars."),
     F("What shape does the conjecture concern?", "sphere", ["cube", "torus", "cone"], "The conjecture concerns the sphere."),
-    F("Which Millennium Problem is the only one solved?", "Poincaré conjecture", ["Riemann hypothesis", "P vs NP", "Hodge conjecture"], "The Poincaré conjecture is the only one solved."),
+    F("Which Millennium Problem is the only one solved?", "Poincaré conjecture", ["Riemann hypothesis", "P vs NP", "Hodge conjecture"], "The Poincaré conjecture is the only one of the seven Millennium Prize Problems that has been solved."),
   ]),
   T('antikythera', 'The Antikythera Mechanism', [
     F("What is the Antikythera mechanism often called?", "the first computer", ["the first clock", "the first engine", "the first robot"], "The Antikythera Mechanism is often called the first computer."),

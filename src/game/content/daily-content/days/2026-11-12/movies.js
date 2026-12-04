@@ -4,7 +4,7 @@ export default [
   T('gladiator', 'Gladiator', [
     F("Which actor played Maximus in Gladiator?", "Russell Crowe", ["Mel Gibson", "Brad Pitt", "Gerard Butler"], "Russell Crowe played Maximus in Gladiator."),
     F("Who directed Gladiator?", "Ridley Scott", ["James Cameron", "Oliver Stone", "Wolfgang Petersen"], "Ridley Scott directed Gladiator."),
-    F("Which emperor is the villain in Gladiator?", "Commodus", ["Nero", "Caligula", "Augustus"], "The villain is the emperor Commodus."),
+    F("Which emperor is the villain in Gladiator?", "Commodus", ["Nero", "Caligula", "Augustus"], "Emperor Commodus is the villain in the film Gladiator."),
     F("Which actor played Commodus?", "Joaquin Phoenix", ["Jared Leto", "Heath Ledger", "Christian Bale"], "Joaquin Phoenix played Commodus."),
     F("What does Maximus say his name is in the arena?", "Maximus Decimus Meridius", ["Spartacus", "Ben-Hur", "Marcus Aurelius"], "Gladiator declares himself Maximus Decimus Meridius."),
     F("How many Oscars did Gladiator win?", "five", ["one", "three", "eleven"], "Gladiator won five Oscars, including Best Picture."),
@@ -35,10 +35,10 @@ export default [
   ]),
   T('mulan', 'Mulan', [
     F("Which country is the Mulan legend from?", "China", ["Japan", "Korea", "Vietnam"], "The Mulan legend is from China."),
-    F("Why does Mulan join the army?", "to save her father", ["for gold", "to marry", "for fame"], "Mulan joins to save her father from service."),
-    F("Which small dragon helps Mulan in the Disney film?", "Mushu", ["Cri-Kee", "Khan", "Sisu"], "The dragon Mushu helps Mulan."),
-    F("Which invading leader does Mulan fight?", "Shan Yu", ["Jafar", "Scar", "Shang"], "Mulan fights the invader Shan Yu."),
-    F("Which song asks when her reflection will show who she is?", "Reflection", ["Let It Go", "Part of Your World", "Colors of the Wind"], "Mulan’s song Reflection asks that question."),
+    F("Why does Mulan join the army?", "to save her father", ["for gold","to marry","for fame"], "In Disney's 1998 animated film Mulan, Mulan joins the army to save her father from military service."),
+    F("Which small dragon helps Mulan in the Disney film?", "Mushu", ["Cri-Kee","Khan","Sisu"], "In Disney's 1998 animated film Mulan, the dragon Mushu helps Mulan on her journey."),
+    F("Which invading leader does Mulan fight?", "Shan Yu", ["Jafar","Scar","Shang"], "In Disney's 1998 animated film Mulan, Mulan fights the invader Shan Yu."),
+    F("Which song asks when her reflection will show who she is?", "Reflection", ["Let It Go","Part of Your World","Colors of the Wind"], "In Disney's 1998 animated film Mulan, Mulan sings Reflection while questioning when her reflection will show her true self."),
     F("What poem tells the original Mulan story?", "The Ballad of Mulan", ["The Iliad", "The Odyssey", "Beowulf"], "The original story is told in The Ballad of Mulan."),
   ]),
   T('seven-samurai', 'Seven Samurai', [

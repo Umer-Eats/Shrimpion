@@ -45,10 +45,10 @@ export default [
   ]),
   T('iranian-tea', 'Iranian Tea', [
     F("What is tea called in Iran?", "chai", ["cha", "té", "shai only"], "In Iran, tea is called chai."),
-    F("How do many Iranians sweeten tea?", "sugar cube in the mouth", ["honey", "syrup", "no sugar"], "Many hold a sugar cube in the mouth."),
-    F("Which northern Iranian province grows tea?", "Gilan", ["Fars", "Kerman", "Isfahan"], "Gilan province grows tea."),
-    F("Which sea lies near Iran's tea gardens?", "Caspian Sea", ["Persian Gulf", "Red Sea", "Arabian Sea"], "The tea gardens lie near the Caspian Sea."),
-    F("Who brought tea growing to Iran in 1900?", "Kashef al-Saltaneh", ["Reza Shah", "Nasir al-Din", "Abbas Mirza"], "Around 1900, Kashef al-Saltaneh helped establish tea cultivation in Iran."),
-    F("What is the saffron rock sugar served with tea called?", "nabat", ["gaz", "sohan", "baklava"], "The saffron rock sugar served with tea is called nabat."),
+    F("How do many Iranians sweeten tea?", "sugar cube in the mouth", ["honey","syrup","no sugar"], "Many Iranian tea drinkers hold a sugar cube in the mouth while sipping tea."),
+    F("Which northern Iranian province grows tea?", "Gilan", ["Fars","Kerman","Isfahan"], "Gilan province in northern Iran grows tea."),
+    F("Which sea lies near Iran's tea gardens?", "Caspian Sea", ["Persian Gulf","Red Sea","Arabian Sea"], "Iran's tea gardens lie near the Caspian Sea."),
+    F("Who helped establish tea cultivation in Iran around 1900?", "Kashef al-Saltaneh", ["Reza Shah","Nasir al-Din","Abbas Mirza"], "Around 1900, Kashef al-Saltaneh helped establish tea cultivation in Iran."),
+    F("What is the saffron rock sugar served with tea called?", "nabat", ["gaz","sohan","baklava"], "The saffron rock sugar served with Iranian tea is called nabat."),
   ]),
 ];

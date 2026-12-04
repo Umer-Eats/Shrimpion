@@ -2,12 +2,12 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('original-six', "The NHL's Original Six", [
-    F("How many teams were in the NHL's Original Six?", "six", ["four", "eight", "twelve"], "The Original Six had six teams."),
-    F("Which Canadian team is in the Original Six with Toronto?", "Montreal Canadiens", ["Ottawa Senators", "Calgary Flames", "Vancouver Canucks"], "The Montreal Canadiens are one."),
-    F("Which Original Six team has won the most Stanley Cups?", "Montreal Canadiens", ["Toronto Maple Leafs", "Detroit Red Wings", "Boston Bruins"], "The Montreal Canadiens lead."),
-    F("Which Original Six team plays in Chicago?", "Blackhawks", ["Bulls", "Cubs", "Bears"], "Chicago's team is the Blackhawks."),
-    F("Which years did the Original Six era cover?", "1942 to 1967", ["1900 to 1920", "1970 to 1990", "1920 to 1940"], "The era ran from 1942 to 1967."),
-    F("Which New York team is in the Original Six?", "Rangers", ["Islanders", "Devils", "Sabres"], "The Rangers are one."),
+    F("How many teams were in the NHL's Original Six?", "six", ["four","eight","twelve"], "The NHL's Original Six era had six teams: Boston, Chicago, Detroit, Montreal, New York, and Toronto."),
+    F("Which Canadian team is in the Original Six with Toronto?", "Montreal Canadiens", ["Ottawa Senators","Calgary Flames","Vancouver Canucks"], "The Montreal Canadiens and Toronto Maple Leafs were the two Canadian teams in the NHL's Original Six."),
+    F("Which Original Six team has won the most Stanley Cups?", "Montreal Canadiens", ["Toronto Maple Leafs","Detroit Red Wings","Boston Bruins"], "The Montreal Canadiens have won more Stanley Cup championships than any other NHL Original Six team."),
+    F("Which Original Six team plays in Chicago?", "Blackhawks", ["Bulls","Cubs","Bears"], "The Chicago Blackhawks are the Chicago franchise among the NHL's Original Six."),
+    F("Which years did the Original Six era cover?", "1942 to 1967", ["1900 to 1920","1970 to 1990","1920 to 1940"], "The NHL's Original Six era lasted from 1942 to 1967."),
+    F("Which New York team is in the Original Six?", "Rangers", ["Islanders","Devils","Sabres"], "The New York Rangers are one of the NHL's Original Six franchises."),
   ]),
   T('bobby-orr', 'Bobby Orr', [
     F("Which sport did Bobby Orr play?", "ice hockey", ["baseball", "football", "lacrosse"], "Orr played ice hockey."),

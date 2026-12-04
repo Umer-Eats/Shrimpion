@@ -4,14 +4,14 @@ export default [
   T('words-from-dutch', 'Words from Dutch', [
     F("Which word for a small sailing boat for pleasure comes from Dutch?", "yacht", ["dinghy", "sloop", "ketch"], "The Dutch jacht gave English the yacht."),
     F("Which word for a sweet baked treat comes from Dutch koekje?", "cookie", ["biscuit", "cake", "muffin"], "The American cookie comes from Dutch koekje, little cake."),
-    F("Which word for a boss comes from Dutch baas?", "boss", ["chief", "master", "foreman"], "New Yorkers got the boss from Dutch baas."),
+    F("Which word for a boss comes from Dutch baas?", "boss", ["chief", "master", "foreman"], "The English word boss comes from the Dutch word baas."),
     F("Which word for a cabbage salad comes from Dutch koolsla?", "coleslaw", ["sauerkraut", "kimchi", "slaw dog"], "Dutch koolsla gave us coleslaw."),
     F("Which winter sport word comes from Dutch schaats?", "skate", ["sled", "ski", "luge"], "The word skate comes from Dutch schaats."),
     F("Which New York neighborhood name comes from Dutch for farm?", "the Bowery", ["Harlem", "Brooklyn", "Flatbush"], "Dutch bouwerij, farm, gave New York the Bowery."),
   ]),
   T('lost-letters', 'Lost Letters of English', [
     F("Which lost letter, þ, made a th sound?", "thorn", ["eth", "wynn", "yogh"], "The lost letter thorn made a th sound."),
-    F("Why do old signs say Ye Olde?", "printers used Y", ["it is French", "it means old", "it is a typo"], "Lacking thorn, printers used Y, so the became Ye."),
+    F("Why do old signs say Ye Olde?", "printers used Y", ["it is French", "it means old", "it is a typo"], "When the English letter thorn was unavailable, printers used Y in its place, producing spellings such as 'Ye' for 'the'."),
     F("Which lost letter, ð, also made a th sound?", "eth", ["thorn", "ash", "yogh"], "The letter eth, ð, also made a th sound."),
     F("Which letter æ is still used in Danish and Icelandic?", "ash", ["thorn", "wynn", "ethel"], "The letter æ, called ash, is still used in Danish."),
     F("Which lost letter ȝ survives in Scottish names like Menzies?", "yogh", ["wynn", "eth", "thorn"], "The letter yogh explains odd Scots spellings like Menzies."),

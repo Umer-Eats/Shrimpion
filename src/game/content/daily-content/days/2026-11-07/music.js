@@ -35,11 +35,11 @@ export default [
   ]),
   T('glastonbury', 'Glastonbury', [
     F("In which country is the Glastonbury Festival held?", "England", ["Scotland", "Wales", "Ireland"], "Glastonbury Festival is held in England."),
-    F("Which famous stage looks like a pyramid?", "Pyramid Stage", ["Main Stage", "Big Top", "Other Stage"], "The Pyramid Stage is the main stage."),
-    F("Who founded Glastonbury Festival on his farm?", "Michael Eavis", ["Richard Branson", "Bob Geldof", "John Peel"], "Michael Eavis founded the festival on his dairy farm."),
+    F("Which famous stage looks like a pyramid?", "Pyramid Stage", ["Main Stage","Big Top","Other Stage"], "The pyramid-shaped Pyramid Stage is the main stage at Glastonbury Festival."),
+    F("Who founded Glastonbury Festival on his farm?", "Michael Eavis", ["Richard Branson","Bob Geldof","John Peel"], "Michael Eavis founded Glastonbury Festival on his dairy farm."),
     F("In which year was the first Glastonbury Festival?", "1970", ["1960", "1985", "1995"], "The first Glastonbury Festival was in 1970."),
     F("What did the first festival-goers get free with their ticket?", "milk", ["cider", "a T-shirt", "a tent"], "Tickets to the first Glastonbury Festival included free milk from the farm."),
-    F("Why does the festival take a fallow year every few years?", "to rest the land", ["for money", "for weather", "for law"], "The festival skips a year now and then to rest the land."),
+    F("Why does Glastonbury Festival periodically take a fallow year?", "to rest the land", ["for money", "for weather", "for law"], "Glastonbury Festival periodically takes a fallow year to rest the land used for the festival."),
   ]),
   T('louis-armstrong', 'Louis Armstrong', [
     F("Which instrument did Louis Armstrong play?", "trumpet", ["saxophone", "piano", "clarinet"], "Louis Armstrong played the trumpet."),

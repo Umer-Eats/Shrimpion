@@ -3,9 +3,9 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('naismith-rules', 'The Naismith Rules', [
     F("How many original rules did basketball have?", "13", ["10", "21", "7"], "Basketball began with 13 rules."),
-    F("What were the first basketball hoops?", "peach baskets", ["metal rings", "barrels", "nets"], "The first hoops were peach baskets."),
+    F("What were the first basketball hoops?", "peach baskets", ["metal rings","barrels","nets"], "The first basketball hoops used by James Naismith were peach baskets."),
     F("What ball was first used in basketball?", "a soccer ball", ["a volleyball", "a rugby ball", "a medicine ball"], "The first basketball players used a soccer ball."),
-    F("What was banned in the original rules?", "running with the ball", ["passing", "shooting", "jumping"], "Banned in the original rules was running with the ball."),
+    F("What was banned in the original rules?", "running with the ball", ["passing","shooting","jumping"], "James Naismith's original basketball rules prohibited running with the ball."),
     F("Where are Naismith's original rules now?", "University of Kansas", ["Smithsonian", "NBA HQ", "Hall of Fame"], "The Naismith Rules are at the University of Kansas."),
     F("How much did the rules sell for in 2010?", "$4.3 million", ["$43,000", "$430,000", "$43 million"], "James Naismith’s original basketball rules sold at auction for $4.3 million in 2010."),
   ]),

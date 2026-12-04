@@ -50,9 +50,9 @@ export default [
     F("Which song from RRR won the Oscar for Best Original Song?", "Naatu Naatu", ["Jai Ho", "Chaiyya Chaiyya", "Kesariya"], "Naatu Naatu from RRR won the Oscar for Best Original Song in 2023."),
   ]),
   T('technicolor', 'Technicolor', [
-    F("What did Technicolor bring to films?", "color", ["sound", "3D", "widescreen"], "The process made Hollywood films burst into vivid color."),
+    F("What did Technicolor bring to films?", "vivid color", ["sound", "3D", "widescreen"], "The Technicolor process made Hollywood films appear in vivid color."),
     F("Which 1939 film switches from sepia to Technicolor when Dorothy reaches Oz?", "The Wizard of Oz", ["Snow White", "Fantasia", "Gone with the Wind"], "In the 1939 film The Wizard of Oz, the picture shifts from sepia to Technicolor as Dorothy enters Oz."),
-    F("Which three colors did the classic three-strip Technicolor process record?", "red, green and blue", ["red, yellow and blue", "cyan, magenta and yellow", "black, white and red"], "The three-strip camera recorded red, green and blue on separate films."),
+    F("Which three colors did the classic three-strip Technicolor process record?", "red, green and blue", ["red, yellow and blue", "cyan, magenta and yellow", "black, white and red"], "The three-strip Technicolor camera recorded red, green and blue components on separate strips of film."),
     F("Which Disney short was the first film in three-strip Technicolor?", "Flowers and Trees", ["Steamboat Willie", "The Three Little Pigs", "The Skeleton Dance"], "Disney's 1932 short Flowers and Trees was the first in three-strip Technicolor."),
     F("Which university gave the Tech in Technicolor its name?", "MIT", ["Caltech", "Stanford", "Georgia Tech"], "The Tech in Technicolor honors MIT, where two founders studied."),
     F("Who was the strict color adviser on Technicolor films?", "Natalie Kalmus", ["Edith Head", "Irene Sharaff", "Mary Blair"], "Natalie Kalmus was the color consultant who policed hues on Technicolor films."),

@@ -21,11 +21,11 @@ export default [
   ]),
   T('pygmalion', 'Pygmalion', [
     F("Who wrote Pygmalion?", "George Bernard Shaw", ["Oscar Wilde", "Noël Coward", "J. M. Barrie"], "George Bernard Shaw wrote Pygmalion."),
-    F("Which flower girl learns to speak like a lady?", "Eliza Doolittle", ["Mary Poppins", "Cosette", "Jane Eyre"], "Eliza Doolittle learns to speak like a lady."),
-    F("Which professor teaches Eliza?", "Henry Higgins", ["Colonel Pickering", "Alfred Doolittle", "Freddy Hill"], "Professor Henry Higgins teaches Eliza."),
+    F("Which flower girl learns to speak like a lady?", "Eliza Doolittle", ["Mary Poppins","Cosette","Jane Eyre"], "Eliza Doolittle is the flower girl who learns to speak like a lady in George Bernard Shaw's play Pygmalion."),
+    F("Which professor teaches Eliza?", "Henry Higgins", ["Colonel Pickering","Alfred Doolittle","Freddy Hill"], "Professor Henry Higgins teaches Eliza Doolittle in George Bernard Shaw's play Pygmalion."),
     F("Which musical is based on Pygmalion?", "My Fair Lady", ["Oliver!", "Cats", "Gigi"], "My Fair Lady is based on Pygmalion."),
-    F("In Greek myth, what does Pygmalion's statue do?", "comes to life", ["breaks", "sings", "vanishes"], "In myth, the sculptor's statue comes to life."),
-    F("Which prize did Shaw win for the film of Pygmalion?", "Oscar", ["Tony", "Emmy", "BAFTA"], "Shaw won an Oscar for the screenplay."),
+    F("In Greek myth, what does Pygmalion's statue do?", "comes to life", ["breaks","sings","vanishes"], "In the Greek myth of Pygmalion, the sculptor's statue comes to life."),
+    F("Which prize did Shaw win for the film of Pygmalion?", "Oscar", ["Tony","Emmy","BAFTA"], "George Bernard Shaw won an Oscar for the screenplay of the film adaptation of Pygmalion."),
   ]),
   T('percy-shelley', 'Percy Bysshe Shelley', [
     F("Which country was Percy Shelley from?", "England", ["Scotland", "Ireland", "Wales"], "Percy Percy Bysshe Shelley was from England."),

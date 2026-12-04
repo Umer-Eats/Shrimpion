@@ -26,12 +26,12 @@ export default [
     F("Which film won the Oscar for Makeup and Hairstyling at the 2014 ceremony?", "Dallas Buyers Club", ["Vice","Darkest Hour","Suicide Squad"], "The film Dallas Buyers Club won the Oscar for Makeup and Hairstyling at the 2014 ceremony."),
   ]),
   T("dec-rewrite-12-06-4", "Foreign Language Film Oscars · 2000–2019", [
-    F("Which film won the Oscar for Foreign Language Film at the 2019 ceremony?", "Mexico", ["Chile","The Salesman","Son of Saul"], "The film Mexico won the Oscar for Foreign Language Film at the 2019 ceremony."),
-    F("Which film won the Oscar for Foreign Language Film at the 2018 ceremony?", "Chile", ["Mexico","The Salesman","Son of Saul"], "The film Chile won the Oscar for Foreign Language Film at the 2018 ceremony."),
-    F("Which film won the Oscar for Foreign Language Film at the 2017 ceremony?", "The Salesman", ["Mexico","Chile","Son of Saul"], "The film The Salesman won the Oscar for Foreign Language Film at the 2017 ceremony."),
-    F("Which film won the Oscar for Foreign Language Film at the 2016 ceremony?", "Son of Saul", ["Mexico","Chile","The Salesman"], "The film Son of Saul won the Oscar for Foreign Language Film at the 2016 ceremony."),
-    F("Which film won the Oscar for Foreign Language Film at the 2015 ceremony?", "Ida", ["Mexico","Chile","The Salesman"], "The film Ida won the Oscar for Foreign Language Film at the 2015 ceremony."),
-    F("Which film won the Oscar for Foreign Language Film at the 2014 ceremony?", "The Great Beauty", ["Mexico","Chile","The Salesman"], "The film The Great Beauty won the Oscar for Foreign Language Film at the 2014 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2019 ceremony?", "Roma", ["A Fantastic Woman","The Salesman","Son of Saul"], "The film Roma, submitted by Mexico, won the Oscar for Foreign Language Film at the 2019 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2018 ceremony?", "A Fantastic Woman", ["Roma","The Salesman","Son of Saul"], "The film A Fantastic Woman, submitted by Chile, won the Oscar for Foreign Language Film at the 2018 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2017 ceremony?", "The Salesman", ["Roma","A Fantastic Woman","Son of Saul"], "The film The Salesman won the Oscar for Foreign Language Film at the 2017 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2016 ceremony?", "Son of Saul", ["Roma","A Fantastic Woman","The Salesman"], "The film Son of Saul won the Oscar for Foreign Language Film at the 2016 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2015 ceremony?", "Ida", ["Roma","A Fantastic Woman","The Salesman"], "The film Ida won the Oscar for Foreign Language Film at the 2015 ceremony."),
+    F("Which film won the Oscar for Foreign Language Film at the 2014 ceremony?", "The Great Beauty", ["Roma","A Fantastic Woman","The Salesman"], "The film The Great Beauty won the Oscar for Foreign Language Film at the 2014 ceremony."),
   ]),
   T("dec-rewrite-12-06-5", "Film Editing Oscars · 2000–2019", [
     F("Which film won the Oscar for Film Editing at the 2019 ceremony?", "Bohemian Rhapsody", ["Dunkirk","Hacksaw Ridge","Mad Max: Fury Road"], "The film Bohemian Rhapsody won the Oscar for Film Editing at the 2019 ceremony."),

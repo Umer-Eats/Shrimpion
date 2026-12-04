@@ -42,7 +42,7 @@ export default [
     F("Which display segments show calculator digits?", "seven segments", ["five dots", "ten bars", "a grid"], "Digits use seven segments."),
   ]),
   T('cylinders-cones', 'Cylinders and Cones', [
-    F("What fraction of a cylinder's volume is a matching cone?", "one-third", ["one-half", "two-thirds", "one-quarter"], "A cone holds one-third."),
+    F("What fraction of a cylinder's volume is a matching cone?", "one-third", ["one-half", "two-thirds", "one-quarter"], "A cone has one-third the volume of a cylinder with the same base area and height."),
     F("What do you get if you unroll a cylinder's side?", "a rectangle", ["a circle", "a triangle", "a sector"], "When the curved side of a cylinder is unrolled, its shape is a rectangle."),
     F("What do you get if you unroll a cone's side?", "a sector", ["a rectangle", "a square", "an oval"], "When the curved side of a cone is unrolled, its shape is a sector of a circle."),
     F("Which famous ice-cream holder is a cone?", "waffle cone", ["sundae cup", "tub", "stick"], "The waffle cone is a cone."),

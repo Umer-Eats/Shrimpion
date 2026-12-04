@@ -2,12 +2,12 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('womens-world-cup', "The Women's World Cup", [
-    F("In which year was the first Women's World Cup held?", "1991", ["1971", "1981", "2001"], "The first Women's World Cup was held in 1991."),
-    F("Which country hosted the first Women's World Cup?", "China", ["USA", "Sweden", "Germany"], "China hosted the first one."),
-    F("Which country has won the most Women's World Cups?", "USA", ["Germany", "Norway", "Japan"], "The USA has won the most Women's World Cups."),
-    F("Which country won the 2023 Women's World Cup?", "Spain", ["England", "USA", "Sweden"], "Spain won in 2023."),
+    F("In which year was the first Women's World Cup held?", "1991", ["1971","1981","2001"], "The first FIFA Women's World Cup football tournament was held in 1991."),
+    F("Which country hosted the first Women's World Cup?", "China", ["USA","Sweden","Germany"], "China hosted the first FIFA Women's World Cup in 1991."),
+    F("Through the 2023 tournament, which country had won the most FIFA Women's World Cups?", "USA", ["Germany","Norway","Japan"], "Through the 2023 tournament, the USA had won four FIFA Women's World Cup titles, more than any other country."),
+    F("Which country won the 2023 Women's World Cup?", "Spain", ["England","USA","Sweden"], "Spain won the 2023 FIFA Women's World Cup football tournament."),
     F("Which country co-hosted the 2023 tournament with Australia?", "New Zealand", ["Fiji", "Japan", "Indonesia"], "Australia and New Zealand co-hosted the 2023 FIFA Women’s World Cup."),
-    F("Which Brazilian has scored the most Women's World Cup goals?", "Marta", ["Formiga", "Sissi", "Cristiane"], "Marta has scored the most goals."),
+    F("Through the 2023 tournament, which Brazilian player had scored the most FIFA Women's World Cup goals?", "Marta", ["Formiga","Sissi","Cristiane"], "Through the 2023 tournament, Brazilian footballer Marta held the FIFA Women's World Cup scoring record with 17 goals."),
   ]),
   T('mia-hamm', 'Mia Hamm', [
     F("Which sport did Mia Hamm play?", "soccer", ["basketball", "tennis", "softball"], "Mia Hamm played soccer."),

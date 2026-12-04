@@ -54,7 +54,7 @@ export default [
     F("About how far below sea level is the Dead Sea?", "430 meters", ["43 meters", "4,300 meters", "4 meters"], "The Lowest Points on Land is about 430 meters below."),
     F("Which is Africa's lowest point?", "Lake Assal", ["Qattara", "Lake Chad", "Danakil"], "Africa's lowest is Lake Assal."),
     F("Which country is Lake Assal in?", "Djibouti", ["Ethiopia", "Eritrea", "Somalia"], "Lake Assal is in Djibouti."),
-    F("Which hot depression in Ethiopia is very low?", "Danakil Depression", ["Afar Rift", "Great Rift", "Ogaden"], "The Danakil Depression is very low."),
+    F("Which hot depression in Ethiopia is very low?", "Danakil Depression", ["Afar Rift","Great Rift","Ogaden"], "The Danakil Depression in Ethiopia is a hot, low-lying area below sea level."),
     F("Which is Europe's lowest point?", "Caspian Sea shore", ["Dead Sea", "Zuiderzee", "Black Sea shore"], "Europe's lowest is the Caspian Sea shore."),
   ]),
 ];

@@ -39,7 +39,7 @@ export default [
     F("What did awful once mean?", "full of awe", ["very bad", "ugly", "boring"], "At first, awful meant full of awe."),
     F("What did girl once mean in Middle English?", "any child", ["a queen", "a servant", "a bride"], "In Middle English, girl meant any child."),
     F("What did meat once mean?", "any food", ["beef only", "bread", "fruit"], "Long ago, meat meant any food."),
-    F("What is the shift of a word's meaning over time called?", "semantic change", ["grammar drift", "spelling reform", "phonics"], "Linguists call it semantic change."),
+    F("What is the shift of a word's meaning over time called?", "semantic change", ["grammar drift", "spelling reform", "phonics"], "Linguists call a shift in a word's meaning over time semantic change."),
   ]),
   T('kennings', 'Kennings', [
     F("What is a kenning?", "a poetic compound phrase", ["a rhyme", "a song", "a riddle"], "A kenning is a poetic compound phrase."),

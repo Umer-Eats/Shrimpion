@@ -39,7 +39,7 @@ export default [
     F("What is the name of Aladdin's monkey?", "Abu", ["Iago", "Rajah", "Apu"], "Aladdin's monkey is Abu."),
     F("Which song do Aladdin and Jasmine sing on a magic carpet?", "A Whole New World", ["Friend Like Me", "Prince Ali", "Arabian Nights"], "Aladdin sing A Whole New World on a magic carpet."),
     F("From which story collection, also called The Arabian Nights, does Aladdin come?", "1001 Nights", ["Aesop's Fables", "Grimm's Tales", "the Panchatantra"], "Aladdin was added to the 1001 Nights by a French translator."),
-    F("What is the name of the evil vizier?", "Jafar", ["Iago", "Sultan", "Razoul"], "The name of the evil vizier is Jafar."),
+    F("What is the name of the evil vizier?", "Jafar", ["Iago", "Sultan", "Razoul"], "Jafar is the evil vizier in the animated Disney film Aladdin."),
   ]),
   T('satyajit-ray', 'Satyajit Ray', [
     F("Which country was Satyajit Ray from?", "India", ["Pakistan", "Bangladesh", "Sri Lanka"], "Satyajit Ray was from India."),

@@ -4,8 +4,8 @@ export default [
   T('norway-fjords', 'The Fjords of Norway', [
     F("What carved Norway's fjords?", "glaciers", ["rivers", "volcanoes", "earthquakes"], "Ancient glaciers carved the fjords."),
     F("What is a fjord?", "a long sea inlet", ["a mountain", "a lake", "a waterfall"], "A fjord is a long sea inlet between cliffs."),
-    F("Which is Norway's longest fjord?", "Sognefjord", ["Geirangerfjord", "Oslofjord", "Hardangerfjord"], "The Sognefjord is Norway's longest."),
-    F("Which fjord is famous for the Seven Sisters waterfall?", "Geirangerfjord", ["Sognefjord", "Lysefjord", "Nærøyfjord"], "The Seven Sisters falls into the Geirangerfjord."),
+    F("Which is Norway's longest fjord?", "Sognefjord", ["Geirangerfjord","Oslofjord","Hardangerfjord"], "The Sognefjord is Norway's longest fjord."),
+    F("Which fjord is famous for the Seven Sisters waterfall?", "Geirangerfjord", ["Sognefjord","Lysefjord","Nærøyfjord"], "The Seven Sisters waterfall descends into the Geirangerfjord in Norway."),
     F("Which cliff juts 600 m above the Lysefjord?", "Preikestolen", ["Trolltunga", "Kjeragbolten", "Nordkapp"], "Preikestolen, also called Pulpit Rock, stands about 600 meters above Norway’s Lysefjord."),
     F("Which rock tongue sticks out over a lake in Norway?", "Trolltunga", ["Preikestolen", "Galdhøpiggen", "Lofoten"], "Trolltunga, the troll's tongue, sticks out over a lake."),
   ]),

@@ -4,8 +4,8 @@ export default [
   T('log-scales', 'Logarithmic Scales', [
     F("Which earthquake scale is logarithmic?", "Richter scale", ["Mohs scale", "Beaufort scale", "Kelvin scale"], "The Richter scale is logarithmic."),
     F("Which acidity scale is logarithmic?", "pH scale", ["Celsius", "Mohs", "Scoville"], "The pH scale is logarithmic."),
-    F("Which sound unit uses a log scale?", "decibel", ["hertz", "watt", "volt"], "Loudness is measured in decibels, each a log step."),
-    F("Who invented logarithms in 1614?", "John Napier", ["Isaac Newton", "Henry Briggs", "Leonhard Euler"], "John Napier invented them in 1614."),
+    F("Which sound unit uses a log scale?", "decibel", ["hertz","watt","volt"], "The decibel is a logarithmic unit used to express sound level."),
+    F("Who introduced logarithms in 1614?", "John Napier", ["Isaac Newton","Henry Briggs","Leonhard Euler"], "John Napier introduced logarithms in 1614."),
     F("A pH of 3 is how many times more acidic than pH 4?", "10", ["2", "4", "100"], "A solution at pH 3 has 10 times the hydrogen ion activity of a solution at pH 4."),
     F("Which star brightness scale runs backwards and logarithmic?", "magnitude", ["kelvin", "parsec", "lumen"], "Star brightness is measured in magnitude."),
   ]),
@@ -26,11 +26,11 @@ export default [
     F("Which branch of math is the Poincaré conjecture in?", "topology", ["algebra", "statistics", "number theory"], "Grigori Perelman belongs to topology."),
   ]),
   T('arrows-theorem', "Arrow's Impossibility Theorem", [
-    F("What does Arrow's theorem study?", "voting systems", ["arrows", "archery", "maps"], "The Arrow's Impossibility Theorem studies voting systems."),
-    F("Who proved the theorem?", "Kenneth Arrow", ["John Nash", "Amartya Sen", "John von Neumann"], "Kenneth Arrow proved the Arrow's Impossibility Theorem."),
-    F("What does the theorem say no ranked voting system can be?", "perfectly fair", ["fast", "secret", "cheap"], "No ranked system is perfectly fair."),
+    F("What does Arrow's theorem study?", "voting systems", ["arrows","archery","maps"], "Arrow's impossibility theorem concerns voting systems that aggregate individual preference rankings."),
+    F("Who proved the theorem?", "Kenneth Arrow", ["John Nash","Amartya Sen","John von Neumann"], "Kenneth Arrow proved Arrow's impossibility theorem."),
+    F("For three or more choices, what does Arrow's theorem show cannot all hold at once?", "its fairness conditions", ["its ballot privacy rules","its vote counting steps","its recount procedures"], "Arrow's impossibility theorem shows that its fairness conditions cannot all hold for ranked voting with at least three choices: unrestricted voter rankings, a consistent social ranking, unanimity, independence of irrelevant alternatives, and no dictator."),
     F("Which prize did Arrow win in 1972?", "Nobel in Economics", ["Fields Medal", "Turing Award", "Pulitzer"], "Economist Kenneth Arrow shared the 1972 Nobel in Economics with John Hicks."),
-    F("What is the voting paradox where A beats B beats C beats A?", "Condorcet paradox", ["Simpson paradox", "Zeno paradox", "Monty Hall"], "The Arrow's Impossibility Theorem is the Condorcet paradox."),
+    F("What is the voting paradox where A beats B beats C beats A?", "Condorcet paradox", ["Simpson paradox","Zeno paradox","Monty Hall"], "The Condorcet paradox occurs when pairwise majority preferences form a cycle, such as A beating B, B beating C, and C beating A."),
     F("Which French noble described that paradox in 1785?", "Marquis de Condorcet", ["Voltaire", "Rousseau", "Descartes"], "In 1785, the French nobleman Marquis de Condorcet described how majority preferences can form a cycle."),
   ]),
   T('rubiks-cube', "The Rubik's Cube", [

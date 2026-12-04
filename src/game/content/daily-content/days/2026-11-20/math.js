@@ -5,8 +5,8 @@ export default [
     F("What is a matrix in math?", "a grid of numbers", ["a circle", "a single number", "a line"], "A matrix in math is a grid of numbers."),
     F("Which matrix leaves others unchanged when multiplied?", "identity matrix", ["zero matrix", "square matrix", "diagonal only"], "The identity matrix changes nothing."),
     F("Which mathematician coined the word matrix?", "James Sylvester", ["Arthur Cayley", "Carl Gauss", "René Descartes"], "James Sylvester coined the word matrix."),
-    F("Does the order of matrix multiplication matter?", "yes, usually", ["never", "only for zeros", "only in 3D"], "Swapping order changes it: yes, usually."),
-    F("What number does a matrix's determinant give?", "a scale factor", ["a color", "a time", "a name"], "The determinant gives a scale factor."),
+    F("Which algebraic property generally fails for matrix multiplication?", "commutativity", ["associativity", "distributivity", "identity"], "Matrix multiplication generally lacks commutativity: reversing the order of two matrices can change their product."),
+    F("What number does a matrix's determinant give?", "signed scale factor", ["a color", "a time", "a name"], "The determinant of a square matrix gives the signed scale factor for area or volume under the associated linear transformation."),
     F("Which kind of graphics rely on matrices to rotate shapes?", "3D graphics", ["oil paintings", "photographs", "sketches"], "3D graphics rotate shapes with matrices."),
   ]),
   T('zu-chongzhi', 'Zu Chongzhi', [

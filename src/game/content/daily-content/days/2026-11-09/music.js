@@ -35,11 +35,11 @@ export default [
   ]),
   T('carnegie-hall', 'Carnegie Hall', [
     F("In which city is Carnegie Hall?", "New York", ["Boston", "Chicago", "Philadelphia"], "Carnegie Hall is in New York."),
-    F("Which businessman paid for Carnegie Hall?", "Andrew Carnegie", ["John D. Rockefeller", "J. P. Morgan", "Henry Ford"], "Andrew Carnegie paid for the Carnegie Hall."),
+    F("Which businessman paid for Carnegie Hall?", "Andrew Carnegie", ["John D. Rockefeller","J. P. Morgan","Henry Ford"], "Businessman Andrew Carnegie financed Carnegie Hall in New York City."),
     F("In which year did Carnegie Hall open?", "1891", ["1851", "1931", "1961"], "Carnegie Hall opened in 1891."),
-    F("Which Russian composer conducted on opening night?", "Tchaikovsky", ["Rachmaninoff", "Stravinsky", "Mussorgsky"], "Tchaikovsky conducted on opening night."),
-    F("How do you get to Carnegie Hall, says the old joke?", "practice", ["take the subway", "walk", "ask a cop"], "The old joke's punchline is just: practice."),
-    F("Which jazz bandleader's 1938 concert there was historic?", "Benny Goodman", ["Duke Ellington", "Count Basie", "Glenn Miller"], "Benny Goodman's 1938 concert brought jazz to the hall."),
+    F("Which Russian composer conducted on opening night?", "Tchaikovsky", ["Rachmaninoff","Stravinsky","Mussorgsky"], "Russian composer Tchaikovsky conducted at Carnegie Hall on opening night."),
+    F("How do you get to Carnegie Hall, says the old joke?", "practice", ["take the subway","walk","ask a cop"], "The old joke about how to get to Carnegie Hall answers with the word practice."),
+    F("Which jazz bandleader's 1938 concert there was historic?", "Benny Goodman", ["Duke Ellington","Count Basie","Glenn Miller"], "Benny Goodman's historic 1938 concert brought jazz to Carnegie Hall."),
   ]),
   T('frank-sinatra', 'Frank Sinatra', [
     F("What was Frank Sinatra's nickname?", "Ol' Blue Eyes", ["the King", "the Boss", "Satchmo"], "Frank Sinatra was nicknamed Ol' Blue Eyes."),

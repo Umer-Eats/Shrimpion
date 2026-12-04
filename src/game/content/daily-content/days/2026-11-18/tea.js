@@ -20,12 +20,12 @@ export default [
     F("What is its Chinese name?", "Yue Guang Bai", ["Bai Mu Dan", "Bai Hao", "Yin Zhen"], "Moonlight White is called Yue Guang Bai."),
   ]),
   T('yixing-masters', 'Yixing Masters', [
-    F("Which clay are Yixing teapots made of?", "purple clay", ["white porcelain", "red brick", "black stone"], "Yixing pots use purple clay."),
-    F("Which Chinese province is Yixing in?", "Jiangsu", ["Fujian", "Yunnan", "Guangdong"], "Yixing is in Jiangsu."),
-    F("Why are Yixing pots left unglazed?", "to absorb tea flavor", ["to save money", "to stay cold", "to look plain"], "Bare clay is left unglazed to absorb tea flavor."),
-    F("What is the Chinese name for the clay?", "zisha", ["kaolin", "terra", "jun"], "The clay is called zisha."),
-    F("What title do the best Yixing potters receive?", "Master", ["Saint", "Duke", "Grand Champion"], "The best become a Master potter."),
-    F("Which 16th-century potter is a legend of Yixing?", "Gong Chun", ["Li Bai", "Lu Yu", "Su Shi"], "Gong Chun is a Yixing legend."),
+    F("Which clay are Yixing teapots made of?", "purple clay", ["white porcelain","red brick","black stone"], "Yixing teapots are traditionally made from purple clay."),
+    F("Which Chinese province is Yixing in?", "Jiangsu", ["Fujian","Yunnan","Guangdong"], "The Chinese teapot-making city of Yixing is in Jiangsu province."),
+    F("Why are Yixing pots left unglazed?", "to absorb tea flavor", ["to save money","to stay cold","to look plain"], "Yixing teapots are left unglazed to absorb tea flavor."),
+    F("What is the Chinese name for the clay?", "zisha", ["kaolin","terra","jun"], "The clay used for Yixing teapots is called zisha."),
+    F("What title do the best Yixing potters receive?", "Master", ["Saint","Duke","Grand Champion"], "Accomplished Yixing teapot makers can receive the title Master."),
+    F("Which 16th-century potter is a legend of Yixing?", "Gong Chun", ["Li Bai","Lu Yu","Su Shi"], "Gong Chun is a sixteenth-century potter associated with the early history of Yixing teapots."),
   ]),
   T('builders-tea', "Builder's Tea", [
     F("Which country is builder's tea from?", "Britain", ["India", "China", "Japan"], "Builder's tea is from Britain."),

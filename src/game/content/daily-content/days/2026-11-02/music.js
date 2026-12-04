@@ -31,7 +31,7 @@ export default [
     F("Which 1979 song by the Sugarhill Gang was rap's first big hit?", "Rapper's Delight", ["The Message", "Planet Rock", "Walk This Way"], "The Sugarhill Gang’s 1979 song Rapper's Delight was one of rap’s first major commercial hits."),
     F("Which hip-hop group sang Walk This Way with Aerosmith?", "Run-DMC", ["Public Enemy", "Beastie Boys", "N.W.A"], "Run-DMC's Walk This Way with Aerosmith helped bring hip-hop to rock radio."),
     F("Which rapper won the first Pulitzer Prize for Music given to a non-classical, non-jazz work?", "Kendrick Lamar", ["Jay-Z", "Kanye West", "Eminem"], "Kendrick Lamar made DAMN., the first work outside classical and jazz music to win the Pulitzer Prize for Music."),
-    F("What is the technique of isolating and looping a song's drum break called?", "breakbeat", ["sampling", "scratching", "beatboxing"], "Herc looped the drum break of records, creating the breakbeat."),
+    F("What is the technique of isolating and looping a song's drum break called?", "breakbeat", ["sampling","scratching","beatboxing"], "DJ Kool Herc looped the drum break of records to create a continuous breakbeat for dancers."),
   ]),
   T('live-aid', 'Live Aid', [
     F("In which year was the Live Aid concert held?", "1985", ["1979", "1989", "1992"], "Live Aid was held on 13 July 1985."),

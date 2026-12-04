@@ -3,9 +3,9 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('olympic-rings', 'The Olympic Rings and Motto', [
     F("How many Olympic rings are there?", "five", ["four", "six", "seven"], "The Olympic symbol is made up of five interlocking rings."),
-    F("What do the five rings represent?", "five continents", ["five sports", "five oceans", "five games"], "The five Olympic rings stand for five continents."),
+    F("What do the five rings represent?", "five continents", ["five sports","five oceans","five games"], "The Olympic rings symbolize the union of five continents and the meeting of athletes from around the world."),
     F("What is the Olympic motto?", "Faster, Higher, Stronger", ["Citius, Altius", "Unity, Peace", "Go for Gold"], "The original Olympic motto was Faster, Higher, Stronger, before the modern addition of Together."),
-    F("Which word was added to the motto in 2021?", "Together", ["Fairer", "Kinder", "Wiser"], "Together was added to the Olympic motto in 2021."),
+    F("Which word was added to the motto in 2021?", "Together", ["Fairer","Kinder","Wiser"], "In 2021, the word Together was added at the end of the Olympic motto Faster, Higher, Stronger."),
     F("What color is the background of the Olympic flag?", "white", ["blue", "gold", "red"], "The flag background is white."),
     F("Which language is the original motto in?", "Latin", ["Greek", "French", "English"], "The original is in Latin."),
   ]),

@@ -36,7 +36,7 @@ export default [
   family("jainfusionparts", "Plant Parts Used in Herbal Infusions", "plant part", [
     ["hibiscus calyx","provides the deep red color and tart taste of roselle tea","The hibiscus calyx"],
     ["chamomile flower","is traditionally infused whole or as a dried flower head","The chamomile flower"],
-    ["ginger rhizome","is sliced to make a warming, spicy infusion","The ginger rhizome"],
+    ["ginger rhizome","is sliced to make a warming, spicy herbal tea infusion","The ginger rhizome"],
     ["peppermint leaf","adds a cooling menthol aroma to a herbal infusion","The peppermint leaf"],
     ["fennel fruit","is commonly sold as a seed and gives an infusion an anise-like aroma","The fennel fruit"],
     ["Cinnamon bark","adds a sweet, woody aroma when simmered in water","Cinnamon bark"],

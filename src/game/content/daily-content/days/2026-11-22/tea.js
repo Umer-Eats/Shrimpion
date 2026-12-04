@@ -45,10 +45,10 @@ export default [
   ]),
   T('chilean-tea', 'Chilean Tea Drinking', [
     F("What do Chileans call their afternoon tea?", "once", ["merienda", "high tea", "té"], "Chilean afternoon tea is called once."),
-    F("What does once mean in Spanish?", "eleven", ["one", "tea", "evening"], "Chilean Tea Drinking means eleven."),
-    F("Which drink is said to be the secret behind the name once?", "aguardiente", ["wine", "coffee", "mate"], "Chilean Tea Drinking may hide aguardiente, with 11 letters."),
-    F("Which country drinks the most tea in South America?", "Chile", ["Brazil", "Argentina", "Peru"], "In South America, Chile is among the countries with the highest tea consumption per person."),
-    F("Which bread is a must at Chilean once?", "marraqueta", ["baguette", "tortilla", "pita"], "Crusty marraqueta is a must."),
-    F("Which sweet spread is served at once?", "manjar", ["jam", "honey", "Nutella"], "Caramel-like manjar is served."),
+    F("What does once mean in Spanish?", "eleven", ["one","tea","evening"], "Chile's afternoon tea meal is called once, the Spanish word for eleven."),
+    F("Which drink is said to be the secret behind the name once?", "aguardiente", ["wine","coffee","mate"], "One traditional story links the name of Chilean once to aguardiente, a word with 11 letters."),
+    F("Which country is among the highest consumers of tea per person in South America?", "Chile", ["Brazil","Argentina","Peru"], "In South America, Chile is among the countries with the highest tea consumption per person."),
+    F("Which crusty bread is commonly served at Chilean once?", "marraqueta", ["baguette","tortilla","pita"], "Crusty marraqueta bread is commonly served at Chilean once."),
+    F("Which sweet spread is served at once?", "manjar", ["jam","honey","Nutella"], "Caramel-like manjar is served as a sweet spread at Chilean once."),
   ]),
 ];

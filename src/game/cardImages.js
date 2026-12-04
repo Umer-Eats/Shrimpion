@@ -40,9 +40,11 @@ export function useCardImages({ cat, id, topic, q }) {
   const reference = referenceImages[type] ?? referenceImages[cat];
   const catalog = selection?.cat === cat ? selection.images : null;
   const image = catalog?.pictures?.[catalog.cards?.[id]];
-  const picture = image?.u.startsWith('card-images/')
-    ? { ...image, u: `${import.meta.env.BASE_URL}${image.u}` }
-    : image;
+  const picture = image ? {
+    ...image,
+    u: image.u.startsWith('card-images/') ? `${import.meta.env.BASE_URL}${image.u}` : image.u,
+    p: image.p.startsWith('card-images/') ? `${import.meta.env.BASE_URL}${image.p}` : image.p,
+  } : undefined;
   return {
     picture,
     reference: { ...reference, u: `${import.meta.env.BASE_URL}card-images/reference/${reference.u}` },

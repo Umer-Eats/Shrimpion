@@ -42,12 +42,12 @@ export default [
     F("Which South American cousins are related to camels?", "llamas", ["tapirs", "capybaras", "deer"], "Andean llamas and alpacas are cousins."),
   ]),
   T('greek-monsters', 'Medusa and Greek Monsters', [
-    F("What happened to anyone who looked at Medusa?", "turned to stone", ["fell asleep", "went blind", "turned to gold"], "Anyone who looked was turned to stone."),
+    F("What happened to anyone who looked at Medusa?", "turned to stone", ["fell asleep","went blind","turned to gold"], "According to Greek mythology, anyone who looked at Medusa was turned to stone."),
     F("Which hero cut off Medusa's head?", "Perseus", ["Heracles", "Theseus", "Jason"], "Perseus cut off her head."),
     F("What did Perseus use to look at Medusa safely?", "a mirrored shield", ["a helmet", "a blindfold", "a window"], "Perseus watched her in a mirrored shield."),
     F("Which winged horse sprang from Medusa's neck?", "Pegasus", ["Arion", "Bucephalus", "Sleipnir"], "Pegasus sprang from her neck."),
     F("Which three-headed dog guards the underworld?", "Cerberus", ["Orthrus", "Ladon", "Typhon"], "Cerberus guards the underworld."),
-    F("Which monster had the head of a bull?", "Minotaur", ["Centaur", "Chimera", "Sphinx"], "The Minotaur was half bull."),
+    F("Which monster had the head of a bull?", "Minotaur", ["Centaur","Chimera","Sphinx"], "In Greek mythology, the Minotaur had the head of a bull and the body of a man."),
   ]),
   T('diamonds', 'Diamonds', [
     F("Which element are diamonds made of?", "carbon", ["silicon", "iron", "quartz"], "Diamonds are pure carbon."),

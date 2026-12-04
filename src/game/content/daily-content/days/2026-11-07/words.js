@@ -30,15 +30,15 @@ export default [
     F("Which king created Hangul in the 1440s?", "Sejong the Great", ["Taejo", "Gojong", "Yeongjo"], "King Sejong the Great created Hangul in the 1440s."),
     F("Why did Sejong create Hangul?", "so all could read", ["for poetry only", "to copy China", "for the army"], "King Sejong wanted a script so all could read, not only scholars."),
     F("How are Hangul letters grouped?", "into syllable blocks", ["in long lines", "in circles", "vertically only"], "Korean Hangul letters are grouped into syllable blocks."),
-    F("What do some Hangul consonant shapes copy?", "the mouth and tongue", ["animals", "stars", "rivers"], "Some consonants copy the shape of the mouth and tongue when speaking."),
+    F("What do some Hangul consonant shapes copy?", "the mouth and tongue", ["animals", "stars", "rivers"], "Some Korean Hangul consonant shapes represent the positions of the mouth and tongue when speaking."),
     F("On which date does South Korea celebrate Hangul Day?", "October 9", ["March 1", "August 15", "December 25"], "South Korea celebrates Korean Hangul Day on October 9."),
   ]),
   T('mondegreens', 'Mondegreens', [
     F("What is a misheard song lyric or phrase called?", "mondegreen", ["malapropism", "spoonerism", "pun"], "A misheard song lyric or phrase is called mondegreen."),
-    F("Who coined the word mondegreen in 1954?", "Sylvia Wright", ["Dorothy Parker", "Agatha Christie", "Virginia Woolf"], "The writer Sylvia Wright coined the word in 1954."),
+    F("Who coined the word mondegreen in 1954?", "Sylvia Wright", ["Dorothy Parker", "Agatha Christie", "Virginia Woolf"], "The writer Sylvia Wright coined the word mondegreen in 1954."),
     F("Which misheard ballad line gave the mondegreen its name?", "laid him on the green", ["lay down by the river", "on the bonnie banks", "over the sea to Skye"], "Sylvia Wright misheard laid him on the green as Lady Mondegreen."),
-    F("What do many people mishear in Jimi Hendrix's Purple Haze?", "kiss this guy", ["kiss the sky", "miss the sky", "kiss my eye"], "Many hear 'kiss this guy' instead of kiss the sky."),
-    F("What are mondegreens in hymns, like Gladly the cross-eyed bear, sometimes called?", "misheard lyrics", ["eggcorns", "puns", "anagrams"], "Gladly the cross-eyed bear is one of the most famous misheard lyrics."),
+    F("What do many people mishear in Jimi Hendrix's Purple Haze?", "kiss this guy", ["kiss the sky", "miss the sky", "kiss my eye"], "In Jimi Hendrix's Purple Haze, listeners sometimes hear 'kiss this guy' instead of 'kiss the sky'."),
+    F("What are mondegreens in hymns, like Gladly the cross-eyed bear, sometimes called?", "misheard lyrics", ["eggcorns", "puns", "anagrams"], "Mondegreens in hymns, such as 'Gladly the cross-eyed bear', are examples of misheard lyrics."),
     F("What is a misheard word that still makes some sense, like old-timer's disease, called?", "eggcorn", ["mondegreen", "kenning", "neologism"], "An eggcorn, from acorn, is a mistake that still sort of makes sense."),
   ]),
   T('contronyms', 'Contronyms', [
@@ -51,7 +51,7 @@ export default [
   ]),
   T('spelling-bees', 'Spelling Bees', [
     F("In which country is the Scripps National Spelling Bee held?", "United States", ["Canada", "England", "Australia"], "The Scripps National Spelling Bee is held in the United States."),
-    F("In which year was the first national spelling bee held?", "1925", ["1900", "1950", "1975"], "The first national spelling bee was held in 1925."),
+    F("In which year was the first national spelling bee held?", "1925", ["1900", "1950", "1975"], "The first United States national spelling bee was held in 1925."),
     F("What happened at the 2019 Scripps bee for the first time?", "eight co-champions", ["no winner", "a tie of two", "a robot judge"], "In 2019, the Scripps National Spelling Bee finished with eight co-champions for the first time."),
     F("Which word won the first national bee in 1925?", "gladiolus", ["chrysanthemum", "rhododendron", "begonia"], "Frank Neuhauser won the first national spelling bee in 1925 with the word gladiolus."),
     F("What can spellers ask for besides the definition?", "language of origin", ["a hint", "the first letter", "a do-over"], "Spellers can ask for the language of origin."),

@@ -34,7 +34,7 @@ export default [
     F("Which Danish linguist named the Great Vowel Shift?", "Otto Jespersen", ["Rasmus Rask", "Ferdinand de Saussure", "Noam Chomsky"], "Danish linguist Otto Jespersen named the Great Vowel Shift, a major change in English pronunciation."),
   ]),
   T('doublets', 'Doublets', [
-    F("What are two words from the same root by different paths called?", "doublets", ["twins", "synonyms", "anagrams"], "Such pairs are doublets."),
+    F("What are two words from the same root by different paths called?", "doublets", ["twins", "synonyms", "anagrams"], "Two words that reach a language from the same root through different paths are called doublets."),
     F("Which word is a doublet of shirt?", "skirt", ["short", "shout", "shore"], "The word skirt is a doublet of shirt."),
     F("Which word is a doublet of hospital?", "hotel", ["hostel", "house", "hospice"], "The word hotel is a doublet of hospital."),
     F("Which word is a doublet of guard?", "ward", ["guide", "yard", "word"], "The word ward is a doublet of guard."),

@@ -10,11 +10,11 @@ export default [
     F("Which writer's book saved the Everglades?", "Marjory Stoneman Douglas", ["Rachel Carson", "John Muir", "Aldo Leopold"], "Marjory Stoneman Douglas's book helped."),
   ]),
   T('irrawaddy', 'The Irrawaddy', [
-    F("Which country does the Irrawaddy flow through?", "Myanmar", ["Thailand", "Laos", "Cambodia"], "The Irrawaddy flows through Myanmar."),
+    F("Which country does the Irrawaddy flow through?", "Myanmar", ["Thailand","Laos","Cambodia"], "The Irrawaddy River flows through Myanmar."),
     F("Which dolphin is named after the river?", "Irrawaddy dolphin", ["river dolphin", "pink dolphin", "Ganges dolphin"], "The Irrawaddy dolphin takes its name from Myanmar’s Irrawaddy River."),
     F("Which ancient city of temples sits on the river?", "Bagan", ["Angkor", "Ayutthaya", "Luang Prabang"], "The temple city of Bagan stands beside the Irrawaddy River in Myanmar."),
-    F("Which old royal city on the river did Kipling write about?", "Mandalay", ["Yangon", "Naypyidaw", "Pegu"], "Kipling wrote about Mandalay."),
-    F("Which sea does the Irrawaddy empty into?", "Andaman Sea", ["South China Sea", "Red Sea", "Java Sea"], "The Irrawaddy empties into the Andaman Sea."),
+    F("Which old royal city on the river did Kipling write about?", "Mandalay", ["Yangon","Naypyidaw","Pegu"], "Rudyard Kipling wrote about Mandalay, the former royal city on the Irrawaddy River."),
+    F("Which sea does the Irrawaddy empty into?", "Andaman Sea", ["South China Sea","Red Sea","Java Sea"], "The Irrawaddy River empties into the Andaman Sea."),
     F("How do fishermen work with Irrawaddy dolphins?", "dolphins herd fish", ["dolphins pull boats", "dolphins guard nets", "they don't"], "The dolphins herd fish into nets."),
   ]),
   T('lisbon', 'Lisbon', [
@@ -51,8 +51,8 @@ export default [
   ]),
   T('countries-named-people', 'Countries Named After People', [
     F("Which landlocked country honors the liberator Simón Bolívar?", "Bolivia", ["Colombia", "Venezuela", "Ecuador"], "Bolivia, a landlocked South American country, is named after the liberator Simón Bolívar."),
-    F("Which country is named after Christopher Columbus?", "Colombia", ["Bolivia", "Costa Rica", "Chile"], "Colombia honors Columbus."),
-    F("Which Asian country is named after a Spanish king?", "Philippines", ["Indonesia", "Malaysia", "Vietnam"], "The Philippines honors King Philip II."),
+    F("Which country is named after Christopher Columbus?", "Colombia", ["Bolivia","Costa Rica","Chile"], "The country name Colombia honors Christopher Columbus."),
+    F("Which Asian country is named after a Spanish king?", "Philippines", ["Indonesia","Malaysia","Vietnam"], "The Asian country name Philippines honors King Philip II of Spain."),
     F("Which explorer gave his name to the Americas?", "Amerigo Vespucci", ["Columbus", "Cabot", "Cortés"], "Amerigo Vespucci gave the name."),
     F("Which country is named after a royal family, the Sauds?", "Saudi Arabia", ["Jordan", "Oman", "Kuwait"], "Saudi Arabia takes its name from its ruling royal family, the House of Saud."),
     F("Which Indian Ocean island nation honors a Dutch prince?", "Mauritius", ["Seychelles", "Maldives", "Comoros"], "Mauritius honors Prince Maurice."),

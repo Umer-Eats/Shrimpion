@@ -55,6 +55,6 @@ export default [
     F("Which is Australia's mainland tallest?", "Kosciuszko", ["Uluru", "Bogong", "Townsend"], "Mainland Australia tops out at Kosciuszko."),
     F("Which mountain is tallest from base to peak?", "Mauna Kea", ["Everest", "K2", "Denali"], "From base, Mauna Kea is tallest."),
     F("Which peak is farthest from Earth's center?", "Chimborazo", ["Everest", "Kilimanjaro", "Aconcagua"], "The equator bulge favors Chimborazo."),
-    F("Which is the second highest mountain on Earth?", "K2", ["Kangchenjunga", "Lhotse", "Makalu"], "The second highest is K2."),
+    F("Which is the second highest mountain on Earth?", "K2", ["Kangchenjunga","Lhotse","Makalu"], "K2 is the second-highest mountain on Earth."),
   ]),
 ];

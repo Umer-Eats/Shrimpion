@@ -37,9 +37,9 @@ export default [
     F("Which studio made Fantasia?", "Disney", ["Pixar", "Warner Bros.", "DreamWorks"], "Disney made Fantasia in 1940."),
     F("What does Fantasia set to animation?", "classical music", ["pop songs", "poems", "news"], "Fantasia sets classical music to animation."),
     F("Which character plays the Sorcerer's Apprentice?", "Mickey Mouse", ["Donald Duck", "Goofy", "Pluto"], "Mickey Mouse plays the apprentice."),
-    F("What does Mickey enchant to carry water?", "a broom", ["a bucket", "a mop", "a chair"], "Mickey enchants a broom."),
+    F("What does Mickey enchant to carry water?", "a broom", ["a bucket", "a mop", "a chair"], "Mickey Mouse enchants a broom in The Sorcerer's Apprentice segment of Fantasia."),
     F("Which conductor appears in Fantasia?", "Leopold Stokowski", ["Leonard Bernstein", "Arturo Toscanini", "Herbert von Karajan"], "Leopold Stokowski appears and conducts."),
-    F("Which mountain-top demon appears in Fantasia's finale?", "Chernabog", ["Hades", "Maleficent", "Jafar"], "Chernabog appears on Bald Mountain."),
+    F("Which mountain-top demon appears in Fantasia's finale?", "Chernabog", ["Hades", "Maleficent", "Jafar"], "Chernabog appears in the Night on Bald Mountain segment of Fantasia."),
   ]),
   T('crouching-tiger', 'Crouching Tiger, Hidden Dragon', [
     F("Which Taiwanese-born director made Crouching Tiger?", "Ang Lee", ["Zhang Yimou", "John Woo", "Wong Kar-wai"], "Taiwanese-born director Ang Lee made Crouching Tiger, Hidden Dragon."),

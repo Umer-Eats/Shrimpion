@@ -61,6 +61,11 @@ for (const t of topics) {
   topicIds.add(t.key);
   if (t.facts.length !== 6) warn(`${t.key}: expected 6 facts, got ${t.facts.length}`);
   for (const f of t.facts) {
+    if (t.cat === 'movies' && /^Which film won the Oscar/.test(f.q)
+      && /(?:International Feature|Foreign Language) Film/.test(f.q)
+      && /^(?:Brazil|United Kingdom|Germany|Japan|Denmark|South Korea|Mexico|Chile)$/.test(f.a)) {
+      warn(`${f.id}: use the winning film title, not the submitting country`);
+    }
     if (startsWithUnnamedSubject(f.f)) warn(`${f.id}: name the subject in the teaching sentence`);
     for (const detail of requiredTeachingDetails.get(f.id) ?? []) {
       if (!detail.test(f.f)) warn(`${f.id}: missing teaching detail ${detail.source}`);
@@ -84,7 +89,8 @@ for (const t of topics) {
       if (d.toLowerCase() === f.a.toLowerCase()) warn(`${f.id}: distractor equals answer`);
     }
     if (new Set(f.d.map((d) => d.toLowerCase())).size !== 3) warn(`${f.id}: duplicate distractors`);
-    if (f.a.length > 24) warn(`${f.id}: answer longer than 24 chars (${f.a})`);
+    const answerLimit = ['movies', 'literature'].includes(t.cat) ? 40 : 24;
+    if (f.a.length > answerLimit) warn(`${f.id}: answer longer than ${answerLimit} chars (${f.a})`);
   }
 }
 

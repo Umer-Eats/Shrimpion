@@ -36,12 +36,12 @@ export default [
     F("Which Chinese tea was in early English Breakfast blends?", "Keemun", ["Longjing", "Pu-erh", "Jasmine"], "Early blends used Keemun."),
   ]),
   T('kill-green', 'Kill-Green', [
-    F("What does the kill-green step stop?", "oxidation", ["growth", "drying", "rolling"], "Kill-green stops oxidation."),
+    F("What does the kill-green step stop?", "oxidation", ["growth","drying","rolling"], "The kill-green step heats tea leaves to stop enzyme-driven oxidation."),
     F("Which tea type depends most on kill-green?", "green tea", ["black tea", "pu-erh only", "herbal tea"], "Kill-green defines green tea."),
-    F("How do Chinese makers usually kill green?", "pan-firing", ["freezing", "salting", "sun only"], "Chinese makers use pan-firing."),
-    F("How do Japanese makers usually kill green?", "steaming", ["pan-firing", "baking", "smoking"], "Japanese makers use steaming."),
+    F("How do Chinese makers usually kill green?", "pan-firing", ["freezing","salting","sun only"], "Chinese green-tea makers commonly use pan-firing for the kill-green step."),
+    F("How do Japanese makers usually kill green?", "steaming", ["pan-firing","baking","smoking"], "Japanese green-tea makers commonly use steaming for the kill-green step."),
     F("What is the Chinese term for kill-green?", "shaqing", ["wulong", "gongfu", "maocha"], "The Chinese term for kill-green is shaqing."),
-    F("What does kill-green destroy in the leaf?", "enzymes", ["caffeine", "water only", "color"], "Kill-green destroys enzymes."),
+    F("What does the kill-green step inactivate in tea leaves?", "enzymes", ["caffeine","water only","color"], "The kill-green step heats tea leaves to inactivate enzymes that drive oxidation."),
   ]),
   T('charleston-tea', 'Charleston Tea Garden', [
     F("Which US state is the Charleston Tea Garden in?", "South Carolina", ["North Carolina", "Georgia", "Florida"], "The Charleston Tea Garden is in South Carolina."),

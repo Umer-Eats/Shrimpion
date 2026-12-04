@@ -13,11 +13,11 @@ export default [
   ]),
   T('zhivago', 'Doctor Zhivago', [
     F("Who wrote Doctor Zhivago?", "Boris Pasternak", ["Leo Tolstoy", "Anton Chekhov", "Mikhail Bulgakov"], "Boris Pasternak wrote Doctor Zhivago."),
-    F("Which revolution forms its backdrop?", "Russian Revolution", ["French Revolution", "Chinese Revolution", "Cuban Revolution"], "The Russian Revolution forms its backdrop."),
+    F("Which revolution forms part of the historical backdrop to Doctor Zhivago?", "Russian Revolution", ["French Revolution","Chinese Revolution","Cuban Revolution"], "The Russian Revolution forms part of the historical backdrop to Boris Pasternak's novel Doctor Zhivago."),
     F("Where was the novel first published in 1957?", "Italy", ["Russia", "France", "USA"], "Boris Pasternak’s Doctor Zhivago was first published in Italy in 1957 after the manuscript was smuggled out of the Soviet Union."),
     F("What is Zhivago's love's name?", "Lara", ["Natasha", "Anna", "Sonya"], "Doctor Zhivago’s love is Lara."),
-    F("Which prize was Pasternak forced to decline?", "Nobel Prize", ["Booker Prize", "Lenin Prize", "Pulitzer"], "Doctor Zhivago had to decline the Nobel Prize."),
-    F("Which agency secretly printed copies to spread it?", "CIA", ["MI6", "KGB", "Mossad"], "The CIA printed copies."),
+    F("Which prize was Pasternak forced to decline?", "Nobel Prize", ["Booker Prize","Lenin Prize","Pulitzer"], "Boris Pasternak, the author of Doctor Zhivago, was forced to decline the Nobel Prize."),
+    F("Which agency secretly printed copies of Doctor Zhivago to spread the novel?", "CIA", ["MI6","KGB","Mossad"], "The CIA secretly printed copies of Boris Pasternak's novel Doctor Zhivago to help circulate the book."),
   ]),
   T('ben-jonson', 'Ben Jonson', [
     F("Which playwright was Ben Jonson a friend and rival of?", "Shakespeare", ["Marlowe", "Milton", "Chaucer"], "Ben Jonson knew Shakespeare well."),

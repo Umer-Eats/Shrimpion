@@ -52,7 +52,7 @@ export default [
   T('streaming-music', 'Streaming Music', [
     F("Which Swedish streaming service launched in 2008?", "Spotify", ["Apple Music", "Tidal", "Deezer"], "Spotify launched in Sweden in 2008."),
     F("Which file-sharing service shook the music industry in 1999?", "Napster", ["LimeWire", "Kazaa", "eMule"], "Napster shook the industry in 1999."),
-    F("What do services pay artists for?", "each stream", ["each download only", "each fan", "each concert"], "Services pay artists for each stream."),
+    F("What do services pay artists for?", "each stream", ["each download only","each fan","each concert"], "Music streaming services generate royalty payments for rights holders for each stream played by listeners."),
     F("Which streaming service is owned by Jay-Z, at first?", "Tidal", ["Spotify", "Pandora", "Deezer"], "Jay-Z bought Tidal in 2015."),
     F("Which app made a music service out of iTunes in 2015?", "Apple Music", ["YouTube", "Napster", "Amazon"], "Apple Music launched in 2015."),
     F("What does a streaming algorithm suggest?", "new songs", ["concert tickets", "lyrics only", "instruments"], "Algorithms suggest new songs you might like."),

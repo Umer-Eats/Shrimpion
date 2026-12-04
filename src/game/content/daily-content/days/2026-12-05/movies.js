@@ -10,12 +10,12 @@ export default [
     F("Which film won the Oscar for Visual Effects at the 2006 ceremony?", "King Kong", ["Life of Pi","Hugo","Inception"], "The film King Kong won the Oscar for Visual Effects at the 2006 ceremony."),
   ]),
   T("dec-rewrite-12-05-2", "Sound Mixing Oscars · 2000–2019 · 2", [
-    F("Which film won the Oscar for Sound Mixing at the 2013 ceremony?", "Les Mis_rables", ["Hugo","Inception","The Hurt Locker"], "The film Les Mis_rables won the Oscar for Sound Mixing at the 2013 ceremony."),
-    F("Which film won the Oscar for Sound Mixing at the 2012 ceremony?", "Hugo", ["Les Mis_rables","Inception","The Hurt Locker"], "The film Hugo won the Oscar for Sound Mixing at the 2012 ceremony."),
-    F("Which film won the Oscar for Sound Mixing at the 2011 ceremony?", "Inception", ["Les Mis_rables","Hugo","The Hurt Locker"], "The film Inception won the Oscar for Sound Mixing at the 2011 ceremony."),
-    F("Which film won the Oscar for Sound Mixing at the 2010 ceremony?", "The Hurt Locker", ["Les Mis_rables","Hugo","Inception"], "The film The Hurt Locker won the Oscar for Sound Mixing at the 2010 ceremony."),
-    F("Which film won the Oscar for Sound Mixing at the 2009 ceremony?", "Slumdog Millionaire", ["Les Mis_rables","Hugo","Inception"], "The film Slumdog Millionaire won the Oscar for Sound Mixing at the 2009 ceremony."),
-    F("Which film won the Oscar for Sound Mixing at the 2008 ceremony?", "The Bourne Ultimatum", ["Les Mis_rables","Hugo","Inception"], "The film The Bourne Ultimatum won the Oscar for Sound Mixing at the 2008 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2013 ceremony?", "Les Misérables", ["Hugo","Inception","The Hurt Locker"], "The film Les Misérables won the Oscar for Sound Mixing at the 2013 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2012 ceremony?", "Hugo", ["Les Misérables","Inception","The Hurt Locker"], "The film Hugo won the Oscar for Sound Mixing at the 2012 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2011 ceremony?", "Inception", ["Les Misérables","Hugo","The Hurt Locker"], "The film Inception won the Oscar for Sound Mixing at the 2011 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2010 ceremony?", "The Hurt Locker", ["Les Misérables","Hugo","Inception"], "The film The Hurt Locker won the Oscar for Sound Mixing at the 2010 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2009 ceremony?", "Slumdog Millionaire", ["Les Misérables","Hugo","Inception"], "The film Slumdog Millionaire won the Oscar for Sound Mixing at the 2009 ceremony."),
+    F("Which film won the Oscar for Sound Mixing at the 2008 ceremony?", "The Bourne Ultimatum", ["Les Misérables","Hugo","Inception"], "The film The Bourne Ultimatum won the Oscar for Sound Mixing at the 2008 ceremony."),
   ]),
   T("dec-rewrite-12-05-3", "Sound Editing Oscars · 2000–2019 · 2", [
     F("Which film won the Oscar for Sound Editing at the 2012 ceremony?", "Hugo", ["Inception","The Hurt Locker","The Dark Knight"], "The film Hugo won the Oscar for Sound Editing at the 2012 ceremony."),

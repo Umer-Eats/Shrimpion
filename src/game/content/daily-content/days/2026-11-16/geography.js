@@ -54,7 +54,7 @@ export default [
     F("What was Thailand formerly called?", "Siam", ["Burma", "Ceylon", "Annam"], "Thailand was formerly Siam."),
     F("What was Iran called in the West until 1935?", "Persia", ["Babylon", "Assyria", "Media"], "Iran was commonly called Persia in the West until 1935, when the country asked foreign governments to use Iran."),
     F("What is Myanmar's old name?", "Burma", ["Siam", "Ceylon", "Bengal"], "Myanmar's old name is Burma."),
-    F("Which country changed its name to Türkiye in 2022?", "Turkey", ["Tunisia", "Turkmenistan", "Tuvalu"], "In 2022, Turkey became Türkiye."),
+    F("Which country requested the United Nations use the name Türkiye in 2022?", "Turkey", ["Tunisia","Turkmenistan","Tuvalu"], "In 2022, Turkey requested that the United Nations use Türkiye as the country's name."),
     F("What was Ghana called before independence?", "Gold Coast", ["Ivory Coast", "Slave Coast", "Grain Coast"], "Ghana was once the Gold Coast."),
   ]),
 ];

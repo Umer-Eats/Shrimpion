@@ -1,0 +1,22 @@
+{
+  "Stress (linguistics)": [
+    {
+      "u": "https://images.squarespace-cdn.com/content/v1/5f093381bf745a22070a7602/d7f8be1f-9032-41df-b5e4-6662765f87a3/Engineering%2Bpronunciation%2Bgraph.png?format=750w",
+      "p": "https://www.laurabontje.com/blog/how-to-read-a-pronunciation-guide",
+      "a": "Laura Bontje",
+      "d": "A stress graph for ‘engineering’ distinguishes primary stress, secondary stress, and unstressed syllables.",
+      "k": "diagram",
+      "c": true
+    }
+  ],
+  "IPA vowel chart with audio": [
+    {
+      "u": "https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_E/images/IPA_Kiel_V_0600.png",
+      "p": "https://www.internationalphoneticassociation.org/content/ipa-chart",
+      "a": "International Phonetic Association",
+      "d": "The IPA vowel chart arranges vowel symbols by tongue height, tongue position, and lip rounding.",
+      "k": "diagram",
+      "c": true
+    }
+  ]
+}

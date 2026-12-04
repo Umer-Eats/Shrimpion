@@ -31,9 +31,9 @@ export default [
     F("Which book features the Mad Hatter's tea party?", "Alice in Wonderland", ["Peter Pan", "The Wizard of Oz", "Mary Poppins"], "The Mad Hatter's Tea Party is in Alice in Wonderland."),
     F("Who wrote Alice in Wonderland?", "Lewis Carroll", ["Roald Dahl", "Edward Lear", "J. M. Barrie"], "Lewis Carroll wrote Alice in Wonderland."),
     F("What time is it always at the tea party?", "six o'clock", ["noon", "midnight", "four o'clock"], "At the Mad Hatter’s tea party in Alice’s Adventures in Wonderland, it is always six o'clock because Time has stopped for the Hatter."),
-    F("Which sleepy animal is stuffed into a teapot?", "the Dormouse", ["the Rabbit", "the Cat", "the Mouse"], "The Mad Hatter's Tea Party stuff the Dormouse in a teapot."),
-    F("Which riddle asks why a raven is like this?", "a writing desk", ["a door", "a chair", "a clock"], "Why is a raven like a writing desk?"),
-    F("What do the party guests celebrate instead of birthdays?", "unbirthdays", ["holidays", "Christmas", "nothing"], "The Mad Hatter's Tea Party celebrate unbirthdays."),
+    F("Which sleepy animal is stuffed into a teapot?", "the Dormouse", ["the Rabbit","the Cat","the Mouse"], "At the Mad Hatter's tea party in Alice in Wonderland, the Hatter and March Hare stuff the Dormouse into a teapot."),
+    F("At the Mad Hatter's tea party, the Hatter asks why a raven is like what?", "a writing desk", ["a door","a chair","a clock"], "At the Mad Hatter's tea party in Alice in Wonderland, the Hatter asks why a raven is like a writing desk."),
+    F("What do the Mad Hatter and March Hare celebrate at their tea party in Disney's 1951 Alice in Wonderland?", "unbirthdays", ["holidays","Christmas","nothing"], "In Disney's 1951 Alice in Wonderland, the Mad Hatter and March Hare celebrate unbirthdays at their tea party."),
   ]),
   T('raku', 'Raku Ware', [
     F("Which country does raku pottery come from?", "Japan", ["China", "Korea", "Vietnam"], "Raku comes from Japan."),

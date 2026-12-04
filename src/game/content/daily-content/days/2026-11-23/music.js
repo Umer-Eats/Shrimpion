@@ -52,8 +52,8 @@ export default [
   T('tritone', 'The Tritone', [
     F("How many whole tones make a tritone?", "three", ["two", "four", "six"], "A tritone spans three whole tones."),
     F("What was the tritone nicknamed in the Middle Ages?", "devil in music", ["angel's chord", "king's step", "monk's sigh"], "The Tritone was called the devil in music."),
-    F("Which TV theme opens with a tritone?", "The Simpsons", ["Friends", "Seinfeld", "Cheers"], "The Simpsons theme opens with one."),
-    F("Which West Side Story song starts with a tritone?", "Maria", ["Tonight", "America", "Somewhere"], "Maria starts with one."),
+    F("Which TV theme opens with a tritone?", "The Simpsons", ["Friends","Seinfeld","Cheers"], "The Simpsons television theme opens with a tritone, an interval spanning three whole tones."),
+    F("Which West Side Story song starts with a tritone?", "Maria", ["Tonight","America","Somewhere"], "The song Maria from West Side Story begins with a tritone interval."),
     F("Which metal band's first song uses a tritone?", "Black Sabbath", ["Metallica", "Iron Maiden", "Slayer"], "The title track Black Sabbath opens the English metal band's self-titled debut album with a guitar riff built around a tritone."),
     F("What is half an octave called?", "a tritone", ["a fifth", "a fourth", "a third"], "Half an octave is a tritone."),
   ]),

@@ -16,7 +16,7 @@ export default [
     F("In which year was the project declared complete?", "2003", ["1983", "1993", "2013"], "The Human Genome Project was declared complete in 2003."),
     F("About how many genes do humans have?", "20,000", ["2,000", "200,000", "2 million"], "Humans have about 20,000 genes."),
     F("What are the four DNA letters?", "A, C, G, T", ["A, B, C, D", "W, X, Y, Z", "A, E, I, O"], "DNA uses A, C, G, T."),
-    F("Which private company raced the public project?", "Celera", ["Google", "IBM", "Pfizer"], "Celera raced the public project."),
+    F("Which private company raced the public project?", "Celera", ["Google", "IBM", "Pfizer"], "Celera competed with the publicly funded Human Genome Project to sequence the human genome."),
     F("Who led Celera's effort?", "Craig Venter", ["Francis Collins", "James Watson", "Eric Lander"], "Craig Venter led Celera."),
   ]),
   T('gravitational-waves', 'Gravitational Waves', [

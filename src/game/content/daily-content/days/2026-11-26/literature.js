@@ -44,11 +44,11 @@ export default [
     F("Which colour meant fiction on Penguin covers?", "orange", ["green", "blue", "red"], "Fiction had orange covers."),
   ]),
   T('unfinished-novels', 'Unfinished Novels', [
-    F("Which Dickens mystery was left unfinished?", "Edwin Drood", ["Bleak House", "Little Dorrit", "Our Mutual Friend"], "Unfinished Novels left The Mystery of Edwin Drood unfinished."),
+    F("Which Dickens mystery was left unfinished?", "Edwin Drood", ["Bleak House","Little Dorrit","Our Mutual Friend"], "Charles Dickens left The Mystery of Edwin Drood unfinished when he died."),
     F("Which Kafka novel was published unfinished?", "The Castle", ["The Trial only", "Metamorphosis", "Amerika only"], "The Kafka novel The Castle was left unfinished."),
-    F("Which friend refused to burn Kafka's manuscripts?", "Max Brod", ["Franz Werfel", "Martin Buber", "Felice Bauer"], "Max Brod refused."),
-    F("Which Austen novel was left unfinished?", "Sanditon", ["Persuasion", "Emma", "Mansfield Park"], "The Austen novel Sanditon was left unfinished."),
-    F("Which Fitzgerald novel about Hollywood was unfinished?", "The Last Tycoon", ["Tender Is the Night", "The Beautiful and Damned", "This Side of Paradise"], "The Last Tycoon was unfinished."),
-    F("Which Chaucer work stops partway?", "The Canterbury Tales", ["Troilus", "Parliament of Fowls", "The Book of the Duchess"], "The Canterbury Tales stops partway."),
+    F("Which friend refused to burn Kafka's manuscripts?", "Max Brod", ["Franz Werfel","Martin Buber","Felice Bauer"], "Max Brod refused to burn the manuscripts of Franz Kafka, preserving unfinished novels such as The Castle."),
+    F("Which Austen novel was left unfinished?", "Sanditon", ["Persuasion","Emma","Mansfield Park"], "Jane Austen left her novel Sanditon unfinished."),
+    F("Which Fitzgerald novel about Hollywood was unfinished?", "The Last Tycoon", ["Tender Is the Night","The Beautiful and Damned","This Side of Paradise"], "F. Scott Fitzgerald left his Hollywood novel The Last Tycoon unfinished."),
+    F("Which Chaucer work stops partway?", "The Canterbury Tales", ["Troilus","Parliament of Fowls","The Book of the Duchess"], "Geoffrey Chaucer left The Canterbury Tales unfinished, with fewer tales than the storytelling plan originally proposed."),
   ]),
 ];

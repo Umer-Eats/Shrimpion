@@ -21,7 +21,7 @@ export default [
     F("Which Apollo mission first drove a rover on the Moon?", "Apollo 15", ["Apollo 11", "Apollo 13", "Apollo 17"], "Apollo 15 carried the first Lunar Roving Vehicle."),
     F("What powered the Apollo lunar rovers?", "batteries", ["solar panels", "gasoline", "nuclear"], "Two silver-zinc batteries powered each rover."),
     F("Which Soviet robot rover reached the Moon in 1970?", "Lunokhod 1", ["Sputnik", "Luna 2", "Vostok"], "The Soviet robotic rover Lunokhod 1 reached the Moon in 1970 and became the first rover to operate on another world."),
-    F("Which Chinese rover drove on the Moon's far side?", "Yutu-2", ["Chang'e 1", "Tianwen", "Zhurong"], "Yutu-2 explored the far side."),
+    F("Which Chinese rover drove on the Moon's far side?", "Yutu-2", ["Chang'e 1","Tianwen","Zhurong"], "The Chinese rover Yutu-2 explored the far side of the Moon."),
     F("What does Yutu mean?", "Jade Rabbit", ["Moon Goddess", "Silver Cart", "Night Bird"], "Yutu is the Jade Rabbit of Chinese legend."),
     F("How many Apollo rovers were left on the Moon?", "three", ["one", "two", "six"], "All three Apollo lunar rovers are still parked on the Moon."),
   ]),

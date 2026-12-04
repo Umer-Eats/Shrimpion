@@ -3,7 +3,7 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('nba-finals', 'The NBA Finals', [
     F("Which sport's championship series are the NBA Finals?", "basketball", ["baseball", "ice hockey", "football"], "The NBA Finals decide the champion of professional basketball."),
-    F("How many wins does a team need to take the Finals?", "four", ["three", "five", "seven"], "A team needs four wins in a best-of-seven series to take the Finals."),
+    F("How many game wins does a team need to win the best-of-seven NBA Finals?", "four", ["three","five","seven"], "A basketball team needs four game wins in the best-of-seven NBA Finals to win the championship."),
     F("What is the NBA championship trophy named after?", "Larry O'Brien", ["James Naismith", "Bill Russell", "Red Auerbach"], "The NBA championship trophy is named after Larry O'Brien, a former NBA commissioner."),
     F("Which franchise won eight straight titles from 1959 to 1966?", "Boston Celtics", ["Los Angeles Lakers", "Chicago Bulls", "Philadelphia Warriors"], "The Boston Celtics won eight straight titles from 1959 to 1966."),
     F("Who is the Finals MVP award named after?", "Bill Russell", ["Magic Johnson", "Larry Bird", "Kareem Abdul-Jabbar"], "The Finals MVP award is named after the eleven-time champion Bill Russell."),

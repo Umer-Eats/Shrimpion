@@ -20,12 +20,12 @@ export default [
     F("How does Shou Mei taste compared to Silver Needle?", "bolder", ["sweeter only", "sourer", "saltier"], "Shou Mei is bolder and fruitier."),
   ]),
   T('qianlong-tea', 'Emperor Qianlong and Tea', [
-    F("Which Chinese dynasty did Emperor Qianlong rule?", "Qing", ["Ming", "Tang", "Song"], "Qianlong ruled during the Qing dynasty."),
+    F("Which Chinese dynasty did Emperor Qianlong rule?", "Qing", ["Ming","Tang","Song"], "Emperor Qianlong ruled China during the Qing dynasty."),
     F("Which Hangzhou green tea did Qianlong honor?", "Longjing", ["Biluochun", "Maofeng", "Gunpowder"], "The Qianlong Emperor honored Longjing tea."),
-    F("How many Longjing bushes did Qianlong name imperial?", "18", ["8", "12", "88"], "The Qianlong Emperor named 18 bushes imperial."),
-    F("Which finger-tapping custom is linked to Qianlong?", "thanking for tea", ["calling for food", "counting money", "starting a game"], "Tapping fingers means thanking for tea."),
-    F("Why did Qianlong's servant bow with fingers?", "to hide his identity", ["to show anger", "to ask for more", "to say goodbye"], "Bowing would reveal him, so fingers stood in to hide his identity."),
-    F("What did Qianlong reportedly say a nation can't go a day without?", "tea", ["rice", "salt", "wine"], "The Qianlong Emperor said a nation cannot live a day without tea."),
+    F("How many Longjing bushes did Qianlong name imperial?", "18", ["8","12","88"], "According to the tea tradition, Emperor Qianlong designated 18 Longjing tea bushes in Hangzhou as imperial bushes."),
+    F("What do finger bows express in the Qianlong tea legend?", "thanks for tea", ["calling for food","counting money","starting a game"], "In the Qianlong tea legend, finger bows express thanks for tea served by the emperor."),
+    F("Why did Qianlong's servants use finger bows in the tea legend?", "to preserve the disguise", ["to show anger","to ask for more","to say goodbye"], "In the tea legend, Emperor Qianlong's servants replaced kneeling with finger bows to preserve the disguise of the emperor when he served tea."),
+    F("What did Emperor Qianlong reportedly say he could not go a day without?", "tea", ["rice","salt","wine"], "Emperor Qianlong reportedly said that he could not go a day without tea."),
   ]),
   T('high-low-tea', 'High Tea versus Low Tea', [
     F("Which tea was the dainty one for the upper class?", "low tea", ["high tea", "cream tea", "builder's tea"], "Afternoon tea was low tea, at low tables."),

@@ -55,6 +55,6 @@ export default [
     F("Which scale uses all twelve semitones?", "chromatic", ["pentatonic", "whole-tone", "blues"], "All twelve semitones make the chromatic scale."),
     F("What are do, re, mi called?", "solfège", ["chords", "keys", "clefs"], "Do, re, mi are solfège names."),
     F("Which musical sang Do-Re-Mi?", "The Sound of Music", ["Mary Poppins", "Oliver!", "Annie"], "Musical Scales comes from The Sound of Music."),
-    F("Which key's major scale uses only the white piano keys?", "C major", ["G major", "D major", "F major"], "Only C major uses all white keys."),
+    F("Which key's major scale uses only the white piano keys?", "C major", ["G major", "D major", "F major"], "Among major scales, C major is the one that uses only white piano keys."),
   ]),
 ];

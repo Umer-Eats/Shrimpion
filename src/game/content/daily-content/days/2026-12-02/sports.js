@@ -42,7 +42,7 @@ export default [
     F("How old was she at the 1948 Games?", "30", ["18", "22", "40"], "Fanny Blankers-Koen was 30 years old at the 1948 London Olympics."),
   ]),
   T('photo-finishes', 'Photo Finishes', [
-    F("What camera type is used in photo finishes?", "slit camera", ["pinhole", "polaroid", "fisheye"], "A slit camera captures one line."),
+    F("What camera type is used in photo finishes?", "slit camera", ["pinhole","polaroid","fisheye"], "A slit camera used for a sports photo finish captures one narrow line at the finish repeatedly over time."),
     F("What does a photo finish picture show across?", "time", ["distance", "speed", "color"], "Photo Finishes’ width shows time, not space."),
     F("What part of a runner counts in a photo finish?", "the torso", ["the head", "the foot", "the hand"], "In a running photo finish, the torso determines the result when it reaches the finish line."),
     F("What is a race too close to call called?", "dead heat", ["draw", "tie-up", "split"], "If a photo finish shows that competitors tied, the race ends in a dead heat."),

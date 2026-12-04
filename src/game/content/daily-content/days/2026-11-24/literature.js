@@ -44,11 +44,11 @@ export default [
     F("Which year did the Booker open to American writers?", "2014", ["2000", "1990", "2020"], "The Booker Prize opened to Americans in 2014."),
   ]),
   T('first-lines', 'Famous First Lines', [
-    F("Which novel begins Call me Ishmael?", "Moby-Dick", ["Treasure Island", "Robinson Crusoe", "The Old Man and the Sea"], "Moby-Dick begins that way."),
-    F("Which novel begins It was a bright cold day in April?", "1984", ["Brave New World", "Animal Farm", "Fahrenheit 451"], "The novel 1984 begins that way."),
-    F("Which novel begins with a truth about a single man?", "Pride and Prejudice", ["Emma", "Jane Eyre", "Middlemarch"], "Pride and Prejudice begins that way."),
-    F("Which novel begins It was the best of times?", "A Tale of Two Cities", ["Great Expectations", "Bleak House", "Oliver Twist"], "A Tale of Two Cities begins that way."),
-    F("Which novel begins about happy and unhappy families?", "Anna Karenina", ["War and Peace", "Middlemarch", "Madame Bovary"], "Anna Karenina begins that way."),
-    F("Which novel begins In a hole in the ground?", "The Hobbit", ["Watership Down", "Wind in the Willows", "The Borrowers"], "The Hobbit begins that way."),
+    F("Which novel begins Call me Ishmael?", "Moby-Dick", ["Treasure Island","Robinson Crusoe","The Old Man and the Sea"], "Moby-Dick begins with the words Call me Ishmael."),
+    F("Which novel begins It was a bright cold day in April?", "1984", ["Brave New World","Animal Farm","Fahrenheit 451"], "George Orwell's novel 1984 begins with the words It was a bright cold day in April."),
+    F("Which novel begins with a truth about a single man?", "Pride and Prejudice", ["Emma","Jane Eyre","Middlemarch"], "Pride and Prejudice opens by asserting that a wealthy single man must need a wife."),
+    F("Which novel begins It was the best of times?", "A Tale of Two Cities", ["Great Expectations","Bleak House","Oliver Twist"], "A Tale of Two Cities opens with the words It was the best of times."),
+    F("Which novel begins about happy and unhappy families?", "Anna Karenina", ["War and Peace","Middlemarch","Madame Bovary"], "Anna Karenina opens by contrasting happy families, which are alike, with unhappy families, each unhappy in a different way."),
+    F("Which novel begins In a hole in the ground?", "The Hobbit", ["Watership Down","Wind in the Willows","The Borrowers"], "The Hobbit opens with the words In a hole in the ground there lived a hobbit."),
   ]),
 ];

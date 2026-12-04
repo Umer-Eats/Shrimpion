@@ -36,11 +36,11 @@ export default [
     F("Which hobbit loves elevenses?", "Bilbo", ["Sam", "Gandalf", "Frodo only"], "Bilbo loves elevenses."),
   ]),
   T('two-leaves-bud', 'Two Leaves and a Bud', [
-    F("What is the classic tea pluck?", "two leaves and a bud", ["one leaf", "three stems", "a whole branch"], "The classic pluck is two leaves and a bud."),
+    F("What is the classic tea pluck?", "two leaves and a bud", ["one leaf","three stems","a whole branch"], "A classic tea harvest pluck consists of two leaves and a bud from a young tea shoot."),
     F("Why is the bud prized?", "most flavor", ["most caffeine-free", "the biggest", "the cheapest"], "The bud holds the most flavor."),
-    F("What is a pluck of just buds called?", "tippy tea", ["flat tea", "stem tea", "broken tea"], "A pluck of just buds is called tippy tea."),
-    F("Which Fujian white tea uses buds alone?", "Silver Needle", ["White Peony", "Shou Mei", "Gong Mei"], "Silver Needle is only buds."),
-    F("Who usually plucks tea by hand?", "tea pluckers", ["farmers' dogs", "machines only", "robots"], "Leaves are picked by tea pluckers."),
+    F("What is tea containing a high proportion of leaf buds called?", "tippy tea", ["flat tea","stem tea","broken tea"], "Tea containing a high proportion of leaf buds is called tippy tea."),
+    F("Which Fujian white tea uses buds alone?", "Silver Needle", ["White Peony","Shou Mei","Gong Mei"], "Silver Needle is a Fujian white tea made from tea buds alone."),
+    F("Who usually plucks tea by hand?", "tea pluckers", ["farmers' dogs","machines only","robots"], "Workers called tea pluckers harvest tea leaves by hand."),
     F("Which Mulk Raj Anand novel is titled after the pluck?", "Two Leaves and a Bud", ["Untouchable", "Coolie", "The Sword"], "Mulk Raj Anand wrote Two Leaves and a Bud, a novel titled after the phrase used for plucking the tip of a tea shoot."),
   ]),
   T('podstakannik', 'Podstakannik Glass Holders', [

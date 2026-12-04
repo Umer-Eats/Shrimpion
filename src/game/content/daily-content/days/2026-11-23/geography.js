@@ -35,11 +35,11 @@ export default [
   ]),
   T('isle-of-skye', 'The Isle of Skye', [
     F("Which country is the Isle of Skye in?", "Scotland", ["Ireland", "Wales", "Norway"], "The Isle of Skye is in Scotland."),
-    F("Which rocky pinnacle is Skye's landmark?", "Old Man of Storr", ["Old Man of Hoy", "Ben Nevis", "Arthur's Seat"], "The Old Man of Storr is its landmark."),
-    F("Which clear pools are a Skye attraction?", "Fairy Pools", ["Mermaid Pools", "Blue Lagoon", "Crystal Lakes"], "The Fairy Pools draw visitors."),
+    F("Which rocky pinnacle is Skye's landmark?", "Old Man of Storr", ["Old Man of Hoy","Ben Nevis","Arthur's Seat"], "The Old Man of Storr is a rocky pinnacle and landmark on the Isle of Skye in Scotland."),
+    F("Which clear pools are a Skye attraction?", "Fairy Pools", ["Mermaid Pools","Blue Lagoon","Crystal Lakes"], "The Fairy Pools are clear pools on the Isle of Skye that attract visitors."),
     F("Which song is about rowing Bonnie Prince Charlie over the sea?", "Skye Boat Song", ["Flower of Scotland", "Loch Lomond", "Auld Lang Syne"], "The Skye Boat Song describes the escape of Bonnie Prince Charlie by boat to the Isle of Skye."),
     F("Who helped Bonnie Prince Charlie escape to Skye?", "Flora MacDonald", ["Mary Queen of Scots", "Rob Roy", "Robert Burns"], "Flora MacDonald helped Bonnie Prince Charlie escape to the Isle of Skye disguised as a maid."),
-    F("Which mountain range on Skye is jagged and black?", "Cuillin", ["Grampians", "Cairngorms", "Pennines"], "The Cuillin are black and jagged."),
+    F("Which mountain range on Skye is jagged and black?", "Cuillin", ["Grampians","Cairngorms","Pennines"], "The Cuillin are the jagged, dark mountains on the Isle of Skye in Scotland."),
   ]),
   T('lake-victoria', 'Lake Victoria', [
     F("What is Lake Victoria's rank among Africa's lakes by area?", "largest", ["second", "third", "smallest"], "Lake Victoria is Africa's largest lake."),

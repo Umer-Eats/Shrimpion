@@ -43,7 +43,7 @@ export default [
   ]),
   T('steeplechase', 'The Steeplechase', [
     F("What is the standard Olympic steeplechase distance?", "3,000 m", ["1,500 m", "5,000 m", "10,000 m"], "The Olympic steeplechase is a 3,000 m race with barriers and water jumps."),
-    F("Where did steeplechase get its name?", "church steeples", ["a horse", "a castle", "a farmer"], "Riders once raced toward church steeples."),
+    F("Where did steeplechase get its name?", "church steeples", ["a horse","a castle","a farmer"], "The horse-racing name steeplechase comes from early races toward church steeples, which served as visible landmarks."),
     F("Which country has dominated men's Olympic steeplechase?", "Kenya", ["Ethiopia", "Morocco", "USA"], "Kenya has long been a dominant country in the men’s Olympic steeplechase."),
     F("How many water jumps are in each lap?", "one", ["two", "three", "none"], "Each lap has one water jump."),
     F("Do steeplechase barriers fall when hit?", "no", ["yes", "sometimes", "only in heats"], "Steeplechase barriers differ from ordinary hurdles: no, they stay put when hit."),

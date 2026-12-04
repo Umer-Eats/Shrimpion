@@ -48,7 +48,7 @@ A number is fine when it is famous or meaningful: the year of an event, the heig
 Format rules (checked by `npm run check:content`):
 
 - `F(question, answer, [three distractors], sentence)`.
-- The answer appears exactly once, verbatim, in the sentence, and is at most 24 characters.
+- The answer appears exactly once, verbatim, in the sentence, and is at most 24 characters. Film and book titles may use up to 40 characters to preserve the correct full title; do not replace a title with its country or invent an abbreviation to meet the limit.
 - Three distinct distractors of the same kind as the answer (all cities, all years, all painters).
 - No question or sentence may repeat anywhere in the game.
 - Facts must be true. Check anything you are not sure of against a reliable source.
@@ -64,6 +64,20 @@ The main card sentence must also state the factual context needed to answer the 
 Apply both rules to Daily, Archive, Unlimited, and Krillion study cards. After editing a sentence, make sure the answer still appears exactly once so the game can highlight, replace, or blank it.
 
 Before adding a date to the schedule, read each quiz question beside its main teaching sentence. Verify that the sentence names the subject, explains why the answer fits, and states every clue the question relies on. For a Krillion-style answer family, verify that each clue selects just one of the offered examples.
+
+## Card photographs
+
+- Match the photograph to the subject named in the main teaching sentence. Do not match on the category label alone or choose a similarly named person, place, film, or species.
+- If image research reveals a wrong subject in the card data, correct the question, answer, distractors, and main sentence before matching the image. An Oscar submission country is not a film title. For books with the same title, verify the author and publication year together against a publisher or archive; do not combine metadata from different books.
+- Prefer different photographs when several verified views of the same subject are available. Never substitute another subject simply to avoid reuse.
+- Flags are welcome where identifying a country or region helps explain the sentence. Label a flag as a flag, give its source and creator credit, and check historical flags against the period described. Prefer a relevant scene or map when the card teaches a physical feature, location, or event that a flag cannot show.
+- Identify a supporting image as a **Context image**. A photograph of an author, instrument, location, or worked-case setting must not be described as a photograph of the book, concept, historical event, or fictional scenario itself.
+- Write a short descriptive caption. Include the photographer or credited creator and the source-page link below the image. Preserve any available license information in the metadata. If a source does not identify the image creator, label its source credit explicitly and state that the creator is unlisted. Do not use a filename or invent a creator's name as the credit.
+- Use an existing online diagram when it explains a concept more clearly than a photograph. Do not create, generate, or use AI-generated images or diagrams. Identify its source and credited creator. Licensing is not a selection requirement for this personal-use project. An illustration must not masquerade as a photograph of a real subject.
+- Keep every fact needed for the quiz in the main sentence. A photograph or caption must not be the only place that teaches a required clue.
+- Check the image itself, its source description, and its relationship to the card. An automatic title match is a candidate, not proof of an editorial review. Keep unresolved matches visible in the image audit rather than counting category placeholders as reviewed photographs.
+- When checking a photo, also reread the main sentence beside the quiz. Name the specific tea, language, work, person, or process in that sentence. A photograph, topic heading, or caption cannot repair an unnamed subject or supply a missing quiz clue.
+- Treat rankings and origin stories carefully: date a changing ranking and label a legend or traditional explanation as such. Distinguish a film adaptation from the original book when a scene or custom occurs only in the adaptation.
 
 ## Uniqueness
 

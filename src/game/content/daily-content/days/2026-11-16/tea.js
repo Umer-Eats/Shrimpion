@@ -24,8 +24,8 @@ export default [
     F("Where did they travel to study Buddhism?", "China", ["India", "Tibet", "Korea"], "Kūkai and Saichō traveled to China."),
     F("What did they bring back besides teachings?", "tea seeds", ["silk", "rice", "porcelain"], "The Buddhist monks Kūkai and Saichō are traditionally said to have brought tea seeds and religious teachings back to Japan from China."),
     F("In which century did they travel?", "9th century", ["5th century", "12th century", "15th century"], "Kūkai and Saichō traveled in the 9th century."),
-    F("Which mountain temple did Saichō found?", "Mount Hiei", ["Mount Fuji", "Mount Koya", "Mount Aso"], "Saichō founded a temple on Mount Hiei."),
-    F("Which mountain temple did Kūkai found?", "Mount Kōya", ["Mount Hiei", "Mount Fuji", "Mount Takao"], "Kūkai founded a temple on Mount Kōya."),
+    F("On which mountain did Saicho found Enryakuji temple?", "Mount Hiei", ["Mount Fuji","Mount Koya","Mount Aso"], "The Buddhist monk Saicho founded Enryakuji temple on Mount Hiei in Japan."),
+    F("On which mountain did Kukai establish a Buddhist monastic center?", "Mount Kōya", ["Mount Hiei","Mount Fuji","Mount Takao"], "The Buddhist monk Kukai established a monastic center on Mount Kōya in Japan."),
   ]),
   T('cream-tea', 'Cream Tea', [
     F("What is served with a cream tea?", "scones", ["muffins", "crumpets", "toast"], "A cream tea comes with scones."),
@@ -45,10 +45,10 @@ export default [
   ]),
   T('egyptian-shai', 'Egyptian Shai', [
     F("What is tea called in Egypt?", "shai", ["chai", "cha", "té"], "In Egypt, tea is called shai."),
-    F("Which herb is often added to Egyptian tea?", "mint", ["basil", "thyme", "dill"], "Egyptians often add mint."),
-    F("How much sugar do Egyptians often add?", "a lot", ["none", "a pinch", "only honey"], "Egyptians often add a lot."),
+    F("Which herb is often added to Egyptian tea?", "mint", ["basil","thyme","dill"], "Egyptian tea drinkers often add mint to tea."),
+    F("How much sugar do many Egyptian tea drinkers traditionally add?", "a lot", ["none","a pinch","only honey"], "Many Egyptian tea drinkers traditionally add a lot of sugar to tea."),
     F("What is tea with mint called in Egyptian Arabic?", "shai bil na'na", ["shai bil laban", "karkade", "sahlab"], "Tea with mint is called shai bil na'na in Egyptian Arabic."),
-    F("Which red hibiscus drink is popular in Egypt?", "karkade", ["sahlab", "sobia", "tamarind"], "Hibiscus drink is karkade."),
-    F("Which strong black tea do Upper Egyptians brew?", "saidi tea", ["koshary", "fuul", "zaatar"], "In Upper Egypt they brew saidi tea."),
+    F("Which red hibiscus drink is popular in Egypt?", "karkade", ["sahlab","sobia","tamarind"], "The red hibiscus drink popular in Egypt is called karkade."),
+    F("Which strong black tea do Upper Egyptians brew?", "saidi tea", ["koshary","fuul","zaatar"], "The strong black tea traditionally brewed in Upper Egypt is called saidi tea."),
   ]),
 ];

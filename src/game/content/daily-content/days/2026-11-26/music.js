@@ -50,11 +50,11 @@ export default [
     F("Which Super Bowl did Shakira headline with J.Lo?", "2020", ["2016", "2018", "2022"], "Shakira headlined in 2020."),
   ]),
   T('national-anthems', 'National Anthems', [
-    F("Which is the oldest national anthem melody?", "Wilhelmus", ["God Save the King", "La Marseillaise", "Kimigayo"], "The Netherlands' Wilhelmus is oldest."),
-    F("Which country's anthem has no official words?", "Spain", ["France", "Italy", "Portugal"], "Spain's anthem has no words."),
+    F("Which is the oldest national anthem melody?", "Wilhelmus", ["God Save the King","La Marseillaise","Kimigayo"], "The Dutch national anthem Wilhelmus has the oldest melody still used for a national anthem."),
+    F("Which country's anthem has no official words?", "Spain", ["France","Italy","Portugal"], "Spain's national anthem, Marcha Real, has no official lyrics."),
     F("Which anthem is among the shortest, with only four lines?", "Kimigayo", ["Wilhelmus", "Hatikvah", "Advance Australia Fair"], "Japan’s Kimigayo has very short lyrics, often printed in four lines."),
-    F("Which French anthem was a war song from Strasbourg?", "La Marseillaise", ["Ode to Joy", "Le Chant", "La Parisienne"], "La Marseillaise was a war song."),
+    F("Which French anthem was a war song from Strasbourg?", "La Marseillaise", ["Ode to Joy","Le Chant","La Parisienne"], "La Marseillaise, the French national anthem, began as a war song written in Strasbourg."),
     F("Which anthem melody is Haydn's?", "German anthem", ["Austrian anthem", "British anthem", "Italian anthem"], "Haydn wrote the German anthem tune."),
-    F("Which anthem tune is used by both UK and Liechtenstein?", "God Save the King", ["Ode to Joy", "Rule Britannia", "Jerusalem"], "Both use God Save the King."),
+    F("Which anthem tune is used by both UK and Liechtenstein?", "God Save the King", ["Ode to Joy","Rule Britannia","Jerusalem"], "The United Kingdom and Liechtenstein use the same anthem melody, known in the UK as God Save the King."),
   ]),
 ];

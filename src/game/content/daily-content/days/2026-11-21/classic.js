@@ -55,6 +55,6 @@ export default [
     F("Which two women pirates sailed with Calico Jack?", "Anne Bonny and Mary Read", ["Grace O'Malley and Ching Shih", "Jane and Mary", "Ann and Kate"], "Women pirates Anne Bonny and Mary Read sailed with the pirate known as Calico Jack Rackham."),
     F("Which Chinese pirate commanded a fleet of hundreds of ships?", "Ching Shih", ["Zheng He", "Koxinga", "Wang Zhi"], "Ching Shih commanded a vast fleet."),
     F("Which pirate buried treasure, legend says, on Gardiners Island?", "William Kidd", ["Blackbeard", "Henry Morgan", "Bartholomew Roberts"], "According to legend, William Kidd buried treasure on Gardiners Island."),
-    F("What were government-licensed pirates called?", "privateers", ["buccaneers", "corsairs", "freebooters"], "Licensed pirates were privateers."),
+    F("What were privately operated raiders authorized by governments to attack enemy shipping called?", "privateers", ["buccaneers","corsairs","freebooters"], "Government-authorized privateers used privately owned ships to attack enemy shipping during wartime."),
   ]),
 ];

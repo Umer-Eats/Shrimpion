@@ -37,10 +37,10 @@ export default [
   ]),
   T('tenmoku', 'Tenmoku Bowls', [
     F("Which country first made tenmoku bowls?", "China", ["Japan", "Korea", "Vietnam"], "The tea bowls later known in Japan as tenmoku were first made in China."),
-    F("What color is a classic tenmoku glaze?", "dark brown-black", ["white", "pale green", "pink"], "The glaze is dark brown-black."),
-    F("Which Chinese mountain gave tenmoku its Japanese name?", "Tianmu", ["Tai", "Hua", "Emei"], "Tenmoku Bowls is named for Mount Tianmu."),
-    F("Which glittering tenmoku looks like a starry sky?", "yohen", ["celadon", "raku", "shino"], "The starry kind is yohen."),
-    F("How many intact yohen tenmoku bowls survive?", "three", ["one", "ten", "fifty"], "Only three intact Tenmoku Bowls survive."),
+    F("What color is a classic tenmoku glaze?", "dark brown-black", ["white","pale green","pink"], "A classic tenmoku tea-bowl glaze is dark brown-black."),
+    F("Which Chinese mountain gave tenmoku its Japanese name?", "Tianmu", ["Tai","Hua","Emei"], "The Japanese name tenmoku for dark-glazed tea bowls comes from Mount Tianmu in China."),
+    F("Which glittering tenmoku looks like a starry sky?", "yohen", ["celadon","raku","shino"], "The rare tenmoku tea bowls with star-like iridescent glaze patterns are called yohen."),
+    F("How many intact yohen tenmoku bowls survive?", "three", ["one","ten","fifty"], "Only three intact yohen tenmoku tea bowls are known to survive."),
     F("Which dynasty perfected tenmoku for whisked tea?", "Song", ["Tang", "Ming", "Qing"], "During China’s Song dynasty, dark-glazed bowls now called tenmoku in Japan became prized for serving whisked tea."),
   ]),
   T('rize', 'Rize Tea Gardens', [

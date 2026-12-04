@@ -43,7 +43,7 @@ export default [
   ]),
   T('british-american', 'British and American English', [
     F("What do Americans call a British lift?", "elevator", ["escalator", "hoist", "crane"], "Americans call it an elevator."),
-    F("What do Britons call American french fries?", "chips", ["crisps", "wedges", "sticks"], "In Britain they are chips."),
+    F("What do Britons call American french fries?", "chips", ["crisps", "wedges", "sticks"], "In Britain, the fried potato strips called french fries in American English are called chips."),
     F("What do Americans call British crisps?", "potato chips", ["fries", "crackers", "wafers"], "Americans call them potato chips."),
     F("What do Britons call an American apartment?", "flat", ["house", "lodge", "suite"], "In Britain an apartment is a flat."),
     F("Who wrote an 1828 dictionary with American spellings like color?", "Noah Webster", ["Samuel Johnson", "Daniel Webster", "Benjamin Franklin"], "Noah Webster used American spellings such as color in his 1828 dictionary."),

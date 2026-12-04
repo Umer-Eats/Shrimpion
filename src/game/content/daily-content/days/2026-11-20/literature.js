@@ -28,12 +28,12 @@ export default [
     F("What does Proctor refuse to give up at the end?", "his name", ["his farm", "his wife", "his faith"], "John Proctor cries that he cannot give up his name."),
   ]),
   T('shakespeare-sonnets', "Shakespeare's Sonnets", [
-    F("How many sonnets did Shakespeare write?", "154", ["14", "100", "200"], "Shakespeare wrote 154 Shakespeare's Sonnets."),
+    F("How many sonnets did Shakespeare write?", "154", ["14","100","200"], "The collection known as Shakespeare's Sonnets contains 154 poems."),
     F("How many lines does a sonnet have?", "14", ["10", "12", "16"], "A sonnet has 14 lines."),
     F("Which sonnet asks Shall I compare thee to a summer's day?", "Sonnet 18", ["Sonnet 1", "Sonnet 116", "Sonnet 130"], "Shakespeare’s Sonnet 18 begins, “Shall I compare thee to a summer’s day?”"),
     F("Which mysterious woman appears in later sonnets?", "the Dark Lady", ["the Fair Maid", "the Red Queen", "the White Lady"], "The later Shakespeare's Sonnets address the Dark Lady."),
-    F("Which young man do the early sonnets address?", "the Fair Youth", ["the Dark Prince", "the Rival Poet", "the King"], "The early ones address the Fair Youth."),
-    F("Which sonnet says My mistress' eyes are nothing like the sun?", "Sonnet 130", ["Sonnet 18", "Sonnet 29", "Sonnet 73"], "Sonnet 130 mocks flowery praise."),
+    F("Which young man do the early sonnets address?", "the Fair Youth", ["the Dark Prince","the Rival Poet","the King"], "Many of Shakespeare's early sonnets address the young man known as the Fair Youth."),
+    F("Which sonnet says My mistress' eyes are nothing like the sun?", "Sonnet 130", ["Sonnet 18","Sonnet 29","Sonnet 73"], "Shakespeare's Sonnet 130 opens with My mistress' eyes are nothing like the sun, mocking exaggerated poetic praise."),
   ]),
   T('bloomsbury', 'The Bloomsbury Group', [
     F("Which city's district gave the Bloomsbury Group its name?", "London", ["Oxford", "Cambridge", "Edinburgh"], "Bloomsbury is in London."),

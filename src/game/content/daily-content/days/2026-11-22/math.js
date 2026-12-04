@@ -54,7 +54,7 @@ export default [
     F("Which number is a palindrome: 121 or 123?", "121", ["123", "both", "neither"], "Of 121 and 123, only the former reads the same forward and backward, which makes it a palindrome."),
     F("What is 11 times 11?", "121", ["111", "1,111", "112"], "Eleven times eleven gives 121."),
     F("What does 111,111,111 squared make?", "12345678987654321", ["111", "999", "100"], "Squaring 111,111,111 gives the palindromic number 12345678987654321."),
-    F("Which famous date in 2020 was a palindrome worldwide?", "02/02/2020", ["01/01/2020", "12/12/2020", "03/03/2030"], "The date 02/02/2020 read the same both ways."),
+    F("Which famous date in 2020 was a palindrome worldwide?", "02/02/2020", ["01/01/2020","12/12/2020","03/03/2030"], "Ignoring separators, the date 02/02/2020 is a palindrome because the digits read the same forwards and backwards."),
     F("Which number is famously unproven to make a palindrome by reverse-adding?", "196", ["89", "10", "121"], "No one has made 196 into a palindrome."),
   ]),
 ];

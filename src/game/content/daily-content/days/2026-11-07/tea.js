@@ -13,10 +13,10 @@ export default [
   ]),
   T('shizuoka', 'Shizuoka', [
     F("In which country is Shizuoka?", "Japan", ["China", "Korea", "Taiwan"], "Shizuoka is in Japan."),
-    F("What record does Shizuoka hold for tea?", "Japan's top grower", ["oldest tea", "rarest tea", "smallest farms"], "Shizuoka is Japan's top grower of tea."),
+    F("In 2025, which prefecture had Japan's largest tea-growing area?", "Shizuoka", ["Kagoshima","Mie","Kyoto"], "Shizuoka had Japan's largest tea-growing area in 2025."),
     F("Which famous mountain overlooks Shizuoka's tea fields?", "Mount Fuji", ["Mount Aso", "Mount Ontake", "Mount Haku"], "Mount Fuji overlooks Shizuoka's tea fields."),
     F("Which green tea is Shizuoka best known for?", "sencha", ["matcha", "gyokuro", "hojicha"], "Shizuoka is best known for sencha."),
-    F("Which plateau did former samurai turn into tea farms?", "Makinohara", ["Nasu", "Kirishima", "Akiyoshidai"], "Former samurai turned the Makinohara plateau into tea farms."),
+    F("Which plateau did former samurai turn into tea farms?", "Makinohara", ["Nasu","Kirishima","Akiyoshidai"], "Former samurai helped turn the Makinohara plateau in Shizuoka into tea farms."),
     F("What is deep-steamed sencha called?", "fukamushi", ["asamushi", "kabusecha", "tamaryokucha"], "Deep-steamed sencha is called fukamushi."),
   ]),
   T('garway', "Thomas Garway's Coffee House", [

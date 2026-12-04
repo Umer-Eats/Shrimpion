@@ -2,7 +2,7 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('fta', 'The Fundamental Theorem of Algebra', [
-    F("How many roots does a degree-n polynomial have?", "exactly n", ["n+1", "2n", "one"], "The Fundamental Theorem of Algebra has exactly n roots, counting repeats."),
+    F("How many roots does a degree-n polynomial have?", "exactly n", ["n+1", "2n", "one"], "The Fundamental Theorem of Algebra states that a polynomial of degree n greater than zero has exactly n complex roots, counting repeated roots."),
     F("Who gave the first widely accepted proof in 1799?", "Carl Friedrich Gauss", ["Euler", "Newton", "Leibniz"], "Carl Friedrich Gauss presented an early widely accepted proof of the fundamental theorem of algebra in his 1799 dissertation."),
     F("Which kind of numbers must you allow for all roots?", "complex numbers", ["whole numbers", "fractions", "primes"], "You must allow complex numbers."),
     F("How many roots does x squared plus 1 have?", "two", ["none", "one", "four"], "The equation x² + 1 = 0 has two complex roots, i and −i."),

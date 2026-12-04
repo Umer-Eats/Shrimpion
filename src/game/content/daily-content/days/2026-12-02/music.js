@@ -47,7 +47,7 @@ export default [
     F("What is White Christmas famous for?", "best-selling single", ["first record", "longest song", "first single"], "Bing Crosby's White Christmas is the best-selling single ever."),
     F("Why was the 1942 master re-recorded in 1947?", "it wore out", ["it was lost", "it was banned", "it was burned"], "Bing Crosby re-recorded White Christmas in 1947 because the 1942 master had been used so much that it wore out."),
     F("Which war made the song extra popular?", "World War II", ["World War I", "Korean War", "Vietnam War"], "White Christmas became particularly popular with troops during World War II."),
-    F("Which city does the song's singer long for in its verse?", "Beverly Hills", ["New York", "Chicago", "Boston"], "The verse is sung in sunny Beverly Hills."),
+    F("Which Californian city is named as a sunny setting in the introductory verse of White Christmas?", "Beverly Hills", ["New York","Chicago","Boston"], "The introductory verse of White Christmas describes sunshine in Beverly Hills before the singer dreams of a snowy Christmas."),
   ]),
   T('carillons', 'Bells and Carillons', [
     F("What is an instrument of many tuned tower bells called?", "carillon", ["chime", "gong", "glockenspiel"], "A carillon has at least 23 bells."),

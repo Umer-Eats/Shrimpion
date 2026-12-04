@@ -28,8 +28,8 @@ export default [
   T('avatar', 'Avatar', [
     F("Who directed Avatar?", "James Cameron", ["Steven Spielberg", "Peter Jackson", "George Lucas"], "James Cameron directed Avatar in 2009."),
     F("What is the name of the moon where Avatar is set?", "Pandora", ["Endor", "Arrakis", "Naboo"], "Avatar is set on the moon Pandora."),
-    F("What color are the Na'vi?", "blue", ["green", "gray", "purple"], "The Na'vi are tall and blue."),
-    F("What valuable mineral are humans mining on Pandora?", "unobtanium", ["vibranium", "kryptonite", "adamantium"], "Humans are mining a mineral called unobtanium."),
+    F("What color are the Na'vi?", "blue", ["green", "gray", "purple"], "In Avatar, the Na'vi are tall, blue humanoids."),
+    F("What valuable mineral are humans mining on Pandora?", "unobtanium", ["vibranium", "kryptonite", "adamantium"], "In Avatar, humans mine a valuable mineral called unobtanium on Pandora."),
     F("Which 2022 sequel is set mostly in the ocean?", "The Way of Water", ["The Seed Bearer", "Fire and Ash", "Deep Sea"], "The 2022 sequel Avatar: The Way of Water takes place largely among ocean-dwelling Na’vi clans."),
     F("What is Avatar's record in box office history?", "highest-grossing film", ["longest film", "most Oscars", "most sequels"], "Avatar is the highest-grossing film of all time, not adjusted for inflation."),
   ]),

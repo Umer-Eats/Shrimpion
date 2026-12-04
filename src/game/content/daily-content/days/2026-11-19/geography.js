@@ -10,10 +10,10 @@ export default [
     F("Why is swimming banned at Plitvice?", "to protect it", ["sharks", "cold", "depth"], "Swimming is forbidden at Plitvice Lakes National Park to protect its fragile lake ecosystem."),
   ]),
   T('mackenzie', 'The Mackenzie', [
-    F("Which country does the Mackenzie River flow through?", "Canada", ["USA", "Russia", "Greenland"], "The Mackenzie flows through Canada."),
-    F("Into which ocean does the Mackenzie empty?", "Arctic Ocean", ["Pacific Ocean", "Atlantic Ocean", "Hudson Bay"], "The Mackenzie empties into the Arctic Ocean."),
+    F("Which country does the Mackenzie River flow through?", "Canada", ["USA","Russia","Greenland"], "The Mackenzie River flows through Canada."),
+    F("Into which ocean does the Mackenzie empty?", "Arctic Ocean", ["Pacific Ocean","Atlantic Ocean","Hudson Bay"], "The Mackenzie River empties into the Arctic Ocean."),
     F("Which explorer followed it in 1789?", "Alexander Mackenzie", ["Henry Hudson", "John Franklin", "David Thompson"], "In 1789, explorer Alexander Mackenzie followed the river that now bears his surname to the Arctic Ocean."),
-    F("Which great lake does it flow out of?", "Great Slave Lake", ["Lake Superior", "Lake Winnipeg", "Great Bear Lake"], "The Mackenzie drains Great Slave Lake."),
+    F("Which great lake does it flow out of?", "Great Slave Lake", ["Lake Superior","Lake Winnipeg","Great Bear Lake"], "The Mackenzie River drains Great Slave Lake."),
     F("What did Mackenzie reportedly call it in disappointment?", "River of Disappointment", ["River of Sorrow", "Cold River", "Long River"], "Alexander Mackenzie reportedly called the river now named for him the River of Disappointment after finding that it flowed into the Arctic Ocean."),
     F("Which territory does it mostly flow through?", "Northwest Territories", ["Yukon", "Nunavut", "Alberta"], "The Mackenzie crosses the Northwest Territories."),
   ]),

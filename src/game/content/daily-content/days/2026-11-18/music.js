@@ -50,11 +50,11 @@ export default [
     F("At which 2024 Olympic opening did Dion sing from the Eiffel Tower?", "Paris 2024", ["Tokyo 2020", "London 2012", "Rio 2016"], "Celine Dion sang at Paris 2024."),
   ]),
   T('barbershop', 'Barbershop Quartets', [
-    F("How many singers are in a barbershop quartet?", "four", ["three", "five", "six"], "A quartet has four singers."),
-    F("Is barbershop sung with instruments?", "no, a cappella", ["yes, piano", "yes, banjo", "yes, drums"], "Barbershop is no, a cappella."),
-    F("Which part sings the melody in barbershop?", "the lead", ["the tenor", "the bass", "the baritone"], "The melody belongs to the lead."),
+    F("How many singers are in a barbershop quartet?", "four", ["three","five","six"], "A barbershop quartet has four singers."),
+    F("Does barbershop singing use instrumental accompaniment?", "a cappella", ["yes, piano","yes, banjo","yes, drums"], "Barbershop singing is a cappella, meaning that the singers perform without instrumental accompaniment."),
+    F("Which part sings the melody in barbershop?", "the lead", ["the tenor","the bass","the baritone"], "In a barbershop quartet, the lead sings the main melody."),
     F("Which hat do barbershop singers often wear?", "straw boater", ["top hat", "fedora", "beret"], "Barbershop Quartets often wear a straw boater."),
-    F("What is the ringing extra tone from perfect chords called?", "overtone", ["undertone", "echo", "harmonic minor"], "A ringing overtone seems to appear."),
+    F("What is the ringing extra tone from perfect chords called?", "overtone", ["undertone","echo","harmonic minor"], "Closely tuned barbershop quartet chords can produce a ringing overtone above the notes being sung."),
     F("Which country did barbershop singing develop in?", "USA", ["UK", "Italy", "Germany"], "Barbershop Quartets developed in the USA."),
   ]),
 ];

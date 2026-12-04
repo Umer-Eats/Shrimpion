@@ -52,7 +52,7 @@ export default [
   T('motion-capture', 'Motion Capture', [
     F("What does motion capture record?", "an actor's movements", ["sound", "weather", "lighting"], "Motion capture records an actor's movements."),
     F("Which actor is famous for playing Gollum with mocap?", "Andy Serkis", ["Elijah Wood", "Ian McKellen", "Martin Freeman"], "Andy Serkis played Gollum."),
-    F("What do mocap actors wear?", "suits with markers", ["armor", "masks only", "costumes"], "Motion Capture wear suits with markers."),
+    F("What do mocap actors wear?", "suits with markers", ["armor", "masks only", "costumes"], "Actors performing motion capture can wear suits with markers that help cameras track their movements."),
     F("Which ape did Serkis play in Planet of the Apes films?", "Caesar", ["Kong", "Koba", "Maurice"], "Serkis played Caesar in Planet of the Apes films."),
     F("Which James Cameron film used mocap for blue aliens?", "Avatar", ["Titanic", "Aliens", "The Abyss"], "Avatar used mocap for the Na'vi."),
     F("Which 2004 film was fully motion-captured?", "The Polar Express", ["Shrek 2", "The Incredibles", "Madagascar"], "The 2004 film The Polar Express was fully motion-captured."),

@@ -19,10 +19,10 @@ export default [
   ]),
   T('astaire-rogers', 'Fred Astaire and Ginger Rogers', [
     F("What were Fred Astaire and Ginger Rogers famous for?", "dancing", ["singing only", "comedy", "westerns"], "Fred Astaire and Ginger Rogers were famous for dancing together."),
-    F("How many films did they make together?", "10", ["3", "20", "30"], "Astaire and Rogers made 10 films together."),
+    F("How many films did they make together?", "10", ["3", "20", "30"], "Fred Astaire and Ginger Rogers made 10 films together."),
     F("Which 1935 film featured the song Cheek to Cheek?", "Top Hat", ["Swing Time", "Shall We Dance", "Follow the Fleet"], "The 1935 film Top Hat featured Cheek to Cheek."),
     F("What was Ginger Rogers' famous dress in Top Hat decorated with?", "feathers", ["sequins", "pearls", "fur"], "Ginger Rogers’ dress in Top Hat shed feathers everywhere."),
-    F("What did Rogers do backwards, a famous quote says?", "everything he did", ["only the waltz", "sing", "walk"], "Ginger did everything he did, backwards and in high heels."),
+    F("What does a famous remark say Ginger Rogers performed backwards and in high heels?", "Fred Astaire's dance steps", ["only the waltz", "sing", "walk"], "A famous remark describes Ginger Rogers performing Fred Astaire's dance steps backwards and in high heels."),
     F("Which studio made the Astaire–Rogers musicals?", "RKO", ["MGM", "Paramount", "Warner Bros."], "RKO made the Astaire–Rogers musicals of the 1930s."),
   ]),
   T('forrest-gump', 'Forrest Gump', [

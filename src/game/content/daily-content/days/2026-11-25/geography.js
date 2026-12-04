@@ -50,11 +50,11 @@ export default [
     F("Which colorful fish are famous from the lake?", "cichlids", ["goldfish", "guppies", "koi"], "Lake Tanganyika is home to many colorful cichlids."),
   ]),
   T('extreme-places', 'The Northernmost and Southernmost Places', [
-    F("Which Norwegian town is among the northernmost?", "Longyearbyen", ["Tromsø", "Bergen", "Oslo"], "The Norwegian town Longyearbyen is among the northernmost."),
+    F("Which Norwegian town is among the northernmost?", "Longyearbyen", ["Tromsø","Bergen","Oslo"], "The Norwegian town Longyearbyen is among the world's northernmost permanent settlements."),
     F("Which vault in Svalbard stores seeds?", "Global Seed Vault", ["Doomsday Bank", "Arctic Ark", "Seed Bunker"], "The Svalbard Global Seed Vault stores backup samples of agricultural seeds in the Norwegian Arctic."),
     F("Which is the northernmost capital city?", "Reykjavík", ["Oslo", "Helsinki", "Nuuk"], "Reykjavík is the northernmost capital."),
     F("Which is the southernmost capital city?", "Wellington", ["Canberra", "Buenos Aires", "Santiago"], "Wellington is the southernmost capital."),
     F("Which point is the northernmost land on Earth?", "Kaffeklubben Island", ["Cape Columbia", "Svalbard", "North Pole"], "Kaffeklubben Island is the northernmost."),
-    F("Which US state has the northernmost point?", "Alaska", ["Maine", "Minnesota", "Washington"], "Alaska has the northernmost point."),
+    F("Which US state has the northernmost point?", "Alaska", ["Maine","Minnesota","Washington"], "Alaska contains the northernmost point in the United States."),
   ]),
 ];

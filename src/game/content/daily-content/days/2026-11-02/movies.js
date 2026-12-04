@@ -29,9 +29,9 @@ export default [
     F("What kind of animal terrorizes the town in Jaws?", "great white shark", ["killer whale", "giant squid", "crocodile"], "A great white shark terrorizes a beach town in Jaws."),
     F("Who composed the two-note Jaws theme?", "John Williams", ["Jerry Goldsmith", "Bernard Herrmann", "Hans Zimmer"], "John Williams composed the menacing two-note Jaws theme."),
     F("What is the name of the island town in Jaws?", "Amity Island", ["Nantucket", "Martha's Vineyard", "Block Island"], "Jaws is set in the fictional beach town of Amity Island."),
-    F("Complete the line: You're gonna need a bigger ___.", "boat", ["gun", "net", "harpoon"], "Chief Brody tells Quint, You're gonna need a bigger boat."),
-    F("What did the crew nickname the mechanical shark?", "Bruce", ["Jaws", "Chomper", "Moby"], "The film crew nicknamed the troublesome mechanical shark Bruce."),
-    F("Which ship's sinking does Quint describe in his famous monologue?", "USS Indianapolis", ["USS Arizona", "Lusitania", "USS Maine"], "Quint describes surviving the sinking of the USS Indianapolis in 1945."),
+    F("Complete the line: You're gonna need a bigger ___.", "boat", ["gun", "net", "harpoon"], "In Jaws, Chief Brody tells Quint, You're gonna need a bigger boat."),
+    F("What did the crew nickname the mechanical shark?", "Bruce", ["Jaws", "Chomper", "Moby"], "The Jaws film crew nicknamed the mechanical shark Bruce."),
+    F("Which ship's sinking does Quint describe in his famous monologue?", "USS Indianapolis", ["USS Arizona", "Lusitania", "USS Maine"], "In Jaws, Quint describes surviving the sinking of the USS Indianapolis in 1945."),
   ]),
   T('snow-white', 'Snow White and the Seven Dwarfs', [
     F("Which studio made Snow White and the Seven Dwarfs in 1937?", "Disney", ["Warner Bros.", "MGM", "Fleischer Studios"], "Disney released Snow White and the Seven Dwarfs in 1937."),

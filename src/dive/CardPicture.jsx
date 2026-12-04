@@ -21,9 +21,9 @@ export default function CardPicture({ fact }) {
         onError={showReference ? undefined : () => setFailed(image.u)}
       />
       <figcaption>
-        <span className="fact-img-what">{(showReference || image.c) && 'Context image · '}{image.d}</span>
-        <span className="fact-img-credit">
-          {image.a}{image.l && ` · ${image.l}`} ·{' '}
+        <span className="fact-img-what" title={image.d}>{image.k === 'flag' ? 'Flag · ' : image.k === 'diagram' ? 'Diagram · ' : image.k === 'illustration' ? 'Illustration · ' : (showReference || image.c) ? 'Context image · ' : ''}{image.d}</span>
+        <span className="fact-img-credit" title={`${image.a}${image.l ? ` · ${image.l}` : ''}`}>
+          {image.r || 'Credit'}: {image.a} ·{' '}
           <a href={image.p} target="_blank" rel="noreferrer">Image source</a>
         </span>
       </figcaption>

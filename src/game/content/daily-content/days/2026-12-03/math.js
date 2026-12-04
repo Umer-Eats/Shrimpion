@@ -7,7 +7,7 @@ export default [
     F("Which integer type has exactly two positive divisors?", "prime number", ["even number","perfect square","pronic number"], "A prime number has exactly two positive divisors."),
     F("Which integer type is the product of two consecutive nonnegative integers?", "pronic number", ["even number","perfect square","prime number"], "A pronic number is the product of two consecutive nonnegative integers."),
     F("Which integer type is less than the sum of its proper positive divisors?", "abundant number", ["even number","perfect square","prime number"], "An abundant number is less than the sum of its proper positive divisors."),
-    F("Which integer type is divisible by the sum of its digits in the chosen base?", "Harshad number", ["even number","perfect square","prime number"], "A Harshad number is divisible by the sum of its digits in the chosen base."),
+    F("Which positive integer type is divisible by the sum of its digits in the chosen base?", "Harshad number", ["even number","perfect square","prime number"], "A Harshad number is a positive integer divisible by the sum of its digits in the chosen base."),
   ]),
   T("dec-rewrite-12-03-2", "Graphs by Their Connections", [
     F("Which graph type can be drawn as vertices linked in a single chain with no branches?", "path graph", ["cycle graph","star graph","complete graph"], "A path graph can be drawn as vertices linked in a single chain with no branches."),

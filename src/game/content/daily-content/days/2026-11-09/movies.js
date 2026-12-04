@@ -51,8 +51,8 @@ export default [
   ]),
   T('john-williams', "John Williams' Scores", [
     F("Which space saga's music did John Williams compose?", "Star Wars", ["Star Trek", "Alien", "Dune"], "John Williams composed the Star Wars music."),
-    F("Which shark film has a famous two-note theme by Williams?", "Jaws", ["The Meg", "Deep Blue Sea", "Orca"], "Williams wrote the two-note theme for Jaws."),
-    F("Which boy wizard's films did Williams score first?", "Harry Potter", ["Percy Jackson", "Eragon", "Narnia"], "Williams scored the first Harry Potter films."),
+    F("Which shark film has a famous two-note theme by Williams?", "Jaws", ["The Meg", "Deep Blue Sea", "Orca"], "John Williams wrote the two-note theme for Jaws."),
+    F("Which boy wizard's films did Williams score first?", "Harry Potter", ["Percy Jackson", "Eragon", "Narnia"], "John Williams composed the scores for the first three Harry Potter films."),
     F("How many notes are in the alien signal in Close Encounters?", "five notes", ["two notes", "three notes", "eight notes"], "Williams had the aliens speak in five notes."),
     F("Which director has Williams worked with on almost every film?", "Steven Spielberg", ["George Lucas", "Ridley Scott", "James Cameron"], "Williams has scored almost every Steven Spielberg film."),
     F("Which famous theme did Williams write for the 1984 Olympics?", "Olympic Fanfare", ["Olympic Hymn", "Chariots of Fire", "Gold Medal March"], "John Williams wrote the Olympic Fanfare and Theme for the 1984 Los Angeles Olympics."),

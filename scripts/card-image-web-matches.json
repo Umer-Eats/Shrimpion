@@ -1,0 +1,72 @@
+{
+  "words.dec-rewrite-12-03-3.2": {
+    "u": "https://substackcdn.com/image/fetch/$s_!EuLn!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb113f61b-9eaa-4e18-b140-48b68bad02ad_1000x578.jpeg",
+    "p": "https://roots2words.com/p/word-of-the-day-agglomeration",
+    "a": "Mike Bergin / Roots2Words",
+    "d": "Roots2Words breaks ‘agglomeration’ into roots associated with collecting and forming a mass.",
+    "s": "agglomeration", "k": "diagram"
+  },
+  "words.dec-rewrite-12-03-3.6": {
+    "u": "https://brill.com/coverimage?doc=%2Ftitle%2F12928&width=300",
+    "p": "https://brill.com/display/title/12928",
+    "a": "Brill; book by Robert Gleave", "r": "Source credit",
+    "d": "The cover of Scripturalist Islam, Robert Gleave’s study of Akhbari history and doctrine.",
+    "s": "Akhbari", "c": true
+  },
+  "words.dec-rewrite-12-03-4.4": {
+    "u": "https://www.taberindustries.com/content/images/Product%20Images/Taber%20Abraser%201700.jpg",
+    "p": "https://www.taberindustries.com/taber-rotary-abraser",
+    "a": "Taber Industries",
+    "d": "A rotary abrader presses abrasive wheels against a specimen to measure surface wear.",
+    "s": "abrader"
+  },
+  "words.dec-rewrite-12-03-4.5": {
+    "u": "https://www.bosch-mobility.com/media/global/solutions/passenger-cars-and-light-commercial-vehicles/powertrain-solutions/gasoline-direct-injection/accelerator-pedal-module/accelerator-pedal-module-gallery_originalsizewebp.webp",
+    "p": "https://www.bosch-mobility.com/en/solutions/air-management/accelerator-pedal-module/",
+    "a": "Bosch Mobility",
+    "d": "An accelerator-pedal module translates the driver’s foot movement into a throttle-control input.",
+    "s": "accelerator pedal"
+  },
+  "words.dec-rewrite-12-03-5.2": {
+    "u": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSOk4Ccn69VrMvHoQh8UpoAo8hNf-l_S6vYYH5twLgk6vgWMES8M1E781Av5alDJEv1Q01APwfZFgHnzjSYUGhyW93hfCb4gi-ko17CN-P1SX_f-3RYSvQ0ro9S7emmEjel80ReS8pIw-Y7SpbV-s66JDRRElhKxBe1MsJKBBmuJxKxgd44hyphenhyphenZnwxEM9A/w640-h322/Agora-coin-DCC.webp",
+    "p": "https://www.dema-coins.com/2021/07/agora-coin-Israel.html",
+    "a": "Dema Coins", "r": "Source credit",
+    "d": "Both sides of an Israeli one-agora coin, with the denomination and grain design visible.",
+    "s": "Israeli agora"
+  },
+  "words.punctuation.3": {
+    "u": "https://www.adobe.com/acrobat/resources/media_19b5ded9b8f5bc00b0da74653932d84e0144c5e5f.png?width=750&format=png&optimize=medium",
+    "p": "https://www.adobe.com/acrobat/resources/ellipsis-meaning.html",
+    "a": "Adobe", "r": "Source credit",
+    "d": "An ellipsis consists of three dots, a punctuation mark used to indicate an omission.",
+    "s": "ellipsis", "k": "diagram"
+  },
+  "words.latin-phrases.3": {
+    "u": "https://cdn.getmidnight.com/45d07b00b0188a892509950ff919e14e/2023/02/e.g.-meaning-and-i.e-meaning.png",
+    "p": "https://languagetool.org/insights/post/e-g-versus-i-e/",
+    "a": "LanguageTool", "r": "Source credit",
+    "d": "A comparison of e.g. and i.e. distinguishes giving examples from restating an explanation.",
+    "s": "exempli gratia", "k": "diagram"
+  },
+  "sports.winter-soccer-128": {
+    "u": "https://i.guim.co.uk/img/static/sys-images/Football/Pix/pictures/2012/1/30/1327955555357/Mudather-Eltaib-007.jpg?width=465&dpr=1&s=none&crop=none",
+    "p": "https://www.theguardian.com/football/2012/jan/30/sudan-burkina-faso-africa-cup-of-nations",
+    "a": "Ariel Schalit / AP",
+    "d": "Sudan’s Mudather Eltaib, at right, against Burkina Faso at the 2012 Africa Cup of Nations.",
+    "s": "Sudan vs. Burkina Faso"
+  },
+  "tea.icedtea.1": {
+    "u": "https://www.foodandwine.com/thmb/hgDi5vdJEX_Ckz8IX2hDCzc4PhQ=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/History-of-Sweet-Tea-FT-BLOG0924-be2fdd50efc34c5e9f6802c1bd8b0bff.jpg",
+    "p": "https://www.foodandwine.com/sweet-tea-history-8716791",
+    "a": "Food & Wine / Getty Images",
+    "d": "Sweet tea and sugar cubes illustrate the sweetened drink’s place in Southern tea culture.",
+    "s": "sweet tea"
+  },
+  "science.comets-meteors.1": {
+    "u": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/infographicsuploadsinfographicsfull11219.jpg",
+    "p": "https://www.jpl.nasa.gov/infographics/what-is-a-comet-made-of/",
+    "a": "NASA / JPL", "r": "Source credit",
+    "d": "A NASA infographic examines the material inside a comet, including ice and dust particles.",
+    "s": "comet composition", "k": "diagram"
+  }
+}

@@ -18,7 +18,7 @@ export default [
     F("Which album won the Grammy for Best New Age Album at the 49th annual ceremony?", "Amarantine", ["Love's River","Echoes Of Love","Prayer For Compassion"], "The album “Amarantine” by Enya won the Grammy for Best New Age Album at the 49th annual ceremony."),
   ]),
   T("dec-rewrite-12-12-3", "Best Rap Song · Grammys 2000–2019 · 2", [
-    F("Which recording won the Grammy for Best Rap Song at the 55th annual ceremony?", "N****s In Paris", ["Run This Town","Lollipop","Good Life"], "The recording “N****s In Paris” won the Grammy for Best Rap Song at the 55th annual ceremony."),
+    F("Which recording won the Grammy for Best Rap Song at the 55th annual ceremony?", "N****s In Paris", ["Run This Town","Lollipop","Good Life"], "The song “N****s In Paris” by Jay-Z & Kanye West won the Grammy for Best Rap Song at the 55th annual ceremony."),
     F("Which recording won the Grammy for Best Rap Song at the 52nd annual ceremony?", "Run This Town", ["N****s In Paris","Lollipop","Good Life"], "The recording “Run This Town” won the Grammy for Best Rap Song at the 52nd annual ceremony."),
     F("Which recording won the Grammy for Best Rap Song at the 51st annual ceremony?", "Lollipop", ["N****s In Paris","Run This Town","Good Life"], "The recording “Lollipop” won the Grammy for Best Rap Song at the 51st annual ceremony."),
     F("Which recording won the Grammy for Best Rap Song at the 50th annual ceremony?", "Good Life", ["N****s In Paris","Run This Town","Lollipop"], "The recording “Good Life” won the Grammy for Best Rap Song at the 50th annual ceremony."),
@@ -27,11 +27,11 @@ export default [
   ]),
   T("dec-rewrite-12-12-4", "Best Country Song · Grammys 2000–2019 · 2", [
     F("Which recording won the Grammy for Best Country Song at the 56th annual ceremony?", "Merry Go 'Round", ["Blown Away","White Horse","Stay"], "The recording “Merry Go 'Round” won the Grammy for Best Country Song at the 56th annual ceremony."),
-    F("Which recording won the Grammy for Best Country Song at the 55th annual ceremony?", "Blown Away", ["Merry Go 'Round","White Horse","Stay"], "The recording “Blown Away” won the Grammy for Best Country Song at the 55th annual ceremony."),
-    F("Which recording won the Grammy for Best Country Song at the 52nd annual ceremony?", "White Horse", ["Merry Go 'Round","Blown Away","Stay"], "The recording “White Horse” won the Grammy for Best Country Song at the 52nd annual ceremony."),
-    F("Which recording won the Grammy for Best Country Song at the 51st annual ceremony?", "Stay", ["Merry Go 'Round","Blown Away","White Horse"], "The recording “Stay” won the Grammy for Best Country Song at the 51st annual ceremony."),
-    F("Which recording won the Grammy for Best Country Song at the 50th annual ceremony?", "Before He Cheats", ["Merry Go 'Round","Blown Away","White Horse"], "The recording “Before He Cheats” won the Grammy for Best Country Song at the 50th annual ceremony."),
-    F("Which recording won the Grammy for Best Country Song at the 49th annual ceremony?", "Jesus, Take The Wheel", ["Merry Go 'Round","Blown Away","White Horse"], "The recording “Jesus, Take The Wheel” won the Grammy for Best Country Song at the 49th annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 55th annual ceremony?", "Blown Away", ["Merry Go 'Round","White Horse","Stay"], "The song “Blown Away” by Carrie Underwood won the Grammy for Best Country Song at the 55th annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 52nd annual ceremony?", "White Horse", ["Merry Go 'Round","Blown Away","Stay"], "The song “White Horse” by Taylor Swift won the Grammy for Best Country Song at the 52nd annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 51st annual ceremony?", "Stay", ["Merry Go 'Round","Blown Away","White Horse"], "The song “Stay” by Sugarland won the Grammy for Best Country Song at the 51st annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 50th annual ceremony?", "Before He Cheats", ["Merry Go 'Round","Blown Away","White Horse"], "The song “Before He Cheats” by Carrie Underwood won the Grammy for Best Country Song at the 50th annual ceremony."),
+    F("Which recording won the Grammy for Best Country Song at the 49th annual ceremony?", "Jesus, Take The Wheel", ["Merry Go 'Round","Blown Away","White Horse"], "The song “Jesus, Take The Wheel” by Carrie Underwood won the Grammy for Best Country Song at the 49th annual ceremony."),
   ]),
   T("dec-rewrite-12-12-5", "Best Country Duo/Group Performance · Grammys 2000–2019", [
     F("Which recording won the Grammy for Best Country Duo/Group Performance at the 62nd annual ceremony?", "Speechless", ["Tequila","Better Man","Jolene"], "The recording “Speechless” by Dan + Shay won the Grammy for Best Country Duo/Group Performance at the 62nd annual ceremony."),

@@ -15,7 +15,7 @@ export default [
     F("Which album won the Grammy for Best Folk Album at the 60th annual ceremony?", "Mental Illness", ["Patty Griffin","All Ashore","Undercurrent"], "The album “Mental Illness” by Aimee Mann won the Grammy for Best Folk Album at the 60th annual ceremony."),
     F("Which album won the Grammy for Best Folk Album at the 59th annual ceremony?", "Undercurrent", ["Patty Griffin","All Ashore","Mental Illness"], "The album “Undercurrent” by Sarah Jarosz won the Grammy for Best Folk Album at the 59th annual ceremony."),
     F("Which album won the Grammy for Best Folk Album at the 57th annual ceremony?", "Remedy", ["Patty Griffin","All Ashore","Mental Illness"], "The album “Remedy” by Old Crow Medicine Show won the Grammy for Best Folk Album at the 57th annual ceremony."),
-    F("Which album won the Grammy for Best Folk Album at the 55th annual ceremony?", "The Goat Rodeo Sessions", ["Patty Griffin","All Ashore","Mental Illness"], "The album “The Goat Rodeo Sessions” won the Grammy for Best Folk Album at the 55th annual ceremony."),
+    F("Which album won the Grammy for Best Folk Album at the 55th annual ceremony?", "The Goat Rodeo Sessions", ["Patty Griffin","All Ashore","Mental Illness"], "The album “The Goat Rodeo Sessions” by Yo-Yo Ma, Stuart Duncan, Edgar Meyer & Chris Thile won the Grammy for Best Folk Album at the 55th annual ceremony."),
   ]),
   T("dec-rewrite-12-08-3", "Best Regional Roots Music Album · Grammys 2000–2019", [
     F("Which album won the Grammy for Best Regional Roots Music Album at the 62nd annual ceremony?", "Good Time", ["No 'Ane'i","Kalenda","E Walea"], "The album “Good Time” by Ranky Tanky won the Grammy for Best Regional Roots Music Album at the 62nd annual ceremony."),
@@ -51,10 +51,10 @@ export default [
   ]),
   T("dec-rewrite-12-08-7", "Best American Roots Song · Grammys 2000–2019", [
     F("Which recording won the Grammy for Best American Roots Song at the 62nd annual ceremony?", "Call My Name", ["The Joke","If We Were Vampires","Kid Sister"], "The recording “Call My Name” won the Grammy for Best American Roots Song at the 62nd annual ceremony."),
-    F("Which recording won the Grammy for Best American Roots Song at the 61st annual ceremony?", "The Joke", ["Call My Name","If We Were Vampires","Kid Sister"], "The recording “The Joke” won the Grammy for Best American Roots Song at the 61st annual ceremony."),
+    F("Which recording won the Grammy for Best American Roots Song at the 61st annual ceremony?", "The Joke", ["Call My Name","If We Were Vampires","Kid Sister"], "The song “The Joke” by Brandi Carlile won the Grammy for Best American Roots Song at the 61st annual ceremony."),
     F("Which recording won the Grammy for Best American Roots Song at the 60th annual ceremony?", "If We Were Vampires", ["Call My Name","The Joke","Kid Sister"], "The recording “If We Were Vampires” won the Grammy for Best American Roots Song at the 60th annual ceremony."),
     F("Which recording won the Grammy for Best American Roots Song at the 59th annual ceremony?", "Kid Sister", ["Call My Name","The Joke","If We Were Vampires"], "The recording “Kid Sister” won the Grammy for Best American Roots Song at the 59th annual ceremony."),
     F("Which recording won the Grammy for Best American Roots Song at the 58th annual ceremony?", "24 Frames", ["Call My Name","The Joke","If We Were Vampires"], "The recording “24 Frames” won the Grammy for Best American Roots Song at the 58th annual ceremony."),
-    F("Which recording won the Grammy for Best American Roots Song at the 57th annual ceremony?", "A Feather's Not A Bird", ["Call My Name","The Joke","If We Were Vampires"], "The recording “A Feather's Not A Bird” won the Grammy for Best American Roots Song at the 57th annual ceremony."),
+    F("Which recording won the Grammy for Best American Roots Song at the 57th annual ceremony?", "A Feather's Not A Bird", ["Call My Name","The Joke","If We Were Vampires"], "The song “A Feather's Not A Bird” by Rosanne Cash won the Grammy for Best American Roots Song at the 57th annual ceremony."),
   ]),
 ];

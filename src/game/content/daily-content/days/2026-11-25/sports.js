@@ -3,11 +3,11 @@ import { F, T } from '../../../helpers.js';
 export default [
   T('thanksgiving-football', 'The Thanksgiving Day Football Games', [
     F("Which NFL team has hosted on Thanksgiving since 1934?", "Detroit Lions", ["Dallas Cowboys", "Chicago Bears", "Green Bay Packers"], "The Detroit Lions started their NFL Thanksgiving hosting tradition in 1934."),
-    F("Which other team hosts every Thanksgiving?", "Dallas Cowboys", ["New York Giants", "Washington", "Kansas City Chiefs"], "The Dallas Cowboys also host."),
-    F("Which commentator handed out turkey legs on TV?", "John Madden", ["Al Michaels", "Pat Summerall", "Bob Costas"], "John Madden gave out turkey legs."),
-    F("Which award is given to the game's best player?", "Galloping Gobbler", ["Turkey Trophy", "Pilgrim Prize", "Wishbone Award"], "The Thanksgiving Day Football Games is called the Galloping Gobbler."),
-    F("Which college rivalry was a famous Thanksgiving game?", "Texas vs Texas A&M", ["Army vs Navy", "Ohio State vs Michigan", "USC vs UCLA"], "Texas vs Texas A&M played on Thanksgiving."),
-    F("How many NFL games are played on Thanksgiving now?", "three", ["one", "two", "five"], "Now there are three games."),
+    F("Which other NFL team has a longstanding Thanksgiving hosting tradition alongside Detroit?", "Dallas Cowboys", ["New York Giants","Washington","Kansas City Chiefs"], "The Dallas Cowboys have a longstanding tradition of hosting NFL games on Thanksgiving Day."),
+    F("Which commentator handed out turkey legs on TV?", "John Madden", ["Al Michaels","Pat Summerall","Bob Costas"], "Television commentator John Madden handed turkey legs to standout players during NFL Thanksgiving broadcasts."),
+    F("Which turkey-themed MVP award was formerly presented on Fox's Thanksgiving NFL broadcasts?", "Galloping Gobbler", ["Turkey Trophy","Pilgrim Prize","Wishbone Award"], "Fox's Thanksgiving NFL broadcasts formerly presented the Galloping Gobbler award to the game's most valuable player."),
+    F("Which college rivalry was a famous Thanksgiving game?", "Texas vs Texas A&M", ["Army vs Navy","Ohio State vs Michigan","USC vs UCLA"], "Texas vs Texas A&M is a college football rivalry traditionally played on Thanksgiving."),
+    F("How many NFL games were scheduled on Thanksgiving Day in 2026?", "three", ["one","two","five"], "In 2026, the NFL scheduled three games on Thanksgiving Day."),
   ]),
   T('walter-payton', 'Walter Payton', [
     F("Which team did Walter Payton play for?", "Chicago Bears", ["Detroit Lions", "Green Bay Packers", "Dallas Cowboys"], "Walter Payton played for the Chicago Bears."),

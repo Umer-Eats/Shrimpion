@@ -35,19 +35,19 @@ export default [
   ]),
   T('little-mermaid', 'The Little Mermaid', [
     F("Who wrote the original The Little Mermaid?", "Hans Christian Andersen", ["the Brothers Grimm", "Charles Perrault", "Lewis Carroll"], "Hans Christian Andersen wrote the original The Little Mermaid."),
-    F("What is the mermaid called in Disney's film?", "Ariel", ["Belle", "Aurora", "Moana"], "The mermaid is called Ariel in Disney's film."),
+    F("What is the mermaid called in Disney's film?", "Ariel", ["Belle", "Aurora", "Moana"], "Ariel is the mermaid in Disney's animated film The Little Mermaid."),
     F("Which sea witch takes Ariel's voice?", "Ursula", ["Maleficent", "Cruella", "Morgana"], "The sea witch Ursula takes Ariel's voice."),
     F("Which crab sings Under the Sea?", "Sebastian", ["Flounder", "Scuttle", "Max"], "Sebastian the crab sings Under the Sea."),
-    F("What does Ariel call a fork?", "a dinglehopper", ["a snarfblatt", "a thingamabob", "a gizmo"], "Ariel calls a fork a dinglehopper."),
+    F("What does Ariel call a fork?", "a dinglehopper", ["a snarfblatt", "a thingamabob", "a gizmo"], "In The Little Mermaid, Ariel calls a fork a dinglehopper."),
     F("In which city does a famous Little Mermaid statue sit?", "Copenhagen", ["Oslo", "Stockholm", "Helsinki"], "A Little Mermaid statue sits in Copenhagen."),
   ]),
   T('parasite', 'Parasite', [
     F("Which country made the film Parasite?", "South Korea", ["Japan", "China", "Taiwan"], "Parasite was made in South Korea."),
     F("Who directed Parasite?", "Bong Joon Ho", ["Park Chan-wook", "Kim Ki-duk", "Lee Chang-dong"], "Bong Joon Ho directed Parasite."),
     F("What was Parasite the first non-English film to win?", "Best Picture", ["Best Song", "Best Animation", "Best Actor"], "Parasite was the first non-English film to win Best Picture."),
-    F("Where does the poor Kim family live?", "a semi-basement", ["a penthouse", "a farm", "a boat"], "The Kims live in a semi-basement."),
+    F("Where does the poor Kim family live?", "a semi-basement", ["a penthouse", "a farm", "a boat"], "The Kim family lives in a semi-basement apartment in Parasite."),
     F("What does the Kim family do to get jobs in the rich house?", "pretend to be strangers", ["steal keys", "sue them", "buy the house"], "Parasite pretend to be strangers to get jobs."),
-    F("What noodle dish, ram-don, features in Parasite?", "jjapaguri", ["ramen", "udon", "pho"], "Ram-don is a jjapaguri topped with steak."),
+    F("What noodle dish, ram-don, features in Parasite?", "jjapaguri", ["ramen", "udon", "pho"], "In Parasite, ram-don is jjapaguri noodles topped with steak."),
   ]),
   T('imax', 'IMAX', [
     F("What is IMAX known for?", "very large screens", ["silent films", "3D glasses only", "cheap tickets"], "IMAX is known for very large screens."),

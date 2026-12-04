@@ -13,9 +13,9 @@ export default [
     F("Which record label were The Supremes signed to?", "Motown", ["Atlantic", "Stax", "Chess"], "The Supremes were a Motown act."),
     F("Who was the lead singer of The Supremes?", "Diana Ross", ["Mary Wilson", "Florence Ballard", "Tammi Terrell"], "Diana Ross was the lead singer of the Supremes during their best-known years at Motown."),
     F("Which US city did The Supremes come from?", "Detroit", ["Chicago", "Memphis", "Philadelphia"], "The Supremes came from Detroit."),
-    F("Which Supremes hit says stop in the name of love?", "Stop!", ["Baby Love", "Hurry Love", "Where Did Our Love Go"], "The Supremes’ hit Stop! In the Name of Love says it."),
+    F("Which Supremes hit says stop in the name of love?", "Stop!", ["Baby Love","Hurry Love","Where Did Our Love Go"], "The Supremes' hit Stop! In the Name of Love begins its title with a command."),
     F("Which Broadway musical was loosely based on The Supremes?", "Dreamgirls", ["Hairspray", "Motown", "Jersey Boys"], "The Broadway musical Dreamgirls was loosely inspired by the career of the Supremes."),
-    F("How many US number ones did The Supremes have?", "12", ["2", "5", "20"], "The Supremes had 12 number ones."),
+    F("How many US number ones did The Supremes have?", "12", ["2","5","20"], "The Supremes had 12 number-one singles on the US Billboard Hot 100."),
   ]),
   T('tuba', 'The Tuba', [
     F("Which family of instruments is the tuba in?", "brass", ["woodwind", "string", "percussion"], "The tuba is a brass instrument."),
@@ -31,7 +31,7 @@ export default [
     F("Which singer's Banana Boat Song made calypso huge?", "Harry Belafonte", ["Bob Marley", "Lord Kitchener", "Mighty Sparrow"], "Harry Belafonte helped popularize calypso internationally with his recording of the Banana Boat Song."),
     F("Which steel instrument from Trinidad plays calypso?", "steelpan", ["marimba", "kalimba", "glockenspiel"], "The steelpan plays calypso."),
     F("What were steelpans first made from?", "oil drums", ["car doors", "pots", "bells"], "Early Trinidadian steelpans were made from metal containers, including discarded oil drums."),
-    F("Which faster style grew from calypso in the 1970s?", "soca", ["ska", "reggae", "zouk"], "The faster style is soca."),
+    F("Which faster style grew from calypso in the 1970s?", "soca", ["ska","reggae","zouk"], "The faster dance-music style soca developed from calypso in Trinidad and Tobago."),
   ]),
   T('rock-hall', 'Rock and Roll Hall of Fame', [
     F("Which US city is the Rock and Roll Hall of Fame in?", "Cleveland", ["Memphis", "New York", "Nashville"], "The Hall is in Cleveland."),

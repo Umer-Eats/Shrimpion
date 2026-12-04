@@ -50,10 +50,10 @@ export default [
     F("Which country did Simone live in later in life?", "France", ["Ghana", "Italy", "UK"], "Nina Simone lived in France."),
   ]),
   T('absolute-pitch', 'Absolute Pitch', [
-    F("What is absolute pitch?", "naming notes by ear", ["singing loudly", "playing fast", "reading music"], "Absolute pitch means naming notes by ear."),
+    F("What is absolute pitch?", "naming notes by ear", ["singing loudly", "playing fast", "reading music"], "Absolute pitch means naming notes by ear without needing a reference note."),
     F("What is absolute pitch also called?", "perfect pitch", ["true pitch", "pure pitch", "fixed pitch"], "Absolute pitch is also called perfect pitch."),
     F("About how many people have absolute pitch?", "1 in 10,000", ["1 in 10", "1 in 100", "half"], "An often-cited estimate suggests that about 1 in 10,000 people have absolute pitch, though estimates vary by population."),
-    F("Which language speakers have absolute pitch more often?", "tonal languages", ["Germanic languages", "sign languages", "Latin languages"], "Speakers of tonal languages have it more."),
+    F("Which language speakers have absolute pitch more often?", "tonal languages", ["Germanic languages","sign languages","Latin languages"], "Absolute pitch is more common among speakers of tonal languages in some studied populations."),
     F("Which child prodigy amazed listeners with perfect pitch?", "Mozart", ["Beethoven", "Haydn", "Handel"], "As a child, Wolfgang Amadeus Mozart amazed listeners with his ability to identify notes by ear, a skill known as perfect pitch."),
     F("What is the skill of naming notes from a reference called?", "relative pitch", ["perfect pitch", "solfège", "transposing"], "Musicians use relative pitch to identify one note by comparing it with a known reference note."),
   ]),

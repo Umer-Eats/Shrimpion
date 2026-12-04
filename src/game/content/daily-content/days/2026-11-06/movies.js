@@ -45,7 +45,7 @@ export default [
     F("Who directed the 1927 film Metropolis?", "Fritz Lang", ["F. W. Murnau", "Robert Wiene", "G. W. Pabst"], "Fritz Lang directed Metropolis in 1927."),
     F("In which country was Metropolis made?", "Germany", ["USA", "France", "Austria"], "Metropolis was made in Germany."),
     F("What kind of film is Metropolis?", "science fiction", ["western", "musical", "romantic comedy"], "Metropolis is one of the first great science fiction films."),
-    F("What is the robot in Metropolis made to look like?", "Maria", ["a soldier", "a child", "a king"], "A robot is made to look like Maria, the workers' hero."),
+    F("What is the robot in Metropolis made to look like?", "Maria", ["a soldier", "a child", "a king"], "In Metropolis, a robot is made to look like Maria, the workers' hero."),
     F("Where was a nearly complete lost print found in 2008?", "Buenos Aires", ["Moscow", "Tokyo", "Sydney"], "A nearly complete print was found in Buenos Aires in 2008."),
     F("Which effects trick used mirrors to put actors into model sets?", "Schüfftan process", ["Dykstraflex", "bluescreen", "Vistavision"], "The Schüfftan process used mirrors to blend actors and models."),
   ]),

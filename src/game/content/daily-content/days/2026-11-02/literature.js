@@ -22,7 +22,7 @@ export default [
   T('king-lear', 'King Lear', [
     F("Who wrote King Lear?", "Shakespeare", ["Marlowe", "Jonson", "Kyd"], "Shakespeare wrote King Lear around 1606."),
     F("How many daughters does King Lear have?", "three", ["two", "four", "five"], "King Lear divides his kingdom between his three daughters."),
-    F("Which daughter refuses to flatter Lear and is banished?", "Cordelia", ["Goneril", "Regan", "Ophelia"], "Cordelia refuses to flatter her father and is disinherited."),
+    F("Which daughter refuses to flatter Lear and is banished?", "Cordelia", ["Goneril", "Regan", "Ophelia"], "In King Lear, Cordelia refuses to flatter her father, King Lear, and is banished and disinherited."),
     F("Where does Lear wander, mad, during a great storm?", "on a heath", ["in a forest", "on a beach", "in a castle"], "Lear rages on a heath during a great storm."),
     F("Which nobleman is blinded in the play?", "Gloucester", ["Kent", "Albany", "Cornwall"], "The Earl of Gloucester is blinded by Cornwall and Regan."),
     F("Which happy ending did Nahum Tate give the play in 1681?", "Cordelia lives", ["Lear regains the throne", "Edmund repents", "the sisters reconcile"], "In Tate's 1681 version Cordelia lives and marries Edgar, and it was staged for 150 years."),

@@ -31,7 +31,7 @@ export default [
     F("What is Mongolian throat singing called?", "khoomei", ["katajjaq", "yodel", "kulning"], "Mongolian throat singing is called khoomei."),
     F("Which Inuit throat singing is a game between women?", "katajjaq", ["khoomei", "joik", "kargyraa"], "Inuit katajjaq is a game."),
     F("Which Mongolian band mixes throat singing and metal?", "The HU", ["Huun-Huur-Tu", "Yat-Kha", "Batzorig"], "The Mongolian band The HU blends throat singing with heavy metal."),
-    F("Which low growling style is a throat singing type?", "kargyraa", ["sygyt", "ezengileer", "borbangnadyr"], "The low growl is kargyraa."),
+    F("Which low growling style is a throat singing type?", "kargyraa", ["sygyt","ezengileer","borbangnadyr"], "The low, growling style of Tuvan throat singing is called kargyraa."),
   ]),
   T('messiah', "Handel's Messiah", [
     F("Which famous chorus is in Handel's Messiah?", "Hallelujah", ["Ave Maria", "Gloria", "Amen"], "Handel's Messiah includes the Hallelujah chorus."),

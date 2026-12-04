@@ -26,7 +26,7 @@ export default [
     F("What dress is required in the Stewards' Enclosure?", "jackets and ties", ["swimsuits", "tracksuits", "costumes"], "Men must wear jackets and ties."),
   ]),
   T('seven-summits', 'The Seven Summits', [
-    F("What are the Seven Summits?", "continental high points", ["seven Alps", "seven volcanoes", "seven Himalayas"], "The seven are the continental high points."),
+    F("What are the Seven Summits?", "continental high points", ["seven Alps","seven volcanoes","seven Himalayas"], "The Seven Summits are the continental high points, meaning the highest mountain on each continent."),
     F("Which is Africa's summit?", "Kilimanjaro", ["Mount Kenya", "Atlas", "Rwenzori"], "Africa's summit is Kilimanjaro."),
     F("Which is South America's summit?", "Aconcagua", ["Chimborazo", "Huascarán", "Illimani"], "South America's top is Aconcagua."),
     F("Which is Antarctica's summit?", "Vinson", ["Erebus", "Kirkpatrick", "Terror"], "Antarctica's top is Vinson."),
@@ -44,10 +44,10 @@ export default [
   T('shot-discus', 'Shot Put and Discus', [
     F("What do shot putters throw?", "a heavy ball", ["a disc", "a spear", "a hammer"], "Shot putters throw a heavy ball."),
     F("How must the shot be released?", "pushed from the neck", ["thrown overhand", "rolled", "kicked"], "The shot is pushed from the neck."),
-    F("Which ancient sport is shown in the statue Discobolus?", "discus", ["javelin", "wrestling", "boxing"], "The Discobolus throws a discus."),
-    F("What do discus throwers do before release?", "spin", ["sprint", "jump", "crouch"], "Throwers spin before release."),
-    F("What surrounds the throwing area for safety?", "a cage", ["a moat", "a wall", "nothing"], "Throwers spin inside a cage of netting."),
-    F("Which American won four straight Olympic discus golds?", "Al Oerter", ["Carl Lewis", "Ryan Crouser", "Bob Beamon"], "Al Oerter won four in a row."),
+    F("Which ancient sport is shown in the statue Discobolus?", "discus", ["javelin","wrestling","boxing"], "The ancient Greek statue Discobolus depicts an athlete preparing to throw a discus."),
+    F("What do discus throwers do before release?", "spin", ["sprint","jump","crouch"], "Discus throwers spin inside a throwing circle before releasing the disc."),
+    F("What surrounds the throwing area for safety?", "a cage", ["a moat","a wall","nothing"], "The discus throwing area is surrounded by a cage of netting to help protect spectators and officials."),
+    F("Which American won four straight Olympic discus golds?", "Al Oerter", ["Carl Lewis","Ryan Crouser","Bob Beamon"], "American athlete Al Oerter won four consecutive Olympic gold medals in the discus throw."),
   ]),
   T('aussie-rules', 'Australian Rules Football', [
     F("Which shape is an Aussie Rules field?", "oval", ["rectangle", "circle", "square"], "Australian Rules Football is played on an oval."),

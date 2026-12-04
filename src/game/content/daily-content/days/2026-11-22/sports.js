@@ -2,12 +2,12 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('nfl-draft', 'The NFL Draft', [
-    F("Which team picks first in the NFL Draft?", "the worst team", ["the champions", "a random team", "the oldest team"], "The first pick goes to the worst team."),
-    F("Where do drafted players mostly come from?", "college", ["high school", "Europe", "other leagues"], "Most come from college."),
+    F("Before trades and subject to tiebreakers, which team normally receives the first NFL Draft pick?", "the worst team", ["the champions","a random team","the oldest team"], "Before trades and subject to tiebreakers, the first NFL Draft pick normally goes to the worst team by the previous regular season's record."),
+    F("Where do most NFL Draft prospects play before entering the draft?", "college", ["high school","Europe","other leagues"], "Most NFL Draft prospects previously played college football."),
     F("What is the last pick in the NFL Draft called?", "Mr. Irrelevant", ["Mr. Last", "The Caboose", "Lucky Seven"], "The last pick in the NFL Draft is called Mr. Irrelevant."),
     F("Which star quarterback was picked 199th in 2000?", "Tom Brady", ["Peyton Manning", "Drew Brees", "Aaron Rodgers"], "The New England Patriots selected quarterback Tom Brady 199th in the 2000 NFL draft."),
-    F("In which year was the first NFL Draft?", "1936", ["1920", "1950", "1960"], "The first draft was in 1936."),
-    F("What is a draft prospect's fitness test event called?", "the Combine", ["the Trials", "the Camp", "the Showcase"], "Prospects test at the Combine."),
+    F("In which year was the first NFL Draft?", "1936", ["1920","1950","1960"], "The first NFL Draft was held in 1936."),
+    F("What is a draft prospect's fitness test event called?", "the Combine", ["the Trials","the Camp","the Showcase"], "NFL Draft prospects perform physical tests at the Combine, formally called the NFL Scouting Combine."),
   ]),
   T('tom-brady', 'Tom Brady', [
     F("Which position did Tom Brady play?", "quarterback", ["running back", "linebacker", "kicker"], "Tom Brady played quarterback."),

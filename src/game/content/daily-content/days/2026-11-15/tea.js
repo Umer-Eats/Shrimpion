@@ -44,9 +44,9 @@ export default [
     F("About how many scoops of matcha go into a usucha bowl?", "one and a half", ["five", "ten", "half"], "About one and a half scoops go into usucha."),
   ]),
   T('uzbek-chaikhanas', 'Uzbek Chaikhanas', [
-    F("What is a chaikhana?", "a teahouse", ["a bakery", "a mosque", "a market"], "A chaikhana is a teahouse."),
+    F("What is a chaikhana?", "a teahouse", ["a bakery","a mosque","a market"], "An Uzbek chaikhana is a teahouse."),
     F("Which kind of tea is most popular in Uzbekistan?", "green tea", ["black tea", "white tea", "pu-erh"], "Uzbeks most often drink green tea."),
-    F("What is the raised platform for sitting in a chaikhana called?", "a tapchan", ["a divan", "a sofa", "a kang"], "Guests sit on a tapchan."),
+    F("What is the raised platform for sitting in a chaikhana called?", "a tapchan", ["a divan","a sofa","a kang"], "In Uzbek chaikhanas, guests may sit on a tapchan, a raised platform furnished with cushions."),
     F("Why do Uzbek hosts pour tea back into the pot three times?", "to mix it", ["for luck", "to cool it", "to clean it"], "Uzbek hosts can pour brewed tea back into the pot three times to mix it before serving."),
     F("Why does a host fill a guest's cup only partly?", "to keep serving", ["to save tea", "for luck", "it's rude to"], "In Uzbek tea hospitality, filling a guest’s cup only partly can signal that the host wants to keep serving fresh tea."),
     F("Which famous rice dish is often eaten at chaikhanas?", "plov", ["sushi", "paella", "risotto"], "The famous rice dish plov is often eaten at Uzbek chaikhanas."),

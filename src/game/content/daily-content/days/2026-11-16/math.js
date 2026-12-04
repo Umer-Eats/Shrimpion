@@ -31,7 +31,7 @@ export default [
     F("What does the sideways-8 symbol stand for?", "infinity", ["zero", "eight", "a loop"], "The sideways-8 symbol ∞ stands for infinity, a notation introduced by John Wallis in 1655."),
     F("Which English mathematician first used ∞ in print?", "John Wallis", ["Isaac Newton", "Leonhard Euler", "René Descartes"], "English mathematician John Wallis introduced the infinity symbol ∞ in print in 1655."),
     F("Who popularized π for the circle constant?", "Leonhard Euler", ["Archimedes", "Euclid", "Gauss"], "Leonhard Euler popularized π."),
-    F("What does the symbol Σ mean in math?", "sum", ["product", "difference", "square root"], "The symbol Σ means sum in math."),
+    F("What does the symbol Σ mean in math?", "sum", ["product","difference","square root"], "The uppercase Greek letter sigma (Σ) means sum when adding a series of terms."),
     F("Which operation does the radical sign √ show?", "square root", ["divide", "times", "minus"], "The symbol √ means square root."),
     F("Which comparison does the arrow-like symbol > show?", "greater than", ["less than", "equal to", "not equal"], "The open side faces the bigger number, so > means greater than."),
   ]),

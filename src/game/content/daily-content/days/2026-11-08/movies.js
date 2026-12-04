@@ -4,7 +4,7 @@ export default [
   T('west-side-story', 'West Side Story', [
     F("Which Shakespeare play is West Side Story based on?", "Romeo and Juliet", ["Hamlet", "Othello", "Macbeth"], "West Side Story is based on Romeo and Juliet."),
     F("In which city is West Side Story set?", "New York", ["Chicago", "Los Angeles", "Boston"], "West Side Story is set in New York."),
-    F("What are the two rival gangs called?", "Jets and Sharks", ["Bloods and Crips", "Wolves and Bears", "Reds and Blues"], "The Jets and Sharks are the rival gangs."),
+    F("What are the two rival gangs called?", "Jets and Sharks", ["Bloods and Crips", "Wolves and Bears", "Reds and Blues"], "The Jets and Sharks are the rival gangs in West Side Story."),
     F("Who wrote the music for West Side Story?", "Leonard Bernstein", ["Richard Rodgers", "Stephen Sondheim", "Cole Porter"], "Leonard Bernstein wrote the music for West Side Story."),
     F("Who wrote the song lyrics?", "Stephen Sondheim", ["Oscar Hammerstein", "Alan Jay Lerner", "Ira Gershwin"], "A young Stephen Sondheim wrote the lyrics."),
     F("Who directed the 2021 remake?", "Steven Spielberg", ["Martin Scorsese", "Baz Luhrmann", "Rob Marshall"], "Steven Spielberg directed the 2021 remake."),
@@ -36,8 +36,8 @@ export default [
   T('frozen', 'Frozen', [
     F("Which sister in Frozen has ice powers?", "Elsa", ["Anna", "Rapunzel", "Merida"], "Elsa has ice powers in Frozen."),
     F("Which song does Elsa sing as she builds her ice palace?", "Let It Go", ["Into the Unknown", "Show Yourself", "For the First Time"], "Elsa sings Let It Go."),
-    F("What is the name of the talking snowman?", "Olaf", ["Sven", "Kristoff", "Hans"], "The name of the talking snowman is Olaf."),
-    F("Which fairy tale inspired Frozen?", "The Snow Queen", ["Snow White", "The Little Mermaid", "Cinderella"], "Frozen was inspired by The Snow Queen."),
+    F("What is the name of the talking snowman?", "Olaf", ["Sven", "Kristoff", "Hans"], "Olaf is the talking snowman in Frozen."),
+    F("Which fairy tale inspired Frozen?", "The Snow Queen", ["Snow White", "The Little Mermaid", "Cinderella"], "Frozen was inspired by Hans Christian Andersen's fairy tale The Snow Queen."),
     F("Who wrote The Snow Queen?", "Hans Christian Andersen", ["the Brothers Grimm", "Charles Perrault", "Aesop"], "Hans Christian Andersen wrote The Snow Queen."),
     F("What is the kingdom in Frozen called?", "Arendelle", ["Corona", "Agrabah", "Atlantica"], "Frozen is set in the kingdom of Arendelle."),
   ]),
@@ -45,7 +45,7 @@ export default [
     F("Which actor played Dracula in 1931?", "Bela Lugosi", ["Boris Karloff", "Lon Chaney", "Vincent Price"], "Bela Lugosi played Dracula in 1931."),
     F("Which actor played Frankenstein's monster in 1931?", "Boris Karloff", ["Bela Lugosi", "Lon Chaney Jr.", "Peter Lorre"], "Boris Karloff played Frankenstein's monster in 1931."),
     F("Which monster is wrapped in bandages?", "the Mummy", ["the Invisible Man", "the Wolf Man", "Dracula"], "In the 1932 film, the Mummy is wrapped in bandages."),
-    F("Which monster lives in the Black Lagoon?", "the Gill-man", ["the Mummy", "the Phantom", "the Wolf Man"], "In the 1954 film, the Gill-man lives in the Black Lagoon."),
+    F("Which monster lives in the Black Lagoon?", "the Gill-man", ["the Mummy", "the Phantom", "the Wolf Man"], "In the 1954 film Creature from the Black Lagoon, the Gill-man lives in the Black Lagoon."),
     F("Which actor played the Wolf Man in 1941?", "Lon Chaney Jr.", ["Boris Karloff", "Claude Rains", "Bela Lugosi"], "Lon Chaney Jr. played the Wolf Man in 1941."),
     F("Which actor was the Invisible Man, mostly heard not seen?", "Claude Rains", ["Lon Chaney", "Bela Lugosi", "Vincent Price"], "Claude Rains was the Invisible Man, mostly heard."),
   ]),

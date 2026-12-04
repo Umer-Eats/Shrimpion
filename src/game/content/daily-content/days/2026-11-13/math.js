@@ -47,7 +47,7 @@ export default [
     F("How many ways can you arrange 3 books on a shelf?", "6", ["3", "9", "27"], "Three books can be arranged 6 ways."),
     F("What does 5! mean?", "5 factorial", ["5 shouted", "5 squared", "5 halved"], "The sign 5! means 5 factorial."),
     F("What is 5 × 4 × 3 × 2 × 1?", "120", ["25", "60", "720"], "The product 5 × 4 × 3 × 2 × 1, called 5 factorial, equals 120."),
-    F("Does order matter in a combination?", "it doesn't", ["always", "sometimes", "only for numbers"], "In a combination, order doesn't matter, so it doesn't."),
+    F("Does order matter in a combination?", "order does not matter", ["always", "sometimes", "only for numbers"], "In a combination, order does not matter: rearranging the selected members does not make a different combination."),
     F("Which famous triangle gives combination numbers?", "Pascal's triangle", ["Penrose triangle", "Bermuda triangle", "Sierpinski triangle"], "The entries in Pascal's triangle give combination numbers for choosing items from a group."),
     F("A combination lock really uses which, by math?", "a permutation", ["a combination", "a factorial", "a fraction"], "Since order matters, a lock really uses a permutation."),
   ]),

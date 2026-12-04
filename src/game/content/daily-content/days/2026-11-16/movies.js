@@ -34,12 +34,12 @@ export default [
     F("Which rock legend inspired Depp's Jack Sparrow?", "Keith Richards", ["Mick Jagger", "Ozzy Osbourne", "Steven Tyler"], "Keith Richards inspired Depp's Jack Sparrow."),
   ]),
   T('cinderella', 'Cinderella', [
-    F("What does Cinderella lose at the ball?", "a glass slipper", ["a ring", "a necklace", "a glove"], "Cinderella loses a glass slipper."),
-    F("At what time does the magic end?", "midnight", ["noon", "sunrise", "ten o'clock"], "The magic ends at midnight."),
-    F("What does the pumpkin become?", "a coach", ["a horse", "a castle", "a dress"], "The pumpkin becomes a coach."),
-    F("Who helps Cinderella go to the ball?", "her fairy godmother", ["her stepmother", "a witch", "the prince"], "Cinderella is helped by her fairy godmother."),
+    F("What does Cinderella lose at the ball?", "a glass slipper", ["a ring","a necklace","a glove"], "In Disney's 1950 animated film Cinderella, Cinderella loses a glass slipper while leaving the royal ball."),
+    F("At what time does the magic end?", "midnight", ["noon","sunrise","ten o'clock"], "The fairy godmother's magic ends at midnight in Disney's 1950 animated film Cinderella."),
+    F("What does the pumpkin become?", "a coach", ["a horse","a castle","a dress"], "The fairy godmother transforms a pumpkin into a coach in Disney's 1950 animated film Cinderella."),
+    F("Who helps Cinderella go to the ball?", "her fairy godmother", ["her stepmother","a witch","the prince"], "In Disney's 1950 animated film Cinderella, Cinderella receives magical help from her fairy godmother."),
     F("Which French writer published a famous Cinderella in 1697?", "Charles Perrault", ["Jean de La Fontaine", "Victor Hugo", "Molière"], "Charles Perrault published a famous Cinderella in 1697."),
-    F("What are the magic words the fairy godmother sings in Disney's film?", "Bibbidi-Bobbidi-Boo", ["Abracadabra", "Hocus Pocus", "Supercalifragilistic"], "Cinderella sings Bibbidi-Bobbidi-Boo."),
+    F("What are the magic words the fairy godmother sings in Disney's film?", "Bibbidi-Bobbidi-Boo", ["Abracadabra", "Hocus Pocus", "Supercalifragilistic"], "The Fairy Godmother sings the magic words Bibbidi-Bobbidi-Boo in Disney's 1950 film Cinderella."),
   ]),
   T('ray-harryhausen', 'Ray Harryhausen', [
     F("Which special effects technique did Ray Harryhausen master?", "stop-motion", ["CGI", "puppetry", "motion capture"], "Ray Harryhausen mastered stop-motion."),

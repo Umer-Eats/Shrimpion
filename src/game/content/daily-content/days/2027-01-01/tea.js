@@ -26,7 +26,7 @@ export default [
     F("Which way to handle spent tea leaves uses chilled water to extract more flavor from leaves already brewed hot?", "cold second steep", ["second infusion","wet-leaf inspection","composting"], "A cold second steep uses chilled water to extract more flavor from leaves already brewed hot."),
   ]),
   T("dec-rewrite-01-01-4", "How Tea Bushes Are Managed", [
-    F("Which tea-farm practice raises young plants before they are moved into a field?", "nursery propagation", ["pruning","mulching","contour planting"], "The practice of nursery propagation raises young plants before they are moved into a field."),
+    F("Which tea-farm practice raises young plants before they are moved into a field?", "nursery propagation", ["pruning","mulching","contour planting"], "Tea farms use nursery propagation to raise young tea plants before the plants are moved into tea fields."),
     F("Which tea-farm practice cuts back branches to control the growing surface and encourage new shoots?", "pruning", ["nursery propagation","mulching","contour planting"], "The practice of pruning cuts back branches to control the growing surface and encourage new shoots."),
     F("Which tea-farm practice covers soil around bushes to help hold moisture and limit competing weeds?", "mulching", ["nursery propagation","pruning","contour planting"], "The practice of mulching covers soil around bushes to help hold moisture and limit competing weeds."),
     F("Which tea-farm practice aligns rows across a hillside to follow its elevation lines?", "contour planting", ["nursery propagation","pruning","mulching"], "The practice of contour planting aligns rows across a hillside to follow its elevation lines."),

@@ -3,11 +3,11 @@ import { F, T } from '../../../helpers.js';
 export default [
   T("dec-rewrite-12-07-1", "Song Of The Year · Grammys 2000–2019 · 2", [
     F("Which recording won the Grammy for Song Of The Year at the 55th annual ceremony?", "We Are Young", ["Rolling In The Deep","Need You Now","Viva La Vida"], "The recording “We Are Young” won the Grammy for Song Of The Year at the 55th annual ceremony."),
-    F("Which recording won the Grammy for Song Of The Year at the 54th annual ceremony?", "Rolling In The Deep", ["We Are Young","Need You Now","Viva La Vida"], "The recording “Rolling In The Deep” won the Grammy for Song Of The Year at the 54th annual ceremony."),
-    F("Which recording won the Grammy for Song Of The Year at the 53rd annual ceremony?", "Need You Now", ["We Are Young","Rolling In The Deep","Viva La Vida"], "The recording “Need You Now” won the Grammy for Song Of The Year at the 53rd annual ceremony."),
-    F("Which recording won the Grammy for Song Of The Year at the 51st annual ceremony?", "Viva La Vida", ["We Are Young","Rolling In The Deep","Need You Now"], "The recording “Viva La Vida” won the Grammy for Song Of The Year at the 51st annual ceremony."),
-    F("Which recording won the Grammy for Song Of The Year at the 50th annual ceremony?", "Rehab", ["We Are Young","Rolling In The Deep","Need You Now"], "The recording “Rehab” won the Grammy for Song Of The Year at the 50th annual ceremony."),
-    F("Which recording won the Grammy for Song Of The Year at the 49th annual ceremony?", "Not Ready To Make Nice", ["We Are Young","Rolling In The Deep","Need You Now"], "The recording “Not Ready To Make Nice” won the Grammy for Song Of The Year at the 49th annual ceremony."),
+    F("Which recording won the Grammy for Song Of The Year at the 54th annual ceremony?", "Rolling In The Deep", ["We Are Young","Need You Now","Viva La Vida"], "The song “Rolling In The Deep” by Adele won the Grammy for Song Of The Year at the 54th annual ceremony."),
+    F("Which recording won the Grammy for Song Of The Year at the 53rd annual ceremony?", "Need You Now", ["We Are Young","Rolling In The Deep","Viva La Vida"], "The song “Need You Now” by Lady Antebellum won the Grammy for Song Of The Year at the 53rd annual ceremony."),
+    F("Which recording won the Grammy for Song Of The Year at the 51st annual ceremony?", "Viva La Vida", ["We Are Young","Rolling In The Deep","Need You Now"], "The song “Viva La Vida” by Coldplay won the Grammy for Song Of The Year at the 51st annual ceremony."),
+    F("Which recording won the Grammy for Song Of The Year at the 50th annual ceremony?", "Rehab", ["We Are Young","Rolling In The Deep","Need You Now"], "The song “Rehab” by Amy Winehouse won the Grammy for Song Of The Year at the 50th annual ceremony."),
+    F("Which recording won the Grammy for Song Of The Year at the 49th annual ceremony?", "Not Ready To Make Nice", ["We Are Young","Rolling In The Deep","Need You Now"], "The song “Not Ready To Make Nice” by Dixie Chicks won the Grammy for Song Of The Year at the 49th annual ceremony."),
   ]),
   T("dec-rewrite-12-07-2", "Record Of The Year · Grammys 2000–2019 · 2", [
     F("Which recording won the Grammy for Record Of The Year at the 54th annual ceremony?", "Rolling In The Deep", ["Need You Now","Use Somebody","Please Read The Letter"], "The recording “Rolling In The Deep” by Adele won the Grammy for Record Of The Year at the 54th annual ceremony."),
@@ -22,7 +22,7 @@ export default [
     F("Which recording won the Grammy for Best Recording Package at the 50th annual ceremony?", "Cassadaga", ["Death Magnetic","10,000 Days","The Forgotten Arm"], "The recording “Cassadaga” won the Grammy for Best Recording Package at the 50th annual ceremony."),
     F("Which recording won the Grammy for Best Recording Package at the 49th annual ceremony?", "10,000 Days", ["Death Magnetic","Cassadaga","The Forgotten Arm"], "The recording “10,000 Days” won the Grammy for Best Recording Package at the 49th annual ceremony."),
     F("Which recording won the Grammy for Best Recording Package at the 48th annual ceremony?", "The Forgotten Arm", ["Death Magnetic","Cassadaga","10,000 Days"], "The recording “The Forgotten Arm” won the Grammy for Best Recording Package at the 48th annual ceremony."),
-    F("Which recording won the Grammy for Best Recording Package at the 47th annual ceremony?", "A Ghost Is Born", ["Death Magnetic","Cassadaga","10,000 Days"], "The recording “A Ghost Is Born” won the Grammy for Best Recording Package at the 47th annual ceremony."),
+    F("Which recording won the Grammy for Best Recording Package at the 47th annual ceremony?", "A Ghost Is Born", ["Death Magnetic","Cassadaga","10,000 Days"], "The recording “A Ghost Is Born” by Wilco won the Grammy for Best Recording Package at the 47th annual ceremony."),
     F("Which recording won the Grammy for Best Recording Package at the 46th annual ceremony?", "Evolve", ["Death Magnetic","Cassadaga","10,000 Days"], "The recording “Evolve” won the Grammy for Best Recording Package at the 46th annual ceremony."),
   ]),
   T("dec-rewrite-12-07-4", "Best Musical Theater Album · Grammys 2000–2019", [

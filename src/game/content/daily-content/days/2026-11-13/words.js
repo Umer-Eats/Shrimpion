@@ -36,7 +36,7 @@ export default [
   T('neologisms', 'Neologisms', [
     F("What is a newly made-up word called?", "neologism", ["archaism", "acronym", "idiom"], "A newly made-up word is a neologism."),
     F("Which writer coined the most words in English, like bedroom?", "William Shakespeare", ["Charles Dickens", "Geoffrey Chaucer", "Samuel Johnson"], "William Shakespeare coined hundreds of words."),
-    F("Which word did Lewis Carroll coin by blending chuckle and snort?", "chortle", ["giggle", "snicker", "guffaw"], "Carroll coined chortle."),
+    F("Which word did Lewis Carroll coin by blending chuckle and snort?", "chortle", ["giggle", "snicker", "guffaw"], "Lewis Carroll coined chortle by blending chuckle and snort."),
     F("Which word did Isaac Asimov coin for the study of robots?", "robotics", ["cybernetics", "android", "automaton"], "Asimov coined robotics."),
     F("Which word did a Czech play introduce in 1920?", "robot", ["computer", "android", "cyborg"], "Czech writer Karel Čapek’s 1920 play R.U.R. introduced the word robot."),
     F("What is a word formed by blending two words called?", "portmanteau", ["palindrome", "anagram", "acronym"], "A word formed by blending two words is called a portmanteau."),

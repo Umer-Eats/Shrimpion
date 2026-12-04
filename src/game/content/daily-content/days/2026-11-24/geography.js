@@ -50,11 +50,11 @@ export default [
     F("Which canal makes the gulf a key shipping lane?", "Suez Canal", ["Panama Canal", "Kiel Canal", "Corinth Canal"], "Ships use it to reach the Suez Canal."),
   ]),
   T('borders', 'Borders', [
-    F("Which two countries share the longest border?", "Canada and USA", ["Russia and China", "Chile and Argentina", "India and China"], "The longest is Canada and USA."),
-    F("Which country borders the most countries, tied with Russia?", "China", ["Brazil", "Germany", "India"], "China and Russia each have 14 neighbors."),
-    F("Which border crossing has a ceremony of high kicks?", "Wagah", ["Panmunjom", "Checkpoint Charlie", "Tijuana"], "Soldiers high-kick at Wagah."),
+    F("Which two countries share the longest border?", "Canada and the USA", ["Russia and China","Chile and Argentina","India and China"], "Canada and the USA share the world's longest international border."),
+    F("Which country borders the most countries, tied with Russia?", "China", ["Brazil","Germany","India"], "China and Russia are tied for the greatest number of land-neighboring countries, with 14 each."),
+    F("Which border crossing has a ceremony of high kicks?", "Wagah", ["Panmunjom","Checkpoint Charlie","Tijuana"], "At the Wagah border ceremony between India and Pakistan, soldiers perform high-kick movements."),
     F("Which town has a border running through a library?", "Derby Line", ["Baarle", "Basel", "Gorizia"], "The library in Derby Line straddles the border between Vermont and Québec."),
-    F("Which Belgian-Dutch town has borders through houses?", "Baarle", ["Bruges", "Maastricht", "Ghent"], "The Belgian-Dutch town Baarle has borders through houses."),
+    F("Which Belgian-Dutch town has borders through houses?", "Baarle", ["Bruges","Maastricht","Ghent"], "The Belgian-Dutch border in the town of Baarle runs through some houses."),
     F("Which country is a doubly landlocked nation in Europe?", "Liechtenstein", ["Andorra", "Austria", "Luxembourg"], "Liechtenstein is doubly landlocked."),
   ]),
 ];

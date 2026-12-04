@@ -27,18 +27,18 @@ export default [
   ]),
   T('mariachi', 'Mariachi', [
     F("Which country is mariachi from?", "Mexico", ["Spain", "Cuba", "Peru"], "Mariachi comes from Mexico."),
-    F("Which Mexican state is mariachi's home?", "Jalisco", ["Oaxaca", "Sonora", "Yucatán"], "The Mexican state Jalisco is its home."),
-    F("Which big bass guitar keeps mariachi rhythm?", "guitarrón", ["requinto", "vihuela", "bajo sexto"], "The guitarrón gives the bass."),
+    F("Which Mexican state is mariachi's home?", "Jalisco", ["Oaxaca","Sonora","Yucatán"], "The Mexican state of Jalisco is a traditional home of mariachi music."),
+    F("Which big bass guitar keeps mariachi rhythm?", "guitarrón", ["requinto","vihuela","bajo sexto"], "The large, deep-bodied guitarrón provides the bass line in a mariachi ensemble."),
     F("What outfit do mariachi musicians wear?", "charro suit", ["poncho", "tuxedo", "guayabera"], "Mariachi musicians wear the charro suit."),
     F("Which Mexico City square is famous for mariachis?", "Plaza Garibaldi", ["Zócalo", "Alameda", "Coyoacán"], "Plaza Garibaldi is full of mariachis."),
     F("Which UNESCO list added mariachi in 2011?", "Intangible Heritage", ["World Heritage", "Memory of the World", "Biosphere"], "In 2011, UNESCO added mariachi to its Representative List of the Intangible Heritage of Humanity."),
   ]),
   T('vienna-new-year', "Vienna's New Year's Concert", [
     F("Which orchestra plays the New Year's Concert?", "Vienna Philharmonic", ["Berlin Philharmonic", "London Symphony", "Royal Concertgebouw"], "The Vienna Philharmonic performs Vienna’s annual New Year’s Concert."),
-    F("Which family's waltzes dominate the program?", "Strauss", ["Mozart", "Haydn", "Brahms"], "The Strauss family dominates."),
-    F("Which march ends the concert with clapping?", "Radetzky March", ["Blue Danube", "Pomp and Circumstance", "Wedding March"], "The audience claps along to the Radetzky March."),
+    F("Which family's waltzes dominate the program?", "Strauss", ["Mozart","Haydn","Brahms"], "Waltzes and other dance music by the Strauss family feature prominently in the Vienna New Year's Concert."),
+    F("Which march ends the concert with clapping?", "Radetzky March", ["Blue Danube","Pomp and Circumstance","Wedding March"], "The audience traditionally claps along to the Radetzky March at the end of the Vienna New Year's Concert."),
     F("Which hall hosts the concert?", "Musikverein", ["Staatsoper", "Konzerthaus", "Burgtheater"], "Vienna's New Year's Concert takes place in the Musikverein."),
-    F("Which waltz is always played as an encore?", "The Blue Danube", ["Emperor Waltz", "Tales from Vienna", "Wine Women Song"], "The Blue Danube comes in the encore."),
+    F("Which Johann Strauss II waltz is traditionally played as an encore at the Vienna New Year's Concert?", "The Blue Danube", ["Emperor Waltz","Tales from Vienna","Wine Women Song"], "The Blue Danube by Johann Strauss II is traditionally played as an encore at the Vienna New Year's Concert."),
     F("What decorates the hall every year?", "flowers", ["candles", "flags", "balloons"], "The hall of Vienna's Musikverein is decorated with flowers for the annual Vienna New Year's Concert."),
   ]),
   T('marvin-gaye', 'Marvin Gaye', [

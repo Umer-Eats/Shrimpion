@@ -27,9 +27,9 @@ export default [
   ]),
   T('skiing', 'Skiing', [
     F("In which country did modern skiing begin as a sport?", "Norway", ["Switzerland", "Austria", "Canada"], "Modern skiing began as a sport in Norway."),
-    F("Which skiing event weaves through closely spaced gates?", "slalom", ["downhill", "biathlon", "ski jumping"], "In the slalom, skiers weave through closely spaced gates."),
+    F("Which skiing event weaves through closely spaced gates?", "slalom", ["downhill","biathlon","ski jumping"], "In slalom skiing, competitors weave through closely spaced gates."),
     F("Which winter sport combines skiing and shooting?", "biathlon", ["skeleton", "Nordic combined", "luge"], "The biathlon combines cross-country skiing and rifle shooting."),
-    F("Which mountain lift towed skiers uphill on a bar under the bottom?", "T-bar", ["gondola", "chairlift", "funicular"], "A T-bar lift tows two skiers uphill with a bar behind them."),
+    F("Which mountain lift towed skiers uphill on a bar under the bottom?", "T-bar", ["gondola","chairlift","funicular"], "A T-bar ski lift tows two skiers uphill with a bar resting behind the skiers."),
     F("Which Norwegian region gave its name to Telemark skiing?", "Telemark", ["Lapland", "Trondelag", "Svalbard"], "The free-heel turning style is named after Telemark, a region in southern Norway."),
     F("What is the oldest known ski, found in Russia, thought to be about?", "8,000 years old", ["800 years old", "2,000 years old", "40,000 years old"], "Ski fragments found in Russia are thought to be about 8,000 years old."),
   ]),

@@ -20,7 +20,7 @@ export default [
   T('boston-marathon', 'The Boston Marathon', [
     F("Since which year has the Boston Marathon been run?", "1897", ["1920", "1950", "1870"], "The Boston Marathon has been run every year since 1897."),
     F("On which holiday is the Boston Marathon run?", "Patriots' Day", ["Memorial Day", "Labor Day", "Thanksgiving"], "The Boston Marathon is run on Patriots' Day in April."),
-    F("What is the famous hill near mile 20 called?", "Heartbreak Hill", ["Agony Hill", "Breakneck Hill", "Last Hill"], "Runners face Heartbreak Hill near mile 20."),
+    F("What is the famous Boston Marathon hill near mile 20 called?", "Heartbreak Hill", ["Agony Hill","Breakneck Hill","Last Hill"], "Boston Marathon runners climb Heartbreak Hill near mile 20 of the course."),
     F("Who ran Boston in 1967 as the first woman with an official number?", "Kathrine Switzer", ["Bobbi Gibb", "Joan Benoit", "Grete Waitz"], "In 1967, Kathrine Switzer became the first woman to run the Boston Marathon with an official race number despite an official trying to remove her."),
     F("Who was the first woman to run the whole race, unofficially, in 1966?", "Bobbi Gibb", ["Kathrine Switzer", "Nina Kuscsik", "Sara Mae Berman"], "In 1966, Bobbi Gibb became the first woman to complete the Boston Marathon, running unofficially after hiding near the start."),
     F("Which college's students form a famous Scream Tunnel?", "Wellesley", ["Harvard", "MIT", "Boston College"], "The students of Wellesley College cheer runners in the Scream Tunnel."),

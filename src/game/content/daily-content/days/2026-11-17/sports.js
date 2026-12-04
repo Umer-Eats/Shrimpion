@@ -28,10 +28,10 @@ export default [
   T('canoe-kayak', 'Canoe and Kayak', [
     F("Which paddle has blades at both ends?", "kayak paddle", ["canoe paddle", "oar", "punt pole"], "A kayak paddle has two blades."),
     F("What position do Olympic sprint canoeists paddle in?", "kneeling", ["sitting", "lying", "standing"], "Canoe and Kayak paddle kneeling on one knee."),
-    F("Which canoe event weaves through gates on rapids?", "slalom", ["sprint", "marathon", "polo"], "The slalom weaves through gates."),
+    F("Which canoe event weaves through gates on rapids?", "slalom", ["sprint","marathon","polo"], "In canoe slalom, paddlers navigate gates on a whitewater course."),
     F("Which Arctic people invented the kayak?", "Inuit", ["Sami", "Ainu", "Maori"], "The Inuit invented the kayak."),
-    F("What is rolling upright after capsizing called?", "an Eskimo roll", ["a flip turn", "a bail", "a J-stroke"], "Paddlers recover with an Eskimo roll."),
-    F("What do slalom paddlers lose for touching a gate?", "two seconds", ["ten seconds", "a point", "a life"], "Touching a gate costs two seconds."),
+    F("What is rolling upright after capsizing called?", "an Eskimo roll", ["a flip turn","a bail","a J-stroke"], "Righting a capsized kayak while remaining in the boat is called a kayak roll, also traditionally called an Eskimo roll."),
+    F("What time penalty do canoe-slalom paddlers receive for touching a gate?", "two seconds", ["ten seconds","a point","a life"], "In canoe slalom, touching a gate adds a penalty of two seconds to the paddler's time."),
   ]),
   T('schumacher', 'Michael Schumacher', [
     F("Which country is Michael Schumacher from?", "Germany", ["Austria", "Switzerland", "Italy"], "Michael Schumacher is from Germany."),

@@ -36,10 +36,10 @@ export default [
   T('sun-records', 'Sun Records', [
     F("In which city was Sun Records?", "Memphis", ["Nashville", "Chicago", "Detroit"], "Sun Records was in Memphis."),
     F("Who founded Sun Records?", "Sam Phillips", ["Berry Gordy", "Phil Spector", "Ahmet Ertegun"], "Sam Phillips founded Sun Records."),
-    F("Which future King recorded his first songs at Sun?", "Elvis Presley", ["Buddy Holly", "Little Richard", "Chuck Berry"], "Elvis Presley first recorded at Sun."),
+    F("Which future King recorded his first songs at Sun?", "Elvis Presley", ["Buddy Holly","Little Richard","Chuck Berry"], "Elvis Presley, later known as the King of Rock and Roll, made his first recordings at Sun Studio."),
     F("What was the 1956 jam with Elvis, Cash and others called?", "Million Dollar Quartet", ["Super Group", "Rock Four", "Golden Band"], "The 1956 jam session at Sun Records with Elvis Presley, Johnny Cash, Jerry Lee Lewis, and Carl Perkins became known as the Million Dollar Quartet."),
     F("Which Sun artist sang Great Balls of Fire?", "Jerry Lee Lewis", ["Carl Perkins", "Roy Orbison", "Johnny Cash"], "Jerry Lee Lewis recorded Great Balls of Fire for Sun Records."),
-    F("Which Sun song is often called the first rock and roll record?", "Rocket 88", ["Hound Dog", "Blue Suede Shoes", "Tutti Frutti"], "Many call Rocket 88 the first."),
+    F("Which 1951 recording made at Sam Phillips' studio is often called the first rock and roll record?", "Rocket 88", ["Hound Dog","Blue Suede Shoes","Tutti Frutti"], "The 1951 recording Rocket 88, made at Sam Phillips' studio before the Sun Records label began, is often called the first rock and roll record."),
   ]),
   T('janis-joplin', 'Janis Joplin', [
     F("Which US state was Janis Joplin from?", "Texas", ["California", "Ohio", "Georgia"], "Janis Joplin was from Texas."),

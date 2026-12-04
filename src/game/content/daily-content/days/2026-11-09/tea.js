@@ -45,10 +45,10 @@ export default [
   ]),
   T('azerbaijani-tea', 'Azerbaijani Tea', [
     F("What kind of glass is Azerbaijani tea served in?", "pear-shaped glass", ["mug", "teacup", "bowl"], "Azerbaijani tea is served in a pear-shaped glass."),
-    F("What is often eaten with Azerbaijani tea instead of sugar in it?", "jam", ["bread", "cheese", "olives"], "People eat jam alongside their tea."),
+    F("What is often eaten with Azerbaijani tea instead of sugar in it?", "jam", ["bread","cheese","olives"], "Azerbaijani tea is often accompanied by jam eaten separately rather than stirred into the drink."),
     F("What is the Azerbaijani tea house called?", "chaykhana", ["dacha", "kafe", "samovar"], "The Azerbaijani tea house is called chaykhana."),
-    F("Which region of Azerbaijan grows tea?", "Lankaran", ["Baku", "Ganja", "Shaki"], "Tea grows in the Lankaran region."),
+    F("Which region of Azerbaijan grows tea?", "Lankaran", ["Baku","Ganja","Shaki"], "Azerbaijani tea is grown in the Lankaran region."),
     F("Which sea does Lankaran lie on?", "Caspian Sea", ["Black Sea", "Aral Sea", "Red Sea"], "Lankaran lies on the Caspian Sea."),
-    F("What does serving tea mean in an Azerbaijani matchmaking visit?", "an answer", ["a greeting", "goodbye", "a gift"], "Sweet tea means yes; plain tea means no, as an answer."),
+    F("What does serving tea mean in an Azerbaijani matchmaking visit?", "an answer", ["a greeting","goodbye","a gift"], "During traditional Azerbaijani matchmaking visits, serving sweet tea can mean yes and plain tea can mean no, giving an answer to the marriage proposal."),
   ]),
 ];

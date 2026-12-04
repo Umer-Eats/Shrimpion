@@ -53,7 +53,7 @@ export default [
     F("What is a narrow land strip joining two larger areas?", "isthmus", ["peninsula", "strait", "cape"], "Such a land bridge is an isthmus."),
     F("Which Greek canal cuts across a narrow isthmus?", "Corinth Canal", ["Suez Canal", "Kiel Canal", "Volga Canal"], "The Corinth Canal opened in 1893."),
     F("Which ancient Greek ship track crossed Corinth's isthmus?", "Diolkos", ["Agora", "Stoa", "Acropolis"], "Ships were dragged across on the Diolkos."),
-    F("Which isthmus did a famous canal cross in 1914?", "Panama", ["Suez", "Tehuantepec", "Kra"], "The 1914 canal crosses the Isthmus of Panama."),
+    F("Which isthmus did a famous canal cross in 1914?", "Panama", ["Suez","Tehuantepec","Kra"], "The canal that opened in 1914 crosses the Isthmus of Panama."),
     F("Which isthmus joins Africa and Asia?", "Isthmus of Suez", ["Isthmus of Kra", "Isthmus of Darien", "Isthmus of Perekop"], "The Isthmus of Suez is the narrow stretch of land that connects Africa and Asia."),
     F("Which New Zealand city sits on a narrow isthmus?", "Auckland", ["Wellington", "Dunedin", "Nelson"], "Auckland sits between two harbors on an isthmus."),
   ]),

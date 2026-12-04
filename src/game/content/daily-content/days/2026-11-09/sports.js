@@ -2,10 +2,10 @@ import { F, T } from '../../../helpers.js';
 
 export default [
   T('paralympics', 'The Paralympics', [
-    F("Which athletes compete in the Paralympics?", "disabled athletes", ["juniors", "veterans", "amateurs"], "The Paralympics are for disabled athletes."),
+    F("Which athletes compete in the Paralympics?", "disabled athletes", ["juniors","veterans","amateurs"], "The Paralympics are international sporting competitions for eligible disabled athletes."),
     F("In which year were the first official Paralympics held?", "1960", ["1948", "1972", "1988"], "The first official Paralympics were held in Rome in 1960."),
-    F("Which English hospital's games led to the Paralympics?", "Stoke Mandeville", ["Great Ormond Street", "St Thomas'", "Guy's"], "Games at Stoke Mandeville led to the Paralympics."),
-    F("Which doctor founded the Stoke Mandeville Games?", "Ludwig Guttmann", ["Roger Bannister", "Pierre de Coubertin", "Philip Craven"], "Dr. Ludwig Guttmann founded the games in 1948."),
+    F("Which English hospital's games led to the Paralympics?", "Stoke Mandeville", ["Great Ormond Street","St Thomas'","Guy's"], "Sports competitions begun at Stoke Mandeville Hospital in England helped lead to the Paralympics."),
+    F("Which doctor founded the Stoke Mandeville Games?", "Ludwig Guttmann", ["Roger Bannister","Pierre de Coubertin","Philip Craven"], "Dr. Ludwig Guttmann founded the Stoke Mandeville Games in 1948."),
     F("What does the Paralympic symbol of three crescents represent?", "agitos", ["rings", "stars", "waves"], "The three agitos mean I move in Latin."),
     F("Which sport for visually impaired athletes uses a ball with bells?", "goalball", ["boccia", "sitting volleyball", "wheelchair rugby"], "The sport of goalball uses a ball with bells inside."),
   ]),

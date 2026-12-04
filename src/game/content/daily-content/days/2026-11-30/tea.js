@@ -41,7 +41,7 @@ export default [
     F("Which tea is most used in darye?", "green tea", ["black tea", "pu-erh", "oolong"], "Korean Darye mostly uses green tea."),
     F("What does darye emphasize?", "simplicity", ["speed", "luxury", "competition"], "Korean Darye emphasizes simplicity."),
     F("Which Korean monk wrote the Dongdasong tea poem?", "Cho-ui", ["Wonhyo", "Jinul", "Uisang"], "The Korean Buddhist monk Cho-ui wrote the Dongdasong, a poem in praise of Korean tea."),
-    F("Which dynasty saw tea flourish in Korea?", "Goryeo", ["Joseon", "Silla", "Baekje"], "Korean Darye flourished in Goryeo."),
-    F("Which pottery is prized for darye?", "buncheong", ["celadon only", "porcelain", "terra cotta"], "Rustic buncheong is prized."),
+    F("Which dynasty saw tea flourish in Korea?", "Goryeo", ["Joseon","Silla","Baekje"], "Korean tea culture flourished during the Goryeo dynasty."),
+    F("Which rustic pottery can be used for the Korean tea ceremony, darye?", "buncheong", ["celadon only","porcelain","terra cotta"], "Rustic buncheong pottery can be used for the Korean tea ceremony, darye."),
   ]),
 ];
