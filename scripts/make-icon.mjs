@@ -36,10 +36,15 @@ console.log(`Wrote public/favicon.svg and public/icon.svg (${size}x${size}).`);
 
 // The homepage declares the 96px /favicon.png for browsers and search engines.
 // Keep the other public icon paths available for existing clients.
-function pngBuffer(px) {
-  // Whole-pixel scaling when the icon is at least sprite-sized; nearest-neighbour downscale below
-  // that (otherwise a 16px icon would get scale 0 and come out blank).
-  const scale = px >= size ? Math.floor(px / size) : px / size;
+// Navy tile behind the shrimp, so Google's round search-result icon isn't a white or empty background.
+const TILE = [6, 20, 43, 255]; // #06142b
+// With the tile, the shrimp fills 75% of the square so Google's circular crop doesn't clip it.
+function pngBuffer(px, { tile = false } = {}) {
+  const inner = tile ? px * 0.75 : px;
+  // Whole-pixel scaling where it fits (crisp pixel art); otherwise nearest-neighbour at the exact
+  // ratio (a 16px icon would otherwise get scale 0 and come out blank).
+  const ratio = inner / size;
+  const scale = Number.isInteger(ratio) || ratio < 2 ? ratio : Math.floor(ratio);
   const pad = Math.floor((px - size * scale) / 2);
   const hex = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
   const grid = rows.map((row) => [...row].map((ch) => (ch === '.' || !pal[ch] ? null : hex(pal[ch]))));
@@ -51,7 +56,7 @@ function pngBuffer(px) {
       const sy = Math.floor((y - pad) / scale) - oy;
       const c = x >= pad && y >= pad ? grid[sy]?.[sx] : null;
       const o = y * (px * 4 + 1) + 1 + x * 4;
-      [raw[o], raw[o + 1], raw[o + 2], raw[o + 3]] = c ? [...c, 255] : [0, 0, 0, 0];
+      [raw[o], raw[o + 1], raw[o + 2], raw[o + 3]] = c ? [...c, 255] : tile ? TILE : [0, 0, 0, 0];
     }
   }
   const crcTable = Array.from({ length: 256 }, (_, n) => {
@@ -86,7 +91,7 @@ function pngBuffer(px) {
 
 // An .ico file that wraps PNG images (supported by every current browser and by Google).
 function icoBuffer(sizes) {
-  const images = sizes.map((px) => ({ px, data: pngBuffer(px) }));
+  const images = sizes.map((px) => ({ px, data: pngBuffer(px, { tile: true }) }));
   const header = Buffer.alloc(6 + 16 * images.length);
   header.writeUInt16LE(0, 0);
   header.writeUInt16LE(1, 2);
@@ -106,10 +111,12 @@ function icoBuffer(sizes) {
 }
 
 const out = (name) => join(root, 'public', name);
-writeFileSync(out('favicon-48.png'), pngBuffer(48));
-writeFileSync(out('favicon.png'), pngBuffer(96));
-writeFileSync(out('favicon-192.png'), pngBuffer(192));
-writeFileSync(out('apple-touch-icon.png'), pngBuffer(180));
+// Every favicon Google might pick (the declared /favicon.png, the /favicon.ico fallback and the
+// apple-touch-icon) sits on the navy tile. The 512 logo stays transparent for structured data.
+writeFileSync(out('favicon-48.png'), pngBuffer(48, { tile: true }));
+writeFileSync(out('favicon.png'), pngBuffer(96, { tile: true }));
+writeFileSync(out('favicon-192.png'), pngBuffer(192, { tile: true }));
+writeFileSync(out('apple-touch-icon.png'), pngBuffer(180, { tile: true }));
 writeFileSync(out('logo-512.png'), pngBuffer(512));
 writeFileSync(out('favicon.ico'), icoBuffer([16, 32, 48]));
 console.log('Wrote favicon.ico, favicon-48.png, favicon.png, favicon-192.png, apple-touch-icon.png and logo-512.png.');
